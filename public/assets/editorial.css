@@ -55,3 +55,13 @@ header .mast .menubtn{display:none}
 @media(max-width:1279px){header .mast .nav{display:none}header .mast .menubtn{display:inline-flex;align-items:center;justify-content:center;gap:7px}header .mast .menubtn::before{content:"";width:20px;height:20px;background:currentColor;display:block;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round'%3E%3Cpath d='M4 6h16M4 12h16M4 18h16'/%3E%3C/svg%3E") center/contain no-repeat}}
 @media(max-width:600px){header .mast{gap:7px;padding-block:12px}header .mast .wordmark{font-size:29px;gap:5px}header .mast .wordmark small{font-size:7.5px;margin-top:5px}header .mast .sunburst{font-size:29px}header .mast .tools{gap:2px}header .mast .lang-selector summary{padding:7px 4px;min-height:40px}header .mast .account-trigger,header .mast .menubtn{width:39px;min-height:42px;font-size:0;padding:0;gap:0;justify-content:center}header .mast .searchbtn{width:39px}}
 @media(max-width:350px){header .mast .wordmark{font-size:25px}header .mast .sunburst{font-size:25px}header .mast .tools{gap:0}header .mast .searchbtn,header .mast .account-trigger,header .mast .menubtn{width:35px}}
+
+/* Remove the redundant homepage slogan panel. Retain the actual guide, addresses and map. */
+section.intro{display:none!important}
+/* The Guéliz star is a brand graphic, never a Unicode emoji. */
+.wordmark .sunburst,.top .sun{font-size:0!important;line-height:0!important;display:inline-block;flex:none;vertical-align:middle;overflow:hidden;background-position:center;background-repeat:no-repeat;background-size:contain}
+.wordmark .sunburst{width:38px;height:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='%23f7482c' stroke-width='4' stroke-linecap='square' d='M24 3v42M3 24h42M9 9l30 30M39 9L9 39'/%3E%3C/svg%3E")}
+.top .sun{width:16px;height:16px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='%23f9da55' stroke-width='4' stroke-linecap='square' d='M24 3v42M3 24h42M9 9l30 30M39 9L9 39'/%3E%3C/svg%3E")}
+.foot .wordmark .sunburst{width:42px;height:42px}
+@media(max-width:600px){header .mast .wordmark .sunburst{width:29px;height:29px}}
+@media(max-width:350px){header .mast .wordmark .sunburst{width:25px;height:25px}}
