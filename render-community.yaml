@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: gueliz-community
+    runtime: python
+    region: frankfurt
+    plan: 0.5c-512mb
+    branch: main
+    autoDeployTrigger: 'off'
+    buildCommand: pip install -r community/requirements.txt
+    startCommand: gunicorn --chdir community app:app --workers 2 --threads 4 --bind 0.0.0.0:$PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: gueliz-community-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COMMUNITY_STAGING
+        value: 'true'
+      - key: COMMUNITY_REGISTRATION
+        value: 'false'
+      - key: PUBLIC_ORIGIN
+        value: https://guelizmarrakech.com

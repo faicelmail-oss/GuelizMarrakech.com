@@ -13,9 +13,11 @@ PUBLIC=ROOT/'public'
 URL=os.environ['DATABASE_URL']
 SECRET=os.environ['SESSION_SECRET']
 if len(SECRET)<32:raise RuntimeError('SESSION_SECRET must contain at least 32 characters')
-EMAIL_KEY=os.environ['RESEND_API_KEY']
-EMAIL_FROM=os.environ['COMMUNITY_EMAIL_FROM']
+EMAIL_KEY=os.environ.get('RESEND_API_KEY','')
+EMAIL_FROM=os.environ.get('COMMUNITY_EMAIL_FROM','')
 SITE=os.environ.get('PUBLIC_ORIGIN','https://guelizmarrakech.com').rstrip('/')
+STAGING=os.environ.get('COMMUNITY_STAGING','true').lower()=='true'
+REGISTRATION=bool(EMAIL_KEY and EMAIL_FROM) and os.environ.get('COMMUNITY_REGISTRATION','false').lower()=='true'
 app=Flask(__name__,static_folder=None)
 app.config.update(SECRET_KEY=SECRET,SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SECURE=True,SESSION_COOKIE_SAMESITE='Lax',MAX_CONTENT_LENGTH=7*1024*1024,PERMANENT_SESSION_LIFETIME=60*60*24*30)
 Image.MAX_IMAGE_PIXELS=24_000_000
@@ -33,7 +35,9 @@ CREATE INDEX IF NOT EXISTS photos_place ON photos(place,status);
 CREATE INDEX IF NOT EXISTS reactions_place ON reactions(place,kind);
 CREATE TABLE IF NOT EXISTS attempt (key text NOT NULL,minute bigint NOT NULL,count int NOT NULL,PRIMARY KEY(key,minute));
 """
-with db() as c:c.execute(SCHEMA)
+with db() as c:
+ c.execute('SELECT pg_advisory_xact_lock(903781)')
+ c.execute(SCHEMA)
 def fail(message,code=400):return jsonify(error=message),code
 def rate(key,limit):
  minute=int(time.time()//3600)
@@ -49,6 +53,7 @@ def public_user(m):return {'name':m['name']} if m and m['verified'] else None
 def csrf():return session.setdefault('csrf',secrets.token_urlsafe(32))
 @app.before_request
 def guard():
+ if request.path.startswith('/api/auth/') and request.method!='GET' and not REGISTRATION and request.path!='/api/auth/logout':return fail('registration_closed',503)
  if request.path.startswith('/api/') and request.method!='GET':
   if request.headers.get('Origin') not in {SITE,request.host_url.rstrip('/')}:
    return fail('origin',403)
@@ -58,6 +63,7 @@ def headers(r):
  r.headers['X-Content-Type-Options']='nosniff'
  r.headers['X-Frame-Options']='DENY'
  r.headers['Referrer-Policy']='strict-origin-when-cross-origin'
+ if STAGING:r.headers['X-Robots-Tag']='noindex, nofollow'
  if request.path.startswith('/api/'):
   r.headers['Cache-Control']='no-store'
   r.headers['X-Robots-Tag']='noindex'
@@ -82,7 +88,7 @@ def challenge(m):
  session['pending']=m['id']
  return jsonify(verify=True,csrf=csrf())
 @app.get('/api/session')
-def get_session():return jsonify(user=public_user(member()),csrf=csrf())
+def get_session():return jsonify(user=public_user(member()),csrf=csrf(),enabled=REGISTRATION)
 @app.post('/api/auth/register')
 def register():
  data=request.get_json(silent=True) or {};email=str(data.get('email','')).strip().lower();name=str(data.get('name','')).strip();pw=str(data.get('password',''))
