@@ -1,0 +1,68 @@
+"""Rebuild existing profile/directory pages without disturbing editorial homepage."""
+from pathlib import Path
+import re,json,html
+exec((Path(__file__).parent/'build_catalog.py').read_text().split('for l in L:\n j=L.index(l);u=U[j]\n body=')[0])
+C=[
+['Suivre','J’aime','Partager','Donner un avis','Ajouter des photos','Compte','Recommandations','Avis de la communauté','Photos de la communauté','Pas encore d’avis.','Aucune photo publiée pour le moment.','Suivre cet établissement','Connexion','Créer un compte','Les contributions seront disponibles dès l’ouverture des comptes.','Activité','Coordonnées','Voir le site','Vous recommandez ce lieu ?','Oui','Non','Votre expérience','Publier','Nom public','Adresse e-mail','Mot de passe','Se déconnecter','Enregistré','Copier le lien','Photos soumises à modération','Vos lieux suivis','Supprimer mon compte','Recommandé','sur','avis','Envoyé pour modération','Établissement indépendant de notre plateforme','Rechercher un établissement','Les avis doivent refléter votre propre expérience.','Connexion impossible. Réessayez.'],
+['Follow','Like','Share','Write a review','Add photos','Account','Recommendations','Community reviews','Community photos','No reviews yet.','No community photos yet.','Follow this place','Sign in','Create an account','Contributions will open when accounts are available.','Business activity','Contact details','Visit website','Would you recommend this place?','Yes','No','Your experience','Submit','Public name','Email address','Password','Sign out','Saved','Copy link','Photos are moderated before publication','Places you follow','Delete my account','Recommended','of','reviews','Submitted for moderation','Independent establishment listed on our platform','Find a place','Reviews must reflect your own experience.','Unable to sign in. Please try again.'],
+['متابعة','إعجاب','مشاركة','كتابة تقييم','إضافة صور','حسابي','التوصيات','آراء الزوار','صور الزوار','لا توجد آراء بعد.','لا توجد صور منشورة بعد.','متابعة هذا المكان','تسجيل الدخول','إنشاء حساب','ستتاح المشاركات عند تفعيل الحسابات.','النشاط','بيانات الاتصال','زيارة الموقع','هل تنصح بهذا المكان؟','نعم','لا','تجربتك','إرسال','الاسم الظاهر','البريد الإلكتروني','كلمة المرور','تسجيل الخروج','تم الحفظ','نسخ الرابط','تُراجع الصور قبل نشرها','الأماكن التي تتابعها','حذف حسابي','ينصحون به','من أصل','تقييمات','تم الإرسال للمراجعة','مؤسسة مستقلة مدرجة على منصتنا','البحث عن مؤسسة','يرجى مشاركة تجربتك الشخصية فقط.','تعذر تسجيل الدخول. حاول مرة أخرى.'],
+['Seguir','Me gusta','Compartir','Escribir una reseña','Añadir fotos','Cuenta','Recomendaciones','Opiniones de la comunidad','Fotos de la comunidad','Todavía no hay reseñas.','Todavía no hay fotos publicadas.','Seguir este lugar','Iniciar sesión','Crear una cuenta','Las contribuciones se abrirán cuando estén disponibles las cuentas.','Actividad','Datos de contacto','Visitar web','¿Recomendarías este lugar?','Sí','No','Tu experiencia','Enviar','Nombre público','Correo electrónico','Contraseña','Cerrar sesión','Guardado','Copiar enlace','Las fotos se moderan antes de publicarse','Lugares que sigues','Eliminar mi cuenta','Lo recomiendan','de','reseñas','Enviado para moderación','Establecimiento independiente incluido en nuestra plataforma','Buscar un establecimiento','Las reseñas deben reflejar tu propia experiencia.','No se ha podido iniciar sesión. Inténtalo de nuevo.']]
+def act(key,txt):return f'<button type="button" class="community-action" data-action="{key}">{e(txt)}</button>'
+def newprofile(d,l):
+ j=L.index(l);u=U[j];c=C[j];p=OUT/route(l,d).lstrip('/')/'index.html';old=p.read_text()
+ phone=d.get('phone');website=d.get('website');email=d.get('email');insta=d.get('instagram')
+ hrs=hours(d);address=d['address']; name=d['name'];ty=d['types'][j];group=d['group']
+ title=f'{name} – {ty} | Guéliz Marrakech'
+ def row(label,val):return f'<div class="detail-row"><dt>{e(label)}</dt><dd>{val}</dd></div>'
+ def ext(url,label):return f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(label)} ↗</a>'
+ ct=row(u[10],e(address))+row(u[11],f'<a dir="ltr" href="tel:{re.sub(r"[^+0-9]","",phone)}">{e(phone)}</a>' if phone else u[16])
+ if website:ct+=row(u[12],ext(website,urllib.parse.urlparse(website).netloc.removeprefix('www.')))
+ if email:ct+=row('Email',f'<a href="mailto:{e(email)}" dir="ltr">{e(email)}</a>')
+ if insta:ct+=row('Instagram',ext(insta,'Instagram'))
+ ct+=row(u[13],ext(d['maps'],u[13]))
+ htm='<dl class="hours-list">'+''.join(row(DAYS[j][i],f'<span dir="ltr">{e(" / ".join(hrs.get(dy,[]))) if dy in hrs else u[16]}</span>') for i,dy in enumerate(DAYS[1]))+'</dl>' if hrs else f'<p class="quiet">{u[16]}</p>'
+ refs=' · '.join([ext(website,u[18])] if website else [])+(' · '+ext(d['reference'],u[34]) if d.get('reference') else '')
+ refs=(refs+' · ' if refs else '')+ext(d['maps'],u[19])
+ nearby=f' · {u[29]}' if d['nearby'] else ''
+ nav=[('about',u[7]),('contact',c[16]),('hours',u[14]),('reviews',c[7])]
+ more=sorted([x for x in D if x['group']==group and x!=d],key=lambda x:x['name'])[:4]
+ rel=''.join(f'<li><a href="{route(l,x)}">{e(x["name"])}</a><span>{e(x["types"][j])}</span></li>' for x in more)
+ description=info(d,j)
+ body=f'''<nav class="crumbs" aria-label="{u[24]}"><a href="{H[l]}">{u[23]}</a> / <a href="{route(l)}">{u[24]}</a> / <span>{e(name)}</span></nav>
+ <div class="place-heading" data-place="{d['slug']}"><div><p class="place-type">{e(ty)}{nearby}</p><h1>{e(name)}</h1><p class="place-address">{e(address)}</p><div class="community-stat" id="community-stat" hidden></div></div><div class="contact-actions"><a class="action-main" href="{e(d['maps'])}" target="_blank" rel="noopener">{u[13]}</a>{f'<a class="action-secondary" href="tel:{re.sub(r"[^+0-9]","",phone)}">{u[11]}</a>' if phone else ''}{f'<a class="action-secondary" href="{e(website)}" target="_blank" rel="noopener">{c[17]}</a>' if website else ''}</div></div>
+ <div class="community-bar">{act('follow',c[0])}{act('like',c[1])}{act('share',c[2])}{act('review',c[3])}{act('photo',c[4])}<span class="live-status" id="community-status" role="status"></span></div>
+ <section id="photos" class="contributed-photos" hidden aria-label="{c[8]}"><h2>{c[8]}</h2><div id="community-gallery"></div></section>
+ <nav class="section-nav" aria-label="{u[24]}">{''.join(f'<a href="#{i}">{e(t)}</a>' for i,t in nav)}</nav>
+ <div class="info-columns"><div class="main-info">
+ <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><h3>{c[15]}</h3><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl><p class="quiet">{e(ADVICE[group][j])}</p></section>
+ <section id="reviews" class="information-section"><div class="section-head"><h2>{c[7]}</h2>{act('review',c[3])}</div><div id="review-list"><p class="quiet">{c[9]}</p></div></section>
+ <section class="information-section"><div class="section-head"><h2>{c[8]}</h2>{act('photo',c[4])}</div><p id="photo-status" class="quiet">{c[10]}</p></section>
+ <section class="information-section source-section"><h2>{u[17]}</h2><p>{refs}</p><p class="quiet">{u[20]}</p></section></div>
+ <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{u[14]}</h2>{htm}<p class="quiet">{u[15] if hrs else ''}</p></section></aside></div>
+ <section class="information-section related"><div class="section-head"><h2>{u[21]}</h2><a href="{route(l)}">{u[0]} →</a></div><ul>{rel}</ul></section>'''
+ def update_ld(m):
+  ld=json.loads(m[1]);entity=next(x for x in ld['@graph'] if x.get('@id','').endswith('#place'));entity['description']=description;entity['address']['streetAddress']=address.split(', Marrakech')[0].split(', Marrakesh')[0]
+  if website or insta:entity['sameAs']=[x for x in [website,insta] if x]
+  next(x for x in ld['@graph'] if x['@type']=='WebPage')['description']=description[:170]
+  return '<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace('</','<\\/')+'</script>'
+ old=re.sub(r'<script type="application/ld\+json">(.*?)</script>',update_ld,old,flags=re.S)
+ old=re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*(")',lambda m:m[1]+e(description[:170])+m[2],old)
+ old=re.sub(r'<main class="wrap(?: conventional)?" id="main">.*?</main>',lambda m:'<main class="wrap conventional" id="main">'+body+'</main>',old,flags=re.S)
+ # Do not advertise a stock district photo as the business on link previews.
+ old=re.sub(r'<meta property="og:image"[^>]+>','',old).replace('summary_large_image','summary')
+ old=re.sub(r'<script type="application/json" id="community-copy">.*?</script>|<script src="/assets/community.js" defer></script>','',old,flags=re.S)
+ old=old.replace('<script src="/assets/catalog.js" defer></script>',f'<script type="application/json" id="community-copy">{json.dumps(c,ensure_ascii=False)}</script><script src="/assets/catalog.js" defer></script><script src="/assets/community.js" defer></script>')
+ old=old.replace('<body class="catalog">','<body class="catalog conventional-page">')
+ old=old.replace('<button class="menubtn"',f'<button class="account-trigger" data-action="account">{c[5]}</button><button class="menubtn"',1) if 'class="account-trigger"' not in old else old
+ p.write_text(old)
+for l in L:
+ j=L.index(l);u=U[j];c=C[j]
+ for d in D:newprofile(d,l)
+ p=OUT/route(l).lstrip('/')/'index.html';s=p.read_text()
+ s=re.sub(r'<section class="directory-hero">.*?</section>',lambda m:f'<section class="directory-heading"><h1>{u[0]}</h1><p>{u[2]}</p><strong>{len(D)} {u[5]}</strong></section>',s,flags=re.S)
+ s=s.replace('<body class="catalog">','<body class="catalog conventional-page">')
+ s=re.sub(r'<script type="application/json" id="community-copy">.*?</script>|<script src="/assets/community.js" defer></script>','',s,flags=re.S)
+ s=s.replace('<script src="/assets/catalog.js" defer></script>',f'<script type="application/json" id="community-copy">{json.dumps(c,ensure_ascii=False)}</script><script src="/assets/catalog.js" defer></script><script src="/assets/community.js" defer></script>')
+ s=s.replace('<button class="menubtn"',f'<button class="account-trigger" data-action="account">{c[5]}</button><button class="menubtn"',1) if 'class="account-trigger"' not in s else s
+ p.write_text(s)
+ print(l,len(D))

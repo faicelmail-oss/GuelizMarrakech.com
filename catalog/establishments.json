@@ -13,7 +13,8 @@
     "address": "5 N° 120, centre d'affaire taleb, Bd Mohamed Zerktouni, Marrakesh 40000, Morocco",
     "hours": "Friday 07:00-01:00, Monday 07:00-01:00, Saturday 07:00-01:00, Sunday 07:00-01:00, Thursday 07:00-01:00, Tuesday 07:00-01:00, Wednesday 07:00-01:00",
     "phone": "+212 7 03 19 58 15",
-    "type": "fusion"
+    "type": "fusion",
+    "reference": "https://www.madein.city/marrakech/fr/places/beldi-fusion-kitchen-gueliz-iwl71d04c39nkcigtanbga6p/"
   },
   {
     "name": "Al Fassia Guéliz",
@@ -33,7 +34,9 @@
     "address": "JXMR+7R4, Pl. 16 Novembre, Marrakech 40000, Morocco",
     "hours": "Friday 08:00-01:00, Monday 08:00-01:00, Saturday 08:00-01:00, Sunday 08:00-01:00, Thursday 08:00-01:00, Tuesday 08:00-01:00, Wednesday 08:00-01:00",
     "phone": "+212 7 67 16 36 00",
-    "type": "brasserie"
+    "type": "brasserie",
+    "website": "https://lamomemarrakech.com/en/",
+    "sourceType": "official"
   },
   {
     "name": "Azalai urban souk",
@@ -49,7 +52,9 @@
     "address": "4 Rue Badr, Marrakesh 44000, Morocco",
     "hours": "Friday 12:00-15:00, Friday 19:00-00:00, Saturday 12:00-15:00, Saturday 19:00-00:00, Thursday 12:00-15:00, Thursday 19:00-00:00, Tuesday 12:00-15:00, Tuesday 19:00-00:00, Wednesday 12:00-15:00, Wednesday 19:00-00:00",
     "phone": "+212 6 66 38 31 33",
-    "type": "french"
+    "type": "french",
+    "website": "https://loalabouche.ma/menu/",
+    "sourceType": "official"
   },
   {
     "name": "L’Adresse Guéliz",
@@ -183,7 +188,9 @@
     "address": "24 Rue Yougoslavie, Marrakech 40000, Morocco",
     "phone": "+212 5 24 43 22 16",
     "type": "hotelspa",
-    "hours": null
+    "hours": null,
+    "website": "https://diwane-hotel.com/",
+    "sourceType": "official"
   },
   {
     "name": "Bab Hotel",
@@ -191,7 +198,9 @@
     "address": "Angle boulevard Mansour Eddahbi et rue Mohammed El Beqal, Marrakech, Morocco",
     "phone": "+212 5 24 43 52 50",
     "type": "boutiquehotel",
-    "hours": null
+    "hours": null,
+    "website": "https://www.babhotelmarrakech.ma/",
+    "sourceType": "official"
   },
   {
     "name": "Hôtel et appart hôtel Les Ambassadeurs Marrakech",
@@ -219,7 +228,9 @@
     "address": "Ari boutique Hôtel, Propriété Suzzane, Bd Moulay Rachid, Marrakech 40000, Morocco",
     "phone": "+212 5 24 33 90 90",
     "type": "boutiquehotel",
-    "hours": null
+    "hours": null,
+    "website": "https://ari-hotel.com/",
+    "sourceType": "official"
   },
   {
     "name": "Fashion Hotel",
@@ -341,7 +352,8 @@
     "type": "gym",
     "website": "https://dune.training/en/contact",
     "sourceType": "official",
-    "note": "HYROX and coached group sessions, strength training and open gym."
+    "note": "HYROX and coached group sessions, strength training and open gym.",
+    "instagram": "https://www.instagram.com/dune.marrakech/"
   },
   {
     "name": "Bloom House",
@@ -536,7 +548,8 @@
     "type": "moroccan",
     "website": "https://www.sahbisahbi.com/",
     "sourceType": "official",
-    "note": "Moroccan cooking prepared by a team of women in an open kitchen."
+    "note": "Moroccan cooking prepared by a team of women in an open kitchen.",
+    "instagram": "https://www.instagram.com/sahbisahbimarrakech/"
   },
   {
     "name": "Amandine – El Beqal",
@@ -639,7 +652,8 @@
     "address": "76 Bd el Mansour Eddahbi, Marrakech 40000, Morocco",
     "hours": "Friday 10:00-19:00, Saturday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
     "phone": "+212 6 66 01 64 32",
-    "type": "homestore"
+    "type": "homestore",
+    "reference": "https://www.madein.city/marrakech/fr/places/some-concept-coffee-shop-xvrz05wfucdhjilnnn3oxit7/"
   },
   {
     "name": "KITEA Classique Guéliz",
@@ -666,10 +680,12 @@
   {
     "name": "Marie Bastide",
     "id": "ChIJ1Z6qvILvrw0R6C-mLl9IXCA",
-    "address": "32 Rue de la Liberté, Marrakech 40000, Morocco",
+    "address": "32 rue de la Liberté, Guéliz, Marrakech, Morocco",
     "hours": "Friday 10:00-19:00, Monday 10:00-19:00, Saturday 10:00-19:00, Sunday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
     "phone": "+212 6 65 00 01 79",
-    "type": "giftshop"
+    "type": "giftshop",
+    "website": "https://www.mariebastidemarrakech.com/pages/qui-sommes-nous",
+    "sourceType": "official"
   },
   {
     "name": "Le Kilim",
