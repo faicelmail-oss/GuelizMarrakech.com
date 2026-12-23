@@ -65,3 +65,6 @@ section.intro{display:none!important}
 .foot .wordmark .sunburst{width:42px;height:42px}
 @media(max-width:600px){header .mast .wordmark .sunburst{width:29px;height:29px}}
 @media(max-width:350px){header .mast .wordmark .sunburst{width:25px;height:25px}}
+
+/* Remove the redundant location masthead strip on all Guéliz pages. */
+body>.top{display:none!important}
