@@ -41,3 +41,11 @@ html[dir=rtl] .district-hero .hero-copy h1{letter-spacing:0;font-size:clamp(3.3r
 @media(max-width:900px){.hero.district-hero{grid-template-columns:minmax(0,40%) minmax(0,60%);min-height:500px}.district-hero .hero-copy{padding:22px 20px 0}.district-hero .hero-scenes{margin-inline:-20px;height:135px}.district-hero .hero-copy h1{font-size:clamp(3rem,7vw,5.2rem)}.district-panel #map{min-height:330px}}
 @media(max-width:650px){.hero.district-hero{display:flex;flex-direction:column;gap:10px;margin-top:10px;min-height:0}.district-hero .hero-copy{min-height:0;padding:24px 22px 0}.district-hero .hero-copy h1{font-size:clamp(3.4rem,13vw,5rem);margin:14px 0}.district-hero .hero-copy .primary{margin-bottom:17px}.district-hero .hero-scenes{margin-inline:-22px;height:130px;min-height:0}.district-panel #map{height:380px;min-height:380px;flex:auto}.district-panel .district-foot{font-size:10px}.directory .district-finder #spots{display:block}}
 @media(prefers-reduced-motion:reduce){.district-hero .hero-copy,.district-panel{animation:none}}
+/* Locally rendered axonometric basemap. */
+.district-panel #map{background:#e9d8bd}
+.district-leaf-pin .district-pin{width:29px;height:29px;border-radius:50% 50% 50% 6px}
+.district-leaf-pin .district-pin svg{width:17px;height:17px}
+.district-panel .leaflet-control-attribution{font-size:9px;max-width:95%;white-space:normal}
+.district-panel .leaflet-tooltip{background:#fffaf0;color:#213b31;border:1px solid #d5c5af;font-weight:700;font-size:12px}
+#district-filters{scrollbar-width:none}#district-filters::-webkit-scrollbar{display:none}
+@media(min-width:1000px){#district-filters{flex-wrap:wrap;overflow:visible;gap:5px}#district-filters button{padding:4px 8px;min-height:31px}}
