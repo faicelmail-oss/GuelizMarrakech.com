@@ -27,6 +27,61 @@
       "gaps": [
         "Exact map pin not independently verified."
       ]
+    },
+    {
+      "name": "Beldi Fusion Kitchen Guéliz",
+      "slug": "beldi-fusion-kitchen-gueliz",
+      "sourceUrls": [
+        "https://order.beldifusionkitchen.ma/",
+        "https://www.madein.city/marrakech/fr/places/beldi-fusion-kitchen-gueliz-iwl71d04c39nkcigtanbga6p/",
+        "https://fliphtml5.com/nwacx/hqkp/2025_BFK_Gue%CC%81liz_v16_-_quantite%CC%81_x_100/"
+      ],
+      "status": "audited",
+      "gaps": [
+        "Official order site covers Marrakech chain; its WhatsApp hours are not branch opening hours. Branch hours remain indicative."
+      ]
+    },
+    {
+      "name": "Al Fassia Guéliz",
+      "slug": "al-fassia-gueliz",
+      "sourceUrls": [
+        "https://alfassia.com/fr/",
+        "https://alfassia.com/fr/al-fassia-gueliz/",
+        "https://alfassia.com/restaurant-booking/",
+        "https://alfassia.com/fr/contactez-nous/",
+        "https://alfassia.com/fr/nos-restaurants/"
+      ],
+      "status": "audited",
+      "gaps": [
+        "Official booking page specifically says Tuesday weekly closure despite broad daily-opening wording; honor specific closure."
+      ]
+    },
+    {
+      "name": "La Môme Marrakech",
+      "slug": "la-mome-marrakech",
+      "sourceUrls": [
+        "https://lamomemarrakech.com/fr/restaurant/",
+        "https://lamomemarrakech.com/fr/contacts/",
+        "https://lamomemarrakech.com/en/menu/"
+      ],
+      "status": "audited",
+      "gaps": [
+        "Official site confirms opens seven days, dinner starts 18:30; full opening/closing times only indicative. No verified branch email; ignore template placeholder."
+      ]
+    },
+    {
+      "name": "L'Ô à la Bouche",
+      "slug": "l-o-a-la-bouche",
+      "sourceUrls": [
+        "https://loalabouche.ma/",
+        "https://loalabouche.ma/informations",
+        "https://loalabouche.ma/menu",
+        "https://loalabouche.ma/evenements"
+      ],
+      "status": "audited",
+      "gaps": [
+        "Official opening hours corrected from 15:00 to 16:00 lunch closing; phone from existing listing not repeated by official text."
+      ]
     }
   ]
 }

@@ -19,8 +19,11 @@ def newprofile(d,l):
  if website:ct+=row(u[12],ext(website,urllib.parse.urlparse(website).netloc.removeprefix('www.')))
  if email:ct+=row('Email',f'<a href="mailto:{e(email)}" dir="ltr">{e(email)}</a>')
  if insta:ct+=row('Instagram',ext(insta,'Instagram'))
+ if d.get('whatsapp'):ct+=row('WhatsApp',ext(d['whatsapp'],'WhatsApp'))
  ct+=row(u[13],ext(d['maps'],u[13]))
- htm='<dl class="hours-list">'+''.join(row(DAYS[j][i],f'<span dir="ltr">{e(" / ".join(hrs.get(dy,[]))) if dy in hrs else u[16]}</span>') for i,dy in enumerate(DAYS[1]))+'</dl>' if hrs else f'<p class="quiet">{u[16]}</p>'
+ closed_label=['Fermé','Closed','مغلق','Cerrado'][j]
+ hours_label=['Horaires publiés par le restaurant','Hours published by the restaurant','ساعات العمل المنشورة من المطعم','Horario publicado por el restaurante'][j]
+ htm='<dl class="hours-list">'+''.join(row(DAYS[j][i],f'<span dir="ltr">{e(" / ".join(hrs.get(dy,[]))) if dy in hrs else (closed_label if dy in d.get("closedDays",[]) else u[16])}</span>') for i,dy in enumerate(DAYS[1]))+'</dl>' if hrs else f'<p class="quiet">{u[16]}</p>'
  refs=' · '.join([ext(website,u[18])] if website else [])+(' · '+ext(d['reference'],u[34]) if d.get('reference') else '')
  refs=(refs+' · ' if refs else '')+ext(d['maps'],u[19])
  nearby=f' · {u[29]}' if d['nearby'] else ''
@@ -28,25 +31,30 @@ def newprofile(d,l):
  more=sorted([x for x in D if x['group']==group and x!=d],key=lambda x:x['name'])[:4]
  rel=''.join(f'<li><a href="{route(l,x)}">{e(x["name"])}</a><span>{e(x["types"][j])}</span></li>' for x in more)
  description=info(d,j)
+ meta_description=d.get('profileMeta',[description[:170]]*4)[j]
+ menu=d.get('menu') or (d.get('reference') if d.get('profileReviewed') else None)
+ menu_link=ext(menu,['Carte du restaurant','Restaurant menu','قائمة الطعام','Carta del restaurante'][j]) if menu else ''
  body=f'''<nav class="crumbs" aria-label="{u[24]}"><a href="{H[l]}">{u[23]}</a> / <a href="{route(l)}">{u[24]}</a> / <span>{e(name)}</span></nav>
  <div class="place-heading" data-place="{d['slug']}"><div><p class="place-type">{e(ty)}{nearby}</p><h1>{e(name)}</h1><p class="place-address">{e(address)}</p><div class="community-stat" id="community-stat" hidden></div></div><div class="contact-actions"><a class="action-main" href="{e(d['maps'])}" target="_blank" rel="noopener">{u[13]}</a>{f'<a class="action-secondary" href="tel:{re.sub(r"[^+0-9]","",phone)}">{u[11]}</a>' if phone else ''}{f'<a class="action-secondary" href="{e(website)}" target="_blank" rel="noopener">{c[17]}</a>' if website else ''}</div></div>
  <div class="community-bar">{act('follow',c[0])}{act('like',c[1])}{act('share',c[2])}{act('review',c[3])}{act('photo',c[4])}<span class="live-status" id="community-status" role="status"></span></div>
  <section id="photos" class="contributed-photos" hidden aria-label="{c[8]}"><h2>{c[8]}</h2><div id="community-gallery"></div></section>
  <nav class="section-nav" aria-label="{u[24]}">{''.join(f'<a href="#{i}">{e(t)}</a>' for i,t in nav)}</nav>
  <div class="info-columns"><div class="main-info">
- <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><h3>{c[15]}</h3><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl><p class="quiet">{e(ADVICE[group][j])}</p></section>
+ <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><h3>{c[15]}</h3><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl>{f'<p>{menu_link}</p>' if menu_link else f'<p class="quiet">{e(ADVICE[group][j])}</p>'}</section>
  <section id="reviews" class="information-section"><div class="section-head"><h2>{c[7]}</h2>{act('review',c[3])}</div><div id="review-list"><p class="quiet">{c[9]}</p></div></section>
  <section class="information-section"><div class="section-head"><h2>{c[8]}</h2>{act('photo',c[4])}</div><p id="photo-status" class="quiet">{c[10]}</p></section>
  <section class="information-section source-section"><h2>{u[17]}</h2><p>{refs}</p><p class="quiet">{u[20]}</p></section></div>
- <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{u[14]}</h2>{htm}<p class="quiet">{u[15] if hrs else ''}</p></section></aside></div>
+ <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{u[14]}</h2>{htm}<p class="quiet">{(hours_label if d.get('officialHours') else u[15]) if hrs else ''}</p></section></aside></div>
  <section class="information-section related"><div class="section-head"><h2>{u[21]}</h2><a href="{route(l)}">{u[0]}</a></div><ul>{rel}</ul></section>'''
  def update_ld(m):
   ld=json.loads(m[1]);entity=next(x for x in ld['@graph'] if x.get('@id','').endswith('#place'));entity['description']=description;entity['address']['streetAddress']=address.split(', Marrakech')[0].split(', Marrakesh')[0]
   if website or insta:entity['sameAs']=[x for x in [website,insta] if x]
-  next(x for x in ld['@graph'] if x['@type']=='WebPage')['description']=description[:170]
+  if menu:entity['hasMenu']=menu
+  if email:entity['email']=email
+  next(x for x in ld['@graph'] if x['@type']=='WebPage')['description']=meta_description
   return '<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace('</','<\\/')+'</script>'
  old=re.sub(r'<script type="application/ld\+json">(.*?)</script>',update_ld,old,flags=re.S)
- old=re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*(")',lambda m:m[1]+e(description[:170])+m[2],old)
+ old=re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*(")',lambda m:m[1]+e(meta_description)+m[2],old)
  old=re.sub(r'<main class="wrap(?: conventional)?" id="main">.*?</main>',lambda m:'<main class="wrap conventional" id="main">'+body+'</main>',old,flags=re.S)
  # Do not advertise a stock district photo as the business on link previews.
  old=re.sub(r'<meta property="og:image"[^>]+>','',old).replace('summary_large_image','summary')

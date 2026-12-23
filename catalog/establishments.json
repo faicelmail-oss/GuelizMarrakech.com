@@ -27,19 +27,54 @@
     "hours": "Friday 07:00-01:00, Monday 07:00-01:00, Saturday 07:00-01:00, Sunday 07:00-01:00, Thursday 07:00-01:00, Tuesday 07:00-01:00, Wednesday 07:00-01:00",
     "phone": "+212 7 03 19 58 15",
     "type": "fusion",
-    "reference": "https://www.madein.city/marrakech/fr/places/beldi-fusion-kitchen-gueliz-iwl71d04c39nkcigtanbga6p/"
+    "reference": "https://order.beldifusionkitchen.ma/marrakech/bfk-marrakech/store",
+    "website": "https://order.beldifusionkitchen.ma/",
+    "menu": "https://order.beldifusionkitchen.ma/marrakech/bfk-marrakech/store",
+    "sourceType": "official",
+    "profileServices": [
+      "Cuisine marocaine et internationale • Grillades, pizzas et pâtes • Menu enfant • Espace de jeux",
+      "Moroccan and international cuisine • Grills, pizza and pasta • Children's menu • Play area",
+      "مطبخ مغربي وعالمي • مشاوي وبيتزا ومعكرونة • قائمة للأطفال • مساحة ألعاب",
+      "Cocina marroquí e internacional • Parrilla, pizza y pasta • Menú infantil • Zona de juegos"
+    ],
+    "profileMeta": [
+      "Beldi Fusion Kitchen Guéliz : cuisine marocaine et internationale, menu enfant, carte, adresse et horaires.",
+      "Beldi Fusion Kitchen Guéliz: Moroccan and international cuisine, children's menu, address and opening hours.",
+      "بلدي فيوجن كيتشن كيليز: مطبخ مغربي وعالمي، قائمة الأطفال والعنوان وساعات العمل.",
+      "Beldi Fusion Kitchen Guéliz: cocina marroquí e internacional, menú infantil, dirección y horarios."
+    ],
+    "profileReviewed": "2026-12-23"
   },
   {
     "name": "Al Fassia Guéliz",
     "id": "16693818",
     "address": "55 boulevard Mohamed Zerktouni, Marrakech, Morocco",
-    "hours": "Monday 17:00-23:00, Tuesday 17:00-23:00, Wednesday 17:00-23:00, Thursday 17:00-23:00, Friday 12:30-14:30, Friday 19:00-23:00, Saturday 12:30-14:30, Saturday 19:00-23:00, Sunday 17:00-23:00",
+    "hours": "Monday 17:00-23:00, Wednesday 17:00-23:00, Thursday 17:00-23:00, Friday 12:30-14:30, Friday 19:00-23:00, Saturday 12:30-14:30, Saturday 19:00-23:00, Sunday 17:00-23:00",
     "phone": "+212 5 24 43 40 60",
     "type": "moroccan",
-    "website": "https://alfassia.com/restaurant-booking/",
+    "website": "https://alfassia.com/fr/al-fassia-gueliz/",
     "sourceType": "official",
     "note": "Moroccan restaurant with a traditional menu; split service on Fridays and Saturdays.",
-    "officialHours": true
+    "officialHours": true,
+    "menu": "https://alfassia.com/fr/al-fassia-gueliz/",
+    "profileServices": [
+      "Cuisine marocaine traditionnelle • Plats végétariens • Dîner • Déjeuner vendredi et samedi • Réservation",
+      "Traditional Moroccan cuisine • Vegetarian dishes • Dinner • Friday and Saturday lunch • Reservations",
+      "مطبخ مغربي تقليدي • أطباق نباتية • عشاء • غداء الجمعة والسبت • حجز",
+      "Cocina marroquí tradicional • Platos vegetarianos • Cena • Comida viernes y sábado • Reservas"
+    ],
+    "profileMeta": [
+      "Al Fassia Guéliz à Marrakech : cuisine marocaine traditionnelle, carte végétarienne, horaires, adresse et réservation.",
+      "Al Fassia Guéliz Marrakech: traditional Moroccan cooking, vegetarian dishes, opening hours, address and reservations.",
+      "الفاسية كيليز بمراكش: مطبخ مغربي تقليدي وأطباق نباتية وساعات العمل والعنوان والحجز.",
+      "Al Fassia Guéliz, Marrakech: cocina marroquí tradicional, platos vegetarianos, horarios, dirección y reservas."
+    ],
+    "reference": "https://alfassia.com/fr/al-fassia-gueliz/",
+    "profileReviewed": "2026-12-23",
+    "whatsapp": "https://wa.me/212670024389",
+    "closedDays": [
+      "Tuesday"
+    ]
   },
   {
     "name": "La Môme Marrakech",
@@ -48,8 +83,23 @@
     "hours": "Friday 08:00-01:00, Monday 08:00-01:00, Saturday 08:00-01:00, Sunday 08:00-01:00, Thursday 08:00-01:00, Tuesday 08:00-01:00, Wednesday 08:00-01:00",
     "phone": "+212 7 67 16 36 00",
     "type": "brasserie",
-    "website": "https://lamomemarrakech.com/en/",
-    "sourceType": "official"
+    "website": "https://lamomemarrakech.com/fr/",
+    "sourceType": "official",
+    "menu": "https://lamomemarrakech.com/en/menu/",
+    "profileServices": [
+      "Brasserie française et méditerranéenne • Petit-déjeuner, déjeuner et dîner • Boulangerie et pâtisserie • Terrasse • Musique en soirée",
+      "French and Mediterranean brasserie • Breakfast, lunch and dinner • Bakery and patisserie • Terrace • Evening music",
+      "مطعم فرنسي ومتوسطي • فطور وغداء وعشاء • مخبز وحلويات • شرفة • موسيقى مسائية",
+      "Brasserie francesa y mediterránea • Desayunos, comidas y cenas • Panadería y pastelería • Terraza • Música nocturna"
+    ],
+    "profileMeta": [
+      "La Môme Marrakech à Guéliz Plaza : restaurant français, café, boulangerie, pâtisserie, terrasse, carte et horaires.",
+      "La Môme Marrakech at Guéliz Plaza: French restaurant, café, bakery, patisserie, terrace, menu and hours.",
+      "لا موم مراكش في كيليز بلازا: مطعم فرنسي ومقهى ومخبز وحلويات وشرفة وقائمة الطعام.",
+      "La Môme Marrakech en Guéliz Plaza: restaurante francés, cafetería, panadería, pastelería, terraza y horarios."
+    ],
+    "reference": "https://lamomemarrakech.com/en/menu/",
+    "profileReviewed": "2026-12-23"
   },
   {
     "name": "Azalai urban souk",
@@ -78,11 +128,31 @@
     "name": "L'Ô à la Bouche",
     "id": "18490614",
     "address": "4 Rue Badr, Marrakesh 44000, Morocco",
-    "hours": "Friday 12:00-15:00, Friday 19:00-00:00, Saturday 12:00-15:00, Saturday 19:00-00:00, Thursday 12:00-15:00, Thursday 19:00-00:00, Tuesday 12:00-15:00, Tuesday 19:00-00:00, Wednesday 12:00-15:00, Wednesday 19:00-00:00",
+    "hours": "Tuesday 12:00-16:00, Tuesday 19:00-00:00, Wednesday 12:00-16:00, Wednesday 19:00-00:00, Thursday 12:00-16:00, Thursday 19:00-00:00, Friday 12:00-16:00, Friday 19:00-00:00, Saturday 12:00-16:00, Saturday 19:00-00:00",
     "phone": "+212 6 66 38 31 33",
     "type": "french",
-    "website": "https://loalabouche.ma/menu/",
-    "sourceType": "official"
+    "website": "https://loalabouche.ma/",
+    "sourceType": "official",
+    "menu": "https://loalabouche.ma/menu",
+    "profileServices": [
+      "Cuisine française bistronomique • Carte et suggestions de saison • Déjeuner et dîner • Événements et privatisation",
+      "French bistronomic cuisine • À la carte and seasonal dishes • Lunch and dinner • Events and private dining",
+      "مطبخ فرنسي معاصر • قائمة وأطباق موسمية • غداء وعشاء • أمسيات وحجز خاص",
+      "Cocina bistronómica francesa • Carta y platos de temporada • Comidas y cenas • Eventos privados"
+    ],
+    "profileMeta": [
+      "L’Ô à la Bouche à Guéliz : cuisine bistronomique française du chef Hervé Paulus, carte, réservation et horaires.",
+      "L’Ô à la Bouche in Guéliz: French bistronomic cuisine by Hervé Paulus, menu, reservations and opening hours.",
+      "لو آ لا بوش في كيليز: مطبخ فرنسي بإشراف هيرفي بولوس، قائمة الطعام والحجوزات وساعات العمل.",
+      "L’Ô à la Bouche en Guéliz: cocina bistronómica francesa de Hervé Paulus, carta, reservas y horarios."
+    ],
+    "reference": "https://loalabouche.ma/menu",
+    "profileReviewed": "2026-12-23",
+    "officialHours": true,
+    "closedDays": [
+      "Monday",
+      "Sunday"
+    ]
   },
   {
     "name": "L’Adresse Guéliz",
