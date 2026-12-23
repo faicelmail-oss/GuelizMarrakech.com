@@ -49,3 +49,9 @@ html[dir=rtl] .district-hero .hero-copy h1{letter-spacing:0;font-size:clamp(3.3r
 .district-panel .leaflet-tooltip{background:#fffaf0;color:#213b31;border:1px solid #d5c5af;font-weight:700;font-size:12px}
 #district-filters{scrollbar-width:none}#district-filters::-webkit-scrollbar{display:none}
 @media(min-width:1000px){#district-filters{flex-wrap:wrap;overflow:visible;gap:5px}#district-filters button{padding:4px 8px;min-height:31px}}
+/* Compact icon-first legend leaves more space for the actual district. */
+#district-filters button{flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:5px 5px;line-height:1.15;font-size:10px;min-height:44px;min-width:57px;border-radius:6px}
+#district-filters button svg{width:19px;height:19px}
+#district-filters .district-all{font-size:19px;line-height:19px}
+@media(min-width:1000px){#district-filters{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px;padding-inline:10px}#district-filters button{min-width:0;white-space:normal;overflow-wrap:anywhere;min-height:49px;font-size:10px}}
+@media(max-width:650px){.district-panel #map{height:clamp(220px,64vw,300px);min-height:clamp(220px,64vw,300px)}}
