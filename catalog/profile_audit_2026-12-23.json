@@ -1,0 +1,32 @@
+{
+  "reviewed": "2026-12-23",
+  "profiles": [
+    {
+      "name": "Restaurant Chez Fatima",
+      "slug": "restaurant-chez-fatima",
+      "sourceUrls": [
+        "https://restaurantchezfatima.com/",
+        "https://restaurantchezfatima.com/menu/",
+        "https://www.origamimi.com/2025/10/29/le-bon-plan-du-mois-chez-fatima/"
+      ],
+      "status": "audited",
+      "gaps": [
+        "Current reservation policy not independently reconciled; no promise of reservations."
+      ]
+    },
+    {
+      "name": "Azalai urban souk",
+      "slug": "azalai-urban-souk",
+      "sourceUrls": [
+        "https://azalaiurbansouk.com/",
+        "https://azalaiurbansouk.com/menu.php",
+        "https://azalaiurbansouk.com/contact.php",
+        "https://azalaiurbansouk.com/chef.php"
+      ],
+      "status": "audited",
+      "gaps": [
+        "Exact map pin not independently verified."
+      ]
+    }
+  ]
+}

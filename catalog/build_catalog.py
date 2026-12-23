@@ -33,7 +33,7 @@ def coords(d):
  if 31.61<lat<31.66 and -8.05<lng<-7.97:return [round(lat,6),round(lng,6)]
  return None
 for d in D:
- d['slug']=slug(d['name']); d['group'],d['schema'],types,services=T[d['type']];d['types']=types.split('|');d['services']=services.split('|');d['coord']=coords(d)
+ d['slug']=slug(d['name']); d['group'],d['schema'],types,services=T[d['type']];d['types']=types.split('|');d['services']=d.get('profileServices',services.split('|'));d['coord']=coords(d)
  d['name']=d['name'].strip()
  if d.get('sourceType')=='editorial':d['reference']=d.pop('website')
  if d.get('sourceType')=='association':d['reference']=d.pop('website')

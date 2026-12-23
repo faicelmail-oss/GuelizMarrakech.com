@@ -3,9 +3,22 @@
     "name": "Restaurant Chez Fatima",
     "id": "26322423",
     "address": "N, 50 Rue Mohammed el Beqal, Marrakech 40100, Morocco",
-    "hours": "Friday 13:20-01:30, Monday 12:00-01:30, Saturday 12:00-01:30, Sunday 12:00-01:30, Thursday 12:00-01:30, Tuesday 12:00-01:30, Wednesday 12:00-01:30",
+    "hours": "Monday 12:00-00:00, Tuesday 12:00-00:00, Wednesday 12:00-00:00, Thursday 12:00-00:00, Friday 12:00-00:00, Saturday 13:00-00:00, Sunday 13:00-00:00",
     "phone": "+212 6 59 64 60 79",
-    "type": "moroccan"
+    "type": "moroccan",
+    "website": "https://restaurantchezfatima.com/",
+    "email": "contact@restaurantchezfatima.com",
+    "sourceType": "official",
+    "officialHours": true,
+    "profileServices": [
+      "Cuisine marocaine familiale • Tajines et couscous • Déjeuner et dîner • Carte bancaire et espèces",
+      "Home-style Moroccan cooking • Tagines and couscous • Lunch and dinner • Card and cash",
+      "مطبخ مغربي منزلي • طواجن وكسكس • غداء وعشاء • الدفع بالبطاقة أو نقداً",
+      "Cocina marroquí casera • Tajines y cuscús • Comidas y cenas • Tarjeta y efectivo"
+    ],
+    "reference": "https://restaurantchezfatima.com/menu/",
+    "profileReviewed": "2026-12-23",
+    "instagram": "https://www.instagram.com/chezfatimarrakech/"
   },
   {
     "name": "Beldi Fusion Kitchen Guéliz",
@@ -42,9 +55,24 @@
     "name": "Azalai urban souk",
     "id": "23436708",
     "address": "67 Bd el Mansour Eddahbi, Marrakech 40000, Morocco",
-    "hours": "Friday 12:00-22:00, Monday 12:00-22:00, Saturday 12:00-22:00, Thursday 12:00-22:00, Tuesday 12:00-22:00, Wednesday 12:00-22:00",
+    "hours": "Monday 12:00-22:00, Tuesday 12:00-22:00, Wednesday 12:00-22:00, Thursday 12:00-22:00, Friday 12:00-22:00, Saturday 12:00-22:00",
     "phone": "+212 6 69 29 31 62",
-    "type": "moroccan"
+    "type": "moroccan",
+    "website": "https://azalaiurbansouk.com/",
+    "email": "contact@azalaiurbansouk.com",
+    "sourceType": "official",
+    "officialHours": true,
+    "profileServices": [
+      "Cuisine marocaine contemporaine • Déjeuner et dîner • Options végétariennes et végétaliennes • Groupes et privatisation",
+      "Contemporary Moroccan cuisine • Lunch and dinner • Vegetarian and vegan options • Groups and private events",
+      "مطبخ مغربي معاصر • غداء وعشاء • خيارات نباتية ونباتية صرفة • حجوزات المجموعات والمناسبات الخاصة",
+      "Cocina marroquí contemporánea • Comidas y cenas • Opciones vegetarianas y veganas • Grupos y eventos privados"
+    ],
+    "reference": "https://azalaiurbansouk.com/menu.php",
+    "profileReviewed": "2026-12-23",
+    "closedDays": [
+      "Sunday"
+    ]
   },
   {
     "name": "L'Ô à la Bouche",
