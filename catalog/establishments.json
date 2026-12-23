@@ -180,12 +180,59 @@
     "name": "Grand Café de la Poste",
     "id": "1119627",
     "address": "Angle boulevard El Mansour Eddahbi et avenue Imam Malik, Marrakech, Morocco",
-    "hours": "Friday 09:00-01:00, Monday 09:00-01:00, Saturday 09:00-01:00, Sunday 09:00-01:00, Thursday 09:00-01:00, Tuesday 09:00-01:00, Wednesday 09:00-01:00",
+    "hours": "Monday 09:00-01:00, Tuesday 09:00-01:00, Wednesday 09:00-01:00, Thursday 09:00-01:00, Friday 09:00-01:00, Saturday 09:00-01:00, Sunday 09:00-01:00",
     "phone": "+212 5 24 43 30 38",
     "type": "brasserie",
     "website": "https://www.grandcafedelaposte.restaurant/",
     "sourceType": "official",
-    "note": "Historic brasserie dating back to the 1920s, restored by Studio KO."
+    "note": "Historic brasserie dating back to the 1920s, restored by Studio KO.",
+    "email": "contact@grandcafedelaposte.restaurant",
+    "menu": "https://www.grandcafedelaposte.restaurant/menu/",
+    "officialHours": false,
+    "profileServices": [
+      "Petit déjeuner • Brasserie française • Terrasse • Salon musical • Réservation",
+      "Breakfast • French brasserie • Terrace • Music lounge • Reservations",
+      "فطور • مطبخ فرنسي • تراس • صالون موسيقي • حجز",
+      "Desayuno • Brasserie francesa • Terraza • Salón musical • Reservas"
+    ],
+    "decisionFacts": [
+      [
+        "Petit déjeuner traditionnel marocain ou express à 65 DH, continental à 120 DH (prix affichés à la carte).",
+        "La brasserie et la mezzanine sont non-fumeurs ; la terrasse, la pergola et le salon musical accueillent les fumeurs.",
+        "Le salon annonce le piano du lundi au jeudi et la musique live dès 20h30 ; soul le vendredi, jazz le dimanche, selon le programme.",
+        "Pour les groupes de plus de six personnes, les conditions publiées prévoient un acompte de 200 DH par convive, déduit de l’addition ; vérifier les modalités de la date choisie.",
+        "Wi-Fi et chargeurs ; pâtes et pain sans gluten sur demande (supplément pain 20 DH ; demander les précautions en cas d’allergie)."
+      ],
+      [
+        "Published breakfast prices: traditional Moroccan or express MAD 65, continental MAD 120.",
+        "The brasserie and mezzanine are non-smoking; the terrace, pergola and music lounge allow smoking.",
+        "The lounge advertises piano Monday–Thursday and live music from 20:30, with Friday soul and Sunday jazz according to the schedule.",
+        "For groups over six, published booking terms specify a MAD 200 deposit per guest, deducted from the bill; confirm conditions for the chosen date.",
+        "Wi-Fi and chargers; gluten-free pasta and bread on request (bread surcharge MAD 20; discuss allergy precautions)."
+      ],
+      [
+        "أسعار الإفطار المنشورة: المغربي التقليدي أو السريع 65 درهماً، والقاري 120 درهماً.",
+        "قاعة البراسري والميزانين لغير المدخنين؛ الشرفة والبرغولا والصالون الموسيقي تسمح بالتدخين.",
+        "يعلن الصالون عن البيانو من الاثنين إلى الخميس وموسيقى حية من 20:30، والسول الجمعة والجاز الأحد حسب البرنامج.",
+        "للمجموعات التي تفوق ستة أشخاص تنص شروط الحجز المنشورة على تسبيق 200 درهم للشخص يُخصم من الفاتورة؛ تُراجع شروط التاريخ المختار.",
+        "واي فاي وشواحن؛ معكرونة وخبز دون غلوتين عند الطلب (20 درهماً إضافية للخبز، والاستفسار عن الاحتياطات للحساسية)."
+      ],
+      [
+        "Precios publicados de desayuno: tradicional marroquí o exprés 65 MAD, continental 120 MAD.",
+        "La brasserie y la entreplanta son espacios sin humo; la terraza, pérgola y salón musical permiten fumar.",
+        "El salón anuncia piano de lunes a jueves y música en directo desde las 20:30, soul viernes y jazz domingos según programa.",
+        "Para grupos de más de seis, las condiciones publicadas establecen un anticipo de 200 MAD por persona, deducido de la cuenta; confirme condiciones para la fecha elegida.",
+        "Wifi y cargadores; pasta y pan sin gluten bajo petición (suplemento de 20 MAD por el pan; consulte precauciones por alergias)."
+      ]
+    ],
+    "profileReviewed": "2026-12-24",
+    "profileMeta": [
+      "Installée dans un bâtiment des années 1920 à l’angle du boulevard El Mansour Eddahbi et de l’avenue Imam Malik, cette brasserie a été reprise en 2005 et…",
+      "This 1920s brasserie stands at the corner of Boulevard El Mansour Eddahbi and Avenue Imam Malik; it changed hands in 2005 and was restored by Studio KO. Its…",
+      "تقع هذه البراسري التاريخية في مبنى يعود إلى عشرينيات القرن الماضي عند تقاطع شارع المنصور الذهبي وشارع الإمام مالك، وانتقلت إلى إدارة جديدة سنة 2005 وجددها…",
+      "Esta brasserie ocupa un edificio de los años veinte en la esquina del bulevar El Mansour Eddahbi y la avenida Imam Malik; cambió de propietarios en 2005 y…"
+    ],
+    "reference": "https://www.grandcafedelaposte.restaurant/menu/"
   },
   {
     "name": "Azar",

@@ -14,8 +14,10 @@ def route(l,d=None):return H[l]+(PROFILE[L.index(l)]+'/'+d['slug']+'/' if d else
 def write(url,s):
  p=OUT/url.lstrip('/')/'index.html';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s)
 def maps(d):
+ if d.get('mapUnverified'):return 'https://www.google.com/maps/search/?api=1&query='+urllib.parse.quote(d['address'])
  return 'https://www.google.com/maps/search/?api=1&query='+urllib.parse.quote(d['name']+' '+d['address'])+('&query_place_id='+d['id'] if d.get('id','').startswith('ChIJ') else '')
 def coords(d):
+ if d.get('mapUnverified'):return None
  supplement=Path(__file__).parent/'map_coordinates.json'
  if supplement.exists():
   mapped=json.loads(supplement.read_text()).get(d['name'])
@@ -189,3 +191,4 @@ for l in L:
   page=page.replace('</nav><div class="tools">',f'<a href="{route(l)}">{u[24]}</a></nav><div class="tools">',1).replace('<nav id="menu">',f'<nav id="menu"><a href="{route(l)}">{u[0]}</a>',1)
   p.write_text(page)
 print(len(D),'profiles x',len(L),'languages;',sum(1 for d in D if d['coord']),'mapped;',sum(1 for d in D if d.get("website")),'primary website references')
+

@@ -1,7 +1,7 @@
 """Rebuild existing profile/directory pages without disturbing editorial homepage."""
 from pathlib import Path
-import re,json,html
-exec((Path(__file__).parent/'build_catalog.py').read_text().split('for l in L:\n j=L.index(l);u=U[j]\n body=')[0])
+import re,json,html,sys
+exec((Path(__file__).parent/'build_catalog.py').read_text().split('# Existing source pages are preserved')[0])
 C=[
 ['Suivre','J’aime','Partager','Donner un avis','Ajouter des photos','Compte','Recommandations','Avis de la communauté','Photos de la communauté','Pas encore d’avis.','Aucune photo publiée pour le moment.','Suivre cet établissement','Connexion','Créer un compte','Les contributions seront disponibles dès l’ouverture des comptes.','Activité','Coordonnées','Voir le site','Vous recommandez ce lieu ?','Oui','Non','Votre expérience','Publier','Nom public','Adresse e-mail','Mot de passe','Se déconnecter','Enregistré','Copier le lien','Photos soumises à modération','Vos lieux suivis','Supprimer mon compte','Recommandé','sur','avis','Envoyé pour modération','Établissement indépendant de notre plateforme','Rechercher un établissement','Les avis doivent refléter votre propre expérience.','Connexion impossible. Réessayez.'],
 ['Follow','Like','Share','Write a review','Add photos','Account','Recommendations','Community reviews','Community photos','No reviews yet.','No community photos yet.','Follow this place','Sign in','Create an account','Contributions will open when accounts are available.','Business activity','Contact details','Visit website','Would you recommend this place?','Yes','No','Your experience','Submit','Public name','Email address','Password','Sign out','Saved','Copy link','Photos are moderated before publication','Places you follow','Delete my account','Recommended','of','reviews','Submitted for moderation','Independent establishment listed on our platform','Find a place','Reviews must reflect your own experience.','Unable to sign in. Please try again.'],
@@ -20,35 +20,56 @@ def newprofile(d,l):
  if email:ct+=row('Email',f'<a href="mailto:{e(email)}" dir="ltr">{e(email)}</a>')
  if insta:ct+=row('Instagram',ext(insta,'Instagram'))
  if d.get('whatsapp'):ct+=row('WhatsApp',ext(d['whatsapp'],'WhatsApp'))
- ct+=row(u[13],ext(d['maps'],u[13]))
+ map_label=['Voir la rue','View street','عرض الشارع','Ver la calle'][j] if d.get('mapUnverified') else u[13]
+ ct+=row(map_label,ext(d['maps'],map_label))
  closed_label=['Fermé','Closed','مغلق','Cerrado'][j]
- hours_label=['Horaires publiés par le restaurant','Hours published by the restaurant','ساعات العمل المنشورة من المطعم','Horario publicado por el restaurante'][j]
+ hours_label=['Horaires publiés par l’établissement','Hours published by the establishment','ساعات العمل المنشورة من المؤسسة','Horario publicado por el establecimiento'][j]
+ hours_heading=d.get('hoursLabel',[u[14]]*4)[j]
  htm='<dl class="hours-list">'+''.join(row(DAYS[j][i],f'<span dir="ltr">{e(" / ".join(hrs.get(dy,[]))) if dy in hrs else (closed_label if dy in d.get("closedDays",[]) else u[16])}</span>') for i,dy in enumerate(DAYS[1]))+'</dl>' if hrs else f'<p class="quiet">{u[16]}</p>'
  refs=' · '.join([ext(website,u[18])] if website else [])+(' · '+ext(d['reference'],u[34]) if d.get('reference') else '')
  refs=(refs+' · ' if refs else '')+ext(d['maps'],u[19])
  nearby=f' · {u[29]}' if d['nearby'] else ''
- nav=[('about',u[7]),('contact',c[16]),('hours',u[14]),('reviews',c[7])]
+ nav=[('about',u[7]),('contact',c[16]),('hours',hours_heading),('reviews',c[7])]
  more=sorted([x for x in D if x['group']==group and x!=d],key=lambda x:x['name'])[:4]
  rel=''.join(f'<li><a href="{route(l,x)}">{e(x["name"])}</a><span>{e(x["types"][j])}</span></li>' for x in more)
  description=info(d,j)
  meta_description=d.get('profileMeta',[description[:170]]*4)[j]
- menu=d.get('menu') or (d.get('reference') if d.get('profileReviewed') else None)
+ menu=d.get('menu')
  menu_link=ext(menu,['Carte du restaurant','Restaurant menu','قائمة الطعام','Carta del restaurante'][j]) if menu else ''
+ practical=''
+ if d.get('decisionFacts'):
+  practical=f'<section class="information-section" id="practical"><h2>{u[9]}</h2><ul class="practical-facts">'+''.join(f'<li>{e(fact)}</li>' for fact in d['decisionFacts'][j])+'</ul></section>'
+ if d.get('newsLink'):
+  link=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/'][j]; label=['Expositions et rendez-vous à Guéliz','Exhibitions and events in Guéliz','المعارض والفعاليات في كيليز','Exposiciones y eventos de Guéliz'][j]
+  practical+=f'<p><a href="{link}">{e(label)}</a></p>'
+ if d.get('workspaceGuide'):
+  link=['/coworking/','/en/coworking/','/ar/amal-moshtarak/','/es/coworking/'][j]; label=['Comparer les espaces de coworking à Guéliz','Compare Guéliz coworking spaces','مقارنة فضاءات العمل المشترك في كيليز','Comparar espacios de coworking de Guéliz'][j]
+  practical+=f'<p><a href="{link}">{e(label)}</a></p>'
+ if d.get('hoursNote'):htm=f'<p>{e(d["hoursNote"][j])}</p>'
  body=f'''<nav class="crumbs" aria-label="{u[24]}"><a href="{H[l]}">{u[23]}</a> / <a href="{route(l)}">{u[24]}</a> / <span>{e(name)}</span></nav>
- <div class="place-heading" data-place="{d['slug']}"><div><p class="place-type">{e(ty)}{nearby}</p><h1>{e(name)}</h1><p class="place-address">{e(address)}</p><div class="community-stat" id="community-stat" hidden></div></div><div class="contact-actions"><a class="action-main" href="{e(d['maps'])}" target="_blank" rel="noopener">{u[13]}</a>{f'<a class="action-secondary" href="tel:{re.sub(r"[^+0-9]","",phone)}">{u[11]}</a>' if phone else ''}{f'<a class="action-secondary" href="{e(website)}" target="_blank" rel="noopener">{c[17]}</a>' if website else ''}</div></div>
+ <div class="place-heading" data-place="{d['slug']}"><div><p class="place-type">{e(ty)}{nearby}</p><h1>{e(name)}</h1><p class="place-address">{e(address)}</p><div class="community-stat" id="community-stat" hidden></div></div><div class="contact-actions"><a class="action-main" href="{e(d['maps'])}" target="_blank" rel="noopener">{map_label}</a>{f'<a class="action-secondary" href="tel:{re.sub(r"[^+0-9]","",phone)}">{u[11]}</a>' if phone else ''}{f'<a class="action-secondary" href="{e(website)}" target="_blank" rel="noopener">{c[17]}</a>' if website else ''}</div></div>
  <div class="community-bar">{act('follow',c[0])}{act('like',c[1])}{act('share',c[2])}{act('review',c[3])}{act('photo',c[4])}<span class="live-status" id="community-status" role="status"></span></div>
  <section id="photos" class="contributed-photos" hidden aria-label="{c[8]}"><h2>{c[8]}</h2><div id="community-gallery"></div></section>
  <nav class="section-nav" aria-label="{u[24]}">{''.join(f'<a href="#{i}">{e(t)}</a>' for i,t in nav)}</nav>
  <div class="info-columns"><div class="main-info">
- <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><h3>{c[15]}</h3><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl>{f'<p>{menu_link}</p>' if menu_link else f'<p class="quiet">{e(ADVICE[group][j])}</p>'}</section>
+ <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><h3>{c[15]}</h3><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl>{f'<p>{menu_link}</p>' if menu_link else ('' if practical else f'<p class="quiet">{e(ADVICE[group][j])}</p>')}</section>{practical}
  <section id="reviews" class="information-section"><div class="section-head"><h2>{c[7]}</h2>{act('review',c[3])}</div><div id="review-list"><p class="quiet">{c[9]}</p></div></section>
  <section class="information-section"><div class="section-head"><h2>{c[8]}</h2>{act('photo',c[4])}</div><p id="photo-status" class="quiet">{c[10]}</p></section>
  <section class="information-section source-section"><h2>{u[17]}</h2><p>{refs}</p><p class="quiet">{u[20]}</p></section></div>
- <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{u[14]}</h2>{htm}<p class="quiet">{(hours_label if d.get('officialHours') else u[15]) if hrs else ''}</p></section></aside></div>
+ <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{hours_heading}</h2>{htm}<p class="quiet">{(hours_label if d.get('officialHours') else u[15]) if hrs else ''}</p></section></aside></div>
  <section class="information-section related"><div class="section-head"><h2>{u[21]}</h2><a href="{route(l)}">{u[0]}</a></div><ul>{rel}</ul></section>'''
  def update_ld(m):
   ld=json.loads(m[1]);entity=next(x for x in ld['@graph'] if x.get('@id','').endswith('#place'));entity['description']=description;entity['address']['streetAddress']=address.split(', Marrakech')[0].split(', Marrakesh')[0]
   if website or insta:entity['sameAs']=[x for x in [website,insta] if x]
+  if phone:entity['telephone']=phone
+  if d.get('mapUnverified'):
+   entity.pop('hasMap',None);entity.pop('geo',None)
+  else:entity['hasMap']=d['maps']
+  entity.pop('openingHoursSpecification',None)
+  if d.get('officialHours') and not d.get('hoursLabel'):
+   entity['openingHoursSpecification']=[{'@type':'OpeningHoursSpecification','dayOfWeek':'https://schema.org/'+day,'opens':span.split('-')[0],'closes':span.split('-')[1]} for day,spans in hrs.items() for span in spans]
+   if not entity['openingHoursSpecification']:entity.pop('openingHoursSpecification')
+  if not menu:entity.pop('hasMenu',None)
   if menu:entity['hasMenu']=menu
   if email:entity['email']=email
   next(x for x in ld['@graph'] if x['@type']=='WebPage')['description']=meta_description
@@ -62,10 +83,13 @@ def newprofile(d,l):
  old=old.replace('<script src="/assets/catalog.js" defer></script>',f'<script type="application/json" id="community-copy">{json.dumps(c,ensure_ascii=False)}</script><script src="/assets/catalog.js" defer></script><script src="/assets/community.js" defer></script>')
  old=old.replace('<body class="catalog">','<body class="catalog conventional-page">')
  old=old.replace('<button class="menubtn"',f'<button class="account-trigger" data-action="account">{c[5]}</button><button class="menubtn"',1) if 'class="account-trigger"' not in old else old
- p.write_text(old)
+ p.write_text(old.replace(' ↗</a>','</a>').replace(' →</a>','</a>'))
+selected=set(sys.argv[1:])
 for l in L:
  j=L.index(l);u=U[j];c=C[j]
- for d in D:newprofile(d,l)
+ for d in D:
+  if not selected or d['slug'] in selected:newprofile(d,l)
+ if selected:continue
  p=OUT/route(l).lstrip('/')/'index.html';s=p.read_text()
  s=re.sub(r'<section class="directory-hero">.*?</section>',lambda m:f'<section class="directory-heading"><h1>{u[0]}</h1><p>{u[2]}</p><strong>{len(D)} {u[5]}</strong></section>',s,flags=re.S)
  s=s.replace('<body class="catalog">','<body class="catalog conventional-page">')
@@ -74,3 +98,4 @@ for l in L:
  s=s.replace('<button class="menubtn"',f'<button class="account-trigger" data-action="account">{c[5]}</button><button class="menubtn"',1) if 'class="account-trigger"' not in s else s
  p.write_text(s)
  print(l,len(D))
+

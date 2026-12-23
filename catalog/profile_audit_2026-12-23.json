@@ -82,6 +82,23 @@
       "gaps": [
         "Official opening hours corrected from 15:00 to 16:00 lunch closing; phone from existing listing not repeated by official text."
       ]
+    },
+    {
+      "name": "Grand Café de la Poste",
+      "slug": "grand-cafe-de-la-poste",
+      "sourceUrls": [
+        "https://www.grandcafedelaposte.restaurant/",
+        "https://www.grandcafedelaposte.restaurant/menu/",
+        "https://www.grandcafedelaposte.restaurant/espaces/",
+        "https://www.grandcafedelaposte.restaurant/salon-musicale/",
+        "https://www.grandcafedelaposte.restaurant/conditions-generales/",
+        "https://www.gaultmillau.ma/fr/restaurant/le-grand-cafe-de-la-poste"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Hours 09:00–01:00 corroborated by Gault&Millau and claimed Tripadvisor listing, not explicit on official website: retain indicative status. Named concert listings published by venue are past; do not present a dated concert as upcoming. Wi-Fi and device charging are offered; do not infer laptop-work policy or a guaranteed gluten-free kitchen."
+      ]
     }
   ]
 }
