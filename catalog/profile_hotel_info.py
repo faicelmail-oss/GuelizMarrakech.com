@@ -41,27 +41,68 @@ P={
 'star':'<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z"/>'}
 def svg(key):
  return f'<svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{P[key]}</svg>'
+
+LABELS.update({
+'bath':['Salle de bains','Bathroom','الحمام','Baño'],
+'safe':['Sécurité en chambre','In-room safe','خزنة الغرفة','Caja fuerte'],
+'tv':['Télévision','Television','التلفاز','Televisión'],
+'lift':['Ascenseur','Lift','المصعد','Ascensor'],
+'tea':['Thé et café','Tea and coffee','شاي وقهوة','Té y café'],
+'laundry':['Entretien & linge','Housekeeping & laundry','التنظيف والغسيل','Limpieza y lavandería'],
+'minibar':['Minibar','Minibar','ميني بار','Minibar']})
+P.update({
+'bath':'<path d="M4 13h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM3 13h18M6 13V5a2 2 0 0 1 4 0m-1 0h3m8 15 1 2M4 20l-1 2"/>',
+'safe':'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="13" cy="12" r="3"/><path d="M13 9v6m-3-3h6M6 8v8"/>',
+'tv':'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4M8 21h8"/>',
+'lift':'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 8v13M9 7l3-3 3 3"/>',
+'tea':'<path d="M4 8h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zm13 1h2a2 2 0 0 1 0 4h-2M3 21h16M8 3v2m5-2v2"/>',
+'laundry':'<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M4 7h16M8 5h.1m3 0h.1m-2 9c2-2 4 2 6 0"/>',
+'minibar':'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 7v1m0 5v3"/>',
+'hotel':'<path d="M3 21h18M5 21V4h14v17M9 4V2h6v2M9 8v3m6-3v3M9 14v2m6-2v2M10 21v-3h4v3"/>'})
+GROUPS=[
+(['Chambres & confort','Rooms & comfort','الغرف والراحة','Habitaciones y confort'],['room','family','bath','ac','wifi','tv','safe','minibar','tea','kitchen','laundry']),
+(['Équipements & restauration','Facilities & dining','المرافق والطعام','Instalaciones y restauración'],['pool','breakfast','food','spa','gym','meeting']),
+(['Informations de séjour','Stay essentials','معلومات الإقامة','Información de estancia'],['clock','desk','parking','access','lift','transfer','policy'])
+]
 def decorate(s,slug,j):
  d=DATA.get(slug)
  if not d:return s
- # Idempotent: existing main area may have already been enhanced.
- s=re.sub(r'<span class="hotel-classification".*?</span></span>','',s,flags=re.S)
+ # Preserve original semantic category text for screen readers, render only the icon.
+ m=re.search(r'<p class="place-type">(.*?)</p>',s,re.S)
+ if m:
+  original=m[1].split('<span class="hotel-classification"')[0].split('<span class="hotel-star-strip"')[0]
+  prior=re.search(r'<span class="category-sr-only">(.*?)</span>',original,re.S)
+  if prior:original=prior[1]
+  else:original=re.sub(r'<[^>]+>','',original).strip()
+  n=d['stars']
+  star_text=[f'{n} étoiles',f'{n}-star hotel',f'{n} نجوم',f'{n} estrellas'][j]
+  explanation=['Classement annoncé par l’hôtel','Classification published by the hotel','التصنيف المعلن من الفندق','Clasificación publicada por el hotel'][j] if d['official'] else ['Classement indiqué sur les sites de réservation','Classification listed by booking providers','التصنيف المنشور على منصات الحجز','Clasificación indicada por plataformas de reserva'][j]
+  star_svg='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="m12 2.5 2.94 5.96 6.58.96-4.76 4.64 1.12 6.55L12 17.52l-5.88 3.09 1.12-6.55-4.76-4.64 6.58-.96z"/></svg>'
+  stars=f'<span class="hotel-star-strip" role="img" aria-label="{html.escape(star_text)}" title="{html.escape(explanation)}">{star_svg*n}</span>' if n else ''
+  icon=svg('hotel').replace('class="fact-icon"','class="hotel-category-symbol category-symbol"')
+  new=f'<p class="place-type hotel-type">{icon}<span class="category-sr-only">{original}</span>{stars}</p>'
+  s=s[:m.start()]+new+s[m.end():]
+ else:
+  m=re.search(r'<p class="place-type hotel-type">(.*?)</p>',s,re.S)
+  if m:
+   original=re.search(r'<span class="category-sr-only">(.*?)</span>',m[1],re.S)[1]
+   s=s[:m.start()]+f'<p class="place-type">{original}</p>'+s[m.end():]
+   return decorate(s,slug,j)
  s=re.sub(r'<section class="hotel-essentials".*?</section>','',s,flags=re.S)
- n=d['stars']
- if n:
-  stars=[f'{n} étoiles',f'{n}-star',f'{n} نجوم',f'{n} estrellas'][j]
-  description=['Classement annoncé par l’hôtel','Classification published by the hotel','التصنيف المعلن من الفندق','Clasificación publicada por el hotel'][j] if d['official'] else ['Classement indiqué sur les sites de réservation','Classification listed by booking providers','التصنيف المنشور على منصات الحجز','Clasificación indicada por plataformas de reserva'][j]
-  badge=f'<span class="hotel-classification" title="{html.escape(description)}">{svg("star")}<span>{stars}</span></span>'
-  s=re.sub(r'(<p class="place-type">.*?)(</p>)',lambda m:m[1]+badge+m[2],s,count=1,flags=re.S)
- heading=['Équipements et informations clés','Amenities and key information','المرافق والمعلومات الأساسية','Servicios e información clave'][j]
- rows=''.join(f'<li>{svg(k)}<div><span class="fact-label">{LABELS[k][j]}</span><span class="fact-value">{html.escape(v[j])}</span></div></li>' for k,v in d['facts'].items())
- foot=['Les équipements et services peuvent être soumis à des horaires, disponibilités ou suppléments.','Amenities may have opening hours, availability limits or extra charges.','قد تخضع المرافق والخدمات لمواعيد محددة أو للتوفر أو لرسوم إضافية.','Los servicios pueden estar sujetos a horarios, disponibilidad o suplementos.'][j]
- section=f'<section class="hotel-essentials" id="hotel-essentials"><h2>{heading}</h2><ul class="hotel-facts">{rows}</ul><p class="hotel-facts-note">{foot}</p></section>'
+ # Separate useful groups instead of mixing room, dining and reception facts.
+ heading=['Équipements de l’hôtel','Hotel amenities','مرافق الفندق','Servicios del hotel'][j]
+ sections=[]
+ for head,keys in GROUPS:
+  rows=''.join(f'<li>{svg(k)}<div><span class="fact-label">{LABELS[k][j]}</span><span class="fact-value">{html.escape(d["facts"][k][j])}</span></div></li>' for k in keys if k in d['facts'])
+  if rows:sections.append(f'<div class="hotel-fact-group"><h3>{head[j]}</h3><ul class="hotel-facts">{rows}</ul></div>')
+ assert set(d['facts'])<=set(k for _,keys in GROUPS for k in keys)
+ foot=['Les conditions d’accès, horaires et éventuels suppléments varient selon le séjour.','Access, opening hours and charges may vary by stay.','تختلف شروط الدخول والمواعيد والرسوم حسب الإقامة.','El acceso, los horarios y posibles suplementos varían según la estancia.'][j]
+ section=f'<section class="hotel-essentials" id="hotel-essentials"><h2>{heading}</h2><div class="hotel-fact-groups">{"".join(sections)}</div><p class="hotel-facts-note">{foot}</p></section>'
  s=s.replace('<div class="info-columns">',section+'<div class="info-columns">',1)
  def update(m):
   ld=json.loads(m[1]);entity=next((x for x in ld.get('@graph',[]) if x.get('@id','').endswith('#place')),None)
   if entity is not None:
-   if n:entity['starRating']={'@type':'Rating','ratingValue':n,'bestRating':5}
+   if d['stars']:entity['starRating']={'@type':'Rating','ratingValue':d['stars'],'bestRating':5}
    entity['amenityFeature']=[{'@type':'LocationFeatureSpecification','name':LABELS[k][j],'value':v[j]} for k,v in d['facts'].items() if k not in ('room','clock','policy','family')]
   return '<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace('</','<\\/')+'</script>'
  return re.sub(r'<script type="application/ld\+json">(.*?)</script>',update,s,count=1,flags=re.S)

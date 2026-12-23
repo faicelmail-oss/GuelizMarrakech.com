@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded',()=>{const menu=document.getElement
 document.addEventListener('DOMContentLoaded',()=>{
   const svgNS='http://www.w3.org/2000/svg';
   const paths={
-    hotel:'M3 19V5m18 14V9M3 15h18M3 11h7a2 2 0 0 1 2 2v2m0-4h7a2 2 0 0 1 2 2v2',
+    hotel:'M3 21h18M5 21V4h14v17M9 4V2h6v2M9 8v3m6-3v3M9 14v2m6-2v2M10 21v-3h4v3',
     restaurant:'M5 3v6a3 3 0 0 0 6 0V3M8 3v18m11 0V3c-3 3-4 6-4 10h4',
     cafe:'M4 8h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zm13 1h2a2 2 0 0 1 0 4h-2M3 21h16M8 3v2m5-2v2',
     wine:'M7 3h10v5a5 5 0 0 1-10 0V3Zm5 10v8m-4 0h8M7 7h10',
