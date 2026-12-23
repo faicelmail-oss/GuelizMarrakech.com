@@ -16,6 +16,10 @@ def write(url,s):
 def maps(d):
  return 'https://www.google.com/maps/search/?api=1&query='+urllib.parse.quote(d['name']+' '+d['address'])+('&query_place_id='+d['id'] if d.get('id','').startswith('ChIJ') else '')
 def coords(d):
+ supplement=Path(__file__).parent/'map_coordinates.json'
+ if supplement.exists():
+  mapped=json.loads(supplement.read_text()).get(d['name'])
+  if mapped:return mapped['coordinates']
  old={'Grand Café de la Poste':[31.63312,-8.01001],'Al Fassia Guéliz':[31.63599,-8.01336],'Comptoir des Mines Galerie':[31.63549,-8.00884],'Jardin El Harti':[31.62976,-8.0103],'Carré Eden Shopping Center':[31.63497,-8.01142],'Théâtre Royal':[31.62971,-8.01484],'Gare de Marrakech':[31.63043,-8.01767],'Jardin Majorelle':[31.64137,-8.00292]}
  if d['name'] in old:return old[d['name']]
  # Recover a short plus code in the immediate Marrakech reference area. Precision comes from the source code, not street interpolation.
