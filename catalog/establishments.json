@@ -430,9 +430,55 @@
     "name": "Librairie Chatr",
     "id": "ChIJkSyMjJDurw0RVQHJI_MGbyo",
     "address": "19-21 Av. Mohammed V, Marrakech 40000, Morocco",
-    "hours": "Friday 09:00-12:00, Friday 15:00-20:00, Monday 09:00-13:00, Monday 15:00-20:00, Saturday 09:00-13:00, Saturday 16:00-20:00, Thursday 09:00-13:00, Thursday 15:00-20:00, Tuesday 09:00-13:00, Tuesday 15:00-20:00, Wednesday 09:00-13:00, Wednesday 15:00-20:00",
-    "phone": "+212 5 24 44 79 97",
-    "type": "stationery"
+    "hours": "Monday 09:00-19:30, Tuesday 09:00-19:30, Wednesday 09:00-19:30, Thursday 09:00-19:30, Friday 09:00-19:30, Saturday 09:00-19:30",
+    "phone": "+212 524 447 997",
+    "type": "stationery",
+    "website": "https://www.librairiechatr.com/",
+    "email": "librairie@groupechatr.com",
+    "closedDays": [
+      "Sunday"
+    ],
+    "officialHours": true,
+    "profileServices": [
+      "Livres multilingues • Manuels scolaires et universitaires • Papeterie • Beaux-arts • Impression • Commandes et livraison",
+      "Multilingual books • School and university textbooks • Stationery • Art supplies • Printing • Orders and delivery",
+      "كتب متعددة اللغات • كتب مدرسية وجامعية • قرطاسية • أدوات فنون • طباعة • طلبات وتوصيل",
+      "Libros multilingües • Manuales escolares y universitarios • Papelería • Bellas artes • Impresión • Pedidos y entrega"
+    ],
+    "decisionFacts": [
+      [
+        "Anciennement librairie Matin, Chatr occupe environ 500 m² et fait partie de l’Association internationale des libraires francophones (AILF). Impression et matériel de beaux-arts complètent la librairie.",
+        "Le site annonce des manuels de médecine, droit, gestion et sciences, ainsi que la possibilité de commander un titre absent du catalogue.",
+        "Livraison annoncée au Maroc et options de paiement en ligne ou à la livraison ; disponibilité à vérifier.",
+        "Les horaires de la FAQ officielle sont 9h–19h30 du lundi au samedi ; d’anciens horaires indiquent une pause à midi, à confirmer avant un déplacement."
+      ],
+      [
+        "Formerly Librairie Matin, the shop has about 500 m² of space and belongs to the International Association of Francophone Booksellers (AILF). Printing and fine-art supplies complement its book selection.",
+        "The website offers medicine, law, management and science textbooks, and can request titles absent from the catalogue.",
+        "Delivery within Morocco and online or cash-on-delivery payment options are advertised; check stock.",
+        "Official FAQ lists 09:00–19:30 Monday–Saturday; older listings show a midday break, so confirm before a lunchtime visit."
+      ],
+      [
+        "كانت تعرف سابقاً باسم مكتبة ماتان، وتمتد على مساحة نحو 500 متر مربع، وهي عضو في الرابطة الدولية لبائعي الكتب الفرنكوفونيين. وتقدم أيضاً خدمات الطباعة ولوازم الفنون التشكيلية.",
+        "يعرض الموقع مراجع الطب والقانون والتدبير والعلوم وإمكانية طلب كتاب غير مدرج.",
+        "يعلن عن التوصيل داخل المغرب والدفع الإلكتروني أو عند الاستلام؛ يُراجع التوفر.",
+        "تذكر الأسئلة الشائعة الرسمية 9:00–19:30 من الاثنين إلى السبت؛ وتذكر بيانات أقدم توقفاً ظهراً، لذا يُستحسن التأكد."
+      ],
+      [
+        "Antes conocida como Librairie Matin, ocupa unos 500 m² y pertenece a la Asociación Internacional de Libreros Francófonos (AILF). Ofrece también impresión y material de bellas artes.",
+        "La web ofrece manuales de medicina, derecho, gestión y ciencias y permite solicitar títulos no incluidos en catálogo.",
+        "Anuncia entregas en Marruecos y pago en línea o contra reembolso; compruebe existencias.",
+        "La FAQ oficial indica 9:00–19:30 de lunes a sábado; fichas antiguas muestran pausa al mediodía, conviene confirmar."
+      ]
+    ],
+    "profileReviewed": "2026-12-24",
+    "profileMeta": [
+      "Au 19–21 avenue Mohammed V, Chatr est une des plus anciennes librairies de Marrakech. Reprise sous ce nom en 1965, elle associe littérature en arabe,…",
+      "At 19–21 Avenue Mohammed V, Chatr is among Marrakech's longstanding bookshops. Taken over under its present name in 1965, it sells literature in Arabic,…",
+      "تقع مكتبة شاطر في 19–21 شارع محمد الخامس، وهي من أقدم مكتبات مراكش. تحمل اسمها الحالي منذ 1965 وتجمع بين الأدب بالعربية والفرنسية والإنجليزية والإسبانية…",
+      "En el 19–21 de la avenida Mohammed V, Chatr es una de las librerías históricas de Marrakech. Lleva su nombre actual desde 1965 y ofrece literatura en árabe,…"
+    ],
+    "reference": "https://www.librairiechatr.com/"
   },
   {
     "name": "Loft Art Gallery Marrakech",
