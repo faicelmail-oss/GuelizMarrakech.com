@@ -121,3 +121,5 @@ html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page
 .hotel-facts-note{margin-top:20px;font-size:12px}
 @media(max-width:850px){.hotel-fact-groups{grid-template-columns:1fr;gap:22px}.hotel-fact-group+.hotel-fact-group{border:0;padding:0}.hotel-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}}
 @media(max-width:480px){.hotel-facts{grid-template-columns:1fr}.hotel-fact-group h3{font-size:15px}.hotel-essentials h2{font-size:21px}.hotel-facts li{padding:9px 0}}
+
+.hotel-star-text{font-size:13px;font-weight:600;color:#4b4940;margin-inline-start:7px;line-height:1.4}
