@@ -150,6 +150,127 @@
       "gaps": [
         "Published website FAQ says continuous 09:00–19:30 Mon-Sat, older listings show midday breaks; explicitly label website times and suggest check before midday trip. No guarantee stock."
       ]
+    },
+    {
+      "name": "Radisson Blu Marrakech Carré Eden",
+      "slug": "radisson-blu-marrakech-carre-eden",
+      "sourceUrls": [
+        "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden",
+        "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden/contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "No generic hotel opening schedule; use check-in/out, not 24h unless verified. Official site gives inconsistent meeting room counts (9/11); omit count, published 360 m² ballroom consistent. No verified non-resident access rules for pool/spa."
+      ]
+    },
+    {
+      "name": "KITEA Classique Guéliz",
+      "slug": "kitea-classique-gueliz",
+      "sourceUrls": [
+        "https://www.kitea.com/maplist/detail/index/?id=K07",
+        "https://www.kitea.com/kcma.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Specific store-hours table is 09–21 Mon–Sat, 10–21 Sun, prose below says 09–22 daily; use table but indicate conflicting published hours and advise confirmation of late visits. Phone is group/store contact as shown; do not claim independent branch direct line. No unverified financing terms."
+      ]
+    },
+    {
+      "name": "Carré Eden Shopping Center",
+      "slug": "carre-eden-shopping-center",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/",
+        "https://www.visitmarrakech.com/fr/shopping/carre-eden"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Dated winter hours from 20 Sept 2026 supersede legacy Ramadan block. Separate hours for shops, supermarket and restaurants; don't label all with one schedule. Parking fees/times not verified."
+      ]
+    },
+    {
+      "name": "L’Adresse Guéliz",
+      "slug": "ladresse-gueliz",
+      "sourceUrls": [
+        "https://groupe-ladresse.com/restaurants/gueliz/",
+        "https://groupe-ladresse.com/contact/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Group site lists 07:00–01:00 opening hours; kitchen service may differ. No Wi-Fi/laptop/terrace confirmed; don't claim."
+      ]
+    },
+    {
+      "name": "Mizaan",
+      "slug": "mizaan",
+      "sourceUrls": [
+        "https://www.mizaan-marrakech.com/",
+        "https://www.mizaan-marrakech.com/contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Menu items displayed in official photos may vary; cite cuisine, not guaranteed specific dish. No price or seating guarantee."
+      ]
+    },
+    {
+      "name": "Azar",
+      "slug": "azar",
+      "sourceUrls": [
+        "https://www.azarmarrakech.com/",
+        "https://www.azarmarrakech.com/en/le-live-and-show",
+        "https://www.azarmarrakech.com/en/carte-restaurant",
+        "https://www.azarmarrakech.com/en/reservation"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Regular minimum age 5; NYE separate minimum 14. Separate NYE event not permanent profile fact; distinguish two different seating windows (reservation calendar is authoritative for exact time). No guaranteed birthday or special table."
+      ]
+    },
+    {
+      "name": "Monquotidien Guéliz",
+      "slug": "monquotidien-gueliz",
+      "sourceUrls": [
+        "https://monquotidien.ma/",
+        "https://monquotidien.ma/restaurant",
+        "https://monquotidien.ma/sans-gluten"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Gluten-free product catalogue confirms availability category, not celiac-safe preparation. Do not promise stock in branch or internet ordering: official home page says online shop in development. Catering described at group level."
+      ]
+    },
+    {
+      "name": "Amandine – Liberté",
+      "slug": "amandine-liberte",
+      "sourceUrls": [
+        "https://www.amandinemarrakech.com/",
+        "https://www.instagram.com/amandinemarrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Official site publishes one schedule per boutique without listing specific weekdays; existing weekly hours corroborate same opening every day but retain note that public holidays may differ. Shared telephone, no distinct phone confirmed. No branch-specific menu or availability guaranteed; precise product list and seating capacity not verified."
+      ]
+    },
+    {
+      "name": "Amandine – El Beqal",
+      "slug": "amandine-el-beqal",
+      "sourceUrls": [
+        "https://www.amandinemarrakech.com/",
+        "https://www.instagram.com/amandinemarrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Official site publishes one schedule per boutique without listing specific weekdays; existing weekly hours corroborate same opening every day but retain note that public holidays may differ. Shared telephone, no distinct phone confirmed. No branch-specific menu or availability guaranteed; precise product list and seating capacity not verified."
+      ]
     }
   ]
 }

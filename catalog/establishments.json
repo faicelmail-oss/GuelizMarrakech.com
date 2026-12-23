@@ -157,24 +157,97 @@
   {
     "name": "L’Adresse Guéliz",
     "id": "ChIJ__19Yo7urw0R05qnWRWGK4w",
-    "address": "Villa 1, avenue Mohammed V, Marrakech, Morocco",
-    "hours": null,
-    "phone": "+212 5 24 43 32 61",
+    "address": "Villa 1, avenue Mohammed V, Guéliz, Marrakech",
+    "hours": "Monday 07:00-01:00, Tuesday 07:00-01:00, Wednesday 07:00-01:00, Thursday 07:00-01:00, Friday 07:00-01:00, Saturday 07:00-01:00, Sunday 07:00-01:00",
+    "phone": "+212 524 433261",
     "type": "cafe",
-    "website": "https://groupe-ladresse.com/contact/",
+    "website": "https://groupe-ladresse.com/restaurants/gueliz/",
     "sourceType": "official",
-    "note": "Café-restaurant with pastries, breakfast and dinner; this is the Guéliz branch, not Jemaa el-Fna."
+    "note": "Café-restaurant with pastries, breakfast and dinner; this is the Guéliz branch, not Jemaa el-Fna.",
+    "email": "contact@groupe-ladresse.com",
+    "officialHours": true,
+    "profileServices": [
+      "Café-restaurant • Cuisine locale et internationale • Pâtisserie et boulangerie • Demande de réservation",
+      "Café-restaurant • Local and international cuisine • Bakery and pastries • Reservation requests",
+      "مقهى ومطعم • مطبخ محلي وعالمي • مخبوزات وحلويات • طلبات حجز",
+      "Cafetería y restaurante • Cocina local e internacional • Panadería y pastelería • Solicitudes de reserva"
+    ],
+    "decisionFacts": [
+      [
+        "Adresse : Villa 1, avenue Mohammed V, distincte de Jemaa el-Fna",
+        "Réserver : formulaire du groupe, sélectionner Guéliz"
+      ],
+      [
+        "Location: Villa 1, Avenue Mohammed V, not Jemaa el-Fna",
+        "Reservations: group form, select Guéliz"
+      ],
+      [
+        "الموقع: الفيلا رقم 1 بشارع محمد الخامس، وليس جامع الفنا",
+        "الحجز: عبر استمارة المجموعة واختيار كيليز"
+      ],
+      [
+        "Ubicación: Villa 1, avenida Mohammed V, no Jemaa el-Fna",
+        "Reservas: formulario del grupo, elegir Guéliz"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Installée dans une villa de l’avenue Mohammed V, L’Adresse Guéliz est la succursale du groupe L’Adresse dans la ville nouvelle. L’établissement réunit les…",
+      "At Villa 1 on Avenue Mohammed V, L’Adresse Guéliz is the L’Adresse group’s new-town café and restaurant. Local and international dishes sit alongside its…",
+      "يقع مطعم ومقهى لادريس كيليز في الفيلا رقم 1 بشارع محمد الخامس، وهو فرع المجموعة في المدينة الجديدة. يجمع بين المقهى والمطعم ويقدم أطباقاً مستوحاة من المطبخ…",
+      "En Villa 1 de la avenida Mohammed V, L’Adresse Guéliz es la cafetería y restaurante del grupo en la ciudad nueva. Su propuesta combina platos de inspiración…"
+    ],
+    "reference": "https://groupe-ladresse.com/contact/"
   },
   {
     "name": "Mizaan",
     "id": "28129414",
-    "address": "255 avenue Mohammed V, Marrakech, Morocco",
-    "hours": "Friday 12:00-02:00, Monday 12:00-01:00, Saturday 12:00-02:00, Sunday 12:00-01:00, Thursday 12:00-02:00, Tuesday 12:00-01:00, Wednesday 12:00-01:00",
-    "phone": "+212 5 24 43 95 60",
+    "address": "255 avenue Mohammed V, Guéliz–Hivernage, Marrakech",
+    "hours": "Monday 12:00-01:00, Tuesday 12:00-01:00, Wednesday 12:00-01:00, Thursday 12:00-02:00, Friday 12:00-02:00, Saturday 12:00-02:00, Sunday 12:00-01:00",
+    "phone": "+212 524 439560",
     "type": "restaurantbar",
-    "website": "https://www.mizaan-marrakech.com/contact",
+    "website": "https://www.mizaan-marrakech.com/",
     "sourceType": "official",
-    "note": "Contemporary Moroccan fusion and sharing plates, cocktails, lunch and dinner."
+    "note": "Contemporary Moroccan fusion and sharing plates, cocktails, lunch and dinner.",
+    "email": "contact@mizaan-marrakech.com",
+    "whatsapp": "https://wa.me/212673991876",
+    "officialHours": true,
+    "profileServices": [
+      "Cuisine fusion • Assiettes à partager • Terrasse • Bar à cocktails • DJ en soirée • Réservation",
+      "Fusion cuisine • Sharing plates • Terrace • Cocktail bar • Evening DJs • Reservations",
+      "مطبخ فيوجن • أطباق للمشاركة • تراس • بار كوكتيلات • موسيقى مساءً • حجز",
+      "Cocina fusión • Platos para compartir • Terraza • Bar de cócteles • DJ nocturnos • Reservas"
+    ],
+    "decisionFacts": [
+      [
+        "Terrasse : annoncée par le restaurant",
+        "Déjeuner : dès midi",
+        "Soirées : DJ résidents selon programmation; fermeture 2h jeu–sam"
+      ],
+      [
+        "Terrace: advertised by restaurant",
+        "Lunch: from noon",
+        "Evenings: resident DJs per programme; closes 02:00 Thu–Sat"
+      ],
+      [
+        "تراس: معلن من المطعم",
+        "الغداء: ابتداءً من الظهر",
+        "الأمسيات: منسقو موسيقى حسب البرنامج، الإغلاق 02:00 الخميس–السبت"
+      ],
+      [
+        "Terraza: anunciada por el restaurante",
+        "Comida: desde mediodía",
+        "Noches: DJ residentes según programa; cierre 02:00 jue–sáb"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au 255 avenue Mohammed V, Mizaan mêle cuisine marocaine contemporaine et influences méditerranéennes et orientales. Le restaurant privilégie les assiettes à…",
+      "At 255 Avenue Mohammed V, Mizaan brings contemporary Moroccan cooking together with Mediterranean and Middle Eastern influences. Its focus is on plates to…",
+      "يقع ميزان في الرقم 255 بشارع محمد الخامس، ويجمع المطبخ المغربي المعاصر بتأثيرات متوسطية وشرقية. يركز المطعم على الأطباق المخصصة للمشاركة، ويعرض موقعه أطباق…",
+      "En el número 255 de la avenida Mohammed V, Mizaan combina cocina marroquí contemporánea con influencias mediterráneas y orientales. La propuesta se centra…"
+    ],
+    "reference": "https://www.mizaan-marrakech.com/contact"
   },
   {
     "name": "Grand Café de la Poste",
@@ -237,38 +310,164 @@
   {
     "name": "Azar",
     "id": "1605469",
-    "address": "Rue de Yougoslavie (angle boulevard Hassan II), Marrakech, Morocco",
-    "hours": "Friday 19:00-01:00, Monday 19:00-01:00, Saturday 19:00-01:00, Sunday 19:00-01:00, Thursday 19:00-01:00, Tuesday 19:00-01:00, Wednesday 19:00-01:00",
+    "address": "Rue de Yougoslavie, angle boulevard Hassan II, Guéliz, Marrakech",
+    "hours": "Monday 19:00-01:00, Tuesday 19:00-01:00, Wednesday 19:00-01:00, Thursday 19:00-01:00, Friday 19:00-01:00, Saturday 19:00-01:00, Sunday 19:00-01:00",
     "phone": "+212 5 24 43 09 20",
     "type": "dinnershow",
-    "website": "https://www.azarmarrakech.com/en/contact",
+    "website": "https://www.azarmarrakech.com/",
     "sourceType": "official",
     "email": "contact@azar-marrakech.com",
     "note": "Moroccan and Lebanese dinner with oriental show and cocktails.",
-    "officialHours": true
+    "officialHours": true,
+    "whatsapp": "https://wa.me/212664187536",
+    "menu": "https://www.azarmarrakech.com/en/carte-restaurant",
+    "profileServices": [
+      "Cuisine marocaine et libanaise • Dîner-spectacle • Cocktails • Réservations en ligne",
+      "Moroccan and Lebanese cooking • Dinner show • Cocktails • Online bookings",
+      "مطبخ مغربي ولبناني • عشاء مع عروض • كوكتيلات • حجز إلكتروني",
+      "Cocina marroquí y libanesa • Cena-espectáculo • Cócteles • Reservas en línea"
+    ],
+    "decisionFacts": [
+      [
+        "Ouvert le soir : 19h–1h",
+        "DJ et danse tous les soirs",
+        "Deux services à réserver ; horaires selon le calendrier",
+        "Âge minimum habituel : 5 ans ; tenue adaptée",
+        "Garantie remboursable pour plus de 8 personnes le week-end"
+      ],
+      [
+        "Evening only: 19:00–01:00",
+        "DJ and dance nightly",
+        "Two sittings; check booking calendar",
+        "Usual minimum age 5; smart attire",
+        "Refundable booking guarantee for groups over eight at weekends"
+      ],
+      [
+        "مساءً فقط: 19:00–01:00",
+        "موسيقى وعروض رقص كل ليلة",
+        "فترتان للحجز وفق المواعيد المتاحة",
+        "السن الأدنى عادة خمس سنوات مع لباس مناسب",
+        "ضمان حجز قابل للاسترداد للمجموعات التي تفوق ثمانية أشخاص في نهاية الأسبوع"
+      ],
+      [
+        "Solo por la noche: 19:00–01:00",
+        "DJ y danza todas las noches",
+        "Dos turnos según el calendario de reservas",
+        "Edad mínima habitual: 5 años; vestimenta adecuada",
+        "Garantía reembolsable para grupos de más de ocho los fines de semana"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "À l’angle de la rue de Yougoslavie et du boulevard Hassan II, Azar associe cuisine marocaine et libanaise et dîner-spectacle. La carte mêle mezzés à…",
+      "At the corner of Rue de Yougoslavie and Boulevard Hassan II, Azar combines Moroccan and Lebanese dining with evening entertainment. Share mezze or order…",
+      "يقع مطعم أزار عند تقاطع شارع يوغوسلافيا وشارع الحسن الثاني ويجمع بين المطبخ المغربي واللبناني والعروض المسائية. تشمل القائمة مقبلات للمشاركة وطواجن وكسكساً…",
+      "En la esquina de la calle Yougoslavie y el bulevar Hassan II, Azar combina cocina marroquí y libanesa con cena-espectáculo. La carta incluye mezze para…"
+    ],
+    "reference": "https://www.azarmarrakech.com/en/le-live-and-show"
   },
   {
     "name": "Amandine – Liberté",
     "id": "2372150",
     "address": "6 rue de la Liberté, Marrakech, Morocco",
-    "hours": "Sunday 08:00-20:00, Monday 08:00-20:00, Tuesday 08:00-20:00, Wednesday 08:00-20:00, Thursday 08:00-20:00, Friday 08:00-20:00, Saturday 08:00-20:00",
-    "phone": "+212 5244-35683",
+    "hours": "Monday 08:00-20:00, Tuesday 08:00-20:00, Wednesday 08:00-20:00, Thursday 08:00-20:00, Friday 08:00-20:00, Saturday 08:00-20:00, Sunday 08:00-20:00",
+    "phone": "+212 5 24 43 56 83",
     "type": "bakery",
     "website": "https://www.amandinemarrakech.com/",
     "sourceType": "official",
-    "note": "French and Moroccan pâtisserie; separate from the El Beqal branch."
+    "note": "French and Moroccan pâtisserie; separate from the El Beqal branch.",
+    "instagram": "https://www.instagram.com/amandinemarrakech/",
+    "officialHours": true,
+    "profileServices": [
+      "Pâtisserie artisanale • Viennoiseries • Salon de thé",
+      "Artisan pastries • Viennoiserie • Tea room",
+      "حلويات حرفية • معجنات فرنسية • صالون شاي",
+      "Pastelería artesanal • Bollería • Salón de té"
+    ],
+    "decisionFacts": [
+      [
+        "Liberté : 8h–20h",
+        "Deux boutiques distinctes ; téléphone commun",
+        "Nouveautés et créations sur Instagram"
+      ],
+      [
+        "Liberté: 08:00–20:00",
+        "Two separate shops; shared phone",
+        "New creations on Instagram"
+      ],
+      [
+        "الحرية: 08:00–20:00",
+        "فرعان مستقلان ورقم هاتف مشترك",
+        "مستجدات الحلويات على إنستغرام"
+      ],
+      [
+        "Liberté: 08:00–20:00",
+        "Dos tiendas diferentes; teléfono compartido",
+        "Novedades y creaciones en Instagram"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Amandine, maison de pâtisserie et salon de thé fondée en 1997 à Marrakech, possède deux boutiques à Guéliz. Celle du 6 rue de la Liberté propose des…",
+      "Founded in Marrakech in 1997, Amandine is a pastry and tea-room business with two Guéliz shops. The 6 Rue de la Liberté shop offers artisan pastry and…",
+      "أماندين دار للحلويات وصالون شاي تأسست في مراكش سنة 1997، ولها فرعان في كيليز. يقدم فرع 6 شارع الحرية معجنات وحلويات محضرة حرفياً. يفتح في الساعة 08:00 ويغلق…",
+      "Amandine, pastelería y salón de té fundada en Marrakech en 1997, tiene dos tiendas en Guéliz. La del 6 de la calle Liberté ofrece creaciones artesanales de…"
+    ],
+    "reference": "https://www.instagram.com/amandinemarrakech/"
   },
   {
     "name": "Monquotidien Guéliz",
     "id": "9858090",
     "address": "41–43 rue de Yougoslavie, Marrakech, Morocco",
-    "hours": "Friday 07:00-23:00, Monday 07:00-23:00, Saturday 07:00-23:00, Sunday 07:00-23:00, Thursday 07:00-23:00, Tuesday 07:00-23:00, Wednesday 07:00-23:00",
+    "hours": "Monday 07:00-23:00, Tuesday 07:00-23:00, Wednesday 07:00-23:00, Thursday 07:00-23:00, Friday 07:00-23:00, Saturday 07:00-23:00, Sunday 07:00-23:00",
     "phone": "+212 5 24 42 00 88",
     "type": "bakerycafe",
     "website": "https://monquotidien.ma/restaurant",
     "sourceType": "official",
     "note": "Bakery, pastry shop and restaurant; this branch is on rue de Yougoslavie.",
-    "officialHours": true
+    "officialHours": true,
+    "email": "monquotidien@gmail.com",
+    "menu": "https://monquotidien.ma/",
+    "profileServices": [
+      "Boulangerie • Pâtisseries marocaines et françaises • Petit déjeuner • Restaurant • Traiteur",
+      "Bakery • Moroccan and French pastries • Breakfast • Restaurant • Catering",
+      "مخبزة • حلويات مغربية وفرنسية • فطور • مطعم • تموين المناسبات",
+      "Panadería • Pastelería marroquí y francesa • Desayuno • Restaurante • Catering"
+    ],
+    "decisionFacts": [
+      [
+        "Pain et ftour beldi dès l’ouverture",
+        "Gâteaux à partager, pièces salées et pâtisseries marocaines",
+        "Gamme sans gluten : vérifier les conditions de préparation en cas de maladie cœliaque",
+        "Service traiteur de l’enseigne"
+      ],
+      [
+        "Bread and Moroccan breakfast from opening",
+        "Sharing cakes, savoury pastries and Moroccan sweets",
+        "Gluten-free range: check preparation if you have coeliac disease",
+        "Catering through the group"
+      ],
+      [
+        "خبز وفطور بلدي منذ الافتتاح",
+        "كيك للمشاركة ومملحات وحلويات مغربية",
+        "منتجات دون غلوتين: استفسر عن طريقة التحضير في حالة الداء البطني",
+        "خدمة تموين المناسبات لدى العلامة"
+      ],
+      [
+        "Pan y desayuno marroquí desde la apertura",
+        "Tartas para compartir, salados y dulces marroquíes",
+        "Gama sin gluten: consultar preparación en caso de celiaquía",
+        "Catering del grupo"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Le Monquotidien de Guéliz, au 41–43 rue de Yougoslavie, réunit boulangerie, pâtisserie et restaurant. Son catalogue couvre les pains marocains de semoule ou…",
+      "Monquotidien’s Guéliz branch at 41–43 Rue de Yougoslavie combines a bakery, pastry shop and restaurant. The catalogue features Moroccan semolina and barley…",
+      "يجمع فرع مون كوتيديان في كيليز، في 41–43 شارع يوغوسلافيا، بين المخبزة ومحل الحلويات والمطعم. يقدم خبز السميد والشعير والمعجنات الفرنسية والكيك والحلويات…",
+      "La sucursal de Monquotidien en Guéliz, en los números 41–43 de la calle Yougoslavie, reúne panadería, pastelería y restaurante. Su catálogo incluye pan…"
+    ],
+    "reference": "https://monquotidien.ma/restaurant"
   },
   {
     "name": "Bagatelle",
@@ -690,12 +889,55 @@
   {
     "name": "Carré Eden Shopping Center",
     "id": "ChIJ9108XI7urw0RgJ6GxNYYR-Y",
-    "address": "Avenue Mohammed V, Marrakech, Morocco",
-    "hours": "Friday 10:00-22:00, Monday 10:00-22:00, Saturday 10:00-23:00, Sunday 10:00-23:00, Thursday 10:00-22:00, Tuesday 10:00-22:00, Wednesday 10:00-22:00",
+    "address": "Avenue Mohammed V, entre rues Tariq Ibn Ziyad, Souriya et Liberté, Marrakech",
+    "hours": "Monday 10:00-21:00, Tuesday 10:00-21:00, Wednesday 10:00-21:00, Thursday 10:00-21:00, Friday 10:00-22:00, Saturday 10:00-22:00, Sunday 10:00-21:00",
     "type": "mall",
     "website": "https://carreedenshoppingcenter.ma/",
     "sourceType": "official",
-    "note": "Shopping centre spread across three floors, built on the former Marché Central site."
+    "note": "Shopping centre spread across three floors, built on the former Marché Central site.",
+    "officialHours": true,
+    "hoursLabel": [
+      "Horaires des boutiques",
+      "Shop opening hours",
+      "ساعات عمل المتاجر",
+      "Horario de las tiendas"
+    ],
+    "profileServices": [
+      "Mode et accessoires • Beauté • Supermarché • Cafés et restauration • Parking",
+      "Fashion and accessories • Beauty • Supermarket • Cafés and restaurants • Parking",
+      "أزياء وإكسسوارات • جمال • سوق ممتاز • مقاهٍ ومطاعم • موقف سيارات",
+      "Moda y accesorios • Belleza • Supermercado • Cafeterías y restaurantes • Aparcamiento"
+    ],
+    "decisionFacts": [
+      [
+        "Boutiques : dim–jeu 10h–21h, ven–sam 10h–22h",
+        "Supermarché : 9h–22h tous les jours",
+        "Restaurants : dim–jeu 10h–23h, ven–sam 10h–minuit"
+      ],
+      [
+        "Shops: Sun–Thu 10–21, Fri–Sat 10–22",
+        "Supermarket: 09–22 daily",
+        "Restaurants: Sun–Thu 10–23, Fri–Sat 10–midnight"
+      ],
+      [
+        "المتاجر: الأحد–الخميس 10–21، الجمعة–السبت 10–22",
+        "السوق الممتاز: 9–22 يومياً",
+        "المطاعم: الأحد–الخميس 10–23، الجمعة–السبت 10–منتصف الليل"
+      ],
+      [
+        "Tiendas: dom–jue 10–21, vie–sáb 10–22",
+        "Supermercado: 09–22 todos los días",
+        "Restaurantes: dom–jue 10–23, vie–sáb 10–medianoche"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Carré Eden est un centre commercial ouvert en 2014 à l’emplacement de l’ancien marché central de Guéliz. Situé entre l’avenue Mohammed V, la rue Tariq Ibn…",
+      "Carré Eden opened in 2014 on the site of Guéliz’s former central market. Bounded by Avenue Mohammed V, Rue Tariq Ibn Ziyad, Rue Souriya and Rue de la…",
+      "افتتح كاري إيدن سنة 2014 في موقع السوق المركزي القديم بكيليز. يقع المجمع بين شارع محمد الخامس وشوارع طارق بن زياد وسوريا والحرية، ويجمع متاجر ومقاهي ومطاعم…",
+      "Carré Eden abrió en 2014 en el antiguo mercado central de Guéliz. Entre la avenida Mohammed V y las calles Tariq Ibn Ziyad, Souriya y Liberté, reúne…"
+    ],
+    "reference": "https://carreedenshoppingcenter.ma/contactez-nous/"
   },
   {
     "name": "Centre commercial du 16 Novembre",
@@ -745,13 +987,51 @@
   {
     "name": "Amandine – El Beqal",
     "id": "ChIJF9ddk5Hurw0RQC-ui2M5lnc",
-    "address": "177 rue Mohammed El Beqal, Marrakech, Morocco",
-    "hours": "Friday 08:00-20:00, Monday 08:00-20:00, Saturday 08:00-20:00, Thursday 08:00-20:00, Tuesday 08:00-20:00, Wednesday 08:00-20:00",
+    "address": "177 rue Mohamed El Beqal, Marrakech, Morocco",
+    "hours": "Monday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00, Thursday 08:00-21:00, Friday 08:00-21:00, Saturday 08:00-21:00, Sunday 08:00-21:00",
     "phone": "+212 5 24 43 56 83",
     "type": "bakery",
     "website": "https://www.amandinemarrakech.com/",
     "sourceType": "official",
-    "note": "French and Moroccan pastry; this is the El Beqal boutique."
+    "note": "French and Moroccan pastry; this is the El Beqal boutique.",
+    "instagram": "https://www.instagram.com/amandinemarrakech/",
+    "officialHours": true,
+    "profileServices": [
+      "Pâtisserie artisanale • Viennoiseries • Salon de thé",
+      "Artisan pastries • Viennoiserie • Tea room",
+      "حلويات حرفية • معجنات فرنسية • صالون شاي",
+      "Pastelería artesanal • Bollería • Salón de té"
+    ],
+    "decisionFacts": [
+      [
+        "El Beqal : 8h–21h",
+        "Deux boutiques distinctes ; téléphone commun",
+        "Nouveautés et créations sur Instagram"
+      ],
+      [
+        "El Beqal: 08:00–21:00",
+        "Two separate shops; shared phone",
+        "New creations on Instagram"
+      ],
+      [
+        "محمد البقال: 08:00–21:00",
+        "فرعان مستقلان ورقم هاتف مشترك",
+        "مستجدات الحلويات على إنستغرام"
+      ],
+      [
+        "El Beqal: 08:00–21:00",
+        "Dos tiendas diferentes; teléfono compartido",
+        "Novedades y creaciones en Instagram"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Amandine, maison de pâtisserie et salon de thé fondée en 1997 à Marrakech, possède deux boutiques à Guéliz. Celle du 177 rue Mohamed El Beqal propose des…",
+      "Founded in Marrakech in 1997, Amandine is a pastry and tea-room business with two Guéliz shops. The 177 Rue Mohamed El Beqal shop offers artisan pastry and…",
+      "أماندين دار للحلويات وصالون شاي تأسست في مراكش سنة 1997، ولها فرعان في كيليز. يقدم فرع 177 شارع محمد البقال معجنات وحلويات محضرة حرفياً. يفتح في الساعة…",
+      "Amandine, pastelería y salón de té fundada en Marrakech en 1997, tiene dos tiendas en Guéliz. La del 177 de la calle Mohamed El Beqal ofrece creaciones…"
+    ],
+    "reference": "https://www.instagram.com/amandinemarrakech/"
   },
   {
     "name": "Davinci Dental Clinic",
@@ -849,13 +1129,46 @@
   {
     "name": "KITEA Classique Guéliz",
     "id": "ChIJtZo4O47urw0RQnWACrCmov4",
-    "address": "183 avenue Mohammed V, Marrakech, Morocco",
-    "hours": "Friday 09:00-21:00, Monday 09:00-21:00, Saturday 09:00-21:00, Sunday 10:00-21:00, Thursday 09:00-21:00, Tuesday 09:00-21:00, Wednesday 09:00-21:00",
-    "phone": "+212 80-2008002",
+    "address": "183 avenue Mohammed V, Guéliz, Marrakech 40000",
+    "hours": "Monday 09:00-21:00, Tuesday 09:00-21:00, Wednesday 09:00-21:00, Thursday 09:00-21:00, Friday 09:00-21:00, Saturday 09:00-21:00, Sunday 10:00-21:00",
+    "phone": "+212 802 008002",
     "type": "furniture",
-    "website": "https://www.kitea.com/kcma.html/",
+    "website": "https://www.kitea.com/maplist/detail/index/?id=K07",
     "sourceType": "official",
-    "note": "Home and office furniture, bedding and decoration."
+    "note": "Home and office furniture, bedding and decoration.",
+    "officialHours": true,
+    "profileServices": [
+      "Ameublement maison • Literie • Mobilier bureau et jardin • Livraison et montage • SAV",
+      "Home furniture • Bedding • Office and garden furniture • Delivery and assembly • After-sales",
+      "أثاث منزلي • فراش • أثاث المكاتب والحدائق • توصيل وتركيب • خدمة ما بعد البيع",
+      "Mobiliario doméstico • Descanso • Oficina y jardín • Entrega y montaje • Posventa"
+    ],
+    "decisionFacts": [
+      [
+        "Projets maison et bureau : conseil en magasin",
+        "Livraison et montage : proposés par l’enseigne"
+      ],
+      [
+        "Home and office furnishing: in-store advice",
+        "Delivery and assembly: advertised by KITEA"
+      ],
+      [
+        "تجهيز المنازل والمكاتب: استشارة في المتجر",
+        "توصيل وتركيب: خدمات معلنة من كيتيا"
+      ],
+      [
+        "Hogar y oficina: asesoramiento en tienda",
+        "Entrega y montaje: servicios anunciados"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Le magasin KITEA Classique de Guéliz se trouve au 183 avenue Mohammed V. L’assortiment couvre les principales pièces de la maison : canapés et salons,…",
+      "KITEA Classique Guéliz is at 183 Avenue Mohammed V. Its furniture range covers living rooms and sofas, dining tables and chairs, adult and children's…",
+      "يوجد متجر كيتيا كلاسيك كيليز في الرقم 183 بشارع محمد الخامس. تشمل منتجاته أثاث الصالونات والأرائك وطاولات وكراسي الطعام وغرف نوم الكبار والأطفال والمراتب…",
+      "KITEA Classique Guéliz está en el número 183 de la avenida Mohammed V. Su surtido abarca sofás y salones, mesas y sillas de comedor, dormitorios de adultos…"
+    ],
+    "reference": "https://www.kitea.com/kcma.html"
   },
   {
     "name": "Sook Paris",
@@ -892,13 +1205,60 @@
   {
     "name": "Radisson Blu Marrakech Carré Eden",
     "type": "hotelspa",
-    "address": "166–176 avenue Mohammed V, Marrakech, Morocco",
-    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden",
-    "phone": "",
-    "email": "",
+    "address": "166–176 avenue Mohammed V, Guéliz, Marrakech",
+    "website": "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden",
+    "phone": "+212 525 077000",
+    "email": "info.marrakech@radissonblu.com",
     "note": "Urban hotel with Lila restaurant, spa, gym and meeting rooms.",
     "sourceType": "official",
-    "hours": null
+    "hoursLabel": [
+      "Arrivée et départ",
+      "Check-in and check-out",
+      "تسجيل الوصول والمغادرة",
+      "Entrada y salida"
+    ],
+    "hoursNote": [
+      "Arrivée à 15h, départ à 12h.",
+      "Check-in 15:00; check-out 12:00.",
+      "الوصول 15:00 والمغادرة 12:00.",
+      "Entrada a las 15:00; salida a las 12:00."
+    ],
+    "profileServices": [
+      "Hébergement • Restaurant et bar • Piscine • Spa et fitness • Réunions et réceptions",
+      "Accommodation • Restaurant and bar • Swimming pool • Spa and fitness • Meetings and receptions",
+      "إقامة • مطعم وبار • مسبح • سبا ولياقة • اجتماعات ومناسبات",
+      "Alojamiento • Restaurante y bar • Piscina • Spa y gimnasio • Reuniones y eventos"
+    ],
+    "decisionFacts": [
+      [
+        "Arrivée / départ : 15h / 12h",
+        "Chambres supérieures avec balcon : 35 m²",
+        "Salle de bal : 360 m²; centre d’affaires"
+      ],
+      [
+        "Check-in / out: 15:00 / 12:00",
+        "Superior balcony rooms: 35 m²",
+        "Ballroom: 360 m²; business centre"
+      ],
+      [
+        "الوصول والمغادرة: 15:00 / 12:00",
+        "غرف سوبيريور بشرفة: 35 م²",
+        "قاعة مناسبات: 360 م² ومركز أعمال"
+      ],
+      [
+        "Entrada / salida: 15:00 / 12:00",
+        "Habitaciones superiores con balcón: 35 m²",
+        "Salón de baile: 360 m²; centro de negocios"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au 166–176 avenue Mohammed V, le Radisson Blu Carré Eden est un hôtel cinq étoiles intégré au complexe commercial Carré Eden. L’établissement annonce 193…",
+      "At 166–176 Avenue Mohammed V, Radisson Blu Carré Eden is a five-star hotel within the Carré Eden complex. The hotel advertises 193 rooms and suites,…",
+      "يقع فندق راديسون بلو كاري إيدن من فئة خمس نجوم في الأرقام 166–176 بشارع محمد الخامس ضمن مجمع كاري إيدن. يعلن الفندق توفر 193 غرفة وجناحاً، منها غرف سوبيريور…",
+      "En los números 166–176 de la avenida Mohammed V, Radisson Blu Carré Eden es un hotel de cinco estrellas integrado en el complejo Carré Eden. Anuncia 193…"
+    ],
+    "reference": "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden/contact"
   },
   {
     "name": "La Galerie 38",
