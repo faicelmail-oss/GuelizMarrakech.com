@@ -115,6 +115,24 @@
       "gaps": [
         "Claimed TripAdvisor describes wine bar and French dining; sources differ on hours (17–01, 17–02, 18–02) and wine counts/prices, latest 18–02 six days indicated but not official. No confirmed standalone official site or current menu prices. No exact authoritative map coordinates established."
       ]
+    },
+    {
+      "name": "Instituto Cervantes de Marrakech",
+      "slug": "instituto-cervantes-de-marrakech",
+      "sourceUrls": [
+        "https://marrakech.cervantes.es/fr/ou_se_trouve_institut_cervantes.htm",
+        "https://marrakech.cervantes.es/es/sobre_nosotros_centro_espanol.htm",
+        "https://marrakech.cervantes.es/fr/cours_espagnol/etudiants_espagnol/tarifs_cours_espagnol.htm?cadena_busqueda=2025",
+        "https://marrakech.cervantes.es/es/cursos_espanol/estudiantes_espanol/horarios_cursos_espanol/calendario_academico_espanol.htm",
+        "https://marrakech.cervantes.es/fr/cours_espagnol/etudiants_espagnol/information_diplomes_espagnol.htm",
+        "https://pro.cervantes.es/es/marrakech/aprender-espanol/cursos-niveles",
+        "https://marrakech.cervantes.es/fr/bibliotheque_espagnol/bibliotheque_espagnol.htm"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official local contact page says library temporarily closed; generic library pages list regular hours, confirm reopening before visiting. Course registration period and tariff grid 2026/27 published; confirm specific group and availability. 2027 local DELE dates not yet verified, don't repeat 2026 dates as upcoming. New official portal differs on reception hours; administrative schedule from local contact page."
+      ]
     }
   ]
 }

@@ -17,6 +17,7 @@ T={
 'brasserie':('food','Restaurant','Brasserie|Brasserie|مطعم بطابع البراسري|Brasserie','Restauration à table|Sit-down dining|وجبات في المطعم|Servicio de mesa'),
 'french':('food','Restaurant','Restaurant français|French restaurant|مطعم فرنسي|Restaurante francés','Cuisine française|French cooking|المطبخ الفرنسي|Cocina francesa'),
 'cafe':('food','CafeOrCoffeeShop','Café-restaurant|Café & restaurant|مقهى ومطعم|Cafetería y restaurante','Café • restauration|Coffee • meals|قهوة • وجبات|Café • comidas'),
+'culturalinstitute':('culture','EducationalOrganization','Institut culturel et linguistique|Cultural and language institute|معهد ثقافي ولغوي|Instituto cultural y de idiomas','Cours • Culture|Courses • Culture|دروس • ثقافة|Cursos • Cultura'),
 'winebar':('night','BarOrPub','Bar à vin & restaurant|Wine bar & restaurant|بار نبيذ ومطعم|Bar de vinos y restaurante','Vins • Cuisine française|Wine • French food|نبيذ • مطبخ فرنسي|Vino • Cocina francesa'),
 'restaurantbar':('night','Restaurant','Restaurant & bar|Restaurant & bar|مطعم وبار|Restaurante y bar','Restauration • bar|Dining • bar|وجبات • بار|Comidas • bar'),
 'dinnershow':('night','Restaurant','Restaurant avec spectacle|Dinner and show|مطعم مع عروض فنية|Restaurante con espectáculo','Dîner • spectacle|Dinner • entertainment|عشاء • عروض|Cena • espectáculo'),
