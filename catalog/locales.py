@@ -17,6 +17,7 @@ T={
 'brasserie':('food','Restaurant','Brasserie|Brasserie|مطعم بطابع البراسري|Brasserie','Restauration à table|Sit-down dining|وجبات في المطعم|Servicio de mesa'),
 'french':('food','Restaurant','Restaurant français|French restaurant|مطعم فرنسي|Restaurante francés','Cuisine française|French cooking|المطبخ الفرنسي|Cocina francesa'),
 'cafe':('food','CafeOrCoffeeShop','Café-restaurant|Café & restaurant|مقهى ومطعم|Cafetería y restaurante','Café • restauration|Coffee • meals|قهوة • وجبات|Café • comidas'),
+'winebar':('night','BarOrPub','Bar à vin & restaurant|Wine bar & restaurant|بار نبيذ ومطعم|Bar de vinos y restaurante','Vins • Cuisine française|Wine • French food|نبيذ • مطبخ فرنسي|Vino • Cocina francesa'),
 'restaurantbar':('night','Restaurant','Restaurant & bar|Restaurant & bar|مطعم وبار|Restaurante y bar','Restauration • bar|Dining • bar|وجبات • بار|Comidas • bar'),
 'dinnershow':('night','Restaurant','Restaurant avec spectacle|Dinner and show|مطعم مع عروض فنية|Restaurante con espectáculo','Dîner • spectacle|Dinner • entertainment|عشاء • عروض|Cena • espectáculo'),
 'bakery':('food','Bakery','Pâtisserie|Pâtisserie|محل حلويات|Pastelería','Pâtisseries|Pastries|حلويات ومعجنات|Pastelería'),
@@ -67,3 +68,4 @@ ADVICE={
 'property':['Avant un rendez-vous, précisez votre quartier, budget et critères. Demandez les prestations, honoraires et documents à vérifier auprès d’un professionnel qualifié.','Before meeting, outline your target area, budget and criteria. Ask about services and fees, and have documents reviewed by a qualified professional.','حدد المنطقة والميزانية والمواصفات قبل الموعد. اسأل عن الخدمات والأتعاب واستعن بمهني مؤهل لمراجعة الوثائق.','Antes de una cita, define la zona, presupuesto y criterios. Consulta servicios y honorarios y pide a un profesional cualificado que revise la documentación.'],
 'services':['Précisez votre besoin avant de vous déplacer. Demandez les disponibilités, les conditions d’accès et les modalités de rendez-vous.','Explain what you need before visiting. Confirm availability, access arrangements and whether an appointment is required.','وضح احتياجك قبل التوجه إلى المكان، وتأكد من التوفر وشروط الدخول وإمكانية حجز موعد.','Explica qué necesitas antes de ir. Confirma la disponibilidad, condiciones de acceso y si necesitas cita.'],
 'walk':['Vérifiez les conditions d’accès et la météo avant votre visite.','Check visitor access and the weather before setting off.','تأكد من إمكانية الدخول وحالة الطقس قبل الزيارة.','Consulta las condiciones de acceso y el tiempo antes de la visita.']}
+
