@@ -47,3 +47,6 @@ html[lang=ar] .conventional-page{font-family:"Noto Sans Arabic",Tahoma,Arial,san
 @media(max-width:850px){.place-heading{display:block}.contact-actions{margin-top:19px}.info-columns{grid-template-columns:1fr;gap:0}.side-info{border:0;padding:0;grid-row:1}.main-info{grid-row:2}.section-nav{gap:20px}.conventional-page .catalog-grid{grid-template-columns:1fr}.related ul{grid-template-columns:1fr}.detail-row{grid-template-columns:35% 1fr}.conventional-page main{padding-top:18px}#community-gallery{grid-template-columns:repeat(2,1fr)}}
 .action-main,.action-secondary,.community-action,.account-trigger{font-family:inherit;font-size:14px;font-weight:600;line-height:1.4}
 @media(max-width:520px){.account-trigger{font-size:12px;padding:8px;min-height:36px}.conventional-page .searchbtn{display:none}.place-heading h1{font-size:32px}.community-bar{gap:7px}.community-action{padding:9px 10px;font-size:13px}}
+html[dir=rtl] .conventional-page .information-section h2,html[dir=rtl] .conventional-page .contributed-photos h2{font-size:22px;line-height:1.55}
+html[dir=rtl] .conventional-page .community-dialog h2{font-size:23px;line-height:1.5}
+html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page #contact .detail-row:first-child dd{direction:ltr;unicode-bidi:isolate;text-align:right}
