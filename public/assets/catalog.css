@@ -50,3 +50,5 @@ html[lang=ar] .conventional-page{font-family:"Noto Sans Arabic",Tahoma,Arial,san
 html[dir=rtl] .conventional-page .information-section h2,html[dir=rtl] .conventional-page .contributed-photos h2{font-size:22px;line-height:1.55}
 html[dir=rtl] .conventional-page .community-dialog h2{font-size:23px;line-height:1.5}
 html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page #contact .detail-row:first-child dd{direction:ltr;unicode-bidi:isolate;text-align:right}
+.community-dialog input[type=checkbox]{width:auto;margin-inline-end:6px;vertical-align:middle}
+.community-dialog input[readonly]{font-family:monospace;font-size:15px;overflow-wrap:anywhere}

@@ -1,10 +1,11 @@
 """Guéliz community service. Serves the existing crawlable site and same-origin API."""
-import os, re, json, secrets, hashlib, io, time, urllib.request, unicodedata
+import os, re, json, secrets, hashlib, hmac, io, time, urllib.request, unicodedata
 from pathlib import Path
 from datetime import datetime, timezone
 from functools import wraps
-from flask import Flask, request, jsonify, session, send_file, send_from_directory, abort, redirect
+from flask import Flask, request, jsonify, session, send_file, send_from_directory, abort, redirect, render_template_string
 from werkzeug.security import generate_password_hash, check_password_hash
+from werkzeug.middleware.proxy_fix import ProxyFix
 from PIL import Image, ImageOps
 import psycopg
 from psycopg.rows import dict_row
@@ -17,8 +18,12 @@ EMAIL_KEY=os.environ.get('RESEND_API_KEY','')
 EMAIL_FROM=os.environ.get('COMMUNITY_EMAIL_FROM','')
 SITE=os.environ.get('PUBLIC_ORIGIN','https://guelizmarrakech.com').rstrip('/')
 STAGING=os.environ.get('COMMUNITY_STAGING','true').lower()=='true'
-REGISTRATION=bool(EMAIL_KEY and EMAIL_FROM) and os.environ.get('COMMUNITY_REGISTRATION','false').lower()=='true'
+MODE=os.environ.get('COMMUNITY_MODE','username')
+REGISTRATION=os.environ.get('COMMUNITY_REGISTRATION','false').lower()=='true' and (MODE=='username' or bool(EMAIL_KEY and EMAIL_FROM))
+MOD_KEY=os.environ.get('COMMUNITY_MODERATOR_KEY','')
+TEST_KEY=os.environ.get('COMMUNITY_TEST_KEY','')
 app=Flask(__name__,static_folder=None)
+app.wsgi_app=ProxyFix(app.wsgi_app,x_for=1,x_proto=1)
 app.config.update(SECRET_KEY=SECRET,SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SECURE=True,SESSION_COOKIE_SAMESITE='Lax',MAX_CONTENT_LENGTH=7*1024*1024,PERMANENT_SESSION_LIFETIME=60*60*24*30)
 Image.MAX_IMAGE_PIXELS=24_000_000
 def slug(s):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
@@ -26,6 +31,12 @@ PLACES={slug(x['name']):x['name'] for x in json.loads((ROOT/'catalog/establishme
 def db():return psycopg.connect(URL,row_factory=dict_row)
 SCHEMA="""
 CREATE TABLE IF NOT EXISTS member (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,email text UNIQUE NOT NULL, name text NOT NULL,password text NOT NULL, verified boolean NOT NULL DEFAULT false,created timestamptz NOT NULL DEFAULT now());
+ALTER TABLE member ALTER COLUMN email DROP NOT NULL;
+ALTER TABLE member ADD COLUMN IF NOT EXISTS username text;
+ALTER TABLE member ADD COLUMN IF NOT EXISTS recovery_hash text;
+ALTER TABLE member ADD COLUMN IF NOT EXISTS session_version int NOT NULL DEFAULT 0;
+CREATE UNIQUE INDEX IF NOT EXISTS member_username_unique ON member(username) WHERE username IS NOT NULL;
+CREATE TABLE IF NOT EXISTS moderation_audit (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, target text NOT NULL, kind text NOT NULL, status text NOT NULL, created timestamptz NOT NULL DEFAULT now());
 CREATE TABLE IF NOT EXISTS verification (member_id bigint PRIMARY KEY REFERENCES member ON DELETE CASCADE,code_hash text NOT NULL,expires timestamptz NOT NULL);
 CREATE TABLE IF NOT EXISTS reactions (member_id bigint REFERENCES member ON DELETE CASCADE,place text NOT NULL,kind text NOT NULL CHECK(kind IN ('like','follow')),PRIMARY KEY(member_id,place,kind));
 CREATE TABLE IF NOT EXISTS reviews (member_id bigint REFERENCES member ON DELETE CASCADE,place text NOT NULL,recommend boolean NOT NULL,body text NOT NULL,status text NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','approved','rejected')),created timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(member_id,place));
@@ -48,14 +59,15 @@ def rate(key,limit):
  return row['count']<=limit
 def member():
  if not session.get('uid'):return None
- with db() as c:return c.execute('SELECT id,name,email,verified FROM member WHERE id=%s',(session['uid'],)).fetchone()
-def public_user(m):return {'name':m['name']} if m and m['verified'] else None
+ with db() as c:return c.execute('SELECT id,name,email,username,verified FROM member WHERE id=%s AND session_version=%s',(session['uid'],session.get('version',0))).fetchone()
+def public_user(m):return {'name':m['name'],'username':m.get('username')} if m and m['verified'] else None
 def csrf():return session.setdefault('csrf',secrets.token_urlsafe(32))
 @app.before_request
 def guard():
- if request.path.startswith('/api/auth/') and request.method!='GET' and not REGISTRATION and request.path!='/api/auth/logout':return fail('registration_closed',503)
+ if request.path.startswith('/api/auth/') and request.method!='GET' and not REGISTRATION and request.path!='/api/auth/logout':
+  if not (STAGING and TEST_KEY and secrets.compare_digest(request.headers.get('X-Community-Test',''),TEST_KEY)):return fail('registration_closed',503)
  if request.path.startswith('/api/') and request.method!='GET':
-  if request.headers.get('Origin') not in {SITE,request.host_url.rstrip('/')}:
+  if request.headers.get('Origin') not in {SITE,'https://gueliz-community.onrender.com',request.host_url.rstrip('/')}:
    return fail('origin',403)
   if not secrets.compare_digest(request.headers.get('X-CSRF-Token',''),csrf()):return fail('csrf',403)
 @app.after_request
@@ -64,7 +76,7 @@ def headers(r):
  r.headers['X-Frame-Options']='DENY'
  r.headers['Referrer-Policy']='strict-origin-when-cross-origin'
  if STAGING:r.headers['X-Robots-Tag']='noindex, nofollow'
- if request.path.startswith('/api/'):
+ if request.path.startswith('/api/') or request.path.startswith('/moderation'):
   r.headers['Cache-Control']='no-store'
   r.headers['X-Robots-Tag']='noindex'
  return r
@@ -73,6 +85,7 @@ def protected(f):
  def wrapper(*args,**kw):
   m=member()
   if not m or not m['verified']:return fail('sign_in',401)
+  if not REGISTRATION and not (STAGING and TEST_KEY and secrets.compare_digest(request.headers.get('X-Community-Test',''),TEST_KEY)):return fail('registration_closed',503)
   return f(m,*args,**kw)
  return wrapper
 def place_ok(p):return p in PLACES
@@ -87,10 +100,62 @@ def challenge(m):
  send_verification(m['email'],code)
  session['pending']=m['id']
  return jsonify(verify=True,csrf=csrf())
+
+def normalized_username(value):
+ return str(value).strip().lower()
+def new_recovery():
+ return secrets.token_urlsafe(32)
+def recovery_digest(code):
+ return hmac.new(SECRET.encode(),code.encode(),hashlib.sha256).hexdigest()
+def login_member(m,code=None):
+ session.clear();session.permanent=True;session['uid']=m['id'];session['version']=m['session_version']
+ response={'user':public_user(m),'csrf':csrf()}
+ if code:response['recoveryCode']=code
+ return jsonify(response)
+def register_username():
+ data=request.get_json(silent=True) or {};name=str(data.get('name','')).strip();username=normalized_username(data.get('username',''));pw=str(data.get('password',''))
+ if not rate('reg:'+request.remote_addr,20):return fail('rate',429)
+ if data.get('consent')!='yes':return fail('consent_required')
+ if not re.fullmatch(r'[a-z0-9][a-z0-9_.-]{2,29}',username) or username in {'admin','moderator','gueliz','guelizmarrakech','support'} or not 2<=len(name)<=60 or not 12<=len(pw)<=128:return fail('invalid')
+ code=new_recovery()
+ with db() as c:
+  m=c.execute('INSERT INTO member(username,name,password,recovery_hash,verified) VALUES(%s,%s,%s,%s,true) ON CONFLICT DO NOTHING RETURNING *',(username,name,generate_password_hash(pw),recovery_digest(code))).fetchone()
+ if not m:return fail('username_unavailable',409)
+ return login_member(m,code)
+def login_username():
+ data=request.get_json(silent=True) or {};username=normalized_username(data.get('username',''));pw=str(data.get('password',''))
+ if not rate('login:'+request.remote_addr,60) or not rate('login-name:'+username,15):return fail('rate',429)
+ with db() as c:m=c.execute('SELECT * FROM member WHERE username=%s',(username,)).fetchone()
+ if not m or len(pw)>128 or not check_password_hash(m['password'],pw):return fail('invalid',401)
+ return login_member(m)
+@app.post('/api/auth/recover')
+def recover():
+ if MODE!='username':return fail('not_found',404)
+ data=request.get_json(silent=True) or {};username=normalized_username(data.get('username',''));code=str(data.get('code','')).strip();pw=str(data.get('password',''))
+ if not rate('recover:'+request.remote_addr,20) or not rate('recover-name:'+username,10):return fail('rate',429)
+ if not 12<=len(pw)<=128 or not re.fullmatch(r'[A-Za-z0-9_-]{43}',code):return fail('invalid')
+ replacement=new_recovery()
+ with db() as c:
+  m=c.execute('UPDATE member SET password=%s,recovery_hash=%s,session_version=session_version+1 WHERE username=%s AND recovery_hash=%s RETURNING *',(generate_password_hash(pw),recovery_digest(replacement),username,recovery_digest(code))).fetchone()
+ if not m:return fail('invalid',401)
+ return login_member(m,replacement)
+@app.post('/api/me/recovery')
+@protected
+def rotate_recovery(m):
+ pw=str((request.get_json(silent=True) or {}).get('password',''))
+ if not rate('rotate:'+str(m['id']),8):return fail('rate',429)
+ code=new_recovery()
+ with db() as c:
+  row=c.execute('SELECT password FROM member WHERE id=%s FOR UPDATE',(m['id'],)).fetchone()
+  if not row or len(pw)>128 or not check_password_hash(row['password'],pw):return fail('invalid',401)
+  c.execute('UPDATE member SET recovery_hash=%s WHERE id=%s',(recovery_digest(code),m['id']))
+ return jsonify(recoveryCode=code)
+
 @app.get('/api/session')
-def get_session():return jsonify(user=public_user(member()),csrf=csrf(),enabled=REGISTRATION)
+def get_session():return jsonify(user=public_user(member()),csrf=csrf(),enabled=REGISTRATION,mode=MODE)
 @app.post('/api/auth/register')
 def register():
+ if MODE=='username':return register_username()
  data=request.get_json(silent=True) or {};email=str(data.get('email','')).strip().lower();name=str(data.get('name','')).strip();pw=str(data.get('password',''))
  if not rate('reg:'+request.remote_addr,8):return fail('rate',429)
  if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email) or len(email)>254 or not 2<=len(name)<=60 or not 12<=len(pw)<=128:return fail('invalid')
@@ -100,6 +165,7 @@ def register():
  return challenge(m)
 @app.post('/api/auth/login')
 def login():
+ if MODE=='username':return login_username()
  data=request.get_json(silent=True) or {};email=str(data.get('email','')).strip().lower();pw=str(data.get('password',''))
  if not rate('login:'+request.remote_addr,30) or not rate('login-email:'+email,12):return fail('rate',429)
  with db() as c:m=c.execute('SELECT * FROM member WHERE email=%s',(email,)).fetchone()
@@ -159,6 +225,7 @@ def contribution(m,p,kind):
   with db() as c:c.execute("INSERT INTO reviews(member_id,place,recommend,body) VALUES(%s,%s,%s,%s) ON CONFLICT(member_id,place) DO UPDATE SET body=EXCLUDED.body,recommend=EXCLUDED.recommend,status='pending',created=now()",(m['id'],p,rec=='yes',body))
  elif kind=='photo':
   if not rate('photo:'+str(m['id']),5):return fail('rate',429)
+  if request.form.get('rights')!='yes':return fail('rights_required')
   f=request.files.get('photo')
   if not f:return fail('invalid')
   try:
@@ -168,6 +235,9 @@ def contribution(m,p,kind):
    if out.tell()>800000:return fail('too_large')
   except Exception:return fail('invalid')
   with db() as c:
+   c.execute('SELECT pg_advisory_xact_lock(903782)')
+   bytes_used=c.execute('SELECT COALESCE(sum(octet_length(body)),0) n FROM photos').fetchone()['n']
+   if bytes_used+out.tell()>300_000_000:return fail('storage_limit',503)
    tally=c.execute('SELECT count(*) n FROM photos WHERE member_id=%s',(m['id'],)).fetchone()['n']
    if tally>=100:return fail('quota',429)
    c.execute('INSERT INTO photos(id,member_id,place,body) VALUES(%s,%s,%s,%s)',(secrets.token_urlsafe(18),m['id'],p,out.getvalue()))
@@ -180,7 +250,7 @@ def photo(pid):
  return send_file(io.BytesIO(r['body']),mimetype='image/webp')
 @app.get('/healthz')
 def health():
- with db() as c:c.execute('SELECT 1')
+ with db() as c:c.execute('SELECT 1 FROM member LIMIT 1')
  return jsonify(ok=True)
 @app.get('/',defaults={'path':''})
 @app.get('/<path:path>')
@@ -189,3 +259,59 @@ def static(path):
  path=path.rstrip('/')
  if not path or (PUBLIC/path/'index.html').is_file():path=(path+'/' if path else '')+'index.html'
  return send_from_directory(PUBLIC,path)
+
+# Owner-only moderation console. All decisions are POST + CSRF, never GET.
+def is_moderator():
+ return bool(MOD_KEY and len(MOD_KEY)>=24 and session.get('moderator_until',0)>time.time() and secrets.compare_digest(session.get('moderator_proof',''),hmac.new(SECRET.encode(),MOD_KEY.encode(),hashlib.sha256).hexdigest()))
+MOD_HTML="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Guéliz · Moderation</title><style>body{font:16px system-ui;color:#182c28;background:#f5f7f5;max-width:1000px;margin:40px auto;padding:0 20px}h1{font-size:30px}h2{font-size:20px}article{background:white;border:1px solid #dfe6e2;padding:20px;margin:14px 0;border-radius:6px}label{display:block}input,button,select{font:inherit;padding:10px;border:1px solid #bac8c0;border-radius:4px}button{background:#215c54;color:white;cursor:pointer}form{margin:10px 0}img{max-width:100%;max-height:300px;object-fit:contain}p{white-space:pre-wrap;overflow-wrap:anywhere}small{color:#60716b}</style></head><body><h1>Guéliz · Moderation</h1>{% if error %}<p role="alert">{{error}}</p>{% endif %}{% if not authorized %}<form method="post" action="/moderation/login"><input name="csrf" type="hidden" value="{{csrf}}"><label>Moderator access key <input type="password" name="key" autocomplete="current-password" required></label><p><button>Sign in</button></p></form>{% else %}<form method="post" action="/moderation/logout"><input name="csrf" type="hidden" value="{{csrf}}"><button>Sign out</button></form><h2>Reviews awaiting moderation ({{reviews|length}})</h2>{% for r in reviews %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.name}} · {% if r.recommend %}Recommends{% else %}Does not recommend{% endif %}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="review"><input type="hidden" name="member" value="{{r.member_id}}"><input type="hidden" name="place" value="{{r.place}}"><button name="status" value="approved">Approve</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No pending reviews.</p>{% endfor %}<h2>Photos awaiting moderation ({{photos|length}})</h2>{% for p in photos %}<article><strong>{{places.get(p.place,p.place)}}</strong><small> · {{p.name}}</small><p><img src="/moderation/photo/{{p.id}}" alt="Submitted photo awaiting moderation"></p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="photo"><input type="hidden" name="id" value="{{p.id}}"><button name="status" value="approved">Approve</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No pending photos.</p>{% endfor %}<h2>Published contributions</h2>{% for r in published_reviews %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.name}}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="review"><input type="hidden" name="member" value="{{r.member_id}}"><input type="hidden" name="place" value="{{r.place}}"><button name="status" value="rejected">Remove from public view</button></form></article>{% endfor %}{% for p in published_photos %}<article><strong>{{places.get(p.place,p.place)}}</strong><p><img src="/moderation/photo/{{p.id}}" alt="Published community photo"></p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="photo"><input type="hidden" name="id" value="{{p.id}}"><button name="status" value="rejected">Remove from public view</button></form></article>{% endfor %}{% endif %}</body></html>"""
+@app.get('/moderation')
+def moderation():
+ if not MOD_KEY or len(MOD_KEY)<24:abort(404)
+ auth=is_moderator();reviews=[];photos=[];published_reviews=[];published_photos=[]
+ if auth:
+  with db() as c:
+   reviews=c.execute("SELECT r.member_id,r.place,r.body,r.recommend,m.name FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.status='pending' ORDER BY r.created LIMIT 100").fetchall()
+   photos=c.execute("SELECT p.id,p.place,m.name FROM photos p JOIN member m ON p.member_id=m.id WHERE p.status='pending' ORDER BY p.created LIMIT 100").fetchall()
+   published_reviews=c.execute("SELECT r.member_id,r.place,r.body,r.recommend,m.name FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.status='approved' ORDER BY r.created DESC LIMIT 100").fetchall()
+   published_photos=c.execute("SELECT id,place FROM photos WHERE status='approved' ORDER BY created DESC LIMIT 100").fetchall()
+ return render_template_string(MOD_HTML,authorized=auth,csrf=csrf(),reviews=reviews,photos=photos,published_reviews=published_reviews,published_photos=published_photos,places=PLACES,error=None)
+def mod_post_guard():
+ if not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
+ if request.headers.get('Origin') not in {SITE,'https://gueliz-community.onrender.com',request.host_url.rstrip('/')}:abort(403)
+@app.post('/moderation/login')
+def mod_login():
+ if not MOD_KEY or len(MOD_KEY)<24:abort(404)
+ mod_post_guard()
+ if not rate('moderator:'+request.remote_addr,10):abort(429)
+ if not secrets.compare_digest(request.form.get('key',''),MOD_KEY):return render_template_string(MOD_HTML,authorized=False,csrf=csrf(),error='Invalid access key'),401
+ session['moderator_proof']=hmac.new(SECRET.encode(),MOD_KEY.encode(),hashlib.sha256).hexdigest()
+ session['moderator_until']=time.time()+3600
+ return redirect('/moderation',303)
+@app.post('/moderation/logout')
+def mod_logout():
+ mod_post_guard();session.pop('moderator_proof',None);session.pop('moderator_until',None)
+ return redirect('/moderation',303)
+@app.post('/moderation/decision')
+def mod_decision():
+ if not is_moderator():abort(403)
+ mod_post_guard();kind=request.form.get('kind');status=request.form.get('status')
+ if status not in ('approved','rejected'):abort(400)
+ with db() as c:
+  if kind=='review':
+   member_id=request.form.get('member','');p=request.form.get('place','')
+   if not member_id.isdigit() or p not in PLACES:abort(400)
+   target=member_id+':'+p
+   changed=c.execute('UPDATE reviews SET status=%s WHERE member_id=%s AND place=%s returning member_id',(status,int(member_id),p)).fetchone()
+  elif kind=='photo':
+   target=request.form.get('id','')
+   changed=c.execute('UPDATE photos SET status=%s WHERE id=%s returning id',(status,target)).fetchone()
+  else:abort(400)
+  if not changed:abort(404)
+  c.execute('INSERT INTO moderation_audit(target,kind,status) VALUES(%s,%s,%s)',(target,kind,status))
+ return redirect('/moderation',303)
+@app.get('/moderation/photo/<pid>')
+def mod_photo(pid):
+ if not is_moderator():abort(403)
+ with db() as c:r=c.execute('SELECT body FROM photos WHERE id=%s',(pid,)).fetchone()
+ if not r:abort(404)
+ return send_file(io.BytesIO(r['body']),mimetype='image/webp')
