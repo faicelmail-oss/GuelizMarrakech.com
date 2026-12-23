@@ -34,3 +34,24 @@ html[lang=es] .nav{gap:15px}html[lang=es] .hero-copy h1{font-size:clamp(3.5rem,7
 .place-card:hover{background:#f8faf8}
 .place-card h3{font-weight:700;letter-spacing:-.03em}
 @media(max-width:600px){.place-grid{column-gap:0}.place-card{padding:16px 0}.quicknav .qicon svg{width:23px;height:23px}}
+
+/* Compact masthead: all desktop labels on one line, proper collapsed navigation below it. */
+header .mast{gap:clamp(12px,1.35vw,22px);padding-block:14px;align-items:center;flex-wrap:nowrap}
+header .mast .wordmark{font-size:clamp(31px,2.38vw,38px);gap:8px;flex:0 0 auto;white-space:nowrap}
+header .mast .wordmark small{font-size:9px;letter-spacing:.23em;margin-top:6px}
+header .mast .sunburst{font-size:38px;line-height:1}
+header .mast .nav{flex:1 1 auto;min-width:0;justify-content:center;gap:clamp(12px,1.1vw,20px);font-size:13px;font-weight:650}
+header .mast .nav a{white-space:nowrap;flex:0 0 auto;line-height:1.25}
+header .mast .tools{flex:0 0 auto;gap:7px;align-items:center}
+header .mast .lang-selector summary{font-size:13px;font-weight:700;min-height:40px;padding:8px 7px}
+header .mast .lang-selector summary::after{content:none}
+header .mast .searchbtn,header .mast .account-trigger,header .mast .menubtn{border:0;background:transparent;color:var(--ink);border-radius:4px;box-shadow:none;padding:0 9px;min-height:42px;font:650 13px/1.2 'Manrope',Arial,sans-serif;white-space:nowrap}
+header .mast .searchbtn{display:inline-flex;align-items:center;justify-content:center;width:42px;font-size:0;padding:0}
+header .mast .searchbtn::before{content:"";width:21px;height:21px;background:currentColor;display:block;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='10.8' cy='10.8' r='6.8'/%3E%3Cpath d='m16 16 4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat}
+header .mast .account-trigger{display:inline-flex;gap:6px;align-items:center}
+header .mast .searchbtn:hover,header .mast .account-trigger:hover,header .mast .menubtn:hover,header .mast .lang-selector summary:hover{background:#f0f3f1}
+header .mast .menubtn{display:none}
+@media(min-width:1280px){header .mast .nav{display:flex}}
+@media(max-width:1279px){header .mast .nav{display:none}header .mast .menubtn{display:inline-flex;align-items:center;justify-content:center;gap:7px}header .mast .menubtn::before{content:"";width:20px;height:20px;background:currentColor;display:block;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round'%3E%3Cpath d='M4 6h16M4 12h16M4 18h16'/%3E%3C/svg%3E") center/contain no-repeat}}
+@media(max-width:600px){header .mast{gap:7px;padding-block:12px}header .mast .wordmark{font-size:29px;gap:5px}header .mast .wordmark small{font-size:7.5px;margin-top:5px}header .mast .sunburst{font-size:29px}header .mast .tools{gap:2px}header .mast .lang-selector summary{padding:7px 4px;min-height:40px}header .mast .account-trigger,header .mast .menubtn{width:39px;min-height:42px;font-size:0;padding:0;gap:0;justify-content:center}header .mast .searchbtn{width:39px}}
+@media(max-width:350px){header .mast .wordmark{font-size:25px}header .mast .sunburst{font-size:25px}header .mast .tools{gap:0}header .mast .searchbtn,header .mast .account-trigger,header .mast .menubtn{width:35px}}
