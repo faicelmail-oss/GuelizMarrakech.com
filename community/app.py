@@ -76,6 +76,9 @@ def headers(r):
  r.headers['X-Frame-Options']='DENY'
  r.headers['Referrer-Policy']='strict-origin-when-cross-origin'
  if STAGING:r.headers['X-Robots-Tag']='noindex, nofollow'
+ if request.method=='GET' and request.path.startswith('/api/places/') and request.headers.get('Origin')=='https://gueliz-marrakech.onrender.com':
+  r.headers['Access-Control-Allow-Origin']='https://gueliz-marrakech.onrender.com'
+  r.headers['Vary']='Origin'
  if request.path.startswith('/api/') or request.path.startswith('/moderation'):
   r.headers['Cache-Control']='no-store'
   r.headers['X-Robots-Tag']='noindex'
@@ -201,7 +204,7 @@ def follows(m):
 @app.get('/api/places/<p>')
 def place(p):
  if not place_ok(p):return fail('not_found',404)
- m=member()
+ m=None if request.headers.get('Origin')=='https://gueliz-marrakech.onrender.com' else member()
  with db() as c:
   counts={r['kind']:r['n'] for r in c.execute('SELECT kind,count(*) n FROM reactions WHERE place=%s GROUP BY kind',(p,))}
   mine={r['kind']:True for r in c.execute('SELECT kind FROM reactions WHERE place=%s AND member_id=%s',(p,m['id']))} if m else {}
