@@ -1,6 +1,7 @@
 """Rebuild existing profile/directory pages without disturbing editorial homepage."""
 from pathlib import Path
 import re,json,html,sys
+from profile_hotel_info import decorate
 exec((Path(__file__).parent/'build_catalog.py').read_text().split('# Existing source pages are preserved')[0])
 C=[
 ['Suivre','J’aime','Partager','Donner un avis','Ajouter des photos','Compte','Recommandations','Avis de la communauté','Photos de la communauté','Pas encore d’avis.','Aucune photo publiée pour le moment.','Suivre cet établissement','Connexion','Créer un compte','Les contributions seront disponibles dès l’ouverture des comptes.','Activité','Coordonnées','Voir le site','Vous recommandez ce lieu ?','Oui','Non','Votre expérience','Publier','Nom public','Adresse e-mail','Mot de passe','Se déconnecter','Enregistré','Copier le lien','Photos soumises à modération','Vos lieux suivis','Supprimer mon compte','Recommandé','sur','avis','Envoyé pour modération','Établissement indépendant de notre plateforme','Rechercher un établissement','Les avis doivent refléter votre propre expérience.','Connexion impossible. Réessayez.'],
@@ -83,7 +84,7 @@ def newprofile(d,l):
  old=old.replace('<script src="/assets/catalog.js" defer></script>',f'<script type="application/json" id="community-copy">{json.dumps(c,ensure_ascii=False)}</script><script src="/assets/catalog.js" defer></script><script src="/assets/community.js" defer></script>')
  old=old.replace('<body class="catalog">','<body class="catalog conventional-page">')
  old=old.replace('<button class="menubtn"',f'<button class="account-trigger" data-action="account">{c[5]}</button><button class="menubtn"',1) if 'class="account-trigger"' not in old else old
- p.write_text(old.replace(' ↗</a>','</a>').replace(' →</a>','</a>'))
+ p.write_text(decorate(old.replace(' ↗</a>','</a>').replace(' →</a>','</a>'),d['slug'],j))
 selected=set(sys.argv[1:])
 for l in L:
  j=L.index(l);u=U[j];c=C[j]

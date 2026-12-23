@@ -82,3 +82,21 @@ html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page
 .conventional .community-bar .community-action[aria-pressed=true]{background:#e2f0e9;border-color:#94b3a5}
 .conventional .community-bar .community-action::before{width:24px;height:24px}
 @media(max-width:600px){.conventional .community-bar{gap:2px}.conventional .community-bar .community-action{min-height:63px;min-width:0;padding:7px 2px;font-size:10px}.conventional .community-bar .community-action::before{width:23px;height:23px}}
+
+/* Quiet, editorial category symbols and hotel facts. No boxed cards. */
+.place-type,.category-label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.category-symbol,.fact-icon{width:22px;height:22px;flex:0 0 22px;color:#24534d;vertical-align:middle}
+.category-label .category-symbol{width:18px;height:18px;flex-basis:18px}
+.hotel-classification{display:inline-flex;align-items:center;gap:5px;border-inline-start:1px solid #d5dad6;padding-inline-start:12px;margin-inline-start:3px;color:#72531b;white-space:nowrap;font-weight:650}
+.hotel-classification .fact-icon{width:17px;height:17px;flex-basis:17px;color:#8b681f}
+.hotel-essentials{padding:26px 0 20px;border-bottom:1px solid #e3e7e4;margin-top:8px}
+.hotel-essentials h2{font-size:21px;font-weight:700;margin:0 0 15px;line-height:1.35}
+.hotel-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;row-gap:0;list-style:none;padding:0;margin:0}
+.hotel-facts li{display:flex;align-items:flex-start;gap:12px;min-width:0;padding:14px 0;border-bottom:1px solid #edf0ed}
+.hotel-facts li .fact-icon{width:24px;height:24px;flex-basis:24px;margin-top:2px}
+.hotel-facts li>div{min-width:0;display:grid;gap:4px}
+.fact-label{font-size:14px;font-weight:700;line-height:1.35;color:#202524}
+.fact-value{font-size:14px;line-height:1.55;color:#515e59;overflow-wrap:anywhere}
+.hotel-facts-note{color:#66716c;font-size:12px;line-height:1.6;margin:13px 0 0}
+@media(max-width:850px){.hotel-facts{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}}
+@media(max-width:480px){.hotel-facts{grid-template-columns:1fr}.hotel-facts li{padding:12px 0}.hotel-essentials{padding:20px 0 15px}.hotel-essentials h2{font-size:20px}}
