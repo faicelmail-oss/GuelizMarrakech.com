@@ -14,7 +14,7 @@ def newprofile(d,l):
  hrs=hours(d);address=d['address']; name=d['name'];ty=d['types'][j];group=d['group']
  title=f'{name} – {ty} | Guéliz Marrakech'
  def row(label,val):return f'<div class="detail-row"><dt>{e(label)}</dt><dd>{val}</dd></div>'
- def ext(url,label):return f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(label)} ↗</a>'
+ def ext(url,label):return f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(label)}</a>'
  ct=row(u[10],e(address))+row(u[11],f'<a dir="ltr" href="tel:{re.sub(r"[^+0-9]","",phone)}">{e(phone)}</a>' if phone else u[16])
  if website:ct+=row(u[12],ext(website,urllib.parse.urlparse(website).netloc.removeprefix('www.')))
  if email:ct+=row('Email',f'<a href="mailto:{e(email)}" dir="ltr">{e(email)}</a>')
@@ -39,7 +39,7 @@ def newprofile(d,l):
  <section class="information-section"><div class="section-head"><h2>{c[8]}</h2>{act('photo',c[4])}</div><p id="photo-status" class="quiet">{c[10]}</p></section>
  <section class="information-section source-section"><h2>{u[17]}</h2><p>{refs}</p><p class="quiet">{u[20]}</p></section></div>
  <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{u[14]}</h2>{htm}<p class="quiet">{u[15] if hrs else ''}</p></section></aside></div>
- <section class="information-section related"><div class="section-head"><h2>{u[21]}</h2><a href="{route(l)}">{u[0]} →</a></div><ul>{rel}</ul></section>'''
+ <section class="information-section related"><div class="section-head"><h2>{u[21]}</h2><a href="{route(l)}">{u[0]}</a></div><ul>{rel}</ul></section>'''
  def update_ld(m):
   ld=json.loads(m[1]);entity=next(x for x in ld['@graph'] if x.get('@id','').endswith('#place'));entity['description']=description;entity['address']['streetAddress']=address.split(', Marrakech')[0].split(', Marrakesh')[0]
   if website or insta:entity['sameAs']=[x for x in [website,insta] if x]

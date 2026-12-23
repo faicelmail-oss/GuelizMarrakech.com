@@ -1,4 +1,42 @@
 'use strict';
+
+// Visual standards for Guéliz: functional icons, never decorative arrow glyphs.
+(()=>{
+ const decorative=/[→↗←›➜]/g;
+ function cleanControl(node){
+   for(const e of node.querySelectorAll('span[aria-hidden="true"]')){
+     if(/^[\s→↗←›➜]+$/.test(e.textContent)&&/[→↗←›➜]/.test(e.textContent))e.remove();
+   }
+   const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+   const texts=[];while(walker.nextNode())texts.push(walker.currentNode);
+   for(const t of texts){const v=t.nodeValue.replace(decorative,'');if(v!==t.nodeValue)t.nodeValue=v;}
+ }
+ const iconPaths=[
+  '<path d="M5 3v7a3 3 0 0 0 6 0V3M8 3v18M17 3v18M17 3c-3 1-4 5-4 8h4"/>',
+  '<path d="M20 15.5A8.8 8.8 0 1 1 8.5 4a8 8 0 0 0 11.5 11.5Z"/>',
+  '<path d="M3 9 12 3l9 6H3ZM5 11v7m5-7v7m4-7v7m5-7v7M3 21h18"/>',
+  '<path d="M5 8h14l1.5 13h-17L5 8ZM9 8V6a3 3 0 0 1 6 0v2"/>',
+  '<path d="m3 10 9-7 9 7M5 10v11h14V10M10 21v-7h4v7"/>',
+  '<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12h18m-12 0v2h6v-2"/>'
+ ];
+ function prepare(root){
+  if(!root||root.nodeType!==1)return;
+  if(root.matches('a,button'))cleanControl(root);
+  for(const a of root.querySelectorAll('a,button'))cleanControl(a);
+  for(const [i,x] of [...document.querySelectorAll('.quicknav .qicon')].entries()){
+   if(i>=iconPaths.length||x.dataset.iconReady)return;
+   x.dataset.iconReady='1';x.setAttribute('aria-hidden','true');
+   x.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+iconPaths[i]+'</svg>';
+  }
+ }
+ function init(){
+  prepare(document.body);
+  const observer=new MutationObserver(records=>{for(const r of records){if(r.type==='childList')for(const n of r.addedNodes){if(n.nodeType===1)prepare(n);else if(n.nodeType===3){const a=n.parentElement?.closest('a,button');if(a)cleanControl(a)}}}});
+  observer.observe(document.body,{childList:true,subtree:true});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
 (()=>{const copy=document.getElementById('community-copy');if(!copy)return;const t=JSON.parse(copy.textContent),place=document.querySelector('[data-place]')?.dataset.place,stat=document.getElementById('community-stat'),status=document.getElementById('community-status');let user=null,enabled=false,csrf='',dialog,info,mode='username';
 const COMMUNITY_ORIGIN='https://gueliz-community.onrender.com';const remote=location.origin==='https://gueliz-marrakech.onrender.com';
 const labels={fr:['Identifiant','Code de récupération','Conservez ce code dans un endroit sûr. Il permet de réinitialiser votre mot de passe. Il ne sera plus affiché.','J’ai sauvegardé mon code','Mot de passe oublié ?','Réinitialiser le mot de passe','Nouvelle clé de récupération','Je possède les droits sur cette photo et autorise sa publication.','Identifiant déjà utilisé.','Identifiant : 3 à 30 caractères (lettres latines, chiffres, point, tiret ou soulignement).','Mot de passe : au moins 12 caractères.'],en:['Username','Recovery code','Save this code somewhere safe. It allows you to reset your password. It will not be shown again.','I saved my code','Forgot password?','Reset password','New recovery code','I own the rights to this photo and authorize its publication.','Username already taken.','Username: 3–30 characters (Latin letters, numbers, dot, hyphen or underscore).','Password: at least 12 characters.'],ar:['اسم المستخدم','رمز الاسترجاع','احفظ هذا الرمز في مكان آمن. يمكنك استخدامه لإعادة تعيين كلمة المرور ولن يظهر مرة أخرى.','لقد حفظت الرمز','نسيت كلمة المرور؟','إعادة تعيين كلمة المرور','رمز استرجاع جديد','أملك حقوق هذه الصورة وأوافق على نشرها.','اسم المستخدم غير متاح.','اسم المستخدم من 3 إلى 30 حرفاً لاتينياً أو رقماً أو علامة نقطة أو شرطة.','كلمة المرور: 12 حرفاً على الأقل.'],es:['Nombre de usuario','Código de recuperación','Guarda este código en un lugar seguro. Permite restablecer tu contraseña. No se volverá a mostrar.','He guardado el código','¿Olvidaste la contraseña?','Restablecer contraseña','Nuevo código de recuperación','Tengo los derechos de esta foto y autorizo su publicación.','El nombre de usuario ya está en uso.','Usuario: de 3 a 30 caracteres (letras latinas, números, punto, guion o guion bajo).','Contraseña: mínimo 12 caracteres.']}[document.documentElement.lang]||[];
