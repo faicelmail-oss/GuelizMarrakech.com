@@ -1,0 +1,861 @@
+[
+  {
+    "name": "Restaurant Chez Fatima",
+    "id": "26322423",
+    "address": "N, 50 Rue Mohammed el Beqal, Marrakech 40100, Morocco",
+    "hours": "Friday 13:20-01:30, Monday 12:00-01:30, Saturday 12:00-01:30, Sunday 12:00-01:30, Thursday 12:00-01:30, Tuesday 12:00-01:30, Wednesday 12:00-01:30",
+    "phone": "+212 6 59 64 60 79",
+    "type": "moroccan"
+  },
+  {
+    "name": "Beldi Fusion Kitchen Guéliz",
+    "id": "32765791",
+    "address": "5 N° 120, centre d'affaire taleb, Bd Mohamed Zerktouni, Marrakesh 40000, Morocco",
+    "hours": "Friday 07:00-01:00, Monday 07:00-01:00, Saturday 07:00-01:00, Sunday 07:00-01:00, Thursday 07:00-01:00, Tuesday 07:00-01:00, Wednesday 07:00-01:00",
+    "phone": "+212 7 03 19 58 15",
+    "type": "fusion"
+  },
+  {
+    "name": "Al Fassia Guéliz",
+    "id": "16693818",
+    "address": "55 boulevard Mohamed Zerktouni, Marrakech, Morocco",
+    "hours": "Monday 17:00-23:00, Tuesday 17:00-23:00, Wednesday 17:00-23:00, Thursday 17:00-23:00, Friday 12:30-14:30, Friday 19:00-23:00, Saturday 12:30-14:30, Saturday 19:00-23:00, Sunday 17:00-23:00",
+    "phone": "+212 5 24 43 40 60",
+    "type": "moroccan",
+    "website": "https://alfassia.com/restaurant-booking/",
+    "sourceType": "official",
+    "note": "Moroccan restaurant with a traditional menu; split service on Fridays and Saturdays.",
+    "officialHours": true
+  },
+  {
+    "name": "La Môme Marrakech",
+    "id": "34271296",
+    "address": "JXMR+7R4, Pl. 16 Novembre, Marrakech 40000, Morocco",
+    "hours": "Friday 08:00-01:00, Monday 08:00-01:00, Saturday 08:00-01:00, Sunday 08:00-01:00, Thursday 08:00-01:00, Tuesday 08:00-01:00, Wednesday 08:00-01:00",
+    "phone": "+212 7 67 16 36 00",
+    "type": "brasserie"
+  },
+  {
+    "name": "Azalai urban souk",
+    "id": "23436708",
+    "address": "67 Bd el Mansour Eddahbi, Marrakech 40000, Morocco",
+    "hours": "Friday 12:00-22:00, Monday 12:00-22:00, Saturday 12:00-22:00, Thursday 12:00-22:00, Tuesday 12:00-22:00, Wednesday 12:00-22:00",
+    "phone": "+212 6 69 29 31 62",
+    "type": "moroccan"
+  },
+  {
+    "name": "L'Ô à la Bouche",
+    "id": "18490614",
+    "address": "4 Rue Badr, Marrakesh 44000, Morocco",
+    "hours": "Friday 12:00-15:00, Friday 19:00-00:00, Saturday 12:00-15:00, Saturday 19:00-00:00, Thursday 12:00-15:00, Thursday 19:00-00:00, Tuesday 12:00-15:00, Tuesday 19:00-00:00, Wednesday 12:00-15:00, Wednesday 19:00-00:00",
+    "phone": "+212 6 66 38 31 33",
+    "type": "french"
+  },
+  {
+    "name": "L’Adresse Guéliz",
+    "id": "ChIJ__19Yo7urw0R05qnWRWGK4w",
+    "address": "Villa 1, avenue Mohammed V, Marrakech, Morocco",
+    "hours": null,
+    "phone": "+212 5 24 43 32 61",
+    "type": "cafe",
+    "website": "https://groupe-ladresse.com/contact/",
+    "sourceType": "official",
+    "note": "Café-restaurant with pastries, breakfast and dinner; this is the Guéliz branch, not Jemaa el-Fna."
+  },
+  {
+    "name": "Mizaan",
+    "id": "28129414",
+    "address": "255 avenue Mohammed V, Marrakech, Morocco",
+    "hours": "Friday 12:00-02:00, Monday 12:00-01:00, Saturday 12:00-02:00, Sunday 12:00-01:00, Thursday 12:00-02:00, Tuesday 12:00-01:00, Wednesday 12:00-01:00",
+    "phone": "+212 5 24 43 95 60",
+    "type": "restaurantbar",
+    "website": "https://www.mizaan-marrakech.com/contact",
+    "sourceType": "official",
+    "note": "Contemporary Moroccan fusion and sharing plates, cocktails, lunch and dinner."
+  },
+  {
+    "name": "Grand Café de la Poste",
+    "id": "1119627",
+    "address": "Angle boulevard El Mansour Eddahbi et avenue Imam Malik, Marrakech, Morocco",
+    "hours": "Friday 09:00-01:00, Monday 09:00-01:00, Saturday 09:00-01:00, Sunday 09:00-01:00, Thursday 09:00-01:00, Tuesday 09:00-01:00, Wednesday 09:00-01:00",
+    "phone": "+212 5 24 43 30 38",
+    "type": "brasserie",
+    "website": "https://www.grandcafedelaposte.restaurant/",
+    "sourceType": "official",
+    "note": "Historic brasserie dating back to the 1920s, restored by Studio KO."
+  },
+  {
+    "name": "Azar",
+    "id": "1605469",
+    "address": "Rue de Yougoslavie (angle boulevard Hassan II), Marrakech, Morocco",
+    "hours": "Friday 19:00-01:00, Monday 19:00-01:00, Saturday 19:00-01:00, Sunday 19:00-01:00, Thursday 19:00-01:00, Tuesday 19:00-01:00, Wednesday 19:00-01:00",
+    "phone": "+212 5 24 43 09 20",
+    "type": "dinnershow",
+    "website": "https://www.azarmarrakech.com/en/contact",
+    "sourceType": "official",
+    "email": "contact@azar-marrakech.com",
+    "note": "Moroccan and Lebanese dinner with oriental show and cocktails.",
+    "officialHours": true
+  },
+  {
+    "name": "Amandine – Liberté",
+    "id": "2372150",
+    "address": "6 rue de la Liberté, Marrakech, Morocco",
+    "hours": "Sunday 08:00-20:00, Monday 08:00-20:00, Tuesday 08:00-20:00, Wednesday 08:00-20:00, Thursday 08:00-20:00, Friday 08:00-20:00, Saturday 08:00-20:00",
+    "phone": "+212 5244-35683",
+    "type": "bakery",
+    "website": "https://www.amandinemarrakech.com/",
+    "sourceType": "official",
+    "note": "French and Moroccan pâtisserie; separate from the El Beqal branch."
+  },
+  {
+    "name": "Monquotidien Guéliz",
+    "id": "9858090",
+    "address": "41–43 rue de Yougoslavie, Marrakech, Morocco",
+    "hours": "Friday 07:00-23:00, Monday 07:00-23:00, Saturday 07:00-23:00, Sunday 07:00-23:00, Thursday 07:00-23:00, Tuesday 07:00-23:00, Wednesday 07:00-23:00",
+    "phone": "+212 5 24 42 00 88",
+    "type": "bakerycafe",
+    "website": "https://monquotidien.ma/restaurant",
+    "sourceType": "official",
+    "note": "Bakery, pastry shop and restaurant; this branch is on rue de Yougoslavie.",
+    "officialHours": true
+  },
+  {
+    "name": "Bagatelle",
+    "id": "1097815",
+    "address": "103 rue de Yougoslavie, Marrakech, Morocco",
+    "hours": "Friday 12:00-15:00, Friday 19:00-23:00, Monday 12:00-15:00, Monday 19:00-23:00, Saturday 12:00-15:00, Saturday 19:00-23:00, Sunday 12:00-16:00, Sunday 19:00-23:00, Thursday 12:00-15:00, Thursday 19:00-23:00, Tuesday 12:00-15:00, Tuesday 19:00-23:00, Wednesday 12:00-15:00, Wednesday 19:00-23:00",
+    "phone": "+212 5 24 43 02 74",
+    "type": "brasserie",
+    "website": "https://www.restaurant-bagatelle-marrakech.com/",
+    "sourceType": "official",
+    "note": "French brasserie founded in 1949."
+  },
+  {
+    "name": "Les Négociants",
+    "id": "12092994",
+    "address": "112 Angle Mohammed V, Bd Mohamed Zerktouni, Marrakesh 40000, Morocco",
+    "hours": "Friday 08:00-00:00, Monday 08:00-00:00, Saturday 08:00-00:00, Sunday 08:00-00:00, Thursday 08:00-00:00, Tuesday 08:00-00:00, Wednesday 08:00-00:00",
+    "phone": "+212 5 24 42 23 45",
+    "type": "cafe"
+  },
+  {
+    "name": "Amal – Centre Guéliz",
+    "id": "4209997",
+    "address": "Rue Allal Ben Ahmed, Marrakech, Morocco",
+    "hours": "Friday 12:00-15:30, Monday 12:00-15:00, Saturday 12:00-15:00, Thursday 12:00-15:00, Tuesday 12:00-15:00, Wednesday 12:00-15:00",
+    "phone": "+212 5 24 44 68 96",
+    "type": "socialrestaurant",
+    "website": "https://www.amalnonprofit.org/fr/gueliz.html",
+    "sourceType": "official",
+    "note": "Lunch restaurant run as a vocational training programme for women; seasonal Moroccan cooking."
+  },
+  {
+    "name": "Y’A HABBIBI MARRAKECH - Restaurant marocain",
+    "id": "ChIJB8ctMADvrw0Rdl-WnxfgwQk",
+    "address": "Imm Calavon angle rue Loubnane, Rue de la Liberté, Marrakech, Morocco",
+    "hours": "Friday 10:00-00:30, Monday 10:00-00:30, Saturday 10:00-00:30, Sunday 10:00-00:30, Thursday 10:00-00:30, Tuesday 10:00-00:30, Wednesday 10:00-00:30",
+    "phone": "+212 6 37 56 61 40",
+    "type": "moroccan"
+  },
+  {
+    "name": "Pensée Café & Restaurant",
+    "id": "23802663",
+    "address": "Stars Hotel & Spa, Angle rue sebou, Rue Ouadi Naffis, Marrakesh 40000, Morocco",
+    "hours": "Friday 07:00-00:30, Monday 07:00-00:30, Saturday 07:00-00:30, Sunday 07:00-00:30, Thursday 07:00-00:30, Tuesday 07:00-00:30, Wednesday 07:00-00:30",
+    "phone": "+212 6 63 30 89 77",
+    "type": "cafe"
+  },
+  {
+    "name": "Stars Hotel & Spa",
+    "id": "21289829",
+    "address": "Angle rue Sebou et rue Oued Nfis, Marrakech, Morocco",
+    "phone": "+212 5 24 43 72 76",
+    "type": "hotelspa",
+    "website": "https://www.starshotelmarrakech.com/contact/",
+    "sourceType": "official",
+    "note": "Reception 24 hours; check-in from 15:00, check-out before 12:00.",
+    "hours": null
+  },
+  {
+    "name": "Diwane Hotel & Spa",
+    "id": "503024",
+    "address": "24 Rue Yougoslavie, Marrakech 40000, Morocco",
+    "phone": "+212 5 24 43 22 16",
+    "type": "hotelspa",
+    "hours": null
+  },
+  {
+    "name": "Bab Hotel",
+    "id": "1480453",
+    "address": "Angle boulevard Mansour Eddahbi et rue Mohammed El Beqal, Marrakech, Morocco",
+    "phone": "+212 5 24 43 52 50",
+    "type": "boutiquehotel",
+    "hours": null
+  },
+  {
+    "name": "Hôtel et appart hôtel Les Ambassadeurs Marrakech",
+    "id": "10171240",
+    "address": "Avenue Mohamed V Angle Bld Al Khattabi et, Rue Ibn Aicha، Marrakesh 40000, Morocco",
+    "phone": "+212 5 24 45 64 50",
+    "type": "aparthotel",
+    "hours": null
+  },
+  {
+    "name": "AyaSuites",
+    "id": "34047735",
+    "address": "Rue Abi Hanifa, Marrakech, Morocco",
+    "phone": "+212 5 24 44 83 68",
+    "type": "aparthotel",
+    "website": "https://ayasuites.com/contact/",
+    "sourceType": "official",
+    "email": "contact@ayasuites.ma",
+    "note": "Private apartments and boutique-hotel services.",
+    "hours": null
+  },
+  {
+    "name": "Ari boutique hôtel",
+    "id": "25180443",
+    "address": "Ari boutique Hôtel, Propriété Suzzane, Bd Moulay Rachid, Marrakech 40000, Morocco",
+    "phone": "+212 5 24 33 90 90",
+    "type": "boutiquehotel",
+    "hours": null
+  },
+  {
+    "name": "Fashion Hotel",
+    "id": "649946",
+    "address": "45 avenue Hassan II, Marrakech, Morocco",
+    "phone": "+212 5 24 43 43 26",
+    "type": "hotelspa",
+    "website": "https://fashionhotel.ma/en/services-conciergerie/",
+    "sourceType": "official",
+    "note": "Hotel concierge, transfers and excursions.",
+    "hours": null
+  },
+  {
+    "name": "Hôtel Racine",
+    "id": "10351177",
+    "address": "Angle rue Oum Errabia et rue Ibn Atya, Marrakech, Morocco",
+    "hours": "Friday open 24 hours, Monday open 24 hours, Saturday open 24 hours, Sunday open 24 hours, Thursday open 24 hours, Tuesday open 24 hours, Wednesday open 24 hours",
+    "phone": "+212 5 24 37 92 21",
+    "type": "hotel"
+  },
+  {
+    "name": "Librairie Booklore - Marrakech",
+    "id": "ChIJe_1G3g_vrw0Ro7Vt3yFu4Uc",
+    "address": "96 Rue Mohammed el Beqal, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-18:00, Monday 10:00-18:00, Saturday 10:00-18:00, Sunday 10:00-16:00, Thursday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00",
+    "phone": "+212 5 24 45 87 13",
+    "type": "bookshop"
+  },
+  {
+    "name": "Comptoir des Mines Galerie",
+    "id": "ChIJdTh_4pHurw0R04m9Uimmhm8",
+    "address": "62, angle rue de la Liberté et rue de Yougoslavie, Marrakech, Morocco",
+    "hours": "Friday 10:00-13:00, Friday 15:00-18:30, Saturday 10:00-13:00, Saturday 15:00-18:30, Thursday 10:00-13:00, Thursday 15:00-18:30, Tuesday 10:00-13:00, Tuesday 15:00-18:30, Wednesday 10:00-13:00, Wednesday 15:00-18:30",
+    "phone": "+212 6 88 14 60 74",
+    "type": "gallery",
+    "website": "https://cmgmarrakech.com/",
+    "sourceType": "official",
+    "note": "Contemporary art in an Art Deco building."
+  },
+  {
+    "name": "L’BLASSA Art Space",
+    "id": "26389201",
+    "address": "38 rue Tariq Bnou Ziad, immeuble n°3, Marrakech, Morocco",
+    "hours": "Friday 10:00-18:00, Monday 10:00-18:00, Saturday 10:00-18:00, Thursday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00",
+    "phone": "+212 6 67 68 85 17",
+    "type": "gallery",
+    "website": "https://lblassa.art/",
+    "sourceType": "official",
+    "note": "Contemporary art exhibitions and pop-up shows."
+  },
+  {
+    "name": "Librairie Chatr",
+    "id": "ChIJkSyMjJDurw0RVQHJI_MGbyo",
+    "address": "19-21 Av. Mohammed V, Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-12:00, Friday 15:00-20:00, Monday 09:00-13:00, Monday 15:00-20:00, Saturday 09:00-13:00, Saturday 16:00-20:00, Thursday 09:00-13:00, Thursday 15:00-20:00, Tuesday 09:00-13:00, Tuesday 15:00-20:00, Wednesday 09:00-13:00, Wednesday 15:00-20:00",
+    "phone": "+212 5 24 44 79 97",
+    "type": "stationery"
+  },
+  {
+    "name": "Loft Art Gallery Marrakech",
+    "id": "ChIJM-Jv7pPvrw0RevdvAo4nAIY",
+    "address": "60 boulevard El Mansour Eddahbi, Marrakech, Morocco",
+    "hours": "Friday 10:00-13:00, Friday 15:00-19:00, Monday 15:00-19:00, Saturday 10:00-13:00, Saturday 15:00-19:00, Thursday 10:00-13:00, Thursday 15:00-19:00, Tuesday 10:00-13:00, Tuesday 15:00-19:00, Wednesday 10:00-13:00, Wednesday 15:00-19:00",
+    "phone": "+212 6 66 67 89 83",
+    "type": "gallery",
+    "website": "https://www.loftartgallery.net/en/contact/",
+    "sourceType": "official",
+    "email": "contact@loftartgallery.net",
+    "note": "Contemporary art gallery with sister gallery in Casablanca."
+  },
+  {
+    "name": "Galerie Noir sur Blanc",
+    "id": "ChIJW9gn35Hurw0RN_MHhloqbHs",
+    "address": "48 rue de Yougoslavie, immeuble Adam Plaza, 1er étage, Marrakech, Morocco",
+    "hours": null,
+    "phone": "+212 5 24 42 24 16",
+    "type": "gallery",
+    "website": "https://artmena.com/galleries/galerie-noir-sur-blanc",
+    "sourceType": "editorial",
+    "note": "Moroccan and international contemporary art."
+  },
+  {
+    "name": "Musée MACMA",
+    "id": "9850986",
+    "address": "Passage Gandhouri, 61 rue de Yougoslavie, Marrakech, Morocco",
+    "hours": "Friday 10:00-19:00, Monday 10:00-19:00, Saturday 10:00-19:00, Sunday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
+    "phone": "+212 5 25 15 78 53",
+    "type": "museum",
+    "website": "https://museemacma.com/a-propos-du-musee-macma/",
+    "sourceType": "official",
+    "note": "Moroccan-inspired photography, painting and sculpture."
+  },
+  {
+    "name": "Yahya Creation",
+    "id": "ChIJb0Tb25Hurw0Rx_zqaVDU--w",
+    "address": "61 Rue Yougoslavie, Marrakech 40000, Morocco",
+    "hours": "Friday 09:30-13:00, Friday 15:00-19:00, Monday 09:30-13:00, Monday 15:00-19:00, Saturday 09:30-13:00, Saturday 15:00-19:00, Thursday 09:30-13:00, Thursday 15:00-19:00, Tuesday 09:30-13:00, Tuesday 15:00-19:00, Wednesday 09:30-13:00, Wednesday 15:00-19:00",
+    "phone": "+212 5 24 42 27 76",
+    "type": "gallery"
+  },
+  {
+    "name": "Goworking Marrakech",
+    "id": "ChIJ0aY8dhbvrw0RwiLirDttGrs",
+    "address": "61 rue de Yougoslavie, immeuble Ghandouri, 3e étage, Marrakech, Morocco",
+    "hours": null,
+    "phone": "+212 6 48 91 32 84",
+    "type": "cowork",
+    "website": "https://goworking.ma/en/contactez-nous/",
+    "sourceType": "official",
+    "email": "contact@goworking.ma",
+    "note": "Shared workspace; contact directly for availability."
+  },
+  {
+    "name": "Dune Training",
+    "id": "33011923",
+    "address": "60 avenue Mohammed V, résidence City Bureaux, 1er étage, Marrakech, Morocco",
+    "hours": null,
+    "phone": "+212 6 66 40 29 25",
+    "type": "gym",
+    "website": "https://dune.training/en/contact",
+    "sourceType": "official",
+    "note": "HYROX and coached group sessions, strength training and open gym."
+  },
+  {
+    "name": "Bloom House",
+    "id": "25578291",
+    "address": "20 rue du Capitaine Arrigui, Marrakech, Morocco",
+    "hours": "Friday 08:30-19:30, Monday 08:30-19:30, Saturday 08:30-19:30, Thursday 08:30-19:30, Tuesday 08:30-19:30, Wednesday 08:30-19:30",
+    "phone": "+212 7 53 14 39 01",
+    "type": "wellnesscowork",
+    "website": "https://www.bloomhousemarrakech.com/fr/bloom-workspace.htm",
+    "sourceType": "official",
+    "note": "Workspace, terrace, yoga and Pilates studio."
+  },
+  {
+    "name": "Canal Forme & Sakina",
+    "id": "1566651",
+    "address": "53 Rue Abou Bakr Seddiq, Marrakesh 40000, Morocco",
+    "hours": "Friday 07:00-22:00, Monday 07:00-22:00, Saturday 09:00-21:00, Sunday 09:00-13:00, Thursday 07:00-22:00, Tuesday 07:00-22:00, Wednesday 07:00-22:00",
+    "phone": "+212 5 24 33 95 80",
+    "type": "gymspa"
+  },
+  {
+    "name": "L’BLASSA Coworking",
+    "id": "ChIJz_tHPD7vrw0RMGDUe_fzq4I",
+    "address": "38 rue Tariq Bnou Ziad, immeuble n°4, Marrakech, Morocco",
+    "hours": "Friday 08:00-21:00, Monday 08:00-21:00, Saturday 08:00-21:00, Thursday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00",
+    "phone": "+212 6 68 39 18 70",
+    "type": "cowork",
+    "website": "https://lblassa.com/",
+    "sourceType": "official",
+    "note": "Flexible coworking, meeting room and events space."
+  },
+  {
+    "name": "CWC Hub Coworking & Consulting",
+    "id": "ChIJIWj-P7nvrw0RwFyAdoDr4bs",
+    "address": "96 Rue Mohammed el Beqal, Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-19:00, Monday 09:00-19:00, Thursday 09:00-19:00, Tuesday 09:00-19:00, Wednesday 09:00-19:00",
+    "phone": "+212 7 67 40 90 10",
+    "type": "cowork"
+  },
+  {
+    "name": "ZONEAIR Original Fitness",
+    "id": "27801801",
+    "address": "RDC RESIDENCE FAJWA à coté de restaurant Ferkous, Av. Hassan II, Marrakesh, Morocco",
+    "hours": "Friday 07:00-23:00, Monday 07:00-23:00, Saturday 07:00-23:00, Sunday 09:00-20:00, Thursday 07:00-23:00, Tuesday 07:00-23:00, Wednesday 07:00-23:00",
+    "phone": "+212 5 24 20 10 30",
+    "type": "gym"
+  },
+  {
+    "name": "The Gym Factory Marrakech",
+    "id": "ChIJX-N5wQ3vrw0RoYF7mo_BLAc",
+    "address": "rue yougoslavie, Marrakech 40000, Morocco",
+    "hours": "Friday 07:00-23:00, Monday 07:00-23:00, Saturday 09:00-18:00, Sunday 10:00-14:00, Thursday 07:00-23:00, Tuesday 07:00-23:00, Wednesday 07:00-23:00",
+    "phone": "+212 7 17 02 91 56",
+    "type": "gym"
+  },
+  {
+    "name": "Cowork’Skech",
+    "id": "ChIJhSnnWgDvrw0Rqq5d4Gyyv9s",
+    "address": "5 rue de Syrie, centre d’affaires Eden, bureau 29, 4e étage, Marrakech, Morocco",
+    "hours": "Friday 08:00-21:00, Monday 08:00-21:00, Saturday 08:00-21:00, Thursday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00",
+    "phone": "+212 6 17 35 31 95",
+    "type": "cowork"
+  },
+  {
+    "name": "Fitlife",
+    "id": "ChIJfSTxdo7urw0Rl-k71NorM0s",
+    "address": "Bd el Mansour Eddahbi, Marrakech 40130, Morocco",
+    "hours": "Friday 07:00-22:00, Monday 07:00-22:00, Saturday 07:00-22:00, Sunday 10:00-21:00, Thursday 07:00-22:00, Tuesday 07:00-22:00, Wednesday 07:00-22:00",
+    "type": "gym"
+  },
+  {
+    "name": "Laforain Immobilier",
+    "id": "ChIJLwddl4_vrw0RjCDTyeVDxtE",
+    "address": "n°, Espace Guéliz, Guéliz 5ème étage, Bureau 44, 23 Av. Yacoub El Mansour, Marrakesh 40000, Morocco",
+    "hours": "Friday 09:00-18:00, Monday 09:00-18:00, Thursday 09:00-18:00, Tuesday 09:00-18:00, Wednesday 09:00-18:00",
+    "phone": "+212 6 43 45 17 84",
+    "type": "agency"
+  },
+  {
+    "name": "Les Tailleurs de l'Immobilier",
+    "id": "ChIJ2bkzozDhEoMR8gu5x7OD0LY",
+    "address": "60 Rue Sourya, Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-20:00, Monday 09:00-20:00, Saturday 09:00-16:00, Thursday 09:00-20:00, Tuesday 09:00-20:00, Wednesday 09:00-20:00",
+    "phone": "+212 6 02 52 54 90",
+    "type": "agency"
+  },
+  {
+    "name": "Promo Immo",
+    "id": "ChIJfRZLzJHurw0RUgEdW60vGzk",
+    "address": "Boulevard Mohamed Zerktouni, immeuble 35/36, bureau 9, Marrakech, Morocco",
+    "hours": "Friday 09:30-18:30, Monday 09:30-18:30, Saturday 10:00-14:00, Thursday 09:30-18:30, Tuesday 09:30-18:30, Wednesday 09:30-18:30",
+    "phone": "+212 6 88 88 85 35",
+    "type": "agencycommercial"
+  },
+  {
+    "name": "Le Meurice Immobilier",
+    "id": "ChIJkUdj4wDvrw0RUHa6xqJk8uQ",
+    "address": "Avenue Mohammed V, centre d’affaires AlMajid, 2e étage, bureau 10, Marrakech, Morocco",
+    "hours": "Friday 09:00-13:00, Friday 15:00-19:00, Monday 09:00-13:00, Monday 15:00-19:00, Saturday 09:00-12:30, Thursday 09:00-13:00, Thursday 15:00-19:00, Tuesday 09:00-13:00, Tuesday 15:00-19:00, Wednesday 09:00-13:00, Wednesday 15:00-19:00",
+    "phone": "+212 6 61 08 20 71",
+    "type": "agency"
+  },
+  {
+    "name": "NYBC Properties",
+    "id": "ChIJF4LSunrvrw0Riiiu69ZXJAQ",
+    "address": "6 Rue de la Liberté, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-18:00, Monday 13:00-18:00, Saturday 10:00-18:00, Thursday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00",
+    "phone": "+212 6 60 13 01 30",
+    "type": "agency"
+  },
+  {
+    "name": "Ryad plus immo",
+    "id": "ChIJY0hQn0Purw0RseMgY_-IITE",
+    "address": "5éme étage Bureau 54, Résidence Hamdane, Av. Hassan II, Marrakesh 40000, Morocco",
+    "hours": "Friday 09:00-18:00, Monday 09:00-18:00, Saturday 09:00-13:00, Thursday 09:00-18:00, Tuesday 09:00-18:00, Wednesday 09:00-18:00",
+    "phone": "+212 6 38 62 80 38",
+    "type": "agency"
+  },
+  {
+    "name": "Guy Hoquet",
+    "id": "ChIJMQigRInurw0RqB7jLe2x8wY",
+    "address": "Marraakech Plaza C3D1, Place du 16 Novembre، Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-13:00, Friday 15:00-19:00, Monday 09:00-13:00, Monday 15:00-19:00, Saturday 09:00-13:00, Thursday 09:00-13:00, Thursday 15:00-19:00, Tuesday 09:00-13:00, Tuesday 15:00-19:00, Wednesday 09:00-13:00, Wednesday 15:00-19:00",
+    "phone": "+212 5 24 44 64 23",
+    "type": "agency"
+  },
+  {
+    "name": "Celestia Invest",
+    "id": "ChIJ0fkRKVXrdYcRZyLQYzCSIZ0",
+    "address": "3éme étage, plateau n34, Business Center Building, 29 Rue Ibn Aïcha, Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-22:00, Monday 09:00-22:00, Saturday 09:00-22:00, Thursday 09:00-22:00, Tuesday 09:00-22:00, Wednesday 09:00-22:00",
+    "phone": "+212 6 88 10 72 70",
+    "type": "agency"
+  },
+  {
+    "name": "Carrefour Market Gourmet Carré Eden",
+    "id": "ChIJQQqzWI7urw0R1LRFdGg7bi0",
+    "address": "Centre commerciale Carré Eden, Carrefour Market Carré Eden, Boulevard Mohammed V, Marrakesh, Morocco",
+    "hours": "Friday 09:00-23:00, Monday 09:00-23:00, Saturday 09:00-23:00, Sunday 09:00-23:00, Thursday 09:00-23:00, Tuesday 09:00-23:00, Wednesday 09:00-23:00",
+    "phone": "+212 80-0000003",
+    "type": "supermarket"
+  },
+  {
+    "name": "Carré Eden Shopping Center",
+    "id": "ChIJ9108XI7urw0RgJ6GxNYYR-Y",
+    "address": "Avenue Mohammed V, Marrakech, Morocco",
+    "hours": "Friday 10:00-22:00, Monday 10:00-22:00, Saturday 10:00-23:00, Sunday 10:00-23:00, Thursday 10:00-22:00, Tuesday 10:00-22:00, Wednesday 10:00-22:00",
+    "type": "mall",
+    "website": "https://carreedenshoppingcenter.ma/",
+    "sourceType": "official",
+    "note": "Shopping centre spread across three floors, built on the former Marché Central site."
+  },
+  {
+    "name": "Centre commercial du 16 Novembre",
+    "id": "ChIJm0He94vurw0Rakkc7ZFuauw",
+    "address": "JXMV+83C, Marrakesh 40000, Morocco",
+    "hours": "Friday 09:30-20:30, Monday 09:30-20:30, Saturday 09:30-20:30, Sunday 09:30-20:30, Thursday 09:30-20:30, Tuesday 09:30-20:30, Wednesday 09:30-20:30",
+    "type": "mall"
+  },
+  {
+    "name": "Marrakech Plaza",
+    "id": "ChIJe58cZYrurw0RmmbO7tQYGQU",
+    "address": "Rue el Imam Malik, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-23:00, Monday 10:00-23:00, Saturday 10:00-23:00, Sunday 10:00-23:00, Thursday 10:00-23:00, Tuesday 10:00-23:00, Wednesday 10:00-23:00",
+    "phone": "+212 6 61 37 39 58",
+    "type": "mall"
+  },
+  {
+    "name": "Marché Couvert Central",
+    "id": "ChIJq6qq_Yvurw0RDq4GysosCnA",
+    "address": "JXMR+8V7، Place du 16 Novembre, Marrakesh 40000, Morocco",
+    "type": "market",
+    "hours": null
+  },
+  {
+    "name": "La Trattoria",
+    "id": "1097835",
+    "address": "179 rue Mohammed El Beqal, Marrakech, Morocco",
+    "hours": "Friday 12:00-23:00, Monday 18:00-23:00, Saturday 12:00-23:00, Sunday 12:00-23:00, Thursday 12:00-23:00, Tuesday 12:00-23:00, Wednesday 12:00-23:00",
+    "phone": "+212 5 24 43 26 41",
+    "type": "italian",
+    "website": "https://www.latrattoriamarrakech.com/fr/",
+    "sourceType": "official",
+    "note": "Italian restaurant with reservation available online."
+  },
+  {
+    "name": "Sahbi Sahbi",
+    "id": "25230257",
+    "address": "37 boulevard El Mansour Eddahbi, Marrakech, Morocco",
+    "hours": "Friday 18:30-01:00, Monday 18:30-01:00, Saturday 18:30-01:00, Sunday 18:30-01:00, Thursday 18:30-01:00, Tuesday 18:30-01:00, Wednesday 18:30-01:00",
+    "phone": "+212 6 62 68 23 12",
+    "type": "moroccan",
+    "website": "https://www.sahbisahbi.com/",
+    "sourceType": "official",
+    "note": "Moroccan cooking prepared by a team of women in an open kitchen."
+  },
+  {
+    "name": "Amandine – El Beqal",
+    "id": "ChIJF9ddk5Hurw0RQC-ui2M5lnc",
+    "address": "177 rue Mohammed El Beqal, Marrakech, Morocco",
+    "hours": "Friday 08:00-20:00, Monday 08:00-20:00, Saturday 08:00-20:00, Thursday 08:00-20:00, Tuesday 08:00-20:00, Wednesday 08:00-20:00",
+    "phone": "+212 5 24 43 56 83",
+    "type": "bakery",
+    "website": "https://www.amandinemarrakech.com/",
+    "sourceType": "official",
+    "note": "French and Moroccan pastry; this is the El Beqal boutique."
+  },
+  {
+    "name": "Davinci Dental Clinic",
+    "id": "ChIJIUQiOQDvrw0R37tLYdDovm0",
+    "address": "2 N3, Miramas, Bd Abdelkrim Al Khattabi, Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-19:00, Monday 09:00-19:00, Saturday 09:00-14:00, Thursday 09:00-19:00, Tuesday 09:00-19:00, Wednesday 09:00-19:00",
+    "phone": "+212 5 24 42 21 72",
+    "type": "dentist"
+  },
+  {
+    "name": "Palacio Pharmacy Marrakech",
+    "id": "ChIJ_znCkpHurw0R9WV5smrT7UE",
+    "address": "183 Rue Mohammed el Beqal, Marrakech 40000, Morocco",
+    "hours": "Friday 09:00-22:00, Monday 09:00-20:30, Saturday 09:00-22:00, Thursday 09:00-20:40, Tuesday 09:00-20:30, Wednesday 09:00-20:30",
+    "phone": "+212 6 61 65 80 49",
+    "type": "pharmacy"
+  },
+  {
+    "name": "Clinique Guéliz",
+    "id": "ChIJAWNULQDvrw0RJ15BtH6Fbvc",
+    "address": "5 boulevard Moulay Rachid, Marrakech, Morocco",
+    "hours": null,
+    "phone": "+212 6 70 09 80 81",
+    "type": "clinic",
+    "website": "https://clinique-gueliz.ma/contacts/",
+    "sourceType": "official",
+    "email": "contact@clinique-gueliz.ma",
+    "note": "Multidisciplinary clinic; imaging, general surgery, maternity and gynaecology; emergency service advertised 24/7."
+  },
+  {
+    "name": "Marrakech Dental Clinic",
+    "id": "ChIJq9PyO5Hurw0RJEJhrX2fFEQ",
+    "address": "Angle Rue El Moukawama et Rue du Capitaine Arrigui Residence Hanane Apt 6 Imm B, Marrakesh 40000, Morocco",
+    "hours": "Friday 09:00-17:00, Monday 09:00-17:00, Saturday 09:00-12:00, Thursday 09:00-17:00, Tuesday 09:00-17:00, Wednesday 09:00-17:00",
+    "phone": "+212 5 24 43 09 84",
+    "type": "dentist"
+  },
+  {
+    "name": "Marroccia beauty salon",
+    "id": "ChIJAxAr6ee7bYYRZLoT3fzVbyU",
+    "address": "PLAZA Centre Commercial et Résidentiel Du 16 Novembre, Rue el Imam Malik, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-22:00, Monday 10:00-22:00, Saturday 10:00-22:00, Sunday 10:00-22:00, Thursday 10:00-22:00, Tuesday 10:00-22:00, Wednesday 10:00-22:00",
+    "phone": "+212 6 69 73 37 36",
+    "type": "salon"
+  },
+  {
+    "name": "Metamorfose Marrakech",
+    "id": "24022395",
+    "address": "Place du 16 Novembre, Marrakesh 40000, Morocco",
+    "hours": "Friday 10:00-22:00, Monday 10:00-22:00, Saturday 10:00-22:00, Sunday 10:00-22:00, Thursday 10:00-22:00, Tuesday 10:00-22:00, Wednesday 10:00-22:00",
+    "phone": "+212 6 10 92 17 54",
+    "type": "salon"
+  },
+  {
+    "name": "Orelia Spa & Beauty",
+    "id": "25247536",
+    "address": "Stars Hotel & Spa, Angle rue sebou et, Rue Ouadi Naffis, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-22:00, Monday 10:00-22:00, Saturday 10:00-22:00, Sunday 10:00-22:00, Thursday 10:00-22:00, Tuesday 10:00-22:00, Wednesday 10:00-22:00",
+    "phone": "+212 6 60 77 19 49",
+    "type": "spa"
+  },
+  {
+    "name": "Zine O'zine Salon & SPA Marrakech",
+    "id": "ChIJnQAghYvurw0Rv2vX4coV_80",
+    "address": "Résidence yasmine, N°6 Av. Yacoub El Marini, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-20:00, Monday 10:00-20:00, Saturday 10:00-20:00, Sunday 10:00-20:00, Thursday 10:00-20:00, Tuesday 10:00-20:00, Wednesday 10:00-20:00",
+    "phone": "+212 6 61 36 22 46",
+    "type": "salonspa"
+  },
+  {
+    "name": "Salon CHRIS",
+    "id": "13395942",
+    "address": "Résidence El Harti, 22 Av. Yacoub El Marini, Marrakech 40020, Morocco",
+    "hours": "Friday 09:30-13:00, Friday 15:00-19:00, Monday 14:30-19:00, Saturday 09:30-13:00, Saturday 15:00-19:00, Thursday 09:30-13:00, Thursday 15:00-19:00, Tuesday 09:30-13:00, Tuesday 15:00-19:00, Wednesday 09:30-13:00, Wednesday 15:00-19:00",
+    "phone": "+212 5 24 43 14 13",
+    "type": "salon"
+  },
+  {
+    "name": "Baan Thai institut",
+    "id": "2647134",
+    "address": "Angle Avenue Mohamed 5 et Rue Oum Errabia, Résidence Les Jasmins Apt No. 13, 4ème étage, Guéliz, Marrakech 40000 Maroc",
+    "hours": "Sunday 10:00-23:00, Monday 10:00-23:00, Tuesday 10:00-23:00, Wednesday 10:00-23:00, Thursday 10:00-23:00, Friday 10:00-23:00, Saturday 10:00-23:00",
+    "phone": "+212 5244-33304",
+    "type": "spa"
+  },
+  {
+    "name": "Some Slowconcept",
+    "id": "ChIJyYp1DY7urw0RFgsrjMeY8oI",
+    "address": "76 Bd el Mansour Eddahbi, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-19:00, Saturday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
+    "phone": "+212 6 66 01 64 32",
+    "type": "homestore"
+  },
+  {
+    "name": "KITEA Classique Guéliz",
+    "id": "ChIJtZo4O47urw0RQnWACrCmov4",
+    "address": "183 avenue Mohammed V, Marrakech, Morocco",
+    "hours": "Friday 09:00-21:00, Monday 09:00-21:00, Saturday 09:00-21:00, Sunday 10:00-21:00, Thursday 09:00-21:00, Tuesday 09:00-21:00, Wednesday 09:00-21:00",
+    "phone": "+212 80-2008002",
+    "type": "furniture",
+    "website": "https://www.kitea.com/kcma.html/",
+    "sourceType": "official",
+    "note": "Home and office furniture, bedding and decoration."
+  },
+  {
+    "name": "Sook Paris",
+    "id": "ChIJwUrJMJfvrw0RkXVBNRomtdU",
+    "address": "Rue des Vieux Marrakchis, Marrakech, Morocco",
+    "hours": "Friday 10:00-19:00, Monday 10:00-19:00, Saturday 10:00-19:00, Sunday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
+    "phone": "+212 6 81 47 81 03",
+    "type": "boutique",
+    "website": "https://sook-paris.com/shops/",
+    "sourceType": "official",
+    "note": "Concept store with Sook Paris creations and selected local labels."
+  },
+  {
+    "name": "Marie Bastide",
+    "id": "ChIJ1Z6qvILvrw0R6C-mLl9IXCA",
+    "address": "32 Rue de la Liberté, Marrakech 40000, Morocco",
+    "hours": "Friday 10:00-19:00, Monday 10:00-19:00, Saturday 10:00-19:00, Sunday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
+    "phone": "+212 6 65 00 01 79",
+    "type": "giftshop"
+  },
+  {
+    "name": "Le Kilim",
+    "type": "cafe",
+    "address": "36 angle Tariq Bnou Ziad et rue de la Liberté, Marrakech, Morocco",
+    "website": "https://lekilim.com/",
+    "phone": "",
+    "email": "",
+    "note": "Modern bar-café with tapas, cocktails, terrace and occasional music/art events.",
+    "sourceType": "official",
+    "hours": "08:00-23:00"
+  },
+  {
+    "name": "Radisson Blu Marrakech Carré Eden",
+    "type": "hotelspa",
+    "address": "166–176 avenue Mohammed V, Marrakech, Morocco",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden",
+    "phone": "",
+    "email": "",
+    "note": "Urban hotel with Lila restaurant, spa, gym and meeting rooms.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "La Galerie 38",
+    "type": "gallery",
+    "address": "64 rue Tarik Ibn Ziad, Marrakech, Morocco",
+    "website": "https://www.lagalerie38.com/contact/",
+    "phone": "",
+    "email": "",
+    "note": "Marrakech branch of a contemporary art gallery with other locations in Casablanca and Paris.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "David Bloch Gallery",
+    "type": "gallery",
+    "address": "Rue de Yougoslavie, Marrakech, Morocco",
+    "website": "https://www.davidblochgallery.com/contact/",
+    "phone": "",
+    "email": "",
+    "note": "City-centre showroom, by appointment only.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "Lalla",
+    "type": "boutique",
+    "address": "35 boulevard El Mansour Eddahbi, Marrakech, Morocco",
+    "website": "https://shoplalla.com/fr/pages/stockists",
+    "phone": "",
+    "email": "",
+    "note": "Marrakech-designed bags and accessories.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "TZ Colab",
+    "type": "cowork",
+    "address": "Derrière le Cimetière Européen, Guéliz, Marrakech, Morocco",
+    "website": "https://tzcolab.com/contact/",
+    "phone": "+212 6 18 18 63 95",
+    "email": "contact@tzcolab.ma",
+    "note": "Coworking space advertising 24-hour access; check access conditions.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "AtelierKEL",
+    "type": "architecture",
+    "address": "7 rue de la Liberté, Marrakech, Morocco",
+    "website": "https://atelierkel.com/",
+    "phone": "",
+    "email": "",
+    "note": "Architecture, interior and urban design studio.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "Gainz Express",
+    "type": "gym",
+    "address": "15 rue Mohammed El Beqal, immeuble Clarisse, Marrakech, Morocco",
+    "website": "https://gainzexpress.ma/",
+    "phone": "",
+    "email": "",
+    "note": "Fitness studio; contact before visiting.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "BARNES Marrakech",
+    "type": "agency",
+    "address": "234 avenue Mohammed V, Marrakech, Morocco",
+    "website": "https://www.barnes-marrakech.com/en/contact-us/",
+    "phone": "+212 5 24 43 32 00",
+    "email": "contact@barnes-marrakech.com",
+    "note": "Luxury residential property sales and rentals; Marrakech office.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "BKS Immobilier",
+    "type": "agency",
+    "address": "212 avenue Mohammed V, résidence Elite, 2e étage, Marrakech, Morocco",
+    "website": "https://bks-immobilier.com/contactez-nous/",
+    "phone": "+212 5 27 43 60 76",
+    "email": "contact@bks-immobilier.com",
+    "note": "Real estate agency.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "Spa Gueliz",
+    "type": "spa",
+    "address": "50 rue Ibn Aïcha, immeuble 8, 2e étage, Marrakech, Morocco",
+    "website": "https://spagueliz.com/contact/",
+    "phone": "",
+    "email": "",
+    "note": "Traditional hammam and massage; see service details on the official site.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "Pharmacie du Guéliz",
+    "type": "pharmacy",
+    "address": "52 boulevard Moulay Rachid, près du cinéma Palace, Marrakech, Morocco",
+    "website": "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech/pharmacie/pharmacie-du-gueliz",
+    "phone": "+212 5 24 44 88 00",
+    "email": "",
+    "note": "Directory of the local pharmacy association.",
+    "sourceType": "association",
+    "hours": null
+  },
+  {
+    "name": "Clinique Ibn Tofail",
+    "type": "clinic",
+    "address": "6 rue Ibn Abdelmalik, quartier de l’Hôpital Guéliz, Marrakech, Morocco",
+    "website": "https://www.cliniqueibntofail.com/contactez-nous",
+    "phone": "",
+    "email": "",
+    "note": "Private clinic; contact the facility directly to confirm appointments and services.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "Jardin El Harti",
+    "type": "park",
+    "address": "Guéliz, près de la place du 16 Novembre, Marrakech, Morocco",
+    "website": "",
+    "phone": "",
+    "email": "",
+    "note": "Public garden.",
+    "sourceType": "landmark",
+    "hours": null
+  },
+  {
+    "name": "Théâtre Royal",
+    "type": "theatre",
+    "address": "Avenue de France, Marrakech, Morocco",
+    "website": "",
+    "phone": "",
+    "email": "",
+    "note": "Architectural landmark near the railway station.",
+    "sourceType": "landmark",
+    "hours": null
+  },
+  {
+    "name": "Gare de Marrakech",
+    "type": "station",
+    "address": "Avenue Hassan II, Marrakech, Morocco",
+    "website": "https://www.oncf.ma/",
+    "phone": "",
+    "email": "",
+    "note": "Railway station serving intercity trains.",
+    "sourceType": "official",
+    "hours": null
+  },
+  {
+    "name": "Jardin Majorelle",
+    "type": "garden",
+    "address": "Rue Yves Saint Laurent, quartier Majorelle, Marrakech, Morocco",
+    "website": "https://www.jardinmajorelle.com/",
+    "phone": "",
+    "email": "",
+    "note": "Botanical garden in neighbouring Majorelle; book via official website.",
+    "sourceType": "official",
+    "hours": null
+  }
+]
