@@ -390,6 +390,10 @@ def about_footer(s,j,u):
  s=re.sub(r'<footer\b[^>]*>.*?</footer>',patch,s,flags=re.S,count=1)
  # Homepage credits and old #about deep links remain functional. The anchor now navigates.
  s=re.sub(r"\$\('#about'\)\.addEventListener\('click',.*?;(?=\$\('#credits'\))",'',s,count=1,flags=re.S)
+ s=s.replace('Un projet éditorial indépendant consacré au quartier. Les informations sont une sélection initiale et peuvent évoluer. Vérifiez les horaires, tarifs et événements auprès des établissements.','Guéliz Marrakech, une initiative indépendante dédiée au quartier.')
+ s=s.replace('مشروع تحريري مستقل مخصص للحي. المعلومات مجموعة أولية قد تتغير. تحقق من المواعيد والأسعار والفعاليات مباشرة لدى المؤسسات.','كيليز مراكش، مبادرة مستقلة مخصصة للحي.')
+ s=s.replace('Un proyecto editorial independiente dedicado al barrio. La información es una selección inicial y puede cambiar. Consulta los horarios, precios y eventos con los establecimientos.','Guéliz Marrakech, una iniciativa independiente dedicada al barrio.')
+
  return s
 
 # Include Hotels in editorial nav; retain existing navigation and use current mobile collapse.

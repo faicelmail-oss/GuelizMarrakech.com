@@ -64,7 +64,8 @@ for j in range(4):
  s=re.sub(r'<script type="application/ld\+json">.*?</script>',lambda m:'<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=False).replace('</','<\\/')+'</script>',s,count=1,flags=re.S)
  body=f'<nav class="crumbs" aria-label="{e(["Fil d’Ariane","Breadcrumb","مسار التنقل","Ruta de navegación"][j])}"><a href="{homes[j]}">{["Accueil","Home","الرئيسية","Inicio"][j]}</a> <span aria-hidden="true">/</span> <span aria-current="page">{e(data["labels"][j])}</span></nav>'
  body+=f'<header class="about-hero"><div class="about-intro"><h1>{e(data["h1"][j])}</h1><p class="about-strap">{e(data["strap"][j])}</p><p class="about-lead">{e(data["lead"][j])}</p></div>{photo(j,"street")}</header>'
- for i,sec in enumerate(data['sections']):
+ for i in data.get('sectionOrder',[list(range(len(data['sections'])))]*4)[j]:
+  sec=data['sections'][i]
   paras=''.join(f'<p>{e(x)}</p>' for x in sec['paragraphs'][j]);refs=''
   if i==0:
    refs='<p class="about-historical">'+e(['Repères historiques :','Historical references:','مراجع تاريخية:','Referencias históricas:'][j])+' '+ ' · '.join(f'<a href="{url}" rel="noopener">{e(names[j])}</a>' for url,names in historical)+ '</p>'
