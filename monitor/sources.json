@@ -1,0 +1,74 @@
+[
+  {
+    "place": "cinema-le-colisee",
+    "url": "https://www.lecolisee.ma/programme",
+    "kind": "cinema_programme",
+    "hours": 6
+  },
+  {
+    "place": "cinema-le-colisee",
+    "url": "https://www.lecolisee.ma/prochainement",
+    "kind": "cinema_upcoming",
+    "hours": 24
+  },
+  {
+    "place": "cinema-le-colisee",
+    "url": "https://www.lecolisee.ma/infos-pratiques",
+    "kind": "cinema_practical",
+    "hours": 48
+  },
+  {
+    "place": "theatro-marrakech",
+    "url": "https://www.essaadi.com/theatro-night-club",
+    "kind": "nightclub_programme_candidate",
+    "hours": 24
+  },
+  {
+    "place": "comptoir-des-mines-galerie",
+    "url": "https://cmgmarrakech.com/",
+    "kind": "exhibitions",
+    "hours": 12
+  },
+  {
+    "place": "librairie-booklore-marrakech",
+    "url": "https://www.booklore.ma/evenements",
+    "kind": "calendar",
+    "hours": 12
+  },
+  {
+    "place": "loft-art-gallery-marrakech",
+    "url": "https://www.loftartgallery.net/exhibitions/",
+    "kind": "exhibitions",
+    "hours": 12
+  },
+  {
+    "place": "rotisserie-de-la-paix",
+    "url": "https://www.rotisseriedelapaix.com/",
+    "kind": "restaurant_programme",
+    "hours": 24
+  },
+  {
+    "place": "grand-cafe-de-la-poste",
+    "url": "https://www.grandcafedelaposte.restaurant/menu/",
+    "kind": "menu",
+    "hours": 24
+  },
+  {
+    "place": "zola-turkish-cuisine",
+    "url": "https://menu.zolamarrakech.com/",
+    "kind": "menu",
+    "hours": 24
+  },
+  {
+    "place": "azalai-urban-souk",
+    "url": "https://azalaiurbansouk.com/menu.php?lang=fr",
+    "kind": "menu",
+    "hours": 24
+  },
+  {
+    "place": "la-trattoria",
+    "url": "https://www.latrattoriamarrakech.com/fr/nos-menus/",
+    "kind": "menu",
+    "hours": 24
+  }
+]

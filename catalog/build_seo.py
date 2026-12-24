@@ -478,6 +478,8 @@ from local_updates import build as build_local_updates, news_sitemap
 news_entries=build_local_updates(ROOT,ORIGIN,read,write,meta,lg,setgraph,graph,new,data,indexed,lastmod)
 from smart_search import build as build_smart_search
 build_smart_search(ROOT,ORIGIN,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES,FEATURES,hotelinfo,DECISIONS,OFFERINGS,indexed,lastmod)
+from live_programmes import build as build_live_programmes
+build_live_programmes(ROOT,ORIGIN,read,write,data,new,indexed,graph,setgraph)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')
