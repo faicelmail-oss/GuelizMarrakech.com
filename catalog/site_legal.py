@@ -99,6 +99,7 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
  for key,paths in ROUTES.items():
   for j,u in enumerate(paths):
    title=TITLES[key][j];desc=META[key][j];mt=({'cookies':['Politique relative aux cookies','Cookie policy','سياسة ملفات تعريف الارتباط','Política de cookies'],'contact':['Contact et renseignements','Contact us','اتصل بنا','Contacto']}.get(key,TITLES[key])[j])+' | Guéliz Marrakech';s=read(ABOUT[j]);s=meta(s,mt,desc,u,paths);s=lg(s,j,paths)
+   s=re.sub(r'(<nav class="nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2].replace(' aria-current="page"','')+m[3],s,flags=re.S)
    for k,v in [('twitter:title',mt),('twitter:description',desc)]:s=re.sub(r'(<meta name="'+k+r'" content=")[^"]*(">)',lambda m:m[1]+e(v)+m[2],s)
    h=origin+u;g={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech'},{'@type':'ContactPage' if key=='contact' else 'WebPage','@id':h+'#webpage','url':h,'name':mt,'description':desc,'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'}}]};s=setgraph(s,g)
    sections=''.join(f'<section><h2>{e(t)}</h2><p>{e(b)}</p></section>' for t,b in P[key][j])
@@ -118,4 +119,4 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
    if key in ['privacy','terms','legal']:sections+=f'<p><a class="legal-action" href="{ROUTES["contact"][j]}">{e(TITLES["contact"][j])}</a></p>'
    if key=='cookies':sections+=f'<p><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
    body=f'<main id="main" class="wrap site-legal{chr(32)+"contact-page" if key=="contact" else ""}"><h1>{e(title)}</h1>{sections}</main>'
-   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=2"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'
+   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=3"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'
