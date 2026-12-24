@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       m.addTo(clusterLayer);
     }
   }
-  function select(row){const marker=markers.get(row.slug);if(!marker||!map)return;map.setView(marker.getLatLng(),map.getMaxZoom());clusters();if(!layer.hasLayer(marker))layer.addLayer(marker);marker.openPopup();}
+  function select(row){const marker=markers.get(row.slug);if(!marker||!map)return;map.setView(marker.getLatLng(),map.getMaxZoom(),{animate:false});clusters();if(!layer.hasLayer(marker))layer.addLayer(marker);marker.openPopup();}
   if(window.L){
     atlasBounds=L.latLngBounds(extent);
     map=L.map(el,{scrollWheelZoom:false,keyboard:true,zoomControl:true,zoomSnap:.25,zoomDelta:.75,maxZoom:17.5,maxBounds:atlasBounds.pad(.06),maxBoundsViscosity:1,attributionControl:true}).setView([31.633,-8.010],14);
@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     const compass=L.control({position:'topright'});compass.onAdd=()=>{const d=make('div','','atlas-compass');d.innerHTML='<span>'+words[3]+'</span><svg viewBox="0 0 30 42" aria-hidden="true"><path d="M15 2 26 35 15 27 4 35Z" fill="#324843" stroke="#fffdf3" stroke-width="1.5"/><path d="M15 2v25L4 35Z" fill="#c66d4e"/></svg>';return d;};compass.addTo(map);
     const reset=L.control({position:'bottomleft'});reset.onAdd=()=>{const b=make('button',words[1],'atlas-reset');b.type='button';L.DomEvent.disableClickPropagation(b);b.addEventListener('click',overview);return b;};reset.addTo(map);
     L.control.scale({position:'bottomright',imperial:false}).addTo(map);
-    map.on('zoomend moveend',clusters);overview();
+    map.on('zoomend',clusters);overview();
     window.addEventListener('resize',()=>{map.invalidateSize();clusters();});
   }else{el.textContent=ui[7];}
   function refresh(){let count=0,pins=0;const term=norm(search?.value.trim()),rating=stars?.value||'',visibleSlugs=new Set();
