@@ -511,7 +511,7 @@ from remove_archive_photos import build as remove_archive_photos
 remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 # Final shared rhythm layer: all canonical templates, after their component styles.
 for u in indexed:
- s=read(u);s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=1"></head>',1);write(u,s)
+ s=read(u);s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=2"></head>',1);write(u,s)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')

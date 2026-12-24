@@ -89,3 +89,11 @@ main.wrap.site-legal h2{margin-block:var(--rhythm-md) var(--rhythm-xs)}
  main.wrap.about-page>.about-section{padding-block:24px}
 }
 @media(pointer:coarse){footer.foot.institutional-footer .institutional-columns>div:not(.institutional-brand)>a{min-block-size:37px;padding-block:7px}}
+/* The four combined dining pages retain their own older editorial template. */
+body.section-page main.wrap:has(>.section-hero.archive-free){padding-block-end:var(--rhythm-section)}
+body.section-page main.wrap:has(>.section-hero.archive-free)>.section-hero .hero-copy{padding-block:var(--rhythm-md) var(--rhythm-lg)}
+body.section-page main.wrap:has(>.section-hero.archive-free)>.editorial-advice{margin-block:var(--rhythm-md) 0;padding:var(--rhythm-lg)}
+body.section-page main.wrap:has(>.section-hero.archive-free)>.section{padding-block:var(--rhythm-lg)}
+body.section-page main.wrap:has(>.section-hero.archive-free)>.category-hubs{padding-block:var(--rhythm-lg) 0}
+main.wrap.smart-search{padding-block:var(--rhythm-lg) var(--rhythm-section)}
+main.wrap.smart-search>header{margin-block-end:var(--rhythm-md)}
