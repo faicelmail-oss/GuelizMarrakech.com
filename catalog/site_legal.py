@@ -92,8 +92,12 @@ CONTACT_INTRO=[
  ('Get in touch with Guéliz Marrakech.','Choose the subject of your message to reach the right team.'),
  ('تواصل مع جليز مراكش','اختر موضوع رسالتك للتواصل مع الجهة المناسبة.'),
  ('Hablemos de Guéliz.','Elige el asunto de tu mensaje para contactar con el equipo adecuado.')]
-CREDITS=[
- ('Street in Marrakech.jpg','Mustaphabelkasse','by-sa/3.0'),('Mint tea, Marrakesh.jpg','Adam Harangozó','by-sa/4.0'),('Théâtre Royal Marrakech.jpg','RACHID BAYA','by/4.0'),('El harti Fountain.jpg','Zahra IMEHLI','by-sa/4.0'),('Gueliz Marrakech.jpg','Zahra IMEHLI','by-sa/4.0'),('Gueliz Marrakech (2844899921).jpg','mwanasimba','by-sa/2.0')]
+from legal_detail import EXTRA
+P['legal']=EXTRA['legal']
+P['terms']=EXTRA['terms']
+for j in range(4):
+ P['privacy'][j].extend(EXTRA['privacy_extra'][j])
+ P['cookies'][j].extend(EXTRA['cookies_extra'][j])
 def e(x):return html.escape(str(x),quote=True)
 def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
  for key,paths in ROUTES.items():
@@ -103,11 +107,6 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
    for k,v in [('twitter:title',mt),('twitter:description',desc)]:s=re.sub(r'(<meta name="'+k+r'" content=")[^"]*(">)',lambda m:m[1]+e(v)+m[2],s)
    h=origin+u;g={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech'},{'@type':'ContactPage' if key=='contact' else 'WebPage','@id':h+'#webpage','url':h,'name':mt,'description':desc,'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'}}]};s=setgraph(s,g)
    sections=''.join(f'<section><h2>{e(t)}</h2><p>{e(b)}</p></section>' for t,b in P[key][j])
-   if key=='legal':
-    from urllib.parse import quote
-    label=['Licences des visuels','Visual licenses','تراخيص الصور','Licencias de imágenes'][j]
-    content=''.join(f'<li>{e(a)} — <a href="https://commons.wikimedia.org/wiki/File:{quote(f.replace(" ","_"))}" rel="noopener">{e(f)}</a> · <a href="https://creativecommons.org/licenses/{lic}/" rel="noopener">CC {e(lic)}</a></li>' for f,a,lic in CREDITS)
-    sections+=f'<section class="legal-licenses"><h2>{label}</h2><p>{e(["Images recadrées ou redimensionnées pour l’affichage.","Images cropped or resized for display.","تم قص الصور أو تغيير حجمها للعرض.","Imágenes recortadas o redimensionadas para su presentación."][j])}</p><ul>{content}</ul></section>'
    contact_label=['Formulaire de contact','Contact form','نموذج التواصل','Formulario de contacto'][j]
    if key=='contact':
     intro,lead=CONTACT_INTRO[j]
@@ -119,4 +118,4 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
    if key in ['privacy','terms','legal']:sections+=f'<p><a class="legal-action" href="{ROUTES["contact"][j]}">{e(TITLES["contact"][j])}</a></p>'
    if key=='cookies':sections+=f'<p><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
    body=f'<main id="main" class="wrap site-legal{chr(32)+"contact-page" if key=="contact" else ""}"><h1>{e(title)}</h1>{sections}</main>'
-   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=3"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'
+   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=4"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'

@@ -86,3 +86,12 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 .institutional-footer .institutional-columns a:not(.wordmark):hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:850px){.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding:25px 0}}
 @media(max-width:500px){.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.institutional-footer .institutional-brand{grid-column:1/-1}.institutional-footer .institutional-columns>div:not(.institutional-brand){gap:7px}.institutional-footer .institutional-columns a:not(.wordmark){font-size:.82rem}}
+/* Institutional identity, professional inquiries, assistance and legal information. */
+.institutional-footer .institutional-columns{grid-template-columns:1.55fr 1fr 1fr 1fr;gap:35px;padding:48px 0 34px}
+.institutional-footer .institutional-brand .institutional-about{margin-top:14px}
+.institutional-footer .institutional-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;border-top:1px solid #ffffff2d;padding:15px 0 20px;font-size:.81rem}
+.institutional-footer .institutional-bottom nav{display:flex;flex-wrap:wrap;gap:8px 17px}
+.institutional-footer .institutional-bottom a{text-decoration:none;font-size:.82rem}
+.institutional-footer .institutional-bottom a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding:31px 0 24px}}
+@media(max-width:550px){.institutional-footer .institutional-brand{grid-column:1/-1}.institutional-footer .institutional-columns{gap:24px 12px}.institutional-footer .institutional-bottom{flex-direction:column;align-items:flex-start}}

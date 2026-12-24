@@ -88,10 +88,18 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   ][j]
   def a(path,txt):return f'<a href="{e(path)}">{e(txt)}</a>'
   copy=['Tous droits réservés','All rights reserved','جميع الحقوق محفوظة','Todos los derechos reservados'][j]
-  support=''.join(a(ROUTES["contact"][j]+'#'+topic,label) for topic,label,_,__ in CONTACT_COPY[j])
+  # Separate business and assistance routes from legal information.
+  menu=[
+   ('À propos de Guéliz Marrakech','Professionnels','Assistance','Informations légales','Présenter votre établissement','Proposer un partenariat','Annoncer une activité','Contacter Guéliz Marrakech','Signaler une erreur','Protection des données','Langues'),
+   ('About Guéliz Marrakech','For businesses','Support','Legal','Present your business','Discuss a partnership','Submit an activity','Contact Guéliz Marrakech','Report incorrect information','Privacy requests','Languages'),
+   ('عن جليز مراكش','للمهنيين','المساعدة','المعلومات القانونية','عرّف بمؤسستك','اقترح شراكة','أعلن عن نشاط','تواصل مع جليز مراكش','الإبلاغ عن معلومة غير صحيحة','طلبات الخصوصية','اللغات'),
+   ('Sobre Guéliz Marrakech','Para negocios','Ayuda','Información legal','Presentar tu negocio','Proponer una colaboración','Anunciar una actividad','Contactar con Guéliz Marrakech','Comunicar un error','Solicitudes de privacidad','Idiomas')
+  ][j]
+  cp=ROUTES["contact"][j]
   legal=''.join(a(ROUTES[k][j],TITLES[k][j]) for k in ('legal','privacy','terms','cookies'))
-  body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p></div><div><strong>{e(short[2])}</strong>{a(ABOUT[j],LABEL[j][9])}{a(ROUTES["contact"][j],TITLES["contact"][j])}</div><div><strong>{e(short[3])}</strong>{support}</div><div><strong>{e(short[4])}</strong>{legal}</div></div><div class="footer-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span></div></div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=5"></head>',1)
+  languages=''.join(a(x,l) for x,l in zip(HOME,['Français','English','العربية','Español']))
+  body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p><div class="institutional-about">{a(ABOUT[j],menu[0])}</div></div><div><strong>{e(menu[1])}</strong>{a(cp+"#business",menu[4])}{a(cp+"#business",menu[5])}{a(cp+"#content",menu[6])}</div><div><strong>{e(menu[2])}</strong>{a(cp,menu[7])}{a(cp+"#content",menu[8])}{a(cp+"#privacy",menu[9])}</div><div><strong>{e(menu[3])}</strong>{legal}</div></div><div class="institutional-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span><nav aria-label="{e(menu[10])}">{languages}</nav></div></div></footer>'
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=6"></head>',1)
   s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
   # Any legacy credits URL is redirected to the legal notice, where required license information remains.
   for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')

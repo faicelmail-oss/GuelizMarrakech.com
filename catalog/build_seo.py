@@ -505,6 +505,8 @@ from home_launch_polish import build as build_home_launch_polish
 build_home_launch_polish(ROOT,read,write,indexed,hub)
 from seo_quality import audit_apply
 audit_apply(indexed,read,write,graph,setgraph,data)
+from remove_archive_photos import build as remove_archive_photos
+remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')
