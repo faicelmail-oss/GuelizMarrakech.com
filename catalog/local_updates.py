@@ -47,7 +47,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
     s=re.sub(pattern,lambda m:tag,s,count=1) if re.search(pattern,s) else s.replace('</head>',tag+'</head>',1)
   s=re.sub(r'<main id="main" class="wrap neighbourhood">.*?</main>',lambda m:'<main id="main" class="wrap neighbourhood nh-detail">'+body+'</main>',s,count=1,flags=re.S)
   s=re.sub(r'<script src="/assets/neighbourhood-events.js" defer></script>','',s)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=2"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=3"></head>',1)
   bc={'@type':'BreadcrumbList','@id':url+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':origin+p} for i,(n,p) in enumerate([( ['Accueil','Home','الرئيسية','Inicio'][j],HOME[j]),(TITLES[j],HUBS[j]),(title,u)])]}
   g={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech','inLanguage':LANGS},{'@type':'Organization','@id':origin+'/#organization','name':'Guéliz Marrakech','url':origin+'/'},{'@type':'WebPage','@id':url+'#webpage','url':url,'name':title,'description':desc,'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'},'breadcrumb':{'@id':url+'#breadcrumb'},'mainEntity':{'@id':entity['@id']}},bc,entity]}
   return setgraph(s,g)
@@ -73,7 +73,23 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if x.get('organizerName'):entity['organizer']={'@type':'Organization','name':x['organizerName']}
    if x.get('performerName'):entity['performer']={'@type':'Person','name':x['performerName']}
    if x.get('lowPrice') is not None:entity['offers']={'@type':'AggregateOffer','lowPrice':x['lowPrice'],'priceCurrency':x['currency'],'url':x['url']}
-   body=header(j,title,desc)+artwork(x.get("image"),title,feature=True)+f'<section class="nh-story"><h2>{esc(WHEN[j])}</h2>{detail}</section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>'
+   info=x.get('detail',{}).get('paragraphs',[])
+   if info:
+    explanation=''.join('<p>'+esc(q)+'</p>' for q in info[j])
+   else:explanation=''
+   types={'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
+   kind=types.get(x.get('type','ExhibitionEvent'),types['Event'])[j]
+   if 'booklore' in x['id']:kind=['Rencontre littéraire','Literary event','لقاء أدبي','Encuentro literario'][j]
+   venue_title=['Lieu','Venue','المكان','Lugar'][j];type_title=['Type','Type','النوع','Tipo'][j]
+   practical=[(type_title,kind),(venue_title,v['name']),(['Adresse','Address','العنوان','Dirección'][j],v['address'])]
+   date_text=x['start']+(' – '+x['end'] if x['start']!=x['end'] else '')+(' · '+x['startTime'] if x.get('startTime') else '')+('–'+x['endTime'] if x.get('endTime') else '')
+   practical.insert(1,(WHEN[j],date_text))
+   if x.get('lowPrice') is not None:practical.append((['À partir de','From','ابتداء من','Desde'][j],str(x['lowPrice'])+' '+x['currency']))
+   facts=''.join(f'<div><dt>{esc(k)}</dt><dd>{esc(val)}</dd></div>' for k,val in practical)
+   title2=['Ce qui vous attend','What to expect','ماذا ينتظرك؟','Qué puedes esperar'][j]
+   booking=esc(x.get('sourceLabel',[['Informations pratiques','Practical information','معلومات عملية','Información práctica'][j]]*4)[j])
+   additional=f'<section class="event-expect"><h2>{esc(title2)}</h2>{explanation}</section>' if explanation else ''
+   body=header(j,title,desc)+artwork(x.get("image"),title,feature=True)+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(v["practical"][j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
    if x['id']=='djamil-le-shlag-salaam-2026' and articles:
     a=articles[0];body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')
    descmeta=title+' — '+x['start']+'. '+desc
@@ -101,7 +117,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
   for i,node in enumerate(entities,1):node['position']=i
   collection['mainEntity']['itemListElement']=entities
   if story_cards:hub=hub.replace('<section class="nh-events"',f'<section class="nh-updates"><h2>{esc(NEWS[j])}</h2>{"".join(story_cards)}</section><section class="nh-events"',1)
-  hub=hub.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=2"></head>',1)
+  hub=hub.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=3"></head>',1)
   write(h,setgraph(hub,hubgraph))
   # Link the existing homepage agenda rather than replace any established section.
   hp=read(HOME[j]);match=re.search(r'<section class="section agenda" id="agenda">.*?</section>',hp,re.S)
@@ -109,7 +125,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    a=articles[0] if articles else None
    links=f'<div class="wrap local-update-home"><h3>{esc(NEWS[j])}</h3>'+ (f'<p><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></p>' if a else '')+f'<a href="{h}">{esc(ALL[j])}</a></div>'
    patched=match[0].replace('</section>',links+'</section>')
-   hp=hp.replace(match[0],patched,1).replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=2"></head>',1);write(HOME[j],hp)
+   hp=hp.replace(match[0],patched,1).replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=3"></head>',1);write(HOME[j],hp)
  indexed.extend(added); indexed.sort()
  return news_entries
 def news_sitemap(root,origin,entries):
