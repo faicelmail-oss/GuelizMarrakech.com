@@ -1,0 +1,91 @@
+/* Shared vertical rhythm. One layer owns outer spacing; component content remains intact. */
+:root{
+ --rhythm-xs:clamp(6px,.65vw,9px);
+ --rhythm-sm:clamp(10px,1vw,14px);
+ --rhythm-md:clamp(16px,1.7vw,22px);
+ --rhythm-lg:clamp(24px,2.4vw,32px);
+ --rhythm-section:clamp(28px,3vw,40px);
+}
+/* Footer inherited 55px outside plus 48px inside. Its grid alone now owns the padding. */
+footer.foot.institutional-footer{padding-block:0}
+footer.institutional-footer .institutional-columns{
+ padding-block:var(--rhythm-section) var(--rhythm-lg);
+ gap:var(--rhythm-lg);align-items:start;
+}
+footer.institutional-footer .institutional-columns>div:not(.institutional-brand){gap:var(--rhythm-xs)}
+footer.foot.institutional-footer .institutional-columns>div:not(.institutional-brand)>a{
+ margin-block:0;padding-block:4px;line-height:1.45;display:block;
+}
+footer.institutional-footer .institutional-columns strong{margin-block:0 var(--rhythm-xs)}
+footer.institutional-footer .institutional-brand .institutional-strap{margin-block:var(--rhythm-md) var(--rhythm-xs)}
+footer.institutional-footer .institutional-brand .institutional-about{margin-block-start:var(--rhythm-sm)}
+footer.institutional-footer .institutional-bottom{padding-block:var(--rhythm-sm) var(--rhythm-md)}
+footer.foot.institutional-footer .institutional-bottom nav a{margin-block:0;padding-block:3px}
+/* Breadcrumbs should not add both a large margin and another masthead padding. */
+main.wrap>.crumbs,
+main.wrap>.breadcrumb{margin-block:0 var(--rhythm-xs);padding-block:var(--rhythm-sm) var(--rhythm-xs)}
+main.wrap.category-hub>.breadcrumb{padding-block:var(--rhythm-sm) var(--rhythm-xs)}
+main.wrap.property-hub>.crumbs{padding-block:var(--rhythm-sm) 0}
+main.wrap.property-hub>.estate-heading{padding-block:var(--rhythm-md) var(--rhythm-lg)}
+main.property-hub .estate-heading h1{margin-block:0 var(--rhythm-sm)}
+main.property-hub .estate-heading .estate-eyebrow{margin-block:0 var(--rhythm-xs)}
+main.property-hub .estate-inventory,
+main.property-hub .estate-types,
+main.property-hub .estate-process{padding-block:var(--rhythm-lg)}
+main.property-hub .estate-process:last-of-type{padding-block-end:var(--rhythm-md)}
+main.property-hub .estate-actions{margin-block-start:var(--rhythm-md)}
+/* Street, activity detail, directory, and About have individual mastheads. */
+main.wrap.neighbourhood>.nh-head{padding-block:var(--rhythm-md) var(--rhythm-lg)}
+main.wrap.neighbourhood>.nh-head h1{margin-block:var(--rhythm-xs) var(--rhythm-sm)}
+main.wrap.neighbourhood>.nh-head>.breadcrumb{padding-block:var(--rhythm-sm) var(--rhythm-xs)}
+main.wrap.about-page>.crumbs{padding-block:var(--rhythm-md) var(--rhythm-xs)}
+main.wrap.about-page>.about-hero,
+main.wrap.about-page>.about-hero.archive-free{padding-block:var(--rhythm-md) var(--rhythm-lg)}
+main.wrap.about-page>.about-section{padding-block:var(--rhythm-section);row-gap:var(--rhythm-md)}
+main.wrap.about-page>.about-section:last-of-type{padding-block-end:var(--rhythm-md)}
+main.wrap>.directory-heading{padding-block:var(--rhythm-sm) var(--rhythm-md)}
+body.catalog.conventional-page main.wrap{padding-block:var(--rhythm-sm) var(--rhythm-section)}
+main.wrap.conventional>.place-heading{padding-block-end:var(--rhythm-md)}
+main.wrap.conventional>.crumbs{padding-block:0 var(--rhythm-xs);margin-block-end:var(--rhythm-sm)}
+main.wrap.conventional .information-section{padding-block:var(--rhythm-md)}
+main.wrap.conventional .info-columns{column-gap:clamp(24px,4vw,52px)}
+main.wrap.category-hub>.hub-intro{padding-block:var(--rhythm-sm) var(--rhythm-md)}
+main.wrap.category-hub .discovery-layout{padding-block:var(--rhythm-md) var(--rhythm-lg)}
+/* Adjacent section paddings were previously summing to long empty bands. */
+main.hd-home>.hd-section{padding-block:var(--rhythm-lg)}
+main.hd-home>.hd-about{padding-block:var(--rhythm-lg)}
+main.hd-home .category-hubs.city-index{padding-block-end:var(--rhythm-md)}
+main.hd-home .quicknav.city-signs{margin-block-end:var(--rhythm-lg)}
+main.hd-home>#vivre{padding-block:var(--rhythm-lg)}
+main.hd-home>.business{padding-block:var(--rhythm-section)}
+main.neighbourhood .nh-story,
+main.neighbourhood .nh-list,
+main.neighbourhood .nh-events{padding-block:var(--rhythm-lg)}
+main.neighbourhood .nh-entry{margin-block:var(--rhythm-lg) var(--rhythm-md);padding-block:var(--rhythm-md)}
+main.neighbourhood.wo-page>.wo-head,
+main.neighbourhood.news-page>.wo-head{padding-block:var(--rhythm-md) var(--rhythm-lg)}
+main.wo-page .wo-feature{margin-block-end:var(--rhythm-lg)}
+main.wo-page .wo-controls{margin-block-end:var(--rhythm-lg)}
+main.wo-page .wo-cinema{margin-block-start:var(--rhythm-section);padding-block-start:var(--rhythm-md)}
+main.wo-page .wo-archive{margin-block-start:var(--rhythm-section);padding-block-start:var(--rhythm-md)}
+/* The final content section and the footer should be separated, not isolated. */
+main.wrap.property-hub,
+main.wrap.neighbourhood,
+main.wrap.about-page,
+main.wrap.category-hub,
+main.wrap.news-page,
+main.wrap.wo-page{padding-block-end:var(--rhythm-section)}
+main.wrap.site-legal,
+main.wrap.site-legal.contact-page{padding-block:var(--rhythm-lg) var(--rhythm-section)}
+main.wrap.site-legal h1{margin-block-end:var(--rhythm-md)}
+main.wrap.site-legal section{margin-block-end:var(--rhythm-md)}
+main.wrap.site-legal h2{margin-block:var(--rhythm-md) var(--rhythm-xs)}
+@media(max-width:700px){
+ footer.institutional-footer .institutional-columns{padding-block:26px 20px;gap:22px 14px}
+ footer.institutional-footer .institutional-columns>div:not(.institutional-brand){gap:6px}
+ main.wrap.conventional .info-columns{row-gap:var(--rhythm-lg)}
+ main.wrap.conventional .section-nav a{padding-block:12px}
+ main.hd-home>.hd-section{padding-block:20px}
+ main.wrap.about-page>.about-section{padding-block:24px}
+}
+@media(pointer:coarse){footer.foot.institutional-footer .institutional-columns>div:not(.institutional-brand)>a{min-block-size:37px;padding-block:7px}}
