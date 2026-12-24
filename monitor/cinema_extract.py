@@ -16,6 +16,11 @@ def extract(doc,retrieved):
    if len(links)!=1:raise ValueError('Film heading missing')
    title=' '.join(links[0].text_content().split());film=urljoin(BASE,links[0].get('href'))
    if not title or len(title)>150 or urlsplit(film).hostname!='www.lecolisee.ma' or not urlsplit(film).path.startswith('/films/'):raise ValueError('Unexpected film')
+   poster=None
+   imgs=row.xpath('.//img[@src]')
+   if len(imgs)==1:
+    candidate=urljoin(BASE,imgs[0].get('src'));u=urlsplit(candidate)
+    if u.scheme=='https' and u.hostname=='www.lecolisee.ma' and re.fullmatch(r'/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/[0-9a-f]{24}',u.path):poster=candidate
    tags=[' '.join(t.text_content().split()) for t in row.xpath('.//span[@class="tag"]')]
    language=next((x for x in tags if x in ('VF','VOSTFR','VO','Arabe','Darija','VOST','VOSTEN')),None)
    if not language:raise ValueError('Unknown session language')
@@ -27,7 +32,7 @@ def extract(doc,retrieved):
     if dt<=retrieved or dt>retrieved+timedelta(days=7):continue
     dest=urljoin(BASE,a.get('href'));key=(film,dt.isoformat())
     if key in seen or urlsplit(dest).hostname!='www.lecolisee.ma' or urlsplit(dest).path!='/reserver':raise ValueError('Unexpected screening link')
-    seen.add(key);out.append({'title':title,'film_url':film,'starts':dt.isoformat(),'language':language,'duration':duration,'booking_url':dest})
+    seen.add(key);out.append({'title':title,'film_url':film,'starts':dt.isoformat(),'language':language,'duration':duration,'booking_url':dest,**({'poster_url':poster} if poster else {})})
  if not out or len(out)>100:raise ValueError('No valid upcoming screenings or implausible count')
  return {'slug':'cinema-le-colisee','source':BASE+'/programme','retrieved':retrieved.isoformat(),'expires':(retrieved+timedelta(hours=24)).isoformat(),'screenings':sorted(out,key=lambda a:a['starts'])}
 if __name__=='__main__':
