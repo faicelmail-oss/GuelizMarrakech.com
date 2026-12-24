@@ -28,24 +28,41 @@ def build(root,read,write,indexed,hub):
   # Remove only redundant homepage listing. Crawlable full catalogue remains linked.
   s=re.sub(r'<section class="directory" id="adresses">.*?</section>','',s,count=1,flags=re.S)
   s=re.sub(r'<div class="living-image">.*?</div>','',s,count=1,flags=re.S)
-  # Replace category counts with restrained functional pictograms; each real hub link unchanged.
+  # Grouped neighborhood index, not twelve identical cards.
+  headings=[
+   [('À table et séjourner','Restaurants, pauses et nuits à Guéliz'),('Découvertes et loisirs','Culture, boutiques et détente'),('Le quotidien','Santé, travail et projets immobiliers')],
+   [('Eat, drink & stay','Dining, cafes, hotels and evenings'),('Explore & enjoy','Culture, shopping and time outdoors'),('Everyday life','Health, work and property')],
+   [('المطاعم والإقامة','الأكل والمقاهي والفنادق والسهر'),('اكتشف واستمتع','الثقافة والتسوق والراحة'),('الحياة اليومية','الصحة والعمل والعقارات')],
+   [('Comer y alojarse','Mesas, cafés, hoteles y noches'),('Descubrir y disfrutar','Cultura, compras y aire libre'),('El día a día','Salud, trabajo e inmuebles')]
+  ][j]
   def cats(m):
-   i=0
-   def link(n):
-    nonlocal i
-    out=f'<a href="{n[1]}" class="home-category-link">{svg(i)}<strong>{n[2]}</strong></a>';i+=1;return out
-   return re.sub(r'<a href="([^"]+)">(.*?)<span>\d+</span></a>',link,m[0],flags=re.S)
+   rows=re.findall(r'<a href="([^"]+)">(.*?)<span>(\d+)</span></a>',m[0],re.S)
+   if len(rows)!=12:raise ValueError(f'Expected 12 category links, got {len(rows)}')
+   groups=[[1,2,0,3],[4,5,11,7],[6,8,9,10]]
+   title=re.search(r'<h2>.*?</h2>',m[0],re.S)[0]
+   columns=[]
+   for k,indices in enumerate(groups):
+    h,sub=headings[k]
+    items=''.join(f'<a href="{rows[i][0]}" class="home-category-link"><span>{rows[i][1]}</span>{svg(i)}</a>' for i in indices)
+    columns.append(f'<div class="city-index-group city-index-{k}"><header><h3>{e(h)}</h3><p>{e(sub)}</p></header><nav aria-label="{e(h)}">{items}</nav></div>')
+   return f'<section class="category-hubs city-index">{title}<div class="city-index-columns">{"".join(columns)}</div></section>'
   s=re.sub(r'<section class="category-hubs">.*?</section>',cats,s,count=1,flags=re.S)
+  short=[
+   ['Restaurants & cafés','Soirées et bars','Musées et galeries','Boutiques et marchés','Achat et location','Services et professionnels'],
+   ['Restaurants & cafes','Bars and evenings','Museums and galleries','Shops and markets','Buy and rent','Local businesses'],
+   ['فطور وغداء وعشاء','موسيقى وسهرات','متاحف وأروقة','محلات وأسواق','شراء وكراء','خدمات ومؤسسات'],
+   ['Restaurantes y cafés','Bares y noches','Museos y galerías','Tiendas y mercados','Compra y alquiler','Servicios y negocios']
+  ][j]
   def quick(m):
-   order=[1,3,4,5,9,10];i=0
-   def link(n):
-    nonlocal i
-    out=f'<a href="{n[1]}">{svg(order[i])}<span>{n[2]}</span></a>';i+=1;return out
-   return re.sub(r'<a href="([^"]+)"><span class="qicon">.*?</span>\s*<span[^>]*>(.*?)</span></a>',link,m[0],flags=re.S)
+   rows=re.findall(r'<a href="([^"]+)"><span class="qicon">.*?</span>\s*<span[^>]*>(.*?)</span></a>',m[0],re.S)
+   if len(rows)!=6:raise ValueError(f'Expected 6 primary navigation routes: {len(rows)}')
+   order=[1,3,4,5,9,10]
+   links=''.join(f'<a href="{u}" class="city-sign city-sign-{i}"><span class="city-sign-copy"><strong>{t}</strong><small>{e(short[i])}</small></span><span class="city-sign-mark">{svg(order[i])}</span></a>' for i,(u,t) in enumerate(rows))
+   return '<nav class="quicknav city-signs" aria-label="'+e(LABEL[j][4])+'">'+links+'</nav>'
   s=re.sub(r'<div class="quicknav">.*?</div>',quick,s,count=1,flags=re.S)
   # Preserve only map state and original modal/business/menu behavior.
   s=re.sub(r'function render\(\)\{.*?(?=function modal\()',lambda _:r"""function render(){const y=$('#year');if(y)y.textContent=new Date().getFullYear();renderSpots();}
-function normalizeHome(x){return String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[’']/g,'');}
+function normalizeHome(x){return String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'');}
 function renderSpots(){const term=normalizeHome($('#query').value).trim();const list=data.filter(d=>(active==='all'||d.c===active||d.extra?.includes(active))&&(!term||normalizeHome(d.n+' '+(d['n'+lang]||'')+' '+d[lang]+' '+d['d'+lang]).includes(term)));updateMap(list);}
 function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#query').dispatchEvent(new Event('input'));if(scroll)$('#map').scrollIntoView({behavior:'smooth'});}
 """,s,count=1,flags=re.S)
@@ -72,4 +89,4 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   for x in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',old,re.S):
    if re.search(r'privacy|legal|terms|confidential|mentions|politica|shurut|khususia',x[0],re.I):extra.append(a(x[0],re.sub('<[^>]+>','',html.unescape(x[1]))))
   body=f'<footer class="foot full-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand">{brand[0]}<p>{e(l[14])}</p></div><div><strong>{e(l[4])}</strong>{links[0]}{links[1]}{links[2]}{links[3]}{links[4]}{links[5]}{a(DIR[j],l[3])}</div><div><strong>{e(l[5])}</strong>{links[9]}{links[10]}{links[11]}{a(AGENDA[j],l[7])}{a(NEWS[j],l[8])}</div><div><strong>{e(l[6])}</strong>{links[6]}{links[7]}{links[8]}{a(PATHS[j],l[11])}{a(ABOUT[j],l[9])}{"".join(extra)}{credits[0] if credits else a(HOME[j]+"#credits",l[10])}</div></div>{bottom[0] if bottom else ""}</div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=2"></head>',1);write(u,s)
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=3"></head>',1);write(u,s)

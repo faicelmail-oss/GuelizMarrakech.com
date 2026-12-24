@@ -32,3 +32,37 @@
 
 /* Suggestions must sit above the illustration, not behind it. */
 .hd-home .hero-autocomplete{z-index:25;isolation:auto}.hd-home .district-landmark-art{z-index:0}
+
+/* Guéliz wayfinding: one continuous sign, followed by a structured city index. */
+.hd-home .quicknav.city-signs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;background:#192d29;color:#fff;border:0;border-radius:4px;overflow:hidden;margin:17px 0 34px}
+.hd-home .quicknav.city-signs a.city-sign{position:relative;display:flex;justify-content:space-between;align-items:center;text-align:start;gap:7px;min-height:59px;padding:9px 10px 9px 13px;border:0!important;border-inline-end:1px solid #ffffff29!important;border-radius:0;background:transparent;color:#fff;line-height:1.13;transform:none;filter:none}
+.hd-home .quicknav.city-signs a.city-sign:last-child{border-inline-end:0!important}
+.hd-home .quicknav.city-signs .city-sign-copy{display:grid;gap:4px;min-width:0}
+.hd-home .quicknav.city-signs .city-sign-copy strong{font-size:clamp(.84rem,1.15vw,1.04rem);font-weight:850;letter-spacing:-.025em;line-height:1.12}
+.hd-home .quicknav.city-signs .city-sign-copy small{color:#d7e2db;font-size:clamp(.62rem,.78vw,.75rem);font-weight:500;line-height:1.15}
+.hd-home .quicknav.city-signs .city-sign-mark{height:30px;width:30px;flex-shrink:0;display:grid;place-items:center;color:#ffdd5d}
+.hd-home .quicknav.city-signs .city-sign-mark svg{width:24px;height:24px;stroke-width:1.6}
+.hd-home .quicknav.city-signs a.city-sign:nth-child(2) .city-sign-mark{color:#eac1e7}
+.hd-home .quicknav.city-signs a.city-sign:nth-child(3) .city-sign-mark{color:#c6d9fc}
+.hd-home .quicknav.city-signs a.city-sign:nth-child(4) .city-sign-mark{color:#ffb6a2}
+.hd-home .quicknav.city-signs a.city-sign:nth-child(5) .city-sign-mark{color:#c4e3ba}
+.hd-home .quicknav.city-signs a.city-sign:nth-child(6) .city-sign-mark{color:#e2d7b6}
+.hd-home .quicknav.city-signs a.city-sign:hover,.hd-home .quicknav.city-signs a.city-sign:focus-visible{background:#ffdf60;color:#192d29;outline:none}
+.hd-home .quicknav.city-signs a.city-sign:hover .city-sign-mark,.hd-home .quicknav.city-signs a.city-sign:focus-visible .city-sign-mark,.hd-home .quicknav.city-signs a.city-sign:hover small,.hd-home .quicknav.city-signs a.city-sign:focus-visible small{color:#192d29}
+.hd-home .category-hubs.city-index{margin:0;padding:0 0 28px;border:none}
+.hd-home .city-index>h2{font-size:clamp(1.7rem,2.7vw,2.6rem);letter-spacing:-.05em;line-height:1.15;margin:0 0 17px}
+.city-index-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,3vw,42px)}
+.city-index-group{min-width:0;border-top:5px solid #e8ad29;padding-top:12px}
+.city-index-group.city-index-1{border-top-color:#e8674f}.city-index-group.city-index-2{border-top-color:#2b7463}
+.city-index-group header{margin:0 0 7px;min-height:52px;padding:0;background:none;color:inherit;border:0;position:static}
+.city-index-group h3{margin:0 0 4px;font-size:clamp(1.08rem,1.6vw,1.42rem);font-weight:850;letter-spacing:-.035em;color:#142522;line-height:1.15}
+.city-index-group header p{font-size:.77rem;color:#596861;margin:0;line-height:1.35}
+.hd-home .city-index-group nav{display:grid;grid-template-columns:1fr;gap:0;margin:0;border-bottom:1px solid #dfe5e0}
+.hd-home .category-hubs.city-index .city-index-group nav .home-category-link{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:38px;padding:8px 0;background:transparent!important;color:#182a24!important;border:0;border-top:1px solid #dfe5e0;border-radius:0;font-size:clamp(.88rem,1.1vw,1rem);font-weight:750;line-height:1.25;filter:none}
+.hd-home .category-hubs.city-index .home-category-link span{font-size:inherit;color:inherit;background:none;padding:0;font-weight:inherit}
+.hd-home .category-hubs.city-index .city-index-group .home-category-link svg{width:19px;height:19px;color:#527567;flex:none}
+.hd-home .category-hubs.city-index .city-index-group .home-category-link:hover{color:#23584e!important;background:#f2f5f2!important;padding-inline:5px;text-decoration:none}
+.hd-home .category-hubs.city-index .city-index-group .home-category-link:focus-visible{outline:2px solid #23584e}
+html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl] .city-index-group h3,html[dir=rtl] .hd-home .city-index>h2{letter-spacing:0}
+@media(max-width:850px){.hd-home .quicknav.city-signs{grid-template-columns:repeat(3,minmax(0,1fr))}.hd-home .quicknav.city-signs a.city-sign:nth-child(-n+3){border-bottom:1px solid #ffffff29!important}.hd-home .quicknav.city-signs a.city-sign:nth-child(3){border-inline-end:0!important}.city-index-columns{gap:17px}}
+@media(max-width:550px){.hd-home .quicknav.city-signs{margin:12px 0 25px;grid-template-columns:repeat(2,minmax(0,1fr))}.hd-home .quicknav.city-signs a.city-sign{padding:9px 10px;min-height:49px}.hd-home .quicknav.city-signs a.city-sign:nth-child(-n+4){border-bottom:1px solid #ffffff29!important}.hd-home .quicknav.city-signs a.city-sign:nth-child(3){border-inline-end:1px solid #ffffff29!important}.hd-home .quicknav.city-signs a.city-sign:nth-child(even){border-inline-end:0!important}.hd-home .quicknav.city-signs .city-sign-mark svg{width:22px;height:22px}.hd-home .quicknav.city-signs .city-sign-copy strong{font-size:.89rem}.hd-home .quicknav.city-signs .city-sign-copy small{font-size:.68rem}.city-index-columns{grid-template-columns:1fr;gap:16px}.city-index-group{border-top-width:3px;padding-top:9px}.city-index-group header{min-height:0;margin-bottom:8px}.city-index-group h3{font-size:1.15rem}.hd-home .category-hubs.city-index .city-index-group nav{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.hd-home .category-hubs.city-index .city-index-group nav .home-category-link{min-height:39px;font-size:.81rem}.hd-home .category-hubs.city-index .city-index-group .home-category-link svg{width:17px;height:17px}}
