@@ -87,6 +87,12 @@ for j in range(4):
   body+=f'<section class="nh-events" data-event-group="{g}"><h2>{e(label)}</h2><div class="nh-event-list">{"".join(event_card(j,x) for x in events)}</div><p class="nh-empty"{" hidden" if events else ""}>{e(l[13])}</p></section>'
  body+=f'<nav class="nh-bottom"><a href="{street[j]}">{e(d["title"][j])}</a></nav>'
  eventschema=[{'@type':x.get('type','ExhibitionEvent'),'name':local_value(x['title'],j)+' – '+local_value(x['artist'],j),'startDate':x['start']+('T'+x['startTime']+':00+01:00' if x.get('startTime') else ''),'endDate':x['end']+('T'+x['endTime']+':00+01:00' if x.get('endTime') else ''),'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','eventStatus':'https://schema.org/EventScheduled','description':x['description'][j],'url':x['url'],'location':{'@type':'Place','name':data['venues'][x['venue']]['name'],'address':{'@type':'PostalAddress','streetAddress':data['venues'][x['venue']]['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}},'organizer':{'@type':'Organization','name':data['venues'][x['venue']]['name'],'url':HOST+purl(j,data['venues'][x['venue']]['slug'])}} for x in data['events']]
+ # For single-day timed events, do not imply midnight end when the end time is not published.
+ for ev,source in zip(eventschema,data['events']):
+  if source.get('startTime') and source['start']==source['end'] and not source.get('endTime'):ev.pop('endDate',None)
+  if source.get('organizerName'):ev['organizer']={'@type':'Organization','name':source['organizerName']}
+  if source.get('performerName'):ev['performer']={'@type':'Person','name':source['performerName']}
+  if source.get('lowPrice') is not None:ev['offers']={'@type':'AggregateOffer','lowPrice':source['lowPrice'],'priceCurrency':source['currency'],'url':source['url']}
  s=shell(j,t,news,l[2],news_desc[j],body,eventschema).replace('</body>','<script src="/assets/neighbourhood-events.js" defer></script></body>')
  write(news[j],s)
  if guide:

@@ -2216,6 +2216,75 @@
       "gaps": [
         "Official site self-identifies as Guéliz, gives avenue number 100, current primary contact and 07:30–23 daily; third-party Victor Hugo listings use residence Manahil number 8 and 07:00 opening; use official address and hours, do not claim identical numbered storefront without verification. Official map link queries address only, no exact named pin. No Wi-Fi/reservation or dietary claims."
       ]
+    },
+    {
+      "name": "Galerie des Tanneurs",
+      "slug": "galerie-des-tanneurs",
+      "sourceUrls": [
+        "https://www.galeriedestanneurs.com/home/nos-magasins/",
+        "https://www.galeriedestanneurs.com/home/a-propos/",
+        "https://www.telecontact.ma/annonceur/galerie-des-tanneurs/3215303/marrakech.php",
+        "https://www.charika.ma/societe-galerie-des-tanneurs-210479",
+        "https://www.openstreetmap.org/node/4121521795",
+        "https://mapcarta.com/N4121521795",
+        "https://www.yellowpages.net/phone-212-524423411-beltwinkel-Marrakech-MAEN19208.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official Guéliz branch and matching phone/address on OSM node updated March 2026; other branches distinct. Brand claims 25+ years of activity, registered company dates to 2008 (Telecontact), avoid exact founding date. Published nominal 48h custom production not promised; availability and timings depend on item. Hours inconsistent across other branches; no verified structured hours."
+      ]
+    },
+    {
+      "name": "Galerie Bertrand",
+      "slug": "galerie-bertrand",
+      "sourceUrls": [
+        "https://galerie-bertrand.com/a-propos-de-nous/",
+        "https://galerie-bertrand.com/contactez-nous/",
+        "https://galerie-bertrand.com/",
+        "https://www.communesmaroc.com/fr/ville/marrakech/place/view/galerie-bertrand-marrakech",
+        "https://www.addresshistoryafrica.com/MA/75-av-mohammed-v-marrakech-40000-morocco",
+        "https://www.petitfute.com/v48159-marrakech/c1168-shopping-mode-cadeaux/1643841-galerie-bertrand.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Brand dates activity to 1985 and a second shop to 2014; this profile is only 75 Avenue Mohammed V, distinct from Menara Mall. Official phone email and WhatsApp link. No confirmed primary regular schedule; no guaranteed custom deadline."
+      ]
+    },
+    {
+      "name": "Marwa Plaza",
+      "slug": "marwa-plaza",
+      "sourceUrls": [
+        "https://www.marwa.com/nos-magasins",
+        "https://www.marwa.com/notre-histoire",
+        "https://www.telecontact.ma/annonceur/marwa-plaza/3276295/marrakech.php",
+        "https://vymaps.com/MA/Marwa-Plaza--54789/",
+        "https://www.annuaire-gratuit.ma/divers/folly-fashion-marwa-plaza-s102175.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official Plaza address and weekly hours on brand store locator; independent listings agree on Plaza-specific business telephone but not primary locator. Brand-level assortment/production, no confirmed stock per branch or click-and-collect eligibility. No exact map pin."
+      ]
+    },
+    {
+      "name": "Laboratoire Victor Hugo",
+      "slug": "laboratoire-victor-hugo",
+      "sourceUrls": [
+        "https://laboratoire-victorhugo.ma/nous-contacter",
+        "https://laboratoire-victorhugo.ma/laboratoire-24h-24-marrakech",
+        "https://laboratoire-victorhugo.ma/prise-de-sang-marrakech",
+        "https://laboratoire-victorhugo.ma/laboratoire-danalyses-marrakech",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/laboratoire-victor-hugo-danalyses-medicales?to=place.ChIJ38fPf9Tvrw0RdsrXFq9akHc",
+        "https://www.kerix.net/fr/annuaire-entreprise/laboratoire-victor-hugo",
+        "https://marocindex.com/marrakech/laboratoire-d-analyses/laboratoire-victor-hugo-d-analyses-medicales"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current official contact page and Waze named place corroborate exact current address and 24h access; older directory listings show Immeuble Stavroula, do not mix addresses. Distinguish opening from routine sample collection; no promise of clinical urgent care or out-of-hours test, or same-day turnaround for every test. Exact named place coordinates not independently established; omit. No accreditation claim."
+      ]
     }
   ]
 }

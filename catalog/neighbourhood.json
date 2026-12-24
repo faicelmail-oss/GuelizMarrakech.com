@@ -21,7 +21,9 @@
       "https://www.kounouz.ma/fr/magasins",
       "https://www.kounouz.ma/en/stores",
       "https://kettanigroupe.com/kounouz-fashion-brand/",
-      "https://www.defacto.com/fr-ma/stores/marrakesh-gueliz-plaza-str-7843"
+      "https://www.defacto.com/fr-ma/stores/marrakesh-gueliz-plaza-str-7843",
+      "https://galerie-bertrand.com/contactez-nous/",
+      "https://www.marwa.com/nos-magasins"
     ],
     "title": [
       "Avenue Mohammed V",
@@ -90,6 +92,22 @@
           "Moroccan fashion house: caftans, djellabas and jabadors for women, men and children.",
           "دار أزياء مغربية للقفاطين والجلابيب والجبادورات للنساء والرجال والأطفال.",
           "Firma de moda marroquí: caftanes, chilabas y jabadors para mujeres, hombres y niños."
+        ]
+      },
+      {
+        "slug": "marwa-plaza",
+        "name": "Marwa Plaza",
+        "address": [
+          "Marrakech Plaza · immeuble B, C1",
+          "Marrakech Plaza · building B, C1",
+          "مراكش بلازا · المبنى B، المحل C1",
+          "Marrakech Plaza · edificio B, C1"
+        ],
+        "detail": [
+          "Prêt-à-porter féminin ; distinct de Marwa Carré Eden.",
+          "Women’s fashion; distinct from Marwa Carré Eden.",
+          "ملابس نسائية جاهزة؛ فرع مختلف عن مروة كاري إيدن.",
+          "Moda femenina; sucursal distinta de Marwa Carré Eden."
         ]
       },
       {
@@ -267,6 +285,22 @@
           "تبديل الشريحة وأداء الفواتير والاستفسار عن الإنترنت.",
           "Cambio de SIM, pago de facturas y consultas sobre internet."
         ]
+      },
+      {
+        "slug": "galerie-bertrand",
+        "name": "Galerie Bertrand",
+        "address": [
+          "75 avenue Mohammed V",
+          "75 Mohammed V Avenue",
+          "75 شارع محمد الخامس",
+          "75 avenida Mohammed V"
+        ],
+        "detail": [
+          "Maroquinerie, cuir et daim ; réalisations sur mesure et retouches.",
+          "Leather and suede fashion, custom orders and adjustments.",
+          "منتجات جلدية وملابس من الجلد والشمواه؛ تفصيل وتعديلات.",
+          "Marroquinería, piel y ante; confección a medida y arreglos."
+        ]
       }
     ]
   },
@@ -346,6 +380,17 @@
         "Published opening hours include a midday break; confirm with the gallery on +212 524 43 09 08.",
         "تتضمن الساعات المنشورة استراحة وسط النهار؛ تأكد مع الرواق على +212 524 43 09 08.",
         "Los horarios publicados incluyen una pausa al mediodía; confirma con la galería en +212 524 43 09 08."
+      ]
+    },
+    "salaam": {
+      "name": "Petit Théâtre de la Rôtisserie de la Paix",
+      "slug": "rotisserie-de-la-paix",
+      "address": "68 rue de Yougoslavie, Guéliz, Marrakech",
+      "practical": [
+        "Ouverture des portes 18h30, spectacle 19h selon la billetterie officielle. Billets annoncés à partir de 300 MAD ; vérifier les places et l’horaire sur Ticket.ma.",
+        "Doors 18:30 and show 19:00 according to the official ticket seller. Tickets advertised from 300 MAD; check availability and times on Ticket.ma.",
+        "فتح الأبواب 18:30 وبداية العرض 19:00 حسب جهة بيع التذاكر الرسمية. التذاكر ابتداءً من 300 درهم؛ تحقق من التوفر والموعد عبر Ticket.ma.",
+        "Apertura de puertas 18:30, espectáculo 19:00 según la taquilla oficial. Entradas anunciadas desde 300 MAD; confirma disponibilidad y horarios en Ticket.ma."
       ]
     }
   },
@@ -584,6 +629,45 @@
         "A solo exhibition by Essaouira painter Abdelmalek Berhiss, whose dots, lines and organic figures evoke links between nature and the cosmos. Déco Actuelle announces it from 29 December to 30 January.",
         "معرض فردي للفنان الصويري عبد الملك برحيس؛ تربط أعماله المؤلفة من نقاط وخطوط وأشكال عضوية بين الطبيعة والكون. أعلنت ديكو أكتويل عن المعرض من 29 ديسمبر إلى 30 يناير.",
         "Exposición individual del pintor de Essaouira Abdelmalek Berhiss, cuyas composiciones de puntos, líneas y formas orgánicas evocan vínculos entre naturaleza y cosmos. Déco Actuelle la anuncia del 29 de diciembre al 30 de enero."
+      ]
+    },
+    {
+      "id": "djamil-le-shlag-salaam-2026",
+      "venue": "salaam",
+      "artist": "Djamil Le Shlag",
+      "title": [
+        "Exode(s) : inauguration du Salaam Guéliz Comedy Club",
+        "Exode(s): launch of Salaam Guéliz Comedy Club",
+        "Exode(s): افتتاح نادي سلام كيليز للكوميديا",
+        "Exode(s): inauguración de Salaam Guéliz Comedy Club"
+      ],
+      "type": "ComedyEvent",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "startTime": "19:00",
+      "url": "https://www.ticket.ma/ticket/spectacles/4495/djamil-le-shlag-salaam-gueliz-comedy-club-2026",
+      "organizerName": "Salaam Guéliz",
+      "performerName": "Djamil Le Shlag",
+      "lowPrice": 300,
+      "currency": "MAD",
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "sourceUrls": [
+        "https://www.ticket.ma/ticket/spectacles/4495/djamil-le-shlag-salaam-gueliz-comedy-club-2026",
+        "https://www.visitmarrakech.com/fr/evenements/djamil-le-shlag-exodes-salaam-gueliz-comedy-club",
+        "https://latribunedemarrakech.com/event/djamil-le-shlag-exodes-salaam-gueliz-comedy-club-marrakech-2026/",
+        "https://www.booklore.ma/evenements/djamil-event"
+      ],
+      "verificationNote": "Ticket.ma, official CRT and La Tribune agree 18:30 doors and 19:00 start; partner Booklore shows 20:00–22:00, so prioritize ticketing and do not invent end time. Capacity 250 as stated by ticketing; no claim current inventory or language certainty.",
+      "description": [
+        "Le comédien franco-marocain Djamil Le Shlag ouvre la programmation de Salaam Guéliz avec son spectacle Exode(s), autour des questions d’identité, d’éducation et de transmission. Le petit théâtre aménagé dans le jardin de la Rôtisserie de la Paix est annoncé avec 250 places. Ce rendez-vous s’inscrit dans un projet culturel né d’échanges entre Marrakech et Arles.",
+        "Comedian Djamil Le Shlag opens Salaam Guéliz’s programme with Exode(s), a show exploring identity, upbringing and what we pass on to the next generation. The garden theatre at Rôtisserie de la Paix is advertised as a 250-seat venue. The project grew out of cultural exchanges between Marrakech and Arles.",
+        "يفتتح الكوميدي الفرنسي من أصول مغربية جميل لو شلاغ برنامج نادي سلام كيليز بعرض Exode(s)، الذي يتناول الهوية والتربية وما تنقله الأجيال لبعضها. ويقام العرض في المسرح الصغير بحديقة روتيسري دو لا بي، المعلن عن سعة 250 مقعداً. ويندرج في مشروع ثقافي انطلق من لقاءات بين مراكش وآرل.",
+        "El humorista franco-marroquí Djamil Le Shlag inaugura la programación de Salaam Guéliz con Exode(s), un espectáculo sobre la identidad, la educación y el legado entre generaciones. El pequeño teatro del jardín de la Rôtisserie de la Paix anuncia un aforo de 250 plazas. El proyecto nació de intercambios culturales entre Marrakech y Arlés."
       ]
     }
   ],
