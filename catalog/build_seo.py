@@ -172,6 +172,7 @@ lastmod={urllib.parse.urlparse(x.find('s:loc',ns).text).path:x.findtext('s:lastm
 for a,b in mapping.items():lastmod[b]=lastmod.get(a,'')
 assert all(file(p).exists() for p in existing)
 original={u:read(u) for u in existing}
+from similar_addresses import render as similar_addresses
 # Build new profile pages, update all URL references + breadcrumb.
 for j in range(4):
  for d in data:
@@ -232,6 +233,7 @@ for j in range(4):
    s=re.sub(r'<nav class="section-nav"[^>]*>.*?</nav>',navadd,s,count=1,flags=re.S)
    # Avoid repeated heading/row label (business activity) on these enhanced profiles.
    s=re.sub(r'<h3>([^<]+)</h3>(?=<dl class="detail-list"><div class="detail-row"><dt>\1</dt>)','',s,count=1)
+  s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
