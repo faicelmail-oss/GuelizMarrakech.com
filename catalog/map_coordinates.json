@@ -440,5 +440,37 @@
     ],
     "source": "Brand Linktree at https://linktr.ee/signaturebyraja links exact named Google Maps entity https://maps.app.goo.gl/MnwwMv2g8gtT8b9PA, coordinates !3d31.6360784!4d-8.0122259, supported by current address 16 rue des Vieux Marrakechis and third-party wedding directory.",
     "verifiedDate": "2026-12-24"
+  },
+  "Carismen": {
+    "coordinates": [
+      31.6352755,
+      -8.0143075
+    ],
+    "source": "MarocIndex named Carismen Marrakech JSON-LD pin 31.6352755,-8.0143075 and address N°67 passage Ghandouri, 61 rue Yougoslavie; Waze named entity with matching storefront address and official domain corroborates location; official boutique locator exactly same address. No generic passage centroid.",
+    "verifiedDate": "2026-12-24"
+  },
+  "BMCI Guéliz": {
+    "coordinates": [
+      31.6357126,
+      -8.0150691
+    ],
+    "source": "Official branch page embedded named locations array MARRAKECH GUELIZ 31.6357126,-8.0150691; Waze entity matches 35 boulevard Zerktouni and phone +212524424570. Other generic directory coordinates duplicated between branches, excluded.",
+    "verifiedDate": "2026-12-24"
+  },
+  "BMCI Mohammed V": {
+    "coordinates": [
+      31.6329497,
+      -8.0091111
+    ],
+    "source": "Official named branch locations array MARRAKECH MOHAMED V 31.6329497,-8.0091111, actual branch address and number corroborated by Banques.ma and Annuaire Gratuit. The latter uses duplicate city-centre GPS for multiple branches; ignored.",
+    "verifiedDate": "2026-12-24"
+  },
+  "BMCI Victor Hugo": {
+    "coordinates": [
+      31.6399901,
+      -8.0229682
+    ],
+    "source": "Official branch page names MARRAKECH VICTOR HUGO in the embedded location array with 31.6399901,-8.0229682. Banques.ma independently confirms same intersection; use exact named official location.",
+    "verifiedDate": "2026-12-24"
   }
 }
