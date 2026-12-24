@@ -69,16 +69,12 @@ HUB_ICONS={
 'walk':'M32 54V35m0 8C15 49 9 28 32 11c23 17 17 38 0 32Z'
 }
 def hub_intro(j,k,title,items,photo='',credit=''):
- # Use the same readable H1 as the canonical SEO title, with typographic hierarchy.
- locality=[' à Guéliz, Marrakech',' in Guéliz, Marrakech',' كيليز، مراكش',' en Guéliz, Marrakech'][j]
- if title.endswith(locality): first=title[:-len(locality)];last=locality
- elif j==2 and 'كيليز، مراكش' in title:
-  a,b=title.split('كيليز، مراكش',1);first=a.rstrip();last=' كيليز، مراكش'+b
- else:first=title;last=''
- heading=f'<span class="hub-title-main">{esc(first)}</span>'+ (f'<span class="hub-title-location">{esc(last)}</span>' if last else '')
- icon=f'<svg class="hub-category-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{HUB_ICONS[k]}"/></svg>'
- image=f'<div class="hub-editorial-photo">{photo}{credit}</div>' if photo else ''
- return f'<section class="hub-intro hub-intro-{k}"><div class="hub-intro-copy"><div class="hub-intro-meta">{icon}<span>{len(items)} · {UI[j][4]}</span></div><h1>{heading}</h1><p>{esc(HUB_COPY[k][j])}</p></div>{image}</section>'
+ # A true editorial masthead: one undiminished title, one useful paragraph, original photographs retained.
+ if k=='restaurant':
+  icon='<svg class="discovery-illustration" viewBox="0 0 128 90" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="64" cy="45" r="31"/><circle cx="64" cy="45" r="22"/><path d="M17 13v21c0 5 4 9 9 9s9-4 9-9V13M23 13v22m6-22v22m-3 8v33M108 76V13c-10 6-14 17-14 30h14"/><path d="M57 36c9-7 18 2 12 11-2 3-5 5-7 6" stroke="#ba583c"/></svg>'
+ else:icon=f'<svg class="discovery-illustration" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{HUB_ICONS[k]}"/></svg>'
+ image=f'<div class="discovery-photo">{photo}{credit}</div>' if photo else f'<div class="discovery-art">{icon}</div>'
+ return f'<section class="hub-intro hub-intro-{k}"><div class="hub-intro-copy"><h1>{esc(title)}</h1><p>{esc(HUB_COPY[k][j])}</p></div>{image}</section>'
 def category(d):
  group=T[d['type']][0]
  if group=='food':return 'cafe' if d['type'] in ('cafe','bakery','bakerycafe') else 'restaurant'
@@ -193,26 +189,80 @@ UI=[['Voir la fiche','Itinéraire','Partager','Carte','Adresses','Sur la carte',
 ['View profile','Directions','Share','Map','Places','On the map','Marrakech landmarks','Places without a verified position are listed below.','Choose a place','Map of establishments','Search name or street','Link copied','Profile','All classifications','Unconfirmed classification'],
 ['عرض البطاقة','الاتجاهات','مشاركة','الخريطة','العناوين','على الخريطة','معالم مراكش','العناوين التي لم يُتحقق من موقعها مدرجة أدناه.','اختر مكاناً','خريطة المؤسسات','ابحث بالاسم أو الشارع','تم نسخ الرابط','البطاقة','جميع التصنيفات','تصنيف غير مؤكد'],
 ['Ver ficha','Cómo llegar','Compartir','Mapa','Direcciones','En el mapa','Lugares de Marrakech','Las direcciones sin posición verificada figuran abajo.','Elegir un lugar','Mapa de establecimientos','Buscar nombre o calle','Enlace copiado','Ficha','Todas las categorías','Categoría sin confirmar']]
+# Facets only use the published category or positively stated, reviewed services.
+CUISINES={'moroccan':['Marocaine','Moroccan','مغربية','Marroquí'],'french':['Française','French','فرنسية','Francesa'],'italian':['Italienne','Italian','إيطالية','Italiana'],'fusion':['Fusion & internationale','Fusion & international','عالمية ودمج المطابخ','Fusión e internacional']}
+FEATURES={
+ 'terrace':['Terrasse','Terrace','تراس','Terraza'],
+ 'vegetarian':['Options végétariennes','Vegetarian options','خيارات نباتية','Opciones vegetarianas'],
+ 'family':['Familles et enfants','Families and children','العائلات والأطفال','Familias y niños'],
+ 'reservation':['Réservation','Reservations','الحجز','Reservas'],
+ 'lunch':['Déjeuner','Lunch','الغداء','Almuerzo'],
+ 'dinner':['Dîner','Dinner','العشاء','Cena'],
+ 'pool':['Piscine annoncée','Pool listed','مسبح معلن','Piscina anunciada'],
+ 'wifi':['Wi-Fi','Wi-Fi','واي فاي','Wi-Fi'],
+ 'parking':['Parking annoncé','Parking listed','موقف سيارات معلن','Aparcamiento anunciado'],
+ 'breakfast':['Petit-déjeuner','Breakfast','فطور','Desayuno']
+}
+def row_facets(d):
+ typ=d['type'];services=d.get('profileServices',['','','',''])[0].casefold();service_search=re.sub(r'petit[- ]déjeuner','',services)
+ cuisines=[]
+ if typ in CUISINES:cuisines.append(typ)
+ # Brasserie is a style, not automatically a national cuisine. Explicitly published cuisine determines the facet.
+ if typ=='brasserie' and ('française' in services or 'français' in services):cuisines.append('french')
+ if 'marocaine' in services and typ=='fusion':cuisines.append('moroccan')
+ # Amal is classified as a social restaurant; its actual Moroccan cooking is documented in its profile data.
+ if typ=='socialrestaurant' and ('marocaine' in services or 'marocain' in services):cuisines.append('moroccan')
+ if typ=='socialrestaurant' and d['slug']=='amal-centre-gueliz':cuisines.append('moroccan')
+ features=[]
+ if d['category']=='restaurant':
+  checks={'terrace':['terrasse'],'vegetarian':['végétarien','végétalien'],'family':['menu enfant','espace de jeux','familles'],'reservation':['réservation'],'lunch':['déjeuner'],'dinner':['dîner']}
+  features=[key for key,vals in checks.items() if any(t in service_search for t in vals)]
+  # Source-verified official restaurant menu/service facts, including researched entries not yet rewritten.
+  verified={'bagatelle':(['french','moroccan'],['terrace','reservation','lunch','dinner']), 'amal-centre-gueliz':(['moroccan'],['reservation','lunch']), 'ya-habbibi-marrakech-restaurant-marocain':(['moroccan','fusion'],[])}
+  c,f=verified.get(d['slug'],([],[]));cuisines.extend(c);features.extend(f)
+ if d['category']=='hotel':
+  fr=hotelinfo.get(d['slug'],{}).get('facts',{})
+  for key in ['wifi','pool','parking','breakfast']:
+   f=fr.get(key,[''])[0].casefold()
+   if f and not any(w in f for w in ['pas de','fermé','fermeture','non confirmé','non annoncé','non indiqué','non précisé']):features.append(key)
+ return list(dict.fromkeys(cuisines)),list(dict.fromkeys(features))
 def category_data(j,items):
  rows=[]
  for d in items:
-  stars=hotelinfo.get(d['slug'],{}).get('stars')
-  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j]})
+  stars=hotelinfo.get(d['slug'],{}).get('stars');cuisines,features=row_facets(d)
+  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'kind':d['type'],'cuisines':cuisines,'features':features,'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j]})
  return rows
+def category_filters(j,k,items):
+ rows=category_data(j,items);ui=UI[j]
+ title=['Affiner la recherche','Find your place','تصفية البحث','Filtrar búsqueda'][j]
+ def select(id,label,option,vals):
+  if not vals:return ''
+  return '<label class="discovery-field"><span>'+esc(label)+'</span><select id="'+id+'" aria-label="'+esc(label)+'"><option value="">'+esc(option)+'</option>'+''.join('<option value="'+esc(value)+'">'+esc(name)+'</option>' for value,name in vals)+'</select></label>'
+ search=['Nom ou rue','Name or street','الاسم أو الشارع','Nombre o calle'][j]
+ fields=f'<label class="discovery-field discovery-search"><span>{search}</span><div class="discovery-search-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input type="search" id="hub-search" placeholder="{ui[10]}" aria-label="{ui[10]}"></div></label>'
+ if k=='restaurant':
+  present={y for x in rows for y in x['cuisines']}
+  fields+=select('hub-cuisine',['Cuisine','Cuisine','نوع المطبخ','Cocina'][j],['Toutes les cuisines','All cuisines','جميع المطابخ','Todas las cocinas'][j],[(x,CUISINES[x][j]) for x in CUISINES if x in present])
+ kinds=dict((x['kind'],x['type']) for x in rows)
+ if len(kinds)>1:fields+=select('hub-kind',['Type d’établissement','Establishment type','نوع المنشأة','Tipo de establecimiento'][j],['Tous les types','All types','جميع الأنواع','Todos los tipos'][j],sorted(kinds.items(),key=lambda x:x[1].casefold()))
+ if k=='hotel':
+  vals=[(str(n),[f'{n} étoiles',f'{n} stars',f'{n} نجوم',f'{n} estrellas'][j]) for n in sorted(set(x['stars'] for x in rows if x['stars']))]
+  if any(not x['stars'] for x in rows):vals.append(('unconfirmed',ui[14]))
+  fields+=select('hub-stars',['Classement','Hotel class','تصنيف الفندق','Categoría hotelera'][j],ui[13],vals)
+ present={y for x in rows for y in x['features']}
+ if present:fields+=select('hub-feature',['Services et équipements','Services & facilities','الخدمات والمرافق','Servicios e instalaciones'][j],['Tous les services','All services','جميع الخدمات','Todos los servicios'][j],[(x,FEATURES[x][j]) for x in FEATURES if x in present])
+ reset=['Réinitialiser','Reset','إعادة ضبط','Restablecer'][j]
+ return f'<section class="discovery-filters" aria-label="{title}"><div class="discovery-filter-top"><h2>{title}</h2><button type="button" id="hub-reset-filters">{reset}</button></div><div class="hub-controls">{fields}</div><span aria-live="polite" id="hub-status"></span></section>'
 def category_map(j,k,items):
  rows=category_data(j,items);ui=UI[j];n=sum(bool(x['coord']) for x in rows)
  # Landmarks are contextual, not listed as businesses in the category.
  ls=[{'n':x['names'][j],'coord':x['coordinates'],'label':x.get('label')} for x in landmarks]
  expand=['Agrandir la carte','Expand map','توسيع الخريطة','Ampliar mapa'][j];collapse=['Réduire la carte','Collapse map','تصغير الخريطة','Reducir mapa'][j]
  icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4M4 16v4h4"/></svg>'
- return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><div class="hub-map-tools"><span id="hub-map-count">{n} / {len(rows)} · {ui[5]}</span><button type="button" class="hub-map-expand" id="hub-map-expand" aria-expanded="false" aria-controls="hub-map" data-expand="{expand}" data-collapse="{collapse}">{icon}<span>{expand}</span></button></div></div><div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"ui":ui,"category":k})}</script></section>'
+ return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><div class="hub-map-tools"><span id="hub-map-count" class="discovery-sr-only" aria-live="polite">{n} / {len(rows)} · {ui[5]}</span><button type="button" class="hub-map-expand" id="hub-map-expand" aria-expanded="false" aria-controls="hub-map" data-expand="{expand}" data-collapse="{collapse}">{icon}<span>{expand}</span></button></div></div><div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"ui":ui,"category":k})}</script></section>'
 
 def category_list(j,k,items):
  ui=UI[j];rows=category_data(j,items)
- starfilter=''
- if k=='hotel':
-  vals=['<option value="">'+ui[13]+'</option>']+[f'<option value="{n}">'+[f'{n} étoiles',f'{n}-star',f'{n} نجوم',f'{n} estrellas'][j]+'</option>' for n in sorted(set(x['stars'] for x in rows if x['stars']))]+['<option value="unconfirmed">'+ui[14]+'</option>']
-  starfilter='<select id="hub-stars" aria-label="'+ui[13]+'">'+''.join(vals)+'</select>'
  cards=[]
  for x in rows:
   star=x['stars'];starstr=([f'Hôtel {star} étoiles',f'{star}-star hotel',f'فندق {star} نجوم',f'Hotel de {star} estrellas'][j] if star else x['type'])
@@ -225,14 +275,17 @@ def category_list(j,k,items):
   elif x['summary']:
    amenities='<p class="hub-details">'+esc(x['summary'].replace(' • ',' · '))+'</p>'
   locbtn=f'<button class="hub-locate" type="button" data-hub-locate="{esc(x["slug"])}">{ui[3]}</button>' if x['coord'] else ''
-  cards.append(f'<article class="hub-entry" data-hub-slug="{esc(x["slug"])}" data-hub-stars="{star or "unconfirmed"}" data-hub-search="{esc(x["n"]+" "+x["address"]+" "+x["type"])}"><div><p class="hub-kind">{esc(starstr)}</p><h3><a href="{x["url"]}">{esc(x["n"])}</a></h3><p class="hub-address">{esc(x["address"])}</p>{amenities}</div><div class="hub-actions"><a class="hub-profile" href="{x["url"]}">{ui[0]}</a>{locbtn}<a href="{esc(x["directions"])}" target="_blank" rel="noopener">{ui[1]}</a><button type="button" data-hub-share="{x["url"]}">{ui[2]}</button></div></article>')
- return f'<section class="hub-list"><h2>{ui[4]} <span id="hub-list-count">{len(rows)}</span></h2><div class="hub-controls"><input type="search" id="hub-search" placeholder="{ui[10]}" aria-label="{ui[10]}">{starfilter}<span aria-live="polite" id="hub-status"></span></div><div class="hub-results">{"".join(cards)}</div></section>'
+  cards.append(f'<article class="hub-entry" data-hub-slug="{esc(x["slug"])}" data-hub-stars="{star or "unconfirmed"}" data-hub-kind="{esc(x["kind"])}" data-hub-cuisines="{esc(" ".join(x["cuisines"]))}" data-hub-features="{esc(" ".join(x["features"]))}" data-hub-search="{esc(x["n"]+" "+x["address"]+" "+x["type"])}"><div><p class="hub-kind">{esc(starstr)}</p><h3><a href="{x["url"]}">{esc(x["n"])}</a></h3><p class="hub-address">{esc(x["address"])}</p>{amenities}</div><div class="hub-actions"><a class="hub-profile" href="{x["url"]}">{ui[0]}</a>{locbtn}<a href="{esc(x["directions"])}" target="_blank" rel="noopener">{ui[1]}</a><button type="button" data-hub-share="{x["url"]}">{ui[2]}</button></div></article>')
+ empty=['Aucun établissement ne correspond à ces critères.','No places match these filters.','لا توجد منشآت تطابق معايير البحث.','Ningún establecimiento coincide con estos filtros.'][j]
+ label=C[k][2][j]
+ return f'<section class="hub-list"><h2>{label} <span id="hub-list-count" aria-live="polite">{len(rows)}</span></h2><p class="hub-empty" id="hub-empty" hidden>{empty}</p><div class="hub-results">{"".join(cards)}</div></section>'
+
 def cat_graph(j,k,items):
  u=hub(j,k)
  return {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/','name':'Guéliz Marrakech','inLanguage':LANG},{'@type':'CollectionPage','@id':ORIGIN+u+'#webpage','url':ORIGIN+u,'name':C[k][1][j],'description':C[k][3][j],'inLanguage':LANG[j],'isPartOf':{'@id':ORIGIN+'/#website'},'breadcrumb':{'@id':ORIGIN+u+'#breadcrumb'},'mainEntity':{'@id':ORIGIN+u+'#list'}},crumbs(j,u,C[k][2][j]),{'@type':'ItemList','@id':ORIGIN+u+'#list','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':x['name'],'url':ORIGIN+new(j,x)} for i,x in enumerate(items)]}]}
 def add_assets(s):
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css"></head>',1)
- return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css?v=discovery2"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=discovery2"></head>',1)
+ return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=discovery2" defer></script></body>',1)
 # Retain editorial category hero when present; use the current directory wrapper for new categories.
 for j in range(4):
  for k in C:
@@ -254,7 +307,7 @@ for j in range(4):
    if m:advice=m[0]
    guides=''.join(re.findall(r'<section class="nh-entry"[^>]*>.*?</section>',s,re.S))
   preserved=hub_intro(j,k,title,items,photo,credit)
-  section=category_map(j,k,items)+category_list(j,k,items)+guides+advice+category_links(j,[x for x in C if x!=k])
+  section=category_filters(j,k,items)+'<div class="discovery-layout">'+category_list(j,k,items)+category_map(j,k,items)+'</div>'+guides+advice+category_links(j,[x for x in C if x!=k])
   if k=='walk' and u in original:
    broader=[x for x in data if x['category'] in ('culture','hotel')]
    label=['À découvrir aussi','More to explore','اكتشف أيضاً','Descubre también'][j]
@@ -280,10 +333,10 @@ for u,source in original.items():
    s=s[:cc.start(1)]+js(gg)+s[cc.end(1):]
  if u=='/'+PREFIX[j] or u==path_url(j,DIRECTORY[j]):
   s=s.replace('</main>',category_links(j)+'</main>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=discovery2"></head>',1)
  if u==path_url(j,['restaurants-cafes','food-and-drink','mataem-wa-maqahi','restaurantes-cafes'][j]):
   s=s.replace('</main>',category_links(j,['restaurant','cafe','night'])+'</main>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=discovery2"></head>',1)
  write(u,s)
 # Include Hotels in editorial nav; retain existing navigation and use current mobile collapse.
 hotel_nav=['Hôtels','Hotels','فنادق','Hoteles']
