@@ -14,6 +14,7 @@ LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablis
 DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
 from locales import T
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
+from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
 data=json.loads((ROOT/'catalog/establishments.json').read_text())
 hotelinfo=json.loads((ROOT/'catalog/hotel-info.json').read_text())
 def slug(x):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',x).encode('ascii','ignore').decode().lower()).strip('-')
@@ -200,14 +201,37 @@ for j in range(4):
    if 'guéliz' in d['address'].casefold() or 'gueliz' in d['address'].casefold():
     business.setdefault('containedInPlace',{'@id':ORIGIN+'/#gueliz'})
    structured(business,d,j)
+   offering_schema(business,d,j)
   s=setgraph(s,g)
   # New sections remain within the existing established-profile content column.
   additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)
   if additions:
-   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=decision1"')
+   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=offerings1"')
    m=re.search(r'<section\b[^>]*id="practical"[^>]*>.*?</section>',s,re.S)
    if m:s=s[:m.end()]+additions+s[m.end():]
    else:s=s.replace('</main>',additions+'</main>',1)
+  # Original, selected product/room facts belong on the establishment profile, not the category.
+  catalogue=offering_section(d,j,data,new)
+  if catalogue:
+   m=re.search(r'<section\b[^>]*id="about"[^>]*>.*?</section>',s,re.S)
+   if m:s=s[:m.end()]+catalogue+s[m.end():]
+   else:s=s.replace('</main>',catalogue+'</main>',1)
+   if 'data-offer-search' in catalogue:s=s.replace('</body>','<script src="/assets/profile-offerings.js?v=1" defer></script></body>',1)
+   # Integrate new sections into the existing scrollable jump navigation.
+   links=[]
+   if 'id="products-menu"' in catalogue:
+    label=(['Carte et prix','Menu and prices','القائمة والأسعار','Carta y precios'] if OFFERINGS[d['slug']]['kind']=='menu' else ['Produits','Products','المنتجات','Productos'])[j]
+    links.append(('#products-menu',label))
+   if 'id="room-types"' in catalogue:links.append(('#room-types',['Chambres','Rooms','الغرف','Habitaciones'][j]))
+   if 'id="event-spaces"' in catalogue:links.append(('#event-spaces',['Réunions et événements','Meetings and events','الاجتماعات والفعاليات','Reuniones y eventos'][j]))
+   if 'id="visit-questions"' in catalogue:links.append(('#visit-questions',['Questions pratiques','Good to know','معلومات عملية','Preguntas prácticas'][j]))
+   def navadd(m):
+    content=m[0];a=re.search(r'<a href="#about">.*?</a>',content,re.S)
+    if a:return content[:a.end()]+''.join('<a href="'+h+'">'+esc(n)+'</a>' for h,n in links)+content[a.end():]
+    return content
+   s=re.sub(r'<nav class="section-nav"[^>]*>.*?</nav>',navadd,s,count=1,flags=re.S)
+   # Avoid repeated heading/row label (business activity) on these enhanced profiles.
+   s=re.sub(r'<h3>([^<]+)</h3>(?=<dl class="detail-list"><div class="detail-row"><dt>\1</dt>)','',s,count=1)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
@@ -444,7 +468,7 @@ for u in indexed:
  if u in mapping.values():
   from public_hygiene import clean_profile
   s=clean_profile(s,u)
-  s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=decision1"')
+  s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=offerings1"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.

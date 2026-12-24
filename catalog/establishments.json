@@ -444,14 +444,12 @@
     "name": "Amandine – Liberté",
     "id": "2372150",
     "address": "6 rue de la Liberté, Marrakech, Morocco",
-    "hours": "Monday 08:00-20:00, Tuesday 08:00-20:00, Wednesday 08:00-20:00, Thursday 08:00-20:00, Friday 08:00-20:00, Saturday 08:00-20:00, Sunday 08:00-20:00",
     "phone": "+212 5 24 43 56 83",
     "type": "bakery",
     "website": "https://www.amandinemarrakech.com/",
     "sourceType": "official",
     "note": "French and Moroccan pâtisserie; separate from the El Beqal branch.",
     "instagram": "https://www.instagram.com/amandinemarrakech/",
-    "officialHours": true,
     "profileServices": [
       "Pâtisserie artisanale • Viennoiseries • Salon de thé",
       "Artisan pastries • Viennoiserie • Tea room",
@@ -480,14 +478,15 @@
         "Novedades y creaciones en Instagram"
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-24",
     "profileMeta": [
       "Amandine, maison de pâtisserie et salon de thé fondée en 1997 à Marrakech, possède deux boutiques à Guéliz. Celle du 6 rue de la Liberté propose des…",
       "Founded in Marrakech in 1997, Amandine is a pastry and tea-room business with two Guéliz shops. The 6 Rue de la Liberté shop offers artisan pastry and…",
       "أماندين دار للحلويات وصالون شاي تأسست في مراكش سنة 1997، ولها فرعان في كيليز. يقدم فرع 6 شارع الحرية معجنات وحلويات محضرة حرفياً. يفتح في الساعة 08:00 ويغلق…",
       "Amandine, pastelería y salón de té fundada en Marrakech en 1997, tiene dos tiendas en Guéliz. La del 6 de la calle Liberté ofrece creaciones artesanales de…"
     ],
-    "reference": "https://www.instagram.com/amandinemarrakech/"
+    "reference": "https://www.instagram.com/amandinemarrakech/",
+    "openingWindow": "08:00–20:00"
   },
   {
     "name": "Monquotidien Guéliz",
@@ -2948,14 +2947,12 @@
     "name": "Amandine – El Beqal",
     "id": "ChIJF9ddk5Hurw0RQC-ui2M5lnc",
     "address": "177 rue Mohamed El Beqal, Marrakech, Morocco",
-    "hours": "Monday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00, Thursday 08:00-21:00, Friday 08:00-21:00, Saturday 08:00-21:00, Sunday 08:00-21:00",
     "phone": "+212 5 24 43 56 83",
     "type": "bakery",
     "website": "https://www.amandinemarrakech.com/",
     "sourceType": "official",
     "note": "French and Moroccan pastry; this is the El Beqal boutique.",
     "instagram": "https://www.instagram.com/amandinemarrakech/",
-    "officialHours": true,
     "profileServices": [
       "Pâtisserie artisanale • Viennoiseries • Salon de thé",
       "Artisan pastries • Viennoiserie • Tea room",
@@ -2984,14 +2981,15 @@
         "Novedades y creaciones en Instagram"
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-24",
     "profileMeta": [
       "Amandine, maison de pâtisserie et salon de thé fondée en 1997 à Marrakech, possède deux boutiques à Guéliz. Celle du 177 rue Mohamed El Beqal propose des…",
       "Founded in Marrakech in 1997, Amandine is a pastry and tea-room business with two Guéliz shops. The 177 Rue Mohamed El Beqal shop offers artisan pastry and…",
       "أماندين دار للحلويات وصالون شاي تأسست في مراكش سنة 1997، ولها فرعان في كيليز. يقدم فرع 177 شارع محمد البقال معجنات وحلويات محضرة حرفياً. يفتح في الساعة…",
       "Amandine, pastelería y salón de té fundada en Marrakech en 1997, tiene dos tiendas en Guéliz. La del 177 de la calle Mohamed El Beqal ofrece creaciones…"
     ],
-    "reference": "https://www.instagram.com/amandinemarrakech/"
+    "reference": "https://www.instagram.com/amandinemarrakech/",
+    "openingWindow": "08:00–21:00"
   },
   {
     "name": "Davinci Dental Clinic",

@@ -1,0 +1,1368 @@
+{
+  "reviewed": "2026-12-24",
+  "profiles": {
+    "grand-cafe-de-la-poste": {
+      "kind": "menu",
+      "url": "https://www.grandcafedelaposte.restaurant/menu/",
+      "sources": [
+        "https://www.grandcafedelaposte.restaurant/menu/",
+        "https://www.grandcafedelaposte.restaurant/"
+      ],
+      "note": [
+        "Une sélection de la carte. Les prix en dirhams peuvent évoluer ; vérifier la carte complète au moment de la commande.",
+        "A selection from the menu. Prices in Moroccan dirhams may change; check the full menu when ordering.",
+        "مختارات من القائمة. الأسعار بالدرهم المغربي وقد تتغير؛ راجع القائمة الكاملة عند الطلب.",
+        "Selección de la carta. Los precios en dírhams marroquíes pueden cambiar; consultar la carta completa al pedir."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Petit-déjeuner",
+            "Breakfast",
+            "الفطور",
+            "Desayuno"
+          ],
+          "items": [
+            {
+              "name": [
+                "Formule express",
+                "Express breakfast",
+                "فطور إكسبريس",
+                "Desayuno exprés"
+              ],
+              "price": 65
+            },
+            {
+              "name": [
+                "Formule traditionnelle marocaine",
+                "Traditional Moroccan breakfast",
+                "فطور مغربي تقليدي",
+                "Desayuno tradicional marroquí"
+              ],
+              "price": 65
+            },
+            {
+              "name": [
+                "Formule continentale",
+                "Continental breakfast",
+                "فطور كونتيننتال",
+                "Desayuno continental"
+              ],
+              "price": 120
+            },
+            {
+              "name": [
+                "Croissant au beurre",
+                "Butter croissant",
+                "كرواسان بالزبدة",
+                "Cruasán de mantequilla"
+              ],
+              "price": 20
+            },
+            {
+              "name": [
+                "Crêpes marocaines (duo)",
+                "Two Moroccan pancakes",
+                "فطيرتان مغربيتان",
+                "Dos tortitas marroquíes"
+              ],
+              "price": 30
+            }
+          ]
+        },
+        {
+          "name": [
+            "Entrées",
+            "Starters",
+            "مقبلات",
+            "Entrantes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Quiche aux poireaux",
+                "Leek quiche",
+                "كيش بالكراث",
+                "Quiche de puerros"
+              ],
+              "price": 175
+            },
+            {
+              "name": [
+                "Soupe à l’oignon gratinée",
+                "French onion soup",
+                "شوربة البصل بالجبن",
+                "Sopa de cebolla gratinada"
+              ],
+              "price": 170
+            },
+            {
+              "name": [
+                "Burrata et tomates",
+                "Burrata and tomatoes",
+                "بوراتا وطماطم",
+                "Burrata con tomates"
+              ],
+              "price": 185
+            }
+          ]
+        },
+        {
+          "name": [
+            "Plats",
+            "Main courses",
+            "أطباق رئيسية",
+            "Platos principales"
+          ],
+          "items": [
+            {
+              "name": [
+                "Club sandwich poulet",
+                "Chicken club sandwich",
+                "ساندويتش كلوب بالدجاج",
+                "Sándwich club de pollo"
+              ],
+              "price": 170,
+              "detail": [
+                "Déjeuner uniquement",
+                "Lunch only",
+                "وقت الغداء فقط",
+                "Solo almuerzo"
+              ]
+            },
+            {
+              "name": [
+                "Blanquette de veau",
+                "Veal blanquette",
+                "لحم عجل بصلصة بيضاء",
+                "Blanqueta de ternera"
+              ],
+              "price": 290
+            },
+            {
+              "name": [
+                "Saumon rôti",
+                "Roast salmon",
+                "سلمون مشوي",
+                "Salmón asado"
+              ],
+              "price": 290
+            },
+            {
+              "name": [
+                "Escalope de dinde milanaise",
+                "Turkey Milanese",
+                "إسكالوب الديك الرومي ميلانيز",
+                "Escalope de pavo a la milanesa"
+              ],
+              "price": 250
+            }
+          ]
+        },
+        {
+          "name": [
+            "Desserts",
+            "Desserts",
+            "حلويات",
+            "Postres"
+          ],
+          "items": [
+            {
+              "name": [
+                "Tarte fine aux pommes",
+                "Apple tart",
+                "تارت التفاح",
+                "Tarta fina de manzana"
+              ],
+              "price": 85
+            },
+            {
+              "name": [
+                "Crème brûlée vanille",
+                "Vanilla crème brûlée",
+                "كريم بروليه بالفانيليا",
+                "Crema quemada de vainilla"
+              ],
+              "price": 125
+            },
+            {
+              "name": [
+                "Soufflé Grand Marnier",
+                "Grand Marnier soufflé",
+                "سوفليه غراند مارنييه",
+                "Suflé Grand Marnier"
+              ],
+              "price": 95
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Le Grand Café de la Poste propose-t-il un petit-déjeuner marocain ?",
+            "Does Grand Café de la Poste serve Moroccan breakfast?",
+            "هل يقدم غراند كافي دو لا بوست فطوراً مغربياً؟",
+            "¿El Grand Café de la Poste sirve desayuno marroquí?"
+          ],
+          [
+            "Oui, la formule traditionnelle à 65 MAD comprend notamment deux crêpes marocaines, une boisson chaude et un jus d’orange.",
+            "Yes. The traditional set, listed at MAD 65, includes two Moroccan pancakes, a hot drink and orange juice.",
+            "نعم، تتضمن الصيغة التقليدية بسعر 65 درهماً فطيرتين مغربيتين ومشروباً ساخناً وعصير البرتقال.",
+            "Sí. La fórmula tradicional de 65 MAD incluye dos tortitas marroquíes, bebida caliente y zumo de naranja."
+          ]
+        ],
+        [
+          [
+            "Peut-on manger dans un espace non-fumeur ?",
+            "Is there a non-smoking dining area?",
+            "هل توجد قاعة لغير المدخنين؟",
+            "¿Hay zona de comedor para no fumadores?"
+          ],
+          [
+            "La brasserie intérieure et la mezzanine sont indiquées comme non-fumeurs ; la terrasse, la pergola et le lounge autorisent le tabac.",
+            "The indoor brasserie and mezzanine are designated non-smoking; smoking is permitted on the terrace, pergola and lounge.",
+            "القاعة الداخلية والطابق النصفي مخصصان لغير المدخنين؛ ويُسمح بالتدخين في التراس والبرغولا واللاونج.",
+            "La brasserie interior y el altillo son zonas de no fumadores; se permite fumar en la terraza, pérgola y lounge."
+          ]
+        ],
+        [
+          [
+            "Peut-on demander des produits sans gluten ?",
+            "Can I request gluten-free options?",
+            "هل يمكن طلب خيارات دون غلوتين؟",
+            "¿Hay opciones sin gluten bajo petición?"
+          ],
+          [
+            "La carte mentionne pâtes et pain sans gluten sur demande, avec supplément de 20 MAD pour le pain. Pour une allergie, vérifier séparément la préparation.",
+            "The menu lists gluten-free pasta and bread on request, with a MAD 20 bread surcharge. For an allergy, confirm preparation separately.",
+            "تذكر القائمة معكرونة وخبزاً دون غلوتين عند الطلب، مع زيادة 20 درهماً للخبز. في حالة الحساسية، استفسر عن طريقة التحضير.",
+            "La carta indica pasta y pan sin gluten bajo petición, con suplemento de 20 MAD para el pan. Si existe alergia, consultar la preparación por separado."
+          ]
+        ]
+      ]
+    },
+    "red-city-sushi": {
+      "kind": "menu",
+      "url": "https://www.redcitysushi.com/carte",
+      "sources": [
+        "https://www.redcitysushi.com/carte",
+        "https://www.redcitysushi.com/reservation"
+      ],
+      "note": [
+        "Une sélection de la carte. Les prix en dirhams peuvent évoluer ; vérifier la carte complète au moment de la commande.",
+        "A selection from the menu. Prices in Moroccan dirhams may change; check the full menu when ordering.",
+        "مختارات من القائمة. الأسعار بالدرهم المغربي وقد تتغير؛ راجع القائمة الكاملة عند الطلب.",
+        "Selección de la carta. Los precios en dírhams marroquíes pueden cambiar; consultar la carta completa al pedir."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Entrées",
+            "Starters",
+            "مقبلات",
+            "Entrantes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Edamame",
+                "Edamame",
+                "إدامامي",
+                "Edamame"
+              ],
+              "price": 40
+            },
+            {
+              "name": [
+                "Wakamé",
+                "Wakame seaweed",
+                "أعشاب واكامي البحرية",
+                "Algas wakame"
+              ],
+              "price": 40
+            },
+            {
+              "name": [
+                "Salade de chou",
+                "Cabbage salad",
+                "سلطة الملفوف",
+                "Ensalada de col"
+              ],
+              "price": 30
+            }
+          ]
+        },
+        {
+          "name": [
+            "Nems et rouleaux (3 pièces)",
+            "Spring rolls (3 pieces)",
+            "لفائف (3 قطع)",
+            "Rollitos (3 piezas)"
+          ],
+          "items": [
+            {
+              "name": [
+                "Nems thaïs végétariens",
+                "Vegetarian Thai rolls",
+                "لفائف تايلاندية نباتية",
+                "Rollitos tailandeses vegetarianos"
+              ],
+              "price": 35,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Nems thaïs au poulet",
+                "Thai chicken rolls",
+                "لفائف تايلاندية بالدجاج",
+                "Rollitos tailandeses de pollo"
+              ],
+              "price": 40
+            },
+            {
+              "name": [
+                "Rouleaux de printemps aux crevettes",
+                "Shrimp spring rolls",
+                "لفائف بالروبيان",
+                "Rollitos de primavera con gambas"
+              ],
+              "price": 50
+            }
+          ]
+        },
+        {
+          "name": [
+            "Soupes",
+            "Soups",
+            "شوربات",
+            "Sopas"
+          ],
+          "items": [
+            {
+              "name": [
+                "Soupe miso végétarienne",
+                "Vegetarian miso soup",
+                "شوربة ميسو نباتية",
+                "Sopa miso vegetariana"
+              ],
+              "price": 40,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Tom Yum aux légumes",
+                "Vegetable Tom Yum",
+                "شوربة توم يام بالخضار",
+                "Tom Yum de verduras"
+              ],
+              "price": 50,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Soupe miso aux gambas",
+                "Shrimp miso soup",
+                "شوربة ميسو بالروبيان",
+                "Sopa miso con gambas"
+              ],
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": [
+            "Chirashi (bols de riz)",
+            "Chirashi rice bowls",
+            "تشيراشي (أطباق الأرز)",
+            "Chirashi (boles de arroz)"
+          ],
+          "items": [
+            {
+              "name": [
+                "Chirashi saumon",
+                "Salmon chirashi",
+                "تشيراشي بالسلمون",
+                "Chirashi de salmón"
+              ],
+              "price": 95
+            },
+            {
+              "name": [
+                "Chirashi thon",
+                "Tuna chirashi",
+                "تشيراشي بالتونة",
+                "Chirashi de atún"
+              ],
+              "price": 90
+            },
+            {
+              "name": [
+                "Chirashi mixte",
+                "Mixed chirashi",
+                "تشيراشي مشكّل",
+                "Chirashi mixto"
+              ],
+              "price": 140
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Quelles options végétariennes sont indiquées ?",
+            "Which vegetarian choices are listed?",
+            "ما الخيارات النباتية في القائمة؟",
+            "¿Qué opciones vegetarianas figuran en la carta?"
+          ],
+          [
+            "La carte distingue les versions végétariennes de plusieurs nems et soupes. Pour une restriction alimentaire, vérifier sauces et préparation.",
+            "The menu identifies vegetarian versions of several rolls and soups. Confirm sauces and preparation if you have dietary restrictions.",
+            "تحدد القائمة نسخاً نباتية لبعض اللفائف والشوربات. عند وجود قيود غذائية استفسر عن الصلصات والتحضير.",
+            "La carta identifica versiones vegetarianas de varios rollitos y sopas. Consultar salsas y preparación si hay restricciones alimentarias."
+          ]
+        ],
+        [
+          [
+            "Peut-on réserver pour un groupe ?",
+            "Can I reserve for a group?",
+            "هل يمكن الحجز لمجموعة؟",
+            "¿Se puede reservar para un grupo?"
+          ],
+          [
+            "Le formulaire en ligne accepte jusqu’à huit convives ; pour un groupe plus nombreux, contacter le restaurant. Toute réservation attend confirmation.",
+            "The online form accepts up to eight guests; larger groups should contact the restaurant. Bookings require confirmation.",
+            "يقبل نموذج الحجز الإلكتروني حتى ثمانية أشخاص؛ للمجموعات الأكبر اتصل بالمطعم. يتطلب الحجز التأكيد.",
+            "El formulario admite hasta ocho comensales; para grupos mayores, contactar con el restaurante. La reserva requiere confirmación."
+          ]
+        ]
+      ]
+    },
+    "catanzaro": {
+      "kind": "menu",
+      "url": "https://www.catanzaro.ma/la-carte",
+      "sources": [
+        "https://www.catanzaro.ma/la-carte",
+        "https://www.catanzaro.ma/"
+      ],
+      "note": [
+        "Une sélection de la carte. Les prix en dirhams peuvent évoluer ; vérifier la carte complète au moment de la commande.",
+        "A selection from the menu. Prices in Moroccan dirhams may change; check the full menu when ordering.",
+        "مختارات من القائمة. الأسعار بالدرهم المغربي وقد تتغير؛ راجع القائمة الكاملة عند الطلب.",
+        "Selección de la carta. Los precios en dírhams marroquíes pueden cambiar; consultar la carta completa al pedir."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Entrées",
+            "Starters",
+            "مقبلات",
+            "Entrantes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Salade tomate mozzarella",
+                "Tomato and mozzarella salad",
+                "سلطة الطماطم والموزاريلا",
+                "Ensalada de tomate y mozzarella"
+              ],
+              "price": 75,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Burrata et caponata",
+                "Burrata and caponata",
+                "بوراتا وكابوناتا",
+                "Burrata y caponata"
+              ],
+              "price": 90,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Crevettes pil-pil",
+                "Pil-pil prawns",
+                "روبيان بيل بيل",
+                "Gambas al pil-pil"
+              ],
+              "price": 80
+            }
+          ]
+        },
+        {
+          "name": [
+            "Pizzas au feu de bois",
+            "Wood-fired pizzas",
+            "بيتزا بالفرن الخشبي",
+            "Pizzas al horno de leña"
+          ],
+          "items": [
+            {
+              "name": [
+                "Margherita",
+                "Margherita",
+                "مارغريتا",
+                "Margarita"
+              ],
+              "price": 65
+            },
+            {
+              "name": [
+                "Pizza végétarienne",
+                "Vegetable pizza",
+                "بيتزا بالخضروات",
+                "Pizza vegetariana"
+              ],
+              "price": 75,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Calzone",
+                "Calzone",
+                "كالزوني",
+                "Calzone"
+              ],
+              "price": 90,
+              "detail": [
+                "Choix de jambon halal ou porc",
+                "Choice of halal or pork ham",
+                "اختيار جامبون حلال أو لحم الخنزير",
+                "Elección de jamón halal o de cerdo"
+              ]
+            },
+            {
+              "name": [
+                "Pizza burrata",
+                "Burrata pizza",
+                "بيتزا بوراتا",
+                "Pizza de burrata"
+              ],
+              "price": 100
+            }
+          ]
+        },
+        {
+          "name": [
+            "Pâtes et gratins",
+            "Pasta and baked dishes",
+            "معكرونة وأطباق بالفرن",
+            "Pasta y gratinados"
+          ],
+          "items": [
+            {
+              "name": [
+                "Penne arrabbiata",
+                "Penne arrabbiata",
+                "بيني أرابياتا",
+                "Penne arrabbiata"
+              ],
+              "price": 70,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Tagliatelles au pesto",
+                "Pesto tagliatelle",
+                "تاليياتيلي بالبيستو",
+                "Tagliatelle al pesto"
+              ],
+              "price": 75,
+              "diet": "vegetarian"
+            },
+            {
+              "name": [
+                "Lasagnes végétariennes",
+                "Vegetable lasagne",
+                "لازانيا بالخضار",
+                "Lasaña vegetariana"
+              ],
+              "price": 75
+            },
+            {
+              "name": [
+                "Tagliatelles bolognaises",
+                "Bolognese tagliatelle",
+                "تاليياتيلي بولونيز",
+                "Tagliatelle a la boloñesa"
+              ],
+              "price": 85
+            }
+          ]
+        },
+        {
+          "name": [
+            "Desserts",
+            "Desserts",
+            "حلويات",
+            "Postres"
+          ],
+          "items": [
+            {
+              "name": [
+                "Tiramisu",
+                "Tiramisu",
+                "تيراميسو",
+                "Tiramisú"
+              ],
+              "price": 55
+            },
+            {
+              "name": [
+                "Panna cotta aux fruits rouges",
+                "Red berry panna cotta",
+                "بانا كوتا بالفواكه الحمراء",
+                "Panna cotta con frutos rojos"
+              ],
+              "price": 55
+            },
+            {
+              "name": [
+                "Profiteroles au chocolat",
+                "Chocolate profiteroles",
+                "بروفيترول بالشوكولاتة",
+                "Profiteroles de chocolate"
+              ],
+              "price": 65
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "La carte de Catanzaro est-elle entièrement halal ?",
+            "Is the entire Catanzaro menu halal?",
+            "هل قائمة كاتانزارو حلال بالكامل؟",
+            "¿Toda la carta de Catanzaro es halal?"
+          ],
+          [
+            "La carte propose certains plats avec un choix de jambon halal ou de porc ; d’autres contiennent du porc. Ne pas supposer que toute la cuisine est halal. Confirmer les ingrédients et la préparation.",
+            "Some dishes offer a choice of halal or pork ham; others contain pork. Do not assume the whole kitchen is halal; confirm ingredients and preparation.",
+            "تتيح بعض الأطباق الاختيار بين الجامبون الحلال ولحم الخنزير، وتحتوي أطباق أخرى على الخنزير. لا تفترض أن المطبخ كله حلال؛ تحقق من المكونات والتحضير.",
+            "Algunos platos ofrecen elegir jamón halal o de cerdo; otros llevan cerdo. No asumir que toda la cocina es halal; confirmar ingredientes y preparación."
+          ]
+        ]
+      ]
+    },
+    "nola-by-ari": {
+      "kind": "menu",
+      "url": "https://nolabyari.com/carte/",
+      "sources": [
+        "https://nolabyari.com/carte/",
+        "https://nolabyari.com/reserver/",
+        "https://nolabyari.com/"
+      ],
+      "note": [
+        "Une sélection de la carte. Les prix en dirhams peuvent évoluer ; vérifier la carte complète au moment de la commande.",
+        "A selection from the menu. Prices in Moroccan dirhams may change; check the full menu when ordering.",
+        "مختارات من القائمة. الأسعار بالدرهم المغربي وقد تتغير؛ راجع القائمة الكاملة عند الطلب.",
+        "Selección de la carta. Los precios en dírhams marroquíes pueden cambiar; consultar la carta completa al pedir."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Petit-déjeuner",
+            "Breakfast",
+            "الفطور",
+            "Desayuno"
+          ],
+          "items": [
+            {
+              "name": [
+                "Express",
+                "Express breakfast",
+                "إكسبريس",
+                "Desayuno exprés"
+              ],
+              "price": 38
+            },
+            {
+              "name": [
+                "Traditionnel",
+                "Traditional Moroccan breakfast",
+                "فطور مغربي تقليدي",
+                "Desayuno tradicional marroquí"
+              ],
+              "price": 45
+            },
+            {
+              "name": [
+                "Chamali",
+                "Northern Moroccan breakfast",
+                "فطور شمالي",
+                "Desayuno del norte de Marruecos"
+              ],
+              "price": 48
+            },
+            {
+              "name": [
+                "Nola",
+                "Nola breakfast",
+                "فطور نولا",
+                "Desayuno Nola"
+              ],
+              "price": 70
+            },
+            {
+              "name": [
+                "Œufs au khlii",
+                "Eggs with khlii",
+                "بيض بالخليع",
+                "Huevos con khlii"
+              ],
+              "price": 42
+            }
+          ]
+        },
+        {
+          "name": [
+            "Brunch (9h–16h)",
+            "Brunch (09:00–16:00)",
+            "برانش (09:00–16:00)",
+            "Brunch (09:00–16:00)"
+          ],
+          "items": [
+            {
+              "name": [
+                "Norvégien",
+                "Norwegian brunch",
+                "برانش نرويجي",
+                "Brunch noruego"
+              ],
+              "price": 95
+            },
+            {
+              "name": [
+                "Américain",
+                "American brunch",
+                "برانش أمريكي",
+                "Brunch americano"
+              ],
+              "price": 95
+            },
+            {
+              "name": [
+                "By Nola",
+                "Nola brunch",
+                "برانش نولا",
+                "Brunch Nola"
+              ],
+              "price": 95
+            }
+          ]
+        },
+        {
+          "name": [
+            "Cuisine marocaine",
+            "Moroccan dishes",
+            "أطباق مغربية",
+            "Platos marroquíes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Harira",
+                "Harira soup",
+                "حريرة",
+                "Sopa harira"
+              ],
+              "price": 60
+            },
+            {
+              "name": [
+                "Tajine de poulet au citron",
+                "Chicken and preserved lemon tagine",
+                "طاجين الدجاج بالحامض",
+                "Tajín de pollo y limón confitado"
+              ],
+              "price": 85
+            },
+            {
+              "name": [
+                "Tanjia marrakchia",
+                "Marrakech tanjia",
+                "طنجية مراكشية",
+                "Tanjia de Marrakech"
+              ],
+              "price": 110
+            },
+            {
+              "name": [
+                "Tajine de bœuf aux pruneaux",
+                "Beef and prune tagine",
+                "طاجين اللحم بالبرقوق",
+                "Tajín de ternera con ciruelas"
+              ],
+              "price": 130
+            },
+            {
+              "name": [
+                "Couscous sept légumes",
+                "Seven-vegetable couscous",
+                "كسكس بسبع خضر",
+                "Cuscús de siete verduras"
+              ],
+              "price": 80,
+              "detail": [
+                "Vendredi ; option végane indiquée",
+                "Friday; vegan option listed",
+                "الجمعة؛ خيار نباتي صرف متوفر",
+                "Viernes; opción vegana indicada"
+              ]
+            },
+            {
+              "name": [
+                "Pastilla poulet-amandes",
+                "Chicken and almond pastilla",
+                "بسطيلة الدجاج واللوز",
+                "Pastela de pollo y almendras"
+              ],
+              "price": 90
+            }
+          ]
+        },
+        {
+          "name": [
+            "Plats internationaux",
+            "International dishes",
+            "أطباق عالمية",
+            "Platos internacionales"
+          ],
+          "items": [
+            {
+              "name": [
+                "Velouté de légumes",
+                "Vegetable soup",
+                "شوربة الخضر",
+                "Crema de verduras"
+              ],
+              "price": 75,
+              "detail": [
+                "Option végane indiquée",
+                "Vegan option listed",
+                "خيار نباتي صرف متوفر",
+                "Opción vegana indicada"
+              ]
+            },
+            {
+              "name": [
+                "Penne arrabbiata",
+                "Penne arrabbiata",
+                "بيني أرابياتا",
+                "Penne arrabbiata"
+              ],
+              "price": 65
+            },
+            {
+              "name": [
+                "Smash burger",
+                "Smash burger",
+                "سماش برغر",
+                "Smash burger"
+              ],
+              "price": 85
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Quand le brunch est-il servi ?",
+            "When is brunch served?",
+            "متى يقدم البرانش؟",
+            "¿Cuándo se sirve el brunch?"
+          ],
+          [
+            "Tous les jours de 9h à 16h, avec trois formules à 95 MAD sur la carte.",
+            "Daily from 09:00 to 16:00, with three brunch sets listed at MAD 95.",
+            "يومياً من التاسعة إلى الرابعة زوالاً، بثلاث صيغ بسعر 95 درهماً.",
+            "Todos los días de 09:00 a 16:00, con tres fórmulas de brunch a 95 MAD."
+          ]
+        ],
+        [
+          [
+            "Comment réserver pour plus de dix personnes ?",
+            "How can I reserve for more than ten guests?",
+            "كيف أحجز لأكثر من عشرة أشخاص؟",
+            "¿Cómo reservar para más de diez personas?"
+          ],
+          [
+            "L’établissement demande d’appeler pour les groupes de plus de dix ou les privatisations. Une demande sur WhatsApp doit être confirmée.",
+            "Call the restaurant for groups of more than ten or private events. WhatsApp requests need confirmation.",
+            "يطلب المطعم الاتصال عند تجاوز عشرة أشخاص أو للحجز الخاص؛ يتطلب طلب واتساب التأكيد.",
+            "Para grupos de más de diez o eventos privados, llamar al restaurante. Las solicitudes por WhatsApp requieren confirmación."
+          ]
+        ]
+      ]
+    },
+    "amandine-liberte": {
+      "kind": "products",
+      "url": "https://www.amandinemarrakech.com/",
+      "sources": [
+        "https://www.amandinemarrakech.com/",
+        "https://www.petitfute.com/v48159-marrakech/c650-produits-gourmands-vins/c1107-pains-gateaux-chocolats-glaces/c671-patisserie/163633-amandine.html",
+        "https://www.marrakechprivate.com/fr/restaurants/amandine-marrakech"
+      ],
+      "note": [
+        "Gamme de la maison ; les parfums, les formats, les prix et les disponibilités varient selon la boutique.",
+        "The house’s range; flavours, sizes, prices and stock vary by shop.",
+        "تشكيلة الدار؛ تختلف النكهات والأحجام والأسعار والتوفر حسب الفرع.",
+        "Gama de la casa; sabores, tamaños, precios y disponibilidad varían según la tienda."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Pâtisserie française",
+            "French pâtisserie",
+            "حلويات فرنسية",
+            "Pastelería francesa"
+          ],
+          "items": [
+            {
+              "name": [
+                "Macarons",
+                "Macarons",
+                "ماكارون",
+                "Macarons"
+              ]
+            },
+            {
+              "name": [
+                "Opéras et tartes",
+                "Opera cakes and tarts",
+                "كيك أوبرا وتارت",
+                "Pasteles ópera y tartas"
+              ]
+            },
+            {
+              "name": [
+                "Flans et pâtisseries individuelles",
+                "Flans and individual pastries",
+                "فلان وحلويات فردية",
+                "Flanes y pasteles individuales"
+              ]
+            }
+          ]
+        },
+        {
+          "name": [
+            "Viennoiseries et douceurs marocaines",
+            "Viennoiserie and Moroccan sweets",
+            "معجنات وحلويات مغربية",
+            "Bollería y dulces marroquíes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Viennoiseries",
+                "Viennoiserie",
+                "معجنات فرنسية",
+                "Bollería"
+              ]
+            },
+            {
+              "name": [
+                "Douceurs aux amandes et biscuits marocains",
+                "Almond sweets and Moroccan biscuits",
+                "حلويات اللوز والبسكويت المغربي",
+                "Dulces de almendra y galletas marroquíes"
+              ]
+            },
+            {
+              "name": [
+                "Gâteaux pour anniversaires",
+                "Birthday cakes",
+                "كعكات أعياد الميلاد",
+                "Tartas de cumpleaños"
+              ],
+              "detail": [
+                "Se renseigner sur les formats, délais et tarifs auprès de la boutique",
+                "Ask the shop about sizes, lead time and prices",
+                "استفسر عن الأحجام والمدة والأسعار لدى الفرع",
+                "Consultar formatos, plazos y precios con la tienda"
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Peut-on demander un gâteau d’anniversaire ?",
+            "Can I ask about a birthday cake?",
+            "هل يمكن طلب كعكة عيد ميلاد؟",
+            "¿Se puede consultar por una tarta de cumpleaños?"
+          ],
+          [
+            "La maison confectionne des gâteaux d’anniversaire. Appeler au +212 524 43 56 83 pour confirmer le format, la personnalisation, le prix et le délai auprès de la boutique.",
+            "The bakery makes birthday cakes. Call +212 524 43 56 83 to confirm size, personalization, price and lead time with the shop.",
+            "تعد الدار كعكات أعياد الميلاد. اتصل على +212 524 43 56 83 للتأكد من الحجم والتخصيص والثمن والمدة لدى الفرع.",
+            "La pastelería prepara tartas de cumpleaños. Llamar al +212 524 43 56 83 para confirmar tamaño, personalización, precio y plazo con la tienda."
+          ]
+        ]
+      ],
+      "branchLink": "amandine-el-beqal",
+      "hoursSummary": "08:00–20:00"
+    },
+    "amandine-el-beqal": {
+      "kind": "products",
+      "url": "https://www.amandinemarrakech.com/",
+      "sources": [
+        "https://www.amandinemarrakech.com/",
+        "https://www.petitfute.com/v48159-marrakech/c650-produits-gourmands-vins/c1107-pains-gateaux-chocolats-glaces/c671-patisserie/163633-amandine.html",
+        "https://www.marrakechprivate.com/fr/restaurants/amandine-marrakech"
+      ],
+      "note": [
+        "Gamme de la maison ; les parfums, les formats, les prix et les disponibilités varient selon la boutique.",
+        "The house’s range; flavours, sizes, prices and stock vary by shop.",
+        "تشكيلة الدار؛ تختلف النكهات والأحجام والأسعار والتوفر حسب الفرع.",
+        "Gama de la casa; sabores, tamaños, precios y disponibilidad varían según la tienda."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Pâtisserie française",
+            "French pâtisserie",
+            "حلويات فرنسية",
+            "Pastelería francesa"
+          ],
+          "items": [
+            {
+              "name": [
+                "Macarons",
+                "Macarons",
+                "ماكارون",
+                "Macarons"
+              ]
+            },
+            {
+              "name": [
+                "Opéras et tartes",
+                "Opera cakes and tarts",
+                "كيك أوبرا وتارت",
+                "Pasteles ópera y tartas"
+              ]
+            },
+            {
+              "name": [
+                "Flans et pâtisseries individuelles",
+                "Flans and individual pastries",
+                "فلان وحلويات فردية",
+                "Flanes y pasteles individuales"
+              ]
+            }
+          ]
+        },
+        {
+          "name": [
+            "Viennoiseries et douceurs marocaines",
+            "Viennoiserie and Moroccan sweets",
+            "معجنات وحلويات مغربية",
+            "Bollería y dulces marroquíes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Viennoiseries",
+                "Viennoiserie",
+                "معجنات فرنسية",
+                "Bollería"
+              ]
+            },
+            {
+              "name": [
+                "Douceurs aux amandes et biscuits marocains",
+                "Almond sweets and Moroccan biscuits",
+                "حلويات اللوز والبسكويت المغربي",
+                "Dulces de almendra y galletas marroquíes"
+              ]
+            },
+            {
+              "name": [
+                "Gâteaux pour anniversaires",
+                "Birthday cakes",
+                "كعكات أعياد الميلاد",
+                "Tartas de cumpleaños"
+              ],
+              "detail": [
+                "Se renseigner sur les formats, délais et tarifs auprès de la boutique",
+                "Ask the shop about sizes, lead time and prices",
+                "استفسر عن الأحجام والمدة والأسعار لدى الفرع",
+                "Consultar formatos, plazos y precios con la tienda"
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Peut-on demander un gâteau d’anniversaire ?",
+            "Can I ask about a birthday cake?",
+            "هل يمكن طلب كعكة عيد ميلاد؟",
+            "¿Se puede consultar por una tarta de cumpleaños?"
+          ],
+          [
+            "La maison confectionne des gâteaux d’anniversaire. Appeler au +212 524 43 56 83 pour confirmer le format, la personnalisation, le prix et le délai auprès de la boutique.",
+            "The bakery makes birthday cakes. Call +212 524 43 56 83 to confirm size, personalization, price and lead time with the shop.",
+            "تعد الدار كعكات أعياد الميلاد. اتصل على +212 524 43 56 83 للتأكد من الحجم والتخصيص والثمن والمدة لدى الفرع.",
+            "La pastelería prepara tartas de cumpleaños. Llamar al +212 524 43 56 83 para confirmar tamaño, personalización, precio y plazo con la tienda."
+          ]
+        ]
+      ],
+      "branchLink": "amandine-liberte",
+      "hoursSummary": "08:00–21:00"
+    },
+    "radisson-blu-marrakech-carre-eden": {
+      "kind": "hotel",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden",
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden/meeting-events",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden/contact"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Supérieure avec balcon",
+            "Superior with balcony",
+            "غرفة سوبيريور بشرفة",
+            "Superior con balcón"
+          ],
+          "m2": 35,
+          "adults": 3,
+          "beds": [
+            "2 lits simples ou 1 king-size",
+            "2 twin or 1 king",
+            "سريران مفردان أو سرير كينغ",
+            "2 individuales o 1 king"
+          ]
+        },
+        {
+          "name": [
+            "Supérieure avec balcon, vue piscine",
+            "Superior with balcony, pool view",
+            "سوبيريور بشرفة وإطلالة على المسبح",
+            "Superior con balcón, vista a piscina"
+          ],
+          "m2": 35,
+          "adults": 3,
+          "beds": [
+            "2 lits simples ou 1 king-size",
+            "2 twin or 1 king",
+            "سريران مفردان أو سرير كينغ",
+            "2 individuales o 1 king"
+          ]
+        },
+        {
+          "name": [
+            "Premium avec terrasse",
+            "Premium with terrace",
+            "بريميوم بتراس",
+            "Premium con terraza"
+          ],
+          "m2": 45,
+          "adults": 3,
+          "beds": [
+            "2 lits simples ou 1 king-size",
+            "2 twin or 1 king",
+            "سريران مفردان أو سرير كينغ",
+            "2 individuales o 1 king"
+          ]
+        },
+        {
+          "name": [
+            "Premium avec balcon, vue piscine",
+            "Premium balcony, pool view",
+            "بريميوم بشرفة وإطلالة على المسبح",
+            "Premium con balcón, vista a piscina"
+          ],
+          "m2": 45,
+          "adults": 3,
+          "beds": [
+            "2 lits simples ou 1 king-size",
+            "2 twin or 1 king",
+            "سريران مفردان أو سرير كينغ",
+            "2 individuales o 1 king"
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior avec terrasse",
+            "Junior Suite with terrace",
+            "جناح جونيور بتراس",
+            "Suite Junior con terraza"
+          ],
+          "m2": 55,
+          "adults": 4,
+          "beds": [
+            "2 lits simples ou 1 king-size",
+            "2 twin or 1 king",
+            "سريران مفردان أو سرير كينغ",
+            "2 individuales o 1 king"
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior avec balcon, vue piscine",
+            "Junior Suite balcony, pool view",
+            "جناح جونيور بشرفة وإطلالة على المسبح",
+            "Suite Junior con balcón, vista a piscina"
+          ],
+          "m2": 55,
+          "adults": 4,
+          "beds": [
+            "1 king-size",
+            "1 king",
+            "سرير كينغ واحد",
+            "1 king"
+          ]
+        },
+        {
+          "name": [
+            "Suite avec terrasse",
+            "Suite with terrace",
+            "جناح بتراس",
+            "Suite con terraza"
+          ],
+          "m2": 85,
+          "adults": 4,
+          "beds": [
+            "1 king-size et 2 lits d’appoint",
+            "1 king and 2 rollaway beds",
+            "سرير كينغ وسريران إضافيان",
+            "1 king y 2 camas supletorias"
+          ]
+        },
+        {
+          "name": [
+            "Suite présidentielle avec terrasse",
+            "Presidential Suite with terrace",
+            "جناح رئاسي بتراس",
+            "Suite Presidencial con terraza"
+          ],
+          "adults": 4,
+          "children": 2,
+          "beds": [
+            "2 lits king-size",
+            "2 king beds",
+            "سريران كينغ",
+            "2 camas king"
+          ]
+        },
+        {
+          "name": [
+            "Séjour familial : 2 chambres communicantes",
+            "Family stay: 2 connected rooms",
+            "إقامة عائلية: غرفتان متصلتان",
+            "Estancia familiar: 2 habitaciones comunicadas"
+          ],
+          "adults": 6,
+          "beds": [
+            "Deux chambres communicantes ; disposition à confirmer",
+            "Two connected rooms; confirm bed layout",
+            "غرفتان متصلتان؛ تحقق من توزيع الأسرة",
+            "Dos habitaciones comunicadas; confirmar camas"
+          ]
+        }
+      ],
+      "meetings": [
+        {
+          "name": "Cannelle",
+          "m2": 360,
+          "detail": [
+            "Salle de bal modulable en deux espaces ; confirmer la capacité pour la configuration choisie.",
+            "Ballroom can divide into two spaces; confirm capacity for your layout.",
+            "قاعة حفلات قابلة للتقسيم؛ تحقق من السعة حسب الترتيب.",
+            "Salón divisible en dos espacios; confirmar aforo según montaje."
+          ]
+        },
+        {
+          "name": "Cumin",
+          "m2": 84,
+          "detail": [
+            "Jusqu’à 90 personnes en cocktail.",
+            "Up to 90 guests in cocktail layout.",
+            "حتى 90 شخصاً بتنسيق حفل كوكتيل.",
+            "Hasta 90 personas en cóctel."
+          ]
+        },
+        {
+          "name": "Curcuma",
+          "m2": 70,
+          "detail": [
+            "Jusqu’à 50 personnes en théâtre.",
+            "Up to 50 guests in theatre layout.",
+            "حتى 50 شخصاً بترتيب المسرح.",
+            "Hasta 50 personas en teatro."
+          ]
+        },
+        {
+          "name": "Coriandre",
+          "m2": 72,
+          "detail": [
+            "Jusqu’à 75 personnes en cocktail ; deux espaces modulables de 39 et 33 m².",
+            "Up to 75 in cocktail setup; divides into 39 and 33 m².",
+            "حتى 75 شخصاً بتنسيق كوكتيل؛ قابلة للتقسيم إلى 39 و33 م².",
+            "Hasta 75 en cóctel; división en 39 y 33 m²."
+          ]
+        },
+        {
+          "name": "Ras El Hanout",
+          "m2": 95,
+          "detail": [
+            "Jusqu’à 100 personnes en cocktail.",
+            "Up to 100 guests in cocktail layout.",
+            "حتى 100 شخص بتنسيق كوكتيل.",
+            "Hasta 100 personas en cóctel."
+          ]
+        },
+        {
+          "name": "Safran",
+          "m2": 35,
+          "detail": [
+            "Jusqu’à 30 personnes selon configuration.",
+            "Up to 30 guests depending on layout.",
+            "حتى 30 شخصاً حسب الترتيب.",
+            "Hasta 30 personas según montaje."
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Le Radisson Blu Carré Eden propose-t-il des chambres communicantes ?",
+            "Does Radisson Blu Carré Eden offer connecting rooms?",
+            "هل يوفر راديسون بلو كاري إيدن غرفاً متصلة؟",
+            "¿El Radisson Blu Carré Eden ofrece habitaciones comunicadas?"
+          ],
+          [
+            "Le site de l’hôtel annonce une formule de deux chambres communicantes pour six adultes maximum. Confirmer la disposition des lits et les disponibilités aux dates choisies.",
+            "The hotel lists a two-connected-room family option for up to six adults. Confirm the bed layout and availability for your dates.",
+            "يعرض الفندق صيغة غرفتين متصلتين لستة بالغين كحد أقصى؛ تحقق من توزيع الأسرة والتوفر في تواريخك.",
+            "El hotel anuncia dos habitaciones comunicadas para hasta seis adultos. Confirmar la distribución de camas y disponibilidad."
+          ]
+        ],
+        [
+          [
+            "À quelle distance se trouve la gare ?",
+            "How far is the railway station?",
+            "كم تبعد محطة القطار؟",
+            "¿A qué distancia está la estación de tren?"
+          ],
+          [
+            "L’hôtel indique environ 1,2 km et 15 minutes à pied depuis la gare via l’avenue Hassan II puis Mohammed V ; le temps dépend de l’itinéraire et de votre allure.",
+            "The hotel gives a walking route of about 1.2 km and 15 minutes from the station along Hassan II and Mohammed V; timing depends on route and pace.",
+            "يذكر الفندق مسافة نحو 1.2 كم و15 دقيقة مشياً من المحطة عبر شارعي الحسن الثاني ومحمد الخامس؛ يتغير الوقت حسب المسار والسرعة.",
+            "El hotel indica unos 1,2 km y 15 minutos a pie desde la estación por Hassan II y Mohammed V; el tiempo depende del recorrido y ritmo."
+          ]
+        ]
+      ]
+    }
+  }
+}
