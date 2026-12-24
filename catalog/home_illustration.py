@@ -20,5 +20,5 @@ def build(root,read,write):
   art=f'<figure class="district-landmark-art"><img src="/assets/gueliz-landmark-sketches.webp" srcset="/assets/gueliz-landmark-sketches-small.webp 760w, /assets/gueliz-landmark-sketches.webp 1400w" sizes="(max-width: 650px) 90vw, (max-width: 900px) 42vw, 44vw" alt="{html.escape(ALT[j],quote=True)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></figure>'
   replacement=m[1].replace('hero district-hero','hero district-hero illustrated-hero')+copy+art+m[4]
   s=s[:m.start()]+replacement+s[m.end():]
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-illustration.css?v=1"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-illustration.css?v=2"></head>',1)
   write(u,s)
