@@ -1194,6 +1194,94 @@
       "gaps": [
         "Historical market demolished; replacement stalls identified rue Ibn Toumert, separate from Carré Eden. 2026 architectural competition; no confirmed project completion, construction status, current individual stall opening or exact accessible entrance. No false map point or fixed hours."
       ]
+    },
+    {
+      "name": "Davinci Dental Clinic",
+      "slug": "davinci-dental-clinic",
+      "sourceUrls": [
+        "https://davincidental.ma/",
+        "https://davincidental.ma/clinique/",
+        "https://davincidental.ma/specialites/",
+        "https://davincidental.ma/contact/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official home page gives Saturday 09–13, contrary to old provider (14:00). Site advertises an emergency phone but does not establish round-the-clock physical consultations; do not promise. Accessibility and nearby parking are self-reported, not independently audited."
+      ]
+    },
+    {
+      "name": "Marrakech Dental Clinic",
+      "slug": "marrakech-dental-clinic",
+      "sourceUrls": [
+        "https://www.marrakechdentalclinic.com/fr/contact/53",
+        "https://www.marrakechdentalclinic.com/fr/nos-specialites/44",
+        "https://www.marrakechdentalclinic.com/fr/radiologie/60",
+        "https://www.marrakechdentalclinic.com/fr/notre-equipe/79"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact page labels the secondary number as fax in its contact block; retain only primary phone. Saturday corrected to 13:00. No guaranteed same-day appointment or inferred access."
+      ]
+    },
+    {
+      "name": "Clinique Guéliz",
+      "slug": "clinique-gueliz",
+      "sourceUrls": [
+        "https://clinique-gueliz.ma/",
+        "https://clinique-gueliz.ma/contacts/",
+        "https://clinique-gueliz.ma/services/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official services page contains template US telephone, US dollar plans and contact map London Eye; exclude these entirely. Clinic footer identifies actual Moroccan contact details and disciplines. Do not copy generic emergency claims or infer walk-in hours."
+      ]
+    },
+    {
+      "name": "Clinique Ibn Tofail",
+      "slug": "clinique-ibn-tofail",
+      "sourceUrls": [
+        "https://www.cliniqueibntofail.com/contactez-nous",
+        "https://www.cliniqueibntofail.com/la-clinique/prsentation-de-la-clinique",
+        "https://www.cliniqueibntofail.com/hopital-prive-marrakech-gueliz",
+        "https://www.cliniqueibntofail.com/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Private Clinique Ibn Tofail is distinct from public CHU Hôpital Ibn Tofail. Historical facility counts and equipment models may be stale; omit. Phone confirmed on contact page; no guarantee of emergency admission or clinic-wide opening hours."
+      ]
+    },
+    {
+      "name": "Palacio Pharmacy Marrakech",
+      "slug": "palacio-pharmacy-marrakech",
+      "sourceUrls": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-palacio",
+        "https://www.ville-marrakech.ma/images/blog/brochure/gueliz.pdf#page=18",
+        "https://www.gardepharma.ma/pharmacie/1462",
+        "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official association establishes identity and address; fixed telephone corroborated by municipal directory and current duty portal. Old mobile and regular hours not reliable; no product stock or specific services inferred. Website is association listing, not standalone pharmacy site. Duty roster date-sensitive."
+      ]
+    },
+    {
+      "name": "Pharmacie du Guéliz",
+      "slug": "pharmacie-du-gueliz",
+      "sourceUrls": [
+        "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech/pharmacie/pharmacie-du-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Association shows current day-duty 19–25 Dec 2026 09–22; transient schedule deliberately omitted from static profile, not regular hours. No independent pharmacy website, stock or additional services verified."
+      ]
     }
   ]
 }
