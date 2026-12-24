@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 from collections import defaultdict
 import html,json,re
 from live_programmes import LABELS,active,HEAD,STALE
-HUBS=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/']
+from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 LEAF=['evenement/','event/','hadath/','evento/']
 from seo_quality import WHAT_H1 as TITLE,WHAT_LEAD as LEAD,WHAT_TITLE,WHAT_DESC
 FEATURE=['À découvrir','In the spotlight','في الواجهة','Destacado']
@@ -47,16 +47,15 @@ def redesign(root,s,j,d,url):
  current=[x for x in data['events'] if group(x)!='archive'];arch=[x for x in data['events'] if group(x)=='archive']
  current.sort(key=lambda x:(group(x)!='current',x['end'] if group(x)=='current' else x['start']))
  arch.sort(key=lambda x:x['end'],reverse=True)
- a=articles[0] if articles else None
  lead=''
- if a:
-  ev=next((x for x in data['events'] if x['id']==a['event']),None)
-  art=ev.get('image') if ev else None;u=h+a['id']+'/'
-  picture=f'<a href="{e(u)}" class="wo-feature-art"><img src="{e(art)}" alt="{e(a["title"][j])}" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>' if art else ''
-  lead=f'<article class="wo-feature" data-wo-feature data-cat="news" data-published="{e(a["published"][:10])}">{picture}<div class="wo-feature-copy"><p class="wo-eyebrow">{e(FEATURE[j])} · {e(labeldate(a["published"][:10],j))}</p><h2><a href="{e(u)}">{e(a["title"][j])}</a></h2><p>{e(a["lead"][j])}</p><a class="wo-feature-link" href="{e(u)}">{e(DETAIL[j])}</a></div></article>'
- cats={cat(x) for x in data['events']}|{'cinema'}|({'news'} if articles else set())
- catnames={'all':ALL[j],**{k:LABELS[k][j] for k in LABELS},'news':NEWS[j]}
- catbuttons=''.join(f'<button type="button" data-wo-cat="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(catnames[k])}</button>' for k in ['all','cinema','exhibition','food','music','comedy','other','news'] if k=='all' or k in cats)
+ featured=next((x for x in sorted(current,key=lambda x:(x['start']<today,x['start'])) if x.get('image') and not x.get('imageIllustrative')),None)
+ if featured:
+  u=h+LEAF[j]+featured['id']+'/';title=pick(featured['title'],j);art=featured['image']
+  picture=f'<a href="{e(u)}" class="wo-feature-art"><img src="{e(art)}" alt="{e(pick(featured.get("imageAlt",title),j))}" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>'
+  lead=f'<article class="wo-feature" data-wo-feature data-cat="{cat(featured)}" data-start="{e(featured["start"])}" data-end="{e(featured["end"])}">{picture}<div class="wo-feature-copy"><p class="wo-eyebrow">{e(FEATURE[j])} · {times(featured,j)}</p><h2><a href="{e(u)}">{e(title)}</a></h2><p>{e(featured["description"][j])}</p><a class="wo-feature-link" href="{e(u)}">{e(DETAIL[j])}</a></div></article>'
+ cats={cat(x) for x in data['events']}|{'cinema'}
+ catnames={'all':ALL[j],**{k:LABELS[k][j] for k in LABELS}}
+ catbuttons=''.join(f'<button type="button" data-wo-cat="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(catnames[k])}</button>' for k in ['all','cinema','exhibition','food','music','comedy','other'] if k=='all' or k in cats)
  opts=''.join(f'<option value="{k}">{e(v)}</option>' for k,v in zip(['all','today','week','archive'],PERIOD[j]))
  controls=f'<div class="wo-controls"><div class="wo-categories" aria-label="{e(CAT[j])}">{catbuttons}</div><div class="wo-tools"><label><span>{e(DATE[j])}</span><select id="wo-period">{opts}</select></label><label class="wo-search"><span class="wo-sr">{e(SEARCH[j])}</span><input type="search" id="wo-search" placeholder="{e(SEARCH[j])}"></label></div></div>'
  films=defaultdict(list)
@@ -71,11 +70,11 @@ def redesign(root,s,j,d,url):
  discovery=f'<section class="wo-discovery"><div class="wo-section-head"><h2 id="wo-list-title">{e(NOW[j])}</h2></div><div class="wo-grid" id="wo-grid">{grid(current)}</div><p id="wo-empty" role="status" hidden>{e(EMPTY[j])}</p></section>'
  archives=f'<details class="wo-archive" id="wo-archive"><summary>{e(ARCH[j])}</summary><div class="wo-grid">{grid(arch)}</div></details>'
  crumbs=re.search(r'<nav class="breadcrumb">.*?</nav>',s,re.S);assert crumbs
- body=crumbs[0]+f'<header class="wo-head"><h1>{e(TITLE[j])}</h1><p>{e(LEAD[j])}</p></header>'+lead+controls+discovery+cinema+archives
+ body=crumbs[0]+f'<header class="wo-head"><h1>{e(TITLE[j])}</h1><p>{e(LEAD[j])}</p></header>'+section_links(j)+lead+controls+discovery+cinema+archives
  m=re.search(r'<main id="main" class="wrap neighbourhood">.*?</main>',s,re.S);assert m
  s=s[:m.start()]+'<main id="main" class="wrap neighbourhood wo-page">'+body+'</main>'+s[m.end():]
  s=s.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('<script src="/assets/live-programmes.js?v=2" defer></script>','')
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=1" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=2" defer></script></body>',1)
  # Match the title and description to genuinely broader coverage, not only exhibitions.
  s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(WHAT_TITLE[j])+'</title>',s,count=1)
  for attr,key,val in [('name','description',WHAT_DESC[j]),('property','og:title',WHAT_TITLE[j]),('property','og:description',WHAT_DESC[j]),('name','twitter:title',WHAT_TITLE[j]),('name','twitter:description',WHAT_DESC[j])]:

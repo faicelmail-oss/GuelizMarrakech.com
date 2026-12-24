@@ -14,7 +14,7 @@ FILM=['Film et affiche officielle','Film and official poster','الفيلم وا
 CAT=['Filtrer les événements','Filter events','تصفية الفعاليات','Filtrar eventos']
 ALL=['Tous','All','الكل','Todos']
 LABELS={'cinema':['Cinéma','Cinema','سينما','Cine'],'exhibition':['Expositions','Exhibitions','معارض','Exposiciones'],'food':['Restaurants et soirées','Dining and special evenings','مطاعم وسهرات','Restaurantes y cenas'],'music':['Musique et concerts','Music and concerts','موسيقى وحفلات','Música y conciertos'],'comedy':['Humour et spectacles','Comedy and shows','كوميديا وعروض','Comedia y espectáculos'],'other':['Rencontres et événements','Talks and events','لقاءات وفعاليات','Encuentros y eventos']}
-HUBS=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/']
+from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 def e(s):return html.escape(str(s),quote=True)
 def active(d):
  now=datetime.now(ZoneInfo('Africa/Casablanca'));expiry=datetime.fromisoformat(d['expires'])

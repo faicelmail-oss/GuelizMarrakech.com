@@ -6,13 +6,13 @@ from zoneinfo import ZoneInfo
 from xml.etree import ElementTree as ET
 
 LANGS=['fr','en','ar','es']
-HUBS=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/']
+from section_routes import SOURCE_HUBS,AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_TITLE,NEWS_DESC,NEWS_H1,NEWS_LEAD,NEWS_LABEL,AGENDA_LABEL,section_links,eventpaths,storypaths
 HOME=['/','/en/','/ar/','/es/']
-TITLES=['Actualités de Guéliz','What’s new in Guéliz','مستجدات جليز','Actualidad de Guéliz']
-NEWS=['Nouveautés du quartier','Neighbourhood updates','أخبار الحي','Novedades del barrio']
+TITLES=['Agenda de Guéliz','What’s On in Guéliz','فعاليات جليز','Agenda de Guéliz']
+NEWS=['Actualités de Guéliz','Guéliz News','أخبار جليز','Noticias de Guéliz']
 DETAIL=['Détails de l’événement','Event details','تفاصيل الفعالية','Detalles del evento']
 VISIT=['Voir le lieu','Venue profile','صفحة المكان','Ficha del lugar']
-ALL=['Toutes les actualités et les événements','All local updates and events','جميع الأخبار والفعاليات','Todas las novedades y eventos']
+ALL=['Tout l’agenda','All events','جميع الفعاليات','Toda la agenda']
 WHEN=['Dates et horaires','Date and time','التاريخ والتوقيت','Fecha y horario']
 BY=['Guéliz Marrakech','Guéliz Marrakech','جليز مراكش','Guéliz Marrakech']
 PUBLISHED=['Publié le','Published','نشر في','Publicado el']
@@ -49,15 +49,16 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
   s=re.sub(r'<main id="main" class="wrap neighbourhood">.*?</main>',lambda m:'<main id="main" class="wrap neighbourhood nh-detail">'+body+'</main>',s,count=1,flags=re.S)
   s=re.sub(r'<script src="/assets/neighbourhood-events.js" defer></script>','',s)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=3"></head>',1)
-  bc={'@type':'BreadcrumbList','@id':url+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':origin+p} for i,(n,p) in enumerate([( ['Accueil','Home','الرئيسية','Inicio'][j],HOME[j]),(TITLES[j],HUBS[j]),(title,u)])]}
+  is_news=entity.get('@type')=='NewsArticle'
+  parent=NEWS_HUBS[j] if is_news else HUBS[j]
+  parent_label=NEWS_LABEL[j] if is_news else AGENDA_LABEL[j]
+  bc={'@type':'BreadcrumbList','@id':url+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':origin+p} for i,(n,p) in enumerate([( ['Accueil','Home','الرئيسية','Inicio'][j],HOME[j]),(parent_label,parent),(title,u)])]}
   g={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech','inLanguage':LANGS},{'@type':'Organization','@id':origin+'/#organization','name':'Guéliz Marrakech','url':origin+'/'},{'@type':'WebPage','@id':url+'#webpage','url':url,'name':title,'description':desc,'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'},'breadcrumb':{'@id':url+'#breadcrumb'},'mainEntity':{'@id':entity['@id']}},bc,entity]}
   return setgraph(s,g)
- def header(j,title,desc):
-  return f'<nav class="breadcrumb"><a href="{HUBS[j]}">{esc(TITLES[j])}</a><span aria-hidden="true">/</span><span aria-current="page">{esc(title)}</span></nav><header class="nh-head"><h1>{esc(title)}</h1><p>{esc(desc)}</p></header>'
- def eventpaths(event):return [h+'evenement/'+event['id']+'/' if i==0 else h+['','event/','hadath/','evento/'][i]+event['id']+'/' for i,h in enumerate(HUBS)]
- def storypaths(article):return [h+article['id']+'/' for h in HUBS]
+ def header(j,title,desc,news=False):
+  return f'<nav class="breadcrumb"><a href="{NEWS_HUBS[j] if news else HUBS[j]}">{esc(NEWS_LABEL[j] if news else AGENDA_LABEL[j])}</a><span aria-hidden="true">/</span><span aria-current="page">{esc(title)}</span></nav><header class="nh-head"><h1>{esc(title)}</h1><p>{esc(desc)}</p></header>'
  for j,h in enumerate(HUBS):
-  template=read(h); hub=template; hubgraph=graph(hub)
+  template=read(SOURCE_HUBS[j]);hub=template;hubgraph=graph(hub)
   collection=next(n for n in hubgraph['@graph'] if n['@type']=='CollectionPage')
   entities=[]
   for x in data['events']:
@@ -91,8 +92,9 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    booking=esc(x.get('sourceLabel',[['Informations pratiques','Practical information','معلومات عملية','Información práctica'][j]]*4)[j])
    additional=f'<section class="event-expect"><h2>{esc(title2)}</h2>{explanation}</section>' if explanation else ''
    body=header(j,title,desc)+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(v["practical"][j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
-   if x['id']=='djamil-le-shlag-salaam-2026' and articles:
-    a=articles[0];body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')
+   related_news=next((a0 for a0 in articles if a0.get('event')==x['id']),None)
+   if related_news:
+    a=related_news;body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')
    meta_title,descmeta=event_metadata(x,j,v,desc)
    write(u,page(template,j,paths,meta_title,descmeta,body,entity));added.append(u)
    lastmod[u]=x.get('reviewed',data['reviewed'])
@@ -101,29 +103,60 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if x.get('image'):newcard=newcard.replace('<div><h3>', '<div>'+artwork(x['image'],title,u)+'<h3>',1)
    hub=hub.replace(card,newcard,1)
    entities.append({'@type':'ListItem','position':len(entities)+1,'item':{'@id':entity['@id'],'url':origin+u,'name':title}})
-  story_cards=[]
-  for a in articles:
-   paths=storypaths(a);u=paths[j];title=a['title'][j];desc=a['lead'][j]; url=origin+u
+  story_cards=[];story_entities=[]
+  for a in sorted(articles,key=lambda x:x['published'],reverse=True):
+   paths=storypaths(a);u=paths[j];title=a['title'][j];desc=a['lead'][j];url=origin+u
    entity={'@type':'NewsArticle','@id':url+'#article','url':url,'headline':title,'description':desc,'datePublished':a['published'],'dateModified':a.get('modified',a['published']),'inLanguage':LANGS[j],'author':{'@id':origin+'/#organization'},'publisher':{'@id':origin+'/#organization'},'mainEntityOfPage':{'@id':url+'#webpage'}}
-   paragraphs=''.join('<p>'+esc(p)+'</p>' for p in a['paragraphs'][j])
-   ev=next(x for x in data['events'] if x['id']==a['event']);v=data['venues'][ev['venue']]
-   if ev.get('image'):entity['image']=ev['image']
-   entity['about']=[{'@id':origin+eventpaths(ev)[0]+'#event'},{'@id':origin+venue_url(0,v)+'#place'}]
-   body=header(j,title,desc)+artwork(ev.get("image"),title,feature=True)+f'<p class="nh-note">{esc(PUBLISHED[j])} <time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time> · {esc(BY[j])}</p><article class="nh-story nh-news-article">{paragraphs}<nav class="nh-links"><a href="{eventpaths(ev)[j]}">{esc(DETAIL[j])}</a><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a></nav></article><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>'
-   write(u,page(template,j,paths,title,desc,body,entity));added.append(u);lastmod[u]=a.get('modified',a['published'])[:10]
-   story_cards.append(f'<article class="nh-story">{artwork(ev.get("image"),title,u)}<p class="nh-note"><time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time></p><h3><a href="{u}">{esc(title)}</a></h3><p>{esc(desc)}</p></article>')
-   entities.insert(0,{'@type':'ListItem','position':0,'item':{'@id':entity['@id'],'url':url,'name':title}})
+   paragraphs=''.join('<p>'+esc(q)+'</p>' for q in a['paragraphs'][j])
+   ev=next((x for x in data['events'] if x['id']==a.get('event')),None);v=data['venues'][ev['venue']] if ev else None
+   image=a.get('image') or (ev.get('image') if ev else None)
+   alt=pick(a.get('imageAlt',title),j);caption=pick(a['imageCaption'],j) if a.get('imageCaption') else ''
+   if image and not a.get('imageIllustrative'):entity['image']=image
+   about=[];actions=[]
+   if ev:
+    about.append({'@id':origin+eventpaths(ev)[0]+'#event'})
+    actions.append((eventpaths(ev)[j],DETAIL[j]))
+   place=v['slug'] if v else a.get('venueSlug')
+   if place and place in place_map:
+    pu=new(j,place_map[place]);about.append({'@id':origin+new(0,place_map[place])+'#place'});actions.append((pu,VISIT[j]))
+   if about:entity['about']=about
+   if a.get('officialUrl'):actions.append((a['officialUrl'],['Informations pratiques','Official information','معلومات عملية','Información oficial'][j]))
+   cross=''.join(f'<a href="{esc(href)}">{esc(label)}</a>' for href,label in actions)
+   picture=artwork(image,alt,feature=True)+(f'<p class="nh-note">{esc(caption)}</p>' if caption else '')
+   body=header(j,title,desc,True)+picture+f'<p class="nh-note">{esc(PUBLISHED[j])} <time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time> · {esc(BY[j])}</p><article class="nh-story nh-news-article">{paragraphs}<nav class="nh-links">{cross}</nav></article><nav class="nh-bottom"><a href="{NEWS_HUBS[j]}">{esc(NEWS_LABEL[j])}</a><a href="{h}">{esc(AGENDA_LABEL[j])}</a></nav>'
+   write(u,page(template,j,paths,pick(a.get("metaTitle",title),j),desc,body,entity));added.append(u);lastmod[u]=a.get('modified',a['published'])[:10]
+   cardpic=artwork(image,alt,u,True)+(f'<p class="nh-note">{esc(caption)}</p>' if caption else "")
+   story_cards.append(f'<article class="news-card"><div class="news-visual">{cardpic}</div><div><p class="news-date">{esc(pick(a.get("newsCategory",NEWS_LABEL),j))} · <time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time></p><h2><a href="{u}">{esc(title)}</a></h2><p>{esc(desc)}</p><a class="news-more" href="{u}">{esc(["Lire l’article","Read the article","اقرأ الخبر","Leer la noticia"][j])}</a></div></article>')
+   story_entities.append({'@type':'ListItem','position':len(story_entities)+1,'item':{'@id':entity['@id'],'url':url,'name':title}})
    if datetime.datetime.fromisoformat(a['published'])>=datetime.datetime.now(ZoneInfo('Africa/Casablanca'))-datetime.timedelta(days=2):news_entries.append((url,LANGS[j],title,a['published']))
+  # Separate indexable news collection. Dated activities never populate this collection.
+  nu=NEWS_HUBS[j];ns=meta(template,NEWS_TITLE[j],NEWS_DESC[j],nu,NEWS_HUBS);ns=lg(ns,j,NEWS_HUBS)
+  ns=re.sub(r'<main id="main" class="wrap neighbourhood">.*?</main>',lambda m:f'<main id="main" class="wrap neighbourhood news-page"><header class="wo-head"><h1>{esc(NEWS_H1[j])}</h1><p>{esc(NEWS_LEAD[j])}</p></header>{section_links(j)}<section class="news-feed" aria-label="{esc(NEWS_H1[j])}">{"".join(story_cards)}</section></main>',ns,count=1,flags=re.S)
+  for k,v0 in [('twitter:title',NEWS_TITLE[j]),('twitter:description',NEWS_DESC[j])]:
+   ns=re.sub(r'(<meta name="'+k+r'" content=")[^"]*(")',lambda m:m[1]+esc(v0)+m[2],ns)
+  ns=ns.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"><link rel="stylesheet" href="/assets/news-architecture.css?v=1"></head>',1)
+  bc={'@type':'BreadcrumbList','@id':origin+nu+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':1,'name':['Accueil','Home','الرئيسية','Inicio'][j],'item':origin+HOME[j]},{'@type':'ListItem','position':2,'name':NEWS_LABEL[j],'item':origin+nu}]}
+  ng={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech','inLanguage':LANGS},{'@type':'Organization','@id':origin+'/#organization','name':'Guéliz Marrakech','url':origin+'/'},{'@type':'CollectionPage','@id':origin+nu+'#webpage','url':origin+nu,'name':NEWS_TITLE[j],'description':NEWS_DESC[j],'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'},'breadcrumb':{'@id':bc['@id']},'mainEntity':{'@type':'ItemList','itemListElement':story_entities}},bc]}
+  write(nu,setgraph(ns,ng));added.append(nu);lastmod[nu]=max((a.get('modified',a['published'])[:10] for a in articles),default=data['reviewed'])
   for i,node in enumerate(entities,1):node['position']=i
   collection['mainEntity']['itemListElement']=entities
-  if story_cards:hub=hub.replace('<section class="nh-events"',f'<section class="nh-updates"><h2>{esc(NEWS[j])}</h2>{"".join(story_cards)}</section><section class="nh-events"',1)
+
   hub=hub.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=3"></head>',1)
-  write(h,setgraph(hub,hubgraph))
+  from seo_quality import WHAT_TITLE,WHAT_DESC
+  hub=meta(hub,WHAT_TITLE[j],WHAT_DESC[j],h,HUBS);hub=lg(hub,j,HUBS)
+  collection.update({'@id':origin+h+'#webpage','url':origin+h,'name':WHAT_TITLE[j],'description':WHAT_DESC[j]})
+  for n in hubgraph['@graph']:
+   if n.get('@type')=='BreadcrumbList':
+    n['@id']=origin+h+'#breadcrumb'
+    for k in n.get('itemListElement',[]):
+     if k.get('item')==origin+SOURCE_HUBS[j]:k.update(item=origin+h,name=AGENDA_LABEL[j])
+  collection['breadcrumb']={'@id':origin+h+'#breadcrumb'}
+  write(h,setgraph(hub,hubgraph));added.append(h);lastmod[h]=data['reviewed']
   # Link the existing homepage agenda rather than replace any established section.
   hp=read(HOME[j]);match=re.search(r'<section class="section agenda" id="agenda">.*?</section>',hp,re.S)
   if match:
-   a=articles[0] if articles else None
-   links=f'<div class="wrap local-update-home"><h3>{esc(NEWS[j])}</h3>'+ (f'<p><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></p>' if a else '')+f'<a href="{h}">{esc(ALL[j])}</a></div>'
+   a=max(articles,key=lambda x:x['published']) if articles else None
+   links=f'<div class="wrap local-update-home"><h3>{esc(NEWS[j])}</h3>'+ (f'<p><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></p>' if a else '')+section_links(j)+'</div>'
    patched=match[0].replace('</section>',links+'</section>')
    hp=hp.replace(match[0],patched,1).replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=3"></head>',1);write(HOME[j],hp)
  indexed.extend(added); indexed.sort()

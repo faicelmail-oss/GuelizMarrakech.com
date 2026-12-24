@@ -483,12 +483,15 @@ for u in indexed:
  s=s.replace('/assets/community.js"','/assets/community.js?v=launch1"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
+from section_routes import prepare as prepare_sections,finish as finish_sections
+prepare_sections(indexed,read,write,ORIGIN)
 from local_updates import build as build_local_updates, news_sitemap
 news_entries=build_local_updates(ROOT,ORIGIN,read,write,meta,lg,setgraph,graph,new,data,indexed,lastmod)
 from smart_search import build as build_smart_search
 build_smart_search(ROOT,ORIGIN,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES,FEATURES,hotelinfo,DECISIONS,OFFERINGS,indexed,lastmod)
 from live_programmes import build as build_live_programmes
 build_live_programmes(ROOT,ORIGIN,read,write,data,new,indexed,graph,setgraph)
+finish_sections(ROOT,ORIGIN,read,write,indexed,lastmod,all_redirects,json.loads((ROOT/'catalog/neighbourhood.json').read_text())['events'],json.loads((ROOT/'catalog/local-news.json').read_text()))
 from seo_quality import audit_apply
 audit_apply(indexed,read,write,graph,setgraph,data)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
