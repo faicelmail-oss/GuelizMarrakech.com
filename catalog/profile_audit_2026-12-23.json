@@ -1381,6 +1381,22 @@
       "gaps": [
         "This exact address/phone matches existing listing source. Other similarly named domains have different contact and hours; do not combine. Booking duo page also lists another WhatsApp, use main official contact. No claim independent verification, medical benefits or access."
       ]
+    },
+    {
+      "name": "Centre commercial du 16 Novembre",
+      "slug": "centre-commercial-du-16-novembre",
+      "status": "merged_duplicate",
+      "reviewed": "2026-12-24",
+      "canonicalSlug": "marrakech-plaza",
+      "sourceUrls": [
+        "https://marrocciabeautysalon.com/fr/",
+        "https://beautysuccess.co/nos-points-de-vente/store/view/key/5",
+        "https://wanderlog.com/place/details/5214109/centre-commercial-et-r%C3%A9sidentiel-du-16-novembre",
+        "https://marrakech.viaprestige-holidays.com/bonnes-adresses/marrakech-plaza/"
+      ],
+      "gaps": [
+        "Same complex as Marrakech Plaza; retain one canonical profile, redirect aliases; confirmed JXMV+83C centre record pin transferred to canonical, replacing unrelated old Plaza place ID."
+      ]
     }
   ]
 }

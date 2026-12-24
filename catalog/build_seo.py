@@ -87,8 +87,15 @@ def hub(j,k):return path_url(j,C[k][0][j])
 def new(j,d):return hub(j,d['category'])+d['slug']+'/'
 mapping={old(j,d):new(j,d) for j in range(4) for d in data}
 assert len(mapping)==len(set(mapping.values()))==4*len(data)
-oldrx=re.compile('|'.join(re.escape(x) for x in sorted(mapping,key=len,reverse=True)))
-def rewrite(s):return oldrx.sub(lambda m:mapping[m[0]],s)
+# Consolidated duplicate shopping complex: preserve all eight prior paths.
+plaza=next(d for d in data if d['slug']=='marrakech-plaza')
+aliases={}
+for j in range(4):
+ for path in (path_url(j,OLD_PROFILE[j]+'/centre-commercial-du-16-novembre'),hub(j,'shop')+'centre-commercial-du-16-novembre/'):
+  aliases[path]=new(j,plaza)
+all_redirects={**mapping,**aliases}
+oldrx=re.compile('|'.join(re.escape(x) for x in sorted(all_redirects,key=len,reverse=True)))
+def rewrite(s):return oldrx.sub(lambda m:all_redirects[m[0]],s)
 # Coordinates sourced from the existing homepage pins and independent verified hotel references.
 home=read('/')
 points=json.loads(re.search(r'const data=(.*?);\nconst cats=',home,re.S)[1])
@@ -182,6 +189,11 @@ for j in range(4):
   # keep one destination link and self-explanatory canonical, never a duplicate page.
   msg=['Cette fiche a déménagé.','This profile has moved.','انتقلت هذه الصفحة.','Esta ficha se ha trasladado.'][j]
   write(src,f'<!doctype html><html lang="{LANG[j]}" dir="{"rtl" if j==2 else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(d["name"])}</title><link rel="canonical" href="{ORIGIN+u}"><meta http-equiv="refresh" content="0;url={u}"></head><body><p>{msg} <a href="{u}">{esc(d["name"])}</a></p></body></html>')
+# Redirect the two previous URL families for the confirmed duplicate.
+for a,u in aliases.items():
+ j=next((i for i in [1,2,3] if a.startswith('/'+PREFIX[i])),0)
+ msg=['Voir Marrakech Plaza','View Marrakech Plaza','عرض مراكش بلازا','Ver Marrakech Plaza'][j]
+ write(a,f'<!doctype html><html lang="{LANG[j]}" dir="{"rtl" if j==2 else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marrakech Plaza</title><link rel="canonical" href="{ORIGIN+u}"><meta http-equiv="refresh" content="0;url={u}"></head><body><p><a href="{u}">{msg}</a></p></body></html>')
 # Category directory and map. Visible list remains fully crawlable, even without JS.
 def category_links(j,keys=None):
  keys=keys or list(C.keys());heading=['Explorer par catégorie','Explore by category','تصفح حسب الفئة','Explorar por categoría'][j]
@@ -391,8 +403,8 @@ for u in indexed:
 ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
 # Private build artifacts (not published) for later HTTP redirect rule configuration.
-(ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(mapping.items())],ensure_ascii=False,indent=2))
-print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(mapping)} legacy redirect pages.')
+(ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(all_redirects.items())],ensure_ascii=False,indent=2))
+print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(all_redirects)} legacy redirect pages.')
 
 # Treat a build with invalid indexable pages or stale profile links as a failed release.
 from html.parser import HTMLParser
@@ -428,7 +440,7 @@ for u in indexed:
   if x.startswith(ORIGIN+'/'):x=x[len(ORIGIN):]
   if x.startswith('/') and not x.startswith('//'):
    url=urllib.parse.urlparse(x).path
-   assert url not in mapping,('Legacy internal link',u,url)
+   assert url not in all_redirects,('Legacy internal link',u,url)
    assert url in indexed or (OUT/url.lstrip('/')).is_file(),('Broken internal link',u,url)
 for u,a in audit.items():
  for v in a.alts.values():
