@@ -1282,6 +1282,105 @@
       "gaps": [
         "Association shows current day-duty 19–25 Dec 2026 09–22; transient schedule deliberately omitted from static profile, not regular hours. No independent pharmacy website, stock or additional services verified."
       ]
+    },
+    {
+      "name": "Marroccia beauty salon",
+      "slug": "marroccia-beauty-salon",
+      "sourceUrls": [
+        "https://marrocciabeautysalon.com/fr/",
+        "https://marrocciabeautysalon.com/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official salon site publishes full service list and online booking; no medical claims or price guarantees."
+      ]
+    },
+    {
+      "name": "Metamorfose Marrakech",
+      "slug": "metamorfose-marrakech",
+      "sourceUrls": [
+        "https://www.metamorfosemarrakech.com/fr/nous-contacter/",
+        "https://www.metamorfosemarrakech.com/fr/hair-salon/",
+        "https://www.metamorfosemarrakech.com/fr/nail-salon/",
+        "https://www.metamorfosemarrakech.com/book-online/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official website repeatedly 10–22; booking widget shows 10–23 in search snippet, so list official site hours with caveat slot-specific. Contact page contains .nl and .com email; .com in footer, no email due conflict."
+      ]
+    },
+    {
+      "name": "Orelia Spa & Beauty",
+      "slug": "orelia-spa-beauty",
+      "sourceUrls": [
+        "https://oreliaspamarrakech.com/contact/",
+        "https://oreliaspamarrakech.com/le-spa/",
+        "https://www.starshotelmarrakech.com/spa/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Direct spa and hotel sites agree; pool reserved for treatment guests, no separate access promise. Deposit policy may change; attribute to published booking terms."
+      ]
+    },
+    {
+      "name": "Zine O'zine Salon & SPA Marrakech",
+      "slug": "zine-o-zine-salon-spa-marrakech",
+      "sourceUrls": [
+        "https://zineozine.com/nous-contacter/",
+        "https://zineozine.com/a-propos/",
+        "https://zineozine.com/nos-soins/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Women-only and separate floor for veiled women explicitly stated. No invented health benefits or rates."
+      ]
+    },
+    {
+      "name": "Salon CHRIS",
+      "slug": "salon-chris",
+      "sourceUrls": [
+        "https://www.chris.ma/contact",
+        "https://www.chris.ma/",
+        "https://www.chris.ma/extensions-cheveux-naturels-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Ramadan hours differ, confirm before travel. No guaranteed hair outcomes; no fixed price."
+      ]
+    },
+    {
+      "name": "Baan Thai institut",
+      "slug": "baan-thai-institut",
+      "sourceUrls": [
+        "https://baanthai.ma/marrakech/",
+        "https://baanthai.ma/en/marrakesh/",
+        "https://baanthai.ma/wp-content/uploads/2025/04/carte-baan-thai-marrakech-en.pdf",
+        "https://www.petitfute.com/v48159-marrakech/c1074-beaute-bien-etre/c1064-detente-forme/c487-massage-relaxation/1617715-baan-thai-institut.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official branch lists fifth floor and 10–22; older Petit Futé and provider fourth floor, so say check reception/entry. No guaranteed rooftop access; official email shown .ma with .com link, use phone/WhatsApp."
+      ]
+    },
+    {
+      "name": "Spa Gueliz",
+      "slug": "spa-gueliz",
+      "sourceUrls": [
+        "https://spagueliz.com/contact/",
+        "https://spagueliz.com/nos-services/",
+        "https://spagueliz.com/hammam-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "This exact address/phone matches existing listing source. Other similarly named domains have different contact and hours; do not combine. Booking duo page also lists another WhatsApp, use main official contact. No claim independent verification, medical benefits or access."
+      ]
     }
   ]
 }
