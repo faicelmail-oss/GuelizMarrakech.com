@@ -49,3 +49,12 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
   marker='<section class="directory" id="adresses">';assert marker in hp
   hp=hp.replace(marker,link+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/smart-search.css?v=1"></head>',1);write(HOMES[j],hp)
  indexed.sort()
+ # The existing global search control opens the new dedicated result experience.
+ for path in indexed:
+  j=next((k for k in (1,2,3) if path.startswith(HOMES[k])),0)
+  page=read(path)
+  page=re.sub(r'(<a class="searchbtn" href=")[^"]+(")',lambda m:m[1]+PATHS[j]+m[2],page,count=1)
+  if path in HOMES:
+   page=page.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop').addEventListener('click',()=>location.assign('"+PATHS[j]+"'))")
+  if 'smart-search.js?v=1' in page:page=page.replace('smart-search.js?v=1','smart-search.js?v=2')
+  write(path,page)
