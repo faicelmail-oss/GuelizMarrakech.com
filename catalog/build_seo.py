@@ -161,7 +161,7 @@ def category_data(j,items):
 def category_map(j,k,items):
  rows=category_data(j,items);ui=UI[j];n=sum(bool(x['coord']) for x in rows)
  # Landmarks are contextual, not listed as businesses in the category.
- ls=[{'n':x['names'][j],'coord':x['coordinates']} for x in landmarks]
+ ls=[{'n':x['names'][j],'coord':x['coordinates'],'label':x.get('label')} for x in landmarks]
  return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><span id="hub-map-count">{n} / {len(rows)} · {ui[5]}</span></div><div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"ui":ui,"category":k})}</script></section>'
 def category_list(j,k,items):
  ui=UI[j];rows=category_data(j,items)
@@ -175,8 +175,9 @@ def category_list(j,k,items):
   amenities=''
   if k=='hotel':
    hf=hotelinfo.get(x['slug'],{}).get('facts',{})
-   vals=[hf[y][j] for y in ['pool','wifi','breakfast','parking'] if y in hf]
-   if vals:amenities='<p class="hub-details">'+esc(' · '.join(vals))+'</p>'
+   labels={'pool':['Piscine','Pool','المسبح','Piscina'],'wifi':['Wi-Fi','Wi-Fi','واي فاي','Wi-Fi'],'breakfast':['Petit-déjeuner','Breakfast','الفطور','Desayuno'],'parking':['Parking','Parking','موقف السيارات','Aparcamiento']}
+   vals=['<li><strong>'+esc(labels[y][j])+' :</strong> '+esc(hf[y][j])+'</li>' for y in labels if y in hf]
+   if vals:amenities='<ul class="hub-hotel-facts">'+''.join(vals)+'</ul>'
   elif x['summary']:
    amenities='<p class="hub-details">'+esc(x['summary'].replace(' • ',' · '))+'</p>'
   locbtn=f'<button class="hub-locate" type="button" data-hub-locate="{esc(x["slug"])}">{ui[3]}</button>' if x['coord'] else ''
@@ -266,3 +267,45 @@ ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=Tr
 # Private build artifacts (not published) for later HTTP redirect rule configuration.
 (ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(mapping.items())],ensure_ascii=False,indent=2))
 print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(mapping)} legacy redirect pages.')
+
+# Treat a build with invalid indexable pages or stale profile links as a failed release.
+from html.parser import HTMLParser
+class Audit(HTMLParser):
+ def __init__(self):
+  super().__init__(convert_charrefs=True);self.canonical=[];self.alts={};self.title='';self.in_title=False;self.desc=[];self.h1=0;self.anchors=[];self.ld=[];self.ldbuf=None;self.robots=[]
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a.get('href'))
+  elif tag=='link' and a.get('rel')=='alternate' and a.get('hreflang'):self.alts[a['hreflang']]=a.get('href')
+  elif tag=='meta' and a.get('name')=='description':self.desc.append(a.get('content',''))
+  elif tag=='meta' and a.get('name')=='robots':self.robots.append(a.get('content',''))
+  elif tag=='h1':self.h1+=1
+  elif tag=='title':self.in_title=True
+  elif tag=='a' and a.get('href'):self.anchors.append(a['href'])
+  elif tag=='script' and a.get('type')=='application/ld+json':self.ldbuf=''
+ def handle_data(self,d):
+  if self.in_title:self.title+=d
+  if self.ldbuf is not None:self.ldbuf+=d
+ def handle_endtag(self,tag):
+  if tag=='title':self.in_title=False
+  if tag=='script' and self.ldbuf is not None:self.ld.append(json.loads(self.ldbuf));self.ldbuf=None
+audit={};seen_titles=set();seen_descriptions=set()
+for u in indexed:
+ a=Audit();a.feed(read(u));audit[u]=a
+ assert a.canonical==[ORIGIN+u] and a.h1==1 and a.title.strip() and len(a.desc)==1 and a.desc[0].strip(),('SEO metadata',u)
+ assert set(a.alts)==set(LANG+['x-default']),('Invalid hreflang',u)
+ assert 'noindex' not in ' '.join(a.robots).lower(),('Noindex canonical page',u)
+ assert a.title not in seen_titles and a.desc[0] not in seen_descriptions,('Duplicate SEO metadata',u)
+ seen_titles.add(a.title);seen_descriptions.add(a.desc[0])
+ assert a.ld and all(isinstance(g,dict) and g.get('@graph') for g in a.ld),('JSON-LD missing or invalid',u)
+ for x in a.anchors:
+  if x.startswith(ORIGIN+'/'):x=x[len(ORIGIN):]
+  if x.startswith('/') and not x.startswith('//'):
+   url=urllib.parse.urlparse(x).path
+   assert url not in mapping,('Legacy internal link',u,url)
+   assert url in indexed or (OUT/url.lstrip('/')).is_file(),('Broken internal link',u,url)
+for u,a in audit.items():
+ for v in a.alts.values():
+  x=urllib.parse.urlparse(v).path
+  assert x in audit and ORIGIN+u in audit[x].alts.values(),('Hreflang reciprocity',u,v)
+print('SEO build audit passed: all canonicals, titles, descriptions, headings, language alternates, JSON-LD and internal links.')

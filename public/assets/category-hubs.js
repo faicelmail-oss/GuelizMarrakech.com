@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,maxZoom:20,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     layer=L.layerGroup().addTo(map);refs=L.layerGroup().addTo(map);
     const all=[];
-    landmarks.forEach(r=>{L.marker(r.coord,{title:r.n,alt:r.n,keyboard:true,icon:icon(true),zIndexOffset:-100}).bindTooltip(make('span',r.n)).addTo(refs);all.push(r.coord)});
+    landmarks.forEach(r=>{L.marker(r.coord,{title:r.n,alt:r.n,keyboard:true,icon:icon(true),zIndexOffset:-100}).bindTooltip(make('span',r.n),r.label?{permanent:true,direction:r.label,offset:[0,-4],className:'hub-landmark-label'}:{direction:'top'}).addTo(refs);all.push(r.coord)});
     rows.filter(r=>r.coord).forEach(r=>{const m=L.marker(r.coord,{title:r.n,alt:r.n,keyboard:true,icon:icon(false)}).bindPopup(popup(r)).addTo(layer);m.bindTooltip(make('span',r.n));markers.set(r.slug,m);all.push(r.coord)});
     if(all.length)map.fitBounds(L.latLngBounds(all),{padding:[30,30],maxZoom:15});
     window.addEventListener('resize',()=>map.invalidateSize());

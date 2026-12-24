@@ -1,2 +1,115 @@
-{"businesses":{"Stars Hotel & Spa":{"coordinates":[31.63161158,-8.00536134],"source":"https://www.starshotelmarrakech.com/ (hotel's Hotel schema GeoCoordinates)"},"Hôtel Mont Guéliz":{"coordinates":[31.6380034,-8.0176181],"source":"https://www.openstreetmap.org/node/1833031968 (named Mont Gueliz hotel POI)"}},
-"landmarks":[{"names":["Jardin Majorelle","Majorelle Garden","حديقة ماجوريل","Jardín Majorelle"],"coordinates":[31.64137,-8.00292],"source":"Existing verified district map data"},{"names":["Gare de Marrakech","Marrakech railway station","محطة قطار مراكش","Estación de Marrakech"],"coordinates":[31.63043,-8.01767],"source":"Existing verified district map data"},{"names":["Théâtre Royal","Royal Theatre","المسرح الملكي","Teatro Real"],"coordinates":[31.62971,-8.01484],"source":"Existing verified district map data"},{"names":["Jardin El Harti","El Harti Garden","حديقة الحارتي","Jardín El Harti"],"coordinates":[31.62976,-8.0103],"source":"Existing verified district map data"},{"names":["Carré Eden","Carré Eden","كاري إيدن","Carré Eden"],"coordinates":[31.63497,-8.01142],"source":"Existing verified district map data"},{"names":["Koutoubia","Koutoubia Mosque","جامع الكتبية","Mezquita Kutubía"],"coordinates":[31.62419,-7.99358],"source":"https://mapcarta.com/25412466"},{"names":["Jemaa el-Fna","Jemaa el-Fna","ساحة جامع الفنا","Plaza Jemaa el-Fna"],"coordinates":[31.62597,-7.98910],"source":"https://www.wikidata.org/wiki/Q258348 (approximate square reference point from coordinate statement)"}]}
+{
+  "businesses": {
+    "Stars Hotel & Spa": {
+      "coordinates": [
+        31.63161158,
+        -8.00536134
+      ],
+      "source": "https://www.starshotelmarrakech.com/ (hotel's Hotel schema GeoCoordinates)"
+    },
+    "Hôtel Mont Guéliz": {
+      "coordinates": [
+        31.6380034,
+        -8.0176181
+      ],
+      "source": "https://www.openstreetmap.org/node/1833031968 (named Mont Gueliz hotel POI)"
+    }
+  },
+  "landmarks": [
+    {
+      "names": [
+        "Jardin Majorelle",
+        "Majorelle Garden",
+        "حديقة ماجوريل",
+        "Jardín Majorelle"
+      ],
+      "coordinates": [
+        31.64137,
+        -8.00292
+      ],
+      "source": "Existing verified district map data",
+      "label": "top"
+    },
+    {
+      "names": [
+        "Gare de Marrakech",
+        "Marrakech railway station",
+        "محطة قطار مراكش",
+        "Estación de Marrakech"
+      ],
+      "coordinates": [
+        31.63043,
+        -8.01767
+      ],
+      "source": "Existing verified district map data",
+      "label": "left"
+    },
+    {
+      "names": [
+        "Théâtre Royal",
+        "Royal Theatre",
+        "المسرح الملكي",
+        "Teatro Real"
+      ],
+      "coordinates": [
+        31.62971,
+        -8.01484
+      ],
+      "source": "Existing verified district map data"
+    },
+    {
+      "names": [
+        "Jardin El Harti",
+        "El Harti Garden",
+        "حديقة الحارتي",
+        "Jardín El Harti"
+      ],
+      "coordinates": [
+        31.62976,
+        -8.0103
+      ],
+      "source": "Existing verified district map data"
+    },
+    {
+      "names": [
+        "Carré Eden",
+        "Carré Eden",
+        "كاري إيدن",
+        "Carré Eden"
+      ],
+      "coordinates": [
+        31.63497,
+        -8.01142
+      ],
+      "source": "Existing verified district map data"
+    },
+    {
+      "names": [
+        "Koutoubia",
+        "Koutoubia Mosque",
+        "جامع الكتبية",
+        "Mezquita Kutubía"
+      ],
+      "coordinates": [
+        31.62419,
+        -7.99358
+      ],
+      "source": "https://mapcarta.com/25412466",
+      "label": "left"
+    },
+    {
+      "names": [
+        "Jemaa el-Fna",
+        "Jemaa el-Fna",
+        "ساحة جامع الفنا",
+        "Plaza Jemaa el-Fna"
+      ],
+      "coordinates": [
+        31.62597,
+        -7.9891
+      ],
+      "source": "https://www.wikidata.org/wiki/Q258348 (approximate square reference point from coordinate statement)",
+      "label": "right"
+    }
+  ]
+}

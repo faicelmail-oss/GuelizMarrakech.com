@@ -52,3 +52,8 @@
 .category-hubs a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:850px){.hub-results,.category-hubs nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.hub-results{grid-template-columns:1fr}.hub-map-title{align-items:flex-start}.hub-map-title h2,.hub-list h2,.category-hubs h2{font-size:21px}.hub-map-title>span{font-size:12px}.hub-actions{gap:12px}.hub-entry h3{font-size:18px}.hub-controls select{flex:1 1 100%}#hub-map{height:360px}.category-hubs nav{column-gap:15px}.category-hubs a{font-size:14px}}
+.hub-hotel-facts{list-style:none;padding:0;margin:9px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 15px}
+.hub-hotel-facts li{font-size:13px;color:#58635d;line-height:1.55;min-width:0}
+.hub-hotel-facts strong{font-weight:650;color:#25382e}
+.hub-landmark-label.leaflet-tooltip{font-size:11px;line-height:1.2;font-weight:650;color:#6b542d;border:1px solid #dcd0b7;border-radius:3px;background:#fffef9;box-shadow:none;padding:3px 6px}
+@media(max-width:480px){.hub-hotel-facts{grid-template-columns:1fr}}
