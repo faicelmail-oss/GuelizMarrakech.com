@@ -467,8 +467,9 @@ for u in indexed:
  s=about_footer(s,j,u)
  if u in mapping.values():
   from public_hygiene import clean_profile
-  s=clean_profile(s,u)
+  s=clean_profile(s,u,ORIGIN)
   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=offerings1"')
+ s=s.replace('/assets/community.js"','/assets/community.js?v=launch1"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
 from local_updates import build as build_local_updates, news_sitemap

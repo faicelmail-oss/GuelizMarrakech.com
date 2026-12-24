@@ -7,6 +7,7 @@ from flask import abort, request, redirect, render_template_string
 from correction import route_path
 
 PUBLIC = 'https://gueliz-marrakech.onrender.com'
+PUBLIC_HOSTS={PUBLIC,'https://guelizmarrakech.com','https://www.guelizmarrakech.com'}
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS owner_claims (
  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -98,7 +99,9 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
         if lang not in COPY:lang='fr'
         t=COPY[lang]
         path=route_path(slug,lang,request.args.get('return',''))
-        url='/owner/'+slug+'?'+urlencode({'lang':lang,'return':path})
+        public=request.args.get('site','')
+        public=public if public in PUBLIC_HOSTS else (site if site in PUBLIC_HOSTS else PUBLIC)
+        url='/owner/'+slug+'?'+urlencode({'lang':lang,'return':path,'site':public})
         legacy={'fr':'/etablissement/','en':'/en/place/','ar':'/ar/makan/','es':'/es/establecimiento/'}[lang]+slug+'/'
         m=member()
         if m and not m['verified']:m=None
@@ -109,7 +112,7 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
                     active=c.execute("SELECT id,status,challenge,proof FROM owner_claims WHERE member_id=%s AND place=%s AND status IN ('pending','approved')",(m['id'],slug)).fetchone()
                     previous=c.execute("SELECT status,updated FROM owner_claims WHERE member_id=%s AND place=%s AND status NOT IN ('pending','approved') ORDER BY updated DESC LIMIT 20",(m['id'],slug)).fetchall()
                     proposals=c.execute("SELECT p.kind,p.body,p.status FROM owner_proposals p JOIN owner_claims q ON q.id=p.claim_id WHERE q.member_id=%s AND q.place=%s ORDER BY p.created DESC LIMIT 100",(m['id'],slug)).fetchall()
-            return private(render_template_string(HTML,lang=lang,t=t,style=STYLE,name=places[slug],csrf=csrf(),back=PUBLIC+path,account_path=legacy+'?community=account',m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
+            return private(render_template_string(HTML,lang=lang,t=t,style=STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=legacy+'?community=account',m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
         if request.method=='GET':return page()
         guard()
         if not m:abort(401)

@@ -2,6 +2,7 @@
 from flask import request,render_template_string,redirect,abort,session
 import re
 from urllib.parse import urlencode
+PUBLIC_HOSTS={'https://gueliz-marrakech.onrender.com','https://guelizmarrakech.com','https://www.guelizmarrakech.com'}
 LANGS={
 'fr':('Signaler une erreur','Quelle information doit être corrigée ?','Précisez le détail à corriger. Ne communiquez pas de données personnelles.','Envoyer','Merci. Votre signalement a été transmis pour vérification.','Retour à la fiche','Veuillez décrire la correction en 10 à 2 000 caractères.','Trop de tentatives. Réessayez plus tard.'),
 'en':('Report incorrect information','What information needs correcting?','Describe the detail to correct. Please do not include personal information.','Submit','Thank you. Your report has been received for review.','Back to the profile','Please describe the correction in 10 to 2,000 characters.','Too many attempts. Please try again later.'),
@@ -23,9 +24,11 @@ def install(app, db, places, csrf, rate, fail, site):
         if lang not in LANGS:lang='fr'
         t=LANGS[lang]
         path=route_path(slug,lang,(request.form.get('return','') if request.method=='POST' else request.args.get('return','')))
+        public=request.args.get('site','')
+        public=public if public in PUBLIC_HOSTS else (site if site in PUBLIC_HOSTS else 'https://gueliz-marrakech.onrender.com')
         success=request.method=='GET' and request.args.get('sent')=='1' and session.pop('correction_sent',None)==slug
         def page(error=None,body='',code=200):
-            return render_template_string(HTML,lang=lang,t=t,name=places[slug],csrf=csrf(),path=path,back='https://gueliz-marrakech.onrender.com'+path,success=success,error=error,body=body),code,{'Cache-Control':'no-store','X-Robots-Tag':'noindex,nofollow'}
+            return render_template_string(HTML,lang=lang,t=t,name=places[slug],csrf=csrf(),path=path,back=public+path,success=success,error=error,body=body),code,{'Cache-Control':'no-store','X-Robots-Tag':'noindex,nofollow'}
         if request.method=='GET':return page()
         import secrets
         if request.headers.get('Origin') not in {site,'https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
@@ -37,4 +40,4 @@ def install(app, db, places, csrf, rate, fail, site):
         with db() as c:
             c.execute('INSERT INTO corrections(place,lang,body) VALUES(%s,%s,%s)',(slug,lang,body))
         session['correction_sent']=slug
-        return redirect('/correction/'+slug+'?'+urlencode({'lang':lang,'return':path,'sent':'1'}),303)
+        return redirect('/correction/'+slug+'?'+urlencode({'lang':lang,'return':path,'site':public,'sent':'1'}),303)

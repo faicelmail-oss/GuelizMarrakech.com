@@ -17,6 +17,7 @@ if len(SECRET)<32:raise RuntimeError('SESSION_SECRET must contain at least 32 ch
 EMAIL_KEY=os.environ.get('RESEND_API_KEY','')
 EMAIL_FROM=os.environ.get('COMMUNITY_EMAIL_FROM','')
 SITE=os.environ.get('PUBLIC_ORIGIN','https://guelizmarrakech.com').rstrip('/')
+PUBLIC_ORIGINS={'https://gueliz-marrakech.onrender.com','https://guelizmarrakech.com','https://www.guelizmarrakech.com'}
 STAGING=os.environ.get('COMMUNITY_STAGING','true').lower()=='true'
 MODE=os.environ.get('COMMUNITY_MODE','username')
 REGISTRATION=os.environ.get('COMMUNITY_REGISTRATION','false').lower()=='true' and (MODE=='username' or bool(EMAIL_KEY and EMAIL_FROM))
@@ -80,8 +81,8 @@ def headers(r):
  r.headers['X-Frame-Options']='DENY'
  r.headers['Referrer-Policy']='strict-origin-when-cross-origin'
  if STAGING:r.headers['X-Robots-Tag']='noindex, nofollow'
- if request.method=='GET' and request.path.startswith('/api/places/') and request.headers.get('Origin')=='https://gueliz-marrakech.onrender.com':
-  r.headers['Access-Control-Allow-Origin']='https://gueliz-marrakech.onrender.com'
+ if request.method=='GET' and request.path.startswith('/api/places/') and request.headers.get('Origin') in PUBLIC_ORIGINS:
+  r.headers['Access-Control-Allow-Origin']=request.headers['Origin']
   r.headers['Vary']='Origin'
  if request.path.startswith('/api/') or request.path.startswith('/moderation'):
   r.headers['Cache-Control']='no-store'
@@ -210,7 +211,7 @@ def follows(m):
 @app.get('/api/places/<p>')
 def place(p):
  if not place_ok(p):return fail('not_found',404)
- m=None if request.headers.get('Origin')=='https://gueliz-marrakech.onrender.com' else member()
+ m=None if request.headers.get('Origin') in PUBLIC_ORIGINS else member()
  with db() as c:
   counts={r['kind']:r['n'] for r in c.execute('SELECT kind,count(*) n FROM reactions WHERE place=%s GROUP BY kind',(p,))}
   mine={r['kind']:True for r in c.execute('SELECT kind FROM reactions WHERE place=%s AND member_id=%s',(p,m['id']))} if m else {}
