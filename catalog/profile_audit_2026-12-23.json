@@ -2013,6 +2013,65 @@
       "gaps": [
         "Syndicat primary source states 166 av. Mohammed V next to Carré Eden; Waze and OSM list 166 rue Liberté for same named pharmacy and phone, but exact coordinates conflict by ~210m. Use professional union's published address and proximity, no map pin, no opening hours or permanence. No health advice."
       ]
+    },
+    {
+      "name": "H&M Carré Eden",
+      "slug": "h-m-carre-eden",
+      "sourceUrls": [
+        "https://www.hm.com/ma/store-locator/morocco/marrakesh/carre-eden-shopping-center-marakesh/",
+        "https://carreedenshoppingcenter.ma/hm/",
+        "https://hudson.com.mt/blog/2025/09/04/hm-morocco-reopens-its-doors-with-an-enhanced-style-and-shopping-experience/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official local store locator and mall agree hours. Hudson describes planned reopening Sept 25 2025, no current area claim necessary. Direct Google link is search, no independent storefront pin. No stock or return-policy guarantee."
+      ]
+    },
+    {
+      "name": "Marwa Carré Eden",
+      "slug": "marwa-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/marwa/",
+        "https://www.marwa.com/nos-magasins",
+        "https://www.marwa.com/e-shop/vetements.html",
+        "https://carreedenshoppingcenter.ma/contactez-nous/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Marwa locator advertises closing 22:00 Sun–Thu and 23:00 Fri–Sat, mall shop-specific and current winter hours earlier 21:00/22:00. No structured hours; give both source schedules and advise earlier arrival. Branch phone from mall. No exact shop pin."
+      ]
+    },
+    {
+      "name": "Nespresso Carré Eden",
+      "slug": "nespresso-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/nespresso/",
+        "https://www.nespresso.com/ma/fr/shopfinder",
+        "https://carreedenshoppingcenter.ma/contactez-nous/",
+        "https://oneworldmorocco.com/nespresso-carre-eden"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Both mall and brand establish Carré Eden address, but brand's locator heading incorrectly calls it Marjane Menara (lists separate Marjane pop-up). Mall confirms exterior entrance and local phone. Hours differ (brand 10–22 daily; mall 10–21 Sun–Thu, 10–22 Fri–Sat), no structured hours. No exact coordinate based on conflicting street addresses."
+      ]
+    },
+    {
+      "name": "Napa Chapter One",
+      "slug": "napa-chapter-one",
+      "sourceUrls": [
+        "https://timenceguide.com/en/article/eat-drink/new-openings-marrakech-2026",
+        "https://lumentables.com/restaurants/marrakech/napa-chapter-one",
+        "https://shoelifer.com/sorties/decouvertes/nouveau-spot-a-marrakech-les-adresses-que-tout-le-monde-va-bientot-sarracher/",
+        "https://timenceguide.com/en/events/december-listening-sessions-napa-chapter-one-gueliz-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Direct Instagram profile linked by multiple independent recent editorial sources but cannot read directly. No primary phone or hours confirmed, no map pin, no pricing or reservation promise. Current listening sessions source is secondary; keep permanent profile general rather than stale dates."
+      ]
     }
   ]
 }
