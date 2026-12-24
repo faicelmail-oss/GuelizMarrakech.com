@@ -277,3 +277,9 @@ html[dir=rtl] .category-hub .hub-entry.is-map-selected{box-shadow:inset -3px 0 v
 
 /* Compact confirmed meal-day filters, no ornamental chrome. */
 .meal-selects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}.meal-selects label{display:flex;flex-direction:column;gap:4px;font-size:.82rem;font-weight:650;min-width:0}.meal-selects select{font:inherit;width:100%;padding:10px 8px;border:1px solid #b9c3c0;border-radius:4px;background:#fff;color:#172321;min-width:0}.meal-selects select:focus-visible{outline:2px solid #172321;outline-offset:2px}.meal-note{font-size:.82rem;line-height:1.45;color:#53615d;margin:.65rem 0 0}@media(max-width:350px){.meal-selects{grid-template-columns:1fr}}
+/* Keep both selectors readable: the note belongs below the controls. */
+.facet-row.meal-facet{display:grid;grid-template-columns:125px minmax(0,1fr);align-items:start;gap:8px 15px}
+.meal-facet>.facet-label{grid-column:1;grid-row:1}
+.meal-facet>.meal-selects{grid-column:2;width:100%;margin-top:0}
+.meal-facet>.meal-note{grid-column:2;margin:0}
+@media(max-width:760px){.facet-row.meal-facet{grid-template-columns:minmax(0,1fr);gap:6px}.meal-facet>.facet-label,.meal-facet>.meal-selects,.meal-facet>.meal-note{grid-column:1}}
