@@ -97,3 +97,43 @@ body.section-page main.wrap:has(>.section-hero.archive-free)>.section{padding-bl
 body.section-page main.wrap:has(>.section-hero.archive-free)>.category-hubs{padding-block:var(--rhythm-lg) 0}
 main.wrap.smart-search{padding-block:var(--rhythm-lg) var(--rhythm-section)}
 main.wrap.smart-search>header{margin-block-end:var(--rhythm-md)}
+/* CTA proximity: give explanatory copy and its next action their own breathing room. */
+main.property-hub .estate-process>p{margin-block:0 var(--rhythm-md);line-height:1.55}
+main.property-hub .estate-process>ol{margin-block:var(--rhythm-md) var(--rhythm-lg);gap:clamp(18px,2.4vw,32px)}
+main.property-hub .estate-process>a.estate-primary{margin-block-start:0}
+main.property-hub .estate-inventory #estate-status{margin-block:var(--rhythm-md) var(--rhythm-sm)}
+main.property-hub .estate-inventory #estate-results:empty{margin-block-end:0}
+main.property-hub .estate-inventory #estate-search{margin-block-start:var(--rhythm-xs)}
+main .news-card p:has(+a.news-more),main .wo-feature-copy p:has(+a.wo-feature-link){margin-block-end:0}
+main .news-card p+a.news-more,main .wo-feature-copy p+a.wo-feature-link{display:inline-block;margin-block-start:var(--rhythm-sm)}
+main p+nav.nh-links,main p+nav.about-links{margin-block-start:var(--rhythm-md)}
+main p+a.primary,main p+button.primary{margin-block-start:var(--rhythm-md)}
+/* Center the institutional footer as a single composition, not a full-bleed row of loosely spaced columns. */
+footer.foot.institutional-footer>.wrap{
+ width:100%;max-width:1240px;box-sizing:border-box;margin-inline:auto;
+ padding-inline:clamp(20px,3.5vw,44px);
+}
+footer.institutional-footer .institutional-columns{
+ grid-template-columns:minmax(0,1.28fr) repeat(3,minmax(0,1fr));
+ gap:clamp(22px,2.7vw,34px);align-items:start;
+}
+footer.institutional-footer .institutional-brand{min-width:0}
+footer.foot.institutional-footer .institutional-brand .wordmark{
+ margin-block:0;font-size:clamp(36px,3.4vw,48px);gap:9px;white-space:nowrap;line-height:1.02;
+}
+footer.foot.institutional-footer .institutional-brand .wordmark .sunburst{width:31px;height:31px;flex-shrink:0}
+footer.institutional-footer .institutional-brand .wordmark small{font-size:10px;letter-spacing:.23em;margin-block-start:7px}
+footer.institutional-footer .institutional-columns>div:not(.institutional-brand){min-width:0}
+footer.institutional-footer .institutional-columns>div:not(.institutional-brand)>a{white-space:normal;overflow-wrap:break-word}
+footer.institutional-footer .institutional-bottom{justify-content:center;flex-wrap:wrap;text-align:center;gap:10px 24px}
+footer.institutional-footer .institutional-bottom nav{justify-content:center}
+@media(max-width:980px){
+ footer.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 30px}
+ footer.institutional-footer .institutional-brand{grid-column:auto}
+}
+@media(max-width:600px){
+ footer.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
+ footer.institutional-footer .institutional-brand{grid-column:1/-1}
+ footer.institutional-footer .institutional-bottom{align-items:center;text-align:center}
+ main.property-hub .estate-process>ol{gap:12px}
+}
