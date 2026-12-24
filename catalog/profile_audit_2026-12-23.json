@@ -2882,6 +2882,64 @@
       "gaps": [
         "Museum footprint independently mapped, distinct from the garden. Exact ticket rate depends on ticket selected; do not infer price, language or booking availability."
       ]
+    },
+    {
+      "name": "Hôtel Es Saadi Marrakech",
+      "slug": "hotel-es-saadi-marrakech",
+      "sourceUrls": [
+        "https://www.essaadi.com/hebergement-marrakech/hotel/",
+        "https://www.essaadi.com/en/access-contact/",
+        "https://www.essaadi.com/restaurants-marrakech/restaurants-hotel",
+        "https://www.essaadi.com/actualites/le-es-saadi-distingue-a-9-reprises-aux-world-luxury-awards-2026-2/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Unverified future availability and prices omitted."
+      ]
+    },
+    {
+      "name": "L’Épicurien",
+      "slug": "lepicurien",
+      "sourceUrls": [
+        "https://epicurienmarrakech.com/contact/",
+        "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/",
+        "https://www.sevenrooms.com/explore/lepicurien/reservations/create/search/",
+        "https://mapcarta.com/N3268195015"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Unverified future availability and prices omitted."
+      ]
+    },
+    {
+      "name": "La Cour des Lions",
+      "slug": "la-cour-des-lions",
+      "sourceUrls": [
+        "https://www.essaadi.com/restaurants-marrakech/tables-palace/cour-lions/",
+        "https://www.essaadi.com/wp-content/uploads/CDL-15-2-2025-FR.pdf",
+        "https://www.sevenrooms.com/explore/restaurantlacourdeslions/reservations/create/search/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Unverified future availability and prices omitted."
+      ]
+    },
+    {
+      "name": "Othello",
+      "slug": "othello",
+      "sourceUrls": [
+        "https://www.essaadi.com/restaurants-marrakech/tables-du-palace/othello/",
+        "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf",
+        "https://www.sevenrooms.com/explore/restaurantothello/reservations/create/search/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Unverified future availability and prices omitted."
+      ]
     }
   ]
 }

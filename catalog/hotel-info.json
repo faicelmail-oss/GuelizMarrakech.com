@@ -1719,5 +1719,39 @@
         "Gimnasio en el spa del Palace"
       ]
     }
+  },
+  "hotel-es-saadi-marrakech": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://www.essaadi.com/hebergement-marrakech/hotel/",
+      "https://www.essaadi.com/restaurants-marrakech/restaurants-hotel"
+    ],
+    "facts": {
+      "room": [
+        "Chambres, suites et bungalows",
+        "Rooms, suites, and bungalows",
+        "غرف وأجنحة وبنغلات",
+        "Habitaciones, suites y bungalós"
+      ],
+      "pool": [
+        "Piscine propre à l’hôtel",
+        "Dedicated hotel pool",
+        "مسبح خاص بالفندق",
+        "Piscina propia del hotel"
+      ],
+      "spa": [
+        "Oriental Spa",
+        "Oriental Spa",
+        "سبا شرقي",
+        "Spa oriental"
+      ],
+      "food": [
+        "Le Saadi, Jardin d’Hiver, Autour de la Piscine",
+        "Le Saadi, Jardin d’Hiver, Autour de la Piscine",
+        "Le Saadi وJardin d’Hiver وAutour de la Piscine",
+        "Le Saadi, Jardin d’Hiver, Autour de la Piscine"
+      ]
+    }
   }
 }
