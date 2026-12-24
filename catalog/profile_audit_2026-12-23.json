@@ -1665,6 +1665,55 @@
       "gaps": [
         "Multiple recent local sources confirm December 2025 opening, exact address, public phone and Mon–Sat hours, but no direct official website found. Hours are reported, not official; precise map point not independently verified. Do not promise specific premium products in stock, same-day delivery, dietary certification, or seasonal offers."
       ]
+    },
+    {
+      "name": "Cinéma Le Colisée",
+      "slug": "cinema-le-colisee",
+      "sourceUrls": [
+        "https://www.lecolisee.ma/la-salle",
+        "https://www.lecolisee.ma/infos-pratiques",
+        "https://www.lecolisee.ma/contact",
+        "https://www.lecolisee.ma/programme",
+        "https://cdr.fondationhiba.ma/repertoire/detail-fiche-lieux-culturel/?id=324",
+        "https://maps.app.goo.gl/jjXZGCHgrHwfpQjE9"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official site repeats conflicting online ticketing modes in page HTML; current booking availability not verified. Box office 30 min before film confirmed consistently. Official exact named map shortlink matches website geo to 4 m. Do not promise roof opening, accessibility, parking or specific films. Published ordinary ticket prices may change and festivals differ."
+      ]
+    },
+    {
+      "name": "Cantine Mouton Noir",
+      "slug": "cantine-mouton-noir",
+      "sourceUrls": [
+        "https://moutonnoirmarrakech.ma/",
+        "https://moutonnoirmarrakech.ma/wp-content/uploads/2026/08/menu-printemps-2026.pdf",
+        "https://www.myguidemarrakech.com/restaurants/cantine-mouton-noir",
+        "https://marocindex.com/en/marrakech/restaurant/cantine-mouton-noir",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/cantine-mouton-noir?to=place.ChIJh-FBae_vrw0R5Q3SU6UoyGU"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official restaurant confirms no bookings, alcohol-free beverage offer, exact hours despite third-party discrepancies. Menu currently linked from official site is labelled spring 2026, do not claim current prices or guaranteed availability. One dish on menu features wine marinade: no halal or alcohol-free ingredients guarantee. Named coordinates match two independent directions within 1 m and Waze named address."
+      ]
+    },
+    {
+      "name": "Lily Billy",
+      "slug": "lily-billy",
+      "sourceUrls": [
+        "https://lilybilly.ma/contact/",
+        "https://lilybilly.ma/en/contact-us/",
+        "https://lilybilly.ma/en/",
+        "https://lilybilly.ma/a-propos/",
+        "https://maps.app.goo.gl/V1qLiQSWRHRjc7eL6"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact and FAQ in recent French/English versions state Mon–Thu 09–22, Fri–Sun 08–23; other pages still list daily 08–22 and older data daily 09–22. No structured hours; state conflict and check. Official named map link exact pin, difference from site embedded geo about 20 m; choose named map. Vegetarian dishes and child menu documented, no broad vegan/halal claim, no unconfirmed terrace."
+      ]
     }
   ]
 }

@@ -84,3 +84,5 @@ T['chocolatier']=('shop', 'Store', 'Chocolatier|Chocolate shop|متجر شوكو
 T['finegrocery']=('shop', 'GroceryStore', 'Épicerie fine|Gourmet grocery|متجر مواد غذائية مختارة|Tienda gourmet', 'Produits fins|Speciality food|منتجات غذائية مختارة|Productos gourmet')
 
 T['mediterranean']=('food', 'Restaurant', 'Restaurant méditerranéen|Mediterranean restaurant|مطعم متوسطي|Restaurante mediterráneo', 'Cuisine méditerranéenne|Mediterranean cooking|المطبخ المتوسطي|Cocina mediterránea')
+
+T['cinema']=('culture', 'MovieTheater', 'Cinéma|Cinema|سينما|Cine', 'Séances et festivals|Screenings and festivals|عروض ومهرجانات|Proyecciones y festivales')

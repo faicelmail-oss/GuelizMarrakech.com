@@ -1,0 +1,17 @@
+{
+"reviewed":"2026-12-24",
+"verified":{
+"Librairie Booklore - Marrakech":{"coordinates":[31.6351689,-8.0152064],"source":"https://maps.app.goo.gl/L1eiyzedyU6ivub28","detail":"Named exact Google pin from Maison du Livre professional association listing https://maisondulivre.ma/annuaire/booklore/ matches the original Google place ID; official Squarespace location on https://www.booklore.ma/ is about 22 m away; use named venue pin."},
+"Pensée Café & Restaurant":{"coordinates":[31.6314916,-8.0053663],"source":"https://penseemarrakech.com/","detail":"Official Restaurant schema and directly linked directions to named Google place ID ChIJhU_VN7_vrw0RId1hQtsBRio both use these coordinates. Adjacent Stars Hotel has a separate point."},
+"Mizaan":{"coordinates":[31.630247,-8.0047078],"source":"https://maps.app.goo.gl/8A1uqAciht8XZaE4A","detail":"Official homepage https://www.mizaan-marrakech.com/ links to exact named pin; use place coordinates after !3d and !4d rather than camera position."},
+"Clinique Guéliz":{"coordinates":[31.6326226,-8.0140284],"source":"https://maps.app.goo.gl/i17DjWSgQJVP5kGi7","detail":"Official contact https://clinique-gueliz.ma/contacts/ recommends this named map link; old template London Eye embed ignored. Exact name, place ID consistent. Not a clinical recommendation."}
+},
+"withheld":{
+"Dune Training":"Website schema coordinate 31.6295,-7.9811 is a generic central Marrakech point, not the verified 60 Avenue Mohammed V gym.",
+"The Gym Factory Marrakech":"Official named directions link specifies Rue Casablanca while older address says rue Yougoslavie; exact pin not resolved, and site schema has generic center coordinate. Recheck before mapping.",
+"Bloom House":"Official embed contains viewport centre and exact Google CID, but not verified point; do not use viewport centre.",
+"Goworking Marrakech":"Official embed contains viewport centre and exact Google CID, but not verified point; do not use viewport centre.",
+"Loft Art Gallery Marrakech":"Official contact's named map points to Casablanca branch; omit Marrakech point.",
+"Amandine – Liberté":"Official maps give address search and embed without exact verified pin; keep address, no guessed point."
+}
+}

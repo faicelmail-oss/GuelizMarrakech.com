@@ -400,6 +400,34 @@
         "قائمة خاصة أعدها الشيف كريستوف بيونييه لعشاء 31 دجنبر. تعلن القائمة الرسمية سعراً قدره 1990 درهماً للشخص؛ تحقق من توفر الأماكن وتفاصيل الخدمة لدى المطعم.",
         "Menú especial del chef Christophe Pionnier para la cena del 31 de diciembre. La carta oficial anuncia 1.990 MAD por persona; confirma plazas y detalles con el restaurante."
       ]
+    },
+    {
+      "id": "booklore-petit-prince-2026",
+      "venue": "booklore",
+      "artist": [
+        "Club de lecture Booklore",
+        "Booklore book club",
+        "نادي القراءة بوك لور",
+        "Club de lectura Booklore"
+      ],
+      "title": [
+        "Club de lecture : Le Petit Prince",
+        "Book club: The Little Prince",
+        "نادي القراءة: الأمير الصغير",
+        "Club de lectura: El principito"
+      ],
+      "type": "Event",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "startTime": "19:30",
+      "endTime": "20:30",
+      "url": "https://www.booklore.ma/evenements/bookclub",
+      "description": [
+        "Le club de lecture de Booklore se retrouve autour du Petit Prince, avec une discussion sur les relations humaines et le regard de l’enfance, de 19h30 à 20h30.",
+        "Booklore’s book club meets to discuss The Little Prince, human relationships and the perspective of childhood, from 19:30 to 20:30.",
+        "يلتقي نادي القراءة في بوك لور لمناقشة كتاب الأمير الصغير والعلاقات الإنسانية ونظرة الطفولة، من 19:30 إلى 20:30.",
+        "El club de lectura de Booklore se reúne para conversar sobre El principito, las relaciones humanas y la mirada de la infancia, de 19:30 a 20:30."
+      ]
     }
   ],
   "sources": [
@@ -409,6 +437,7 @@
     "https://www.azarmarrakech.com/reveillon-du-nouvel-an",
     "https://taperorestaurant.com/menu-restaurant-tapero/",
     "https://restaurant-mb.com/la-saint-sylvestre-au-restaurant-mb-un-dernier-diner-pour-celebrer-2026/",
-    "https://restaurant-mb.com/en/menu/"
+    "https://restaurant-mb.com/en/menu/",
+    "https://www.booklore.ma/evenements/bookclub"
   ]
 }
