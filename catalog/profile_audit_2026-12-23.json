@@ -1891,6 +1891,68 @@
       "gaps": [
         "Professional union pharmacy page verifies named pharmacy and exact coordinates; Le Matin and professional biologist directory corroborate telephone and address. Routine hours not confirmed; duty information is date-specific and cached August entry is expired. No claim of permanent late opening, stock or current laboratory service."
       ]
+    },
+    {
+      "name": "Moroccan House Marrakech",
+      "slug": "moroccan-house-marrakech",
+      "sourceUrls": [
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
+        "https://www.moroccanhousehotelmarrakech.com/contact",
+        "https://www.booking.com/hotel/ma/moroccan-house.fr.html",
+        "https://www.telecontact.ma/annonceur/moroccan-house/3111445/marrakech.php",
+        "https://www.sunweb.fr/vacances/maroc/marrakech/marrakech/hotel-moroccan-house-marrakech2",
+        "https://mapcarta.com/32901938"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact and booking page agree on exact address and contact. Site quotes 55 rooms; Booking says 50; no count published. 3 stars documented by Telecontact local business listing, Sunweb and Google but no official classification certificate. Direct site says 11:00 check-in and 13:00 checkout, differs other platforms; advise checking reservation, no definitive timing. Spa listed but current availability uncertain, no spa guarantee. Named exact OSM point from existing origins 31.636982,-8.010358 corroborated by Mapcarta; official Google embed viewport close but not used."
+      ]
+    },
+    {
+      "name": "Barid Cash Marrakech Principal",
+      "slug": "barid-cash-marrakech-principal",
+      "sourceUrls": [
+        "https://www.baridcash.ma/agences-de-change/",
+        "https://www.baridcash.ma/agences-service-narsa/",
+        "https://www.baridcash.ma/produits-services/",
+        "https://www.baridcash.ma/contact/",
+        "https://postmapia.com/en/morocco/marrakesh-safi/marrakesh/barid-cash-marrakech-principal"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Operator lists branch for currency exchange and NARSA services, name/address and exact coordinates. Network-wide telephone is Casablanca HQ and not local; no verified branch-specific contact. Postmapia hours are secondary and generic network hours not proof of branch schedule; omit. Do not equate bank branch/post office/Amana with Barid Cash counter; no quotes of exchange rate, fees or guarantee of availability. No claim every network service at this branch."
+      ]
+    },
+    {
+      "name": "La Rosa Marrakech",
+      "slug": "la-rosa-marrakech",
+      "sourceUrls": [
+        "https://larosamarrakech.com/",
+        "https://larosamarrakech.com/en/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d26811889-Reviews-La_Rosa_Marrakech-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official current site and claimed third-party profile agree on street and phone, but disagree on closing time and cuisines. Follow current official menu without claiming exact availability; no structured hours, state discrepancy. No alcohol claims, family/accessibility/parking promise, no tobacco products/prices or purchase promotion; factual venue type, atmosphere and adult-only rule only. Co-located street address with Le Caspien is possible; separate venue identity clear, exact official location. No reviews or rating reproduced."
+      ]
+    },
+    {
+      "name": "Mawli Spa",
+      "slug": "mawli-spa",
+      "sourceUrls": [
+        "https://mawlispa.com/contact-en",
+        "https://mawlispa.com/hammam-marrakech-en",
+        "https://mawlispa.com/forfaits-spa-marrakech-en",
+        "https://mawlispa.com/index-en"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official current multilingual contact/menu verifies address, hours, last treatment 19:00, contact, menu and duo durations. Google link uses named CID 12027274517079824550, no verified exact coordinate. No medical/cosmetic effect claims, no made-up guarantees or prices, expired Dec 20 promotions omitted. No claim of lift or accessibility."
+      ]
     }
   ]
 }

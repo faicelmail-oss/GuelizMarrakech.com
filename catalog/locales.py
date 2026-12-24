@@ -92,3 +92,7 @@ T['artdecor']=('shop', 'HomeGoodsStore', 'Tableaux & décoration murale|Wall art
 T['tourismboard']=('services', 'Organization', 'Organisme de promotion touristique|Tourism promotion body|هيئة للترويج السياحي|Organismo de promoción turística', 'Information et promotion touristique|Tourism information and promotion|معلومات وترويج سياحي|Información y promoción turística')
 
 T['optician']=('health', 'Optician', 'Opticien|Optician|اختصاصي بصريات|Óptica', 'Lunettes et lentilles|Glasses and contact lenses|نظارات وعدسات لاصقة|Gafas y lentillas')
+
+T['currencyexchange']=('services', 'FinancialService', 'Bureau de change|Currency exchange|مكتب صرف العملات|Cambio de divisas', 'Change de devises et services de proximité|Foreign exchange and local services|صرف العملات وخدمات محلية|Cambio de divisas y servicios de proximidad')
+
+T['restaurantlounge']=('night', 'Restaurant', 'Restaurant-lounge|Restaurant lounge|مطعم ولاونج|Restaurante-lounge', 'Restauration et soirées|Dining and nightlife|مطعم وسهرات|Restauración y vida nocturna')

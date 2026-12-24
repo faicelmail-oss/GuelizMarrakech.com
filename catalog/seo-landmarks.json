@@ -253,6 +253,30 @@
       ],
       "source": "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-liberte — directly published map directions destination, corroborated by CPB address and Le Matin",
       "verifiedDate": "2026-12-24"
+    },
+    "Moroccan House Marrakech": {
+      "coordinates": [
+        31.636982,
+        -8.010358
+      ],
+      "source": "https://www.openstreetmap.org/node/1724623331 — named hotel node, stored in existing geographic lodging origin data, corroborated by Mapcarta https://mapcarta.com/32901938 and hotel official embed close by",
+      "verifiedDate": "2026-12-24"
+    },
+    "Barid Cash Marrakech Principal": {
+      "coordinates": [
+        31.6325505,
+        -8.0093873
+      ],
+      "source": "https://www.baridcash.ma/agences-service-narsa/ — official row BC MARRAKECH PPAL exact coordinate, same address in official foreign exchange branch list",
+      "verifiedDate": "2026-12-24"
+    },
+    "La Rosa Marrakech": {
+      "coordinates": [
+        31.6366621,
+        -8.0103022
+      ],
+      "source": "https://larosamarrakech.com/ — official directions URL destination=31.6366621,-8.0103022, exact public address corroborated claimed Tripadvisor listing and telephone",
+      "verifiedDate": "2026-12-24"
     }
   },
   "landmarks": [

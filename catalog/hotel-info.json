@@ -1253,5 +1253,107 @@
         "Traslado aeropuerto anunciado; confirmar condiciones"
       ]
     }
+  },
+  "moroccan-house-marrakech": {
+    "stars": 3,
+    "official": false,
+    "sources": [
+      "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
+      "https://www.booking.com/hotel/ma/moroccan-house.fr.html",
+      "https://www.telecontact.ma/annonceur/moroccan-house/3111445/marrakech.php",
+      "https://www.sunweb.fr/vacances/maroc/marrakech/marrakech/hotel-moroccan-house-marrakech2"
+    ],
+    "facts": {
+      "room": [
+        "Chambres simples, doubles, triples et suites",
+        "Single, double, triple rooms and suites",
+        "غرف فردية ومزدوجة وثلاثية وأجنحة",
+        "Habitaciones individuales, dobles, triples y suites"
+      ],
+      "family": [
+        "Chambres triples et suites ; vérifier la capacité",
+        "Triple rooms and suites; confirm occupancy",
+        "غرف ثلاثية وأجنحة؛ تحقق من السعة",
+        "Habitaciones triples y suites; confirma la capacidad"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ],
+      "ac": [
+        "Climatisation",
+        "Air conditioning",
+        "تكييف",
+        "Aire acondicionado"
+      ],
+      "wifi": [
+        "Gratuit selon le site direct",
+        "Free according to the direct site",
+        "مجاني وفق الموقع المباشر",
+        "Gratis según la web directa"
+      ],
+      "tv": [
+        "Télévision satellite",
+        "Satellite television",
+        "تلفاز بالقنوات الفضائية",
+        "Televisión por satélite"
+      ],
+      "minibar": [
+        "Minibar en chambre",
+        "In-room minibar",
+        "ميني بار بالغرفة",
+        "Minibar en la habitación"
+      ],
+      "laundry": [
+        "Blanchisserie annoncée ; confirmer les conditions",
+        "Laundry listed; confirm terms",
+        "غسيل ملابس معلن؛ تأكد من الشروط",
+        "Lavandería anunciada; confirma condiciones"
+      ],
+      "pool": [
+        "Extérieure ; confirmer fonctionnement",
+        "Outdoor; confirm operation",
+        "خارجي؛ تأكد من التشغيل",
+        "Exterior; confirma funcionamiento"
+      ],
+      "breakfast": [
+        "Buffet annoncé ; vérifier la formule réservée",
+        "Buffet listed; check booked meal plan",
+        "بوفيه معلن؛ تحقق من نوع الحجز",
+        "Bufé anunciado; confirma régimen reservado"
+      ],
+      "food": [
+        "Restaurant et snack piscine ; service à confirmer",
+        "Restaurant and pool snack bar; confirm service",
+        "مطعم ومأكولات خفيفة عند المسبح؛ تأكد من الخدمة",
+        "Restaurante y bar de piscina; confirma servicio"
+      ],
+      "clock": [
+        "Vérifier sur la confirmation de réservation",
+        "Check reservation confirmation",
+        "تحقق من تأكيد الحجز",
+        "Consulta confirmación de reserva"
+      ],
+      "desk": [
+        "Réception 24h/24 selon le site direct",
+        "24-hour reception according to direct site",
+        "استقبال 24 ساعة وفق الموقع المباشر",
+        "Recepción 24 horas según web directa"
+      ],
+      "lift": [
+        "Ascenseur annoncé",
+        "Lift listed",
+        "مصعد معلن",
+        "Ascensor anunciado"
+      ],
+      "policy": [
+        "Animaux non admis selon le site direct",
+        "Pets not accepted according to direct site",
+        "الحيوانات غير مقبولة وفق الموقع المباشر",
+        "No admite mascotas según web directa"
+      ]
+    }
   }
 }
