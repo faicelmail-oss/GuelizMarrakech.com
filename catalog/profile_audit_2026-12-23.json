@@ -901,6 +901,104 @@
       "gaps": [
         "No current Marrakech exhibition confirmed at 24 December: official listings still show ended Factory of Hope. Do not copy Casablanca or Geneva programme. No admission fee or accessibility promise."
       ]
+    },
+    {
+      "name": "Jardin El Harti",
+      "slug": "jardin-el-harti",
+      "sourceUrls": [
+        "https://www.ville-marrakech.ma/blog/jardin-el-harti-un-bol-d-rsquo-air-a-gueliz/1820/",
+        "https://www.visitmarrakech.com/fr/lieux/parc-el-harti",
+        "https://revues.imist.ma/index.php/rivages/fr_CA/article/download/56967/30851#page=9",
+        "https://lematin.ma/journal/2004/S-A-R--la-Princesse-Lalla-Hasna-preside-l-inauguration-des-Jardins-El-Harti-de-Marrakech/41618.html",
+        "https://media.visitmarrakech.com/2026/11/marrakech-jardins-et-arsats.pdf#page=13"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No current authoritative daily opening times, current access restrictions, admission price, playground availability or accessible route verified. Municipal site describes public garden; retain landmark coordinates only if already verified."
+      ]
+    },
+    {
+      "name": "Théâtre Royal",
+      "slug": "theatre-royal",
+      "sourceUrls": [
+        "https://www.ville-marrakech.ma/blog/grandes-infrastructures/1830/",
+        "https://www.ville-marrakech.ma/images/blog/brochure/presentation_-_achevement_travaux_theatre_royal_0806231.pdf#page=1",
+        "https://www.visitmarrakech.com/fr/lieux/gueliz",
+        "https://culturama.ma/institutions/theatre-royal-marrakech",
+        "https://marrakechauthority.com/fr/attractions/theatre-royal-de-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Municipality describes rehabilitation complete, but 2026 cultural sources report no confirmed opening of interior auditorium. No reliable current public visiting hours, ticket calendar, box office or announced indoor season; do not imply access."
+      ]
+    },
+    {
+      "name": "Gare de Marrakech",
+      "slug": "gare-de-marrakech",
+      "sourceUrls": [
+        "https://www.oncf.ma/content/download/110399/2575544/file/RA%20ONCF%202023%20VF.pdf#page=12",
+        "https://www.visitmarrakech.com/en/how-and-when-to-visit",
+        "https://mice.visitmarrakech.com/fr/la-destination",
+        "https://www.oncf.ma/fr/content/download/37222/851080/version/4/file/guide%2520al%2520atlas%2520VF.pdf#page=18",
+        "https://www.oncf-voyages.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No station-specific opening times, facility inventory, baggage storage, parking tariff or exact train schedule verified. ONCF assistance is network service, not proof of every station facility."
+      ]
+    },
+    {
+      "name": "Jardin Majorelle",
+      "slug": "jardin-majorelle",
+      "sourceUrls": [
+        "https://www.jardinmajorelle.com/",
+        "https://www.jardinmajorelle.com/lejardin/",
+        "https://www.jardinmajorelle.com/en/thegarden/",
+        "https://www.jardinmajorelle.com/en/the-musee-pierre-berge-des-arts-berberes/",
+        "https://www.jardinmajorelle.com/laboutique/",
+        "https://tickets.jardinmajorelle.com/",
+        "https://www.lbsca.ma/tickets/CGU/index.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Homepage gives 08:00–17:30, last entry 17:00; detailed garden page gives 08:00–18:30, last entry 18:00. Avoid fixed schema hours; direct users to live ticket slot. Published tariffs not guaranteed and may change. Landmark in neighbouring Majorelle, not Guéliz proper."
+      ]
+    },
+    {
+      "name": "Lalla",
+      "slug": "lalla",
+      "sourceUrls": [
+        "https://shoplalla.com/fr/pages/our-story",
+        "https://shoplalla.com/fr/pages/stockists",
+        "https://shoplalla.com/fr",
+        "https://shoplalla.com/",
+        "https://annoncelegale.flasheconomie.com/la-societe-lalla-marrakech-s-a-r-l/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No in-store inventory, exact repair price or repair turnaround, appointment-free production visit or precise coordinate verified. Separate Guéliz retail address and Sidi Ghanem office; e-shop WhatsApp not a branch-specific number. No blanket claims that curated external brands are manufactured locally."
+      ]
+    },
+    {
+      "name": "AtelierKEL",
+      "slug": "atelierkel",
+      "sourceUrls": [
+        "https://atelierkel.com/",
+        "https://atelierkel.com/contact-us/",
+        "https://atelierkel.com/kel-projects/",
+        "https://atelierkel.com/kel-philosophy/",
+        "https://www.darchitecte.com/architectes/marrakech/atelierkel"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Office hours, fee schedule, team size, remote service, specific project roles and exact coordinate not verified. Do not claim company is sole architect of entire complex simply because portfolio lists the project."
+      ]
     }
   ]
 }
