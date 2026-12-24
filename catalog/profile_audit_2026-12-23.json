@@ -1768,6 +1768,71 @@
       "gaps": [
         "Official hotel claims 3 stars and 166 rooms/suites on accommodation page, ignore animated placeholder counter 0. Official address #147 street matches named OSM node, not other OSM hotel polygon on different boulevard. Old OSM telephone not used. No verified precise check-in/out, parking, spa fees, pool access times, breakfast inclusion or room balcony claim."
       ]
+    },
+    {
+      "name": "Galerie Tindouf",
+      "slug": "galerie-tindouf",
+      "sourceUrls": [
+        "https://galerietindouf.com/",
+        "https://galerietindouf.com/artists",
+        "https://galerietindouf.com/exhibitions",
+        "https://www.decoactuelle.ma/abdelmalek-berhiss-linfiniment-petit-pour-peindre-linfini/",
+        "https://ma.linkedin.com/in/yassine-soussi-temli-7740147",
+        "https://jonglezpublishing.com/wp-content/uploads/2026/05/Extrait-SO-Marrakech_FR-1.pdf#page=12"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official indexed website 9–12 /14:30–19 Mon–Sat; Dec21 arts press reports for upcoming exhibition 10–13 /15:30–20, so no structured hours. Website direct crawl sometimes challenge; search index and independent recent publication corroborate gallery, dates and contact. Latest exhibition press plus public repost of gallery invitation corroborates dates and title. Exact map search by address only; no verified coordinates. No claim of artist attendance or vernissage hour, admission cost or available individual works."
+      ]
+    },
+    {
+      "name": "Massinart Marrakech",
+      "slug": "massinart-marrakech",
+      "sourceUrls": [
+        "https://massinart.ma/pages/nos-points-de-vente",
+        "https://massinart.ma/blogs/astuces-decoration-maroc/visitez-notre-showroom-massinart-a-marrakech",
+        "https://massinart.ma/pages/questions-frequentes-faq",
+        "https://massinart.ma/pages/contactez-nous",
+        "https://maps.app.goo.gl/krKPegbR7AP8bukn6"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official branch-specific hours (split and Saturday 10:30) take precedence over generic footer hours. Direct WhatsApp from showroom listing, general email. Official shortlink currently 429; exact pin not resolved; street address retained. Original art and prints both sold; no claims that all works original or inventory always available. Installation only verified Casablanca in FAQ; no claim Marrakech installation or precise delivery/pricing."
+      ]
+    },
+    {
+      "name": "Conseil Régional du Tourisme Marrakech-Safi",
+      "slug": "conseil-regional-du-tourisme-marrakech-safi",
+      "sourceUrls": [
+        "https://www.visitmarrakech.com/fr/nous-contacter",
+        "https://pro.visitmarrakech.com/qui-sommes-nous/contactez-nous/",
+        "https://mice.visitmarrakech.com/nous-contacter/",
+        "https://mice.visitmarrakech.com/fr/confidentialite",
+        "https://www.waze.com/live-map/directions/ma/mraksh-aasfy/mraksh/visit-marrakech-morocco-%28conseil-regional-du-tourisme-de-marrakech%29?to=place.ChIJVTz4pbXvrw0R5VKYfbbiED0"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official tourism board contact address and telephone and help hours verified; professional MICE source confirms Immeuble Jnane Atlas opposite Harti. This is organizational office, not a walk-in visitor desk or travel agency. Contact before in-person visits. Waze named listing but exact coordinates unconfirmed."
+      ]
+    },
+    {
+      "name": "Hôtel Toulousain",
+      "slug": "hotel-toulousain",
+      "sourceUrls": [
+        "https://book.octorate.com/octobook/site/reservation/index.xhtml?codice=994682",
+        "https://www.hoteltoulousain.com/",
+        "https://www.booking.com/hotel/ma/utoulousain.fr.html",
+        "https://www.google.com/travel/hotels/entity/ChgI2vGsx67j3ZD2ARoLL2cvMXRkMzRkajIQAQ",
+        "https://www.openstreetmap.org/node/1833032835"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Hotel's directly verified booking engine returns 200, valid named property code, public phone/email and precise directions. OSM node updated Mar2026 matches address and phone, 11m from official point. .com homepage currently returns empty; .ma domain returns 503; direct official booking engine is best visitor URL. 3 stars shown by booking provider and Google, not claimed by hotel itself. Booking engine says check-out before midday; Google reports 11:30; use official wording, verify exact time with hotel. Restaurant currently listed by booking providers, cached homepage older; confirm service. No claimed precise room count, parking, current rates or meal inclusion."
+      ]
     }
   ]
 }

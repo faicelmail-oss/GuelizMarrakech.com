@@ -1176,5 +1176,82 @@
         "24 horas según ficha de reservas"
       ]
     }
+  },
+  "hotel-toulousain": {
+    "stars": 3,
+    "official": false,
+    "sources": [
+      "https://book.octorate.com/octobook/site/reservation/index.xhtml?codice=994682",
+      "https://www.booking.com/hotel/ma/utoulousain.fr.html",
+      "https://www.google.com/travel/hotels/entity/ChgI2vGsx67j3ZD2ARoLL2cvMXRkMzRkajIQAQ"
+    ],
+    "facts": {
+      "room": [
+        "Chambres doubles et familiales",
+        "Double and family rooms",
+        "غرف مزدوجة وعائلية",
+        "Habitaciones dobles y familiares"
+      ],
+      "family": [
+        "Chambres familiales selon disponibilité",
+        "Family rooms subject to availability",
+        "غرف عائلية حسب التوفر",
+        "Habitaciones familiares según disponibilidad"
+      ],
+      "clock": [
+        "Dès 15h / avant midi (réservation directe)",
+        "From 15:00 / before noon (direct booking)",
+        "من 15:00 / قبل الظهر (الحجز المباشر)",
+        "Desde las 15 h / antes del mediodía (reserva directa)"
+      ],
+      "ac": [
+        "Climatisation annoncée",
+        "Air conditioning listed",
+        "تكييف معلن",
+        "Climatización anunciada"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ],
+      "wifi": [
+        "Gratuit selon la fiche de réservation",
+        "Free according to booking listing",
+        "مجاني وفق منصة الحجز",
+        "Gratis según ficha de reservas"
+      ],
+      "pool": [
+        "Extérieure selon la fiche de réservation",
+        "Outdoor according to booking listing",
+        "خارجي وفق منصة الحجز",
+        "Exterior según ficha de reservas"
+      ],
+      "breakfast": [
+        "Buffet selon la fiche de réservation",
+        "Buffet according to booking listing",
+        "بوفيه وفق منصة الحجز",
+        "Bufé según ficha de reservas"
+      ],
+      "food": [
+        "Restaurant et service d’étage annoncés ; service à confirmer",
+        "Restaurant and room service listed; confirm service",
+        "مطعم وخدمة غرف معلنان؛ تأكد من الخدمة",
+        "Restaurante y servicio de habitaciones anunciados; confirmar servicio"
+      ],
+      "desk": [
+        "24h/24 selon la fiche de réservation",
+        "24 hours according to booking listing",
+        "24 ساعة وفق منصة الحجز",
+        "24 horas según ficha de reservas"
+      ],
+      "transfer": [
+        "Transfert aéroport annoncé ; confirmer conditions",
+        "Airport transfer listed; confirm terms",
+        "نقل المطار معلن؛ تأكد من الشروط",
+        "Traslado aeropuerto anunciado; confirmar condiciones"
+      ]
+    }
   }
 }

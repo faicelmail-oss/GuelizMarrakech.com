@@ -212,6 +212,17 @@
         "القائمة والحجز لدى المطعم؛ تحقق من أوقات الخدمة الخاصة وتوفر الأماكن.",
         "Menú y reservas con el restaurante; confirma horarios especiales y disponibilidad."
       ]
+    },
+    "tindouf": {
+      "name": "Galerie Tindouf",
+      "slug": "galerie-tindouf",
+      "address": "22 boulevard Mohammed VI, Guéliz, Marrakech",
+      "practical": [
+        "Horaires publiés avec coupure à midi ; confirmer auprès de la galerie au +212 524 43 09 08.",
+        "Published opening hours include a midday break; confirm with the gallery on +212 524 43 09 08.",
+        "تتضمن الساعات المنشورة استراحة وسط النهار؛ تأكد مع الرواق على +212 524 43 09 08.",
+        "Los horarios publicados incluyen una pausa al mediodía; confirma con la galería en +212 524 43 09 08."
+      ]
     }
   },
   "events": [
@@ -428,6 +439,28 @@
         "يلتقي نادي القراءة في بوك لور لمناقشة كتاب الأمير الصغير والعلاقات الإنسانية ونظرة الطفولة، من 19:30 إلى 20:30.",
         "El club de lectura de Booklore se reúne para conversar sobre El principito, las relaciones humanas y la mirada de la infancia, de 19:30 a 20:30."
       ]
+    },
+    {
+      "id": "tindouf-berhiss-seeds-stars-2026",
+      "venue": "tindouf",
+      "artist": "Abdelmalek Berhiss",
+      "title": "When Seeds Become Stars",
+      "type": "ExhibitionEvent",
+      "start": "2026-12-29",
+      "end": "2027-01-30",
+      "url": "https://www.decoactuelle.ma/abdelmalek-berhiss-linfiniment-petit-pour-peindre-linfini/",
+      "sourceLabel": [
+        "Annonce de l’exposition",
+        "Exhibition announcement",
+        "إعلان المعرض",
+        "Anuncio de la exposición"
+      ],
+      "description": [
+        "Exposition personnelle du peintre souiri Abdelmalek Berhiss, dont les compositions de points, lignes et formes organiques déploient un imaginaire entre nature et cosmos. Elle est annoncée du 29 décembre au 30 janvier par Déco Actuelle.",
+        "A solo exhibition by Essaouira painter Abdelmalek Berhiss, whose dots, lines and organic figures evoke links between nature and the cosmos. Déco Actuelle announces it from 29 December to 30 January.",
+        "معرض فردي للفنان الصويري عبد الملك برحيس؛ تربط أعماله المؤلفة من نقاط وخطوط وأشكال عضوية بين الطبيعة والكون. أعلنت ديكو أكتويل عن المعرض من 29 ديسمبر إلى 30 يناير.",
+        "Exposición individual del pintor de Essaouira Abdelmalek Berhiss, cuyas composiciones de puntos, líneas y formas orgánicas evocan vínculos entre naturaleza y cosmos. Déco Actuelle la anuncia del 29 de diciembre al 30 de enero."
+      ]
     }
   ],
   "sources": [
@@ -438,6 +471,8 @@
     "https://taperorestaurant.com/menu-restaurant-tapero/",
     "https://restaurant-mb.com/la-saint-sylvestre-au-restaurant-mb-un-dernier-diner-pour-celebrer-2026/",
     "https://restaurant-mb.com/en/menu/",
-    "https://www.booklore.ma/evenements/bookclub"
+    "https://www.booklore.ma/evenements/bookclub",
+    "https://www.decoactuelle.ma/abdelmalek-berhiss-linfiniment-petit-pour-peindre-linfini/",
+    "https://ma.linkedin.com/in/yassine-soussi-temli-7740147"
   ]
 }

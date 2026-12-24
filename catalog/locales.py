@@ -86,3 +86,7 @@ T['finegrocery']=('shop', 'GroceryStore', 'Épicerie fine|Gourmet grocery|متج
 T['mediterranean']=('food', 'Restaurant', 'Restaurant méditerranéen|Mediterranean restaurant|مطعم متوسطي|Restaurante mediterráneo', 'Cuisine méditerranéenne|Mediterranean cooking|المطبخ المتوسطي|Cocina mediterránea')
 
 T['cinema']=('culture', 'MovieTheater', 'Cinéma|Cinema|سينما|Cine', 'Séances et festivals|Screenings and festivals|عروض ومهرجانات|Proyecciones y festivales')
+
+T['artdecor']=('shop', 'HomeGoodsStore', 'Tableaux & décoration murale|Wall art & décor|لوحات وديكور جداري|Arte mural y decoración', 'Tableaux et décoration|Wall art and décor|لوحات وديكور|Cuadros y decoración')
+
+T['tourismboard']=('services', 'Organization', 'Organisme de promotion touristique|Tourism promotion body|هيئة للترويج السياحي|Organismo de promoción turística', 'Information et promotion touristique|Tourism information and promotion|معلومات وترويج سياحي|Información y promoción turística')

@@ -71,7 +71,7 @@ def event_card(j,x):
   return f'{d.day} {months[d.month-1]} {d.year}'
  dates=f'<time datetime="{x["start"]}">{fmt(x["start"])}</time>' + (f' – <time datetime="{x["end"]}">{fmt(x["end"])}</time>' if x['start']!=x['end'] else '')
  timed=''.join(' data-'+k.replace('Time','-time')+'="'+e(x[k])+'"' for k in ['startTime','endTime'] if x.get(k))
- return f'<article class="nh-event" id="{e(x["id"])}" data-start="{x["start"]}" data-end="{x["end"]}"{timed}><p class="nh-date">{dates}</p><div><h3>{e(local_value(x["title"],j))}</h3><p class="nh-artist">{e(local_value(x["artist"],j))} · {e(v["name"])}</p><p>{e(x["description"][j])}</p><p class="nh-address">{e(v["address"])}</p><p class="nh-visit">{e(v["practical"][j])}</p><div class="nh-links"><a href="{purl(j,v["slug"])}">{e(labels[j][8])}</a><a href="{e(x["url"])}" rel="noopener noreferrer" target="_blank">{e(labels[j][9])}</a></div></div></article>'
+ return f'<article class="nh-event" id="{e(x["id"])}" data-start="{x["start"]}" data-end="{x["end"]}"{timed}><p class="nh-date">{dates}</p><div><h3>{e(local_value(x["title"],j))}</h3><p class="nh-artist">{e(local_value(x["artist"],j))} · {e(v["name"])}</p><p>{e(x["description"][j])}</p><p class="nh-address">{e(v["address"])}</p><p class="nh-visit">{e(v["practical"][j])}</p><div class="nh-links"><a href="{purl(j,v["slug"])}">{e(labels[j][8])}</a><a href="{e(x["url"])}" rel="noopener noreferrer" target="_blank">{e(x.get("sourceLabel",[labels[j][9]]*4)[j])}</a></div></div></article>'
 for j in range(4):
  t=file(explores[j],base).read_text();d=data['street'];l=labels[j]
  t=re.sub(r'<section class="nh-entry"[^>]*>.*?</section>','',t,flags=re.S)
