@@ -1620,6 +1620,51 @@
       "gaps": [
         "Official branch phone and address verified; official Google link resolves exact Arc en Ciel Confection coordinate, distinguish workshop at Al Massar and Marrakech Garden showroom. Email is company-wide. No verified branch opening hours."
       ]
+    },
+    {
+      "name": "Jeff de Bruges Marrakech Guéliz",
+      "slug": "jeff-de-bruges-marrakech-gueliz",
+      "sourceUrls": [
+        "https://www.jeff-de-bruges.com/jeff-de-bruges-marrakech-gueliz",
+        "https://marrakech.jeffdebruges.ma/boutique/jeff-de-bruges-marrak/",
+        "https://marrakech.jeffdebruges.ma/nos-boutiques/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official French branch page currently lists Mon–Sat 09:00–20:00 and Sun 11:00–18:00; cached Morocco-specific shop page showed 09:00–19:30 Mon–Sat, currently redirects to password gate. Retain Sunday hours as agreed in practical notes, do not add structured conflicting hours. No claims of French discount schemes or delivery options in Morocco; no precise point confirmed."
+      ]
+    },
+    {
+      "name": "Pétanque Social Club",
+      "slug": "petanque-social-club",
+      "sourceUrls": [
+        "https://pscmarrakech.com/",
+        "https://www.timeout.com/marrakech/restaurants/petanque-social-club",
+        "https://noma.ma/food/petanque-social-club",
+        "https://maps.app.goo.gl/bbkZHsZXbPygBes5A"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official map shortlink resolves named property exact coordinate. Official site lists 08:00 opening but independent menu site 10:00; use official hours, distinguish kitchen hours and brunch availability. Menu sources report Mediterranean dishes, no unsupported recurring DJ or guaranteed pétanque sessions. Not assuming halal, vegan, accessibility or prices."
+      ]
+    },
+    {
+      "name": "La Truffe Épicerie Fine",
+      "slug": "la-truffe-epicerie-fine",
+      "sourceUrls": [
+        "https://camarche.ma/les-bonnes-adresses-des-fetes-la-truffe-epicerie-fine-marrakech-met-les-petits-plats-dans-les-grands/",
+        "https://mwnlifestyle.com/2026/12/08/from-music-to-gourmet-food-sofia-marikhs-la-truffe-celebrates-one-year-in-marrakech/",
+        "https://latribunedemarrakech.com/la-truffe-epicerie-le-nouveau-repaire-gourmand-de-gueliz/",
+        "https://www.instagram.com/latruffeepicerie/",
+        "https://www.charika.ma/societe-la-truffe-941734"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Multiple recent local sources confirm December 2025 opening, exact address, public phone and Mon–Sat hours, but no direct official website found. Hours are reported, not official; precise map point not independently verified. Do not promise specific premium products in stock, same-day delivery, dietary certification, or seasonal offers."
+      ]
     }
   ]
 }

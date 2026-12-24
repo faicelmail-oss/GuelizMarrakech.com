@@ -78,3 +78,9 @@ T['bistrot']=('food', 'Restaurant', 'Bistrot français|French bistro|بيستر�
 T['perfumery']=('shop', 'Store', 'Parfumerie & institut de beauté|Perfumery & beauty institute|متجر عطور ومعهد تجميل|Perfumería e instituto de belleza', 'Parfums • cosmétiques • soins|Fragrance • cosmetics • treatments|عطور • مستحضرات تجميل • عناية|Perfumes • cosmética • tratamientos')
 
 T['workwear']=('shop', 'ClothingStore', 'Vêtements professionnels|Workwear showroom|متجر الملابس المهنية|Ropa profesional', 'Uniformes • vêtements professionnels|Uniforms • workwear|أزياء مهنية • زي موحد|Uniformes • ropa de trabajo')
+
+T['chocolatier']=('shop', 'Store', 'Chocolatier|Chocolate shop|متجر شوكولاتة|Chocolatería', 'Chocolats et confiseries|Chocolate and confectionery|شوكولاتة وحلويات|Chocolate y confitería')
+
+T['finegrocery']=('shop', 'GroceryStore', 'Épicerie fine|Gourmet grocery|متجر مواد غذائية مختارة|Tienda gourmet', 'Produits fins|Speciality food|منتجات غذائية مختارة|Productos gourmet')
+
+T['mediterranean']=('food', 'Restaurant', 'Restaurant méditerranéen|Mediterranean restaurant|مطعم متوسطي|Restaurante mediterráneo', 'Cuisine méditerranéenne|Mediterranean cooking|المطبخ المتوسطي|Cocina mediterránea')
