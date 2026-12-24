@@ -204,6 +204,7 @@ for j in range(4):
     m=re.search(pat,s,re.S)
     if m:preserved+=m[0]
    if preserved:preserved=re.sub(r'<h1>.*?</h1>',lambda m:'<h1>'+esc(title)+'</h1>',preserved,count=1,flags=re.S)
+   preserved+=''.join(re.findall(r'<section class="nh-entry"[^>]*>.*?</section>',s,re.S))
   if not preserved:preserved=f'<section class="hub-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p><strong>{len(items)} · {UI[j][4]}</strong></section>'
   section=category_map(j,k,items)+category_list(j,k,items)+category_links(j,[x for x in C if x!=k])
   if k=='walk' and u in original:

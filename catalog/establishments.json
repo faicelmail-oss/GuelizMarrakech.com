@@ -43,7 +43,29 @@
       "بلدي فيوجن كيتشن كيليز: مطبخ مغربي وعالمي، قائمة الأطفال والعنوان وساعات العمل.",
       "Beldi Fusion Kitchen Guéliz: cocina marroquí e internacional, menú infantil, dirección y horarios."
     ],
-    "profileReviewed": "2026-12-23"
+    "profileReviewed": "2026-12-23",
+    "decisionFacts": [
+      [
+        "Menu enfant et espace de jeux",
+        "Cuisine marocaine et internationale : grillades, pizzas et pâtes",
+        "Vérifier les conditions d’accès à l’espace de jeux lors de la visite"
+      ],
+      [
+        "Children’s menu and play area",
+        "Moroccan and international dishes, grills, pizza and pasta",
+        "Check play-area access arrangements directly"
+      ],
+      [
+        "قائمة للأطفال ومساحة ألعاب",
+        "مطبخ مغربي وعالمي: مشاوي وبيتزا ومعكرونة",
+        "يُستحسن الاستفسار عن شروط استخدام مساحة الألعاب"
+      ],
+      [
+        "Menú infantil y zona de juegos",
+        "Cocina marroquí e internacional: parrilla, pizza y pasta",
+        "Consultar las condiciones de acceso a la zona de juegos"
+      ]
+    ]
   },
   {
     "name": "Al Fassia Guéliz",
@@ -74,6 +96,32 @@
     "whatsapp": "https://wa.me/212670024389",
     "closedDays": [
       "Tuesday"
+    ],
+    "decisionFacts": [
+      [
+        "Déjeuner vendredi et samedi uniquement : 12h30–14h30",
+        "Dîner les autres jours d’ouverture ; fermé le mardi",
+        "Plats végétariens à la carte",
+        "Réservation en ligne à faire au moins 24h à l’avance"
+      ],
+      [
+        "Lunch on Friday and Saturday only: 12:30–14:30",
+        "Dinner on other opening days; closed Tuesday",
+        "Vegetarian dishes on the menu",
+        "Online reservations should be made at least 24 hours ahead"
+      ],
+      [
+        "الغداء يومي الجمعة والسبت فقط: 12:30–14:30",
+        "عشاء في باقي أيام العمل؛ مغلق الثلاثاء",
+        "أطباق نباتية في القائمة",
+        "الحجز الإلكتروني قبل 24 ساعة على الأقل"
+      ],
+      [
+        "Comida solo viernes y sábado: 12:30–14:30",
+        "Cena los demás días de apertura; cerrado el martes",
+        "Platos vegetarianos en la carta",
+        "Reservas por internet con al menos 24 horas de antelación"
+      ]
     ]
   },
   {
@@ -99,7 +147,33 @@
       "La Môme Marrakech en Guéliz Plaza: restaurante francés, cafetería, panadería, pastelería, terraza y horarios."
     ],
     "reference": "https://lamomemarrakech.com/en/menu/",
-    "profileReviewed": "2026-12-23"
+    "profileReviewed": "2026-12-23",
+    "decisionFacts": [
+      [
+        "Petit déjeuner, boulangerie et pâtisserie",
+        "Terrasse sur la place du 16 Novembre",
+        "Service du dîner à partir de 18h30",
+        "Musique et artistes selon la programmation"
+      ],
+      [
+        "Breakfast, bakery and patisserie",
+        "Terrace at Place du 16 Novembre",
+        "Dinner service from 18:30",
+        "Music and performers according to programme"
+      ],
+      [
+        "فطور ومخبزة وحلويات",
+        "تراس بساحة 16 نونبر",
+        "العشاء ابتداءً من 18:30",
+        "الموسيقى والفنانون وفق البرنامج"
+      ],
+      [
+        "Desayuno, panadería y pastelería",
+        "Terraza en la plaza del 16 de Noviembre",
+        "Servicio de cena desde las 18:30",
+        "Música y artistas según programación"
+      ]
+    ]
   },
   {
     "name": "Azalai urban souk",
@@ -599,31 +673,160 @@
     "name": "Librairie Booklore - Marrakech",
     "id": "ChIJe_1G3g_vrw0Ro7Vt3yFu4Uc",
     "address": "96 Rue Mohammed el Beqal, Marrakech 40000, Morocco",
-    "hours": "Friday 10:00-18:00, Monday 10:00-18:00, Saturday 10:00-18:00, Sunday 10:00-16:00, Thursday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00",
-    "phone": "+212 5 24 45 87 13",
-    "type": "bookshop"
+    "hours": "Monday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00, Thursday 10:00-18:00, Friday 10:00-18:00, Saturday 10:00-18:00, Sunday 10:00-16:00",
+    "phone": "+212 524 458 713",
+    "type": "bookshop",
+    "website": "https://www.booklore.ma/",
+    "email": "contact@booklore.ma",
+    "instagram": "https://www.instagram.com/bookloremorocco/",
+    "newsLink": true,
+    "officialHours": true,
+    "profileServices": [
+      "Librairie indépendante • Littérature et art • Rencontres d’auteurs • Ateliers adultes et enfants • Boutique en ligne",
+      "Independent bookshop • Literature and art • Author events • Adult and children's workshops • Online shop",
+      "مكتبة مستقلة • أدب وفن • لقاءات مؤلفين • ورش للكبار والأطفال • متجر إلكتروني",
+      "Librería independiente • Literatura y arte • Encuentros con autores • Talleres infantiles y adultos • Tienda en línea"
+    ],
+    "decisionFacts": [
+      [
+        "Ouverte également le dimanche, de 10h à 16h.",
+        "Le calendrier de la librairie indique les dates, thèmes et modalités propres à chaque rencontre.",
+        "Exemples de programmation : club de lecture en anglais, ateliers de reliure et rencontres autour des publications marocaines."
+      ],
+      [
+        "Also open on Sundays, 10:00–16:00.",
+        "The bookshop's calendar lists individual event dates, themes and booking details.",
+        "Past programming includes English-language book clubs, bookbinding workshops and conversations about Moroccan publications."
+      ],
+      [
+        "تفتح أيضاً يوم الأحد من العاشرة إلى الرابعة.",
+        "يحدد برنامج المكتبة مواعيد اللقاءات وموضوعاتها وشروط المشاركة.",
+        "من الأنشطة السابقة نادي قراءة بالإنجليزية وورش تجليد ولقاءات حول الإصدارات المغربية."
+      ],
+      [
+        "Abre también los domingos de 10:00 a 16:00.",
+        "El calendario indica fechas, temas y condiciones de cada encuentro.",
+        "Entre actividades anteriores figuran clubes de lectura en inglés, talleres de encuadernación y encuentros sobre publicaciones marroquíes."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Installée dans la galerie El Beqal au 96 rue Mohammed El Beqal, Booklore est une librairie indépendante ouverte en 2025 et un lieu de rencontres…",
+      "Booklore, opened in 2025 in Galerie El Beqal at 96 Rue Mohammed El Beqal, is an independent bookshop and literary meeting place. Its selection spans…",
+      "افتتحت مكتبة بوكلور المستقلة سنة 2025 في غاليري البقال برقم 96 بشارع محمد البقال. تضم مختارات من الروايات والمقالات والكتب الفنية وكتب الأطفال بلغات متعددة،…",
+      "Booklore abrió en 2025 en Galerie El Beqal, número 96 de la calle Mohammed El Beqal. Es una librería independiente y espacio de encuentros literarios, con…"
+    ],
+    "reference": "https://www.booklore.ma/evenements"
   },
   {
     "name": "Comptoir des Mines Galerie",
     "id": "ChIJdTh_4pHurw0R04m9Uimmhm8",
     "address": "62, angle rue de la Liberté et rue de Yougoslavie, Marrakech, Morocco",
-    "hours": "Friday 10:00-13:00, Friday 15:00-18:30, Saturday 10:00-13:00, Saturday 15:00-18:30, Thursday 10:00-13:00, Thursday 15:00-18:30, Tuesday 10:00-13:00, Tuesday 15:00-18:30, Wednesday 10:00-13:00, Wednesday 15:00-18:30",
-    "phone": "+212 6 88 14 60 74",
+    "hours": "Tuesday 10:30-13:00, Tuesday 15:00-19:00, Wednesday 10:30-13:00, Wednesday 15:00-19:00, Thursday 10:30-13:00, Thursday 15:00-19:00, Friday 10:30-13:00, Friday 15:00-19:00, Saturday 10:30-13:00, Saturday 15:00-19:00",
+    "phone": "+212 688 146 074",
     "type": "gallery",
     "website": "https://cmgmarrakech.com/",
     "sourceType": "official",
-    "note": "Contemporary art in an Art Deco building."
+    "note": "Contemporary art in an Art Deco building.",
+    "email": "info@cmgmarrakech.com",
+    "newsLink": true,
+    "officialHours": false,
+    "profileServices": [
+      "Art moderne et contemporain • Expositions • Visites commentées • Accompagnement des collectionneurs",
+      "Modern and contemporary art • Exhibitions • Guided visits • Collecting advice",
+      "فن حديث ومعاصر • معارض • زيارات مؤطرة • مشورة للاقتناء",
+      "Arte moderno y contemporáneo • Exposiciones • Visitas comentadas • Asesoramiento a coleccionistas"
+    ],
+    "decisionFacts": [
+      [
+        "Bâtiment Art déco de 1932 ; 1 200 m² d’exposition",
+        "Artistes marocains et africains, expositions individuelles et collectives",
+        "Visites privées et groupes sur rendez-vous",
+        "Horaires indicatifs : mar.–sam. 10h30–13h et 15h–19h"
+      ],
+      [
+        "1932 Art Deco building; 1,200 m² exhibition space",
+        "Solo and group shows by Moroccan and African artists",
+        "Private and group visits by appointment",
+        "Indicative hours: Tue–Sat 10:30–13:00 and 15:00–19:00"
+      ],
+      [
+        "مبنى آرت ديكو من 1932 ومساحة عرض 1200 م²",
+        "معارض فردية وجماعية لفنانين مغاربة وأفارقة",
+        "زيارات خاصة وجماعية حسب الموعد",
+        "مواعيد إرشادية: الثلاثاء إلى السبت 10:30–13:00 و15:00–19:00"
+      ],
+      [
+        "Edificio art déco de 1932; 1.200 m² de exposición",
+        "Exposiciones individuales y colectivas de artistas marroquíes y africanos",
+        "Visitas privadas y de grupos con cita",
+        "Horario orientativo: martes a sábado 10:30–13:00 y 15:00–19:00"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Le Comptoir des Mines Galerie occupe un immeuble Art déco construit en 1932, ancien siège d’une société de négoce minier. Hicham Daoudi l’a transformé en…",
+      "Comptoir des Mines Galerie occupies an Art Deco building dating from 1932, once the headquarters of a mining trading company. Hicham Daoudi repurposed it as…",
+      "يقع رواق كونتوار دي مين في مبنى آرت ديكو شُيّد سنة 1932 وكان مقراً لشركة تجارة المنتجات المعدنية. أعاد هشام الداودي تأهيله كرواق فني سنة 2016 مع الحفاظ على…",
+      "Comptoir des Mines Galerie ocupa un edificio art déco de 1932, antigua sede de una empresa de productos mineros. Hicham Daoudi lo reconvirtió en galería en…"
+    ],
+    "reference": "https://cmgmarrakech.com/landing/"
   },
   {
     "name": "L’BLASSA Art Space",
     "id": "26389201",
-    "address": "38 rue Tariq Bnou Ziad, immeuble n°3, Marrakech, Morocco",
-    "hours": "Friday 10:00-18:00, Monday 10:00-18:00, Saturday 10:00-18:00, Thursday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00",
-    "phone": "+212 6 67 68 85 17",
+    "address": "N° 3, immeuble 38, rue Tariq Bnou Ziad, Guéliz, Marrakech",
+    "hours": "Monday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00, Thursday 10:00-18:00, Friday 10:00-18:00, Saturday 10:00-18:00",
+    "phone": "+212 668 391 870",
     "type": "gallery",
     "website": "https://lblassa.art/",
     "sourceType": "official",
-    "note": "Contemporary art exhibitions and pop-up shows."
+    "note": "Contemporary art exhibitions and pop-up shows.",
+    "email": "info@lblassa.art",
+    "closedDays": [
+      "Sunday"
+    ],
+    "officialHours": true,
+    "profileServices": [
+      "Expositions temporaires • Photographie et arts visuels • Tirages d’art • Location événementielle",
+      "Temporary exhibitions • Photography and visual art • Art prints • Event-space rental",
+      "معارض مؤقتة • تصوير وفنون بصرية • مطبوعات فنية • تأجير للفعاليات",
+      "Exposiciones temporales • Fotografía y artes visuales • Láminas artísticas • Alquiler para eventos"
+    ],
+    "decisionFacts": [
+      [
+        "Lundi–samedi 10h–18h, fermé dimanche",
+        "Derrière Carré Eden, à proximité de Le Kilim",
+        "Tirages d’art via YASALAM",
+        "Location d’espace pour conférences et réunions"
+      ],
+      [
+        "Mon–Sat 10:00–18:00, closed Sunday",
+        "Behind Carré Eden, near Le Kilim",
+        "Art prints through YASALAM",
+        "Venue hire for conferences and meetings"
+      ],
+      [
+        "الاثنين إلى السبت 10:00–18:00؛ مغلق الأحد",
+        "خلف كاري إيدن بالقرب من لو كيليم",
+        "مطبوعات فنية عبر يا سلام",
+        "إمكانية تأجير الفضاء للمؤتمرات والاجتماعات"
+      ],
+      [
+        "Lunes a sábado 10:00–18:00; cerrado domingo",
+        "Detrás de Carré Eden, cerca de Le Kilim",
+        "Láminas artísticas mediante YASALAM",
+        "Alquiler para conferencias y reuniones"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Derrière Carré Eden, L’BLASSA Art Space occupe le numéro 3 de l’immeuble 38, rue Tariq Bnou Ziad. Ce lieu accueille des expositions temporaires de…",
+      "Behind Carré Eden, L’BLASSA Art Space is at unit 3 of building 38 on Rue Tariq Bnou Ziad. It hosts temporary exhibitions of photography, painting and other…",
+      "يقع فضاء لبلاصة للفن خلف كاري إيدن في المحل رقم 3 من العمارة 38 بشارع طارق بن زياد. يستضيف معارض مؤقتة للتصوير الفوتوغرافي والرسم وفنون معاصرة أخرى، مع…",
+      "Detrás de Carré Eden, L’BLASSA Art Space ocupa el local 3 del edificio 38 de la calle Tariq Bnou Ziad. Acoge exposiciones temporales de fotografía, pintura…"
+    ],
+    "reference": "https://lblassa.art/about/"
   },
   {
     "name": "Librairie Chatr",
@@ -682,14 +885,57 @@
   {
     "name": "Loft Art Gallery Marrakech",
     "id": "ChIJM-Jv7pPvrw0RevdvAo4nAIY",
-    "address": "60 boulevard El Mansour Eddahbi, Marrakech, Morocco",
-    "hours": "Friday 10:00-13:00, Friday 15:00-19:00, Monday 15:00-19:00, Saturday 10:00-13:00, Saturday 15:00-19:00, Thursday 10:00-13:00, Thursday 15:00-19:00, Tuesday 10:00-13:00, Tuesday 15:00-19:00, Wednesday 10:00-13:00, Wednesday 15:00-19:00",
-    "phone": "+212 6 66 67 89 83",
+    "address": "60 boulevard El Mansour Eddahbi, Guéliz, Marrakech",
+    "hours": "Monday 15:00-19:00, Tuesday 10:00-13:00, Tuesday 15:00-19:00, Wednesday 10:00-13:00, Wednesday 15:00-19:00, Thursday 10:00-13:00, Thursday 15:00-19:00, Friday 10:00-13:00, Friday 15:00-19:00, Saturday 10:00-13:00, Saturday 15:00-19:00",
+    "phone": "+212 666 98 80 99",
     "type": "gallery",
-    "website": "https://www.loftartgallery.net/en/contact/",
+    "website": "https://www.loftartgallery.net/contact/",
     "sourceType": "official",
     "email": "contact@loftartgallery.net",
-    "note": "Contemporary art gallery with sister gallery in Casablanca."
+    "note": "Contemporary art gallery with sister gallery in Casablanca.",
+    "closedDays": [],
+    "newsLink": true,
+    "officialHours": true,
+    "profileServices": [
+      "Art moderne et contemporain • Expositions • Représentation d’artistes • Recherche et publications",
+      "Modern and contemporary art • Exhibitions • Artist representation • Research and publications",
+      "فن حديث ومعاصر • معارض • تمثيل فنانين • بحث ومنشورات",
+      "Arte moderno y contemporáneo • Exposiciones • Representación de artistas • Investigación y publicaciones"
+    ],
+    "decisionFacts": [
+      [
+        "Espace d’exposition sur deux niveaux",
+        "Lundi : 15h–19h",
+        "Mardi–samedi : 10h–13h et 15h–19h",
+        "Vérifier le programme pour les vernissages"
+      ],
+      [
+        "Two-floor exhibition space",
+        "Monday: 15:00–19:00",
+        "Tue–Sat: 10:00–13:00 and 15:00–19:00",
+        "Check programme for exhibition openings"
+      ],
+      [
+        "فضاء عرض على طابقين",
+        "الاثنين: 15:00–19:00",
+        "الثلاثاء إلى السبت: 10:00–13:00 و15:00–19:00",
+        "راجع البرنامج لمعرفة مواعيد الافتتاح"
+      ],
+      [
+        "Espacio expositivo de dos plantas",
+        "Lunes: 15:00–19:00",
+        "Martes a sábado: 10:00–13:00 y 15:00–19:00",
+        "Consultar programa de inauguraciones"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au 60 boulevard El Mansour Eddahbi, Loft Art Gallery a inauguré son espace marrakchi en février 2024 avec l’exposition Amur Yakus. La galerie, fondée à…",
+      "At 60 Boulevard El Mansour Eddahbi, Loft Art Gallery inaugurated its Marrakech venue in February 2024 with Amur Yakus. Founded in Casablanca in 2009 by…",
+      "افتتح رواق لوفت آرت غاليري فضاءه المراكشي في فبراير 2024 بمعرض أمور ياكوس، في الرقم 60 بشارع المنصور الذهبي. تأسس الرواق في الدار البيضاء سنة 2009 على يد…",
+      "En el número 60 del bulevar El Mansour Eddahbi, Loft Art Gallery inauguró su espacio en Marrakech en febrero de 2024 con Amur Yakus. Fundada en Casablanca…"
+    ],
+    "reference": "https://www.loftartgallery.net/en/contact/"
   },
   {
     "name": "Galerie Noir sur Blanc",
@@ -705,13 +951,55 @@
   {
     "name": "Musée MACMA",
     "id": "9850986",
-    "address": "Passage Gandhouri, 61 rue de Yougoslavie, Marrakech, Morocco",
-    "hours": "Friday 10:00-19:00, Monday 10:00-19:00, Saturday 10:00-19:00, Sunday 10:00-19:00, Thursday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00",
-    "phone": "+212 5 25 15 78 53",
+    "address": "Passage Gandhouri, 61 rue de Yougoslavie, Guéliz, Marrakech",
+    "hours": "Monday 10:00-19:00, Tuesday 10:00-19:00, Wednesday 10:00-19:00, Thursday 10:00-19:00, Friday 10:00-19:00, Saturday 10:00-19:00, Sunday 10:00-19:00",
+    "phone": "+212 525 157 853",
     "type": "museum",
     "website": "https://museemacma.com/a-propos-du-musee-macma/",
     "sourceType": "official",
-    "note": "Moroccan-inspired photography, painting and sculpture."
+    "note": "Moroccan-inspired photography, painting and sculpture.",
+    "email": "museemacma@gmail.com",
+    "officialHours": true,
+    "profileServices": [
+      "Musée privé • Peinture marocaine • Photographie et sculpture • Expositions • Boutique d’art",
+      "Private museum • Moroccan painting • Photography and sculpture • Exhibitions • Art shop",
+      "متحف خاص • لوحات مغربية • تصوير ونحت • معارض • متجر فني",
+      "Museo privado • Pintura marroquí • Fotografía y escultura • Exposiciones • Tienda de arte"
+    ],
+    "decisionFacts": [
+      [
+        "Ouvert tous les jours : 10h–19h",
+        "Tarifs affichés par le musée : 150 DH visiteurs, 100 DH nationaux, 50 DH enseignants et étudiants ; moins de 12 ans gratuit",
+        "Visites de groupes : contacter le musée",
+        "Boutique de créations marocaines"
+      ],
+      [
+        "Daily 10:00–19:00",
+        "Museum’s published rates: MAD 150 visitors, MAD 100 Moroccan nationals, MAD 50 teachers/students; under 12 free",
+        "Group visits: contact the museum",
+        "Shop featuring Moroccan creations"
+      ],
+      [
+        "مفتوح يومياً 10:00–19:00",
+        "التعرفة المعلنة من المتحف: 150 درهماً للزوار و100 للمغاربة و50 للمدرسين والطلبة، ومجاناً لمن هم دون 12 سنة",
+        "للزيارات الجماعية يُرجى التواصل مع المتحف",
+        "متجر لإبداعات مغربية"
+      ],
+      [
+        "Todos los días 10:00–19:00",
+        "Tarifas publicadas por el museo: 150 DH visitantes, 100 DH nacionales marroquíes, 50 DH profesores y estudiantes; menores de 12 gratis",
+        "Visitas de grupos: contactar con el museo",
+        "Tienda de creaciones marroquíes"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Le Musée d’Art et de Culture de Marrakech est un musée privé ouvert le 26 février 2016 par le collectionneur Nabil El Mallouki, au passage Gandhouri de la…",
+      "The Musée d’Art et de Culture de Marrakech is a private museum opened on 26 February 2016 by collector Nabil El Mallouki in Passage Gandhouri off Rue de…",
+      "متحف الفن والثقافة بمراكش متحف خاص افتتحه جامع الأعمال الفنية نبيل الملوكي في 26 فبراير 2016 بممر غندوري في شارع يوغوسلافيا. صمم أمين التونسي قاعات العرض…",
+      "El Museo de Arte y Cultura de Marrakech es un museo privado inaugurado el 26 de febrero de 2016 por el coleccionista Nabil El Mallouki en el pasaje…"
+    ],
+    "reference": "https://museemacma.com/contact/?lang=en"
   },
   {
     "name": "Yahya Creation",
@@ -725,13 +1013,65 @@
     "name": "Goworking Marrakech",
     "id": "ChIJ0aY8dhbvrw0RwiLirDttGrs",
     "address": "61 rue de Yougoslavie, immeuble Ghandouri, 3e étage, Marrakech, Morocco",
-    "hours": null,
-    "phone": "+212 6 48 91 32 84",
+    "hours": "Monday 09:00-18:00, Tuesday 09:00-18:00, Wednesday 09:00-18:00, Thursday 09:00-18:00, Friday 09:00-18:00, Saturday 09:00-13:00",
+    "phone": "+212 648 913 284",
     "type": "cowork",
-    "website": "https://goworking.ma/en/contactez-nous/",
+    "website": "https://goworking.ma/",
     "sourceType": "official",
     "email": "contact@goworking.ma",
-    "note": "Shared workspace; contact directly for availability."
+    "note": "Shared workspace; contact directly for availability.",
+    "hoursLabel": [
+      "Horaires d’accueil",
+      "Reception hours",
+      "أوقات الاستقبال",
+      "Horario de recepción"
+    ],
+    "officialHours": true,
+    "workspaceGuide": true,
+    "profileServices": [
+      "Open space • Bureaux privés • Salle de réunion • Fibre et impression • Domiciliation et conseil",
+      "Shared desks • Private offices • Meeting room • Fibre and printing • Business address and advice",
+      "مكاتب مشتركة • مكاتب خاصة • قاعة اجتماعات • ألياف بصرية وطباعة • توطين واستشارة",
+      "Puestos compartidos • Despachos privados • Sala de reuniones • Fibra e impresión • Domiciliación y asesoría"
+    ],
+    "decisionFacts": [
+      [
+        "Accueil : lun.–ven. 9h–18h, sam. 9h–13h",
+        "Accès 24h/24 réservé aux résidents",
+        "Salle de réunion : 10 personnes, à l’heure ou à la journée",
+        "Fibre, impression, scan ; bureaux fermés à clé",
+        "Au 3e étage de l’immeuble Ghandouri"
+      ],
+      [
+        "Reception: Mon–Fri 09:00–18:00, Sat 09:00–13:00",
+        "24/7 access for resident members",
+        "Meeting room: up to ten, hourly or daily",
+        "Fibre, printing and scanning; lockable offices",
+        "Third floor, Ghandouri building"
+      ],
+      [
+        "الاستقبال: الاثنين إلى الجمعة 09:00–18:00، السبت 09:00–13:00",
+        "الدخول على مدار الساعة للأعضاء المقيمين",
+        "قاعة اجتماعات لعشرة أشخاص بالساعة أو اليوم",
+        "ألياف بصرية وطباعة ومسح ضوئي ومكاتب قابلة للإغلاق",
+        "الطابق الثالث من عمارة غندوري"
+      ],
+      [
+        "Recepción: lun.–vie. 09:00–18:00; sáb. 09:00–13:00",
+        "Acceso 24/7 para socios residentes",
+        "Sala de reuniones para diez, por horas o días",
+        "Fibra, impresión, escáner y despachos con llave",
+        "Tercera planta del edificio Ghandouri"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au troisième étage de l’immeuble Ghandouri, 61 rue de Yougoslavie, Goworking propose des postes en open space et des bureaux meublés fermant à clé. Une…",
+      "On the third floor of the Ghandouri building at 61 Rue de Yougoslavie, Goworking offers shared workstations and furnished, lockable private offices. Its…",
+      "في الطابق الثالث من عمارة غندوري، 61 شارع يوغوسلافيا، يوفر غوووركينغ مكاتب مشتركة ومكاتب خاصة مؤثثة وقابلة للإغلاق. تتسع قاعة الاجتماعات لعشرة أشخاص ويمكن…",
+      "En la tercera planta del edificio Ghandouri, en el número 61 de la calle Yougoslavie, Goworking ofrece puestos compartidos y despachos privados amueblados…"
+    ],
+    "reference": "https://goworking.ma/contactez-nous/"
   },
   {
     "name": "Dune Training",
@@ -748,13 +1088,56 @@
   {
     "name": "Bloom House",
     "id": "25578291",
-    "address": "20 rue du Capitaine Arrigui, Marrakech, Morocco",
-    "hours": "Friday 08:30-19:30, Monday 08:30-19:30, Saturday 08:30-19:30, Thursday 08:30-19:30, Tuesday 08:30-19:30, Wednesday 08:30-19:30",
-    "phone": "+212 7 53 14 39 01",
+    "address": "20 rue du Capitaine Arrigui, Guéliz, Marrakech",
+    "hours": "Monday 08:30-19:30, Tuesday 08:30-19:30, Wednesday 08:30-19:30, Thursday 08:30-19:30, Friday 08:30-19:30, Saturday 08:30-19:30",
+    "phone": "+212 753 143 901",
     "type": "wellnesscowork",
-    "website": "https://www.bloomhousemarrakech.com/fr/bloom-workspace.htm",
+    "website": "https://www.bloomhousemarrakech.com/",
     "sourceType": "official",
-    "note": "Workspace, terrace, yoga and Pilates studio."
+    "note": "Workspace, terrace, yoga and Pilates studio.",
+    "email": "hello@bloomhousemarrakech.com",
+    "officialHours": false,
+    "workspaceGuide": true,
+    "profileServices": [
+      "Workspace et Wi-Fi • Terrasse • Café et cuisine • Pilates Reformer • Yoga et méditation • Soins",
+      "Workspace and Wi-Fi • Terrace • Café and kitchen • Reformer Pilates • Yoga and meditation • Treatments",
+      "فضاء عمل وواي فاي • تراس • مقهى ومطبخ • بيلاتس ريفورمر • يوغا وتأمل • علاجات",
+      "Espacio de trabajo y wifi • Terraza • Café y cocina • Pilates Reformer • Yoga y meditación • Tratamientos"
+    ],
+    "decisionFacts": [
+      [
+        "Travail en intérieur ou sur la terrasse, Wi-Fi annoncé",
+        "Café, bar à jus et restauration sur place",
+        "Tarifs MOVE affichés : Reformer 350 DH la séance ; yoga/méditation 200 DH",
+        "Planning des cours et accès workspace à vérifier séparément"
+      ],
+      [
+        "Indoor or terrace workspace; Wi-Fi advertised",
+        "Café, juice bar and food on site",
+        "Published MOVE rates: Reformer MAD 350/class; yoga/meditation MAD 200",
+        "Check class timetable and workspace access separately"
+      ],
+      [
+        "فضاء عمل داخلي أو على التراس مع واي فاي معلن",
+        "مقهى وبار عصائر ومطعم في المكان",
+        "تعرفة موف المعلنة: ريفورمر 350 درهماً للحصة، ويوغا/تأمل 200 درهم",
+        "راجع مواعيد الحصص وشروط دخول فضاء العمل كل على حدة"
+      ],
+      [
+        "Trabajo en interior o terraza, wifi anunciado",
+        "Café, barra de zumos y restauración en el lugar",
+        "Tarifas MOVE publicadas: Reformer 350 DH por clase; yoga/meditación 200 DH",
+        "Consultar por separado horarios de clases y acceso al workspace"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au 20 rue du Capitaine Arrigui, Bloom House associe espace de travail, cuisine et activités de bien-être. Le workspace comprend des places en intérieur, un…",
+      "At 20 Rue du Capitaine Arrigui, Bloom House combines workspace, food and wellness activities. Work areas include indoor seating, a counter and an outdoor…",
+      "يجمع بلوم هاوس في الرقم 20 بشارع الكابتن أريغي بين فضاء للعمل والمطعم وأنشطة العناية بالجسم. يوفر فضاء العمل أماكن داخلية ومنضدة وتراساً خارجياً مع واي فاي…",
+      "En el número 20 de la calle Capitaine Arrigui, Bloom House combina espacio de trabajo, restauración y bienestar. La zona de trabajo ofrece asientos…"
+    ],
+    "reference": "https://www.bloomhousemarrakech.com/fr/concept.htm"
   },
   {
     "name": "Canal Forme & Sakina",
@@ -767,21 +1150,111 @@
   {
     "name": "L’BLASSA Coworking",
     "id": "ChIJz_tHPD7vrw0RMGDUe_fzq4I",
-    "address": "38 rue Tariq Bnou Ziad, immeuble n°4, Marrakech, Morocco",
-    "hours": "Friday 08:00-21:00, Monday 08:00-21:00, Saturday 08:00-21:00, Thursday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00",
-    "phone": "+212 6 68 39 18 70",
+    "address": "N° 4, immeuble 38, rue Tariq Bnou Ziad, Guéliz, Marrakech",
+    "hours": "Monday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00, Thursday 08:00-21:00, Friday 08:00-21:00, Saturday 08:00-21:00",
+    "phone": "+212 668 391 870",
     "type": "cowork",
     "website": "https://lblassa.com/",
     "sourceType": "official",
-    "note": "Flexible coworking, meeting room and events space."
+    "note": "Flexible coworking, meeting room and events space.",
+    "email": "info@lblassa.com",
+    "closedDays": [
+      "Sunday"
+    ],
+    "officialHours": true,
+    "workspaceGuide": true,
+    "profileServices": [
+      "Postes flexibles • Fibre et impression • Cabine d’appels • Salle de réunion • Cafétéria et terrasse • Bureau virtuel",
+      "Flexible desks • Fibre and printing • Call booth • Meeting room • Cafeteria and terrace • Virtual office",
+      "مكاتب مرنة • ألياف بصرية وطباعة • مقصورة مكالمات • قاعة اجتماعات • كافيتيريا وتراس • مكتب افتراضي",
+      "Puestos flexibles • Fibra e impresión • Cabina de llamadas • Sala de reuniones • Cafetería y terraza • Oficina virtual"
+    ],
+    "decisionFacts": [
+      [
+        "Ouvert lun.–sam. 8h–21h ; fermé dimanche",
+        "Forfaits affichés : 30 DH/h, 100 DH/j, 500 DH/semaine, 1 500 DH/mois",
+        "Cabine individuelle : 50 DH/h ; salle 10 places : 100 DH/h",
+        "Fibre et imprimante ; écran, webcam et tableau blanc dans la salle"
+      ],
+      [
+        "Mon–Sat 08:00–21:00; closed Sunday",
+        "Published desk passes: MAD 30/h, 100/day, 500/week, 1,500/month",
+        "Individual booth MAD 50/h; ten-seat meeting room MAD 100/h",
+        "Fibre and printer; meeting room with screen, webcam and whiteboard"
+      ],
+      [
+        "الاثنين إلى السبت 08:00–21:00؛ مغلق الأحد",
+        "التعرفة المعلنة للمكاتب: 30 درهماً/ساعة، 100/يوم، 500/أسبوع، 1500/شهر",
+        "مقصورة فردية 50 درهماً/ساعة؛ قاعة 10 أشخاص 100/ساعة",
+        "ألياف بصرية وطابعة؛ شاشة وكاميرا ولوح أبيض في القاعة"
+      ],
+      [
+        "Lunes a sábado 08:00–21:00; cerrado domingo",
+        "Tarifas publicadas: 30 DH/h, 100/día, 500/semana, 1.500/mes",
+        "Cabina individual 50 DH/h; sala de diez plazas 100 DH/h",
+        "Fibra e impresora; pantalla, webcam y pizarra en la sala"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Derrière Carré Eden, le coworking L’BLASSA occupe le numéro 4 de l’immeuble 38, rue Tariq Bnou Ziad. Il propose des postes de travail à l’heure, à la…",
+      "Behind Carré Eden, L’BLASSA Coworking is at unit 4 of building 38 on Rue Tariq Bnou Ziad. Workstations are available by the hour, day, week or month, with…",
+      "يقع فضاء لبلاصة للعمل المشترك خلف كاري إيدن في المحل 4 بالعمارة 38 بشارع طارق بن زياد. يوفر مكاتب بالساعة واليوم والأسبوع والشهر مع إنترنت بالألياف البصرية…",
+      "Detrás de Carré Eden, L’BLASSA Coworking se encuentra en el local 4 del edificio 38 de la calle Tariq Bnou Ziad. Ofrece puestos por horas, días, semanas o…"
+    ],
+    "reference": "https://lblassa.com/nos-offres/"
   },
   {
     "name": "CWC Hub Coworking & Consulting",
     "id": "ChIJIWj-P7nvrw0RwFyAdoDr4bs",
-    "address": "96 Rue Mohammed el Beqal, Marrakech 40000, Morocco",
-    "hours": "Friday 09:00-19:00, Monday 09:00-19:00, Thursday 09:00-19:00, Tuesday 09:00-19:00, Wednesday 09:00-19:00",
-    "phone": "+212 7 67 40 90 10",
-    "type": "cowork"
+    "address": "96 rue Mohamed El Beqal, 3e étage, Guéliz, Marrakech",
+    "hours": "Monday 09:00-19:00, Tuesday 09:00-19:00, Wednesday 09:00-19:00, Thursday 09:00-19:00, Friday 09:00-19:00",
+    "phone": "+212 767 409 010",
+    "type": "cowork",
+    "website": "https://www.coworking-consulting.ma/",
+    "email": "contact@cwc-hub.ma",
+    "officialHours": false,
+    "workspaceGuide": true,
+    "profileServices": [
+      "Postes et bureaux privés • Salle 10 places • Cuisine et terrasse • Création et domiciliation • Conseil aux entreprises",
+      "Desks and private offices • Ten-seat meeting room • Kitchen and terrace • Company formation and domiciliation • Business consulting",
+      "مكاتب مشتركة وخاصة • قاعة 10 أشخاص • مطبخ وتراس • تأسيس وتوطين شركات • استشارات للمؤسسات",
+      "Puestos y despachos privados • Sala para diez • Cocina y terraza • Creación y domiciliación de empresas • Consultoría"
+    ],
+    "decisionFacts": [
+      [
+        "Salle de réunion 10 places ; 100 DH/h affichés sur les deux pages officielles",
+        "Connexion haut débit, cuisine équipée et terrasse",
+        "Formules demi-journée, journée et mois : prix à confirmer",
+        "3e étage du 96 rue Mohamed El Beqal"
+      ],
+      [
+        "Ten-person meeting room; MAD 100/h on both official pricing pages",
+        "High-speed internet, equipped kitchen and terrace",
+        "Half-day, daily and monthly desks: confirm current price",
+        "Third floor of 96 Rue Mohamed El Beqal"
+      ],
+      [
+        "قاعة اجتماعات لعشرة أشخاص؛ 100 درهم/ساعة وفق صفحتي التعرفة الرسميتين",
+        "إنترنت عالي السرعة ومطبخ مجهز وتراس",
+        "صيغ نصف يوم ويوم وشهر: يرجى تأكيد السعر",
+        "الطابق الثالث من الرقم 96 بشارع محمد البقال"
+      ],
+      [
+        "Sala para diez; 100 DH/h en ambas páginas oficiales de tarifas",
+        "Internet de alta velocidad, cocina equipada y terraza",
+        "Puestos de media jornada, día o mes: confirmar precio",
+        "Tercera planta del número 96 de la calle Mohamed El Beqal"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "CWC Hub occupe le troisième étage du 96 rue Mohamed El Beqal. Il offre des postes en open space, des bureaux fermés, une cuisine équipée, des espaces…",
+      "CWC Hub occupies the third floor of 96 Rue Mohamed El Beqal. It offers open-plan workstations, private offices, an equipped kitchen, break areas and a…",
+      "يقع مركز CWC Hub في الطابق الثالث من الرقم 96 بشارع محمد البقال. يوفر مكاتب مشتركة وخاصة ومطبخاً مجهزاً ومساحات استراحة وتراساً. وتتسع قاعة الاجتماعات…",
+      "CWC Hub ocupa la tercera planta del número 96 de la calle Mohamed El Beqal. Ofrece puestos compartidos, despachos cerrados, cocina equipada, zonas de…"
+    ],
+    "reference": "https://www.coworking-consulting.ma/contact/"
   },
   {
     "name": "ZONEAIR Original Fitness",
@@ -802,10 +1275,62 @@
   {
     "name": "Cowork’Skech",
     "id": "ChIJhSnnWgDvrw0Rqq5d4Gyyv9s",
-    "address": "5 rue de Syrie, centre d’affaires Eden, bureau 29, 4e étage, Marrakech, Morocco",
-    "hours": "Friday 08:00-21:00, Monday 08:00-21:00, Saturday 08:00-21:00, Thursday 08:00-21:00, Tuesday 08:00-21:00, Wednesday 08:00-21:00",
-    "phone": "+212 6 17 35 31 95",
-    "type": "cowork"
+    "address": "5 rue de Syrie, centre d’affaires Eden Parc, bureau 29, 4e étage, Guéliz, Marrakech",
+    "phone": "+212 617 353 195",
+    "type": "cowork",
+    "hoursLabel": [
+      "Accès",
+      "Access",
+      "الدخول",
+      "Acceso"
+    ],
+    "hoursNote": [
+      "Contacter l’espace pour connaître les horaires et les conditions du pass choisi.",
+      "Contact the workspace for opening hours and pass access conditions.",
+      "تواصل مع الفضاء لمعرفة المواعيد وشروط الدخول حسب الصيغة.",
+      "Contactar con el espacio para confirmar horario y modalidad de acceso."
+    ],
+    "workspaceGuide": true,
+    "profileServices": [
+      "Coworking • Postes équipés • Salle de réunion • Création et domiciliation d’entreprise",
+      "Coworking • Equipped desks • Meeting room • Company formation and registered office",
+      "عمل مشترك • مكاتب مجهزة • قاعة اجتماعات • تأسيس وتوطين شركات",
+      "Coworking • Puestos equipados • Sala de reuniones • Creación y domiciliación de empresas"
+    ],
+    "decisionFacts": [
+      [
+        "Centre d’affaires Eden Parc, 4e étage, bureau 29",
+        "Espace de travail partagé et salle de réunion",
+        "Internet haut débit annoncé ; conditions d’accès à confirmer",
+        "Contacter l’équipe pour une réservation à la journée"
+      ],
+      [
+        "Eden Parc business centre, fourth floor, office 29",
+        "Shared workspace and meeting room",
+        "High-speed internet advertised; confirm access conditions",
+        "Contact the team to book by the day"
+      ],
+      [
+        "مركز الأعمال إيدن بارك، الطابق الرابع، المكتب 29",
+        "فضاء عمل مشترك وقاعة اجتماعات",
+        "إنترنت عالي السرعة معلن؛ تأكيد شروط الدخول",
+        "تواصل مع الفريق للحجز اليومي"
+      ],
+      [
+        "Centro de negocios Eden Parc, cuarta planta, oficina 29",
+        "Espacio compartido y sala de reuniones",
+        "Internet de alta velocidad anunciado; confirmar acceso",
+        "Contactar con el equipo para reservar por día"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Cowork’Skech se trouve au bureau 29, quatrième étage du centre d’affaires Eden Parc, 5 rue de Syrie, à proximité de Carré Eden et de l’avenue Mohammed V.…",
+      "Cowork’Skech is at office 29 on the fourth floor of the Eden Parc business centre, 5 Rue de Syrie, near Carré Eden and Avenue Mohammed V. It offers shared…",
+      "يقع فضاء كووورك سكيش في المكتب 29 بالطابق الرابع من مركز الأعمال إيدن بارك، 5 شارع سوريا، بالقرب من كاري إيدن وشارع محمد الخامس. يخصص فضاءه للعمل المشترك…",
+      "Cowork’Skech se encuentra en la oficina 29 de la cuarta planta del centro de negocios Eden Parc, 5 calle de Siria, cerca de Carré Eden y la avenida Mohammed…"
+    ],
+    "reference": "https://www.newofficeafrica.com/details/coworking-spaces-coworkskech-centre-daffaires-eden-parc-marrakech"
   },
   {
     "name": "Fitlife",
@@ -1274,13 +1799,65 @@
   {
     "name": "David Bloch Gallery",
     "type": "gallery",
-    "address": "Rue de Yougoslavie, Marrakech, Morocco",
+    "address": "Rue de Yougoslavie, Guéliz, Marrakech",
     "website": "https://www.davidblochgallery.com/contact/",
     "phone": "",
     "email": "",
     "note": "City-centre showroom, by appointment only.",
     "sourceType": "official",
-    "hours": null
+    "hoursLabel": [
+      "Accès",
+      "Access",
+      "الزيارة",
+      "Acceso"
+    ],
+    "hoursNote": [
+      "Showroom accessible uniquement sur rendez-vous.",
+      "Showroom visits by appointment only.",
+      "زيارة فضاء العرض بموعد مسبق فقط.",
+      "Visitas al showroom exclusivamente con cita."
+    ],
+    "mapUnverified": true,
+    "profileServices": [
+      "Art contemporain • Showroom sur rendez-vous • Représentation d’artistes • Expositions hors les murs",
+      "Contemporary art • Appointment-only showroom • Artist representation • Off-site exhibitions",
+      "فن معاصر • فضاء عرض بموعد • تمثيل فنانين • معارض خارج المقر",
+      "Arte contemporáneo • Showroom con cita • Representación de artistas • Exposiciones fuera de sede"
+    ],
+    "decisionFacts": [
+      [
+        "Accès uniquement sur rendez-vous",
+        "Nouveau showroom rue de Yougoslavie ; ancien lieu fermé en 2022",
+        "Formulaire officiel pour organiser une visite",
+        "Catalogue d’artistes et œuvres en ligne"
+      ],
+      [
+        "Appointment-only access",
+        "New showroom on Rue de Yougoslavie; old venue closed in 2022",
+        "Use official contact form to arrange a visit",
+        "Artist and artwork catalogue online"
+      ],
+      [
+        "الزيارة فقط بموعد مسبق",
+        "فضاء عرض بشارع يوغوسلافيا؛ أُغلق المقر السابق في 2022",
+        "استخدم استمارة الاتصال الرسمية لترتيب الزيارة",
+        "دليل الفنانين والأعمال الفنية عبر الإنترنت"
+      ],
+      [
+        "Acceso exclusivamente con cita",
+        "Nuevo showroom en la calle Yougoslavie; la antigua sede cerró en 2022",
+        "Formulario oficial para organizar visitas",
+        "Catálogo de artistas y obras en línea"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "La David Bloch Gallery est active à Marrakech depuis 2010. Après la fermeture de sa galerie d’origine rue des Vieux Marrakchis à l’été 2022, elle a installé…",
+      "David Bloch Gallery has operated in Marrakech since 2010. Its original Rue des Vieux Marrakchis gallery closed in summer 2022; the gallery now has a…",
+      "ينشط رواق ديفيد بلوخ في مراكش منذ سنة 2010. وبعد إغلاق مقرّه الأول بشارع فيو مراكشي في صيف 2022، افتتح فضاء عرض بشارع يوغوسلافيا في كيليز لا يُزار إلا بموعد…",
+      "David Bloch Gallery está activa en Marrakech desde 2010. Su galería original de la calle des Vieux Marrakchis cerró en verano de 2022; actualmente tiene un…"
+    ],
+    "reference": "https://www.davidblochgallery.com/contact/"
   },
   {
     "name": "Lalla",
@@ -1297,12 +1874,64 @@
     "name": "TZ Colab",
     "type": "cowork",
     "address": "Derrière le Cimetière Européen, Guéliz, Marrakech, Morocco",
-    "website": "https://tzcolab.com/contact/",
-    "phone": "+212 6 18 18 63 95",
+    "website": "https://tzcolab.com/",
+    "phone": "+212 618 186 395",
     "email": "contact@tzcolab.ma",
     "note": "Coworking space advertising 24-hour access; check access conditions.",
     "sourceType": "official",
-    "hours": null
+    "hoursLabel": [
+      "Accès aux espaces",
+      "Workspace access",
+      "الدخول إلى الفضاء",
+      "Acceso a los espacios"
+    ],
+    "hoursNote": [
+      "Accès 24h/24 et 7j/7 pour les bureaux privés ; autres formules selon abonnement.",
+      "Private offices have 24/7 access; other access depends on plan.",
+      "المكاتب الخاصة متاحة على مدار الساعة؛ دخول باقي الفضاءات حسب الاشتراك.",
+      "Despachos privados con acceso 24/7; resto de accesos según modalidad."
+    ],
+    "workspaceGuide": true,
+    "profileServices": [
+      "Postes partagés • Bureaux privés 24/7 • Salle de réunion • Wi-Fi et impression • Espace détente",
+      "Shared desks • 24/7 private offices • Meeting room • Wi-Fi and printing • Lounge",
+      "مكاتب مشتركة • مكاتب خاصة 24/7 • قاعة اجتماعات • واي فاي وطباعة • فضاء استراحة",
+      "Puestos compartidos • Despachos privados 24/7 • Sala de reuniones • Wifi e impresión • Zona de descanso"
+    ],
+    "decisionFacts": [
+      [
+        "Accès 24h/24 pour bureaux privés uniquement",
+        "Salle 25 m², jusqu’à 16 personnes, écran et visioconférence",
+        "Wi-Fi, imprimantes et espace détente pour abonnés",
+        "Visite ou journée d’essai à organiser en ligne"
+      ],
+      [
+        "24/7 access for private offices only",
+        "25 m² room, up to 16, screen and video conferencing",
+        "Wi-Fi, printers and lounge for members",
+        "Arrange a tour or trial day online"
+      ],
+      [
+        "الدخول على مدار الساعة للمكاتب الخاصة فقط",
+        "قاعة 25 م² حتى 16 شخصاً مع شاشة واتصال مرئي",
+        "واي فاي وطابعات وفضاء استراحة للمشتركين",
+        "ترتيب زيارة أو يوم تجريبي عبر الموقع"
+      ],
+      [
+        "Acceso 24/7 solo para despachos privados",
+        "Sala 25 m², hasta 16 personas, pantalla y videoconferencia",
+        "Wifi, impresoras y zona de descanso para socios",
+        "Organizar visita o jornada de prueba en línea"
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "TZ CO-LAB est situé derrière le cimetière européen de Guéliz. L’espace propose des postes en open space, des bureaux fermés et une salle de réunion…",
+      "TZ CO-LAB is located behind the European cemetery in Guéliz. It offers shared desks, enclosed offices and a configurable 25 m² meeting room for up to…",
+      "يقع فضاء TZ CO-LAB خلف المقبرة الأوروبية في كيليز. يضم مكاتب مشتركة وخاصة وقاعة اجتماعات مرنة مساحتها 25 متراً مربعاً تتسع لستة عشر شخصاً كحد أقصى، مع شاشة…",
+      "TZ CO-LAB se encuentra detrás del cementerio europeo de Guéliz. Ofrece puestos compartidos, despachos privados y una sala de reuniones configurable de 25 m²…"
+    ],
+    "reference": "https://tzcolab.com/contact/"
   },
   {
     "name": "AtelierKEL",

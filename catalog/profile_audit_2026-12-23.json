@@ -288,6 +288,195 @@
       "gaps": [
         "Official site mixes content for other property The Source, so omit villas, recording studio, cinema, heated pool, brunch, day pass, spa program and all unsupported facilities. No current classification confirmation, precise pin, disability access or live room prices. Booking conditions may vary."
       ]
+    },
+    {
+      "name": "Comptoir des Mines Galerie",
+      "slug": "comptoir-des-mines-galerie",
+      "sourceUrls": [
+        "https://cmgmarrakech.com/a-propos/",
+        "https://cmgmarrakech.com/landing/",
+        "https://cmgmarrakech.com/contact/",
+        "https://fnm.ma/wp-content/uploads/2025/06/E-Brochure-NMEC-2025_.pdf#page=19",
+        "https://cmgmarrakech.com/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Hours differ between old Tribune listing and official landing; landing states Tue–Sat 10:30–13:00 / 15:00–19:00; official contact currently shows Ramadan 2024, not current. Display landing hours as indicative, no opening-hours schema or guaranteed closure days. Published admission free specifically on historic Ramadan 2024 panel, so omit current price. Phone confirmed FNM 2025 brochure."
+      ]
+    },
+    {
+      "name": "L’BLASSA Art Space",
+      "slug": "lblassa-art-space",
+      "sourceUrls": [
+        "https://lblassa.art/contact/",
+        "https://lblassa.art/about/",
+        "https://lblassa.art/exhibitions/",
+        "https://yasalam.ma/pages/about-us",
+        "https://visitmarrakech.com/en/articles/exceptional-opening-what-we-witness-we-carry-at-lblassa-art-space",
+        "https://timenceguide.com/en/events/parallax-painting-photography-lblassa-art-space-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Website exhibition list still labels 2023–24 show as current; ignore stale label. Dec 4 2026 Parallax opening corroborated by local reporting; end date unverified, don't claim it's still running. Official phone 668391870 replaces older 667688517. Gallery and neighbouring coworking are distinct profiles."
+      ]
+    },
+    {
+      "name": "Loft Art Gallery Marrakech",
+      "slug": "loft-art-gallery-marrakech",
+      "sourceUrls": [
+        "https://www.loftartgallery.net/contact/",
+        "https://www.loftartgallery.net/en/contact/",
+        "https://www.loftartgallery.net/a-propos/",
+        "https://www.loftartgallery.net/en/exhibitions/53-amur-yakus/overview/",
+        "https://www.loftartgallery.net/exhibitions/76-khadija-el-abyad-ihen-./overview/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "French contact page gives single public number +212 666 98 80 99; English contact lists different landlines without branch association. Use published French general contact rather than old unsupported mobile; not claim direct branch number. Sunday not listed in official schedule; no Sunday hours. No admission fee confirmed."
+      ]
+    },
+    {
+      "name": "Musée MACMA",
+      "slug": "musee-macma",
+      "sourceUrls": [
+        "https://museemacma.com/a-propos-du-musee-macma/",
+        "https://museemacma.com/contact/?lang=en",
+        "https://museemacma.com/exposition-permanente/",
+        "https://museemacma.com/collections/",
+        "https://museemacma.com/boutique/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Public contact rates indexed current on official FR/EN pages but direct web open errored; rates shown as published, not guarantee; user requested accurate pricing. Explicit Ramadan hours not guaranteed for 2027, do not imply applies currently. No dated December exhibition verified, avoid naming a current temporary show."
+      ]
+    },
+    {
+      "name": "David Bloch Gallery",
+      "slug": "david-bloch-gallery",
+      "sourceUrls": [
+        "https://www.davidblochgallery.com/a-propos/",
+        "https://www.davidblochgallery.com/contact/",
+        "https://www.davidblochgallery.com/artistes/",
+        "https://www.petitfute.com/v48159-marrakech/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel/1519159-david-bloch-gallery.html",
+        "https://mapcarta.com/N5054466170"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Original rue des Vieux Marrakchis gallery closed summer 2022. Official site confirms appointment-only showroom on rue de Yougoslavie without street number, contact form only; do not infer coordinates, hours, phone or email from old listings; remove unverified pin if present.",
+        "Petit Futé gives 17 rue Yougoslavie but the official site does not publish number; existing OSM node 5054466170 is not verified for new showroom and may be the closed gallery. Remove precise pin and link to street only; confirm actual address by appointment."
+      ]
+    },
+    {
+      "name": "Goworking Marrakech",
+      "slug": "goworking-marrakech",
+      "sourceUrls": [
+        "https://goworking.ma/",
+        "https://goworking.ma/contactez-nous/",
+        "https://goworking.ma/en/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "24/7 applies to resident members, not walk-in reception; distinguish explicitly. Official tariff graphic uploaded 2022 and download form, no current amounts confirmed. No Sunday reception explicitly stated, do not claim Sunday access for all."
+      ]
+    },
+    {
+      "name": "Bloom House",
+      "slug": "bloom-house",
+      "sourceUrls": [
+        "https://www.bloomhousemarrakech.com/fr/bloom-workspace.htm",
+        "https://www.bloomhousemarrakech.com/fr/concept.htm",
+        "https://www.bloomhousemarrakech.com/fr/bloom-move.htm",
+        "https://www.bloomhousemarrakech.com/fr/contact.htm",
+        "https://www.petitfute.com/v48159-marrakech/c1169-s-amuser-sortir/c182-bar-cafe/c219-coffee-shop-et-salon-de-the/2174700-bloom-house.html",
+        "https://www.leguide-marrakech.com/en/wellness/bloom-house-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Petit Futé Mon–Sat 08:30–19:30 matches existing data, Le Guide Marrakech says daily 08:30–20:00; official website does not clearly list opening schedule, retain indicative hours only and avoid explicit Sunday closure. Workspace price/day pass, meeting room and phone booths not confirmed. Class prices official; no claim of workspace access included."
+      ]
+    },
+    {
+      "name": "L’BLASSA Coworking",
+      "slug": "lblassa-coworking",
+      "sourceUrls": [
+        "https://lblassa.com/",
+        "https://lblassa.com/nos-offres/",
+        "https://lblassa.com/contact/",
+        "https://lblassa.com/en/lbassa-coworking-space-the-place-to-be-in-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Rates are official published offers, not guaranteed availability. Do not equate bureau virtuel with regulated registered-office domiciliation; site specifies postal/business card address and call/email handling. Coworking unit 4 is separate from art space unit 3."
+      ]
+    },
+    {
+      "name": "CWC Hub Coworking & Consulting",
+      "slug": "cwc-hub-coworking-consulting",
+      "sourceUrls": [
+        "https://www.coworking-consulting.ma/",
+        "https://www.coworking-consulting.ma/contact/",
+        "https://www.coworking-consulting.ma/salle-de-reunion-pour-reunions-et-formations-marrakech/",
+        "https://www.coworking-consulting.ma/tarifs-espaces-coworking-pour-tous-les-budgets/",
+        "https://www.coworking-consulting.ma/reservation-espace-de-travail-coworking/",
+        "https://www.coworkingspace.ma/annonce/cwc-hub-coworking-space-a-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Official rates page lists 60/120 DH half/full day, booking page 100/150 DH; no single current desk price verified. Both publish meeting room 100 DH/hour, but half/full-day prices differ; show only common hourly amount, direct confirmation. Hours from existing data and coworkingspace.ma, not clear on official pages, indicative. Company consulting offerings described by operator, not regulated legal/financial advice endorsements."
+      ]
+    },
+    {
+      "name": "TZ Colab",
+      "slug": "tz-colab",
+      "sourceUrls": [
+        "https://tzcolab.com/",
+        "https://tzcolab.com/contact/",
+        "https://tzcolab.com/faqs/",
+        "https://tzcolab.com/services/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Official home advertises 24/7 generally but FAQ restricts 24/7 to private offices; avoid claiming same access for drop-ins. Monthly shared-desk price conflicts 800 DH homepage vs from 1,000 DH/month services page; no quote. 250 DH/day published but unclear whether meeting room included; don't promise. Exact unit number absent."
+      ]
+    },
+    {
+      "name": "Cowork’Skech",
+      "slug": "coworkskech",
+      "sourceUrls": [
+        "https://www.instantoffices.com/en/ma/available-office-space/marrakech/cowork-skech-125520",
+        "https://www.newofficeafrica.com/details/coworking-spaces-coworkskech-centre-daffaires-eden-parc-marrakech",
+        "https://visitmoroccotogether.com/coworking-spaces-in-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "No standalone official site located. Broker description appears operator-supplied but not independently verified; article dated 17 Dec 2026 confirms current address and contact. 24h offered by broker, exact plan conditions unclear; old public hours not confirmed. Advertised 1 Gb/s speed untested; no guarantee or current desk rate. No email verified."
+      ]
+    },
+    {
+      "name": "Librairie Booklore - Marrakech",
+      "slug": "librairie-booklore-marrakech",
+      "sourceUrls": [
+        "https://www.booklore.ma/about",
+        "https://www.booklore.ma/evenements",
+        "https://www.booklore.ma/shop",
+        "https://maisondulivre.ma/annuaire/booklore/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Event admission, availability and language vary by programme; comedy event venue differs on FR vs EN, omit until clarified."
+      ]
     }
   ]
 }
