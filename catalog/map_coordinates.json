@@ -536,5 +536,29 @@
     ],
     "source": "Noma named Google place 0xdafefd144ab2075:0x2187dfa95907798d exact marker, address corroborated by LumenTables and founder interview.",
     "verifiedDate": "2026-12-24"
+  },
+  "Terra Mia Café": {
+    "coordinates": [
+      31.634946,
+      -8.009978
+    ],
+    "source": "LumenTables named directions and map query 31.634946,-8.009978; professional bakery equipment supplier Pavailler confirms 4 rue Sourya; independent named addresses Petit Futé and Gault&Millau corroborate locality.",
+    "verifiedDate": "2026-12-24"
+  },
+  "Catanzaro": {
+    "coordinates": [
+      31.634885,
+      -8.010382
+    ],
+    "source": "Official directions named Catanzaro place id 0xdafee8e4e8e01ff:0xa0b26d77c8146f5e contains exact destination 31.634885,-8.010382; LumenTables named directions same coordinates and number 42.",
+    "verifiedDate": "2026-12-24"
+  },
+  "Le Tire Bouchon": {
+    "coordinates": [
+      31.6350345,
+      -8.0098465
+    ],
+    "source": "Official letirebouchon.ma embedded Google Maps frame q=31.6350345,-8.0098465; named LumenTables and Waze independently corroborate corner of Loubnane/Sourya, close to Terra Mia.",
+    "verifiedDate": "2026-12-24"
   }
 }

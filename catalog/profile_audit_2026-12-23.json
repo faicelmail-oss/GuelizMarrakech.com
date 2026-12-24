@@ -2648,6 +2648,70 @@
       "gaps": [
         "Official locator dynamic response inaccessible to text crawler; exact current named address and branch ID corroborated by Waze and GoAfrica. Phone is listed contact rather than verified direct branch line. AfroRate coordinate source now parked; withhold pin until independent exact marker confirmed. No quoted rates, customs advice or guaranteed delivery times."
       ]
+    },
+    {
+      "name": "Studio Sana Benzaitar",
+      "slug": "studio-sana-benzaitar",
+      "sourceUrls": [
+        "https://www.oniriq.fr/storytelling/studio-sana-benzaitar-lame-contemporaine-du-tapis-marocain/",
+        "https://label-step.org/dealers/sana-benzaitar/",
+        "https://www.discovermarrakech.ma/studio-sana-benzaitar",
+        "https://luma.com/sdj2c5kb",
+        "https://maisonsdumaroc.com/architectures-et-design/design-week-lagos-le-maroc-au-coeur-du-dialogue-africain",
+        "https://wanderlog.com/place/details/4936591/studio-sana-benzaitar-handmade-rugs"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No independent exact named coordinate confirmed; Wanderlog static map centre only, withhold pin. Showroom address distinct from corporate registry. Hours consistent from independent public listings, not directly verified business hours. No blanket shipping or stock promise, no invented price."
+      ]
+    },
+    {
+      "name": "Terra Mia Café",
+      "slug": "terra-mia-cafe",
+      "sourceUrls": [
+        "https://www.gaultmillau.ma/fr/restaurant/terra-mia-cafe",
+        "https://www.petitfute.com/v48159-marrakech/c1169-s-amuser-sortir/c182-bar-cafe/c219-coffee-shop-et-salon-de-the/2143354-terra-mia-cafe.html",
+        "https://lumentables.com/restaurants/marrakech/terra-mia-cafe",
+        "https://four.pavailler.fr/fr-fr/installations/325/terra-mia-coffee-marrakech",
+        "https://www.theguide.fr/maroc-1/marrakech/restaurants/3069310_terra-mia-cafe-gourmandise-et-ambiance-relaxante"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Opening schedules conflict between guide, directory and menu website; no precise time, price or rating. No inferred Wi-Fi or accessibility, no unconfirmed secondary phone."
+      ]
+    },
+    {
+      "name": "Catanzaro",
+      "slug": "catanzaro",
+      "sourceUrls": [
+        "https://www.catanzaro.ma/",
+        "https://www.catanzaro.ma/la-carte",
+        "https://www.catanzaro.ma/nous-trouver",
+        "https://lumentables.com/restaurants/marrakech/catanzaro"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current French official hours prioritized over older English page; no blanket halal claim, no unverified outdoor seating or allergy guarantee. No guarantee of parking or online availability."
+      ]
+    },
+    {
+      "name": "Le Tire Bouchon",
+      "slug": "le-tire-bouchon",
+      "sourceUrls": [
+        "https://letirebouchon.ma/",
+        "https://lumentables.com/restaurants/marrakech/le-tire-bouchon",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/1959103-le-tire-bouchon.html",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakech/le-tire-bouchon-marrakech?to=place.ChIJfQrNR6Lvrw0R9hFyI7jhn6k",
+        "https://fr.restaurantguru.com/Le-tire-bouchon-Marrakesh"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current official hours 12–23:30 supersede third-party midnight. Current item prices not independently confirmed; omit. No guaranteed private room capacity, parking or wheelchair restroom specification. Postcode conflicting; omit postcode."
+      ]
     }
   ]
 }
