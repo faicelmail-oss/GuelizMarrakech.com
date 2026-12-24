@@ -1087,6 +1087,113 @@
       "gaps": [
         "Local published agency hours not corroborated; no fixed fees, current listings or rental returns guaranteed. Source agency page advertises property management."
       ]
+    },
+    {
+      "name": "Promo Immo",
+      "slug": "promo-immo",
+      "sourceUrls": [
+        "https://www.promoimmomarrakech.com/contact",
+        "https://www.promoimmomarrakech.com/",
+        "https://www.mubawab.ma/fr/b/3388/promo-immo-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact page reports daily opening 08:30–18:30 but existing provider shows narrower weekdays and Saturday; no fixed schema hours; suggest confirming. Official phone numbers differ from previous listing. No guarantee of available properties."
+      ]
+    },
+    {
+      "name": "Le Meurice Immobilier",
+      "slug": "le-meurice-immobilier",
+      "sourceUrls": [
+        "https://lemeurice.estate/",
+        "https://www.linkedin.com/company/le-meurice-immobilier",
+        "https://www.mubawab.ma/fr/b/8371/le-meurice-immobilier"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official footer office 10 matches existing listing; LinkedIn says office 28, call/check appointment before visit. Phone from previous listing not independently verified; no opening hours, fee or availability guarantee."
+      ]
+    },
+    {
+      "name": "Ryad plus immo",
+      "slug": "ryad-plus-immo",
+      "sourceUrls": [
+        "https://ryadplus.com/contact",
+        "https://ryadplus.com/",
+        "https://www.ryadplus.com/property-details/274",
+        "https://www.ryadplus.com/property-details/444",
+        "https://ma.linkedin.com/company/ryad-plus"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No claim of active listings, fee schedule, renovation contractor availability or investment returns."
+      ]
+    },
+    {
+      "name": "Celestia Invest",
+      "slug": "celestia-invest",
+      "sourceUrls": [
+        "https://www.celestiainvest.com/contact-us",
+        "https://www.celestiainvest.com/en/terms-conditions",
+        "https://celestiainvest.com/news/gueliz-marrakech-le-centre-ville-moderne-proprietes-a-vendre",
+        "https://www.celestiainvest.com/properties/villa-soraya",
+        "https://www.expat.com/fr/entreprises/146612_celestia-invest.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact lists Guéliz office while legal terms identify headquarters in Targa. Do not mix. Company profiles disagree over exclusively foreign versus local clientele, describe focus on foreign buyers. No branch hours or guaranteed financial returns."
+      ]
+    },
+    {
+      "name": "Carrefour Market Gourmet Carré Eden",
+      "slug": "carrefour-market-gourmet-carre-eden",
+      "sourceUrls": [
+        "https://carrefour.ma/magasins/",
+        "https://carreedenshoppingcenter.ma/carrefour/",
+        "https://carreedenshoppingcenter.ma/gourmet/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Mall official winter schedule from Sep 20 2026 supersedes stale 23:00 listing. No unverified delivery, stock, price, local phone or exact checkout pin."
+      ]
+    },
+    {
+      "name": "Marrakech Plaza",
+      "slug": "marrakech-plaza",
+      "sourceUrls": [
+        "https://www.visitmarrakech.com/fr/articles/le-gueliz-le-recto-moderne-de-marrakech",
+        "https://www.bladi.net/marrakech-megaprojet-commercial-de-500-millions-de-dh.html",
+        "https://www.marwa.com/nos-magasins",
+        "https://www.defacto.com/fr-ma/stores/marrakesh-gueliz-plaza-str-7843",
+        "https://maroc-marrakech.guy-hoquet.com/rgpd/privacy-policy"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No verified centre-wide hours, central contact, current complete tenant list or parking rates. Centre commercial du 16 Novembre listing possibly duplicate; don't present as separate without entity evidence."
+      ]
+    },
+    {
+      "name": "Marché Couvert Central",
+      "slug": "marche-couvert-central",
+      "sourceUrls": [
+        "https://www.ville-marrakech.ma/images/blog/brochure/5_%D9%85%D8%AD%D8%B6%D8%B1_%D8%AF%D9%88%D8%B1%D8%A9_%D9%81%D8%A8%D8%B1%D8%A7%D9%8A%D8%B1_20221.pdf#page=179",
+        "https://carreedenshoppingcenter.ma/",
+        "https://marrakechauthority.com/fr/attractions/marche-central-gueliz",
+        "https://aujourdhui.ma/economie/porte-par-marrakech-mobility-un-nouveau-centre-commercial-au-coeur-de-gueliz",
+        "https://www.telecontact.ma/annonceur/marche-phone/3174271/marrakech.php"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Historical market demolished; replacement stalls identified rue Ibn Toumert, separate from Carré Eden. 2026 architectural competition; no confirmed project completion, construction status, current individual stall opening or exact accessible entrance. No false map point or fixed hours."
+      ]
     }
   ]
 }
