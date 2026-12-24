@@ -70,23 +70,23 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=always3d"')
   s=s.replace('</body>',f'<script type="application/json" id="home-search-labels">{json.dumps([l[15],DIR[j]],ensure_ascii=False)}</script><script defer src="/assets/home-autocomplete.js?v=1"></script></body>',1)
   write(u,s)
- # All canonical pages share a navigable, localized footer; preserve credits and legal notices.
+ # Conventional footer: information and legal links only, no duplicate primary navigation.
+ from site_legal import ROUTES,TITLES
  for u in indexed:
-  j=next((i for i in [1,2,3] if u.startswith(HOME[i])),0);l=LABEL[j];s=read(u)
+  j=next((i for i in [1,2,3] if u.startswith(HOME[i])),0);s=read(u)
   m=re.search(r'<footer\b[^>]*>.*?</footer>',s,re.S)
   if not m:continue
-  old=m[0]
-  brand=re.search(r'<a[^>]*class="wordmark"[^>]*>.*?</a>',old,re.S)
+  old=m[0];brand=re.search(r'<a[^>]*class="wordmark"[^>]*>.*?</a>',old,re.S)
   if not brand:continue
-  # Use actual category hub labels and preserve nonmunicipal legal notice.
-  labels=[['Hôtels','Restaurants','Cafés','Shopping','Santé','Sport et bien-être','Coworking','Immobilier','Entreprises et services','Art et culture','Vie nocturne','Découvrir Guéliz'],['Hotels','Restaurants','Cafes','Shopping','Healthcare','Fitness and wellness','Coworking','Real estate','Business and services','Art and culture','Nightlife','Explore Guéliz'],['فنادق','مطاعم','مقاهٍ','تسوق','صحة','رياضة وعافية','فضاءات العمل','عقارات','مؤسسات وخدمات','فن وثقافة','سهرات','اكتشف جليز'],['Hoteles','Restaurantes','Cafeterías','Compras','Salud','Deporte y bienestar','Coworking','Inmuebles','Negocios y servicios','Arte y cultura','Vida nocturna','Descubrir Guéliz']][j]
-  keys=['hotel','restaurant','cafe','shop','health','wellness','cowork','property','services','culture','night','walk']
+  links=[(ABOUT[j],LABEL[j][9])]+[(ROUTES[k][j],TITLES[k][j]) for k in ('contact','legal','privacy','terms','cookies')]
   def a(path,txt):return f'<a href="{e(path)}">{e(txt)}</a>'
-  links=[a(hub(j,k),v) for k,v in zip(keys,labels)]
-  bottom=re.search(r'<div class="footer-bottom">.*?</div>',old,re.S)
-  credits=re.search(r'<button id="credits"[^>]*>.*?</button>',old,re.S)
-  extra=[]
-  for x in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',old,re.S):
-   if re.search(r'privacy|legal|terms|confidential|mentions|politica|shurut|khususia',x[0],re.I):extra.append(a(x[0],re.sub('<[^>]+>','',html.unescape(x[1]))))
-  body=f'<footer class="foot full-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand">{brand[0]}<p>{e(l[14])}</p></div><div><strong>{e(l[4])}</strong>{links[0]}{links[1]}{links[2]}{links[3]}{links[4]}{links[5]}{a(DIR[j],l[3])}</div><div><strong>{e(l[5])}</strong>{links[9]}{links[10]}{links[11]}{a(AGENDA[j],l[7])}{a(NEWS[j],l[8])}</div><div><strong>{e(l[6])}</strong>{links[6]}{links[7]}{links[8]}{a(PATHS[j],l[11])}{a(ABOUT[j],l[9])}{"".join(extra)}{credits[0] if credits else a(HOME[j]+"#credits",l[10])}</div></div>{bottom[0] if bottom else ""}</div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=3"></head>',1);write(u,s)
+  copy=['Tous droits réservés','All rights reserved','جميع الحقوق محفوظة','Todos los derechos reservados'][j]
+  body=f'<footer class="foot full-footer legal-footer"><div class="wrap"><div class="legal-footer-main">{brand[0]}<nav aria-label="{e(TITLES["legal"][j])}">{"".join(a(*v) for v in links)}</nav></div><div class="footer-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span></div></div></footer>'
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=4"></head>',1)
+  s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
+  # Any legacy credits URL is redirected to the legal notice, where required license information remains.
+  for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')
+  # Required license attributions live in the public legal notice, not decorative captions or footer labels.
+  s=re.sub(r'<p class="photo-credit">\s*<a[^>]*>.*?</a>\s*</p>','',s,flags=re.S)
+  s=re.sub(r'(<figcaption[^>]*>[^<]*?)\s*<span><a href="https://commons\.wikimedia\.org/wiki/File:.*?</span>(</figcaption>)',lambda m:m[1]+m[2],s,flags=re.S)
+  write(u,s)

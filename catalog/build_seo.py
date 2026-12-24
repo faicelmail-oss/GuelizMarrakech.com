@@ -499,6 +499,8 @@ from home_illustration import build as build_home_illustration
 build_home_illustration(ROOT,read,write)
 from home_discovery import build as build_home_discovery
 build_home_discovery(ROOT,read,write,data,new,hub,indexed)
+from site_legal import build as build_site_legal
+build_site_legal(ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
 from home_launch_polish import build as build_home_launch_polish
 build_home_launch_polish(ROOT,read,write,indexed,hub)
 from seo_quality import audit_apply

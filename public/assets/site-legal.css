@@ -1,0 +1,10 @@
+.site-legal{padding-block:42px 60px;max-width:880px;margin-inline:auto;color:#182622}
+.site-legal h1{font-size:clamp(2rem,4vw,3rem);line-height:1.13;letter-spacing:-.04em;margin:0 0 30px}
+.site-legal h2{font-size:1.2rem;line-height:1.25;margin:24px 0 9px;letter-spacing:0}
+.site-legal p,.site-legal li{font-size:1rem;font-weight:450;line-height:1.67;margin:0 0 9px}
+.site-legal section{margin-bottom:19px}
+.site-legal ul{padding-inline-start:20px}
+.site-legal .legal-action{display:inline-block;padding:11px 17px;border-radius:3px;background:#23584e;color:#fff;text-decoration:none;font-weight:750;margin:12px 0}
+.site-legal a:not(.legal-action){color:#23584e;text-decoration:underline;text-underline-offset:3px}
+.site-legal .legal-licenses li{font-size:.87rem}
+html[dir=rtl] .site-legal h1{letter-spacing:0}
