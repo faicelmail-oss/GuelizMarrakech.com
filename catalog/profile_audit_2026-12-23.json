@@ -2602,6 +2602,52 @@
       "gaps": [
         "No specific fees, credit or ATM/accessibility promise. No professional specialist designation at this branch."
       ]
+    },
+    {
+      "name": "Nola by Ari",
+      "slug": "nola-by-ari",
+      "sourceUrls": [
+        "https://nolabyari.com/contact/",
+        "https://nolabyari.com/carte/",
+        "https://nolabyari.com/reserver/",
+        "https://ari-hotel.com/nola.html",
+        "https://marocindex.com/marrakech/restaurant-marocain/nola-by-ari-votre-restaurant-a-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No inferred parking, Wi-Fi, halal certification or accessibility; no fixed entertainment schedule. Published menu prices subject to change. Hotel relationship confirmed without implying identical postal number."
+      ]
+    },
+    {
+      "name": "1010 Lab",
+      "slug": "1010-lab",
+      "sourceUrls": [
+        "https://www.origamimi.com/2026/07/27/le-lieu-healthy-de-lete-1010-lab/",
+        "https://noma.ma/food/1010-lab",
+        "https://en.ohmycream.com/blogs/journal/city-guide-adresses-marrakech",
+        "https://lumentables.com/restaurants/marrakech/1010-lab"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Hours and phone are from named current listings, not official direct account; no guessed Wi-Fi, laptop policy, fixed lunch, calories or health claims."
+      ]
+    },
+    {
+      "name": "DHL Service Point Guéliz",
+      "slug": "dhl-service-point-gueliz",
+      "sourceUrls": [
+        "https://locator.dhl.com/results?address=id%3ARBAGL0&clientAppCode=GYD&language=en&lc=MA&resultUom=km",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/dhl-service-point-%28marrakesh-gueliz-sp%29?to=place.ChIJj_5f5yfvrw0RNgLy2ifUPfw",
+        "https://www.goafricaonline.com/ma/830102-dhl-service-point-marrakesh-gueliz-sp",
+        "https://www.dhl.com/ma-en/home/express/shipping-and-tracking/shipping.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official locator dynamic response inaccessible to text crawler; exact current named address and branch ID corroborated by Waze and GoAfrica. Phone is listed contact rather than verified direct branch line. AfroRate coordinate source now parked; withhold pin until independent exact marker confirmed. No quoted rates, customs advice or guaranteed delivery times."
+      ]
     }
   ]
 }
