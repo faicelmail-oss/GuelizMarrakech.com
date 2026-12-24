@@ -535,6 +535,18 @@
         "الحجز إلكتروني؛ يخصم التسبيق من الفاتورة: 200 درهم للبالغ و100 درهم للطفل المرافق دون 12 سنة. تحقق من الشروط وتوفر الأماكن عند الحجز.",
         "Reserva en línea; anticipo descontado de la cuenta (200 MAD por adulto, 100 MAD por menor de 12 años acompañado). Consulta condiciones y plazas al reservar."
       ]
+    },
+    "theatro": {
+      "name": "Theatro Marrakech",
+      "slug": "theatro-marrakech",
+      "address": "Rue Ibrahim El Mazini, Casino de Marrakech, Es Saadi Marrakech Resort, Hivernage, Marrakech",
+      "officialProgramme": "https://theatromarrakech.uvtix.com/uvuser/instagram/",
+      "practical": [
+        "La discothèque annonce ses horaires habituels de 23h30 à 5h le lendemain. Il ne s’agit pas de l’heure de passage de l’artiste. Utilisez la demande de réservation de la soirée pour connaître les tarifs, les conditions d’entrée et les disponibilités.",
+        "The club’s regular opening hours are 11:30 PM to 5:00 AM the next morning, not the artist’s set time. Use the event’s reservation request for prices, admission terms, and availability.",
+        "المواعيد العادية للنادي من 23:30 إلى 05:00 صباح اليوم التالي، وليست موعد ظهور الفنان. استخدم طلب حجز السهرة لمعرفة الأسعار وشروط الدخول والتوفر.",
+        "El horario habitual de la discoteca es de 23:30 a 05:00 del día siguiente, no el horario del artista. Usa la solicitud de reserva de la fecha para consultar precios, condiciones de acceso y disponibilidad."
+      ]
     }
   },
   "events": [
@@ -1180,6 +1192,430 @@
         "Anuncio de Nochevieja de la Rôtisserie de la Paix"
       ],
       "imageSource": "https://book.eat-now.io/rotisserie-de-la-paix/experience/cmxuibnzy0006k6d0q112o8w3?s=cmxuicivc000ck6d0syaqszz3"
+    },
+    {
+      "id": "theatro-viga-20261226",
+      "venue": "theatro",
+      "artist": "Viga",
+      "title": [
+        "Viga en DJ set",
+        "Viga DJ set",
+        "عرض دي جي مع Viga",
+        "Sesión de DJ con Viga"
+      ],
+      "type": "MusicEvent",
+      "discoveryCategory": "nightlife",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261226/theatro-x-viga/",
+      "sourceLabel": [
+        "Demander une réservation",
+        "Request a reservation",
+        "طلب الحجز",
+        "Solicitar reserva"
+      ],
+      "description": [
+        "Le DJ Viga mélange house, hip-hop, trap et afrobeats lors de cette soirée du samedi 26 décembre au Theatro, à l’Hivernage.",
+        "Viga brings a mix of house, hip-hop, trap, and Afrobeats to Theatro in Hivernage on Saturday, December 26.",
+        "يحيي Viga سهرة السبت 26 دجنبر في تياترو بالحي الشتوي بمزيج من الهاوس والهيب هوب والتراب والأفروبيتس.",
+        "Viga mezcla house, hip-hop, trap y afrobeats el sábado 26 de diciembre en Theatro, en Hivernage."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "La programmation présente un DJ set ouvert à plusieurs genres, plutôt qu’une soirée centrée sur un seul style électronique. Un choix pertinent si vous aimez alterner entre musique urbaine, rythmes africains et house sur la piste de danse.",
+            "L’affiche confirme Viga comme invité le 26 décembre. Aucun horaire de passage ni tarif n’est précisé dans l’annonce."
+          ],
+          [
+            "The booking page describes a multi-genre dancefloor set, rather than a night devoted to one electronic music style. It is a good match for people who enjoy house alongside hip-hop and Afro-influenced club music.",
+            "The official poster confirms Viga for December 26; an artist set time and ticket price are not listed."
+          ],
+          [
+            "يقدم البرنامج عرض دي جي يجمع عدة أنماط بدلاً من الاقتصار على الموسيقى الإلكترونية. يناسب محبي الهاوس والإيقاعات الحضرية والأفريقية على حلبة الرقص.",
+            "يؤكد الملصق حضور Viga يوم 26 دجنبر، دون تحديد توقيت عرضه أو سعر الدخول."
+          ],
+          [
+            "La agenda anuncia una sesión abierta a varios géneros en lugar de una noche dedicada exclusivamente a la electrónica. Es una opción para quienes disfrutan del house junto al hip-hop y los ritmos africanos.",
+            "El cartel confirma a Viga el 26 de diciembre. No se publica la hora de su sesión ni el precio."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261226/theatro-x-viga/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401310911721/500SC0/401310912274.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Viga en DJ set",
+        "Official event poster: Viga DJ set",
+        "الملصق الرسمي: عرض دي جي مع Viga",
+        "Cartel oficial: Sesión de DJ con Viga"
+      ],
+      "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261226/theatro-x-viga/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-24",
+      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "performerName": "Viga",
+      "metaTitle": [
+        "Viga en DJ set | Theatro Marrakech · 26 déc.",
+        "Viga DJ set | Theatro Marrakech · Dec 26",
+        "عرض دي جي مع Viga | تياترو مراكش 26 دجنبر",
+        "Sesión de DJ con Viga | Theatro Marrakech · 26 dic."
+      ]
+    },
+    {
+      "id": "theatro-jon-rocca-20261227",
+      "venue": "theatro",
+      "artist": "Jon Rocca",
+      "title": [
+        "Jon Rocca en DJ set",
+        "Jon Rocca DJ set",
+        "عرض دي جي مع Jon Rocca",
+        "Sesión de DJ con Jon Rocca"
+      ],
+      "type": "MusicEvent",
+      "discoveryCategory": "nightlife",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261227/theatro-x-jon-rocca/",
+      "sourceLabel": [
+        "Demander une réservation",
+        "Request a reservation",
+        "طلب الحجز",
+        "Solicitar reserva"
+      ],
+      "description": [
+        "Jon Rocca est annoncé le dimanche 27 décembre avec un set open format mêlant hip-hop, trap et house.",
+        "Jon Rocca is booked for Sunday, December 27, with an open-format DJ set mixing hip-hop, trap, and house.",
+        "يقدم Jon Rocca يوم الأحد 27 دجنبر عرض دي جي يجمع الهيب هوب والتراب والهاوس.",
+        "Jon Rocca actúa el domingo 27 de diciembre con una sesión de formato abierto que mezcla hip-hop, trap y house."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le Theatro annonce un DJ invité dont les sets associent des titres de club, de hip-hop et de trap, avec des changements de rythme. Il s’agit d’une soirée dansante, non d’un concert assis.",
+            "Le 27 décembre est confirmé par le calendrier et l’affiche. L’heure de passage et le tarif n’ont pas été annoncés."
+          ],
+          [
+            "This is a guest DJ appearance built around club-oriented selections spanning several genres. It is a dancefloor night, not a seated concert.",
+            "Both the booking calendar and event artwork confirm December 27. The set time and entrance price are not specified."
+          ],
+          [
+            "الأمسية عبارة عن عرض دي جي ضيف يجمع إيقاعات مختلفة للرقص، وليست حفلاً جلوسياً.",
+            "يؤكد البرنامج والملصق تاريخ 27 دجنبر، دون الإعلان عن وقت العرض أو سعر الدخول."
+          ],
+          [
+            "Es una sesión de un DJ invitado con música de club de varios géneros, pensada para bailar, no un concierto sentado.",
+            "El calendario y el cartel confirman el 27 de diciembre. No se anuncia la hora de actuación ni el precio de acceso."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261227/theatro-x-jon-rocca/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401310915768/500SC0/401310916129.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Jon Rocca en DJ set",
+        "Official event poster: Jon Rocca DJ set",
+        "الملصق الرسمي: عرض دي جي مع Jon Rocca",
+        "Cartel oficial: Sesión de DJ con Jon Rocca"
+      ],
+      "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261227/theatro-x-jon-rocca/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-24",
+      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "performerName": "Jon Rocca",
+      "metaTitle": [
+        "Jon Rocca en DJ set | Theatro Marrakech · 27 déc.",
+        "Jon Rocca DJ set | Theatro Marrakech · Dec 27",
+        "عرض دي جي مع Jon Rocca | تياترو مراكش 27 دجنبر",
+        "Sesión de DJ con Jon Rocca | Theatro Marrakech · 27 dic."
+      ]
+    },
+    {
+      "id": "theatro-raphymotion-20261228",
+      "venue": "theatro",
+      "artist": "RaphyMotion",
+      "title": [
+        "RaphyMotion en DJ set",
+        "RaphyMotion DJ set",
+        "عرض دي جي مع RaphyMotion",
+        "Sesión de DJ con RaphyMotion"
+      ],
+      "type": "MusicEvent",
+      "discoveryCategory": "nightlife",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261228/theatro-x-raphymotion/",
+      "sourceLabel": [
+        "Demander une réservation",
+        "Request a reservation",
+        "طلب الحجز",
+        "Solicitar reserva"
+      ],
+      "description": [
+        "Le DJ RaphyMotion, résident du 809 Social Club depuis 2019 selon l’organisateur, se produit le lundi 28 décembre au Theatro.",
+        "RaphyMotion, a resident DJ at 809 Social Club since 2019 according to the organizer, appears at Theatro on Monday, December 28.",
+        "يستضيف تياترو يوم الاثنين 28 دجنبر الدي جي RaphyMotion، الذي يشير المنظم إلى إقامته الفنية في 809 Social Club منذ 2019.",
+        "RaphyMotion, DJ residente de 809 Social Club desde 2019 según el organizador, actúa en Theatro el lunes 28 de diciembre."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le club présente un artiste habitué des scènes de la Côte d’Azur et de dates internationales, dont Hong Kong et Saint-Martin. La soirée suit le format club avec un DJ invité ; les autres artistes cités dans sa biographie ne sont pas annoncés pour cette date.",
+            "Le programme ne donne ni horaire précis du set, ni prix. Le public peut envoyer une demande de réservation sur la page officielle."
+          ],
+          [
+            "The organizer highlights experience in French Riviera clubs and appearances in places such as Hong Kong and Saint Martin. This is a guest DJ club night; performers mentioned in his biography are not advertised as part of this lineup.",
+            "The program provides no exact set time or admission price. A reservation request is available on the official event page."
+          ],
+          [
+            "يذكر المنظم خبرة الفنان في أندية الريفييرا الفرنسية وعروضه الدولية، منها هونغ كونغ وسان مارتان. يتعلق الأمر بسهرة دي جي وليس بحفل يضم الفنانين المذكورين في سيرته.",
+            "لم يعلن وقت العرض أو سعر الدخول؛ ويمكن إرسال طلب حجز عبر الصفحة الرسمية."
+          ],
+          [
+            "El organizador destaca su experiencia en clubes de la Costa Azul y actuaciones internacionales, como en Hong Kong y San Martín. Es una sesión de DJ invitado; los artistas mencionados en su trayectoria no forman parte del cartel anunciado para esta noche.",
+            "No se publica una hora concreta ni un precio. La página oficial permite solicitar una reserva."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261228/theatro-x-raphymotion/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401310920139/500SC0/401310935225.jpeg",
+      "imageAlt": [
+        "Affiche officielle : RaphyMotion en DJ set",
+        "Official event poster: RaphyMotion DJ set",
+        "الملصق الرسمي: عرض دي جي مع RaphyMotion",
+        "Cartel oficial: Sesión de DJ con RaphyMotion"
+      ],
+      "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261228/theatro-x-raphymotion/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-24",
+      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "performerName": "RaphyMotion",
+      "metaTitle": [
+        "RaphyMotion en DJ set | Theatro Marrakech · 28 déc.",
+        "RaphyMotion DJ set | Theatro Marrakech · Dec 28",
+        "عرض دي جي مع RaphyMotion | تياترو مراكش 28 دجنبر",
+        "Sesión de DJ con RaphyMotion | Theatro Marrakech · 28 dic."
+      ]
+    },
+    {
+      "id": "theatro-vacra-20261229",
+      "venue": "theatro",
+      "artist": "Vacra",
+      "title": [
+        "Vacra en live",
+        "Vacra live performance",
+        "عرض حي مع Vacra",
+        "Actuación en directo de Vacra"
+      ],
+      "type": "MusicEvent",
+      "discoveryCategory": "nightlife",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261229/live-performance-vacra/",
+      "sourceLabel": [
+        "Demander une réservation",
+        "Request a reservation",
+        "طلب الحجز",
+        "Solicitar reserva"
+      ],
+      "description": [
+        "Vacra se produit en live le mardi 29 décembre, avec un univers mêlant rap mélodique, R&B et sonorités afro.",
+        "Vacra appears live on Tuesday, December 29, blending melodic rap, R&B, and Afro-influenced sounds.",
+        "يقدم Vacra عرضاً حياً يوم الثلاثاء 29 دجنبر يمزج الراب الميلودي وR&B وإيقاعات أفريقية.",
+        "Vacra actúa en directo el martes 29 de diciembre, combinando rap melódico, R&B y sonidos de influencia africana."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Connu notamment pour Plan Séquence et Tiki Taka, Vacra est invité pour une prestation live, et non simplement pour un mix de DJ. Cette date intéressera particulièrement les amateurs de musique urbaine francophone et de R&B.",
+            "Les titres joués, la durée de la prestation et l’heure de passage ne figurent pas dans le programme. Confirmez les modalités d’accès auprès de la billetterie."
+          ],
+          [
+            "Known for Plan Séquence and Tiki Taka, Vacra is advertised as a live performer, not simply as a DJ. The date is particularly relevant to fans of French-language urban music and melodic R&B.",
+            "The artist's setlist, performance duration, and appearance time have not been published. Check admission arrangements through the official booking page."
+          ],
+          [
+            "اشتهر Vacra بأغنيات منها Plan Séquence وTiki Taka، ويعلن النادي عن أدائه الحي وليس مجرد عرض دي جي. السهرة مناسبة لمحبي الموسيقى الحضرية الفرنكوفونية وR&B.",
+            "لم ينشر البرنامج قائمة الأغاني أو مدة العرض أو توقيته. تحقق من شروط الدخول عبر صفحة الحجز."
+          ],
+          [
+            "Conocido por Plan Séquence y Tiki Taka, Vacra está anunciado como artista en directo, no únicamente como DJ. La cita interesa a los aficionados a la música urbana francófona y al R&B melódico.",
+            "No se han publicado el repertorio, la duración de la actuación ni su horario exacto. Confirma el acceso en la página de reservas."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261229/live-performance-vacra/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401359341049/500SC0/401359341174.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Vacra en live",
+        "Official event poster: Vacra live performance",
+        "الملصق الرسمي: عرض حي مع Vacra",
+        "Cartel oficial: Actuación en directo de Vacra"
+      ],
+      "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261229/live-performance-vacra/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-24",
+      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "performerName": "Vacra",
+      "metaTitle": [
+        "Vacra en live | Theatro Marrakech · 29 déc.",
+        "Vacra live performance | Theatro Marrakech · Dec 29",
+        "عرض حي مع Vacra | تياترو مراكش 29 دجنبر",
+        "Actuación en directo de Vacra | Theatro Marrakech · 29 dic."
+      ]
+    },
+    {
+      "id": "theatro-nye-20261231",
+      "venue": "theatro",
+      "artist": [
+        "Réveillon du Nouvel An",
+        "New Year’s Eve at Theatro",
+        "سهرة رأس السنة في تياترو",
+        "Nochevieja en Theatro"
+      ],
+      "title": [
+        "Réveillon du Nouvel An",
+        "New Year’s Eve at Theatro",
+        "سهرة رأس السنة في تياترو",
+        "Nochevieja en Theatro"
+      ],
+      "type": "Event",
+      "discoveryCategory": "nightlife",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261231/new-years-eve/",
+      "sourceLabel": [
+        "Demander une réservation",
+        "Request a reservation",
+        "طلب الحجز",
+        "Solicitar reserva"
+      ],
+      "description": [
+        "La soirée de la Saint-Sylvestre est annoncée au Theatro le 31 décembre avec trois DJ et 25 performers selon son affiche.",
+        "Theatro advertises a New Year's Eve club night on December 31 with three DJs and 25 performers on its event poster.",
+        "يعلن تياترو عن سهرة ليلة رأس السنة يوم 31 دجنبر بمشاركة ثلاثة دي جي و25 مؤدياً حسب الملصق الرسمي.",
+        "Theatro anuncia Nochevieja el 31 de diciembre con tres DJ y 25 artistas, según el cartel oficial."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Il s’agit d’un réveillon en discothèque, avec musique et performances sur scène, à distinguer d’un dîner de réveillon. L’événement se déroule dans le complexe Es Saadi de l’Hivernage.",
+            "L’affiche indique le nombre de DJ et de performers, pas leurs noms ni les horaires de passage. Aucun tarif fiable, menu ou condition d’admission n’est indiqué dans la page consultée."
+          ],
+          [
+            "This is a nightclub celebration with music and stage performers, rather than a restaurant dinner package. The venue is inside the Es Saadi resort in Hivernage.",
+            "The poster specifies three DJs and 25 performers, but not their names or set times. The published event page does not confirm a ticket price, meal, or entry terms."
+          ],
+          [
+            "يتعلق الأمر بسهرة رأس السنة في نادٍ ليلي مع الموسيقى وعروض على المسرح، وليس بعشاء رأس السنة. تقام في منتجع السعدي بالحي الشتوي.",
+            "يذكر الملصق عدد الدي جي والمؤدين دون أسمائهم أو أوقات عروضهم. لا تحدد الصفحة سعر الدخول أو الوجبات أو شروط القبول."
+          ],
+          [
+            "Es una celebración de Nochevieja en discoteca con música y actuaciones en el escenario, no un paquete de cena. Se celebra en el complejo Es Saadi de Hivernage.",
+            "El cartel indica tres DJ y 25 artistas, pero no sus nombres ni horarios. La página no confirma un precio de entrada, cena ni condiciones de acceso."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261231/new-years-eve/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401362801238/500SC0/401364326665.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Réveillon du Nouvel An",
+        "Official event poster: New Year’s Eve at Theatro",
+        "الملصق الرسمي: سهرة رأس السنة في تياترو",
+        "Cartel oficial: Nochevieja en Theatro"
+      ],
+      "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261231/new-years-eve/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-24",
+      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "metaTitle": [
+        "Réveillon du Nouvel An | Theatro Marrakech · 31 déc.",
+        "New Year’s Eve at Theatro | Theatro Marrakech · Dec 31",
+        "سهرة رأس السنة في تياترو | تياترو مراكش 31 دجنبر",
+        "Nochevieja en Theatro | Theatro Marrakech · 31 dic."
+      ]
+    },
+    {
+      "id": "theatro-theodora-20270102",
+      "venue": "theatro",
+      "artist": "Theodora",
+      "title": [
+        "Theodora en live",
+        "Theodora live performance",
+        "عرض حي مع Theodora",
+        "Actuación en directo de Theodora"
+      ],
+      "type": "MusicEvent",
+      "discoveryCategory": "nightlife",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt270102/live-performane-theodora/",
+      "sourceLabel": [
+        "Demander une réservation",
+        "Request a reservation",
+        "طلب الحجز",
+        "Solicitar reserva"
+      ],
+      "description": [
+        "Theodora est annoncée en live le samedi 2 janvier 2027, avec un univers mêlant rap, pop, R&B et influences afro-caribéennes.",
+        "Theodora is advertised live on Saturday, January 2, 2027, with a sound spanning rap, pop, R&B, and Afro-Caribbean influences.",
+        "تقدم Theodora عرضاً حياً يوم السبت 2 يناير 2027 يجمع الراب والبوب وR&B وتأثيرات أفروكاريبية.",
+        "Theodora actúa en directo el sábado 2 de enero de 2027, con una propuesta que combina rap, pop, R&B e influencias afrocaribeñas."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Surnommée Boss Lady, Theodora associe des styles de musique urbaine et des rythmes dansants. Le Theatro l’annonce pour une prestation live. Les amateurs de ses titres KONGOLESE SOUS BBL et MEGA BBL pourront retrouver son univers, sans garantie de répertoire précis.",
+            "La date du 2 janvier est confirmée sur l’affiche. L’heure de passage, la durée et les tarifs ne sont pas publiés."
+          ],
+          [
+            "The artist known as Boss Lady combines club rhythms with several contemporary urban styles. Theatro lists her as a live performer; fans of KONGOLESE SOUS BBL and MEGA BBL may recognize her musical approach, but no setlist is promised.",
+            "The poster confirms January 2. Performance time, duration, and admission price are not published."
+          ],
+          [
+            "تجمع الفنانة المعروفة باسم Boss Lady بين أنماط الموسيقى الحضرية وإيقاعات الرقص. يعلن تياترو عن عرضها الحي؛ وقد يعرفها الجمهور من KONGOLESE SOUS BBL وMEGA BBL دون ضمان أداء أغنيات محددة.",
+            "يؤكد الملصق تاريخ 2 يناير، ولم ينشر توقيت العرض أو مدته أو الأسعار."
+          ],
+          [
+            "Conocida como Boss Lady, combina estilos urbanos contemporáneos con ritmos de baile. Theatro anuncia una actuación en directo. Quienes conocen KONGOLESE SOUS BBL y MEGA BBL podrán reconocer su estilo, aunque no hay un repertorio confirmado.",
+            "El cartel confirma el 2 de enero. No se publican la hora, la duración ni el precio de la actuación."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt270102/live-performane-theodora/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401359345481/500SC0/401359345655.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Theodora en live",
+        "Official event poster: Theodora live performance",
+        "الملصق الرسمي: عرض حي مع Theodora",
+        "Cartel oficial: Actuación en directo de Theodora"
+      ],
+      "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt270102/live-performane-theodora/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-24",
+      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "performerName": "Theodora",
+      "metaTitle": [
+        "Theodora en live | Theatro Marrakech · 02 janv.",
+        "Theodora live performance | Theatro Marrakech · Jan 2",
+        "عرض حي مع Theodora | تياترو مراكش 2 يناير",
+        "Actuación en directo de Theodora | Theatro Marrakech · 2 ene."
+      ]
     }
   ],
   "sources": [

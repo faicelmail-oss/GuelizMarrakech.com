@@ -13,7 +13,7 @@ BOOK=['Réserver','Book','احجز','Reservar']
 FILM=['Film et affiche officielle','Film and official poster','الفيلم والملصق الرسمي','Película y cartel oficial']
 CAT=['Filtrer les événements','Filter events','تصفية الفعاليات','Filtrar eventos']
 ALL=['Tous','All','الكل','Todos']
-LABELS={'cinema':['Cinéma','Cinema','سينما','Cine'],'exhibition':['Expositions','Exhibitions','معارض','Exposiciones'],'food':['Restaurants et soirées','Dining and special evenings','مطاعم وسهرات','Restaurantes y cenas'],'music':['Musique et concerts','Music and concerts','موسيقى وحفلات','Música y conciertos'],'comedy':['Humour et spectacles','Comedy and shows','كوميديا وعروض','Comedia y espectáculos'],'other':['Rencontres et événements','Talks and events','لقاءات وفعاليات','Encuentros y eventos']}
+LABELS={'nightlife':['Vie nocturne','Nightlife','السهر','Vida nocturna'],'cinema':['Cinéma','Cinema','سينما','Cine'],'exhibition':['Expositions','Exhibitions','معارض','Exposiciones'],'food':['Restaurants et soirées','Dining and special evenings','مطاعم وسهرات','Restaurantes y cenas'],'music':['Musique et concerts','Music and concerts','موسيقى وحفلات','Música y conciertos'],'comedy':['Humour et spectacles','Comedy and shows','كوميديا وعروض','Comedia y espectáculos'],'other':['Rencontres et événements','Talks and events','لقاءات وفعاليات','Encuentros y eventos']}
 from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 def e(s):return html.escape(str(s),quote=True)
 def active(d):
@@ -47,6 +47,7 @@ def build(root,origin,read,write,data,new,indexed,graph,setgraph):
  d=json.loads((root/'catalog/cinema-programme.json').read_text());place=next(x for x in data if x['slug']==d['slug'])
  events=json.loads((root/'catalog/neighbourhood.json').read_text())['events']
  def category(x):
+  if x.get('discoveryCategory'):return x['discoveryCategory']
   return {'ExhibitionEvent':'exhibition','FoodEvent':'food','MusicEvent':'music','ComedyEvent':'comedy','DanceEvent':'music'}.get(x.get('type','ExhibitionEvent'),'other')
  for j,h in enumerate(HUBS):
   url=new(j,place);s=read(url);m=re.search(r'<section\b[^>]*id="about"[^>]*>.*?</section>',s,re.S);assert m

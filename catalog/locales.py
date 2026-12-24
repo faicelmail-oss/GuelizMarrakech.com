@@ -117,3 +117,5 @@ T['parcelservice']=('services','LocalBusiness','Point de dépôt et retrait de c
 T['japanese']=('food','Restaurant','Restaurant japonais|Japanese restaurant|مطعم ياباني|Restaurante japonés','Cuisine japonaise|Japanese cuisine|مطبخ ياباني|Cocina japonesa')
 T['turkish']=('food','Restaurant','Restaurant turc|Turkish restaurant|مطعم تركي|Restaurante turco','Cuisine turque|Turkish cuisine|مطبخ تركي|Cocina turca')
 T['vietnamese']=('food','Restaurant','Restaurant vietnamien|Vietnamese restaurant|مطعم فيتنامي|Restaurante vietnamita','Cuisine vietnamienne|Vietnamese cuisine|مطبخ فيتنامي|Cocina vietnamita')
+
+T['nightclub']=('night','NightClub','Discothèque|Nightclub|نادٍ ليلي|Discoteca','DJ sets et spectacles|DJ sets and live performances|عروض دي جي وعروض حية|Sesiones de DJ y actuaciones en directo')

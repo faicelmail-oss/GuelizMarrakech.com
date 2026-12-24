@@ -24,8 +24,12 @@ MONTHS=[['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oc
 def e(v):return html.escape(str(v),quote=True)
 def pick(v,j):return v[j] if isinstance(v,list) else v
 def cat(x):
+ if x.get('discoveryCategory'):return x['discoveryCategory']
  if 'booklore' in x['id']:return 'other'
  return {'ExhibitionEvent':'exhibition','FoodEvent':'food','MusicEvent':'music','ComedyEvent':'comedy','DanceEvent':'music'}.get(x.get('type','ExhibitionEvent'),'other')
+def cats_for(x):
+ primary=cat(x)
+ return [primary,'music'] if primary=='nightlife' and x.get('type')=='MusicEvent' else [primary]
 def labeldate(s,j): 
  t=date.fromisoformat(s);return f'{t.day} {MONTHS[j][t.month-1]}'
 def times(x,j):
@@ -35,11 +39,12 @@ def times(x,j):
  return out
 def event_card(x,v,j,h):
  url=h+LEAF[j]+x['id']+'/';title=pick(x['title'],j);c=cat(x)
+ category_values=' '.join(cats_for(x))
  pic=(f'<a class="wo-art" href="{e(url)}" aria-label="{e(title)}"><img src="{e(x["image"])}" alt="{e(pick(x.get("imageAlt",title),j))}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>' if x.get('image') else '')
  if x.get('imageIllustrative'):
   pic+='<p class="wo-image-context">'+e(pick(x['imageAlt'],j))+'</p>'
  attrs=''.join(' data-'+k.replace('Time','-time')+'="'+e(x[k])+'"' for k in ['startTime','endTime'] if x.get(k))
- return f'<article class="wo-card{" wo-no-art" if not pic else ""}" id="{e(x["id"])}" data-wo-item data-cat="{c}" data-start="{e(x["start"])}" data-end="{e(x["end"])}"{attrs}>{pic}<div class="wo-card-info"><p class="wo-meta"><span>{e(LABELS[c][j])}</span><span>{times(x,j)}</span></p><h3><a href="{e(url)}">{e(title)}</a></h3><p class="wo-venue">{e(v["name"])}</p><p class="wo-excerpt">{e(x["description"][j])}</p></div></article>'
+ return f'<article class="wo-card{" wo-no-art" if not pic else ""}" id="{e(x["id"])}" data-wo-item data-cat="{c}" data-cats="{e(category_values)}" data-start="{e(x["start"])}" data-end="{e(x["end"])}"{attrs}>{pic}<div class="wo-card-info"><p class="wo-meta"><span>{e(LABELS[c][j])}</span><span>{times(x,j)}</span></p><h3><a href="{e(url)}">{e(title)}</a></h3><p class="wo-venue">{e(v["name"])}</p><p class="wo-excerpt">{e(x["description"][j])}</p></div></article>'
 def redesign(root,s,j,d,url):
  data=json.loads((root/'catalog/neighbourhood.json').read_text());articles=json.loads((root/'catalog/local-news.json').read_text());h=HUBS[j]
  now=datetime.now(ZoneInfo('Africa/Casablanca'));today=now.date().isoformat()
@@ -53,9 +58,9 @@ def redesign(root,s,j,d,url):
   u=h+LEAF[j]+featured['id']+'/';title=pick(featured['title'],j);art=featured['image']
   picture=f'<a href="{e(u)}" class="wo-feature-art"><img src="{e(art)}" alt="{e(pick(featured.get("imageAlt",title),j))}" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>'
   lead=f'<article class="wo-feature" data-wo-feature data-cat="{cat(featured)}" data-start="{e(featured["start"])}" data-end="{e(featured["end"])}">{picture}<div class="wo-feature-copy"><p class="wo-eyebrow">{e(FEATURE[j])} · {times(featured,j)}</p><h2><a href="{e(u)}">{e(title)}</a></h2><p>{e(featured["description"][j])}</p><a class="wo-feature-link" href="{e(u)}">{e(DETAIL[j])}</a></div></article>'
- cats={cat(x) for x in data['events']}|{'cinema'}
+ cats={c for x in data['events'] for c in cats_for(x)}|{'cinema'}
  catnames={'all':ALL[j],**{k:LABELS[k][j] for k in LABELS}}
- catbuttons=''.join(f'<button type="button" data-wo-cat="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(catnames[k])}</button>' for k in ['all','cinema','exhibition','food','music','comedy','other'] if k=='all' or k in cats)
+ catbuttons=''.join(f'<button type="button" data-wo-cat="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(catnames[k])}</button>' for k in ['all','cinema','exhibition','food','music','nightlife','comedy','other'] if k=='all' or k in cats)
  opts=''.join(f'<option value="{k}">{e(v)}</option>' for k,v in zip(['all','today','week','archive'],PERIOD[j]))
  controls=f'<div class="wo-controls"><div class="wo-categories" aria-label="{e(CAT[j])}">{catbuttons}</div><div class="wo-tools"><label><span>{e(DATE[j])}</span><select id="wo-period">{opts}</select></label><label class="wo-search"><span class="wo-sr">{e(SEARCH[j])}</span><input type="search" id="wo-search" placeholder="{e(SEARCH[j])}"></label></div></div>'
  films=defaultdict(list)
@@ -74,7 +79,7 @@ def redesign(root,s,j,d,url):
  m=re.search(r'<main id="main" class="wrap neighbourhood">.*?</main>',s,re.S);assert m
  s=s[:m.start()]+'<main id="main" class="wrap neighbourhood wo-page">'+body+'</main>'+s[m.end():]
  s=s.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('<script src="/assets/live-programmes.js?v=2" defer></script>','')
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=2" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=3" defer></script></body>',1)
  # Match the title and description to genuinely broader coverage, not only exhibitions.
  s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(WHAT_TITLE[j])+'</title>',s,count=1)
  for attr,key,val in [('name','description',WHAT_DESC[j]),('property','og:title',WHAT_TITLE[j]),('property','og:description',WHAT_DESC[j]),('name','twitter:title',WHAT_TITLE[j]),('name','twitter:description',WHAT_DESC[j])]:

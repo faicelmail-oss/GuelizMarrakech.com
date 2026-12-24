@@ -173,6 +173,7 @@ def full_desc(d,j,s):
 def profile_title(d,j):
  n=d['name'];typ=d['types'][j];star=hotelinfo.get(d['slug'],{}).get('stars')
  if star:typ=[f'{star} étoiles',f'{star}-star hotel',f'{star} نجوم',f'{star} estrellas'][j]
+ if 'hivernage' in d.get('address','').casefold():return [f'{n} – {typ} à l’Hivernage, Marrakech',f'{n} – {typ} in Hivernage, Marrakech',f'{n} – {typ} في الحي الشتوي، مراكش',f'{n} – {typ} en Hivernage, Marrakech'][j]
  return [f'{n} – {typ} à Guéliz, Marrakech',f'{n} – {typ} in Guéliz, Marrakech',f'{n} – {typ} في جليز، مراكش',f'{n} – {typ} en Guéliz, Marrakech'][j]
 # Snapshot entire sitemap before moving paths. The old source is untouched in git.
 sm=ET.parse(OUT/'sitemap.xml');ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}

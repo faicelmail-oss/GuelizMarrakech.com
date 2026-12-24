@@ -64,11 +64,8 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
   for x in data['events']:
    v=data['venues'][x['venue']]; paths=eventpaths(x); u=paths[j];title=pick(x['title'],j)+' · '+v['name']; desc=x['description'][j]
    match=re.search(r'<article class="nh-event" id="'+re.escape(x['id'])+r'"[^>]*>.*?</article>',template,re.S)
-   if not match:raise ValueError(x['id'])
-   card=match[0]
-   # Existing card uses audited text and exact organizer/booking link; no duplicated headline.
-   detail=re.sub(r'<h3>.*?</h3>','',card,count=1,flags=re.S)
-   detail=re.sub(r'<p>'+re.escape(esc(desc))+r'</p>','',detail,count=1)
+   # Current cards are generated directly from verified event data in whats_on.py.
+   card=match[0] if match else ''
    entity={'@type':x.get('type','ExhibitionEvent'),'@id':origin+paths[0]+'#event','url':origin+u,'name':title,'description':desc,'startDate':iso(x['start'],x.get('startTime')),'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'Place','@id':origin+venue_url(0,v)+'#place','name':v['name'],'url':origin+venue_url(j,v),'address':{'@type':'PostalAddress','streetAddress':v['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}}}
    if x['start']!=x['end'] or x.get('endTime') or not x.get('startTime'):entity['endDate']=iso(x['end'],x.get('endTime'))
    if x.get('image') and not x.get('imageIllustrative'):entity['image']=x['image']
@@ -81,6 +78,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    else:explanation=''
    types={'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
    kind=types.get(x.get('type','ExhibitionEvent'),types['Event'])[j]
+   if x.get('discoveryCategory')=='nightlife':kind=['Soirée en discothèque','Nightclub event','سهرة في نادٍ ليلي','Noche de discoteca'][j]
    if 'booklore' in x['id']:kind=['Rencontre littéraire','Literary event','لقاء أدبي','Encuentro literario'][j]
    venue_title=['Lieu','Venue','المكان','Lugar'][j];type_title=['Type','Type','النوع','Tipo'][j]
    practical=[(type_title,kind),(venue_title,v['name']),(['Adresse','Address','العنوان','Dirección'][j],v['address'])]
@@ -99,9 +97,10 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    write(u,page(template,j,paths,meta_title,descmeta,body,entity));added.append(u)
    lastmod[u]=x.get('reviewed',data['reviewed'])
    # Listing page routes to our standalone canonical event, while keeping venue/ticket actions.
-   newcard=card.replace('<h3>'+esc(pick(x['title'],j))+'</h3>',f'<h3><a href="{u}">{esc(pick(x["title"],j))}</a></h3>')
-   if x.get('image'):newcard=newcard.replace('<div><h3>', '<div>'+artwork(x['image'],title,u)+'<h3>',1)
-   hub=hub.replace(card,newcard,1)
+   if card:
+    newcard=card.replace('<h3>'+esc(pick(x['title'],j))+'</h3>',f'<h3><a href="{u}">{esc(pick(x["title"],j))}</a></h3>')
+    if x.get('image'):newcard=newcard.replace('<div><h3>', '<div>'+artwork(x['image'],title,u)+'<h3>',1)
+    hub=hub.replace(card,newcard,1)
    entities.append({'@type':'ListItem','position':len(entities)+1,'item':{'@id':entity['@id'],'url':origin+u,'name':title}})
   story_cards=[];story_entities=[]
   for a in sorted(articles,key=lambda x:x['published'],reverse=True):
