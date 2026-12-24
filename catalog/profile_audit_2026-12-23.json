@@ -1443,6 +1443,55 @@
       "gaps": [
         "Official site provides verified street address but map shortlink not resolved; no precise point until verified. No terrace, wheelchair, delivery or fixed prices claimed."
       ]
+    },
+    {
+      "name": "Le Petit Cornichon",
+      "slug": "le-petit-cornichon",
+      "sourceUrls": [
+        "https://lepetitcornichonmarrakech.com/contact/",
+        "https://lepetitcornichonmarrakech.com/",
+        "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Le-Petit-Cornichon.html",
+        "https://www.the50.com/discovery/Establishments/Morocco/Marrakech/Le-Petit-Cornichon.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact block gives weekday only, split lunch and dinner, conflicting third-party weekend hours; official page contains unrelated placeholder footer NY/Italy and phone, exclude completely. Exact official Google link 31.6375016,-8.0131696. No fixed dish or menu price promises."
+      ]
+    },
+    {
+      "name": "Restaurant MB Marrakech",
+      "slug": "restaurant-mb-marrakech",
+      "sourceUrls": [
+        "https://restaurant-mb.com/contact/",
+        "https://restaurant-mb.com/menu/",
+        "https://restaurant-mb.com/le-chef/",
+        "https://restaurant-mb.com/restaurant-avec-musique-live-a-marrakech-nos-soirees/",
+        "https://restaurant-mb.com/restaurant-avec-ambiance-a-marrakech-privatisez-votre-soiree/",
+        "https://marocindex.com/marrakech/restaurant/restaurant-mb-marrakech",
+        "https://visitmarrakech.com/fr/restaurants/restaurant-mb-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact embed map names Restaurant MB and uses 31.632629,-8.003731, independently corroborated by Marocindex Waze exact coordinate. Tourism portal pin 31.63549,-8.00431 conflicts; prefer primary + matching current secondary. Some live music evenings; no daily performance or price promises."
+      ]
+    },
+    {
+      "name": "Tapero Restaurant",
+      "slug": "tapero-restaurant",
+      "sourceUrls": [
+        "https://taperorestaurant.com/menu-restaurant-tapero/",
+        "https://taperorestaurant.com/",
+        "https://taperorestaurant.com/diner-spectacle/",
+        "https://www.petitfute.com/v48159-marrakech/c1169-s-amuser-sortir/c182-bar-cafe/c1468-bar-a-tapas/2199237-tapero.html",
+        "https://marocindex.com/en/marrakech/restaurant/restaurant-marrakech-lounge-tapero"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official website lists 12–02, Waze and Marocindex list 17–02; display official hours with note contact to confirm lunchtime, no guaranteed meal until closing. Placeholder header 0600000000/info@tapero.com excluded. Marocindex Waze exact coordinate matches 5 Rue Liberté, Waze place ID ChIJ8zkytP7vrw0R-n-CwIExzzc; no fabricated rooftop or show schedule."
+      ]
     }
   ]
 }

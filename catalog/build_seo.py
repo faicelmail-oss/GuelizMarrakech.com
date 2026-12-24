@@ -239,6 +239,7 @@ def row_facets(d):
   for key in ['wifi','pool','parking','breakfast']:
    f=fr.get(key,[''])[0].casefold()
    if f and not any(w in f for w in ['pas de','fermé','fermeture','non confirmé','non annoncé','non indiqué','non précisé']):features.append(key)
+ cuisines.extend(d.get('discoveryCuisines',[]));features.extend(d.get('discoveryFeatures',[]))
  return list(dict.fromkeys(cuisines)),list(dict.fromkeys(features))
 def category_data(j,items):
  rows=[]
