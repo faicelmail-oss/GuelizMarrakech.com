@@ -477,6 +477,199 @@
       "gaps": [
         "Event admission, availability and language vary by programme; comedy event venue differs on FR vs EN, omit until clarified."
       ]
+    },
+    {
+      "name": "Stars Hotel & Spa",
+      "slug": "stars-hotel-spa",
+      "sourceUrls": [
+        "https://www.starshotelmarrakech.com/",
+        "https://www.starshotelmarrakech.com/contact/",
+        "https://www.starshotelmarrakech.com/chambres/",
+        "https://www.starshotelmarrakech.com/spa/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Rooftop pool closure officially 1 Dec 2026–31 Jan 2027, recheck before indicating reopening; Hi Five not yet open; exact spa access/price depends on booking; adapted rooms on request."
+      ]
+    },
+    {
+      "name": "Diwane Hotel & Spa",
+      "slug": "diwane-hotel-spa",
+      "sourceUrls": [
+        "https://diwane-hotel.com/",
+        "https://diwane-hotel.com/restaurant",
+        "https://diwane-hotel.com/rooms",
+        "https://diwane-hotel.com/spa"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Hotel check-in/out not confirmed by operator; no inferred pool or spa access for nonresidents."
+      ]
+    },
+    {
+      "name": "Bab Hotel",
+      "slug": "bab-hotel",
+      "sourceUrls": [
+        "https://www.babhotelmarrakech.ma/",
+        "https://babhotelmarrakech.ma/rooms",
+        "https://www.babhotelmarrakech.ma/contact",
+        "https://babhotelmarrakech.ma/store",
+        "https://babhotelmarrakech.ma/sky-bar"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "No confirmed check-in/out hours or non-guest access conditions; verify adapted room specifics with hotel; breakfast rate conditions differ by offer."
+      ]
+    },
+    {
+      "name": "Ari boutique hôtel",
+      "slug": "ari-boutique-hotel",
+      "sourceUrls": [
+        "https://ari-hotel.com/",
+        "https://ari-hotel.com/contact.html",
+        "https://ari-hotel.com/chambres.html",
+        "https://ari-hotel.com/chambre-double-superieure.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Current official contact 4B vs old legacy page 48 boulevard Moulay Rachid; primary current contact preferred; official booking engine labels adult-only but age threshold unconfirmed."
+      ]
+    },
+    {
+      "name": "AyaSuites",
+      "slug": "ayasuites",
+      "sourceUrls": [
+        "https://ayasuites.com/",
+        "https://ayasuites.com/appartements-et-suites/",
+        "https://ayasuites.com/contact/",
+        "https://fashionhotel.ma/services-conciergerie/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Official Rue Abi Hanifa preferred over different OTA street label; breakfast and exact wellness access unconfirmed; exact unit size and layout vary."
+      ]
+    },
+    {
+      "name": "Fashion Hotel",
+      "slug": "fashion-hotel",
+      "sourceUrls": [
+        "https://fashionhotel.ma/",
+        "https://fashionhotel.ma/contact/",
+        "https://fashionhotel.ma/reservation/",
+        "https://fashionhotel.ma/services-conciergerie/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "No confirmed pool access for non-guests, restaurant service times or room dimensions; seminar venue specifically partnered with Aya Suites."
+      ]
+    },
+    {
+      "name": "Hôtel Racine",
+      "slug": "hotel-racine",
+      "sourceUrls": [
+        "https://www.tui.com/hotels/hotel-racine-557292/hotelinformation/",
+        "https://www.booking.com/hotel/ma/racine.fr.html",
+        "https://app.net/JH5Go1s9XeB5",
+        "https://www.onssa.gov.ma/wp-content/uploads/2026/04/Liste-Etab-LPL-Agr-Aut-6.pdf#page=11",
+        "https://jaiteste.com/hotel-racine-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "No accessible official hotel website verified; contact cross-checked from public listing and tour operator; pool access and spa pricing unconfirmed; exact star classification omitted."
+      ]
+    },
+    {
+      "name": "Hôtel et appart hôtel Les Ambassadeurs Marrakech",
+      "slug": "hotel-et-appart-hotel-les-ambassadeurs-marrakech",
+      "sourceUrls": [
+        "https://www.booking.com/hotel/ma/les-ambassadeurs-appart-39.html",
+        "https://www.expedia.fr/Marrakech-Hotel-Les-Ambassadeurs-Appart-Hotel.h18114379.Description-Hotel",
+        "https://fr.hotels.com/ho686847/les-ambassadeurs-appart-hotel-marrakech-maroc/",
+        "https://www.google.com/travel/hotels/entity/ChkIsIPJ1ZHxlLpjGg0vZy8xMWNsZ3E1Nl81EAE"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Former independent domain fails to load, do not list as official. Separate room-only and apartment listings circulate; pool availability seasonal according to some booking providers; no guarantee."
+      ]
+    },
+    {
+      "name": "Bagatelle",
+      "slug": "bagatelle",
+      "sourceUrls": [
+        "https://www.restaurant-bagatelle-marrakech.com/",
+        "https://www.restaurant-bagatelle-marrakech.com/menu",
+        "https://www.visitmarrakech.com/fr/restaurants/bagatelle"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Menu image prices not independently transcribed; seating availability is not guaranteed."
+      ]
+    },
+    {
+      "name": "Les Négociants",
+      "slug": "les-negociants",
+      "sourceUrls": [
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d12092994-Reviews-Les_Negociants-Marrakech_Marrakech_Safi.html",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1390655-les-negociants.html",
+        "https://dome.mit.edu/entities/picture/9321830f-e2ac-4f01-adbd-fbc2c25cdf2c"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "No standalone official website found; operator-managed Tripadvisor profile confirms current relaunch, but telephone not independently reverified."
+      ]
+    },
+    {
+      "name": "Amal – Centre Guéliz",
+      "slug": "amal-centre-gueliz",
+      "sourceUrls": [
+        "https://www.amalnonprofit.org/fr/gueliz.html",
+        "https://www.amalnonprofit.org/contact.html",
+        "https://www.amalnonprofit.org/fr/experience.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Current seasonal dish selection changes; cooking classes are at Targa, not guaranteed at Guéliz."
+      ]
+    },
+    {
+      "name": "Y’A HABBIBI MARRAKECH - Restaurant marocain",
+      "slug": "ya-habbibi-marrakech-restaurant-marocain",
+      "sourceUrls": [
+        "https://ya-habbibi.com/",
+        "https://ya-habbibi.com/menu.html",
+        "https://ya-habbibi.com/about.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Coworking access conditions, prices, hours and number of seats not stated; exact brunch times unconfirmed."
+      ]
+    },
+    {
+      "name": "Pensée Café & Restaurant",
+      "slug": "pensee-cafe-restaurant",
+      "sourceUrls": [
+        "https://penseemarrakech.com/",
+        "https://penseemarrakech.com/questions-frequentes/",
+        "https://penseemarrakech.com/contact/",
+        "https://penseemarrakech.com/nos-buffets/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-23",
+      "gaps": [
+        "Published offers may change; link current menu; group tables not fully private rooms, no guaranteed parking."
+      ]
     }
   ]
 }

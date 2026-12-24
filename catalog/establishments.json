@@ -547,127 +547,714 @@
     "name": "Bagatelle",
     "id": "1097815",
     "address": "103 rue de Yougoslavie, Marrakech, Morocco",
-    "hours": "Friday 12:00-15:00, Friday 19:00-23:00, Monday 12:00-15:00, Monday 19:00-23:00, Saturday 12:00-15:00, Saturday 19:00-23:00, Sunday 12:00-16:00, Sunday 19:00-23:00, Thursday 12:00-15:00, Thursday 19:00-23:00, Tuesday 12:00-15:00, Tuesday 19:00-23:00, Wednesday 12:00-15:00, Wednesday 19:00-23:00",
-    "phone": "+212 5 24 43 02 74",
+    "hours": "Monday 12:00-15:00, Monday 19:00-23:00, Tuesday 12:00-15:00, Tuesday 19:00-23:00, Wednesday 12:00-15:00, Wednesday 19:00-23:00, Thursday 12:00-15:00, Thursday 19:00-23:00, Friday 12:00-15:00, Friday 19:00-23:00, Saturday 12:00-15:00, Saturday 19:00-23:00, Sunday 12:00-16:00, Sunday 19:00-23:00",
+    "phone": "+212 524 430 274",
     "type": "brasserie",
     "website": "https://www.restaurant-bagatelle-marrakech.com/",
     "sourceType": "official",
-    "note": "French brasserie founded in 1949."
+    "note": "French brasserie founded in 1949.",
+    "email": "bagatellemarrakech@gmail.com",
+    "menu": "https://www.restaurant-bagatelle-marrakech.com/menu",
+    "officialHours": true,
+    "profileServices": [
+      "Brasserie française • Spécialités marocaines • Terrasse arborée • Menu hebdomadaire",
+      "French brasserie • Moroccan specialties • Leafy terrace • Weekly menu",
+      "براسري فرنسية • أطباق مغربية • شرفة مشجرة • قائمة أسبوعية",
+      "Brasserie francesa • Especialidades marroquíes • Terraza arbolada • Menú semanal"
+    ],
+    "decisionFacts": [
+      [
+        "Service interrompu entre le déjeuner et le dîner ; le dimanche, le déjeuner se prolonge jusqu’à 16h.",
+        "La réservation en ligne permet de préciser la date et le nombre de convives ; elle est soumise à disponibilité.",
+        "Le menu de la semaine est publié sur le site du restaurant."
+      ],
+      [
+        "Lunch and dinner are separate services; on Sunday lunch continues until 16:00.",
+        "Online requests specify date and party size, subject to availability.",
+        "The restaurant publishes its weekly menu on its website."
+      ],
+      [
+        "يفصل بين خدمتي الغداء والعشاء توقف؛ يوم الأحد يمتد الغداء إلى الرابعة.",
+        "يمكن طلب الحجز الإلكتروني بتحديد التاريخ وعدد الضيوف حسب التوفر.",
+        "ينشر المطعم قائمته الأسبوعية على موقعه."
+      ],
+      [
+        "Hay pausa entre comida y cena; el domingo la comida se prolonga hasta las 16:00.",
+        "La reserva en línea indica fecha y comensales, sujeta a disponibilidad.",
+        "El restaurante publica su menú semanal en su web."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Fondée en 1949 par Hélène Collomb, Bagatelle a conservé le décor et les recettes d’une brasserie familiale française, enrichies de spécialités marocaines.…",
+      "Founded in 1949 by Hélène Collomb, Bagatelle preserves the atmosphere and family recipes of a French brasserie alongside Moroccan specialties. The third…",
+      "أسست هيلين كولومب مطعم باغاتيل سنة 1949، وحافظ على طابع البراسري الفرنسية ووصفاتها العائلية إلى جانب الأطباق المغربية. يديره الجيل الثالث منذ 2003، ويقدم في…",
+      "Fundada en 1949 por Hélène Collomb, Bagatelle conserva el ambiente y las recetas familiares de una brasserie francesa junto con especialidades marroquíes.…"
+    ],
+    "reference": "https://www.restaurant-bagatelle-marrakech.com/menu"
   },
   {
     "name": "Les Négociants",
     "id": "12092994",
     "address": "112 Angle Mohammed V, Bd Mohamed Zerktouni, Marrakesh 40000, Morocco",
-    "hours": "Friday 08:00-00:00, Monday 08:00-00:00, Saturday 08:00-00:00, Sunday 08:00-00:00, Thursday 08:00-00:00, Tuesday 08:00-00:00, Wednesday 08:00-00:00",
+    "hours": "Monday 08:00-00:00, Tuesday 08:00-00:00, Wednesday 08:00-00:00, Thursday 08:00-00:00, Friday 08:00-00:00, Saturday 08:00-00:00, Sunday 08:00-00:00",
     "phone": "+212 5 24 42 23 45",
-    "type": "cafe"
+    "type": "cafe",
+    "officialHours": false,
+    "profileServices": [
+      "Petit-déjeuner et brunch • Cuisine de bistrot • Pâtisseries maison • Terrasse",
+      "Breakfast and brunch • Bistro dishes • House pastries • Terrace",
+      "إفطار وبرانش • أطباق بيسترو • حلويات محضرة في المطعم • شرفة",
+      "Desayuno y brunch • Cocina de bistró • Pastelería casera • Terraza"
+    ],
+    "decisionFacts": [
+      [
+        "Brunch annoncé jusqu’à 15h, puis formule café et pâtisserie de 15h à 19h.",
+        "La carte actuelle comprend notamment msemen, baghrir, œufs au khlii, tajines, pâtes et pizzas ; couscous le vendredi.",
+        "Le lieu est documenté par une photographie d’archives de 1993 conservée au MIT."
+      ],
+      [
+        "Brunch advertised until 15:00, followed by coffee-and-cake service from 15:00 to 19:00.",
+        "The current menu includes msemen, baghrir, eggs with khlii, tagines, pasta and pizza; Friday couscous.",
+        "The venue is documented in a 1993 archival photograph held by MIT."
+      ],
+      [
+        "البرانش معلن حتى الثالثة بعد الظهر، ثم القهوة والحلوى من الثالثة إلى السابعة.",
+        "تتضمن القائمة المسمن والبغرير والبيض بالخليع والطواجن والمعكرونة والبيتزا؛ والكسكس يوم الجمعة.",
+        "توثق صورة أرشيفية من 1993 محفوظة بمعهد MIT هذا المكان."
+      ],
+      [
+        "Brunch anunciado hasta las 15:00, seguido de café y tarta de 15:00 a 19:00.",
+        "La carta incluye msemen, baghrir, huevos con khlii, tajines, pasta y pizza; cuscús los viernes.",
+        "Una fotografía de archivo de 1993 conservada por el MIT documenta el local."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Depuis 1936, Les Négociants marque le carrefour de l’avenue Mohammed V et du boulevard Zerktouni. Rénové et relancé en café-restaurant, il propose désormais…",
+      "At the Mohammed V–Zerktouni junction since 1936, Les Négociants has been refurbished and relaunched as an all-day restaurant. Moroccan breakfasts and…",
+      "يشكل مقهى لي نيغوسيان منذ 1936 علامة عند تقاطع شارع محمد الخامس ومحمد الزرقطوني. بعد تجديده وإعادة افتتاحه كمقهى ومطعم، يقدم إفطاراً مغربياً وبرانشاً…",
+      "Desde 1936, Les Négociants ocupa el cruce de Mohammed V con Zerktouni. Renovado y relanzado como café-restaurante, sirve desayunos marroquíes, brunch y…"
+    ],
+    "reference": "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1390655-les-negociants.html"
   },
   {
     "name": "Amal – Centre Guéliz",
     "id": "4209997",
-    "address": "Rue Allal Ben Ahmed, Marrakech, Morocco",
-    "hours": "Friday 12:00-15:30, Monday 12:00-15:00, Saturday 12:00-15:00, Thursday 12:00-15:00, Tuesday 12:00-15:00, Wednesday 12:00-15:00",
-    "phone": "+212 5 24 44 68 96",
+    "address": "Angle rues Allal Ben Ahmed et Ibn Sina, quartier l’hôpital, Guéliz, Marrakech, Maroc",
+    "hours": "Monday 12:00-15:30, Tuesday 12:00-15:30, Wednesday 12:00-15:30, Thursday 12:00-15:30, Friday 12:00-15:30, Saturday 12:00-15:30",
+    "phone": "+212 524 446 896",
     "type": "socialrestaurant",
     "website": "https://www.amalnonprofit.org/fr/gueliz.html",
     "sourceType": "official",
-    "note": "Lunch restaurant run as a vocational training programme for women; seasonal Moroccan cooking."
+    "note": "Lunch restaurant run as a vocational training programme for women; seasonal Moroccan cooking.",
+    "email": "contact@amalnonprofit.org",
+    "closedDays": [
+      "Sunday"
+    ],
+    "officialHours": true,
+    "profileServices": [
+      "Déjeuner marocain • Cuisine de saison • Couscous du vendredi • Formation culinaire solidaire",
+      "Moroccan lunch • Seasonal cooking • Friday couscous • Social culinary training",
+      "غداء مغربي • أطباق موسمية • كسكس الجمعة • تكوين مهني تضامني",
+      "Almuerzo marroquí • Cocina de temporada • Cuscús del viernes • Formación culinaria social"
+    ],
+    "decisionFacts": [
+      [
+        "Déjeuner uniquement du lundi au samedi, 12h–15h30 ; fermé le dimanche.",
+        "Le vendredi, réserver de préférence : couscous aux sept légumes et forte affluence.",
+        "Les ateliers de cuisine réguliers et le brunch quotidien sont organisés au centre Amal Targa, une adresse distincte."
+      ],
+      [
+        "Lunch only Monday–Saturday, 12:00–15:30; closed Sunday.",
+        "Book ahead on Friday for seven-vegetable couscous, the busiest lunch.",
+        "Regular cooking classes and daily brunch take place at the separate Amal Targa centre."
+      ],
+      [
+        "الغداء فقط من الاثنين إلى السبت 12:00–15:30؛ مغلق الأحد.",
+        "يستحسن الحجز يوم الجمعة للكسكس بسبع خضر نظراً للإقبال.",
+        "دروس الطبخ المعتادة والبرانش اليومي في مركز أمل تاركة، وهو عنوان مختلف."
+      ],
+      [
+        "Solo almuerzos de lunes a sábado, 12:00–15:30; cerrado el domingo.",
+        "Conviene reservar el viernes para el cuscús de siete verduras, el servicio más concurrido.",
+        "Los cursos habituales de cocina y el brunch diario se celebran en el centro Amal Targa, otra dirección."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Ouvert en 2013, le restaurant Amal de Guéliz est aussi un lieu de formation professionnelle pour les femmes. Les apprenties et leurs formatrices préparent…",
+      "Opened in 2013, Amal's Guéliz restaurant also operates as a vocational training kitchen for women. Trainees and chefs prepare seasonal Moroccan lunches,…",
+      "افتتح مطعم أمل في كيليز سنة 2013 وهو أيضاً فضاء للتكوين المهني للنساء. تعد المتدربات والطاهيات يومياً غداءً مغربياً موسمياً يقدم في المطعم والحديقة، وتدعم…",
+      "Abierto en 2013, Amal Guéliz funciona también como cocina de formación profesional para mujeres. Las aprendices y cocineras preparan almuerzos marroquíes de…"
+    ],
+    "reference": "https://www.amalnonprofit.org/contact.html"
   },
   {
     "name": "Y’A HABBIBI MARRAKECH - Restaurant marocain",
     "id": "ChIJB8ctMADvrw0Rdl-WnxfgwQk",
     "address": "Imm Calavon angle rue Loubnane, Rue de la Liberté, Marrakech, Morocco",
-    "hours": "Friday 10:00-00:30, Monday 10:00-00:30, Saturday 10:00-00:30, Sunday 10:00-00:30, Thursday 10:00-00:30, Tuesday 10:00-00:30, Wednesday 10:00-00:30",
-    "phone": "+212 6 37 56 61 40",
-    "type": "moroccan"
+    "hours": "Monday 10:00-00:30, Tuesday 10:00-00:30, Wednesday 10:00-00:30, Thursday 10:00-00:30, Friday 10:00-00:30, Saturday 10:00-00:30, Sunday 10:00-00:30",
+    "phone": "+212 637 566 140",
+    "type": "moroccan",
+    "website": "https://ya-habbibi.com/",
+    "email": "contact@ya-habbibi.com",
+    "menu": "https://ya-habbibi.com/menu.html",
+    "officialHours": true,
+    "profileServices": [
+      "Cuisine marocaine et fusion • Brunch • Boissons sans alcool • Événements • Coworking à l’étage",
+      "Moroccan and fusion cuisine • Brunch • Alcohol-free drinks • Events • Upstairs coworking",
+      "مطبخ مغربي وعالمي • برانش • مشروبات غير كحولية • مناسبات • عمل مشترك بالطابق الأخير",
+      "Cocina marroquí y fusión • Brunch • Bebidas sin alcohol • Eventos • Coworking en la última planta"
+    ],
+    "decisionFacts": [
+      [
+        "Espace de travail au dernier étage, avec internet haut débit annoncé ; demander les conditions d’accès avant de s’installer.",
+        "L’équipe propose des menus personnalisés pour anniversaires, événements professionnels et privatisations.",
+        "La carte boissons comprend thés marocains, jus et mocktails."
+      ],
+      [
+        "Top-floor workspace advertises high-speed internet; ask about access arrangements before settling in.",
+        "Custom menus are offered for birthdays, corporate events and private bookings.",
+        "The drinks menu includes Moroccan tea, juices and mocktails."
+      ],
+      [
+        "فضاء العمل بالطابق الأخير مع إنترنت عالي السرعة معلن؛ تُستفسر شروط الدخول مسبقاً.",
+        "قوائم مخصصة لأعياد الميلاد والفعاليات المهنية والحجوزات الخاصة.",
+        "قائمة المشروبات تشمل الشاي المغربي والعصائر والموكتيلات."
+      ],
+      [
+        "Espacio de trabajo en la última planta con internet de alta velocidad anunciado; consulte las condiciones de acceso.",
+        "Ofrecen menús personalizados para cumpleaños, eventos empresariales y reservas privadas.",
+        "La carta de bebidas incluye té marroquí, zumos y cócteles sin alcohol."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "À l’angle de la rue de la Liberté et de la rue Loubnane, Ya Habbibi est une table familiale associant recettes marocaines et influences internationales. Le…",
+      "At Rue de la Liberté and Rue Loubnane, Ya Habbibi is a family-run restaurant combining Moroccan recipes with international influences. It serves brunch,…",
+      "عند تقاطع شارع الحرية وشارع لبنان، يقدم مطعم يا حبيبي العائلي وصفات مغربية بلمسات عالمية، مع البرانش والوجبات والمشروبات غير الكحولية. يوجد فضاء عمل مشترك…",
+      "En la esquina de Liberté con Loubnane, Ya Habbibi es un restaurante familiar que combina recetas marroquíes con influencias internacionales. Sirve brunch,…"
+    ],
+    "reference": "https://ya-habbibi.com/menu.html"
   },
   {
     "name": "Pensée Café & Restaurant",
     "id": "23802663",
     "address": "Stars Hotel & Spa, Angle rue sebou, Rue Ouadi Naffis, Marrakesh 40000, Morocco",
-    "hours": "Friday 07:00-00:30, Monday 07:00-00:30, Saturday 07:00-00:30, Sunday 07:00-00:30, Thursday 07:00-00:30, Tuesday 07:00-00:30, Wednesday 07:00-00:30",
-    "phone": "+212 6 63 30 89 77",
-    "type": "cafe"
+    "hours": "Monday 07:00-00:30, Tuesday 07:00-00:30, Wednesday 07:00-00:30, Thursday 07:00-00:30, Friday 07:00-00:30, Saturday 07:00-00:30, Sunday 07:00-00:30",
+    "phone": "+212 663 308 977",
+    "type": "cafe",
+    "website": "https://penseemarrakech.com/",
+    "email": "contact@penseemarrakech.com",
+    "menu": "https://penseemarrakech.com/menu/",
+    "officialHours": true,
+    "profileServices": [
+      "Café et terrasse • Cuisine halal • Buffets et brunch • Couscous du vendredi • Repas de groupe",
+      "Café and terrace • Halal food • Buffets and brunch • Friday couscous • Group dining",
+      "مقهى وشرفة • مطبخ حلال • بوفيهات وبرانش • كسكس الجمعة • وجبات جماعية",
+      "Café y terraza • Cocina halal • Bufés y brunch • Cuscús del viernes • Comidas de grupo"
+    ],
+    "decisionFacts": [
+      [
+        "Déjeuner en semaine 12h–16h avec plat servi à table et buffet d’entrées/desserts ; brunch samedi et dimanche 13h–15h30.",
+        "Buffet dîner tous les jours 20h–22h30 : tarif publié 150 DH adulte, 75 DH de 5 à 11 ans, gratuit avant 5 ans (boissons en supplément).",
+        "Couscous du vendredi : végétarien, poulet ou bœuf, portions individuelles ou à partager.",
+        "Entrée, places assises et toilettes annoncées accessibles en fauteuil roulant ; groupes sur réservation."
+      ],
+      [
+        "Weekday lunch 12:00–16:00 combines a table-served main with starter/dessert buffet; weekend brunch 13:00–15:30.",
+        "Daily dinner buffet 20:00–22:30: published price MAD 150 adult, 75 age 5–11, free under 5 (drinks extra).",
+        "Friday couscous: vegetable, chicken or beef, individual or sharing portions.",
+        "Entrance, seating and toilets are advertised as wheelchair accessible; group bookings available."
+      ],
+      [
+        "الغداء أيام العمل 12:00–16:00 يجمع طبقاً رئيسياً وبوفيه مقبلات وحلويات؛ برانش نهاية الأسبوع 13:00–15:30.",
+        "بوفيه العشاء يومياً 20:00–22:30: السعر المنشور 150 درهماً للبالغ و75 للأطفال 5–11 سنة ومجاناً دون الخامسة (المشروبات إضافية).",
+        "كسكس الجمعة بالخضر أو الدجاج أو اللحم، فردي أو للمشاركة.",
+        "المدخل والمقاعد والمراحيض معلنة متاحة للكراسي المتحركة؛ حجز المجموعات ممكن."
+      ],
+      [
+        "Comida entre semana 12:00–16:00 con plato servido y bufé de entrantes/postres; brunch de fin de semana 13:00–15:30.",
+        "Bufé cena diario 20:00–22:30: tarifa publicada 150 MAD adulto, 75 de 5 a 11 años, gratuito menores de 5 (bebidas aparte).",
+        "Cuscús del viernes de verduras, pollo o ternera, individual o para compartir.",
+        "Entrada, asientos y aseos anunciados como accesibles en silla de ruedas; reservas de grupos disponibles."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au rez-de-chaussée du Stars Hotel, Pensée reçoit aussi les visiteurs extérieurs. Salle et terrasse accueillent café, petits-déjeuners buffet, tajines,…",
+      "At street level in Stars Hotel, Pensée welcomes non-residents as well as hotel guests. Its dining room and terrace serve coffee, breakfast buffets, tagines,…",
+      "يقع مطعم بينسيه بالطابق الأرضي لفندق ستارز ويستقبل الزوار أيضاً. يقدم في القاعة والشرفة القهوة وبوفيه الإفطار والطواجن والبيتزا وأطباق القائمة، مع عروض…",
+      "En la planta baja de Stars Hotel, Pensée recibe también a clientes no alojados. Salón y terraza ofrecen café, bufé de desayuno, tajines, pizzas y platos a…"
+    ],
+    "reference": "https://penseemarrakech.com/questions-frequentes/"
   },
   {
     "name": "Stars Hotel & Spa",
     "id": "21289829",
-    "address": "Angle rue Sebou et rue Oued Nfis, Marrakech, Morocco",
-    "phone": "+212 5 24 43 72 76",
+    "address": "Angle rue Sebou et rue Oued Nfis, Guéliz, Marrakech 40000, Maroc",
+    "phone": "+212 660 787 763",
     "type": "hotelspa",
-    "website": "https://www.starshotelmarrakech.com/contact/",
+    "website": "https://www.starshotelmarrakech.com/",
     "sourceType": "official",
     "note": "Reception 24 hours; check-in from 15:00, check-out before 12:00.",
-    "hours": null
+    "email": "resa@starshotelmarrakech.com",
+    "hoursLabel": [
+      "Réception et arrivée",
+      "Reception and check-in",
+      "الاستقبال وتسجيل الوصول",
+      "Recepción y entrada"
+    ],
+    "hoursNote": [
+      "Réception 24h/24. Arrivée dès 15h, départ avant midi.",
+      "24-hour reception. Check-in from 15:00, check-out before noon.",
+      "الاستقبال على مدار الساعة. الوصول ابتداءً من الثالثة بعد الظهر والمغادرة قبل الظهر.",
+      "Recepción 24 horas. Entrada desde las 15:00 y salida antes del mediodía."
+    ],
+    "profileServices": [
+      "Chambres et suites • Restaurant Pensée • Hammam et soins Orélia • Réception permanente",
+      "Rooms and suites • Pensée restaurant • Orélia hammam and treatments • 24-hour reception",
+      "غرف وأجنحة • مطعم Pensée • حمام وعلاجات Orélia • استقبال على مدار الساعة",
+      "Habitaciones y suites • Restaurante Pensée • Hammam y tratamientos Orélia • Recepción permanente"
+    ],
+    "decisionFacts": [
+      [
+        "Balcon : supérieure de 27 m² ou deluxe de 40 m² ; la double classique n’en a pas.",
+        "Petit-déjeuner buffet inclus, de 7h à 10h30 ; demi-pension avec dîner buffet (boissons en supplément).",
+        "Piscine extérieure en travaux du 1er décembre 2026 au 31 janvier 2027 inclus ; bassin intérieur Orélia selon le soin réservé, en supplément.",
+        "Ascenseur et chambres adaptées sur demande ; lit bébé selon disponibilité."
+      ],
+      [
+        "Balcony choices: 27 m² superior or 40 m² deluxe; standard double has no balcony.",
+        "Buffet breakfast included, 07:00–10:30; half board adds buffet dinner, drinks extra.",
+        "Outdoor rooftop pool closed for works 1 December 2026 through 31 January 2027; Orélia indoor pool access depends on the paid treatment booked.",
+        "Lift and adapted rooms on request; cot subject to availability."
+      ],
+      [
+        "لشرفة خاصة: الغرفة العليا 27 م² أو الديلوكس 40 م²؛ المزدوجة العادية دون شرفة.",
+        "إفطار بوفيه مشمول من 7 إلى 10:30؛ نصف الإقامة يشمل عشاء البوفيه دون المشروبات.",
+        "المسبح الخارجي على السطح مغلق للأشغال من 1 ديسمبر 2026 إلى 31 يناير 2027؛ دخول مسبح Orélia الداخلي حسب العلاج المدفوع المحجوز.",
+        "مصعد وغرف مهيأة عند الطلب؛ سرير رضيع حسب التوفر."
+      ],
+      [
+        "Con balcón: superior de 27 m² o deluxe de 40 m²; la doble básica no tiene balcón.",
+        "Desayuno bufé incluido, 7:00–10:30; media pensión con cena bufé, bebidas aparte.",
+        "Piscina exterior de la azotea cerrada por obras del 1 de diciembre de 2026 al 31 de enero de 2027; acceso a la interior de Orélia según tratamiento de pago reservado.",
+        "Ascensor y habitaciones adaptadas bajo petición; cuna sujeta a disponibilidad."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "À l’angle des rues Sebou et Oued Nfis, cet hôtel quatre étoiles réunit 44 chambres et suites, le restaurant Pensée et le spa Orélia. Les chambres vont de la…",
+      "On the corner of Rue Sebou and Rue Oued Nfis, this four-star hotel combines 44 rooms and suites with Pensée restaurant and Orélia spa. Accommodation ranges…",
+      "يقع هذا الفندق المصنف أربع نجوم عند تقاطع شارعي سبو ووادي النفيس، ويضم 44 غرفة وجناحاً ومطعم Pensée ومنتجع Orélia الصحي. تتنوع الغرف بين المزدوجة دون شرفة…",
+      "En la esquina de las calles Sebou y Oued Nfis, este hotel de cuatro estrellas reúne 44 habitaciones y suites, el restaurante Pensée y el spa Orélia. Hay…"
+    ],
+    "reference": "https://www.starshotelmarrakech.com/contact/"
   },
   {
     "name": "Diwane Hotel & Spa",
     "id": "503024",
-    "address": "24 Rue Yougoslavie, Marrakech 40000, Morocco",
-    "phone": "+212 5 24 43 22 16",
+    "address": "24 rue Yougoslavie, Guéliz, Marrakech 40000, Maroc",
+    "phone": "+212 524 432 216",
     "type": "hotelspa",
-    "hours": null,
     "website": "https://diwane-hotel.com/",
-    "sourceType": "official"
+    "sourceType": "official",
+    "email": "reservation@diwane-hotel.com",
+    "hoursLabel": [
+      "Horaires des restaurants",
+      "Restaurant service times",
+      "مواعيد المطاعم",
+      "Horarios de restaurante"
+    ],
+    "hoursNote": [
+      "Restaurant Diwane : petit-déjeuner 7h–10h30, dîner 19h–22h30.",
+      "Diwane restaurant: breakfast 07:00–10:30, dinner 19:00–22:30.",
+      "مطعم ديوان: الإفطار 7:00–10:30 والعشاء 19:00–22:30.",
+      "Restaurante Diwane: desayuno 7:00–10:30 y cena 19:00–22:30."
+    ],
+    "profileServices": [
+      "Chambres et suites • Piscine • Trois restaurants • Hammams et massages • Transferts",
+      "Rooms and suites • Pool • Three restaurants • Hammams and massages • Transfers",
+      "غرف وأجنحة • مسبح • ثلاثة مطاعم • حمامات وتدليك • خدمات النقل",
+      "Habitaciones y suites • Piscina • Tres restaurantes • Hammams y masajes • Traslados"
+    ],
+    "decisionFacts": [
+      [
+        "La Coupole propose notamment pizzas au feu de bois, pâtes, grillades et poissons ; OKA Sushi propose sushis et sashimis.",
+        "Certaines catégories premium disposent d’une terrasse privée et d’un jacuzzi ; vérifier la catégorie lors de la réservation.",
+        "Le spa offre des hammams individuels, distincts des salles de massage."
+      ],
+      [
+        "La Coupole serves wood-fired pizza, pasta, grilled dishes and fish; OKA Sushi offers sushi and sashimi.",
+        "Some premium room categories include a private terrace and jacuzzi; select the relevant room when booking.",
+        "Individual hammams are separate from the spa's massage rooms."
+      ],
+      [
+        "يقدم لا كوبول البيتزا المخبوزة بالحطب والمعكرونة والمشاوي والأسماك؛ ويقدم OKA السوشي والساشيمي.",
+        "تتوفر بعض الفئات الممتازة على شرفة خاصة وجاكوزي؛ اختر الفئة المناسبة عند الحجز.",
+        "الحمامات الفردية منفصلة عن غرف التدليك في المركز الصحي."
+      ],
+      [
+        "La Coupole ofrece pizzas al horno de leña, pasta, parrilla y pescado; OKA Sushi sirve sushi y sashimi.",
+        "Algunas categorías superiores incluyen terraza privada y jacuzzi; conviene seleccionar la categoría correspondiente al reservar.",
+        "Los hammams individuales están separados de las cabinas de masaje."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Le Diwane occupe le numéro 24 de la rue Yougoslavie. Cet hôtel quatre étoiles associe chambres et suites d’inspiration marocaine, piscine et trois…",
+      "Diwane is a four-star hotel at 24 Rue Yougoslavie with Moroccan-inspired rooms and suites, a swimming pool and three dining venues. Diwane restaurant serves…",
+      "يقع فندق ديوان ذو الأربع نجوم في رقم 24 بشارع يوغوسلافيا. يجمع بين غرف وأجنحة بطابع مغربي ومسبح وثلاثة مطاعم: ديوان للبوفيه، ولا كوبول للأطباق قرب الفناء…",
+      "Diwane es un hotel de cuatro estrellas en el número 24 de la calle Yougoslavie, con habitaciones y suites de inspiración marroquí, piscina y tres…"
+    ],
+    "reference": "https://diwane-hotel.com/restaurant"
   },
   {
     "name": "Bab Hotel",
     "id": "1480453",
     "address": "Angle boulevard Mansour Eddahbi et rue Mohammed El Beqal, Marrakech, Morocco",
-    "phone": "+212 5 24 43 52 50",
+    "phone": "+212 524 435 250",
     "type": "boutiquehotel",
-    "hours": null,
     "website": "https://www.babhotelmarrakech.ma/",
-    "sourceType": "official"
+    "sourceType": "official",
+    "email": "reservation@babhotelmarrakech.ma",
+    "hoursLabel": [
+      "Réception",
+      "Reception",
+      "الاستقبال",
+      "Recepción"
+    ],
+    "hoursNote": [
+      "Réception 24h/24, tous les jours.",
+      "Reception open 24 hours daily.",
+      "الاستقبال على مدار الساعة يومياً.",
+      "Recepción abierta las 24 horas todos los días."
+    ],
+    "profileServices": [
+      "Chambres deluxe et suites • Restaurant et Sky-Bar • Piscine • Hammam, massages et soins • Bab Store",
+      "Deluxe rooms and suites • Restaurant and Sky-Bar • Pool • Hammam, massages and beauty treatments • Bab Store",
+      "غرف ديلوكس وأجنحة • مطعم وبار على السطح • مسبح • حمام وتدليك وعلاجات • متجر Bab",
+      "Habitaciones deluxe y suites • Restaurante y Sky-Bar • Piscina • Hammam, masajes y tratamientos • Bab Store"
+    ],
+    "decisionFacts": [
+      [
+        "L’hôtel annonce des chambres adaptées et des accès sans obstacles ; préciser ses besoins à la réservation.",
+        "Le Sky-Bar est situé au-dessus des toits de Marrakech ; le magasin d’artisanat est à l’entrée.",
+        "Accueil permanent avec bagagerie, conciergerie et change ; l’établissement propose également des possibilités de parking et de transfert."
+      ],
+      [
+        "The hotel advertises adapted rooms and step-free routes; specify accessibility requirements when booking.",
+        "Sky-Bar overlooks the city's rooftops; the craft shop sits at the entrance.",
+        "24-hour desk with luggage storage, concierge and currency exchange; parking and transfer options are also advertised."
+      ],
+      [
+        "يعلن الفندق عن غرف مهيأة وممرات دون عوائق؛ ينبغي تحديد احتياجات الولوج عند الحجز.",
+        "يقع Sky-Bar فوق أسطح المدينة، ومتجر الحرف عند مدخل الفندق.",
+        "استقبال دائم مع حفظ الأمتعة والكونسيرج والصرف؛ تتوفر أيضاً خيارات للمواقف والنقل."
+      ],
+      [
+        "El hotel anuncia habitaciones adaptadas y accesos sin barreras; conviene concretar las necesidades al reservar.",
+        "Sky-Bar está sobre los tejados de la ciudad y la tienda de artesanía en la entrada.",
+        "Recepción permanente con consigna, conserjería y cambio de moneda; también anuncia opciones de aparcamiento y traslado."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "À l’angle du boulevard El Mansour Eddahbi et de la rue Mohammed El Beqal, le Bab Hotel est un boutique-hôtel de Guéliz. Il propose chambres deluxe et…",
+      "At the corner of Boulevard El Mansour Eddahbi and Rue Mohammed El Beqal, Bab is a boutique hotel with deluxe rooms and suites, including a 39 m² junior…",
+      "يقع فندق باب البوتيكي عند تقاطع شارع المنصور الذهبي وشارع محمد البقال. يوفر غرف ديلوكس وأجنحة منها جناح جونيور بمساحة 39 م²، ويضم مطعماً وباراً على السطح…",
+      "En la esquina del bulevar El Mansour Eddahbi con la calle Mohammed El Beqal, Bab es un hotel boutique de Guéliz con habitaciones deluxe y suites, entre…"
+    ],
+    "reference": "https://babhotelmarrakech.ma/rooms"
   },
   {
     "name": "Hôtel et appart hôtel Les Ambassadeurs Marrakech",
     "id": "10171240",
-    "address": "Avenue Mohamed V Angle Bld Al Khattabi et, Rue Ibn Aicha، Marrakesh 40000, Morocco",
-    "phone": "+212 5 24 45 64 50",
+    "address": "2 avenue Mohammed V, angle boulevard Abdelkrim El Khattabi et rue Ibn Aïcha, Guéliz, Marrakech 40000, Maroc",
+    "phone": "+212 524 456 450",
     "type": "aparthotel",
-    "hours": null
+    "hoursLabel": [
+      "Arrivée et départ",
+      "Check-in and check-out",
+      "تسجيل الوصول والمغادرة",
+      "Entrada y salida"
+    ],
+    "hoursNote": [
+      "Horaires indiqués sur la fiche hôtelière : arrivée à 15h, départ à midi ; confirmer lors de la réservation.",
+      "Hotel listing indicates check-in at 15:00 and check-out at noon; confirm when booking.",
+      "تشير بيانات الفندق إلى الوصول الساعة الثالثة والمغادرة عند الظهر؛ يُؤكد ذلك عند الحجز.",
+      "La ficha hotelera indica entrada a las 15:00 y salida al mediodía; confirme al reservar."
+    ],
+    "profileServices": [
+      "Hôtel et appartements • Kitchenettes selon catégorie • Restaurant • Piscine extérieure",
+      "Hotel and apartments • Kitchenettes by category • Restaurant • Outdoor pool",
+      "فندق وشقق • مطابخ صغيرة حسب الفئة • مطعم • مسبح خارجي",
+      "Hotel y apartamentos • Cocina pequeña según categoría • Restaurante • Piscina exterior"
+    ],
+    "decisionFacts": [
+      [
+        "Choisir la formule appartement plutôt que la simple chambre pour disposer d’une kitchenette ; équipements précis selon la catégorie.",
+        "Le type d’appartement sénior est annoncé à 60 m² sur une plateforme de réservation.",
+        "La disponibilité de la piscine extérieure peut varier selon la saison ; vérifier à la réservation."
+      ],
+      [
+        "Choose the apartment category rather than room-only accommodation for a kitchenette; equipment varies by unit.",
+        "One booking platform lists a 60 m² senior apartment category.",
+        "Outdoor pool availability may vary seasonally; check with the hotel when booking."
+      ],
+      [
+        "للحصول على مطبخ صغير يُختار نوع الشقة وليس الغرفة العادية؛ تختلف التجهيزات حسب الفئة.",
+        "تعرض إحدى منصات الحجز شقة سينيور بمساحة 60 م².",
+        "قد يختلف توفر المسبح الخارجي حسب الموسم؛ يُستفسر عنه عند الحجز."
+      ],
+      [
+        "Elija apartamento en lugar de habitación si necesita cocina pequeña; el equipamiento depende de la categoría.",
+        "Una plataforma de reservas anuncia un apartamento sénior de 60 m².",
+        "La disponibilidad de la piscina exterior puede variar por temporada; consulte al reservar."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Au croisement de l’avenue Mohammed V, du boulevard Abdelkrim El Khattabi et de la rue Ibn Aïcha, Les Ambassadeurs propose un hébergement hôtelier et des…",
+      "At the junction of Avenue Mohammed V, Boulevard Abdelkrim El Khattabi and Rue Ibn Aïcha, Les Ambassadeurs offers hotel accommodation and apartments.…",
+      "يقع فندق وشقق ليزامباسادور عند تقاطع شارع محمد الخامس وعبد الكريم الخطابي وشارع ابن عائشة. يجمع بين غرف فندقية وشقق تتضمن مطبخاً صغيراً وثلاجة وفضاء جلوس،…",
+      "En el cruce de Mohammed V, Abdelkrim El Khattabi e Ibn Aïcha, Les Ambassadeurs ofrece alojamiento hotelero y apartamentos. Las ofertas del apartahotel…"
+    ],
+    "reference": "https://www.expedia.fr/Marrakech-Hotel-Les-Ambassadeurs-Appart-Hotel.h18114379.Description-Hotel"
   },
   {
     "name": "AyaSuites",
     "id": "34047735",
-    "address": "Rue Abi Hanifa, Marrakech, Morocco",
-    "phone": "+212 5 24 44 83 68",
+    "address": "Rue Abi Hanifa, Marrakech 40000, Maroc",
+    "phone": "+212 524 448 368",
     "type": "aparthotel",
-    "website": "https://ayasuites.com/contact/",
+    "website": "https://ayasuites.com/",
     "sourceType": "official",
     "email": "contact@ayasuites.ma",
     "note": "Private apartments and boutique-hotel services.",
-    "hours": null
+    "hoursLabel": [
+      "Réception et séjour",
+      "Reception and stay",
+      "الاستقبال والإقامة",
+      "Recepción y estancia"
+    ],
+    "hoursNote": [
+      "Conciergerie annoncée 24h/24 ; horaires d’arrivée et de départ selon la réservation.",
+      "Concierge advertised as available 24/7; see booking terms for check-in and check-out.",
+      "خدمة الكونسيرج معلنة على مدار الساعة؛ أوقات الوصول والمغادرة حسب الحجز.",
+      "Conserjería anunciada las 24 horas; entrada y salida según reserva."
+    ],
+    "profileServices": [
+      "Appartements équipés • Ménage et conciergerie • Wi-Fi • Parking sécurisé annoncé • Réunions professionnelles",
+      "Equipped apartments • Housekeeping and concierge • Wi-Fi • Advertised secure parking • Business meetings",
+      "شقق مجهزة • تنظيف وكونسيرج • واي فاي • موقف آمن معلن • اجتماعات مهنية",
+      "Apartamentos equipados • Limpieza y conserjería • Wi-Fi • Aparcamiento vigilado anunciado • Reuniones profesionales"
+    ],
+    "decisionFacts": [
+      [
+        "Les catégories supérieure, suite, familiale et deluxe sont présentées avec deux chambres séparées, salon et lave-linge ; vérifier le plan du logement choisi.",
+        "Une cuisine équipée permet de préparer ses repas, particulièrement utile pour un séjour en famille ou de plusieurs jours.",
+        "Pour un séminaire, le site annonce matériel audiovisuel et organisation de réunions ; modalités et capacité sur devis."
+      ],
+      [
+        "Superior, suite, family and deluxe categories are advertised with two separate bedrooms, living room and washing machine; check the selected unit layout.",
+        "Equipped kitchen supports self-catering, useful for families and longer stays.",
+        "For meetings, audiovisual equipment and event arrangements are offered; capacity and conditions by quotation."
+      ],
+      [
+        "يعرض الموقع الفئات العليا والسويت والعائلية والديلوكس بغرفتي نوم منفصلتين وصالون وغسالة؛ يُراجع مخطط الشقة المختارة.",
+        "يسمح المطبخ المجهز بإعداد الوجبات وهو عملي للعائلات والإقامات الطويلة.",
+        "للندوات يوفر المكان معدات سمعية بصرية وتنظيم الاجتماعات؛ تُحدد السعة والشروط بعرض سعر."
+      ],
+      [
+        "Las categorías superior, suite, familiar y deluxe se anuncian con dos dormitorios separados, salón y lavadora; compruebe la distribución elegida.",
+        "La cocina equipada permite preparar comidas, algo práctico para familias y estancias largas.",
+        "Para reuniones ofrecen equipos audiovisuales y organización; capacidad y condiciones mediante presupuesto."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "AyaSuites est un appart-hôtel situé entre Guéliz et l’Hivernage, rue Abi Hanifa selon son site. Ses appartements et suites proposent des espaces de vie…",
+      "AyaSuites is an aparthotel between Guéliz and Hivernage, listed by its own site on Rue Abi Hanifa. Its apartments and suites combine independent living…",
+      "يقع آيا سويتس بين كيليز والحي الشتوي في شارع أبي حنيفة وفق موقعه الرسمي. تجمع شققه وأجنحته بين فضاء معيشة مستقل ومطبخ مجهز وخدمات التنظيف والكونسيرج. كما…",
+      "AyaSuites es un apartahotel entre Guéliz y Hivernage, situado según su web en la calle Abi Hanifa. Sus apartamentos y suites ofrecen estancias…"
+    ],
+    "reference": "https://ayasuites.com/appartements-et-suites/"
   },
   {
     "name": "Ari boutique hôtel",
     "id": "25180443",
-    "address": "Ari boutique Hôtel, Propriété Suzzane, Bd Moulay Rachid, Marrakech 40000, Morocco",
-    "phone": "+212 5 24 33 90 90",
+    "address": "4B boulevard Moulay Rachid, Guéliz, Marrakech, Maroc",
+    "phone": "+212 524 339 090",
     "type": "boutiquehotel",
-    "hours": null,
     "website": "https://ari-hotel.com/",
-    "sourceType": "official"
+    "sourceType": "official",
+    "email": "contact@ari-hotel.com",
+    "hoursLabel": [
+      "Arrivée et départ",
+      "Check-in and check-out",
+      "تسجيل الوصول والمغادرة",
+      "Entrada y salida"
+    ],
+    "hoursNote": [
+      "Consulter les conditions de la réservation pour les heures d’arrivée et de départ.",
+      "See the booking conditions for check-in and check-out times.",
+      "تُراجع شروط الحجز لمعرفة أوقات الوصول والمغادرة.",
+      "Consulte las condiciones de reserva para los horarios de entrada y salida."
+    ],
+    "profileServices": [
+      "Chambres et suites • Nola by Ari • Piscine extérieure • Salle de réunion • Parking",
+      "Rooms and suites • Nola by Ari • Outdoor pool • Meeting room • Parking",
+      "غرف وأجنحة • Nola by Ari • مسبح خارجي • قاعة اجتماعات • موقف سيارات",
+      "Habitaciones y suites • Nola by Ari • Piscina exterior • Sala de reuniones • Aparcamiento"
+    ],
+    "decisionFacts": [
+      [
+        "Double supérieure de 31 m², jusqu’à trois personnes, avec coin bureau ; suite junior avec balcon disponible.",
+        "L’hôtel est commercialisé comme réservé aux adultes sur son moteur de réservation ; confirmer l’âge minimum avant de réserver.",
+        "Une salle de réunion est proposée pour les événements professionnels, sur devis."
+      ],
+      [
+        "31 m² superior double accommodates up to three guests and has a desk; junior suite with balcony is available.",
+        "The hotel's booking engine markets it as adults-only; confirm the minimum age before booking.",
+        "A meeting room is available for business events by quotation."
+      ],
+      [
+        "الغرفة المزدوجة العليا 31 م² تتسع لثلاثة أشخاص وتضم مكتباً؛ يتوفر جناح جونيور بشرفة.",
+        "تُسوق منصة الحجز الفندق باعتباره مخصصاً للبالغين؛ يُستحسن تأكيد الحد الأدنى للعمر.",
+        "تتوفر قاعة اجتماعات للفعاليات المهنية وفق عرض سعر."
+      ],
+      [
+        "La doble superior de 31 m² admite hasta tres huéspedes y cuenta con escritorio; hay suite junior con balcón.",
+        "El motor de reservas lo comercializa como solo para adultos; confirme la edad mínima antes de reservar.",
+        "La sala de reuniones se ofrece para eventos profesionales mediante presupuesto."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Face au Ciné Palace, sur le boulevard Moulay Rachid, Ari Boutique Hotel propose quatre catégories de chambres et suites, avec une option junior prolongée…",
+      "Opposite Ciné Palace on Boulevard Moulay Rachid, Ari Boutique Hotel offers four room and suite categories, including a junior suite with a balcony. Nola by…",
+      "يقع فندق آري البوتيكي مقابل سينما بالاس في شارع مولاي رشيد، ويوفر أربع فئات من الغرف والأجنحة منها جناح جونيور بشرفة. يقدم Nola by Ari الإفطار والبرانش…",
+      "Frente al Ciné Palace, en el bulevar Moulay Rachid, Ari Boutique Hotel dispone de cuatro categorías de habitaciones y suites, incluida una junior con…"
+    ],
+    "reference": "https://ari-hotel.com/contact.html"
   },
   {
     "name": "Fashion Hotel",
     "id": "649946",
-    "address": "45 avenue Hassan II, Marrakech, Morocco",
-    "phone": "+212 5 24 43 43 26",
+    "address": "45 avenue Hassan II, Guéliz, Marrakech 40000, Maroc",
+    "phone": "+212 524 434 326",
     "type": "hotelspa",
-    "website": "https://fashionhotel.ma/en/services-conciergerie/",
+    "website": "https://fashionhotel.ma/",
     "sourceType": "official",
     "note": "Hotel concierge, transfers and excursions.",
-    "hours": null
+    "email": "contact@fashionhotel.ma",
+    "hoursLabel": [
+      "Réception",
+      "Reception",
+      "الاستقبال",
+      "Recepción"
+    ],
+    "hoursNote": [
+      "Réception 24h/24.",
+      "24-hour reception.",
+      "الاستقبال على مدار الساعة.",
+      "Recepción 24 horas."
+    ],
+    "profileServices": [
+      "Chambres et suites • Restaurant Chouchou • Rooftop et piscine • Hammam et soins • Conciergerie",
+      "Rooms and suites • Chouchou restaurant • Rooftop and pool • Hammam and treatments • Concierge",
+      "غرف وأجنحة • مطعم شوشو • مسبح وبار على السطح • حمام وعلاجات • كونسيرج",
+      "Habitaciones y suites • Restaurante Chouchou • Azotea y piscina • Hammam y tratamientos • Conserjería"
+    ],
+    "decisionFacts": [
+      [
+        "Les chambres standard sont proposées avec lit king-size ; les catégories triple et familiale permettent d’adapter la réservation au nombre de voyageurs.",
+        "Le rooftop réunit piscine et bar ; accès et conditions à vérifier selon le type de réservation.",
+        "Les séminaires et réunions sont organisés avec Aya Suites, à quelques minutes à pied ; les espaces de réunion ne sont pas présentés comme une salle interne au Fashion Hotel."
+      ],
+      [
+        "Standard rooms are offered with a king-size bed; triple and family categories accommodate different group sizes.",
+        "The rooftop combines pool and bar; access conditions depend on arrangements with the hotel.",
+        "Seminars and meetings use a partnership with Aya Suites a short walk away, rather than a claimed in-house conference room."
+      ],
+      [
+        "تُعرض الغرف العادية بسرير كبير؛ وتتوفر فئات ثلاثية وعائلية وفق عدد المسافرين.",
+        "يجمع السطح بين المسبح والبار؛ تُراجع شروط الدخول حسب الحجز.",
+        "تُنظم الندوات والاجتماعات بالشراكة مع آيا سويتس القريب مشياً، وليس في قاعة داخلية مؤكدة في فندق فاشن."
+      ],
+      [
+        "Las estándar se ofrecen con cama king-size; hay categorías triples y familiares según el número de viajeros.",
+        "En la azotea hay piscina y bar; las condiciones de acceso se consultan con el hotel.",
+        "Los seminarios se realizan en colaboración con Aya Suites, a pocos minutos a pie, no en una sala propia confirmada del Fashion Hotel."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Sur l’avenue Hassan II, à proximité de la gare, Fashion Hotel est un hôtel boutique trois étoiles proposant chambres standard, triples, familiales et…",
+      "On Avenue Hassan II near the railway station, Fashion Hotel is a three-star boutique hotel with standard, triple and family rooms and suites. Chouchou…",
+      "يقع فندق فاشن البوتيكي المصنف ثلاث نجوم في شارع الحسن الثاني قرب محطة القطار، ويقدم غرفاً عادية وثلاثية وعائلية وأجنحة. يركز مطعم شوشو على المنتجات المحلية…",
+      "En la avenida Hassan II, cerca de la estación ferroviaria, Fashion Hotel es un hotel boutique de tres estrellas con habitaciones estándar, triples,…"
+    ],
+    "reference": "https://fashionhotel.ma/contact/"
   },
   {
     "name": "Hôtel Racine",
     "id": "10351177",
-    "address": "Angle rue Oum Errabia et rue Ibn Atya, Marrakech, Morocco",
-    "hours": "Friday open 24 hours, Monday open 24 hours, Saturday open 24 hours, Sunday open 24 hours, Thursday open 24 hours, Tuesday open 24 hours, Wednesday open 24 hours",
-    "phone": "+212 5 24 37 92 21",
-    "type": "hotel"
+    "address": "Angle avenue Oum Rabiaa et rue Ibn Atia, Guéliz, Marrakech 40000, Maroc",
+    "phone": "+212 524 379 221",
+    "type": "hotel",
+    "email": "reservation.marrakech@hotelracine.ma",
+    "hoursLabel": [
+      "Arrivée et départ",
+      "Check-in and check-out",
+      "تسجيل الوصول والمغادرة",
+      "Entrada y salida"
+    ],
+    "hoursNote": [
+      "Les horaires d’arrivée et de départ figurent dans les conditions de réservation.",
+      "Check-in and check-out times are specified in booking terms.",
+      "تحدد شروط الحجز أوقات الوصول والمغادرة.",
+      "Los horarios de entrada y salida figuran en las condiciones de reserva."
+    ],
+    "profileServices": [
+      "Chambres et suites • Restaurant • Piscine sur le toit • Hammam et sauna • Salle de sport",
+      "Rooms and suites • Restaurant • Rooftop pool • Hammam and sauna • Fitness room",
+      "غرف وأجنحة • مطعم • مسبح على السطح • حمام وساونا • قاعة رياضة",
+      "Habitaciones y suites • Restaurante • Piscina en la azotea • Hammam y sauna • Gimnasio"
+    ],
+    "decisionFacts": [
+      [
+        "Le secteur permet de rejoindre à pied Marrakech Plaza et Carré Eden.",
+        "La piscine est en extérieur sur le toit ; le hammam et les soins relèvent de l’espace bien-être.",
+        "Des chambres et suites sont proposées ; vérifier le type de couchage et les éventuels suppléments avant réservation."
+      ],
+      [
+        "Marrakech Plaza and Carré Eden are both within walking distance.",
+        "The outdoor pool is on the roof; hammam and treatments are part of the wellness facilities.",
+        "Rooms and suites are listed; check the bedding configuration and any extra charges before booking."
+      ],
+      [
+        "يمكن الوصول مشياً إلى مراكش بلازا وكاري إيدن.",
+        "المسبح الخارجي على السطح، والحمام والعلاجات ضمن مرافق العناية.",
+        "تتوفر غرف وأجنحة؛ يُراجع نوع الأسرة وأي رسوم إضافية قبل الحجز."
+      ],
+      [
+        "Marrakech Plaza y Carré Eden quedan a distancia a pie.",
+        "La piscina exterior está en la azotea; el hammam y los tratamientos forman parte del área de bienestar.",
+        "Hay habitaciones y suites; compruebe la distribución de camas y posibles suplementos."
+      ]
+    ],
+    "profileReviewed": "2026-12-23",
+    "profileMeta": [
+      "Situé à l’angle de l’avenue Oum Rabiaa et de la rue Ibn Atia, près de Marrakech Plaza, l’hôtel Racine propose des chambres et suites climatisées, un…",
+      "At the corner of Avenue Oum Rabiaa and Rue Ibn Atia, near Marrakech Plaza, Hôtel Racine offers air-conditioned rooms and suites, an international restaurant…",
+      "يقع فندق راسين عند تقاطع شارع أم الربيع وشارع ابن عطية قرب مراكش بلازا. يوفر غرفاً وأجنحة مكيفة ومطعماً للمأكولات العالمية ومسبحاً خارجياً على السطح. تشمل…",
+      "En la esquina de Oum Rabiaa con Ibn Atia, cerca de Marrakech Plaza, Hôtel Racine ofrece habitaciones y suites climatizadas, restaurante de cocina…"
+    ],
+    "reference": "https://www.booking.com/hotel/ma/racine.fr.html"
   },
   {
     "name": "Librairie Booklore - Marrakech",
