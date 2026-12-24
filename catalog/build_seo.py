@@ -1,0 +1,268 @@
+"""Generate canonical, localized Guéliz category routes at deploy time.
+
+Source HTML remains in public/ in Git; Render runs this on a fresh checkout.
+No content is removed from the source repository. Legacy profile URLs remain
+working through instantaneous HTML redirects (canonical targets included).
+"""
+from pathlib import Path
+import json,re,html,unicodedata,os,urllib.parse,xml.etree.ElementTree as ET
+ROOT=Path(__file__).resolve().parent.parent
+OUT=ROOT/'public'
+ORIGIN=os.environ.get('GUELIZ_CANONICAL_ORIGIN','https://gueliz-marrakech.onrender.com').rstrip('/')
+OLD_ORIGIN='https://gueliz-marrakech.onrender.com'
+LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablissement','place','makan','establecimiento']
+DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
+from locales import T
+data=json.loads((ROOT/'catalog/establishments.json').read_text())
+hotelinfo=json.loads((ROOT/'catalog/hotel-info.json').read_text())
+def slug(x):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',x).encode('ascii','ignore').decode().lower()).strip('-')
+def esc(x):return html.escape(str(x),quote=True)
+def js(o):return json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+def path_url(j,k):return '/'+PREFIX[j]+k+'/'
+def file(u):return OUT/u.lstrip('/')/'index.html'
+def write(u,s):p=file(u);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s)
+def read(u):return file(u).read_text()
+def old(j,d):return path_url(j,OLD_PROFILE[j]+'/'+d['slug'])
+# Specific categories support real discovery, not thin pages for individual subtypes.
+C={
+ 'hotel':(['hotels','hotels','fanadiq','hoteles'],['Hôtels à Guéliz, Marrakech','Hotels in Guéliz, Marrakech','فنادق كيليز، مراكش','Hoteles en Guéliz, Marrakech'],['Hôtels','Hotels','فنادق','Hoteles'],['Hôtels, boutiques-hôtels et appart-hôtels du quartier. Comparez les catégories, chambres, piscines et services, puis situez chaque adresse par rapport aux principaux repères de Marrakech.','Hotels, boutique hotels and apartment hotels in Guéliz. Compare hotel classes, rooms, pools and services, then locate each address relative to Marrakech landmarks.','فنادق وشقق فندقية في كيليز. قارن التصنيف والغرف والمسابح والخدمات، وتعرّف على موقع كل فندق بالنسبة لأهم معالم مراكش.','Hoteles, hoteles boutique y apartahoteles de Guéliz. Compara categorías, habitaciones, piscinas y servicios y sitúa cada alojamiento respecto a los principales lugares de Marrakech.']),
+ 'restaurant':(['restaurants','restaurants','mataem','restaurantes'],['Restaurants à Guéliz, Marrakech','Restaurants in Guéliz, Marrakech','مطاعم كيليز، مراكش','Restaurantes en Guéliz, Marrakech'],['Restaurants','Restaurants','مطاعم','Restaurantes'],['Cuisine marocaine, française, italienne et contemporaine : les restaurants de Guéliz, leurs spécialités, coordonnées, horaires et emplacements.','Moroccan, French, Italian and contemporary dining in Guéliz: explore restaurants, specialities, contact details, hours and locations.','مطاعم كيليز: المطبخ المغربي والفرنسي والإيطالي والعصري، مع التخصصات والعناوين ومعلومات الزيارة.','Cocina marroquí, francesa, italiana y contemporánea en Guéliz: restaurantes, especialidades, contactos, horarios y ubicación.']),
+ 'cafe':(['cafes','cafes','maqahi','cafes'],['Cafés et pâtisseries à Guéliz, Marrakech','Cafés and bakeries in Guéliz, Marrakech','مقاهي ومخابز وحلويات كيليز، مراكش','Cafés y pastelerías en Guéliz, Marrakech'],['Cafés & pâtisseries','Cafés & bakeries','مقاه وحلويات','Cafés y pastelerías'],['Cafés, boulangeries et pâtisseries de Guéliz, du petit-déjeuner aux pauses gourmandes. Retrouvez les adresses et leurs services.','Cafés, bakeries and pastry shops in Guéliz, from breakfast to a coffee break. Explore addresses and their services.','مقاهي ومخابز ومحلات حلويات كيليز، من الفطور إلى استراحة القهوة، مع العناوين والخدمات.','Cafés, panaderías y pastelerías de Guéliz, desde desayunos hasta meriendas: direcciones y servicios.']),
+ 'night':(['sortir','nightlife','sahar','ocio-nocturno'],['Bars et sorties à Guéliz, Marrakech','Bars and nightlife in Guéliz, Marrakech','السهر والخروج في كيليز، مراكش','Bares y ocio nocturno en Guéliz, Marrakech'],['Sorties & bars','Bars & nightlife','السهر والخروج','Bares y ocio'],['Bars à vin, restaurants-bars et lieux de soirée de Guéliz. Consultez les programmes, la restauration et les conditions de réservation dans chaque fiche.','Wine bars, restaurant-bars and evening venues in Guéliz. Check dining, programmes and booking details in each profile.','حانات ومطاعم وأماكن السهر في كيليز. اكتشف برامجها ومعلومات الطعام والحجز في كل بطاقة.','Bares de vinos, restaurantes con bar y locales de ocio nocturno de Guéliz: programación, gastronomía y reservas.']),
+ 'culture':(['art-culture','art-and-culture','fann-wa-thaqafa','arte-y-cultura'],['Art et culture à Guéliz, Marrakech','Art and culture in Guéliz, Marrakech','الفن والثقافة في كيليز، مراكش','Arte y cultura en Guéliz, Marrakech'],['Art & culture','Art & culture','الفن والثقافة','Arte y cultura'],['Galeries d’art, musées, théâtre et institutions culturelles de Guéliz. Retrouvez les lieux, les contacts et les informations de visite.','Art galleries, museums, theatre and cultural institutions in Guéliz. Find venues, contacts and visitor information.','أروقة الفن والمتاحف والمسرح والمؤسسات الثقافية في كيليز، مع العناوين ومعلومات الزيارة.','Galerías de arte, museos, teatro e instituciones culturales de Guéliz: lugares, contactos e información de visita.']),
+ 'shop':(['shopping','shopping','tasawwoq','compras'],['Shopping et boutiques à Guéliz, Marrakech','Shops and shopping in Guéliz, Marrakech','التسوق والمتاجر في كيليز، مراكش','Tiendas y compras en Guéliz, Marrakech'],['Shopping','Shopping','التسوق','Compras'],['Boutiques de mode et de design, librairies, magasins de décoration et centres commerciaux de Guéliz.','Fashion and design boutiques, bookshops, home stores and shopping centres in Guéliz.','محلات الأزياء والتصميم والمكتبات ومحلات الديكور والمراكز التجارية في كيليز.','Tiendas de moda y diseño, librerías, decoración y centros comerciales de Guéliz.']),
+ 'health':(['sante','health','sihha','salud'],['Santé et professionnels de santé à Guéliz, Marrakech','Healthcare in Guéliz, Marrakech','الصحة والمهنيون الصحيون في كيليز، مراكش','Salud y profesionales sanitarios en Guéliz, Marrakech'],['Santé','Healthcare','الصحة','Salud'],['Cabinets dentaires, cliniques et pharmacies de Guéliz. Retrouvez les coordonnées, spécialités publiées et informations de rendez-vous.','Dental practices, clinics and pharmacies in Guéliz. Find contact details, published specialities and appointment information.','عيادات الأسنان والمصحات والصيدليات في كيليز، مع معلومات الاتصال والتخصصات المعلنة والمواعيد.','Clínicas dentales, centros sanitarios y farmacias de Guéliz: contactos, especialidades publicadas y citas.']),
+ 'wellness':(['sport-bien-etre','fitness-wellness','riyada-wa-rafah','deporte-bienestar'],['Sport et bien-être à Guéliz, Marrakech','Fitness and wellness in Guéliz, Marrakech','الرياضة والعناية في كيليز، مراكش','Deporte y bienestar en Guéliz, Marrakech'],['Sport & bien-être','Fitness & wellness','الرياضة والعناية','Deporte y bienestar'],['Salles de sport, spas, hammams et salons de Guéliz. Retrouvez les activités, équipements et conditions d’accès publiées.','Gyms, spas, hammams and salons in Guéliz: find activities, facilities and published access conditions.','القاعات الرياضية والسبا والحمامات وصالونات العناية في كيليز، مع الأنشطة والمرافق وشروط الدخول المعلنة.','Gimnasios, spas, hammams y salones de Guéliz: actividades, instalaciones y condiciones de acceso publicadas.']),
+ 'cowork':(['espaces-coworking','coworking-spaces','fadaat-al-amal','espacios-coworking'],['Espaces de coworking à Guéliz, Marrakech','Coworking spaces in Guéliz, Marrakech','فضاءات العمل المشترك في كيليز، مراكش','Espacios de coworking en Guéliz, Marrakech'],['Coworking','Coworking','العمل المشترك','Coworking'],['Espaces de travail partagé, bureaux et salles de réunion de Guéliz. Retrouvez les offres, horaires et conditions d’accès lorsqu’ils sont publiés.','Shared workspaces, offices and meeting rooms in Guéliz. Explore published offers, hours and access conditions.','فضاءات العمل المشترك والمكاتب وقاعات الاجتماعات في كيليز، مع العروض والمواعيد وشروط الدخول المنشورة.','Espacios de trabajo compartido, oficinas y salas de reuniones de Guéliz, con ofertas, horarios y acceso publicados.']),
+ 'property':(['immobilier','property','aqarat','inmobiliaria'],['Agences immobilières à Guéliz, Marrakech','Real estate agencies in Guéliz, Marrakech','وكالات العقار في كيليز، مراكش','Inmobiliarias en Guéliz, Marrakech'],['Immobilier','Real estate','العقار','Inmobiliaria'],['Agences immobilières et spécialistes de l’immobilier résidentiel ou professionnel de Guéliz. Contacts, activités et emplacements.','Real estate agencies and residential or commercial property specialists in Guéliz. Contacts, services and locations.','وكالات العقار والمتخصصون في العقارات السكنية والمهنية بكيليز، مع بيانات الاتصال والخدمات والمواقع.','Agencias inmobiliarias y especialistas en inmuebles residenciales y comerciales en Guéliz: contactos, servicios y ubicación.']),
+ 'services':(['entreprises','business','aamal','negocios'],['Entreprises et services à Guéliz, Marrakech','Businesses and services in Guéliz, Marrakech','المقاولات والخدمات في كيليز، مراكش','Empresas y servicios en Guéliz, Marrakech'],['Entreprises & services','Business & services','المقاولات والخدمات','Empresas y servicios'],['Entreprises et professionnels de Guéliz : services, bureaux et activités locales, coordonnées et emplacements.','Businesses and professionals in Guéliz: local services, offices, contact details and locations.','المقاولات والمهنيون في كيليز: الخدمات والمكاتب والأنشطة المحلية والعناوين.','Empresas y profesionales de Guéliz: servicios locales, oficinas, contactos y ubicaciones.']),
+ 'walk':(['decouvrir','explore','iktashif','descubrir'],['Découvrir Guéliz à Marrakech','Explore Guéliz in Marrakech','اكتشف كيليز في مراكش','Descubre Guéliz en Marrakech'],['Découvrir Guéliz','Explore Guéliz','اكتشف كيليز','Descubrir Guéliz'],['Jardins, architecture et lieux emblématiques du quartier moderne de Marrakech. Découvrez Guéliz et ses repères.','Gardens, architecture and landmarks of modern Marrakech. Explore Guéliz and its surroundings.','حدائق وعمارة ومعالم الحي العصري بمراكش. اكتشف كيليز وأبرز نقاطه المرجعية.','Jardines, arquitectura y lugares emblemáticos del Marrakech moderno. Descubre Guéliz y sus alrededores.'])
+}
+def category(d):
+ group=T[d['type']][0]
+ if group=='food':return 'cafe' if d['type'] in ('cafe','bakery','bakerycafe') else 'restaurant'
+ if d['type'] in ('cowork','wellnesscowork'):return 'cowork'
+ return group
+for d in data:
+ d['slug']=slug(d['name']);d['category']=category(d);d['types']=T[d['type']][2].split('|')
+def hub(j,k):return path_url(j,C[k][0][j])
+def new(j,d):return hub(j,d['category'])+d['slug']+'/'
+mapping={old(j,d):new(j,d) for j in range(4) for d in data}
+assert len(mapping)==len(set(mapping.values()))==4*len(data)
+oldrx=re.compile('|'.join(re.escape(x) for x in sorted(mapping,key=len,reverse=True)))
+def rewrite(s):return oldrx.sub(lambda m:mapping[m[0]],s)
+# Coordinates sourced from the existing homepage pins and independent verified hotel references.
+home=read('/')
+points=json.loads(re.search(r'const data=(.*?);\nconst cats=',home,re.S)[1])
+coords=json.loads(re.search(r'const coords=([^;]*);',home)[1])
+assert len(points)==len(coords)
+geo={p['n']:c for p,c in zip(points,coords) if c}
+geo.pop('David Bloch Gallery',None)
+extra=json.loads((ROOT/'catalog/seo-landmarks.json').read_text())
+for name,o in extra['businesses'].items():geo[name]=o['coordinates']
+landmarks=extra['landmarks']
+for d in data:
+ d['coord']=None if d.get('mapUnverified') else geo.get(d['name'])
+ d['mapurl']='https://www.google.com/maps/search/?api=1&query='+urllib.parse.quote(d['name']+' '+d['address'])
+ if d.get('id','').startswith('ChIJ'):d['mapurl']+='&query_place_id='+d['id']
+for d in data:
+ p=next((x for x in points if x['n']==d['name']),None)
+ if p and p.get('mapurl') and not d.get('mapUnverified'):d['mapurl']=p['mapurl']
+def graph(s):
+ m=re.search(r'<script type="application/ld\+json">(.*?)</script>',s,re.S);return json.loads(m[1]) if m else None
+def setgraph(s,g):
+ return re.sub(r'<script type="application/ld\+json">.*?</script>',lambda m:'<script type="application/ld+json">'+js(g)+'</script>',s,count=1,flags=re.S)
+def meta(s,title,desc,canonical,alts):
+ s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+esc(title)+'</title>',s,count=1,flags=re.S)
+ for key,value in [('name="description"',desc),('property="og:title"',title),('property="og:description"',desc),('property="og:url"',ORIGIN+canonical)]:
+  s=re.sub(r'(<meta '+key+r' content=")[^"]*(")',lambda m:m[1]+esc(value)+m[2],s,count=1)
+ s=re.sub(r'<link rel="canonical" href="[^"]*">',lambda m:f'<link rel="canonical" href="{ORIGIN+canonical}">',s,count=1)
+ s=re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">','',s)
+ alt=''.join(f'<link rel="alternate" hreflang="{l}" href="{ORIGIN+u}">' for l,u in zip(LANG,alts))+f'<link rel="alternate" hreflang="x-default" href="{ORIGIN+alts[0]}">'
+ s=s.replace('</head>',alt+'</head>',1)
+ return s
+def crumbs(j,u,title,category=None):
+ vals=[(HOME[j],'/'+PREFIX[j])]
+ if category:vals.append((C[category][2][j],hub(j,category)))
+ vals.append((title,u))
+ return {'@type':'BreadcrumbList','@id':ORIGIN+u+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':ORIGIN+p} for i,(n,p) in enumerate(vals)]}
+def navcrumb(j,u,title,k=None):
+ parts=[f'<a href="/{PREFIX[j]}">{HOME[j]}</a>']
+ if k:parts.append(f'<a href="{hub(j,k)}">{esc(C[k][2][j])}</a>')
+ parts.append(f'<span aria-current="page">{esc(title)}</span>')
+ return '<nav class="crumbs" aria-label="'+['Fil d’Ariane','Breadcrumb','مسار التنقل','Ruta de navegación'][j]+'">'+' <span aria-hidden="true">/</span> '.join(parts)+'</nav>'
+def lg(s,j,alts):
+ nav=''.join(f'<a href="{u}" hreflang="{l}" lang="{l}"'+(' aria-current="page"' if i==j else '')+'>'+['Français','English','العربية','Español'][i]+'</a>' for i,(l,u) in enumerate(zip(LANG,alts)))
+ return re.sub(r'<nav class="lang-options">.*?</nav>',lambda m:'<nav class="lang-options">'+nav+'</nav>',s,count=1,flags=re.S)
+def full_desc(d,j,s):
+ # A real, complete opening sentence is preferable to a truncated keyword block.
+ m=re.search(r'<p class="description">(.*?)</p>',s,re.S)
+ value=html.unescape(re.sub('<[^>]+>','',m[1])) if m else ''
+ if d.get('profileReviewed') and value and not d['slug'].startswith('amandine-'):
+  sentences=re.split(r'(?<=[.!?؟])\s+',value)
+  chosen=''
+  for sent in sentences:
+   if len(chosen)+len(sent)+1<=185:chosen=(chosen+' '+sent).strip()
+   else:break
+  if len(chosen)>65:return chosen
+ name=d['name'];typ=d['types'][j];address=d['address'].split(', Marrakech')[0].split(', Marrakesh')[0].split(', Maroc')[0].strip()
+ stars=hotelinfo.get(d['slug'],{}).get('stars')
+ if stars:
+  typ=[f'Hôtel {stars} étoiles',f'{stars}-star hotel',f'فندق {stars} نجوم',f'Hotel de {stars} estrellas'][j]
+ # Keep the location and useful navigation rather than make unverified marketing claims.
+ safeaddr=address[:100] if len(address)<=100 else address.rsplit(' ',1)[0][:100]
+ out=[f'{name} : {typ.lower()} à Guéliz, Marrakech. {safeaddr}. Coordonnées et informations pratiques.',f'{name}: {typ.lower()} in Guéliz, Marrakech. {safeaddr}. Contact details and practical information.',f'{name}، {typ} في كيليز بمراكش. {safeaddr}. معلومات الاتصال والزيارة.',f'{name}: {typ.lower()} en Guéliz, Marrakech. {safeaddr}. Contacto e información práctica.'][j]
+ if len(out)>185:return out[:182].rsplit(' ',1)[0].rstrip(' .,:;')+'…'
+ return out
+def profile_title(d,j):
+ n=d['name'];typ=d['types'][j];star=hotelinfo.get(d['slug'],{}).get('stars')
+ if star:typ=[f'{star} étoiles',f'{star}-star hotel',f'{star} نجوم',f'{star} estrellas'][j]
+ return [f'{n} – {typ} à Guéliz, Marrakech',f'{n} – {typ} in Guéliz, Marrakech',f'{n} – {typ} في كيليز، مراكش',f'{n} – {typ} en Guéliz, Marrakech'][j]
+# Snapshot entire sitemap before moving paths. The old source is untouched in git.
+sm=ET.parse(OUT/'sitemap.xml');ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+existing=[urllib.parse.urlparse(x.text).path for x in sm.findall('.//s:loc',ns)]
+lastmod={urllib.parse.urlparse(x.find('s:loc',ns).text).path:x.findtext('s:lastmod',default='',namespaces=ns) for x in sm.findall('s:url',ns)}
+for a,b in mapping.items():lastmod[b]=lastmod.get(a,'')
+assert all(file(p).exists() for p in existing)
+original={u:read(u) for u in existing}
+# Build new profile pages, update all URL references + breadcrumb.
+for j in range(4):
+ for d in data:
+  src=old(j,d);u=new(j,d);s=rewrite(original[src]);title=profile_title(d,j);desc=full_desc(d,j,s)
+  s=meta(s,title,desc,u,[new(i,d) for i in range(4)])
+  s=re.sub(r'<nav class="(?:crumbs|breadcrumb)"[^>]*>.*?</nav>',lambda m:navcrumb(j,u,d['name'],d['category']),s,count=1,flags=re.S)
+  g=graph(s)
+  assert g,'Missing profile JSON-LD '+src
+  for i,node in enumerate(g['@graph']):
+   if node.get('@type')=='BreadcrumbList':g['@graph'][i]=crumbs(j,u,d['name'],d['category'])
+   elif node.get('@type')=='WebPage':node.update({'name':title,'description':desc,'url':ORIGIN+u,'@id':ORIGIN+u+'#webpage','breadcrumb':{'@id':ORIGIN+u+'#breadcrumb'}})
+   elif node.get('@id','').endswith('#place'):
+    if d['coord']:node['geo']={'@type':'GeoCoordinates','latitude':d['coord'][0],'longitude':d['coord'][1]}
+    else:node.pop('geo',None)
+  s=setgraph(s,g);write(u,s)
+  # Google treats a zero-second HTML refresh as a permanent redirect signal;
+  # keep one destination link and self-explanatory canonical, never a duplicate page.
+  msg=['Cette fiche a déménagé.','This profile has moved.','انتقلت هذه الصفحة.','Esta ficha se ha trasladado.'][j]
+  write(src,f'<!doctype html><html lang="{LANG[j]}" dir="{"rtl" if j==2 else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(d["name"])}</title><link rel="canonical" href="{ORIGIN+u}"><meta http-equiv="refresh" content="0;url={u}"></head><body><p>{msg} <a href="{u}">{esc(d["name"])}</a></p></body></html>')
+# Category directory and map. Visible list remains fully crawlable, even without JS.
+def category_links(j,keys=None):
+ keys=keys or list(C.keys());heading=['Explorer par catégorie','Explore by category','تصفح حسب الفئة','Explorar por categoría'][j]
+ return '<section class="category-hubs"><h2>'+heading+'</h2><nav aria-label="'+heading+'">'+''.join(f'<a href="{hub(j,k)}">{esc(C[k][2][j])}<span>{sum(x["category"]==k for x in data)}</span></a>' for k in keys)+'</nav></section>'
+UI=[['Voir la fiche','Itinéraire','Partager','Carte','Adresses','Sur la carte','Repères de Marrakech','Les adresses sans position vérifiée restent accessibles ci-dessous.','Choisir une adresse','Carte des établissements','Rechercher un nom ou une rue','Lien copié','Fiche','Tous les classements','Sans classement confirmé'],
+['View profile','Directions','Share','Map','Places','On the map','Marrakech landmarks','Places without a verified position are listed below.','Choose a place','Map of establishments','Search name or street','Link copied','Profile','All classifications','Unconfirmed classification'],
+['عرض البطاقة','الاتجاهات','مشاركة','الخريطة','العناوين','على الخريطة','معالم مراكش','العناوين التي لم يُتحقق من موقعها مدرجة أدناه.','اختر مكاناً','خريطة المؤسسات','ابحث بالاسم أو الشارع','تم نسخ الرابط','البطاقة','جميع التصنيفات','تصنيف غير مؤكد'],
+['Ver ficha','Cómo llegar','Compartir','Mapa','Direcciones','En el mapa','Lugares de Marrakech','Las direcciones sin posición verificada figuran abajo.','Elegir un lugar','Mapa de establecimientos','Buscar nombre o calle','Enlace copiado','Ficha','Todas las categorías','Categoría sin confirmar']]
+def category_data(j,items):
+ rows=[]
+ for d in items:
+  stars=hotelinfo.get(d['slug'],{}).get('stars')
+  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j]})
+ return rows
+def category_map(j,k,items):
+ rows=category_data(j,items);ui=UI[j];n=sum(bool(x['coord']) for x in rows)
+ # Landmarks are contextual, not listed as businesses in the category.
+ ls=[{'n':x['names'][j],'coord':x['coordinates']} for x in landmarks]
+ return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><span id="hub-map-count">{n} / {len(rows)} · {ui[5]}</span></div><div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"ui":ui,"category":k})}</script></section>'
+def category_list(j,k,items):
+ ui=UI[j];rows=category_data(j,items)
+ starfilter=''
+ if k=='hotel':
+  vals=['<option value="">'+ui[13]+'</option>']+[f'<option value="{n}">'+[f'{n} étoiles',f'{n}-star',f'{n} نجوم',f'{n} estrellas'][j]+'</option>' for n in sorted(set(x['stars'] for x in rows if x['stars']))]+['<option value="unconfirmed">'+ui[14]+'</option>']
+  starfilter='<select id="hub-stars" aria-label="'+ui[13]+'">'+''.join(vals)+'</select>'
+ cards=[]
+ for x in rows:
+  star=x['stars'];starstr=([f'Hôtel {star} étoiles',f'{star}-star hotel',f'فندق {star} نجوم',f'Hotel de {star} estrellas'][j] if star else x['type'])
+  amenities=''
+  if k=='hotel':
+   hf=hotelinfo.get(x['slug'],{}).get('facts',{})
+   vals=[hf[y][j] for y in ['pool','wifi','breakfast','parking'] if y in hf]
+   if vals:amenities='<p class="hub-details">'+esc(' · '.join(vals))+'</p>'
+  elif x['summary']:
+   amenities='<p class="hub-details">'+esc(x['summary'].replace(' • ',' · '))+'</p>'
+  locbtn=f'<button class="hub-locate" type="button" data-hub-locate="{esc(x["slug"])}">{ui[3]}</button>' if x['coord'] else ''
+  cards.append(f'<article class="hub-entry" data-hub-slug="{esc(x["slug"])}" data-hub-stars="{star or "unconfirmed"}" data-hub-search="{esc(x["n"]+" "+x["address"]+" "+x["type"])}"><div><p class="hub-kind">{esc(starstr)}</p><h3><a href="{x["url"]}">{esc(x["n"])}</a></h3><p class="hub-address">{esc(x["address"])}</p>{amenities}</div><div class="hub-actions"><a class="hub-profile" href="{x["url"]}">{ui[0]}</a>{locbtn}<a href="{esc(x["directions"])}" target="_blank" rel="noopener">{ui[1]}</a><button type="button" data-hub-share="{x["url"]}">{ui[2]}</button></div></article>')
+ return f'<section class="hub-list"><h2>{ui[4]} <span id="hub-list-count">{len(rows)}</span></h2><div class="hub-controls"><input type="search" id="hub-search" placeholder="{ui[10]}" aria-label="{ui[10]}">{starfilter}<span aria-live="polite" id="hub-status"></span></div><div class="hub-results">{"".join(cards)}</div></section>'
+def cat_graph(j,k,items):
+ u=hub(j,k)
+ return {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/','name':'Guéliz Marrakech','inLanguage':LANG},{'@type':'CollectionPage','@id':ORIGIN+u+'#webpage','url':ORIGIN+u,'name':C[k][1][j],'description':C[k][3][j],'inLanguage':LANG[j],'isPartOf':{'@id':ORIGIN+'/#website'},'breadcrumb':{'@id':ORIGIN+u+'#breadcrumb'},'mainEntity':{'@id':ORIGIN+u+'#list'}},crumbs(j,u,C[k][2][j]),{'@type':'ItemList','@id':ORIGIN+u+'#list','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':x['name'],'url':ORIGIN+new(j,x)} for i,x in enumerate(items)]}]}
+def add_assets(s):
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css"></head>',1)
+ return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js" defer></script></body>',1)
+# Retain editorial category hero when present; use the current directory wrapper for new categories.
+for j in range(4):
+ for k in C:
+  u=hub(j,k);items=sorted([d for d in data if d['category']==k],key=lambda d:d['name'].casefold())
+  assert len(items)>=2,(k,len(items))
+  s=rewrite(original.get(u,original[path_url(j,DIRECTORY[j])]))
+  title=C[k][1][j];desc=C[k][3][j];alts=[hub(i,k) for i in range(4)]
+  s=meta(s,title,desc,u,alts);s=lg(s,j,alts);s=setgraph(s,cat_graph(j,k,items))
+  # Preserve real editorial hero, photo credits, and advice where these existed.
+  preserved=''
+  if u in original:
+   for pat in [r'<section class="section-hero">.*?</section>',r'<p class="photo-credit">.*?</p>',r'<section class="editorial-advice">.*?</section>']:
+    m=re.search(pat,s,re.S)
+    if m:preserved+=m[0]
+   if preserved:preserved=re.sub(r'<h1>.*?</h1>',lambda m:'<h1>'+esc(title)+'</h1>',preserved,count=1,flags=re.S)
+  if not preserved:preserved=f'<section class="hub-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p><strong>{len(items)} · {UI[j][4]}</strong></section>'
+  section=category_map(j,k,items)+category_list(j,k,items)+category_links(j,[x for x in C if x!=k])
+  if k=='walk' and u in original:
+   broader=[x for x in data if x['category'] in ('culture','hotel')]
+   label=['À découvrir aussi','More to explore','اكتشف أيضاً','Descubre también'][j]
+   section+=f'<section class="category-hubs"><h2>{label}</h2><nav aria-label="{label}">'+''.join(f'<a href="{new(j,x)}">{esc(x["name"])}</a>' for x in broader)+'</nav></section>'
+  body=f'<main class="wrap category-hub" id="main">{navcrumb(j,u,C[k][2][j])}{preserved}{section}</main>'
+  s=re.sub(r'<main\b[^>]*>.*?</main>',lambda m:body,s,count=1,flags=re.S)
+  s=add_assets(s);write(u,s)
+# Rewrite every non-profile original page, with clear crawlable category hubs on the
+# homepages, all-address directory and the combined food landing.
+hubset={hub(j,k) for j in range(4) for k in C}
+profile_set=set(mapping)
+for u,source in original.items():
+ if u in profile_set or u in hubset:continue
+ s=rewrite(source)
+ j=next((i for i in [1,2,3] if u.startswith('/'+PREFIX[i])),0)
+ if u=='/'+PREFIX[j]:
+  pp=re.search(r'const data=(.*?);\nconst cats=',s,re.S);cc=re.search(r'const coords=([^;]*);',s)
+  if pp and cc:
+   rr=json.loads(pp[1]);gg=json.loads(cc[1])
+   for i,x in enumerate(rr):
+    if x['n'] in extra['businesses']:gg[i]=extra['businesses'][x['n']]['coordinates']
+    if x['n']=='David Bloch Gallery':gg[i]=None
+   s=s[:cc.start(1)]+js(gg)+s[cc.end(1):]
+ if u=='/'+PREFIX[j] or u==path_url(j,DIRECTORY[j]):
+  s=s.replace('</main>',category_links(j)+'</main>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css"></head>',1)
+ if u==path_url(j,['restaurants-cafes','food-and-drink','mataem-wa-maqahi','restaurantes-cafes'][j]):
+  s=s.replace('</main>',category_links(j,['restaurant','cafe','night'])+'</main>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css"></head>',1)
+ write(u,s)
+# Include Hotels in editorial nav; retain existing navigation and use current mobile collapse.
+hotel_nav=['Hôtels','Hotels','فنادق','Hoteles']
+indexed=sorted((set(existing)-profile_set)|set(mapping.values())|hubset)
+for u in indexed:
+ s=read(u);j=next((i for i in [1,2,3] if u.startswith('/'+PREFIX[i])),0)
+ # One unobtrusive navigation item, before food/restaurant link.
+ h=hub(j,'hotel');link=f'<a href="{h}">{hotel_nav[j]}</a>'
+ for pat in [r'(<nav class="nav"[^>]*>)(.*?)(</nav>)',r'(<nav id="menu"[^>]*>)(.*?)(</nav>)']:
+  def patchnav(m):
+   if f'href="{h}"' in m[2]:return m[0]
+   a=re.search(r'</a>',m[2]);pos=a.end() if a else 0
+   return m[1]+m[2][:pos]+link+m[2][pos:]+m[3]
+  s=re.sub(pat,patchnav,s,count=1,flags=re.S)
+ # All internal absolute URLs consistently use temporary host until domain launch.
+ if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
+ write(u,s)
+# Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
+S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
+root=ET.Element('{'+S+'}urlset')
+for u in indexed:
+ s=read(u);m=re.search(r'<link rel="canonical" href="([^"]+)">',s);assert m and m[1]==ORIGIN+u,(u,m[1] if m else None)
+ elem=ET.SubElement(root,'{'+S+'}url');ET.SubElement(elem,'{'+S+'}loc').text=ORIGIN+u
+ lm=lastmod.get(u) or ('2026-12-24' if u in hubset else '')
+ if lm:ET.SubElement(elem,'{'+S+'}lastmod').text=lm
+ for l,url in re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">',s):
+  ET.SubElement(elem,'{'+X+'}link',{'rel':'alternate','hreflang':l,'href':url})
+ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+(OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
+# Private build artifacts (not published) for later HTTP redirect rule configuration.
+(ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(mapping.items())],ensure_ascii=False,indent=2))
+print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(mapping)} legacy redirect pages.')
