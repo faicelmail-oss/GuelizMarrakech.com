@@ -499,6 +499,8 @@ from home_illustration import build as build_home_illustration
 build_home_illustration(ROOT,read,write)
 from home_discovery import build as build_home_discovery
 build_home_discovery(ROOT,read,write,data,new,hub,indexed)
+from home_launch_polish import build as build_home_launch_polish
+build_home_launch_polish(ROOT,read,write,indexed,hub)
 from seo_quality import audit_apply
 audit_apply(indexed,read,write,graph,setgraph,data)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.

@@ -15,10 +15,10 @@ window.GuelizDistrict=(()=>{
  const z=map.getBoundsZoom(b,false);map.setView(b.getCenter(),z);map.setMinZoom(z);map.setMaxZoom(z+3);
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://www.openmaptiles.org/">OpenMapTiles</a>';
  if(flat)L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,maxZoom:21,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
- else{const im=L.imageOverlay('/assets/district-map.webp',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('error',()=>start(true))}
- layer=L.layerGroup().addTo(map);document.getElementById('district-mode').textContent=flat?'2D':'3D';render();
+ else{const im=L.imageOverlay('/assets/district-map.webp',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('error',()=>{el.setAttribute('aria-label',el.dataset.unavailable);})}
+ layer=L.layerGroup().addTo(map);render();
  }
- function setup(coords){catalog=coords;if(init)return;init=true;start();document.getElementById('district-mode')?.addEventListener('click',()=>start(!flat))}
+ function setup(coords){catalog=coords;if(init)return;init=true;start();}
  function update(list,all){pending=list.map(d=>({...d,index:all.indexOf(d)}));render()}
  const short={all:['Tout','All','الكل','Todo'],food:['Manger','Food','مطاعم','Comer'],night:['Sortir','Nightlife','سهر','Ocio'],hotel:['Hôtels','Hotels','فنادق','Hoteles'],culture:['Culture','Culture','ثقافة','Cultura'],shop:['Shopping','Shopping','تسوق','Compras'],health:['Santé','Health','صحة','Salud'],wellness:['Sport','Wellness','رياضة','Deporte'],property:['Immobilier','Property','عقار','Inmuebles'],services:['Services','Services','خدمات','Servicios'],walk:['Jardins','Parks','حدائق','Parques']};
  function filters(cats,langIndex,fn){const box=document.getElementById('district-filters');if(!box)return;box.replaceChildren();Object.entries(cats).forEach(([key,txt])=>{const b=document.createElement('button');b.type='button';b.dataset.mapFilter=key;b.setAttribute('aria-pressed',String(key==='all'));b.innerHTML=(key==='all'?'<span class="district-all">✳</span>':icon(key))+'<span></span>';b.querySelector('span:last-child').textContent=short[key]?.[langIndex]||txt[langIndex];b.title=txt[langIndex];b.setAttribute('aria-label',txt[langIndex]);b.style.setProperty('--pin',colors[key]||'#263b2b');b.addEventListener('click',()=>fn(key));box.append(b)})}
