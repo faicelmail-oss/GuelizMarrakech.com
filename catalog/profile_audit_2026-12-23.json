@@ -1833,6 +1833,64 @@
       "gaps": [
         "Hotel's directly verified booking engine returns 200, valid named property code, public phone/email and precise directions. OSM node updated Mar2026 matches address and phone, 11m from official point. .com homepage currently returns empty; .ma domain returns 503; direct official booking engine is best visitor URL. 3 stars shown by booking provider and Google, not claimed by hotel itself. Booking engine says check-out before midday; Google reports 11:30; use official wording, verify exact time with hotel. Restaurant currently listed by booking providers, cached homepage older; confirm service. No claimed precise room count, parking, current rates or meal inclusion."
       ]
+    },
+    {
+      "name": "Galerie Siniya28",
+      "slug": "galerie-siniya28",
+      "sourceUrls": [
+        "https://galeriesiniya28.com/",
+        "https://latribunedemarrakech.com/event/yasmine-amal-i-remembered-i-surrendered-siniya28-2026/",
+        "https://galeriesiniya28.com/exhibitions",
+        "https://www.fodors.com/world/africa-and-middle-east/morocco/marrakesh/neighborhoods/gueliz-and-hivernage/things-to-do/shopping"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current first-party homepage and October 2026 local press agree on first-floor address. Official email obscured; no confirmed exact pin. Last documented exhibition ended November 15, no current program confirmed. No claim of elevator or admission price."
+      ]
+    },
+    {
+      "name": "Khallati Optique",
+      "slug": "khallati-optique",
+      "sourceUrls": [
+        "https://www.khallatioptique.ma/magasin",
+        "https://www.khallatioptique.ma/page/a-propos-de-khallati-optique",
+        "https://www.khallatioptique.ma/page/mentions-legales",
+        "https://www.khallatioptique.ma/page/conditions-generales-de-vente"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current official store and legal notices agree on address and contact. Official map link has place identifier but exact coordinates not verified; no guessed pin. Online delivery scope differs in commercial terms and marketing text; do not promise geographic coverage or timing. No medical diagnosis or prescription claim."
+      ]
+    },
+    {
+      "name": "Maison Lissac Marrakech",
+      "slug": "maison-lissac-marrakech",
+      "sourceUrls": [
+        "https://opticien.lissac.fr/marrakech-safi/marrakech/marrakech/c03232-lissac-l-opticien-marrakech-lunettes-de-vue-de-soleil-lentilles-195",
+        "https://opticien.lissac.fr/marrakech-safi/marrakech/marrakech",
+        "https://www.optic2000.com/magasins/lissac-l-opticien-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Specific Lissac official branch page and group locator agree on identity and address; official branch hours prevail over directories. Official route includes place ID ChIJdTlOwI7urw0RlGNt0N7YYLo, exact coordinates not yet verified. French national insurance/promotions and hearing campaign cards are generic; do not claim applicable in Morocco. Local service list states wheelchair accessibility/home visits but confirm individual need, no guarantee."
+      ]
+    },
+    {
+      "name": "Pharmacie Liberté",
+      "slug": "pharmacie-liberte",
+      "sourceUrls": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-liberte",
+        "https://www.cpbmaroc.ma/?p=502",
+        "https://lematin.ma/pharmacie/marrakech/gueliz/liberte"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Professional union pharmacy page verifies named pharmacy and exact coordinates; Le Matin and professional biologist directory corroborate telephone and address. Routine hours not confirmed; duty information is date-specific and cached August entry is expired. No claim of permanent late opening, stock or current laboratory service."
+      ]
     }
   ]
 }

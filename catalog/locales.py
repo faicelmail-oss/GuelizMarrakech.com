@@ -90,3 +90,5 @@ T['cinema']=('culture', 'MovieTheater', 'Cinéma|Cinema|سينما|Cine', 'Séan
 T['artdecor']=('shop', 'HomeGoodsStore', 'Tableaux & décoration murale|Wall art & décor|لوحات وديكور جداري|Arte mural y decoración', 'Tableaux et décoration|Wall art and décor|لوحات وديكور|Cuadros y decoración')
 
 T['tourismboard']=('services', 'Organization', 'Organisme de promotion touristique|Tourism promotion body|هيئة للترويج السياحي|Organismo de promoción turística', 'Information et promotion touristique|Tourism information and promotion|معلومات وترويج سياحي|Información y promoción turística')
+
+T['optician']=('health', 'Optician', 'Opticien|Optician|اختصاصي بصريات|Óptica', 'Lunettes et lentilles|Glasses and contact lenses|نظارات وعدسات لاصقة|Gafas y lentillas')

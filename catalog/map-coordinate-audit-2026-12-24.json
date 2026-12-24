@@ -1,17 +1,59 @@
 {
-"reviewed":"2026-12-24",
-"verified":{
-"Librairie Booklore - Marrakech":{"coordinates":[31.6351689,-8.0152064],"source":"https://maps.app.goo.gl/L1eiyzedyU6ivub28","detail":"Named exact Google pin from Maison du Livre professional association listing https://maisondulivre.ma/annuaire/booklore/ matches the original Google place ID; official Squarespace location on https://www.booklore.ma/ is about 22 m away; use named venue pin."},
-"Pensée Café & Restaurant":{"coordinates":[31.6314916,-8.0053663],"source":"https://penseemarrakech.com/","detail":"Official Restaurant schema and directly linked directions to named Google place ID ChIJhU_VN7_vrw0RId1hQtsBRio both use these coordinates. Adjacent Stars Hotel has a separate point."},
-"Mizaan":{"coordinates":[31.630247,-8.0047078],"source":"https://maps.app.goo.gl/8A1uqAciht8XZaE4A","detail":"Official homepage https://www.mizaan-marrakech.com/ links to exact named pin; use place coordinates after !3d and !4d rather than camera position."},
-"Clinique Guéliz":{"coordinates":[31.6326226,-8.0140284],"source":"https://maps.app.goo.gl/i17DjWSgQJVP5kGi7","detail":"Official contact https://clinique-gueliz.ma/contacts/ recommends this named map link; old template London Eye embed ignored. Exact name, place ID consistent. Not a clinical recommendation."}
-},
-"withheld":{
-"Dune Training":"Website schema coordinate 31.6295,-7.9811 is a generic central Marrakech point, not the verified 60 Avenue Mohammed V gym.",
-"The Gym Factory Marrakech":"Official named directions link specifies Rue Casablanca while older address says rue Yougoslavie; exact pin not resolved, and site schema has generic center coordinate. Recheck before mapping.",
-"Bloom House":"Official embed contains viewport centre and exact Google CID, but not verified point; do not use viewport centre.",
-"Goworking Marrakech":"Official embed contains viewport centre and exact Google CID, but not verified point; do not use viewport centre.",
-"Loft Art Gallery Marrakech":"Official contact's named map points to Casablanca branch; omit Marrakech point.",
-"Amandine – Liberté":"Official maps give address search and embed without exact verified pin; keep address, no guessed point."
-}
+  "reviewed": "2026-12-24",
+  "verified": {
+    "Librairie Booklore - Marrakech": {
+      "coordinates": [
+        31.6351689,
+        -8.0152064
+      ],
+      "source": "https://maps.app.goo.gl/L1eiyzedyU6ivub28",
+      "detail": "Named exact Google pin from Maison du Livre professional association listing https://maisondulivre.ma/annuaire/booklore/ matches the original Google place ID; official Squarespace location on https://www.booklore.ma/ is about 22 m away; use named venue pin."
+    },
+    "Pensée Café & Restaurant": {
+      "coordinates": [
+        31.6314916,
+        -8.0053663
+      ],
+      "source": "https://penseemarrakech.com/",
+      "detail": "Official Restaurant schema and directly linked directions to named Google place ID ChIJhU_VN7_vrw0RId1hQtsBRio both use these coordinates. Adjacent Stars Hotel has a separate point."
+    },
+    "Mizaan": {
+      "coordinates": [
+        31.630247,
+        -8.0047078
+      ],
+      "source": "https://maps.app.goo.gl/8A1uqAciht8XZaE4A",
+      "detail": "Official homepage https://www.mizaan-marrakech.com/ links to exact named pin; use place coordinates after !3d and !4d rather than camera position."
+    },
+    "Clinique Guéliz": {
+      "coordinates": [
+        31.6326226,
+        -8.0140284
+      ],
+      "source": "https://maps.app.goo.gl/i17DjWSgQJVP5kGi7",
+      "detail": "Official contact https://clinique-gueliz.ma/contacts/ recommends this named map link; old template London Eye embed ignored. Exact name, place ID consistent. Not a clinical recommendation."
+    },
+    "Pharmacie Liberté": {
+      "coordinates": [
+        31.629358,
+        -8.003548
+      ],
+      "source": "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-liberte",
+      "detail": "Professional association direction directly specifies destination coordinates; CPB and Le Matin corroborate address, fountain and phone."
+    }
+  },
+  "withheld": {
+    "Dune Training": "Website schema coordinate 31.6295,-7.9811 is a generic central Marrakech point, not the verified 60 Avenue Mohammed V gym.",
+    "The Gym Factory Marrakech": "Official named directions link specifies Rue Casablanca while older address says rue Yougoslavie; exact pin not resolved, and site schema has generic center coordinate. Recheck before mapping.",
+    "Bloom House": "Official embed contains viewport centre and exact Google CID, but not verified point; do not use viewport centre.",
+    "Goworking Marrakech": "Official embed contains viewport centre and exact Google CID, but not verified point; do not use viewport centre.",
+    "Loft Art Gallery Marrakech": "Official contact's named map points to Casablanca branch; omit Marrakech point.",
+    "Amandine – Liberté": "Official maps give address search and embed without exact verified pin; keep address, no guessed point.",
+    "Galerie Tindouf": "Official and recent press confirm 22 Boulevard Mohammed VI, exact coordinates not confirmed.",
+    "Massinart Marrakech": "Official branch address confirmed; map shortlink gave 429, no guessed point.",
+    "Conseil Régional du Tourisme Marrakech-Safi": "Official 42 rue Cadi Ayad apartment 4, named Waze listing but no exact point verified.",
+    "Galerie Siniya28": "Official gallery and October 2026 event publication confirm number 28 Tariq Ibn Ziad, first-floor apartment 4; no exact point yet.",
+    "Khallati Optique": "Official direction named Google CID but exact coordinate unavailable; reliable street and shop number.",
+    "Maison Lissac Marrakech": "Official branch uses place ID ChIJdTlOwI7urw0RlGNt0N7YYLo, no verified exact coordinate. Do not substitute intersection centroid."
+  }
 }
