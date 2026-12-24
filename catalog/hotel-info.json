@@ -1467,5 +1467,217 @@
         "No admite mascotas según reglamento"
       ]
     }
+  },
+  "hotel-nassim": {
+    "stars": 4,
+    "official": false,
+    "classificationSource": "association",
+    "sources": [
+      "https://arihmarrakechsafi.com/hotel/nassim-hotel/",
+      "https://www.booking.com/hotel/ma/nassim.en-gb.html",
+      "https://www.google.com/travel/hotels/entity/ChcI5fnMx5C88O9OGgsvZy8xd2YzOXpucxAB",
+      "https://www.agoda.com/hotel-nassim/hotel/marrakech-ma.html",
+      "https://infozone.ma/en/directory/hotels/marrakech/Hotel_Nassim",
+      "https://fromto.travel/en/morocco/nassim-h-tel-marrakech"
+    ],
+    "classificationNote": "Four stars listed by ARIH regional hotel association, and Google and Agoda. No regulator certificate independently inspected.",
+    "facts": {
+      "room": [
+        "Chambres doubles et suites",
+        "Double rooms and suites",
+        "غرف مزدوجة وأجنحة",
+        "Habitaciones dobles y suites"
+      ],
+      "ac": [
+        "Climatisation et insonorisation annoncées",
+        "Air conditioning and soundproofing listed",
+        "تكييف وعزل صوتي معلنان",
+        "Aire acondicionado e insonorización anunciados"
+      ],
+      "bath": [
+        "Salle de bains privative et sèche-cheveux",
+        "Private bathroom and hairdryer",
+        "حمام خاص ومجفف شعر",
+        "Baño privado y secador"
+      ],
+      "minibar": [
+        "Minibar annoncé",
+        "Minibar listed",
+        "ميني بار معلن",
+        "Minibar anunciado"
+      ],
+      "safe": [
+        "Coffre-fort dans les chambres",
+        "In-room safe",
+        "خزنة بالغرف",
+        "Caja fuerte en habitaciones"
+      ],
+      "tv": [
+        "Télévision satellite à écran LCD",
+        "LCD satellite TV",
+        "تلفاز LCD بقنوات فضائية",
+        "TV LCD por satélite"
+      ],
+      "wifi": [
+        "Wi-Fi gratuit indiqué sur les sites de réservation",
+        "Free Wi-Fi listed by booking providers",
+        "واي فاي مجاني وفق مواقع الحجز",
+        "Wifi gratuito indicado por distribuidores"
+      ],
+      "pool": [
+        "Piscine extérieure annoncée ; confirmer accès",
+        "Outdoor pool listed; confirm access",
+        "مسبح خارجي معلن؛ تحقق من الاستخدام",
+        "Piscina exterior anunciada; confirma acceso"
+      ],
+      "breakfast": [
+        "Petit-déjeuner continental annoncé par l’ARIH",
+        "Continental breakfast listed by regional association",
+        "فطور كونتيننتال وفق الجمعية الجهوية",
+        "Desayuno continental anunciado por la asociación regional"
+      ],
+      "food": [
+        "Restaurant de cuisine internationale et bar",
+        "International restaurant and bar",
+        "مطعم عالمي وبار",
+        "Restaurante internacional y bar"
+      ],
+      "gym": [
+        "Salle de remise en forme",
+        "Fitness room",
+        "قاعة للياقة البدنية",
+        "Gimnasio"
+      ],
+      "spa": [
+        "Sauna annoncé ; vérifier horaires et tarifs",
+        "Sauna listed; check opening hours and charges",
+        "ساونا معلنة؛ تحقق من المواعيد والرسوم",
+        "Sauna anunciada; consulta horario y tarifa"
+      ],
+      "desk": [
+        "Réception 24h/24 selon les sites de réservation",
+        "24-hour reception according to booking providers",
+        "استقبال على مدار الساعة حسب مواقع الحجز",
+        "Recepción 24 horas según distribuidores"
+      ],
+      "parking": [
+        "Stationnement gratuit annoncé sous réserve de disponibilité",
+        "Free parking listed, subject to availability",
+        "موقف مجاني معلن حسب التوفر",
+        "Aparcamiento gratuito anunciado sujeto a disponibilidad"
+      ],
+      "laundry": [
+        "Service de blanchisserie annoncé",
+        "Laundry service listed",
+        "خدمة الغسيل معلنة",
+        "Lavandería anunciada"
+      ]
+    }
+  },
+  "hotel-ibn-batouta": {
+    "stars": 3,
+    "official": false,
+    "sources": [
+      "https://hotelibnbatouta.com/",
+      "https://hotelibnbatouta.com/contact/",
+      "https://hotelibnbatouta.com/nos-chambres/",
+      "https://www.booking.com/hotel/ma/ibn-batouta.html",
+      "https://www.agoda.com/hotel-ibn-batouta/hotel/marrakech-ma.html",
+      "https://media.leguide-marrakech.com/fr/ou-dormir/hotel-ibn-batouta",
+      "https://www.marrakechtourism.com/hotels-riads/hotel-ibn-batouta"
+    ],
+    "classificationNote": "Three stars on Booking, Agoda and Google; no regulator certificate independently inspected.",
+    "facts": {
+      "room": [
+        "Chambres standard, supérieures et suites",
+        "Standard, superior rooms and suites",
+        "غرف عادية وعليا وأجنحة",
+        "Habitaciones estándar, superiores y suites"
+      ],
+      "ac": [
+        "Climatisation annoncée",
+        "Air conditioning listed",
+        "تكييف معلن",
+        "Aire acondicionado anunciado"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ],
+      "minibar": [
+        "Minibar annoncé",
+        "Minibar listed",
+        "ميني بار معلن",
+        "Minibar anunciado"
+      ],
+      "safe": [
+        "Coffre-fort annoncé",
+        "Safe listed",
+        "خزنة معلنة",
+        "Caja fuerte anunciada"
+      ],
+      "tv": [
+        "Télévision par satellite",
+        "Satellite television",
+        "تلفاز بقنوات فضائية",
+        "Televisión por satélite"
+      ],
+      "wifi": [
+        "Wi-Fi gratuit annoncé par l’hôtel",
+        "Free Wi-Fi advertised by hotel",
+        "واي فاي مجاني وفق الفندق",
+        "Wifi gratuito anunciado por el hotel"
+      ],
+      "pool": [
+        "Piscine extérieure sur le toit",
+        "Outdoor rooftop pool",
+        "مسبح خارجي على السطح",
+        "Piscina exterior en la azotea"
+      ],
+      "breakfast": [
+        "Petit-déjeuner buffet",
+        "Buffet breakfast",
+        "فطور بوفيه",
+        "Desayuno bufé"
+      ],
+      "food": [
+        "Restaurant et café ; déjeuner et dîner annoncés",
+        "Restaurant and café; lunch and dinner listed",
+        "مطعم ومقهى؛ غداء وعشاء",
+        "Restaurante y café; almuerzo y cena"
+      ],
+      "access": [
+        "Chambre dédiée annoncée ; vérifier accessibilité selon besoins",
+        "Dedicated accessible room advertised; confirm specific needs",
+        "غرفة مخصصة معلنة؛ تحقق من ملاءمتها لاحتياجاتك",
+        "Habitación adaptada anunciada; confirma necesidades específicas"
+      ],
+      "desk": [
+        "Réception 24h/24 selon les distributeurs",
+        "24-hour reception according to booking providers",
+        "استقبال على مدار الساعة حسب مواقع الحجز",
+        "Recepción 24 horas según distribuidores"
+      ],
+      "lift": [
+        "Ascenseur indiqué chez les distributeurs",
+        "Lift listed by booking providers",
+        "مصعد وفق مواقع الحجز",
+        "Ascensor indicado por distribuidores"
+      ],
+      "parking": [
+        "Stationnement dans la rue ; vérifier disponibilité",
+        "Street parking; check availability",
+        "موقف بالشارع؛ تحقق من التوفر",
+        "Aparcamiento en la calle; consulta disponibilidad"
+      ],
+      "transfer": [
+        "Transfert aéroport payant selon les distributeurs",
+        "Paid airport transfer listed by booking providers",
+        "نقل من المطار مؤدى عنه وفق مواقع الحجز",
+        "Traslado de aeropuerto de pago indicado por distribuidores"
+      ]
+    }
   }
 }

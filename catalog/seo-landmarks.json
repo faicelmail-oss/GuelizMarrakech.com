@@ -325,6 +325,30 @@
       ],
       "source": "Official Hotel Almas direct site named static map uses an explicit marker 31.63221461,-8.01149562. OpenStreetMap named node and Infozone with matching 79 boulevard Moulay Rachid address and local phone at 31.63246,-8.01141 confirm same site within 30 metres; use primary marker.",
       "verifiedDate": "2026-12-24"
+    },
+    "Hôtel Ibn Batouta": {
+      "coordinates": [
+        31.6307701,
+        -8.0067895
+      ],
+      "source": "Official hotel contact page explicitly marks 31.6307701,-8.0067895, corroborated by the independent Trip.com address short Plus Code JXJV+974 reported on Marrakech Tourism; the booking-import point is about 80m away. Use official marker, not zoom center or generic avenue.",
+      "verifiedDate": "2026-12-24"
+    },
+    "Scarf'in Guéliz": {
+      "coordinates": [
+        31.6331366,
+        -8.0072673
+      ],
+      "source": "Official Scarf’in shop locator Marrakech link https://maps.app.goo.gl/MZwkL9jxpghAHaev9 resolves to named Scarf’in kech with exact entity coordinates !3d31.6331366!4d-8.0072673, consistent with verified Plaza building and C5 storefront address.",
+      "verifiedDate": "2026-12-24"
+    },
+    "Signature by Raja": {
+      "coordinates": [
+        31.6360784,
+        -8.0122259
+      ],
+      "source": "Brand Linktree at https://linktr.ee/signaturebyraja links exact named Google Maps entity https://maps.app.goo.gl/MnwwMv2g8gtT8b9PA, coordinates !3d31.6360784!4d-8.0122259, supported by current address 16 rue des Vieux Marrakechis and third-party wedding directory.",
+      "verifiedDate": "2026-12-24"
     }
   },
   "landmarks": [

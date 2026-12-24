@@ -23,7 +23,9 @@
       "https://kettanigroupe.com/kounouz-fashion-brand/",
       "https://www.defacto.com/fr-ma/stores/marrakesh-gueliz-plaza-str-7843",
       "https://galerie-bertrand.com/contactez-nous/",
-      "https://www.marwa.com/nos-magasins"
+      "https://www.marwa.com/nos-magasins",
+      "https://arihmarrakechsafi.com/hotel/nassim-hotel/",
+      "https://scarfin.ma/"
     ],
     "title": [
       "Avenue Mohammed V",
@@ -300,6 +302,38 @@
           "Leather and suede fashion, custom orders and adjustments.",
           "منتجات جلدية وملابس من الجلد والشمواه؛ تفصيل وتعديلات.",
           "Marroquinería, piel y ante; confección a medida y arreglos."
+        ]
+      },
+      {
+        "slug": "hotel-nassim",
+        "name": "Hôtel Nassim",
+        "address": [
+          "115 avenue Mohammed V",
+          "115 Mohammed V Avenue",
+          "115 شارع محمد الخامس",
+          "115 avenida Mohammed V"
+        ],
+        "detail": [
+          "Hôtel quatre étoiles selon l’ARIH, restaurant, fitness et sauna.",
+          "Four-star hotel according to ARIH; dining, gym and sauna.",
+          "فندق أربع نجوم وفق الجمعية الجهوية؛ مطعم وقاعة لياقة وساونا.",
+          "Hotel de cuatro estrellas según ARIH; restaurante, gimnasio y sauna."
+        ]
+      },
+      {
+        "slug": "scarf-in-gueliz",
+        "name": "Scarf'in Guéliz",
+        "address": [
+          "Marrakech Plaza · C5",
+          "Marrakech Plaza · C5",
+          "مراكش بلازا · C5",
+          "Marrakech Plaza · C5"
+        ],
+        "detail": [
+          "Foulards et châles ; passage entre Etam et Marwa, avant Queen’s.",
+          "Scarves and shawls; passage between Etam and Marwa, before Queen’s.",
+          "أوشحة وشالات؛ ممر إيتام ومروة قبل كوينز.",
+          "Pañuelos y chales; pasaje entre Etam y Marwa, antes de Queen’s."
         ]
       }
     ]

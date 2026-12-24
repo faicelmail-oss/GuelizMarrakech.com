@@ -2358,6 +2358,76 @@
       "gaps": [
         "Direct site says opened 2016, verified hours 2 Dec 2026, named map/Waze confirms identity, exact coordinates not confirmed. No governmental accreditation or document acceptance claim. Do not publish sensitive document upload instructions or specific regulatory photo requirements from unverified provider; check relevant authority. Published prices subject to change."
       ]
+    },
+    {
+      "name": "Hôtel Nassim",
+      "slug": "hotel-nassim",
+      "sourceUrls": [
+        "https://arihmarrakechsafi.com/hotel/nassim-hotel/",
+        "https://www.booking.com/hotel/ma/nassim.en-gb.html",
+        "https://www.google.com/travel/hotels/entity/ChcI5fnMx5C88O9OGgsvZy8xd2YzOXpucxAB",
+        "https://www.agoda.com/hotel-nassim/hotel/marrakech-ma.html",
+        "https://infozone.ma/en/directory/hotels/marrakech/Hotel_Nassim",
+        "https://fromto.travel/en/morocco/nassim-h-tel-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Regional hotel association lists 4 stars, phone and email; Google and Agoda agree on class. Association-linked official domain hotelnassim.com returned HTTP 503; no website link published. OSM node agrees with address and telephone but other coordinates differ substantially, precise pin withheld pending corroboration. Fitness, sauna, parking and restaurant are association-listed; booking providers list pool and Wi-Fi, access and availability should be confirmed. Google hotel distribution lists check-in and out but not direct policy; no guaranteed time or room count."
+      ]
+    },
+    {
+      "name": "Hôtel Ibn Batouta",
+      "slug": "hotel-ibn-batouta",
+      "sourceUrls": [
+        "https://hotelibnbatouta.com/",
+        "https://hotelibnbatouta.com/contact/",
+        "https://hotelibnbatouta.com/nos-chambres/",
+        "https://www.booking.com/hotel/ma/ibn-batouta.html",
+        "https://www.agoda.com/hotel-ibn-batouta/hotel/marrakech-ma.html",
+        "https://media.leguide-marrakech.com/fr/ou-dormir/hotel-ibn-batouta",
+        "https://www.marrakechtourism.com/hotels-riads/hotel-ibn-batouta"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official site phone 0808541566 and landline 0524446508; Google and Le Guide agree main phone. Hotel site says 44 rooms plus 6 superior and 6 suites with differing room labels, avoid total. Three stars on Booking, Agoda and Google, not regulator certificate. Dedicated accessible room claimed by hotel; exact access dimensions not published. Parking street, not private. Do not copy outdated official price."
+      ]
+    },
+    {
+      "name": "Scarf'in Guéliz",
+      "slug": "scarf-in-gueliz",
+      "sourceUrls": [
+        "https://scarfin.ma/",
+        "https://scarfin.ma/pages/contact",
+        "https://scarfin.ma/collections/chales-a-motifs",
+        "https://scarfin.ma/collections/chiffon-premium",
+        "https://scarfin.ma/policies/refund-policy",
+        "https://maps.app.goo.gl/MZwkL9jxpghAHaev9"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Store locator publishes daily split hours; brand-wide customer service number/WhatsApp, not confirmed dedicated branch. Stock, prices and store exchange terms vary; online return policy does not by itself establish shop terms."
+      ]
+    },
+    {
+      "name": "Signature by Raja",
+      "slug": "signature-by-raja",
+      "sourceUrls": [
+        "https://signaturebyraja.com/contact/",
+        "https://signaturebyraja.com/caftan-sur-mesure-marrakech/",
+        "https://signaturebyraja.com/caftan-mariage-marrakech/",
+        "https://signaturebyraja.com/",
+        "https://linktr.ee/signaturebyraja",
+        "https://www.arabiaweddings.com/marrakesh/vendors/fashion/signaturebyraja",
+        "https://maps.app.goo.gl/MnwwMv2g8gtT8b9PA"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Contact page explicitly split hours Mon–Sat, no Sunday opening stated; other marketing pages omit lunch break. Official website and official Linktree corroborate sale/rental, address and number; independent Arabia Weddings corroborates boutique and specialty. No guarantee of stock, delivery times, famous clients, founding year or international return terms."
+      ]
     }
   ]
 }
