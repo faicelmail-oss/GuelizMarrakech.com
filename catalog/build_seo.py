@@ -38,6 +38,47 @@ C={
  'services':(['entreprises','business','aamal','negocios'],['Entreprises et services à Guéliz, Marrakech','Businesses and services in Guéliz, Marrakech','المقاولات والخدمات في كيليز، مراكش','Empresas y servicios en Guéliz, Marrakech'],['Entreprises & services','Business & services','المقاولات والخدمات','Empresas y servicios'],['Entreprises et professionnels de Guéliz : services, bureaux et activités locales, coordonnées et emplacements.','Businesses and professionals in Guéliz: local services, offices, contact details and locations.','المقاولات والمهنيون في كيليز: الخدمات والمكاتب والأنشطة المحلية والعناوين.','Empresas y profesionales de Guéliz: servicios locales, oficinas, contactos y ubicaciones.']),
  'walk':(['decouvrir','explore','iktashif','descubrir'],['Découvrir Guéliz à Marrakech','Explore Guéliz in Marrakech','اكتشف كيليز في مراكش','Descubre Guéliz en Marrakech'],['Découvrir Guéliz','Explore Guéliz','اكتشف كيليز','Descubrir Guéliz'],['Jardins, architecture et lieux emblématiques du quartier moderne de Marrakech. Découvrez Guéliz et ses repères.','Gardens, architecture and landmarks of modern Marrakech. Explore Guéliz and its surroundings.','حدائق وعمارة ومعالم الحي العصري بمراكش. اكتشف كيليز وأبرز نقاطه المرجعية.','Jardines, arquitectura y lugares emblemáticos del Marrakech moderno. Descubre Guéliz y sus alrededores.'])
 }
+
+# Editorial category introductions are distinct from profile pages and SEO metadata.
+HUB_COPY={
+'hotel':["Les hôtels de Guéliz couvrent plusieurs façons de séjourner à Marrakech : boutiques-hôtels, établissements avec spa et piscine, hôtels classiques et appart-hôtels. Les classifications et équipements permettent de choisir une adresse dans le quartier.","Guéliz offers several ways to stay in Marrakech, from boutique hotels and hotels with pools and spas to apartment hotels. Explore hotel classifications, facilities and locations across the neighbourhood.","تتنوع خيارات الإقامة في كيليز بين الفنادق البوتيكية والفنادق المزودة بمسابح ومراكز عناية والشقق الفندقية. اكتشف تصنيف كل فندق ومرافقه وموقعه في الحي.","Guéliz ofrece distintas formas de alojarse en Marrakech: hoteles boutique, establecimientos con piscina y spa y apartahoteles. Consulta la categoría, los servicios y la ubicación de cada alojamiento."],
+'restaurant':["Tables marocaines, brasseries historiques, cuisine française, italienne et contemporaine : Guéliz possède une scène gastronomique bien à lui. Des spécialités maison aux terrasses et aux horaires de service, découvrez les adresses qui donnent envie de s’attabler.","Moroccan tables, historic brasseries, French, Italian and contemporary cooking: Guéliz has a dining scene of its own. Explore the neighbourhood’s restaurants through their signature dishes, settings, terraces and meal service.","مطاعم مغربية وبراسري عريقة ومطابخ فرنسية وإيطالية وعصرية؛ لكيليز طابعه الخاص في عالم الطعام. اكتشف أطباق المطاعم المميزة وأجواءها وتراساتها ومواعيد تقديم الوجبات.","Mesas marroquíes, brasseries históricas y cocina francesa, italiana y contemporánea: Guéliz tiene una identidad gastronómica propia. Descubre sus restaurantes, especialidades, ambientes, terrazas y horarios de servicio."],
+'cafe':["Du café de quartier aux pâtisseries et boulangeries, les adresses de Guéliz accompagnent la journée, du petit-déjeuner à la pause de l’après-midi. Retrouvez leurs spécialités, terrasses et horaires.","From neighbourhood cafés to bakeries and pastry shops, Guéliz has plenty of stops for breakfast and an afternoon coffee. Discover their specialities, terraces and opening hours.","من مقاهي الحي إلى المخابز ومحلات الحلويات، تنتشر في كيليز عناوين للفطور واستراحة القهوة بعد الظهر. تعرّف على تخصصاتها وتراساتها ومواعيد عملها.","De los cafés de barrio a las panaderías y pastelerías, Guéliz cuenta con lugares para desayunar y hacer una pausa por la tarde. Conoce sus especialidades, terrazas y horarios."],
+'night':["Bars à vin, tables animées et dîners-spectacles font partie des soirées de Guéliz. Découvrez les lieux, leur ambiance et leur programmation, avec les horaires et modalités de réservation disponibles.","Wine bars, lively restaurants and dinner shows are part of Guéliz after dark. Explore the venues, their atmosphere and entertainment, with available hours and booking details.","تتنوع أمسيات كيليز بين حانات النبيذ والمطاعم النابضة بالحياة وأماكن العشاء المصحوب بالعروض. اكتشف أجواءها وبرامجها ومواعيدها وطرق الحجز.","Bares de vinos, restaurantes animados y cenas con espectáculo forman parte de las noches de Guéliz. Descubre los locales, su ambiente y programación, así como los horarios y reservas disponibles."],
+'culture':["L’Art déco, les galeries d’art contemporain, les musées et les institutions culturelles font de Guéliz un centre de création à part entière. Découvrez les lieux et les expositions qui animent le quartier.","Art Deco architecture, contemporary galleries, museums and cultural institutions make Guéliz a creative centre in its own right. Discover the venues and exhibitions shaping the neighbourhood.","تمنح عمارة الآرت ديكو وأروقة الفن المعاصر والمتاحف والمؤسسات الثقافية كيليز مكانة خاصة في المشهد الإبداعي بمراكش. اكتشف فضاءاته ومعارضه.","La arquitectura art déco, las galerías de arte contemporáneo, los museos y las instituciones culturales hacen de Guéliz un centro creativo por derecho propio. Conoce sus espacios y exposiciones."],
+'shop':["Les grandes avenues de Guéliz réunissent boutiques de mode, décoration, librairies et centres commerciaux. La diversité des adresses fait du quartier un lieu de shopping à part entière, des enseignes aux créateurs indépendants.","Guéliz’s main avenues bring together fashion boutiques, homeware stores, bookshops and shopping centres. Explore a retail scene that spans established brands and independent designers.","تجمع شوارع كيليز بين متاجر الأزياء والديكور والمكتبات والمراكز التجارية. اكتشف عناوين التسوق في الحي، من العلامات التجارية المعروفة إلى المصممين المستقلين.","Las principales avenidas de Guéliz reúnen tiendas de moda, decoración, librerías y centros comerciales. Descubre una oferta que abarca desde marcas consolidadas hasta diseñadores independientes."],
+'health':["Cliniques, cabinets dentaires et pharmacies sont implantés dans plusieurs rues de Guéliz. Retrouvez les coordonnées, spécialités annoncées et informations utiles pour contacter les professionnels de santé.","Clinics, dental practices and pharmacies are located across Guéliz. Find contact details, published specialities and practical information for reaching local healthcare professionals.","تتوزع المصحات وعيادات الأسنان والصيدليات في شوارع كيليز. تجد هنا بيانات الاتصال والتخصصات المعلنة والمعلومات العملية للتواصل مع مهنيي الصحة.","Clínicas, consultas dentales y farmacias se distribuyen por Guéliz. Consulta los contactos, especialidades publicadas e información práctica para localizar a profesionales sanitarios."],
+'wellness':["Salles d’entraînement, studios, hammams, spas et instituts de beauté composent l’offre sportive et bien-être de Guéliz. Découvrez les activités, équipements et formules d’accès annoncés par les établissements.","Gyms, training studios, hammams, spas and beauty salons make up Guéliz’s fitness and wellness scene. Explore activities, facilities and published access options.","تضم كيليز قاعات رياضية واستوديوهات تدريب وحمامات ومراكز سبا ومعاهد تجميل. اكتشف الأنشطة والمرافق وصيغ الاشتراك والدخول المعلنة.","Gimnasios, estudios de entrenamiento, hammams, spas y salones de belleza forman la oferta deportiva y de bienestar de Guéliz. Consulta sus actividades, instalaciones y modalidades de acceso publicadas."],
+'cowork':["Guéliz accueille des espaces de travail partagé aux profils variés : postes à la journée, bureaux privés, salles de réunion et communautés professionnelles. Retrouvez les formules et services disponibles dans chaque lieu.","Guéliz is home to varied shared workspaces, from day desks and private offices to meeting rooms and professional communities. Explore the services and access options at each location.","تضم كيليز فضاءات عمل مشترك متنوعة، من المكاتب اليومية والمكاتب الخاصة إلى قاعات الاجتماعات والمجتمعات المهنية. اكتشف الخدمات وصيغ العمل المتاحة في كل فضاء.","Guéliz cuenta con espacios de trabajo compartido muy variados: puestos por día, despachos privados, salas de reuniones y comunidades profesionales. Consulta sus servicios y modalidades de acceso."],
+'property':["L’immobilier de Guéliz réunit des agences spécialisées dans les appartements, résidences, locaux commerciaux et investissements à Marrakech. Retrouvez leurs activités et coordonnées dans le quartier.","Guéliz brings together real estate agencies specialising in apartments, residences, commercial premises and property investment in Marrakech. Explore their services and neighbourhood offices.","تجمع كيليز وكالات عقارية متخصصة في الشقق والمساكن والمحلات التجارية والاستثمار العقاري بمراكش. تعرّف على خدماتها وبيانات الاتصال بها في الحي.","Guéliz reúne agencias inmobiliarias especializadas en apartamentos, residencias, locales comerciales e inversión inmobiliaria en Marrakech. Conoce sus servicios y oficinas en el barrio."],
+'services':["Cabinets, bureaux et professionnels de Guéliz participent à l’activité économique de la ville nouvelle. Retrouvez les services proposés, les coordonnées et les lieux d’activité.","Offices, practices and independent professionals are part of Guéliz’s local economy. Explore their services, contact details and business addresses.","تساهم المكاتب والمهنيون المستقلون في النشاط الاقتصادي لحي كيليز. تعرّف على الخدمات وعناوين العمل وبيانات الاتصال.","Oficinas, despachos y profesionales independientes forman parte de la economía local de Guéliz. Consulta sus servicios, contactos y direcciones."],
+'walk':["Des grands boulevards aux jardins et rues commerçantes, Guéliz raconte l’histoire du Marrakech moderne. Explorez ses repères architecturaux, ses adresses culturelles et les lieux qui structurent le quartier.","From wide boulevards to gardens and shopping streets, Guéliz tells the story of modern Marrakech. Explore its architecture, cultural addresses and neighbourhood landmarks.","من الشوارع الواسعة إلى الحدائق والشوارع التجارية، يروي كيليز قصة مراكش الحديثة. اكتشف معالمه المعمارية والثقافية والأماكن التي ترسم ملامح الحي.","De los grandes bulevares a los jardines y calles comerciales, Guéliz cuenta la historia del Marrakech moderno. Descubre sus hitos arquitectónicos, culturales y lugares emblemáticos."]
+}
+HUB_ICONS={
+'hotel':'M17 51V14h30v37M11 51h42M23 22h3m12 0h3m-18 9h3m12 0h3M27 51V39h10v12',
+'restaurant':'M13 13v15c0 6 8 8 8 1V13m-4 0v15m0 7v17M46 52V13c-9 7-11 13-11 22h11M25 43h8',
+'cafe':'M12 25h34v11c0 8-7 14-17 14S12 44 12 36Zm34 3h7a6 6 0 0 1 0 12h-7M9 55h45M22 18c-4-4 5-6 1-11m13 11c-4-4 5-6 1-11',
+'night':'M20 10h24v13a12 12 0 0 1-24 0Zm12 25v17m-11 0h22M20 22h24',
+'culture':'M9 15h46v34H9Zm5 29 13-15 9 10 7-7 9 12M40 23a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
+'shop':'M11 24h42l-4 30H15Zm12 0V17a9 9 0 0 1 18 0v7',
+'health':'M26 10h12v16h16v12H38v16H26V38H10V26h16Z',
+'wellness':'M8 28v8m5-15v22m9-26v30M22 32h20m0-15v30m9-26v22m5-15v8',
+'cowork':'M9 17h46v30H9Zm10 39h26m-13-9v9M22 31h20',
+'property':'M9 30 32 10l23 20v24H9Zm15 24V37h16v17',
+'services':'M9 22h46v31H9Zm13 0V12h20v10M9 35h46m-27 0v6h8v-6',
+'walk':'M32 54V35m0 8C15 49 9 28 32 11c23 17 17 38 0 32Z'
+}
+def hub_intro(j,k,title,items,photo='',credit=''):
+ # Use the same readable H1 as the canonical SEO title, with typographic hierarchy.
+ locality=[' à Guéliz, Marrakech',' in Guéliz, Marrakech',' كيليز، مراكش',' en Guéliz, Marrakech'][j]
+ if title.endswith(locality): first=title[:-len(locality)];last=locality
+ elif j==2 and 'كيليز، مراكش' in title:
+  a,b=title.split('كيليز، مراكش',1);first=a.rstrip();last=' كيليز، مراكش'+b
+ else:first=title;last=''
+ heading=f'<span class="hub-title-main">{esc(first)}</span>'+ (f'<span class="hub-title-location">{esc(last)}</span>' if last else '')
+ icon=f'<svg class="hub-category-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{HUB_ICONS[k]}"/></svg>'
+ image=f'<div class="hub-editorial-photo">{photo}{credit}</div>' if photo else ''
+ return f'<section class="hub-intro hub-intro-{k}"><div class="hub-intro-copy"><div class="hub-intro-meta">{icon}<span>{len(items)} · {UI[j][4]}</span></div><h1>{heading}</h1><p>{esc(HUB_COPY[k][j])}</p></div>{image}</section>'
 def category(d):
  group=T[d['type']][0]
  if group=='food':return 'cafe' if d['type'] in ('cafe','bakery','bakerycafe') else 'restaurant'
@@ -162,7 +203,10 @@ def category_map(j,k,items):
  rows=category_data(j,items);ui=UI[j];n=sum(bool(x['coord']) for x in rows)
  # Landmarks are contextual, not listed as businesses in the category.
  ls=[{'n':x['names'][j],'coord':x['coordinates'],'label':x.get('label')} for x in landmarks]
- return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><span id="hub-map-count">{n} / {len(rows)} · {ui[5]}</span></div><div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"ui":ui,"category":k})}</script></section>'
+ expand=['Agrandir la carte','Expand map','توسيع الخريطة','Ampliar mapa'][j];collapse=['Réduire la carte','Collapse map','تصغير الخريطة','Reducir mapa'][j]
+ icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4M4 16v4h4"/></svg>'
+ return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><div class="hub-map-tools"><span id="hub-map-count">{n} / {len(rows)} · {ui[5]}</span><button type="button" class="hub-map-expand" id="hub-map-expand" aria-expanded="false" aria-controls="hub-map" data-expand="{expand}" data-collapse="{collapse}">{icon}<span>{expand}</span></button></div></div><div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"ui":ui,"category":k})}</script></section>'
+
 def category_list(j,k,items):
  ui=UI[j];rows=category_data(j,items)
  starfilter=''
@@ -197,16 +241,20 @@ for j in range(4):
   s=rewrite(original.get(u,original[path_url(j,DIRECTORY[j])]))
   title=C[k][1][j];desc=C[k][3][j];alts=[hub(i,k) for i in range(4)]
   s=meta(s,title,desc,u,alts);s=lg(s,j,alts);s=setgraph(s,cat_graph(j,k,items))
-  # Preserve real editorial hero, photo credits, and advice where these existed.
-  preserved=''
+  # Compact editorial introduction; preserve existing photographs, credits and local guides.
+  photo=credit=advice=guides=''
   if u in original:
-   for pat in [r'<section class="section-hero">.*?</section>',r'<p class="photo-credit">.*?</p>',r'<section class="editorial-advice">.*?</section>']:
-    m=re.search(pat,s,re.S)
-    if m:preserved+=m[0]
-   if preserved:preserved=re.sub(r'<h1>.*?</h1>',lambda m:'<h1>'+esc(title)+'</h1>',preserved,count=1,flags=re.S)
-   preserved+=''.join(re.findall(r'<section class="nh-entry"[^>]*>.*?</section>',s,re.S))
-  if not preserved:preserved=f'<section class="hub-intro"><h1>{esc(title)}</h1><p>{esc(desc)}</p><strong>{len(items)} · {UI[j][4]}</strong></section>'
-  section=category_map(j,k,items)+category_list(j,k,items)+category_links(j,[x for x in C if x!=k])
+   m=re.search(r'<section class="section-hero">.*?</section>',s,re.S)
+   if m:
+    im=re.search(r'<img\b[^>]*>',m[0])
+    if im:photo=im[0].replace('fetchpriority="high"','loading="lazy"')
+   m=re.search(r'<p class="photo-credit">.*?</p>',s,re.S)
+   if m:credit=m[0]
+   m=re.search(r'<section class="editorial-advice">.*?</section>',s,re.S)
+   if m:advice=m[0]
+   guides=''.join(re.findall(r'<section class="nh-entry"[^>]*>.*?</section>',s,re.S))
+  preserved=hub_intro(j,k,title,items,photo,credit)
+  section=category_map(j,k,items)+category_list(j,k,items)+guides+advice+category_links(j,[x for x in C if x!=k])
   if k=='walk' and u in original:
    broader=[x for x in data if x['category'] in ('culture','hotel')]
    label=['À découvrir aussi','More to explore','اكتشف أيضاً','Descubre también'][j]

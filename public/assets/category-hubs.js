@@ -72,6 +72,13 @@ document.addEventListener('DOMContentLoaded',()=>{
     const reset=L.control({position:'bottomleft'});reset.onAdd=()=>{const b=make('button',words[1],'atlas-reset');b.type='button';L.DomEvent.disableClickPropagation(b);b.addEventListener('click',overview);return b;};reset.addTo(map);
     L.control.scale({position:'bottomright',imperial:false}).addTo(map);
     map.on('zoomend',clusters);overview();
+    const expand=document.getElementById('hub-map-expand');
+    expand?.addEventListener('click',()=>{
+      const active=el.classList.toggle('atlas-expanded');
+      expand.setAttribute('aria-expanded',String(active));expand.querySelector('span').textContent=active?expand.dataset.collapse:expand.dataset.expand;
+      // Both heights have their own bounded overview.
+      map.invalidateSize({pan:false});overview();
+    });
     window.addEventListener('resize',()=>{map.invalidateSize();clusters();});
   }else{el.textContent=ui[7];}
   function refresh(){let count=0,pins=0;const term=norm(search?.value.trim()),rating=stars?.value||'',visibleSlugs=new Set();
