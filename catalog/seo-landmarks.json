@@ -493,6 +493,22 @@
       ],
       "source": "Noma named Google Maps place 0xdafefa66641c9d9:0x297a36e95ecfe220 includes exact marker 31.6354181,-8.0097781, LumenTables named directions 31.635398,-8.009952 corroborate vicinity; official social posts confirm 36 rue Loubnane.",
       "verifiedDate": "2026-12-24"
+    },
+    "Guéliz Optic": {
+      "coordinates": [
+        31.63916845003305,
+        -8.009238753109166
+      ],
+      "source": "Official contact page JSON-LD coordinates, exact business address corroborated by Waze and Telecontact",
+      "verifiedDate": "2026-12-24"
+    },
+    "Laboratoire Biocentre": {
+      "coordinates": [
+        31.6377749,
+        -8.0121291
+      ],
+      "source": "Named MarocIndex JSON-LD marker corresponds to official embedded Google Maps entity and Waze name/address",
+      "verifiedDate": "2026-12-24"
     }
   },
   "landmarks": [

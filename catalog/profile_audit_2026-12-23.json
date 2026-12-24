@@ -2774,6 +2774,66 @@
       "gaps": [
         "Current official branch listed in 2025 network. Secondary listed phone was fax in older official report; omit. No confirmed branch-specific hours, precise pin, ATM, forex or accessibility; no financial advice."
       ]
+    },
+    {
+      "name": "Guéliz Optic",
+      "slug": "gueliz-optic",
+      "sourceUrls": [
+        "https://www.guelizoptic.com/",
+        "https://www.guelizoptic.com/contact/",
+        "https://www.telecontact.ma/annonceur/gueliz-optic/9011854/marrakech.php",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakech/gueliz-optic?to=place.ChIJ9bYvWo_urw0ReWqTht3iZy8"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official current hours differ from older directories; use official Mon–Sat. No Sunday status, clinical claims, or prices inferred."
+      ]
+    },
+    {
+      "name": "MultiOptical Carré Eden",
+      "slug": "multioptical-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/multioptical/",
+        "https://www.multioptical.com/?page_id=226",
+        "https://www.telecontact.ma/annonceur/multi-optical/3283537/marrakech.php"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Chain shows 10–19 Mon–Sat; mall shows 10–21/22. No confirmed shop-specific current hours or exact unit pin."
+      ]
+    },
+    {
+      "name": "Lynx Optique Marrakech Plaza",
+      "slug": "lynx-optique-marrakech-plaza",
+      "sourceUrls": [
+        "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech/nadine-malca",
+        "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech",
+        "https://www.telecontact.ma/annonceur/lynx-optique/3133138/marrakech.php",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakech/opticien-lynx-optique-marrakech?to=place.ChIJ-5jYD4zurw0RQj7GR1IhgFY"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "France-specific guarantees and tariffs not applicable. No independently verified precise shop pin."
+      ]
+    },
+    {
+      "name": "Laboratoire Biocentre",
+      "slug": "laboratoire-biocentre",
+      "sourceUrls": [
+        "https://www.laboratoire-marrakech.com/accee-horaires.html",
+        "https://www.laboratoire-marrakech.com/analyses.html",
+        "https://www.laboratoire-marrakech.com/contact.html",
+        "https://marocindex.com/en/marrakech/medical-lab/laboratoire-biocentre-certifie-iso-9001-et-accredite-iso",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/laboratoire-biocentre-certifie-iso-9001-et-accredite-iso-15189.?to=place.ChIJY_cWmY_urw0RpB3VgirpLN4"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Dedicated access schedule verified actual HTML, conflicting header and cached earlier hours. No structured hours, clinical advice, accreditation claim, emergency walk-in, guarantee of result time or costs."
+      ]
     }
   ]
 }
