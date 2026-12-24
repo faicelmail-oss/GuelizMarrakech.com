@@ -50,7 +50,19 @@ def test():
  assert c.post('/real-estate/offer',data=dict(payload,publish_consent=''),headers=h).status_code==400
  im=Image.new('RGB',(64,64));b=io.BytesIO();im.save(b,'PNG');b.seek(0)
  r=c.post('/real-estate/offer',data=dict(payload,photos=(b,'test.png')),headers=h);assert r.status_code==200 and FORM[0][23] in r.get_data(as_text=True)
- i=next(iter(fake.requests));pid=next(iter(fake.photos));assert c.get('/real-estate/listings').json=={'items':[]};assert c.get('/real-estate/photo/'+pid).status_code==404
+ i=next(iter(fake.requests));pid=next(iter(fake.photos));
+ # Minimum viable submission: mobile number, a photo, consent, explicit type and transaction.
+ img=io.BytesIO();Image.new('RGB',(16,16)).save(img,'PNG');img.seek(0)
+ minimal=dict(csrf='token',name='',email='',phone='+212600000001',deal='sale',type='land',description='',publish_consent='yes',contact_consent='yes')
+ r=c.post('/real-estate/offer',data=dict(minimal,photos=(img,'mock.png'),attr_land_use='commercial',attr_furnished='yes'),headers=h)
+ assert r.status_code==200
+ second=list(fake.requests.values())[1]['payload'];assert second['email']=='' and second['phone']=='+212600000001' and second['attributes']=={'land_use':'commercial'} and second['bedrooms'] is None
+ # No contact method is rejected; no description or photo is rejected for an owner.
+ assert c.post('/real-estate/offer',data=dict(minimal,phone='',description='test'),headers=h).status_code==400
+ assert c.post('/real-estate/offer',data=minimal,headers=h).status_code==400
+ # Keep fake extra row out of subsequent original tests.
+ fake.requests.pop(list(fake.requests)[1]);fake.photos.pop(list(fake.photos)[1])
+ assert c.get('/real-estate/listings').json=={'items':[]};assert c.get('/real-estate/photo/'+pid).status_code==404
  auth[0]=True
  assert c.get('/moderation/property').status_code==200
  assert c.post('/moderation/property',data=dict(csrf='token',id=i,status='published',public_area='Hivernage'),headers=h).status_code==400

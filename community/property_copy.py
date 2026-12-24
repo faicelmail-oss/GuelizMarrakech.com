@@ -45,3 +45,48 @@ EXTRA=[
 ('مدة الكراء','غرف النوم','الحمامات','الميزانية القصوى (درهم)','المساحة الدنيا (م²)','مسح الفلاتر','لا توجد عقارات بهذه المواصفات.','م²'),
 ('Periodo de alquiler','Dormitorios','Baños','Presupuesto máximo (MAD)','Superficie mínima (m²)','Restablecer','Ningún inmueble coincide con estos filtros.','m²')
 ]
+# Optional, type-specific factual fields; no document uploads or invented property claims.
+QUICK=[
+ ('L’essentiel suffit. Vous pouvez ajouter des précisions si vous le souhaitez.','Ajouter plus de détails (facultatif)','Un e-mail OU un numéro de téléphone suffit.','Choisir le type de bien','Choisir','Précisez le quartier si vous le connaissez','Ajoutez quelques mots ou une photo.','Indiquez vos critères, même brièvement.','Informations complémentaires','Non précisé'),
+ ('Just the essentials are enough. Add more details if you like.','Add more details (optional)','An email OR a phone number is enough.','Choose a property type','Choose','Neighborhood, if you know it','Add a few words or a photo.','Tell us your requirements, even briefly.','Additional details','Not specified'),
+ ('يكفي تقديم المعلومات الأساسية، ويمكنك إضافة تفاصيل أخرى إذا أردت.','إضافة تفاصيل أخرى (اختياري)','يكفي البريد الإلكتروني أو رقم الهاتف.','اختر نوع العقار','اختر','الحي إن كنت تعرفه','أضف وصفاً مختصراً أو صورة.','اذكر ما تبحث عنه ولو باختصار.','تفاصيل إضافية','غير محدد'),
+ ('Solo necesitamos lo esencial. Añade más detalles si lo deseas.','Añadir más detalles (opcional)','Basta con un correo electrónico O un teléfono.','Elige el tipo de inmueble','Elegir','Barrio, si lo conoces','Añade unas palabras o una foto.','Indica lo que buscas, aunque sea brevemente.','Información adicional','Sin especificar')
+]
+YES_NO={'yes':('Oui','Yes','نعم','Sí'),'no':('Non','No','لا','No')}
+FIELDS={
+ 'furnished':(('Meublé','Furnished','مفروش','Amueblado'),YES_NO),
+ 'floor':(('Étage','Floor','الطابق','Planta'),{'ground':('Rez-de-chaussée','Ground floor','الطابق الأرضي','Planta baja'),'1':('1er','1st','الأول','1ª'),'2':('2e','2nd','الثاني','2ª'),'3':('3e','3rd','الثالث','3ª'),'4':('4e','4th','الرابع','4ª'),'5plus':('5e ou plus','5th or above','الخامس أو أعلى','5ª o superior')}),
+ 'elevator':(('Ascenseur','Elevator','مصعد','Ascensor'),YES_NO),
+ 'outdoor':(('Balcon / terrasse','Balcony / terrace','شرفة / تراس','Balcón / terraza'),YES_NO),
+ 'parking':(('Stationnement','Parking','موقف سيارات','Aparcamiento'),YES_NO),
+ 'pool':(('Piscine','Pool','مسبح','Piscina'),YES_NO),
+ 'condition':(('État du bien','Condition','حالة العقار','Estado'),{'new':('Neuf','New','جديد','Nuevo'),'good':('Bon état','Good condition','حالة جيدة','Buen estado'),'renovate':('À rénover','Needs renovation','يحتاج إلى تجديد','A reformar')}),
+ 'frontage':(('Largeur de façade (m)','Frontage width (m)','عرض الواجهة (م)','Ancho de fachada (m)'),300),
+ 'ceiling':(('Hauteur sous plafond (m)','Ceiling height (m)','ارتفاع السقف (م)','Altura libre (m)'),100),
+ 'loading':(('Accès utilitaire / livraison','Delivery / vehicle access','ولوج مركبات التوصيل','Acceso de carga / reparto'),YES_NO),
+ 'electricity':(('Électricité','Electricity','الكهرباء','Electricidad'),YES_NO),
+ 'water':(('Eau','Water','الماء','Agua'),YES_NO),
+ 'road':(('Accès à la route','Road access','الولوج إلى الطريق','Acceso por carretera'),YES_NO),
+ 'land_use':(('Usage annoncé','Intended land use','الاستعمال المعلن','Uso previsto'),{'residential':('Résidentiel','Residential','سكني','Residencial'),'commercial':('Commercial','Commercial','تجاري','Comercial'),'mixed':('Mixte','Mixed-use','مختلط','Mixto'),'other':('Autre','Other','آخر','Otro')}),
+ 'rooms':(('Nombre de chambres / unités','Rooms / units','عدد الغرف أو الوحدات','Habitaciones / unidades'),1000),
+ 'vehicle':(('Type de stationnement','Parking type','نوع المرآب','Tipo de aparcamiento'),{'garage':('Garage fermé','Enclosed garage','مرآب مغلق','Garaje cerrado'),'covered':('Place couverte','Covered space','موقف مغطى','Plaza cubierta'),'open':('Place extérieure','Outdoor space','موقف خارجي','Plaza exterior')}),
+ 'private_access':(('Accès indépendant','Independent access','مدخل مستقل','Acceso independiente'),YES_NO),
+ 'business_equipment':(('Équipement inclus','Equipment included','معدات مشمولة','Equipamiento incluido'),YES_NO)
+}
+RESIDENTIAL={'apartment','studio','house','villa','riad','duplex'}
+FIELD_TYPES={
+ **{k:['furnished','floor','elevator','outdoor','parking','condition'] for k in ('apartment','studio','duplex')},
+ **{k:['furnished','outdoor','parking','pool','condition','private_access'] for k in ('house','villa','riad')},
+ 'building':['rooms','elevator','parking','condition','private_access'],
+ 'land':['land_use','road','electricity','water'],
+ 'shop':['frontage','floor','ceiling','loading','water','electricity','condition','private_access'],
+ 'office':['floor','elevator','parking','furnished','condition','private_access'],
+ 'showroom':['frontage','ceiling','loading','parking','electricity','condition'],
+ 'warehouse':['ceiling','loading','electricity','water','road','condition','private_access'],
+ 'workshop':['ceiling','loading','electricity','water','condition','private_access'],
+ 'garage':['vehicle','private_access','electricity','ceiling'],
+ 'hospitality':['rooms','pool','parking','elevator','condition','business_equipment'],
+ 'restaurant':['frontage','outdoor','business_equipment','water','electricity','condition'],
+ 'business':['business_equipment','frontage','condition','private_access'],
+ 'other':['condition','private_access'],
+}

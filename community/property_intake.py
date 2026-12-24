@@ -2,7 +2,7 @@
 import io,json,re,secrets,uuid
 from flask import request, render_template_string, abort, redirect, jsonify, send_file
 from PIL import Image,ImageOps
-from property_copy import LANGS,PATHS,PRIVACY,TERMS,TYPES,DEALS,FORM,PERIODS,EXTRA
+from property_copy import LANGS,PATHS,PRIVACY,TERMS,TYPES,DEALS,FORM,PERIODS,EXTRA,QUICK,FIELDS,FIELD_TYPES,RESIDENTIAL
 SCHEMA="""CREATE TABLE IF NOT EXISTS estate_requests(
  id text PRIMARY KEY, kind text NOT NULL CHECK(kind IN('offer','search')),
  lang text NOT NULL CHECK(lang IN('fr','en','ar','es')), payload jsonb NOT NULL,
@@ -15,9 +15,9 @@ SCHEMA="""CREATE TABLE IF NOT EXISTS estate_requests(
 HOSTS={'https://gueliz-marrakech.onrender.com','https://guelizmarrakech.com','https://www.guelizmarrakech.com'}
 ID=re.compile(r'^[a-f0-9]{32}$')
 CSS="""*{box-sizing:border-box}body{color:#172321;background:#fff;font:16px/1.5 system-ui,sans-serif;max-width:850px;margin:32px auto;padding:0 20px}a{color:#14574f}h1{font-size:clamp(30px,5vw,47px);line-height:1.08;letter-spacing:-.03em}h2{font-size:22px;border-bottom:1px solid #ccc;padding-bottom:8px;margin:25px 0 16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}label{display:block;font-weight:650}input:not([type=checkbox]),select,textarea{width:100%;margin-top:5px;border:1px solid #aeb9b5;border-radius:4px;padding:12px;font:inherit;background:white}textarea{min-height:110px}.wide{grid-column:1/-1}.check{display:flex;align-items:flex-start;gap:10px;font-weight:500;line-height:1.5;margin:12px 0}.check input{margin-top:5px}button{background:#14574f;color:#fff;border:0;border-radius:3px;padding:13px 22px;font:650 16px system-ui;cursor:pointer}p.note{color:#535d58}.error{color:#a41425}.status{border-inline-start:4px solid #14574f;padding:12px 18px;background:#edf5f2}article{border-top:1px solid #ccc;padding:18px 0}article p{white-space:pre-wrap;overflow-wrap:anywhere}img{width:120px;height:85px;object-fit:cover}small{display:block;color:#54615c}@media(max-width:620px){.grid{grid-template-columns:1fr}body{margin:20px auto}}"""
-FORM_HTML="""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{{t[0 if kind=='offer' else 1]}} | Guéliz Marrakech</title><style>{{css}}</style></head><body><main><a href="{{back}}">Guéliz Marrakech</a><h1>{{t[0 if kind=='offer' else 1]}}</h1>{% if ok %}<p role="status" class="status">{{t[23]}}</p>{% else %}{% if error %}<p role="alert" class="error">{{t[24]}}</p>{% endif %}<form method="post" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="ref" value="{{ref}}"><h2>{{t[2]}}</h2><div class="grid"><label>{{t[3]}}<input name="name" maxlength="100" required autocomplete="name"></label><label>{{t[4]}}<input name="email" type="email" maxlength="254" required autocomplete="email"></label><label>{{t[5]}}<input name="phone" type="tel" maxlength="40" autocomplete="tel"></label>{% if kind=='offer' %}<label>{{t[6]}}<select name="role"><option value="owner">{{t[7]}}</option><option value="authorized">{{t[8]}}</option></select></label>{% endif %}</div><h2>{{t[9]}}</h2>{% if ref %}<p>{{t[31]}}: {{ref[:10]}}</p>{% endif %}<div class="grid"><label>{{t[10]}}<select name="deal">{% for k,v in deals.items() %}<option value="{{k}}" {% if k==deal %}selected{% endif %}>{{v[j]}}</option>{% endfor %}</select></label><label>{{extra[0]}}<select name="period">{% for k,v in periods.items() %}<option value="{{k}}" {% if k==period %}selected{% endif %}>{{v[j]}}</option>{% endfor %}</select></label><label>{{t[11]}}<select name="type">{% for k,v in types.items() %}<option value="{{k}}" {% if k==typ %}selected{% endif %}>{{v[j]}}</option>{% endfor %}</select></label><label>{{t[12]}}<input name="area" maxlength="100" value="{{area}}" required></label><label>{{t[14]}}<input name="surface" type="number" min="1" max="10000000" step="1" value="{{surface}}"></label><label>{{extra[1]}}<input name="bedrooms" type="number" min="0" max="200" step="1"></label><label>{{extra[2]}}<input name="bathrooms" type="number" min="0" max="200" step="1"></label>{% if kind=='offer' %}<label class="wide">{{t[13]}}<input name="address" maxlength="220"></label>{% endif %}<label>{{t[15 if kind=='offer' else 16]}}<input name="price" type="number" min="1" max="10000000000" step="1" value="{{budget}}"></label>{% if kind=='offer' %}<label class="check"><input type="checkbox" name="hide_price" value="yes">{{t[17]}}</label>{% endif %}<label class="wide">{{t[32]}}<input name="availability" maxlength="180"></label><label class="wide">{{t[18]}}<textarea name="description" minlength="15" maxlength="2000" required></textarea></label>{% if kind=='offer' %}<label class="wide">{{t[19]}}<input type="file" name="photos" multiple accept="image/jpeg,image/png,image/webp"><small>JPG / PNG / WebP · 3 × 2 MB</small></label>{% endif %}</div><p class="note">{{t[26]}}</p>{% if kind=='offer' %}<label class="check"><input type="checkbox" name="publish_consent" value="yes" required>{{t[20]}}</label>{% endif %}<label class="check"><input type="checkbox" name="contact_consent" value="yes" required>{{t[21]}}</label><p><a href="{{privacy}}">{{t[28]}}</a> · <a href="{{terms}}">{{t[29]}}</a></p><p class="note">{{t[27]}}</p><button>{{t[22]}}</button></form>{% endif %}<p><a href="{{back}}">{{t[25]}}</a></p></main></body></html>"""
+from property_form import HTML as FORM_HTML
 # Explicit review workflow. A moderated publication has only typed factual fields, free-text description stays private.
-ADMIN="""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Property requests</title><style>{{css}}</style><a href="/moderation">Return to moderation</a><h1>Property requests</h1><p>Owner submissions and buyer/tenant inquiries. No contact details are published.</p>{% for r in rows %}<article><strong>{{r.kind}} · {{r.status}} · {{r.created}} · {{r.id}}</strong><p>{{r.payload.name}} | {{r.payload.email}} | {{r.payload.phone}}</p><p>{{r.payload.deal}} · {{r.payload.type}} · {{r.payload.area}} · {{r.payload.address}} · {{r.payload.surface}} m² · {{r.payload.price}} MAD · {{r.payload.availability}}</p><p>{{r.payload.description}}</p><p>Role: {{r.payload.role}} / Price private: {{r.payload.hide_price}} / Listing: {{r.payload.ref}}</p>{% for photo in photos.get(r.id,[]) %}<a href="/moderation/property/photo/{{photo}}"><img src="/moderation/property/photo/{{photo}}" alt="Submitted property photo"></a>{% endfor %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="id" value="{{r.id}}">{% if r.kind=='offer' %}<label>Public neighborhood (no personal data or exact private address)<input name="public_area" maxlength="100" value="{{r.payload.public_area or ''}}"></label>{% for code in ("fr","en","ar","es") %}<label>Reviewed public description ({{code}}; optional)<textarea name="desc_{{code}}" maxlength="1200">{{r.payload.public_desc.get(code,"") if r.payload.public_desc else ""}}</textarea></label>{% endfor %}<label class="check"><input type="checkbox" name="reviewed" value="yes">I have independently confirmed the owner’s authority, facts, availability, publication permission and image rights. No unnecessary personal information in public fields or photos.</label><button name="status" value="published">Publish reviewed listing</button> {% endif %}{% if r.status!="published" %}<button name="status" value="matched">Mark contacted</button>{% endif %} <button name="status" value="closed">Close / remove listing</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No property requests yet.</p>{% endfor %}</html>"""
+ADMIN="""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Property requests</title><style>{{css}}</style><a href="/moderation">Return to moderation</a><h1>Property requests</h1><p>Owner submissions and buyer/tenant inquiries. No contact details are published.</p>{% for r in rows %}<article><strong>{{r.kind}} · {{r.status}} · {{r.created}} · {{r.id}}</strong><p>{{r.payload.name}} | {{r.payload.email}} | {{r.payload.phone}}</p><p>{{r.payload.deal}} · {{r.payload.type}} · {{r.payload.area}} · {{r.payload.address}} · {{r.payload.surface}} m² · {{r.payload.price}} MAD · {{r.payload.availability}}</p><p>{{r.payload.description}}</p><p>{{r.payload.attributes or {}}}</p><p>Role: {{r.payload.role}} / Price private: {{r.payload.hide_price}} / Listing: {{r.payload.ref}}</p>{% for photo in photos.get(r.id,[]) %}<a href="/moderation/property/photo/{{photo}}"><img src="/moderation/property/photo/{{photo}}" alt="Submitted property photo"></a>{% endfor %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="id" value="{{r.id}}">{% if r.kind=='offer' %}<label>Public neighborhood (no personal data or exact private address)<input name="public_area" maxlength="100" value="{{r.payload.public_area or ''}}"></label>{% for code in ("fr","en","ar","es") %}<label>Reviewed public description ({{code}}; optional)<textarea name="desc_{{code}}" maxlength="1200">{{r.payload.public_desc.get(code,"") if r.payload.public_desc else ""}}</textarea></label>{% endfor %}<label class="check"><input type="checkbox" name="reviewed" value="yes">I have independently confirmed the owner’s authority, facts, availability, publication permission and image rights. No unnecessary personal information in public fields or photos.</label><button name="status" value="published">Publish reviewed listing</button> {% endif %}{% if r.status!="published" %}<button name="status" value="matched">Mark contacted</button>{% endif %} <button name="status" value="closed">Close / remove listing</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No property requests yet.</p>{% endfor %}</html>"""
 def valid_id(s):return bool(ID.fullmatch(s or ''))
 def numeric(s,maximum):
  if not s:return None
@@ -26,16 +26,31 @@ def numeric(s,maximum):
 def parse_form(kind,f,files):
  d={k:f.get(k,'').strip() for k in ('name','email','phone','role','deal','type','area','address','description','availability','ref')}
  limits={'name':100,'email':254,'phone':40,'area':100,'address':220,'description':2000,'availability':180}
- if any(len(d[k])>n for k,n in limits.items()) or not 1<=len(d['name'])<=100 or not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',d['email']) or not 2<=len(d['area']) or not 15<=len(d['description']) or d['deal'] not in DEALS or d['type'] not in TYPES or f.get('contact_consent')!='yes':raise ValueError()
- if d['phone'] and not re.fullmatch(r'[+0-9() .-]{6,40}',d['phone']):raise ValueError()
- d['period']=f.get('period','month') if d['deal']=='rent' else None
+ if any(len(d[k])>n for k,n in limits.items()) or not (d['email'] or d['phone']) or d['deal'] not in DEALS or d['type'] not in TYPES or f.get('contact_consent')!='yes':raise ValueError()
+ if d['email'] and not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',d['email']):raise ValueError()
+ if d['phone'] and (not re.fullmatch(r'[+0-9() .-]{6,40}',d['phone']) or len(re.sub(r'\D','',d['phone']))<6):raise ValueError()
+ if kind=='offer' and not files and len(d['description'])<3:raise ValueError()
+ if d['area'] and len(d['area'])<2:raise ValueError()
+ d['period']=(f.get('period') or 'month') if d['deal']=='rent' else None
  if d['period'] is not None and d['period'] not in PERIODS:raise ValueError()
- d['bedrooms']=numeric(f.get('bedrooms',''),200) if f.get('bedrooms','')!='0' else 0;d['bathrooms']=numeric(f.get('bathrooms',''),200) if f.get('bathrooms','')!='0' else 0
+ d['bedrooms']=d['bathrooms']=None
+ if d['type'] in RESIDENTIAL:
+  for key in ('bedrooms','bathrooms'):
+   value=f.get(key,'');d[key]=0 if value=='0' else numeric(value,200)
+ d['attributes']={}
+ for key in FIELD_TYPES[d['type']]:
+  v=f.get('attr_'+key,'')
+  if not v:continue
+  spec=FIELDS[key][1]
+  if isinstance(spec,dict):
+   if v not in spec:raise ValueError()
+   d['attributes'][key]=v
+  else:d['attributes'][key]=numeric(v,spec)
  d['surface']=numeric(f.get('surface',''),10000000);d['price']=numeric(f.get('price',''),10000000000);d['hide_price']=f.get('hide_price')=='yes'
  d['contact_consent']=True
  if kind=='offer':
-  if d['role'] not in ('owner','authorized') or f.get('publish_consent')!='yes':raise ValueError()
-  d['publish_consent']=True;d['ref']=''
+  if (d['role'] or 'owner') not in ('owner','authorized') or f.get('publish_consent')!='yes':raise ValueError()
+  d['role']=d['role'] or 'owner';d['publish_consent']=True;d['ref']=''
  else:
   d['address']='';d['role']='';d['hide_price']=True
   if d['ref'] and not valid_id(d['ref']):raise ValueError()
@@ -63,7 +78,7 @@ def install(app,db,csrf,rate,is_moderator):
   if kind not in ('offer','search'):abort(404)
   lang=request.args.get('lang','fr');lang=lang if lang in LANGS else 'fr';j=LANGS.index(lang);t=FORM[j]
   host=request.args.get('site','');host=host if host in HOSTS else 'https://gueliz-marrakech.onrender.com'
-  typ=request.args.get('type','apartment');typ=typ if typ in TYPES else 'apartment'
+  typ=request.args.get('type','');typ=typ if typ in TYPES else ''
   deal=request.args.get('deal','sale');deal=deal if deal in DEALS else 'sale';ref=request.args.get('ref','')
   ref=ref if kind=='search' and valid_id(ref) else ''
   area='';period=request.args.get('period','month');period=period if period in PERIODS else 'month'
@@ -74,7 +89,12 @@ def install(app,db,csrf,rate,is_moderator):
     row=c.execute("SELECT payload FROM estate_requests WHERE id=%s AND kind='offer' AND status='published' AND updated >= now()-interval '60 days'",(ref,)).fetchone()
    if not row:abort(404)
    typ=row['payload']['type'];deal=row['payload']['deal'];area=row['payload']['public_area'];period=row['payload'].get('period') or 'month'
-  def page(ok=False,error=False,status=200):return render_template_string(FORM_HTML,lang=lang,j=j,t=t,kind=kind,css=CSS,csrf=csrf(),ok=ok,error=error,types=TYPES,deals=DEALS,extra=EXTRA[j],periods=PERIODS,typ=typ,deal=deal,area=area,period=period,budget=budget,surface=surface,ref=ref,back=host+PATHS[j],privacy=host+PRIVACY[j],terms=host+TERMS[j]),status,secure_headers()
+  fields=[]
+  for key,(labels,spec) in FIELDS.items():
+   fields.append({'key':key,'label':labels[j],'applies':' '.join(k for k,vals in FIELD_TYPES.items() if key in vals),'options':[(k,v[j]) for k,v in spec.items()] if isinstance(spec,dict) else None,'maximum':spec if isinstance(spec,int) else None})
+  def page(ok=False,error=False,status=200):
+   values=request.form if error and request.method=='POST' else {}
+   return render_template_string(FORM_HTML,values=values,lang=lang,j=j,t=t,q=QUICK[j],fields=fields,residential=' '.join(sorted(RESIDENTIAL)),kind=kind,css=CSS,csrf=csrf(),ok=ok,error=error,types=TYPES,deals=DEALS,extra=EXTRA[j],periods=PERIODS,typ=values.get("type",typ),deal=values.get("deal",deal),area=values.get("area",area),period=values.get("period",period),budget=values.get("price",budget),surface=values.get("surface",surface),ref=ref,back=host+PATHS[j],privacy=host+PRIVACY[j],terms=host+TERMS[j]),status,secure_headers()
   if request.method=='GET':return page()
   guard()
   if not rate('realestate:'+request.remote_addr,5):return page(error=True,status=429)
@@ -97,7 +117,7 @@ def install(app,db,csrf,rate,is_moderator):
   for p in photos:by.setdefault(p['request_id'],[]).append(p['id'])
   items=[]
   for row in rows:
-   d=row['payload'];items.append({'id':row['id'],'type':d['type'],'deal':d['deal'],'area':d['public_area'],'surface':d['surface'],'period':d.get('period'),'bedrooms':d.get('bedrooms'),'bathrooms':d.get('bathrooms'),'description':d.get('public_desc',{}),'price':None if d['hide_price'] else d['price'],'photo':by.get(row['id'],[None])[0]})
+   d=row['payload'];items.append({'id':row['id'],'type':d['type'],'deal':d['deal'],'area':d['public_area'],'surface':d['surface'],'period':d.get('period'),'bedrooms':d.get('bedrooms'),'bathrooms':d.get('bathrooms'),'description':d.get('public_desc',{}),'attributes':{k:v for k,v in d.get('attributes',{}).items() if k in FIELD_TYPES.get(d['type'],[])},'price':None if d['hide_price'] else d['price'],'photo':by.get(row['id'],[None])[0]})
   r=jsonify(items=items);r.headers['Cache-Control']='no-store';r.headers['X-Robots-Tag']='noindex'
   if request.headers.get('Origin') in HOSTS:r.headers['Access-Control-Allow-Origin']=request.headers['Origin'];r.headers['Vary']='Origin'
   return r

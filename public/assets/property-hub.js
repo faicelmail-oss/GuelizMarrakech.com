@@ -17,6 +17,8 @@
    a.append(text('small',C.deals[x.deal]),text('h3',C.types[x.type]),text('p',x.area));
    const details=[x.surface?money.format(x.surface)+' '+C.area:'',x.bedrooms!=null?C.bedrooms+': '+x.bedrooms:'',x.bathrooms!=null?C.bathrooms+': '+x.bathrooms:''].filter(Boolean).join(' · ');
    if(details)a.append(text('p',details));
+   const attrs=[];for(const [k,v] of Object.entries(x.attributes||{})){const spec=C.attrs?.[k];if(!spec||v==null)continue;const val=spec.opts?spec.opts[v]:money.format(v);if(val)attrs.push(spec.label+': '+val)}
+   if(attrs.length){const d=document.createElement('details'),summary=text('summary',({fr:'Caractéristiques',en:'Features',ar:'المواصفات',es:'Características'})[C.locale]);d.append(summary);for(const fact of attrs)d.append(text('p',fact));a.append(d)}
    if(x.description&&x.description[C.locale])a.append(text('p',x.description[C.locale]));
    a.append(text('strong',x.price==null?C.price:money.format(x.price)+' MAD'+(x.period&&C.periods[x.period]?' · '+C.periods[x.period]:'')));
    const href=new URL(C.search);href.searchParams.set('ref',x.id);const c=text('a',C.contact);c.className='estate-secondary';c.href=href;a.append(document.createElement('br'),c);results.append(a);
