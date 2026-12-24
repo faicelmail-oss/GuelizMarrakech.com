@@ -8,13 +8,13 @@ from xml.etree import ElementTree as ET
 LANGS=['fr','en','ar','es']
 HUBS=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/']
 HOME=['/','/en/','/ar/','/es/']
-TITLES=['Actualités de Guéliz','What’s new in Guéliz','مستجدات كيليز','Actualidad de Guéliz']
+TITLES=['Actualités de Guéliz','What’s new in Guéliz','مستجدات جليز','Actualidad de Guéliz']
 NEWS=['Nouveautés du quartier','Neighbourhood updates','أخبار الحي','Novedades del barrio']
 DETAIL=['Détails de l’événement','Event details','تفاصيل الفعالية','Detalles del evento']
 VISIT=['Voir le lieu','Venue profile','صفحة المكان','Ficha del lugar']
 ALL=['Toutes les actualités et les événements','All local updates and events','جميع الأخبار والفعاليات','Todas las novedades y eventos']
 WHEN=['Dates et horaires','Date and time','التاريخ والتوقيت','Fecha y horario']
-BY=['Guéliz Marrakech','Guéliz Marrakech','كيليز مراكش','Guéliz Marrakech']
+BY=['Guéliz Marrakech','Guéliz Marrakech','جليز مراكش','Guéliz Marrakech']
 PUBLISHED=['Publié le','Published','نشر في','Publicado el']
 E='http://www.sitemaps.org/schemas/sitemap/0.9'
 N='http://www.google.com/schemas/sitemap-news/0.9'
