@@ -81,10 +81,10 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   # Institutional footer with a distinct site identity, support and legal columns.
   from site_legal import CONTACT_COPY
   short=[
-   ('Guéliz, au cœur de Marrakech.','Le quartier, ses adresses, ses activités et ses entreprises.','Guéliz Marrakech','Nous contacter','Informations légales'),
-   ('Guéliz, in the heart of Marrakech.','Local places, businesses, activities, and services.','Guéliz Marrakech','Get in touch','Legal information'),
-   ('جليز، في قلب مراكش.','عناوين الحي ومؤسساته وأنشطته وخدماته.','جليز مراكش','تواصل معنا','معلومات قانونية'),
-   ('Guéliz, en el corazón de Marrakech.','Lugares, comercios, actividades y servicios del barrio.','Guéliz Marrakech','Contacto','Información legal')
+   ('Votre référence pour Guéliz.','Le quartier, ses adresses, ses activités et ses entreprises.','Guéliz Marrakech','Nous contacter','Informations légales'),
+   ('Your go-to resource for Guéliz.','Local places, businesses, activities, and services.','Guéliz Marrakech','Get in touch','Legal information'),
+   ('مرجعك لكل ما يهمك في جليز.','عناوين الحي ومؤسساته وأنشطته وخدماته.','جليز مراكش','تواصل معنا','معلومات قانونية'),
+   ('Tu referencia para descubrir Guéliz.','Lugares, comercios, actividades y servicios del barrio.','Guéliz Marrakech','Contacto','Información legal')
   ][j]
   def a(path,txt):return f'<a href="{e(path)}">{e(txt)}</a>'
   copy=['Tous droits réservés','All rights reserved','جميع الحقوق محفوظة','Todos los derechos reservados'][j]
