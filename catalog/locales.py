@@ -70,3 +70,7 @@ ADVICE={
 'services':['Précisez votre besoin avant de vous déplacer. Demandez les disponibilités, les conditions d’accès et les modalités de rendez-vous.','Explain what you need before visiting. Confirm availability, access arrangements and whether an appointment is required.','وضح احتياجك قبل التوجه إلى المكان، وتأكد من التوفر وشروط الدخول وإمكانية حجز موعد.','Explica qué necesitas antes de ir. Confirma la disponibilidad, condiciones de acceso y si necesitas cita.'],
 'walk':['Vérifiez les conditions d’accès et la météo avant votre visite.','Check visitor access and the weather before setting off.','تأكد من إمكانية الدخول وحالة الطقس قبل الزيارة.','Consulta las condiciones de acceso y el tiempo antes de la visita.']}
 
+
+T['rotisserie']=('food', 'Restaurant', 'Rôtisserie|Rotisserie restaurant|مطعم مشاوي|Asador', 'Grillades|Grilled dishes|مشاوي|Parrilla')
+
+T['bistrot']=('food', 'Restaurant', 'Bistrot français|French bistro|بيسترو فرنسي|Bistró francés', 'Cuisine française|French cooking|المطبخ الفرنسي|Cocina francesa')

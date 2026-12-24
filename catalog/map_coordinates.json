@@ -160,5 +160,21 @@
     "source": "OpenStreetMap via OpenFreeMap, 2026-12-20 snapshot; named POI centre, not surveyed entrance",
     "osm_name": "Pharmacie de Gueliz صيدلية جيليز",
     "class": "pharmacy"
+  },
+  "Rôtisserie de la Paix": {
+    "coordinates": [
+      31.633029,
+      -8.0133217
+    ],
+    "source": "https://www.rotisseriedelapaix.com/contactez-nous",
+    "verifiedDate": "2026-12-24"
+  },
+  "Little Italy Marrakech": {
+    "coordinates": [
+      31.6393,
+      -8.0166
+    ],
+    "source": "https://mapcarta.com/W328555854",
+    "verifiedDate": "2026-12-24"
   }
 }

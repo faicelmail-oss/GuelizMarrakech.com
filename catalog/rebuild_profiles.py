@@ -63,6 +63,7 @@ def newprofile(d,l):
   ld=json.loads(m[1]);entity=next(x for x in ld['@graph'] if x.get('@id','').endswith('#place'));entity['description']=description;entity['address']['streetAddress']=address.split(', Marrakech')[0].split(', Marrakesh')[0]
   if website or insta:entity['sameAs']=[x for x in [website,insta] if x]
   if phone:entity['telephone']=phone
+  else:entity.pop('telephone',None)
   if d.get('mapUnverified'):
    entity.pop('hasMap',None);entity.pop('geo',None)
   else:entity['hasMap']=d['maps']

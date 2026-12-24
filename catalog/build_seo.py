@@ -232,6 +232,7 @@ def row_facets(d):
   features=[key for key,vals in checks.items() if any(t in service_search for t in vals)]
   # Source-verified official restaurant menu/service facts, including researched entries not yet rewritten.
   verified={'bagatelle':(['french','moroccan'],['terrace','reservation','lunch','dinner']), 'amal-centre-gueliz':(['moroccan'],['reservation','lunch']), 'ya-habbibi-marrakech-restaurant-marocain':(['moroccan','fusion'],[])}
+  verified.update({'rotisserie-de-la-paix':(['moroccan'],['terrace','family','reservation','lunch','dinner']), 'little-italy-marrakech':(['italian'],['reservation','lunch','dinner','vegetarian']), 'le-petit-paris':(['french'],['reservation','breakfast','lunch','dinner'])})
   c,f=verified.get(d['slug'],([],[]));cuisines.extend(c);features.extend(f)
  if d['category']=='hotel':
   fr=hotelinfo.get(d['slug'],{}).get('facts',{})

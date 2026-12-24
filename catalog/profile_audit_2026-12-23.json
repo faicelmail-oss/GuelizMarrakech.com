@@ -1397,6 +1397,52 @@
       "gaps": [
         "Same complex as Marrakech Plaza; retain one canonical profile, redirect aliases; confirmed JXMV+83C centre record pin transferred to canonical, replacing unrelated old Plaza place ID."
       ]
+    },
+    {
+      "name": "Rôtisserie de la Paix",
+      "slug": "rotisserie-de-la-paix",
+      "sourceUrls": [
+        "https://www.rotisseriedelapaix.com/contactez-nous",
+        "https://www.rotisseriedelapaix.com/menu",
+        "https://www.rotisseriedelapaix.com/atmosphere",
+        "https://www.rotisseriedelapaix.com/evenements",
+        "https://www.visitmarrakech.com/fr/restaurants/la-rotisserie-de-la-paix"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official restaurant linked Google map coordinates cross-checked with official tourism point within 5m. History dates conflict between own and tourism site; no exact founding year. Do not mix Diaffa menu or events."
+      ]
+    },
+    {
+      "name": "Little Italy Marrakech",
+      "slug": "little-italy-marrakech",
+      "sourceUrls": [
+        "https://littleitalymarrakech.com/contact/",
+        "https://littleitalymarrakech.com/la-carte/",
+        "https://littleitalymarrakech.com/le-restaurant/",
+        "https://littleitalymarrakech.com/reserver/",
+        "https://mapcarta.com/W328555854"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Mapcarta OSM footprint identifies matching name, address, phone, email; coordinates represent venue not entrance. Official site lists 12–01 every day, until 02 some unspecified nights; no fixed late schedule. No guarantee of kitchen service until closing. No unverified accessibility or delivery claims."
+      ]
+    },
+    {
+      "name": "Le Petit Paris",
+      "slug": "le-petit-paris",
+      "sourceUrls": [
+        "https://lepetitparis.ma/",
+        "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d34106787-Reviews-Le_Petit_Paris-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official site provides verified street address but map shortlink not resolved; no precise point until verified. No terrace, wheelchair, delivery or fixed prices claimed."
+      ]
     }
   ]
 }
