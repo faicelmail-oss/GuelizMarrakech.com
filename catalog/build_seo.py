@@ -471,6 +471,8 @@ for u in indexed:
   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=offerings1"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
+from local_updates import build as build_local_updates, news_sitemap
+news_entries=build_local_updates(ROOT,ORIGIN,read,write,meta,lg,setgraph,graph,new,data,indexed,lastmod)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')
@@ -483,6 +485,7 @@ for u in indexed:
   ET.SubElement(elem,'{'+X+'}link',{'rel':'alternate','hreflang':l,'href':url})
 ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
+news_sitemap(ROOT,ORIGIN,news_entries)
 # Private build artifacts (not published) for later HTTP redirect rule configuration.
 (ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(all_redirects.items())],ensure_ascii=False,indent=2))
 print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(all_redirects)} legacy redirect pages.')
