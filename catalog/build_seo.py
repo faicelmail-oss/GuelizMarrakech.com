@@ -376,6 +376,22 @@ for u,source in original.items():
   s=s.replace('</main>',category_links(j,['restaurant','cafe','night'])+'</main>',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=plain5"></head>',1)
  write(u,s)
+# Replace the old About modal/anchor with a localized crawlable About page.
+ABOUT_PATHS=['/a-propos/','/en/about/','/ar/man-nahnou/','/es/quienes-somos/']
+ABOUT_LABELS=['À propos','About us','من نحن','Quiénes somos']
+ABOUT_OLD_COPY=['Une plateforme indépendante dédiée à Guéliz, à ses habitants, à ses visiteurs et à ses entreprises.','An independent platform dedicated to Guéliz, its residents, visitors and businesses.','منصة مستقلة تهتم بحي كيليز، سكانه وزواره ومقاولاته.','Una plataforma independiente dedicada a Guéliz, sus residentes, visitantes y empresas.']
+ABOUT_COPY=['Un regard marrakchi sur Guéliz, ses adresses et son actualité.','A Marrakchi perspective on Guéliz, its places and local life.','نظرة مراكشية على كيليز وعناوينه ومستجداته.','Una mirada marraquechí a Guéliz, sus lugares y su actualidad.']
+def about_footer(s,j,u):
+ def patch(m):
+  t=m[0].replace(ABOUT_OLD_COPY[j],ABOUT_COPY[j])
+  t=re.sub(r'<a href="(?:/|/en/|/ar/|/es/)#about"[^>]*>.*?</a>',lambda _:f'<a href="{ABOUT_PATHS[j]}"'+(' aria-current="page"' if u==ABOUT_PATHS[j] else '')+f'>{ABOUT_LABELS[j]}</a>',t,flags=re.S)
+  t=re.sub(r'<button id="about"[^>]*>.*?</button>',lambda _:f'<a id="about" href="{ABOUT_PATHS[j]}">{ABOUT_LABELS[j]}</a>',t,flags=re.S)
+  return t
+ s=re.sub(r'<footer\b[^>]*>.*?</footer>',patch,s,flags=re.S,count=1)
+ # Homepage credits and old #about deep links remain functional. The anchor now navigates.
+ s=re.sub(r"\$\('#about'\)\.addEventListener\('click',.*?;(?=\$\('#credits'\))",'',s,count=1,flags=re.S)
+ return s
+
 # Include Hotels in editorial nav; retain existing navigation and use current mobile collapse.
 hotel_nav=['Hôtels','Hotels','فنادق','Hoteles']
 indexed=sorted((set(existing)-profile_set)|set(mapping.values())|hubset)
@@ -390,6 +406,7 @@ for u in indexed:
    return m[1]+m[2][:pos]+link+m[2][pos:]+m[3]
   s=re.sub(pat,patchnav,s,count=1,flags=re.S)
  # All internal absolute URLs consistently use temporary host until domain launch.
+ s=about_footer(s,j,u)
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
