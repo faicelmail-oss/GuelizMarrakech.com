@@ -411,6 +411,9 @@ for u in indexed:
   s=re.sub(pat,patchnav,s,count=1,flags=re.S)
  # All internal absolute URLs consistently use temporary host until domain launch.
  s=about_footer(s,j,u)
+ if u in mapping.values():
+  from public_hygiene import clean_profile
+  s=clean_profile(s,u)
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.

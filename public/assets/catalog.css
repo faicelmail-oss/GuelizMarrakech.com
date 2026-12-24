@@ -123,3 +123,7 @@ html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page
 @media(max-width:480px){.hotel-facts{grid-template-columns:1fr}.hotel-fact-group h3{font-size:15px}.hotel-essentials h2{font-size:21px}.hotel-facts li{padding:9px 0}}
 
 .hotel-star-text{font-size:13px;font-weight:600;color:#4b4940;margin-inline-start:7px;line-height:1.4}
+
+/* A single conventional correction action, not an attribution or source panel. */
+.profile-correction{margin:1rem 0 1.5rem;display:flex;align-items:center}
+.profile-correction .action-secondary{font-size:.875rem;min-height:44px;text-decoration:none}
