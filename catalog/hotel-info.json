@@ -1679,5 +1679,45 @@
         "Traslado de aeropuerto de pago indicado por distribuidores"
       ]
     }
+  },
+  "palace-es-saadi-marrakech": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://www.essaadi.com/hebergement-marrakech/palace/",
+      "https://www.essaadi.com/spa-palace/"
+    ],
+    "facts": {
+      "room": [
+        "Suites de 70 à 130 m²",
+        "70–130 m² suites",
+        "أجنحة من 70 إلى 130 م²",
+        "Suites de 70 a 130 m²"
+      ],
+      "pool": [
+        "Piscine extérieure et intérieure au spa",
+        "Outdoor pool and indoor spa pool",
+        "مسبح خارجي وداخلي بالسبا",
+        "Piscina exterior e interior del spa"
+      ],
+      "food": [
+        "La Cour des Lions, Othello, Lagon & Jardin",
+        "La Cour des Lions, Othello, Lagon & Jardin",
+        "La Cour des Lions, Othello, Lagon & Jardin",
+        "La Cour des Lions, Othello, Lagon & Jardin"
+      ],
+      "spa": [
+        "Spa, hammam et Oriental Thermae",
+        "Spa, hammam and Oriental Thermae",
+        "سبا وحمام وOriental Thermae",
+        "Spa, hammam y Oriental Thermae"
+      ],
+      "gym": [
+        "Fitness au Spa du Palace",
+        "Fitness at the Palace spa",
+        "لياقة بدنية في سبا القصر",
+        "Gimnasio en el spa del Palace"
+      ]
+    }
   }
 }

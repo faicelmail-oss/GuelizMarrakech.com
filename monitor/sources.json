@@ -154,5 +154,35 @@
     "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt270102/live-performane-theodora/",
     "kind": "event_detail",
     "hours": 12
+  },
+  {
+    "place": "palace-es-saadi-marrakech",
+    "url": "https://www.essaadi.com/actualites/recital-de-fin-d-annee-2027/",
+    "kind": "event_detail",
+    "hours": 6
+  },
+  {
+    "place": "palace-es-saadi-marrakech",
+    "url": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+    "kind": "calendar",
+    "hours": 12
+  },
+  {
+    "place": "musee-yves-saint-laurent-marrakech",
+    "url": "https://www.museeyslmarrakech.com/fr/expositions/galerie/exposition-en-cours/",
+    "kind": "exhibitions",
+    "hours": 24
+  },
+  {
+    "place": "musee-yves-saint-laurent-marrakech",
+    "url": "https://www.museeyslmarrakech.com/fr/expositions/temporaires/expositions-en-cours/",
+    "kind": "exhibitions",
+    "hours": 24
+  },
+  {
+    "place": "musee-yves-saint-laurent-marrakech",
+    "url": "https://www.museeyslmarrakech.com/fr/votre-visite/infos-pratiques/",
+    "kind": "official_hours",
+    "hours": 168
   }
 ]

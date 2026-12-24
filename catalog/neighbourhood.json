@@ -547,6 +547,30 @@
         "المواعيد العادية للنادي من 23:30 إلى 05:00 صباح اليوم التالي، وليست موعد ظهور الفنان. استخدم طلب حجز السهرة لمعرفة الأسعار وشروط الدخول والتوفر.",
         "El horario habitual de la discoteca es de 23:30 a 05:00 del día siguiente, no el horario del artista. Usa la solicitud de reserva de la fecha para consultar precios, condiciones de acceso y disponibilidad."
       ]
+    },
+    "yslm": {
+      "name": "Musée Yves Saint Laurent Marrakech",
+      "slug": "musee-yves-saint-laurent-marrakech",
+      "address": "Rue Yves Saint Laurent, Guéliz, Marrakech",
+      "officialProgramme": "https://www.museeyslmarrakech.com/fr/expositions/",
+      "practical": [
+        "Ouvert de 10h à 18h sauf mercredi, dernière entrée 17h30. Billetterie officielle : tickets.jardinmajorelle.com. Vérifiez le billet sélectionné et les sites inclus.",
+        "Open 10 AM–6 PM except Wednesday; last admission 5:30 PM. Use the official ticket portal and check the sites included.",
+        "يفتح من 10:00 إلى 18:00 باستثناء الأربعاء وآخر دخول 17:30. تحقق من الأماكن التي تشملها تذكرتك الرسمية.",
+        "Abierto de 10:00 a 18:00 salvo miércoles, último acceso a las 17:30. Comprueba los espacios incluidos en la entrada oficial."
+      ]
+    },
+    "es-saadi-palace": {
+      "name": "Palace Es Saadi Marrakech",
+      "slug": "palace-es-saadi-marrakech",
+      "address": "Rue Ibrahim El Mazini, Hivernage, Marrakech",
+      "officialProgramme": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "practical": [
+        "Salle Jean Bauchet au Palace, distinct de l’Hôtel historique. Réservation auprès de la conciergerie : +212 524 33 74 00 ou info@essaadi.com.",
+        "Salle Jean Bauchet at the Palace, not the historic hotel. Reservations through the concierge: +212 524 33 74 00 or info@essaadi.com.",
+        "قاعة Jean Bauchet داخل قصر السعدي وليس الفندق التاريخي. الحجز لدى الكونسيرج على ‎+212 524 33 74 00 أو info@essaadi.com.",
+        "Sala Jean Bauchet del Palace, distinta del hotel histórico. Reservas en conserjería: +212 524 33 74 00 o info@essaadi.com."
+      ]
     }
   },
   "events": [
@@ -1616,6 +1640,277 @@
         "عرض حي مع Theodora | تياترو مراكش 2 يناير",
         "Actuación en directo de Theodora | Theatro Marrakech · 2 ene."
       ]
+    },
+    {
+      "id": "es-saadi-mosalini-recital-20261226",
+      "venue": "es-saadi-palace",
+      "title": [
+        "Récital de Juan José Mosalini",
+        "Juan José Mosalini tango recital",
+        "أمسية موسيقية مع خوان خوسيه موساليني",
+        "Recital de tango de Juan José Mosalini"
+      ],
+      "description": [
+        "Un quatuor autour du bandonéon interprète Piazzolla et Mosalini le 26 décembre à 19h au Palace Es Saadi, à l’Hivernage.",
+        "A bandoneon-led quartet performs works by Piazzolla and Mosalini on December 26 at 7 PM at Palace Es Saadi in Hivernage.",
+        "رباعي موسيقي بقيادة عازف الباندونيون يقدم أعمال بيازولا وموساليني في 26 ديسمبر الساعة 19:00 بقصر السعدي في الحي الشتوي.",
+        "Un cuarteto encabezado por el bandoneón interpreta obras de Piazzolla y Mosalini el 26 de diciembre a las 19:00 en el Palace Es Saadi, Hivernage."
+      ],
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "image": "https://www.essaadi.com/wp-content/uploads/m2G4HpNa.jpg",
+      "imageAlt": [
+        "Photo officielle du quatuor : Récital de Juan José Mosalini",
+        "Official quartet photograph: Juan José Mosalini tango recital",
+        "الصورة الرسمية للرباعي: أمسية موسيقية مع خوان خوسيه موساليني",
+        "Fotografía oficial del cuarteto: Recital de tango de Juan José Mosalini"
+      ],
+      "imageSource": "https://www.essaadi.com/actualites/recital-de-fin-d-annee-2027/",
+      "sourceUrls": [
+        "https://www.essaadi.com/actualites/recital-de-fin-d-annee-2027/",
+        "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/"
+      ],
+      "url": "https://www.essaadi.com/actualites/recital-de-fin-d-annee-2027/",
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "type": "MusicEvent",
+      "detail": {
+        "paragraphs": [
+          [
+            "Le bandonéon de Juan José Mosalini, le piano de Romain Descharmes, le violon de Sébastien Surel et la contrebasse de Leonardo Teruggi forment le quatuor de cette soirée. Le programme réunit des compositions d’Astor Piazzolla et de Mosalini : une sortie pour les amateurs de tango de concert et de musique instrumentale.",
+            "Le récital commence à 19h dans la salle Jean Bauchet du Palace. Deux formules annoncées : récital seul 300 DH, récital et cocktail 750 DH. Réservation auprès de la conciergerie ; durée et places disponibles à confirmer."
+          ],
+          [
+            "Juan José Mosalini plays bandoneon with pianist Romain Descharmes, violinist Sébastien Surel, and double bassist Leonardo Teruggi. The program brings together compositions by Astor Piazzolla and Mosalini, making this a concert for listeners interested in instrumental tango and chamber music.",
+            "The recital starts at 7 PM in Salle Jean Bauchet. The venue lists two options: recital only, MAD 300; recital and cocktail, MAD 750. Reserve through the concierge; duration and availability are not confirmed."
+          ],
+          [
+            "يعزف خوان خوسيه موساليني على الباندونيون برفقة رومان ديشارم على البيانو وسيباستيان سوريل على الكمان وليوناردو تيروغي على الكونترباص. يضم البرنامج مؤلفات أستور بيازولا وموساليني، وهو مناسب لمحبي التانغو والموسيقى الآلية.",
+            "تبدأ الأمسية الساعة 19:00 بقاعة Jean Bauchet. السعر المعلن 300 درهم للحفل أو 750 درهماً للحفل مع كوكتيل. الحجز لدى الكونسيرج؛ مدة العرض والتذاكر المتوفرة غير مؤكدة."
+          ],
+          [
+            "Juan José Mosalini toca el bandoneón junto a Romain Descharmes al piano, Sébastien Surel al violín y Leonardo Teruggi al contrabajo. El programa reúne obras de Astor Piazzolla y Mosalini, dirigido a quienes disfrutan del tango de concierto y la música instrumental.",
+            "El recital empieza a las 19:00 en la sala Jean Bauchet. Se anuncian dos opciones: recital por 300 MAD o recital con cóctel por 750 MAD. Reserva a través de conserjería; confirma duración y disponibilidad."
+          ]
+        ]
+      },
+      "metaTitle": [
+        "Récital de tango Mosalini | Es Saadi Marrakech, 26 déc.",
+        "Juan José Mosalini tango recital | Es Saadi Marrakech, Dec 26",
+        "حفل خوان خوسيه موساليني بقصر السعدي | 26 ديسمبر",
+        "Recital de Juan José Mosalini | Es Saadi Marrakech, 26 dic."
+      ],
+      "reviewed": "2026-12-24",
+      "organizerName": "Palace Es Saadi Marrakech",
+      "startTime": "19:00",
+      "lowPrice": 300,
+      "currency": "MAD",
+      "performerName": "Juan José Mosalini, Romain Descharmes, Sébastien Surel, Leonardo Teruggi"
+    },
+    {
+      "id": "ysl-love-catherine-deneuve-2026",
+      "venue": "yslm",
+      "title": [
+        "LOVE. Catherine Deneuve – Yves Saint Laurent",
+        "LOVE: Catherine Deneuve – Yves Saint Laurent",
+        "LOVE: كاترين دونوف وإيف سان لوران",
+        "LOVE: Catherine Deneuve – Yves Saint Laurent"
+      ],
+      "description": [
+        "Robes de haute couture, prêt-à-porter et archives retracent la collaboration entre la comédienne Catherine Deneuve et Yves Saint Laurent.",
+        "Couture, ready-to-wear pieces, and archival materials explore the decades-long relationship between Catherine Deneuve and Yves Saint Laurent.",
+        "أزياء راقية وملابس جاهزة ووثائق أرشيفية تروي التعاون الطويل بين الممثلة كاترين دونوف وإيف سان لوران.",
+        "Alta costura, prêt-à-porter y documentos de archivo exploran la relación de décadas entre Catherine Deneuve e Yves Saint Laurent."
+      ],
+      "start": "2026-12-18",
+      "end": "2027-05-30",
+      "image": "https://www.museeyslmarrakech.com/wp-content/uploads/2026/12/OVE-Catherine-Deneuve-Yves-Saint-Laurent-1667x943-1.png",
+      "imageAlt": [
+        "Affiche officielle : LOVE. Catherine Deneuve – Yves Saint Laurent",
+        "Official exhibition artwork: LOVE: Catherine Deneuve – Yves Saint Laurent",
+        "ملصق المعرض الرسمي: LOVE: كاترين دونوف وإيف سان لوران",
+        "Cartel oficial: LOVE: Catherine Deneuve – Yves Saint Laurent"
+      ],
+      "imageSource": "https://www.museeyslmarrakech.com/fr/expositions/exposition-permanente/exposition-en-cours/",
+      "sourceUrls": [
+        "https://www.museeyslmarrakech.com/fr/expositions/exposition-permanente/exposition-en-cours/",
+        "https://www.museeyslmarrakech.com/fr/"
+      ],
+      "url": "https://tickets.jardinmajorelle.com/",
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "type": "ExhibitionEvent",
+      "detail": {
+        "paragraphs": [
+          [
+            "La collaboration entre la comédienne et le couturier commence en 1965. Elle passe notamment par les costumes de Belle de jour (1967) et La Sirène du Mississipi (1969), puis par les tenues portées lors de festivals et cérémonies. La présentation réunit des vêtements des collections de la Fondation Pierre Bergé – Yves Saint Laurent et de la garde-robe personnelle de Deneuve.",
+            "Robert Carsen signe la conception artistique. Croquis, photographies, correspondances et archives audiovisuelles permettent de situer les vêtements dans leur contexte. L’exposition intéressera particulièrement les amateurs de cinéma, de mode et de costumes."
+          ],
+          [
+            "The actress and designer first met in 1965. Their creative partnership extended from costumes for Belle de Jour (1967) and Mississippi Mermaid (1969) to appearances at film festivals and ceremonies. The exhibition combines pieces from the Fondation Pierre Bergé – Yves Saint Laurent and Deneuve’s own wardrobe.",
+            "Artistic direction by Robert Carsen places garments alongside drawings, photographs, correspondence, and audiovisual archives. It is particularly relevant to visitors interested in fashion design, costume, and film history."
+          ],
+          [
+            "بدأ التعاون بين الممثلة والمصمم سنة 1965، وشمل أزياء أفلام مثل Belle de Jour عام 1967 وMississippi Mermaid عام 1969، إضافة إلى ملابس المهرجانات والمناسبات السينمائية. يجمع المعرض قطعاً من مؤسسة بيير بيرجيه – إيف سان لوران وخزانة الممثلة الخاصة.",
+            "يتولى روبرت كارسن الإخراج الفني، ويعرض إلى جانب الملابس رسومات وصوراً ومراسلات وأرشيفاً سمعياً بصرياً. يناسب المعرض المهتمين بتاريخ السينما والأزياء وتصميم الملابس."
+          ],
+          [
+            "La colaboración entre ambos comenzó en 1965 y abarcó el vestuario de Belle de Jour (1967) y La sirena del Misisipi (1969), además de apariciones en festivales y ceremonias. La exposición reúne prendas de la Fondation Pierre Bergé – Yves Saint Laurent y del armario personal de Deneuve.",
+            "La dirección artística de Robert Carsen sitúa las prendas junto a bocetos, fotografías, correspondencia y archivos audiovisuales. Una visita especialmente interesante para aficionados al cine, el diseño y la moda."
+          ]
+        ]
+      },
+      "metaTitle": [
+        "Catherine Deneuve et Yves Saint Laurent | Musée YSL Marrakech",
+        "Catherine Deneuve fashion exhibition | YSL Museum Marrakech",
+        "معرض كاترين دونوف وإيف سان لوران | متحف مراكش",
+        "Exposición de Catherine Deneuve | Museo YSL Marrakech"
+      ],
+      "reviewed": "2026-12-24",
+      "organizerName": "Musée Yves Saint Laurent Marrakech",
+      "artist": "Catherine Deneuve / Yves Saint Laurent"
+    },
+    {
+      "id": "ysl-dan-mccleary-jardin-majorelle-2026",
+      "venue": "yslm",
+      "title": [
+        "Dan McCleary – Jardin Majorelle",
+        "Dan McCleary – Jardin Majorelle",
+        "Dan McCleary – Jardin Majorelle",
+        "Dan McCleary – Jardin Majorelle"
+      ],
+      "description": [
+        "Aquarelles, dessins et peintures à l’huile de Dan McCleary, réalisés après ses résidences au Jardin Majorelle.",
+        "Watercolors, drawings, and oil paintings inspired by Dan McCleary’s artist residencies at Jardin Majorelle.",
+        "ألوان مائية ورسومات ولوحات زيتية للفنان دان مككليري مستوحاة من إقاماته الفنية بحديقة ماجوريل.",
+        "Acuarelas, dibujos y óleos de Dan McCleary inspirados en sus residencias artísticas en el Jardín Majorelle."
+      ],
+      "start": "2026-11-12",
+      "end": "2027-11-09",
+      "image": "https://www.museeyslmarrakech.com/wp-content/uploads/2026/11/dan_mccleary_web_1600x960_v3.png",
+      "imageAlt": [
+        "Affiche officielle : Dan McCleary – Jardin Majorelle",
+        "Official exhibition artwork: Dan McCleary – Jardin Majorelle",
+        "ملصق المعرض الرسمي: Dan McCleary – Jardin Majorelle",
+        "Cartel oficial: Dan McCleary – Jardin Majorelle"
+      ],
+      "imageSource": "https://www.museeyslmarrakech.com/fr/expositions/galerie/exposition-en-cours/",
+      "sourceUrls": [
+        "https://www.museeyslmarrakech.com/fr/expositions/galerie/exposition-en-cours/",
+        "https://www.museeyslmarrakech.com/fr/"
+      ],
+      "url": "https://tickets.jardinmajorelle.com/",
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "type": "ExhibitionEvent",
+      "detail": {
+        "paragraphs": [
+          [
+            "L’artiste américain a séjourné au jardin au printemps et à l’automne 2026 pour observer sa diversité botanique. Ses dessins, aquarelles et peintures évoluent de l’étude précise de la plante vers des interprétations plus libres.",
+            "L’exposition se prête à une visite complémentaire du jardin, à condition de vérifier les accès séparés."
+          ],
+          [
+            "The American artist worked in the garden in spring and fall 2026, studying its plant life. His drawings, watercolors, and oils move from detailed botanical observation toward more personal interpretations.",
+            "The exhibition complements a garden visit; check the separate admission options."
+          ],
+          [
+            "أقام الفنان الأمريكي في الحديقة خلال ربيع وخريف 2026 لدراسة تنوع نباتاتها. تنتقل أعماله بين الدقة في رسم النباتات والتعبير الشخصي بالرسوم والألوان المائية والزيتية.",
+            "يمكن الجمع بين المعرض وزيارة الحديقة مع التحقق من التذاكر لكل مكان."
+          ],
+          [
+            "El artista estadounidense trabajó en el jardín durante la primavera y el otoño de 2026, observando su diversidad vegetal. Sus dibujos, acuarelas y óleos evolucionan del estudio botánico hacia interpretaciones personales.",
+            "La exposición complementa la visita al jardín; comprueba las entradas de cada espacio."
+          ]
+        ]
+      },
+      "metaTitle": [
+        "Exposition Dan McCleary | Musée YSL Marrakech",
+        "Dan McCleary exhibition | YSL Museum Marrakech",
+        "معرض دان مككليري | متحف إيف سان لوران مراكش",
+        "Exposición Dan McCleary | Museo YSL Marrakech"
+      ],
+      "reviewed": "2026-12-24",
+      "organizerName": "Musée Yves Saint Laurent Marrakech",
+      "artist": "Dan McCleary"
+    },
+    {
+      "id": "ysl-odette-du-puigaudeau-2026",
+      "venue": "yslm",
+      "title": [
+        "Sur les traces d’Odette du Puigaudeau",
+        "In the footsteps of Odette du Puigaudeau",
+        "على خطى أوديت دو بويغودو",
+        "Tras las huellas de Odette du Puigaudeau"
+      ],
+      "description": [
+        "Photographies, dessins et écrits consacrés aux voyages sahariens d’Odette du Puigaudeau.",
+        "Photographs, drawings, and writing explore Odette du Puigaudeau’s travels in the Sahara.",
+        "صور ورسوم وكتابات تستعرض رحلات أوديت دو بويغودو في الصحراء.",
+        "Fotografías, dibujos y escritos sobre los viajes de Odette du Puigaudeau por el Sáhara."
+      ],
+      "start": "2026-10-03",
+      "end": "2027-03-07",
+      "image": "https://www.museeyslmarrakech.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-03-at-22.34.15.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Sur les traces d’Odette du Puigaudeau",
+        "Official exhibition artwork: In the footsteps of Odette du Puigaudeau",
+        "ملصق المعرض الرسمي: على خطى أوديت دو بويغودو",
+        "Cartel oficial: Tras las huellas de Odette du Puigaudeau"
+      ],
+      "imageSource": "https://www.museeyslmarrakech.com/fr/expositions/temporaires/expositions-en-cours/",
+      "sourceUrls": [
+        "https://www.museeyslmarrakech.com/fr/expositions/temporaires/expositions-en-cours/",
+        "https://www.museeyslmarrakech.com/fr/"
+      ],
+      "url": "https://tickets.jardinmajorelle.com/",
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "type": "ExhibitionEvent",
+      "detail": {
+        "paragraphs": [
+          [
+            "Odette du Puigaudeau (1894–1991) a documenté les sociétés nomades au fil de ses voyages sahariens. Ses photographies, dessins et écrits témoignent de transformations sociales, notamment la sédentarisation et l’industrialisation.",
+            "Commissariat de Hayate Machache et Monique Vérité, scénographie de Jasmin Oezcebi. Une exposition d’histoire culturelle et de géographie humaine, au-delà de la seule mode."
+          ],
+          [
+            "Odette du Puigaudeau (1894–1991) documented nomadic communities during her journeys through the Sahara. Her photographs, drawings, and writing capture responses to sedentarization and industrial change.",
+            "Curated by Hayate Machache and Monique Vérité, with exhibition design by Jasmin Oezcebi. The subject is cultural history and human geography rather than fashion alone."
+          ],
+          [
+            "وثقت أوديت دو بويغودو (1894–1991) حياة المجتمعات الرحل خلال رحلاتها الصحراوية. تسجل صورها ورسومها وكتاباتها التحولات الاجتماعية المرتبطة بالاستقرار والتحول الصناعي.",
+            "أشرفت حياة مشاش ومونيك فيريتي على المعرض، وصممت جاسمين أوزجيبي فضاءه. يهم محبي التاريخ الثقافي والجغرافيا البشرية، لا الموضة وحدها."
+          ],
+          [
+            "Odette du Puigaudeau (1894–1991) documentó comunidades nómadas durante sus viajes por el Sáhara. Sus fotografías, dibujos y escritos muestran cambios sociales ligados a la sedentarización y la industrialización.",
+            "Comisariado de Hayate Machache y Monique Vérité, con escenografía de Jasmin Oezcebi. Una exposición de historia cultural y geografía humana, más allá de la moda."
+          ]
+        ]
+      },
+      "metaTitle": [
+        "Exposition Odette du Puigaudeau | Musée YSL Marrakech",
+        "Odette du Puigaudeau exhibition | YSL Museum Marrakech",
+        "معرض أوديت دو بويغودو | متحف إيف سان لوران مراكش",
+        "Exposición Odette du Puigaudeau | Museo YSL Marrakech"
+      ],
+      "reviewed": "2026-12-24",
+      "organizerName": "Musée Yves Saint Laurent Marrakech",
+      "artist": "Odette du Puigaudeau"
     }
   ],
   "sources": [

@@ -2849,6 +2849,39 @@
       "gaps": [
         "Official contact and Es Saadi address, phone, email and ordinary venue hours verified; exact coordinates from the official contact map point. Hivernage within wider arrondissement coverage, not central Guéliz. Individual artist set times, minimum age, dress code, ticket prices and availability not publicly confirmed for each night. Do not equate opening times with event performance times."
       ]
+    },
+    {
+      "name": "Palace Es Saadi Marrakech",
+      "slug": "palace-es-saadi-marrakech",
+      "sourceUrls": [
+        "https://www.essaadi.com/hebergement-marrakech/palace/",
+        "https://www.essaadi.com/acces-contact/",
+        "https://www.essaadi.com/spa-palace/",
+        "https://www.essaadi.com/les-tables-du-palace/",
+        "https://www.openstreetmap.org/way/126302979"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Building location cross-checked against official resort location; exact guest entrance not asserted. No fixed night rate, check-in time or room-specific accessibility without confirmation."
+      ]
+    },
+    {
+      "name": "Musée Yves Saint Laurent Marrakech",
+      "slug": "musee-yves-saint-laurent-marrakech",
+      "sourceUrls": [
+        "https://www.museeyslmarrakech.com/fr/",
+        "https://www.museeyslmarrakech.com/fr/votre-visite/infos-pratiques/",
+        "https://www.museeyslmarrakech.com/fr/le-musee/salle-yves-saint-laurent/",
+        "https://tickets.jardinmajorelle.com/",
+        "https://www.openstreetmap.org/way/672043449",
+        "https://www.museeyslmarrakech.com/wp-content/uploads/2017/01/CP-Musee-YSL-Marrakech_Studio-KO_Mai-2016-1.pdf"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Museum footprint independently mapped, distinct from the garden. Exact ticket rate depends on ticket selected; do not infer price, language or booking availability."
+      ]
     }
   ]
 }
