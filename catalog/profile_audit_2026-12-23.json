@@ -1492,6 +1492,71 @@
       "gaps": [
         "Official website lists 12–02, Waze and Marocindex list 17–02; display official hours with note contact to confirm lunchtime, no guaranteed meal until closing. Placeholder header 0600000000/info@tapero.com excluded. Marocindex Waze exact coordinate matches 5 Rue Liberté, Waze place ID ChIJ8zkytP7vrw0R-n-CwIExzzc; no fabricated rooftop or show schedule."
       ]
+    },
+    {
+      "name": "Le Loft",
+      "slug": "le-loft",
+      "sourceUrls": [
+        "https://www.restaurant-loft.com/",
+        "https://www.restaurant-loft.com/contact",
+        "https://www.restaurant-loft.com/menu",
+        "https://www.communesmaroc.com/fr/ville/marrakech/place/view/le-loft-marrakech",
+        "https://mapcarta.com/N3269396861",
+        "https://www.myguidemarrakech.com/restaurants/le-loft"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact gives 12:00–00:00, local sources confirm daily. Coordinates matched official address and phone; OSM node 3269396861 is ~14m away. No guarantee of particular menu prices or terrace."
+      ]
+    },
+    {
+      "name": "Mamma Mia",
+      "slug": "mamma-mia",
+      "sourceUrls": [
+        "https://www.restaurant-mammamia.com/contact",
+        "https://www.restaurant-mammamia.com/menu",
+        "https://www.restaurant-mammamia.com/reservation",
+        "https://www.visitmarrakech.com/fr/restaurants/mamma-mia",
+        "https://marocindex.com/en/marrakech/restaurant/mamma-mia"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Tourism board map at 31.63449,-8.01314 and directory Waze pin 31.6347018,-8.0131463 are within ~24m; the latter matches adjacent Loft address. No exact guarantee of doorway or allergens. Official menu specifically mentions pork and halal alternatives for some dishes, never label the restaurant halal."
+      ]
+    },
+    {
+      "name": "MY Kechmara",
+      "slug": "my-kechmara",
+      "sourceUrls": [
+        "https://mykechmara-rooftop.com/",
+        "https://mykechmara-rooftop.com/contact-us/",
+        "https://mykechmara-rooftop.com/book/",
+        "https://mykechmara-rooftop.com/wp-content/uploads/2025/05/carte-MYKECH-pdf-2025.pdf",
+        "https://www.myguidemarrakech.com/nightlife/my-kechmara",
+        "https://aroundus.com/p/175320019-my-kechmara"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact +212 663 25 97 10 differs from old directory number, use official. Primary hours 10–02, some older third-party hours differ; verify kitchen service when booking. Dated menu PDF not price guarantee. Coordinates agree two matching address sources."
+      ]
+    },
+    {
+      "name": "Beauty Success Marrakech Plaza",
+      "slug": "beauty-success-marrakech-plaza",
+      "sourceUrls": [
+        "https://beautysuccess.co/nos-points-de-vente/store/view/key/5",
+        "https://www.beautysuccess.fr/magasins-marrakech",
+        "https://fr.linkedin.com/posts/beauty-success-maroc_linstitut-institut-beautysuccess-activity-7262766292238053377-sX8h",
+        "https://www.telecontact.ma/annonceur/beauty-success/3166190/marrakech.php"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official store list branch address and phone verified; site link staging.bs.nw.ma is stale, use official store page. Directions links to map viewport without shop pin and differs from reliable Plaza location, omit shop coordinate. Group-wide services and catalogue stock cannot be guaranteed in each store."
+      ]
     }
   ]
 }

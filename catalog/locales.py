@@ -74,3 +74,5 @@ ADVICE={
 T['rotisserie']=('food', 'Restaurant', 'Rôtisserie|Rotisserie restaurant|مطعم مشاوي|Asador', 'Grillades|Grilled dishes|مشاوي|Parrilla')
 
 T['bistrot']=('food', 'Restaurant', 'Bistrot français|French bistro|بيسترو فرنسي|Bistró francés', 'Cuisine française|French cooking|المطبخ الفرنسي|Cocina francesa')
+
+T['perfumery']=('shop', 'Store', 'Parfumerie & institut de beauté|Perfumery & beauty institute|متجر عطور ومعهد تجميل|Perfumería e instituto de belleza', 'Parfums • cosmétiques • soins|Fragrance • cosmetics • treatments|عطور • مستحضرات تجميل • عناية|Perfumes • cosmética • tratamientos')
