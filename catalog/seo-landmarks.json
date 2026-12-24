@@ -13,6 +13,62 @@
         -8.0176181
       ],
       "source": "https://www.openstreetmap.org/node/1833031968 (named Mont Gueliz hotel POI)"
+    },
+    "Fashion Hotel": {
+      "coordinates": [
+        31.6312381,
+        -8.0114181
+      ],
+      "source": "https://mapy.com/en/?id=1181563266&source=osm (named hotel GPS); https://yubatravel.com/hotel/fashion-boutique-hotel/location (Booking.com imported named location 31.631238378096,-8.011418136937); official address https://fashionhotel.ma/contact/; OSM Way 349601964 Avenue Hassan II corroborates street."
+    },
+    "AyaSuites": {
+      "coordinates": [
+        31.628608,
+        -8.007517
+      ],
+      "source": "https://www.hotels.com/ho3831091296/ (named accommodation page meta latitude and longitude); https://www.gites.fr/gites_appart-hotel-aya-suites_marrakech_h9358307.htm (31.62860,-8.00732, 19m away); official address https://ayasuites.com/contact/; https://www.openstreetmap.org/way/108644798 named Rue Iman Ibn Hanifa endpoint 31.6285935,-8.0074882 is within 4m. Booking lists Imam Chafii, also supported by corporate legal notice; use official Rue Abi Hanifa street address, not alternate address."
+    },
+    "Le Kilim": {
+      "coordinates": [
+        31.6356415,
+        -8.0111946
+      ],
+      "source": "https://www.openstreetmap.org/node/10109080917 (named restaurant, address, email, website; coordinates corroborated with official address https://lekilim.com/)"
+    },
+    "Restaurant Chez Fatima": {
+      "coordinates": [
+        31.6412914,
+        -8.0174329
+      ],
+      "source": "https://www.openstreetmap.org/node/13703459201 (named restaurant point); https://www.annuaire-gratuit.ma/restaurants/restaurant-chez-fatima-s259310.html named #50 and same phone, alternate 19m northeast; official address https://restaurantchezfatima.com/"
+    },
+    "Beldi Fusion Kitchen Guéliz": {
+      "coordinates": [
+        31.6357163,
+        -8.0138183
+      ],
+      "source": "https://www.annuaire-gratuit.ma/restaurants/beldi-fusion-kitchen-gueliz-s259308.html (named exact branch, matching address and phone); https://ru.aroundus.com/p/177522320-beldi-fusion-kitchen-gueliz (named branch JSON-LD coordinates match within 1m); official https://order.beldifusionkitchen.ma/"
+    },
+    "L'Ô à la Bouche": {
+      "coordinates": [
+        31.6324467,
+        -8.0064476
+      ],
+      "source": "https://loalabouche.ma/ (official map marker lat/lng in page source); corroborated https://www.annuaire-gratuit.ma/restaurants/l-o-a-la-bouche-s259199.html"
+    },
+    "Y’A HABBIBI MARRAKECH - Restaurant marocain": {
+      "coordinates": [
+        31.6365017,
+        -8.010503
+      ],
+      "source": "https://marocindex.com/en/marrakech/moroccan-restaurant/y-a-habbibi-marrakech-restaurant-marocain and https://finder.ma/biz/ya-habbibi-marrakech-restaurant-marocain (matching named coordinates in structured data and official phone/address), https://ya-habbibi.com/ (official address)"
+    },
+    "Sahbi Sahbi": {
+      "coordinates": [
+        31.6340934,
+        -8.0144479
+      ],
+      "source": "https://mapstr.com/place/mpeLUlBN1r/sahbi-sahbi-marrakech-restaurant-marocain-resto-diner-oriental named latitude/longitude and address (37 Bd Mansour Eddahbi), corroborated OSM/OpenFreeMap named Sahbi Sahbi POI at 31.634073,-8.01458 (13m); https://www.sahbisahbi.com/ official address."
     }
   },
   "landmarks": [
