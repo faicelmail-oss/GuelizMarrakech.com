@@ -19,6 +19,11 @@ E='http://www.sitemaps.org/schemas/sitemap/0.9'
 N='http://www.google.com/schemas/sitemap-news/0.9'
 def esc(v):return html.escape(str(v),quote=True)
 def pick(v,j):return v[j] if isinstance(v,list) else v
+def artwork(url,alt,href=None,feature=False):
+ if not url:return ''
+ img=f'<img src="{esc(url)}" alt="{esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+ if href:img=f'<a href="{esc(href)}">{img}</a>'
+ return f'<figure class="nh-event-art{" nh-feature-art" if feature else ""}">{img}</figure>'
 def iso(day,time=None):
  if not time:return day
  return datetime.datetime.fromisoformat(day+'T'+time).replace(tzinfo=ZoneInfo('Africa/Casablanca')).isoformat()
@@ -35,9 +40,14 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
   for key,val in [('twitter:title',title+' | Guéliz Marrakech'),('twitter:description',desc)]:
    s=re.sub(r'(<meta name="'+key+r'" content=")[^"]*(">)',lambda m:m[1]+esc(val)+m[2],s)
   s=s.replace('<meta property="og:type" content="website">','<meta property="og:type" content="article">')
+  if entity.get('image'):
+   for name,attribute in [('og:image','property'),('twitter:image','name')]:
+    pattern=rf'<meta {attribute}="{name}" content="[^"]*">'
+    tag=f'<meta {attribute}="{name}" content="{esc(entity["image"])}">'
+    s=re.sub(pattern,lambda m:tag,s,count=1) if re.search(pattern,s) else s.replace('</head>',tag+'</head>',1)
   s=re.sub(r'<main id="main" class="wrap neighbourhood">.*?</main>',lambda m:'<main id="main" class="wrap neighbourhood nh-detail">'+body+'</main>',s,count=1,flags=re.S)
   s=re.sub(r'<script src="/assets/neighbourhood-events.js" defer></script>','',s)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=1"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=2"></head>',1)
   bc={'@type':'BreadcrumbList','@id':url+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':origin+p} for i,(n,p) in enumerate([( ['Accueil','Home','الرئيسية','Inicio'][j],HOME[j]),(TITLES[j],HUBS[j]),(title,u)])]}
   g={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech','inLanguage':LANGS},{'@type':'Organization','@id':origin+'/#organization','name':'Guéliz Marrakech','url':origin+'/'},{'@type':'WebPage','@id':url+'#webpage','url':url,'name':title,'description':desc,'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'},'breadcrumb':{'@id':url+'#breadcrumb'},'mainEntity':{'@id':entity['@id']}},bc,entity]}
   return setgraph(s,g)
@@ -59,10 +69,11 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    detail=re.sub(r'<p>'+re.escape(esc(desc))+r'</p>','',detail,count=1)
    entity={'@type':x.get('type','ExhibitionEvent'),'@id':origin+paths[0]+'#event','url':origin+u,'name':title,'description':desc,'startDate':iso(x['start'],x.get('startTime')),'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'Place','@id':origin+venue_url(0,v)+'#place','name':v['name'],'url':origin+venue_url(j,v),'address':{'@type':'PostalAddress','streetAddress':v['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}}}
    if x['start']!=x['end'] or x.get('endTime') or not x.get('startTime'):entity['endDate']=iso(x['end'],x.get('endTime'))
+   if x.get('image'):entity['image']=x['image']
    if x.get('organizerName'):entity['organizer']={'@type':'Organization','name':x['organizerName']}
    if x.get('performerName'):entity['performer']={'@type':'Person','name':x['performerName']}
    if x.get('lowPrice') is not None:entity['offers']={'@type':'AggregateOffer','lowPrice':x['lowPrice'],'priceCurrency':x['currency'],'url':x['url']}
-   body=header(j,title,desc)+f'<section class="nh-story"><h2>{esc(WHEN[j])}</h2>{detail}</section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>'
+   body=header(j,title,desc)+artwork(x.get("image"),title,feature=True)+f'<section class="nh-story"><h2>{esc(WHEN[j])}</h2>{detail}</section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>'
    if x['id']=='djamil-le-shlag-salaam-2026' and articles:
     a=articles[0];body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')
    descmeta=title+' — '+x['start']+'. '+desc
@@ -71,6 +82,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    lastmod[u]=x.get('reviewed',data['reviewed'])
    # Listing page routes to our standalone canonical event, while keeping venue/ticket actions.
    newcard=card.replace('<h3>'+esc(pick(x['title'],j))+'</h3>',f'<h3><a href="{u}">{esc(pick(x["title"],j))}</a></h3>')
+   if x.get('image'):newcard=newcard.replace('<div><h3>', '<div>'+artwork(x['image'],title,u)+'<h3>',1)
    hub=hub.replace(card,newcard,1)
    entities.append({'@type':'ListItem','position':len(entities)+1,'item':{'@id':entity['@id'],'url':origin+u,'name':title}})
   story_cards=[]
@@ -79,16 +91,17 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    entity={'@type':'NewsArticle','@id':url+'#article','url':url,'headline':title,'description':desc,'datePublished':a['published'],'dateModified':a.get('modified',a['published']),'inLanguage':LANGS[j],'author':{'@id':origin+'/#organization'},'publisher':{'@id':origin+'/#organization'},'mainEntityOfPage':{'@id':url+'#webpage'}}
    paragraphs=''.join('<p>'+esc(p)+'</p>' for p in a['paragraphs'][j])
    ev=next(x for x in data['events'] if x['id']==a['event']);v=data['venues'][ev['venue']]
+   if ev.get('image'):entity['image']=ev['image']
    entity['about']=[{'@id':origin+eventpaths(ev)[0]+'#event'},{'@id':origin+venue_url(0,v)+'#place'}]
-   body=header(j,title,desc)+f'<p class="nh-note">{esc(PUBLISHED[j])} <time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time> · {esc(BY[j])}</p><article class="nh-story nh-news-article">{paragraphs}<nav class="nh-links"><a href="{eventpaths(ev)[j]}">{esc(DETAIL[j])}</a><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a></nav></article><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>'
+   body=header(j,title,desc)+artwork(ev.get("image"),title,feature=True)+f'<p class="nh-note">{esc(PUBLISHED[j])} <time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time> · {esc(BY[j])}</p><article class="nh-story nh-news-article">{paragraphs}<nav class="nh-links"><a href="{eventpaths(ev)[j]}">{esc(DETAIL[j])}</a><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a></nav></article><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>'
    write(u,page(template,j,paths,title,desc,body,entity));added.append(u);lastmod[u]=a.get('modified',a['published'])[:10]
-   story_cards.append(f'<article class="nh-story"><p class="nh-note"><time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time></p><h3><a href="{u}">{esc(title)}</a></h3><p>{esc(desc)}</p></article>')
+   story_cards.append(f'<article class="nh-story">{artwork(ev.get("image"),title,u)}<p class="nh-note"><time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time></p><h3><a href="{u}">{esc(title)}</a></h3><p>{esc(desc)}</p></article>')
    entities.insert(0,{'@type':'ListItem','position':0,'item':{'@id':entity['@id'],'url':url,'name':title}})
    if datetime.datetime.fromisoformat(a['published'])>=datetime.datetime.now(ZoneInfo('Africa/Casablanca'))-datetime.timedelta(days=2):news_entries.append((url,LANGS[j],title,a['published']))
   for i,node in enumerate(entities,1):node['position']=i
   collection['mainEntity']['itemListElement']=entities
   if story_cards:hub=hub.replace('<section class="nh-events"',f'<section class="nh-updates"><h2>{esc(NEWS[j])}</h2>{"".join(story_cards)}</section><section class="nh-events"',1)
-  hub=hub.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=1"></head>',1)
+  hub=hub.replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=2"></head>',1)
   write(h,setgraph(hub,hubgraph))
   # Link the existing homepage agenda rather than replace any established section.
   hp=read(HOME[j]);match=re.search(r'<section class="section agenda" id="agenda">.*?</section>',hp,re.S)
@@ -96,7 +109,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    a=articles[0] if articles else None
    links=f'<div class="wrap local-update-home"><h3>{esc(NEWS[j])}</h3>'+ (f'<p><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></p>' if a else '')+f'<a href="{h}">{esc(ALL[j])}</a></div>'
    patched=match[0].replace('</section>',links+'</section>')
-   hp=hp.replace(match[0],patched,1).replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=1"></head>',1);write(HOME[j],hp)
+   hp=hp.replace(match[0],patched,1).replace('</head>','<link rel="stylesheet" href="/assets/local-updates.css?v=2"></head>',1);write(HOME[j],hp)
  indexed.extend(added); indexed.sort()
  return news_entries
 def news_sitemap(root,origin,entries):
