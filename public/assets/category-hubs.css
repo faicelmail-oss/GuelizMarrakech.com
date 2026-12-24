@@ -57,3 +57,25 @@
 .hub-hotel-facts strong{font-weight:650;color:#25382e}
 .hub-landmark-label.leaflet-tooltip{font-size:11px;line-height:1.2;font-weight:650;color:#6b542d;border:1px solid #dcd0b7;border-radius:3px;background:#fffef9;box-shadow:none;padding:3px 6px}
 @media(max-width:480px){.hub-hotel-facts{grid-template-columns:1fr}}
+/* Guéliz atlas: architectural relief, restrained colours, large interactive targets. */
+#hub-map{height:clamp(470px,57vw,650px);background:#eee0c7;border:1px solid #cdbfa3;overflow:hidden}
+#hub-map .leaflet-image-layer{image-rendering:auto}
+#hub-map .leaflet-control-zoom a{color:#30463d;background:#fffdf6;border-color:#d4c3a5}
+#hub-map .leaflet-control-attribution{background:rgba(255,253,245,.94);font-size:10px}
+#hub-map .leaflet-control-scale-line{background:rgba(255,253,245,.92);color:#403b31;font-weight:600}
+.atlas-cluster{background:none;border:0}
+.atlas-cluster span{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#284e46;border:3px solid #fff9e9;box-shadow:0 2px 6px #4c443c66;color:white;font:700 16px/1 Arial,sans-serif}
+.hub-map-pin .hub-dot{width:30px;height:30px;border:2px solid #fff9ed;background:#285e51;box-shadow:0 2px 5px #4b3b3160}
+.hub-map-pin .hub-dot svg{width:17px;height:17px}
+.atlas-landmark{background:none;border:0;filter:drop-shadow(0 2px 2px #74513355)}
+.atlas-landmark svg{width:100%;height:100%;overflow:visible}
+.atlas-landmark-label.leaflet-tooltip{background:#fffaf0f0;border:1px solid #d5bc95;border-radius:2px;box-shadow:0 1px 3px #79604423;color:#5a4833;font-size:11px;font-weight:700;padding:3px 6px;max-width:180px;white-space:normal;text-align:center;line-height:1.2}
+.atlas-landmark-label.leaflet-tooltip::before{display:none}
+.atlas-district-title{pointer-events:none;color:#795941;text-align:center;font:700 19px/1.1 Georgia,serif;letter-spacing:4px;text-shadow:0 1px #fff9ed,1px 0 #fff9ed,-1px 0 #fff9ed,0 -1px #fff9ed;opacity:.82}
+.atlas-district-title.medina{font-size:15px;letter-spacing:2px}
+.atlas-compass{width:40px;height:63px;background:#fff9e9dc;border:1px solid #d2bfa2;display:grid;place-items:center;padding:3px 0}
+.atlas-compass span{font:700 12px Georgia,serif;color:#3b4e43}.atlas-compass svg{width:25px;height:35px}
+.atlas-reset{border:1px solid #baaa8c;background:#fff9e9ef;color:#30463d;font:600 12px/1.3 Arial,sans-serif;padding:9px 12px;cursor:pointer}
+.atlas-cluster-popup{max-width:250px;max-height:230px;overflow:auto;display:grid;gap:6px;grid-template-columns:1fr auto}
+.atlas-cluster-popup>strong{grid-column:1/-1;color:#384a3e;margin-bottom:4px}.atlas-cluster-popup a{font-size:13px;font-weight:650;color:#234d44}.atlas-cluster-popup button{font:inherit;font-size:11px;background:#fffdf3;color:#234d44;border:1px solid #b2b9a2;padding:3px;cursor:pointer}
+@media(max-width:600px){#hub-map{height:460px}.atlas-landmark-label.leaflet-tooltip{font-size:10px;max-width:100px}.atlas-district-title{font-size:15px;letter-spacing:2px}.atlas-compass{width:32px;height:55px}.atlas-compass svg{width:21px}}
