@@ -77,6 +77,8 @@ def decorate(s,slug,j):
   n=d['stars']
   star_text=[f'Hôtel {n} étoiles',f'{n}-star hotel',f'فندق {n} نجوم',f'Hotel de {n} estrellas'][j]
   explanation=['Classement annoncé par l’hôtel','Classification published by the hotel','التصنيف المعلن من الفندق','Clasificación publicada por el hotel'][j] if d['official'] else ['Classement indiqué sur les sites de réservation','Classification listed by booking providers','التصنيف المنشور على منصات الحجز','Clasificación indicada por plataformas de reserva'][j]
+  if d.get('classificationSource')=='association':
+   explanation=['Classement publié par l’association hôtelière régionale','Classification published by the regional hotel association','التصنيف المنشور من الجمعية الجهوية للفنادق','Clasificación publicada por la asociación hotelera regional'][j]
   star_svg='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="m12 2.5 2.94 5.96 6.58.96-4.76 4.64 1.12 6.55L12 17.52l-5.88 3.09 1.12-6.55-4.76-4.64 6.58-.96z"/></svg>'
   stars=f'<span class="hotel-star-strip" role="img" aria-label="{html.escape(star_text)}" title="{html.escape(explanation)}">{star_svg*n}<span class="hotel-star-text" aria-hidden="true">{html.escape(star_text)}</span></span>' if n else ''
   icon=svg('hotel').replace('class="fact-icon"','class="hotel-category-symbol category-symbol"')

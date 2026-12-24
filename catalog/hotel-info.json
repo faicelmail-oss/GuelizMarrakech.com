@@ -925,5 +925,256 @@
         "Hammam / baño de vapor anunciado"
       ]
     }
+  },
+  "hotel-alkabir": {
+    "stars": 3,
+    "official": true,
+    "sources": [
+      "https://www.alkabirhotel.com/",
+      "https://www.alkabirhotel.com/chambres/",
+      "https://www.alkabirhotel.com/extra-services",
+      "https://www.alkabirhotel.com/contact",
+      "https://www.alkabirhotel.com/reservation"
+    ],
+    "facts": {
+      "room": [
+        "Simple, double, twin et triple",
+        "Single, double, twin and triple",
+        "فردية ومزدوجة وبسريرين وثلاثية",
+        "Individual, doble, twin y triple"
+      ],
+      "family": [
+        "Chambres communicantes sur demande",
+        "Connecting rooms on request",
+        "غرف متصلة عند الطلب",
+        "Habitaciones comunicadas bajo petición"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ],
+      "ac": [
+        "Chambres climatisées",
+        "Air-conditioned rooms",
+        "غرف مكيفة",
+        "Habitaciones climatizadas"
+      ],
+      "wifi": [
+        "Gratuit dans les parties communes",
+        "Free in common areas",
+        "مجاني في المساحات المشتركة",
+        "Gratis en zonas comunes"
+      ],
+      "tv": [
+        "Télévision satellite",
+        "Satellite television",
+        "تلفاز بقنوات فضائية",
+        "Televisión por satélite"
+      ],
+      "pool": [
+        "Extérieure, avec terrasse",
+        "Outdoor, with terrace",
+        "خارجي مع تراس",
+        "Exterior, con terraza"
+      ],
+      "breakfast": [
+        "Buffet, en salle ou selon service terrasse/chambre",
+        "Buffet, in dining room or terrace/room subject to service",
+        "بوفيه في القاعة أو التراس أو الغرفة وفق الخدمة",
+        "Bufé, en comedor o terraza/habitación según servicio"
+      ],
+      "food": [
+        "Restaurant et bar",
+        "Restaurant and bar",
+        "مطعم وبار",
+        "Restaurante y bar"
+      ],
+      "desk": [
+        "Réception 24h/24",
+        "24-hour reception",
+        "استقبال على مدار الساعة",
+        "Recepción 24 horas"
+      ],
+      "lift": [
+        "Ascenseur",
+        "Lift",
+        "مصعد",
+        "Ascensor"
+      ],
+      "transfer": [
+        "Sur demande",
+        "On request",
+        "عند الطلب",
+        "Bajo petición"
+      ]
+    }
+  },
+  "hotel-le-caspien": {
+    "stars": 3,
+    "official": false,
+    "classificationSource": "association",
+    "sources": [
+      "https://arihmarrakechsafi.com/hotel/le-caspien/",
+      "https://www.lecaspien-hotel.com/fr",
+      "https://www.lecaspien-hotel.com/fr/chambres-suites",
+      "https://www.lecaspien-hotel.com/fr/services",
+      "https://www.lecaspien-hotel.com/fr/restauration",
+      "https://www.booking.com/hotel/ma/le-caspien-marrakech.html"
+    ],
+    "facts": {
+      "room": [
+        "36 chambres et 2 suites ; single, double, twin, junior",
+        "36 rooms and 2 suites; single, double, twin, junior",
+        "36 غرفة وجناحان؛ فردية ومزدوجة وبسريرين وجونيور",
+        "36 habitaciones y 2 suites; individual, doble, twin, junior"
+      ],
+      "family": [
+        "Suite junior jusqu’à 3 adultes ; garde d’enfants sur demande",
+        "Junior suite up to 3 adults; babysitting on request",
+        "جناح جونيور حتى 3 بالغين؛ رعاية أطفال عند الطلب",
+        "Junior suite hasta 3 adultos; cuidado infantil bajo petición"
+      ],
+      "bath": [
+        "Baignoire ou douche privative",
+        "Private bath or shower",
+        "حمام أو دش خاص",
+        "Bañera o ducha privada"
+      ],
+      "ac": [
+        "Chambres climatisées",
+        "Air-conditioned rooms",
+        "غرف مكيفة",
+        "Habitaciones climatizadas"
+      ],
+      "wifi": [
+        "Gratuit selon la fiche de réservation",
+        "Free according to booking listing",
+        "مجاني وفق منصة الحجز",
+        "Gratis según ficha de reservas"
+      ],
+      "tv": [
+        "Chaînes nationales et internationales",
+        "National and international channels",
+        "قنوات وطنية ودولية",
+        "Canales nacionales e internacionales"
+      ],
+      "safe": [
+        "Coffre en chambre (supplément)",
+        "In-room safe (extra charge)",
+        "خزنة بالغرفة برسوم إضافية",
+        "Caja fuerte en habitación (suplemento)"
+      ],
+      "laundry": [
+        "Blanchisserie et pressing",
+        "Laundry and dry cleaning",
+        "غسيل وكي الملابس",
+        "Lavandería y tintorería"
+      ],
+      "pool": [
+        "Extérieure",
+        "Outdoor",
+        "خارجي",
+        "Exterior"
+      ],
+      "breakfast": [
+        "Continental selon la fiche de réservation",
+        "Continental according to booking listing",
+        "كونتيننتال وفق منصة الحجز",
+        "Continental según ficha de reservas"
+      ],
+      "food": [
+        "Bistro La Saveur et Taberna 12",
+        "Bistro La Saveur and Taberna 12",
+        "بيسترو لا سافور وتابيرنا 12",
+        "Bistro La Saveur y Taberna 12"
+      ],
+      "desk": [
+        "Réception 24h/24",
+        "24-hour reception",
+        "استقبال على مدار الساعة",
+        "Recepción 24 horas"
+      ],
+      "lift": [
+        "Deux ascenseurs annoncés",
+        "Two lifts advertised",
+        "مصعدان معلنان",
+        "Dos ascensores anunciados"
+      ]
+    }
+  },
+  "hotel-oudaya-spa": {
+    "stars": 3,
+    "official": true,
+    "sources": [
+      "https://www.oudayahotel-spa.com/hotel-marrakech-oudaya/",
+      "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/",
+      "https://www.oudayahotel-spa.com/",
+      "https://www.oudayahotel-spa.com/seminaires-marrakech-oudaya/",
+      "https://www.booking.com/hotel/ma/oudaya-marrakech.html"
+    ],
+    "facts": {
+      "room": [
+        "166 chambres et suites ; double, twin, triple, familiale",
+        "166 rooms and suites; double, twin, triple, family",
+        "166 غرفة وجناحاً؛ مزدوجة وبسريرين وثلاثية وعائلية",
+        "166 habitaciones y suites; doble, twin, triple, familiar"
+      ],
+      "family": [
+        "Chambres familiales et triples",
+        "Family and triple rooms",
+        "غرف عائلية وثلاثية",
+        "Habitaciones familiares y triples"
+      ],
+      "ac": [
+        "Chambres climatisées",
+        "Air-conditioned rooms",
+        "غرف مكيفة",
+        "Habitaciones climatizadas"
+      ],
+      "wifi": [
+        "Gratuit dans l’hôtel, chambres comprises",
+        "Free throughout the hotel, including rooms",
+        "مجاني في الفندق بما فيه الغرف",
+        "Gratis en todo el hotel, incluidas habitaciones"
+      ],
+      "pool": [
+        "Extérieure",
+        "Outdoor",
+        "خارجي",
+        "Exterior"
+      ],
+      "breakfast": [
+        "Buffet",
+        "Buffet",
+        "بوفيه",
+        "Bufé"
+      ],
+      "food": [
+        "Restaurant au bord de la piscine, café-bar et service d’étage",
+        "Poolside restaurant, café-bar and room service",
+        "مطعم قرب المسبح ومقهى بار وخدمة الغرف",
+        "Restaurante junto a la piscina, café-bar y servicio de habitaciones"
+      ],
+      "spa": [
+        "Hammam, massages et soins",
+        "Hammam, massages and treatments",
+        "حمام وتدليك وعلاجات",
+        "Hammam, masajes y tratamientos"
+      ],
+      "meeting": [
+        "Salle modulable jusqu’à 40 personnes, matériel audiovisuel",
+        "Flexible room up to 40 guests, audiovisual equipment",
+        "قاعة مرنة حتى 40 شخصاً مع معدات سمعية بصرية",
+        "Sala adaptable hasta 40 personas, equipo audiovisual"
+      ],
+      "desk": [
+        "24h/24 selon la fiche de réservation",
+        "24 hours according to booking listing",
+        "24 ساعة وفق منصة الحجز",
+        "24 horas según ficha de reservas"
+      ]
+    }
   }
 }

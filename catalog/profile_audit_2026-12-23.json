@@ -1714,6 +1714,60 @@
       "gaps": [
         "Official contact and FAQ in recent French/English versions state Mon–Thu 09–22, Fri–Sun 08–23; other pages still list daily 08–22 and older data daily 09–22. No structured hours; state conflict and check. Official named map link exact pin, difference from site embedded geo about 20 m; choose named map. Vegetarian dishes and child menu documented, no broad vegan/halal claim, no unconfirmed terrace."
       ]
+    },
+    {
+      "name": "Hotel Alkabir",
+      "slug": "hotel-alkabir",
+      "sourceUrls": [
+        "https://www.alkabirhotel.com/",
+        "https://www.alkabirhotel.com/contact",
+        "https://www.alkabirhotel.com/chambres/",
+        "https://www.alkabirhotel.com/extra-services",
+        "https://www.alkabirhotel.com/reservation",
+        "https://maps.app.goo.gl/7CiwbgxiUnMtghgD7"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official hotel self-classification 3 stars; exact named Google map pin, not embedded viewport. Current room page lists four types (single, double, twin, triple); older source describes suites, not included. Common-area free Wi-Fi explicitly, no claim in-room. No verified current check-in/out, parking, rates, opening pool hours or accessible room classification."
+      ]
+    },
+    {
+      "name": "Hôtel Le Caspien",
+      "slug": "hotel-le-caspien",
+      "sourceUrls": [
+        "https://www.lecaspien-hotel.com/fr",
+        "https://www.lecaspien-hotel.com/fr/contact",
+        "https://www.lecaspien-hotel.com/fr/chambres-suites",
+        "https://www.lecaspien-hotel.com/fr/services",
+        "https://www.lecaspien-hotel.com/fr/restauration",
+        "https://arihmarrakechsafi.com/hotel/le-caspien/",
+        "https://www.booking.com/hotel/ma/le-caspien-marrakech.html",
+        "https://www.openstreetmap.org/node/10012224721"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "3 stars listed by regional hotel trade association ARIH and hotel distribution partners; hotel website does not clearly state stars. Official page says 36 rooms and two suites, no bed count used because ambiguous. Verified OSM named node, exact street and number corroborated official, not Google embed centre. No current check-in/out, parking, pool seasonal hours, all-room balcony promises or precise prices. Breakfast and Wi-Fi supported by current booking provider."
+      ]
+    },
+    {
+      "name": "Hôtel Oudaya & Spa",
+      "slug": "hotel-oudaya-spa",
+      "sourceUrls": [
+        "https://www.oudayahotel-spa.com/hotel-marrakech-oudaya/",
+        "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/",
+        "https://www.oudayahotel-spa.com/",
+        "https://www.oudayahotel-spa.com/seminaires-marrakech-oudaya/",
+        "https://www.oudayahotel-spa.com/contact/",
+        "https://www.booking.com/hotel/ma/oudaya-marrakech.html",
+        "https://www.openstreetmap.org/node/1833032059"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official hotel claims 3 stars and 166 rooms/suites on accommodation page, ignore animated placeholder counter 0. Official address #147 street matches named OSM node, not other OSM hotel polygon on different boulevard. Old OSM telephone not used. No verified precise check-in/out, parking, spa fees, pool access times, breakfast inclusion or room balcony claim."
+      ]
     }
   ]
 }
