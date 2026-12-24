@@ -80,6 +80,18 @@ P={
  [('Get in touch','For questions about Guéliz Marrakech, a business, a contribution, commercial inquiries, or personal data, use our contact form.')],
  [('راسلنا','للاستفسار عن جليز مراكش أو مؤسسة أو مساهمة أو طلب مهني أو بياناتك الشخصية، استخدم نموذج التواصل.')],
  [('Escríbenos','Si tienes una pregunta sobre Guéliz Marrakech, un establecimiento, una contribución, una consulta profesional o tus datos personales, utiliza el formulario de contacto.')]]}
+# Four practical contact routes. Email addresses will only be displayed once mailboxes are confirmed.
+CONTACT_COPY=[
+ [('general','Questions et renseignements','Vous cherchez une adresse, une information sur le quartier ou vous avez une question sur le site ?','Nous écrire'),('business','Professionnels et partenariats','Vous représentez un commerce, un hôtel, un établissement culturel ou une entreprise ? Présentez votre activité, proposez une collaboration ou demandez des renseignements sur les offres professionnelles.','Contacter l’équipe commerciale'),('content','Actualisation des informations','Une adresse, des horaires ou une activité ont changé ? Vous souhaitez signaler une ouverture, proposer un événement ou compléter une fiche ? Indiquez l’établissement et la modification souhaitée.','Transmettre une mise à jour'),('privacy','Confidentialité et questions juridiques','Pour l’exercice de vos droits sur vos données, une demande relative à un contenu ou toute autre question juridique.','Formuler une demande')],
+ [('general','General inquiries','Looking for a place, information about the neighborhood, or help with Guéliz Marrakech?','Write to us'),('business','Business & partnerships','Represent a store, hotel, cultural venue, or local company? Tell us about your business, propose a partnership, or ask about commercial opportunities.','Contact the business team'),('content','Listing updates & corrections','Have opening hours, an address, or a program changed? Let us know about a new business, an upcoming activity, or a correction to an existing profile.','Send an update'),('privacy','Privacy & legal inquiries','For requests about personal data, your privacy rights, intellectual property, or other legal matters.','Submit a request')],
+ [('general','استفسارات عامة','هل تبحث عن عنوان أو معلومة عن الحي أو لديك سؤال حول جليز مراكش؟','راسلنا'),('business','المؤسسات والشراكات','إذا كنت تمثل محلاً أو فندقاً أو فضاءً ثقافياً أو مقاولة، عرّفنا بنشاطك واقترح شراكة أو استفسر عن الفرص التجارية.','تواصل بشأن الأعمال'),('content','تحديث المعلومات وتصحيحها','هل تغير عنوان أو موعد أو برنامج؟ أخبرنا بافتتاح جديد أو فعالية مقبلة أو معلومة تحتاج إلى تصحيح في بطاقة مؤسسة.','أرسل تحديثاً'),('privacy','الخصوصية والاستفسارات القانونية','لطلبات البيانات الشخصية وممارسة حقوقك والملكية الفكرية والاستفسارات القانونية الأخرى.','أرسل طلباً')],
+ [('general','Consultas generales','¿Buscas un lugar, información sobre el barrio o ayuda con Guéliz Marrakech?','Escríbenos'),('business','Negocios y colaboraciones','¿Representas una tienda, hotel, espacio cultural o empresa? Preséntanos tu actividad, propón una colaboración o consulta las oportunidades comerciales.','Contactar con el equipo comercial'),('content','Actualizaciones y correcciones','¿Han cambiado un horario, una dirección o un programa? Cuéntanos una apertura, una actividad próxima o una corrección para una ficha.','Enviar una actualización'),('privacy','Privacidad y consultas legales','Para solicitudes sobre datos personales, ejercicio de derechos, propiedad intelectual u otros asuntos jurídicos.','Enviar una solicitud')]
+]
+CONTACT_INTRO=[
+ ('Parlons de Guéliz.','Choisissez le sujet de votre message afin de contacter la bonne équipe.'),
+ ('Get in touch with Guéliz Marrakech.','Choose the subject of your message to reach the right team.'),
+ ('تواصل مع جليز مراكش','اختر موضوع رسالتك للتواصل مع الجهة المناسبة.'),
+ ('Hablemos de Guéliz.','Elige el asunto de tu mensaje para contactar con el equipo adecuado.')]
 CREDITS=[
  ('Street in Marrakech.jpg','Mustaphabelkasse','by-sa/3.0'),('Mint tea, Marrakesh.jpg','Adam Harangozó','by-sa/4.0'),('Théâtre Royal Marrakech.jpg','RACHID BAYA','by/4.0'),('El harti Fountain.jpg','Zahra IMEHLI','by-sa/4.0'),('Gueliz Marrakech.jpg','Zahra IMEHLI','by-sa/4.0'),('Gueliz Marrakech (2844899921).jpg','mwanasimba','by-sa/2.0')]
 def e(x):return html.escape(str(x),quote=True)
@@ -96,8 +108,14 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
     content=''.join(f'<li>{e(a)} — <a href="https://commons.wikimedia.org/wiki/File:{quote(f.replace(" ","_"))}" rel="noopener">{e(f)}</a> · <a href="https://creativecommons.org/licenses/{lic}/" rel="noopener">CC {e(lic)}</a></li>' for f,a,lic in CREDITS)
     sections+=f'<section class="legal-licenses"><h2>{label}</h2><p>{e(["Images recadrées ou redimensionnées pour l’affichage.","Images cropped or resized for display.","تم قص الصور أو تغيير حجمها للعرض.","Imágenes recortadas o redimensionadas para su presentación."][j])}</p><ul>{content}</ul></section>'
    contact_label=['Formulaire de contact','Contact form','نموذج التواصل','Formulario de contacto'][j]
-   if key=='contact':sections+=f'<a class="legal-action" href="https://gueliz-community.onrender.com/site-contact?{e(urlencode({"lang":LANGS[j],"site":origin}))}">{e(contact_label)}</a>'
+   if key=='contact':
+    intro,lead=CONTACT_INTRO[j]
+    routes=[]
+    for topic,label,desc,action in CONTACT_COPY[j]:
+     href='https://gueliz-community.onrender.com/site-contact?'+urlencode({'lang':LANGS[j],'site':origin,'topic':topic})
+     routes.append(f'<section class="contact-route" id="{topic}"><div><h2>{e(label)}</h2><p>{e(desc)}</p></div><a class="contact-route-link" href="{e(href)}">{e(action)}</a></section>')
+    sections=f'<div class="contact-intro"><p class="contact-strap">{e(intro)}</p><p>{e(lead)}</p></div><div class="contact-routes">{"".join(routes)}</div><p class="contact-privacy"><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
    if key in ['privacy','terms','legal']:sections+=f'<p><a class="legal-action" href="{ROUTES["contact"][j]}">{e(TITLES["contact"][j])}</a></p>'
    if key=='cookies':sections+=f'<p><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
-   body=f'<main id="main" class="wrap site-legal"><h1>{e(title)}</h1>{sections}</main>'
-   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=1"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'
+   body=f'<main id="main" class="wrap site-legal{chr(32)+"contact-page" if key=="contact" else ""}"><h1>{e(title)}</h1>{sections}</main>'
+   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=2"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'

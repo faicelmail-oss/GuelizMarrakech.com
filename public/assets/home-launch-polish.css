@@ -74,3 +74,15 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 .legal-footer .legal-footer-main nav a{text-decoration:none;line-height:1.4}.legal-footer .legal-footer-main nav a:hover{text-decoration:underline;text-underline-offset:3px}
 .legal-footer .footer-bottom{padding:14px 0;font-size:.8rem}
 @media(max-width:750px){.legal-footer .legal-footer-main{align-items:flex-start;flex-direction:column;gap:17px;padding:20px 0}.legal-footer .legal-footer-main nav{justify-content:flex-start;gap:9px 16px}.legal-footer .footer-bottom{line-height:1.4}}
+/* Institutional footer: substance without turning it into the main menu. */
+.institutional-footer .institutional-columns{display:grid;grid-template-columns:1.3fr .8fr 1.15fr 1fr;gap:32px;padding:37px 0 29px;align-items:start}
+.institutional-footer .institutional-brand .wordmark{display:flex;align-items:center;gap:11px;line-height:1.02}
+.institutional-footer .institutional-brand .wordmark small{display:block;margin-top:9px;line-height:1.25;letter-spacing:.23em}
+.institutional-footer .institutional-brand .institutional-strap{margin:17px 0 6px;font-weight:800;font-size:.94rem;color:inherit}
+.institutional-footer .institutional-brand p{margin:0;font-size:.85rem;line-height:1.5;max-width:260px;opacity:.9}
+.institutional-footer .institutional-columns>div:not(.institutional-brand){display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.institutional-footer .institutional-columns strong{font-weight:800;margin-bottom:3px;font-size:.95rem}
+.institutional-footer .institutional-columns a:not(.wordmark){font-size:.87rem;line-height:1.37;text-decoration:none}
+.institutional-footer .institutional-columns a:not(.wordmark):hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding:25px 0}}
+@media(max-width:500px){.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.institutional-footer .institutional-brand{grid-column:1/-1}.institutional-footer .institutional-columns>div:not(.institutional-brand){gap:7px}.institutional-footer .institutional-columns a:not(.wordmark){font-size:.82rem}}

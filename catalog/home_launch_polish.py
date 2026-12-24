@@ -78,11 +78,20 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   if not m:continue
   old=m[0];brand=re.search(r'<a[^>]*class="wordmark"[^>]*>.*?</a>',old,re.S)
   if not brand:continue
-  links=[(ABOUT[j],LABEL[j][9])]+[(ROUTES[k][j],TITLES[k][j]) for k in ('contact','legal','privacy','terms','cookies')]
+  # Institutional footer with a distinct site identity, support and legal columns.
+  from site_legal import CONTACT_COPY
+  short=[
+   ('Guéliz, au cœur de Marrakech.','Le quartier, ses adresses, ses activités et ses entreprises.','Guéliz Marrakech','Nous contacter','Informations légales'),
+   ('Guéliz, in the heart of Marrakech.','Local places, businesses, activities, and services.','Guéliz Marrakech','Get in touch','Legal information'),
+   ('جليز، في قلب مراكش.','عناوين الحي ومؤسساته وأنشطته وخدماته.','جليز مراكش','تواصل معنا','معلومات قانونية'),
+   ('Guéliz, en el corazón de Marrakech.','Lugares, comercios, actividades y servicios del barrio.','Guéliz Marrakech','Contacto','Información legal')
+  ][j]
   def a(path,txt):return f'<a href="{e(path)}">{e(txt)}</a>'
   copy=['Tous droits réservés','All rights reserved','جميع الحقوق محفوظة','Todos los derechos reservados'][j]
-  body=f'<footer class="foot full-footer legal-footer"><div class="wrap"><div class="legal-footer-main">{brand[0]}<nav aria-label="{e(TITLES["legal"][j])}">{"".join(a(*v) for v in links)}</nav></div><div class="footer-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span></div></div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=4"></head>',1)
+  support=''.join(a(ROUTES["contact"][j]+'#'+topic,label) for topic,label,_,__ in CONTACT_COPY[j])
+  legal=''.join(a(ROUTES[k][j],TITLES[k][j]) for k in ('legal','privacy','terms','cookies'))
+  body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p></div><div><strong>{e(short[2])}</strong>{a(ABOUT[j],LABEL[j][9])}{a(ROUTES["contact"][j],TITLES["contact"][j])}</div><div><strong>{e(short[3])}</strong>{support}</div><div><strong>{e(short[4])}</strong>{legal}</div></div><div class="footer-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span></div></div></footer>'
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=5"></head>',1)
   s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
   # Any legacy credits URL is redirected to the legal notice, where required license information remains.
   for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')

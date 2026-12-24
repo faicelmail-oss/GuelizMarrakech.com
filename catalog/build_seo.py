@@ -481,7 +481,7 @@ for u in indexed:
   from public_hygiene import clean_profile
   s=clean_profile(s,u,ORIGIN)
   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=street3"')
- s=s.replace('/assets/community.js"','/assets/community.js?v=launch1"')
+ s=s.replace('/assets/community.js"','/assets/community.js?v=launch2"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
 from section_routes import prepare as prepare_sections,finish as finish_sections
