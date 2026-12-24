@@ -13,6 +13,7 @@ OLD_ORIGIN='https://gueliz-marrakech.onrender.com'
 LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablissement','place','makan','establecimiento']
 DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
 from locales import T
+from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 data=json.loads((ROOT/'catalog/establishments.json').read_text())
 hotelinfo=json.loads((ROOT/'catalog/hotel-info.json').read_text())
 def slug(x):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',x).encode('ascii','ignore').decode().lower()).strip('-')
@@ -184,7 +185,30 @@ for j in range(4):
    elif node.get('@id','').endswith('#place'):
     if d['coord']:node['geo']={'@type':'GeoCoordinates','latitude':d['coord'][0],'longitude':d['coord'][1]}
     else:node.pop('geo',None)
-  s=setgraph(s,g);write(u,s)
+  # One business identity across all four localized WebPages; never merge different branches.
+  stable_id=ORIGIN+new(0,d)+'#place'
+  business=next((x for x in g['@graph'] if x.get('@id','').endswith('#place')),None)
+  if business:
+   old_id=business['@id']
+   def reidentify(x):
+    if isinstance(x,dict):
+     return {k:(stable_id if k=='@id' and v==old_id else reidentify(v)) for k,v in x.items()}
+    if isinstance(x,list):return [reidentify(v) for v in x]
+    return x
+   g=reidentify(g)
+   business=next(x for x in g['@graph'] if x.get('@id')==stable_id)
+   if 'guéliz' in d['address'].casefold() or 'gueliz' in d['address'].casefold():
+    business.setdefault('containedInPlace',{'@id':ORIGIN+'/#gueliz'})
+   structured(business,d,j)
+  s=setgraph(s,g)
+  # New sections remain within the existing established-profile content column.
+  additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)
+  if additions:
+   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=decision1"')
+   m=re.search(r'<section\b[^>]*id="practical"[^>]*>.*?</section>',s,re.S)
+   if m:s=s[:m.end()]+additions+s[m.end():]
+   else:s=s.replace('</main>',additions+'</main>',1)
+  write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
   msg=['Cette fiche a déménagé.','This profile has moved.','انتقلت هذه الصفحة.','Esta ficha se ha trasladado.'][j]
@@ -214,9 +238,10 @@ FEATURES={
  'dinner':['Dîner','Dinner','العشاء','Cena'],
  'pool':['Piscine annoncée','Pool listed','مسبح معلن','Piscina anunciada'],
  'wifi':['Wi-Fi','Wi-Fi','واي فاي','Wi-Fi'],
- 'parking':['Parking annoncé','Parking listed','موقف سيارات معلن','Aparcamiento anunciado'],
+ 'parking':['Parking sur place annoncé','On-site parking listed','موقف سيارات في الفندق معلن','Aparcamiento en el hotel anunciado'],
  'breakfast':['Petit-déjeuner','Breakfast','فطور','Desayuno']
 }
+FEATURES.update(EXTRA_FEATURES)
 def row_facets(d):
  typ=d['type'];services=d.get('profileServices',['','','',''])[0].casefold();service_search=re.sub(r'petit[- ]déjeuner','',services)
  cuisines=[]
@@ -241,12 +266,15 @@ def row_facets(d):
    f=fr.get(key,[''])[0].casefold()
    if f and not any(w in f for w in ['pas de','fermé','fermeture','non confirmé','non annoncé','non indiqué','non précisé']):features.append(key)
  cuisines.extend(d.get('discoveryCuisines',[]));features.extend(d.get('discoveryFeatures',[]))
+ features.extend(DECISIONS['verifiedFeatures'].get(d['slug'],[]))
+ # Existing hotel parking text distinguishes street, nearby and private: only confirmed on-site matches.
+ if d['category']=='hotel' and d['slug'] not in {'radisson-blu-marrakech-carre-eden','ayasuites','hotel-et-appart-hotel-les-ambassadeurs-marrakech'}:features=[x for x in features if x!='parking']
  return list(dict.fromkeys(cuisines)),list(dict.fromkeys(features))
 def category_data(j,items):
  rows=[]
  for d in items:
   stars=hotelinfo.get(d['slug'],{}).get('stars');cuisines,features=row_facets(d)
-  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'kind':d['type'],'cuisines':cuisines,'features':features,'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j]})
+  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'kind':d['type'],'cuisines':cuisines,'features':features,'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j],'meals':meal_codes(d['slug'])})
  return rows
 def category_filters(j,k,items):
  rows=category_data(j,items);ui=UI[j]
@@ -262,6 +290,7 @@ def category_filters(j,k,items):
  if k=='restaurant':
   present={y for x in rows for y in x['cuisines']}
   fields+=facet('cuisine',['Cuisine','Cuisine','نوع المطبخ','Cocina'][j],[(x,CUISINES[x][j]) for x in CUISINES if x in present])
+ if k in ('restaurant','cafe'):fields+=meal_filter(j,items)
  if k=='hotel':
   vals=[(str(n),[f'{n} étoiles',f'{n} stars',f'{n} نجوم',f'{n} estrellas'][j]) for n in sorted(set(x['stars'] for x in rows if x['stars']))]
   if any(not x['stars'] for x in rows):vals.append(('unconfirmed',ui[14]))
@@ -323,8 +352,8 @@ def cat_graph(j,k,items):
  u=hub(j,k)
  return {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/','name':'Guéliz Marrakech','inLanguage':LANG},{'@type':'CollectionPage','@id':ORIGIN+u+'#webpage','url':ORIGIN+u,'name':C[k][1][j],'description':C[k][3][j],'inLanguage':LANG[j],'isPartOf':{'@id':ORIGIN+'/#website'},'breadcrumb':{'@id':ORIGIN+u+'#breadcrumb'},'mainEntity':{'@id':ORIGIN+u+'#list'}},crumbs(j,u,C[k][2][j]),{'@type':'ItemList','@id':ORIGIN+u+'#list','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':x['name'],'url':ORIGIN+new(j,x)} for i,x in enumerate(items)]}]}
 def add_assets(s):
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css?v=plain5"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=plain5"></head>',1)
- return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=plain5" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css?v=decision1"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision1"></head>',1)
+ return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=decision1" defer></script></body>',1)
 # Retain editorial category hero when present; use the current directory wrapper for new categories.
 for j in range(4):
  for k in C:
@@ -372,10 +401,10 @@ for u,source in original.items():
    s=s[:cc.start(1)]+js(gg)+s[cc.end(1):]
  if u=='/'+PREFIX[j] or u==path_url(j,DIRECTORY[j]):
   s=s.replace('</main>',category_links(j)+'</main>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=plain5"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision1"></head>',1)
  if u==path_url(j,['restaurants-cafes','food-and-drink','mataem-wa-maqahi','restaurantes-cafes'][j]):
   s=s.replace('</main>',category_links(j,['restaurant','cafe','night'])+'</main>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=plain5"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision1"></head>',1)
  write(u,s)
 # Replace the old About modal/anchor with a localized crawlable About page.
 ABOUT_PATHS=['/a-propos/','/en/about/','/ar/man-nahnou/','/es/quienes-somos/']
@@ -415,6 +444,7 @@ for u in indexed:
  if u in mapping.values():
   from public_hygiene import clean_profile
   s=clean_profile(s,u)
+  s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=decision1"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.

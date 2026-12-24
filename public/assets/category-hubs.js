@@ -130,11 +130,19 @@ document.addEventListener('DOMContentLoaded',()=>{
     });
     window.addEventListener('resize',()=>{map.invalidateSize();clusters();queueLabels();});
   }else{el.textContent=ui[7];}
+  const mealDay=document.getElementById('hub-meal-day'),mealKind=document.getElementById('hub-meal-kind');
+  function mealMatches(row){
+    const day=mealDay?.value||'',kind=mealKind?.value||'';
+    if(!day&&!kind)return true;
+    const services=row?.meals||{},sets=kind?[services[kind]||[]]:Object.values(services);
+    return sets.some(days=>day===''?days.length>0:days.includes(Number(day)));
+  }
+  mealDay?.addEventListener('change',()=>refresh());mealKind?.addEventListener('change',()=>refresh());
   function refresh(){
     let count=0,pins=0;const term=norm(search?.value.trim()),visibleSlugs=new Set();
     function match(v,set,all=false){if(!set.size)return true;const values=String(v||'').split(' ');return all?[...set].every(x=>values.includes(x)):[...set].some(x=>values.includes(x));}
     for(const card of cards){
-      const visible=(!term||norm(card.dataset.hubSearch).includes(term))&&match(card.dataset.hubStars,chosen.stars)&&match(card.dataset.hubKind,chosen.kind)&&match(card.dataset.hubCuisines,chosen.cuisine)&&match(card.dataset.hubFeatures,chosen.feature,true);
+      const visible=(!term||norm(card.dataset.hubSearch).includes(term))&&match(card.dataset.hubStars,chosen.stars)&&match(card.dataset.hubKind,chosen.kind)&&match(card.dataset.hubCuisines,chosen.cuisine)&&match(card.dataset.hubFeatures,chosen.feature,true)&&mealMatches(rowBySlug.get(card.dataset.hubSlug));
       card.hidden=!visible;if(visible){count++;visibleSlugs.add(card.dataset.hubSlug);}
     }
     if(selectedSlug&&!visibleSlugs.has(selectedSlug)){selectedSlug=null;lineLayer?.clearLayers();map?.closePopup();cards.forEach(c=>c.classList.remove('is-map-selected'));}
@@ -144,7 +152,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   search?.addEventListener('input',refresh);
   chips.forEach(b=>b.addEventListener('click',()=>{const set=chosen[b.dataset.facet],v=b.dataset.value;if(set.has(v))set.delete(v);else set.add(v);b.setAttribute('aria-pressed',String(set.has(v)));refresh();}));
-  document.getElementById('hub-reset-filters')?.addEventListener('click',()=>{if(search)search.value='';Object.values(chosen).forEach(set=>set.clear());chips.forEach(b=>b.setAttribute('aria-pressed','false'));refresh();});
+  document.getElementById('hub-reset-filters')?.addEventListener('click',()=>{if(search)search.value='';if(mealDay)mealDay.value='';if(mealKind)mealKind.value='';Object.values(chosen).forEach(set=>set.clear());chips.forEach(b=>b.setAttribute('aria-pressed','false'));refresh();});
   sortBtn?.addEventListener('click',()=>{nearest=!nearest;sortBtn.setAttribute('aria-pressed',String(nearest));sortBtn.textContent=nearest?trip[12]:trip[13];updateDistances();});
   document.querySelectorAll('[data-origin-index]').forEach(b=>b.addEventListener('click',()=>{const idx=Number(b.dataset.originIndex),r=landmarks[idx];setOrigin({n:r.n,coord:r.coord,idx});}));
   document.getElementById('trip-geolocation')?.addEventListener('click',()=>{if(!navigator.geolocation){tripStatus.textContent=trip[10];return;}navigator.geolocation.getCurrentPosition(p=>setOrigin({n:trip[6],coord:[p.coords.latitude,p.coords.longitude]}),()=>{tripStatus.textContent=trip[10];},{enableHighAccuracy:false,timeout:9000,maximumAge:60000});});

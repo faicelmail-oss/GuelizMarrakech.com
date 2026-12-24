@@ -4,6 +4,7 @@ from urllib.parse import urlencode
 CORRECTION_ORIGIN='https://gueliz-community.onrender.com'
 LANGS=['fr','en','ar','es']
 LABEL=['Signaler une erreur','Report incorrect information','الإبلاغ عن معلومة غير صحيحة','Comunicar un error']
+OWNER_LABEL=['Je représente cet établissement','I represent this establishment','أمثل هذه المؤسسة','Represento a este establecimiento']
 def clean_profile(s, path=None):
     """Remove research-source blocks and replace with one private report action."""
     m=re.search(r'<[^>]+\bdata-place="([a-z0-9-]+)"',s)
@@ -15,11 +16,15 @@ def clean_profile(s, path=None):
         p=re.search(r'<link rel="canonical" href="https?://[^/]+([^"]+)"',s)
         path=p[1] if p else '/'
     href=CORRECTION_ORIGIN+'/correction/'+slug+'?'+urlencode({'lang':lang,'return':path})
-    button='<div class="profile-correction"><a class="action-secondary" href="'+html.escape(href,quote=True)+'">'+LABEL[LANGS.index(lang)]+'</a></div>'
+    owner_href=CORRECTION_ORIGIN+'/owner/'+slug+'?'+urlencode({'lang':lang,'return':path})
+    owner_link='<a class="action-secondary owner-claim-link" href="'+html.escape(owner_href,quote=True)+'">'+OWNER_LABEL[LANGS.index(lang)]+'</a>'
+    button='<div class="profile-correction"><a class="action-secondary" href="'+html.escape(href,quote=True)+'">'+LABEL[LANGS.index(lang)]+'</a>'+owner_link+'</div>'
     pattern=r'<section\b[^>]*class="[^"]*\bsource-section\b[^"]*"[^>]*>.*?</section>'
     if re.search(pattern,s,re.S):
         s=re.sub(pattern,lambda _:button,s,count=1,flags=re.S)
         s=re.sub(pattern,'',s,flags=re.S)
     elif 'class="profile-correction"' not in s:
         s=s.replace('</main>',button+'</main>',1)
+    elif 'class="action-secondary owner-claim-link"' not in s:
+        s=re.sub(r'(<div class="profile-correction">.*?)(</div>)',lambda m:m[1]+owner_link+m[2],s,count=1,flags=re.S)
     return s

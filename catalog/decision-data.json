@@ -1,0 +1,520 @@
+{
+  "reviewed": "2026-12-24",
+  "meals": {
+    "al-fassia-gueliz": {
+      "source": "https://alfassia.com/restaurant-booking/",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              4,
+              5
+            ],
+            "from": "12:30",
+            "to": "14:30"
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              2,
+              3,
+              6
+            ],
+            "from": "17:00",
+            "to": "23:00"
+          },
+          {
+            "days": [
+              4,
+              5
+            ],
+            "from": "19:00",
+            "to": "23:00"
+          }
+        ]
+      }
+    },
+    "amal-centre-gueliz": {
+      "source": "https://amalnonprofit.org/gueliz.html",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "from": "12:00",
+            "to": "15:30"
+          }
+        ]
+      }
+    },
+    "red-city-sushi": {
+      "source": "https://www.redcitysushi.com/reservation",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "from": "12:00",
+            "to": "15:00"
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "from": "19:00",
+            "to": "23:30"
+          }
+        ]
+      }
+    },
+    "catanzaro": {
+      "source": "https://www.catanzaro.ma/",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "from": "12:00",
+            "to": "15:00"
+          },
+          {
+            "days": [
+              5
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "from": "19:30",
+            "to": "23:00"
+          },
+          {
+            "days": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "nola-by-ari": {
+      "source": "https://nolabyari.com/",
+      "services": {
+        "breakfast": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "from": "07:00"
+          }
+        ],
+        "brunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "from": "09:00",
+            "to": "16:00"
+          }
+        ],
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "le-tire-bouchon": {
+      "source": "https://letirebouchon.ma/",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "rotisserie-de-la-paix": {
+      "source": "https://www.rotisseriedelapaix.com/menu",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "little-italy-marrakech": {
+      "source": "https://littleitalymarrakech.com/",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "le-petit-paris": {
+      "source": "https://lepetitparis.ma/",
+      "services": {
+        "breakfast": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "lily-billy": {
+      "source": "https://lilybilly.ma/contact/",
+      "services": {
+        "breakfast": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "brunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "from": "09:00",
+            "to": "15:00"
+          },
+          {
+            "days": [
+              5,
+              6
+            ],
+            "from": "09:00",
+            "to": "17:00"
+          }
+        ],
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    "bagatelle": {
+      "source": "https://www.restaurant-bagatelle-marrakech.com/",
+      "services": {
+        "lunch": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "from": "12:00",
+            "to": "15:00"
+          },
+          {
+            "days": [
+              6
+            ],
+            "from": "12:00",
+            "to": "16:00"
+          }
+        ],
+        "dinner": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "from": "19:00",
+            "to": "23:00"
+          }
+        ]
+      }
+    }
+  },
+  "verifiedFeatures": {
+    "carismen": [
+      "bespoke",
+      "alterations",
+      "rental",
+      "uniforms"
+    ],
+    "hotel-ibn-batouta": [
+      "accessible_room",
+      "airport_transfer"
+    ],
+    "stars-hotel-spa": [
+      "accessible_room",
+      "airport_transfer"
+    ],
+    "bab-hotel": [
+      "accessible_room",
+      "airport_transfer"
+    ],
+    "radisson-blu-marrakech-carre-eden": [
+      "meeting_room",
+      "airport_transfer"
+    ],
+    "ari-boutique-hotel": [
+      "meeting_room",
+      "airport_transfer"
+    ],
+    "ayasuites": [
+      "meeting_room",
+      "airport_transfer"
+    ],
+    "hotel-oudaya-spa": [
+      "meeting_room"
+    ],
+    "hotel-racine": [
+      "airport_transfer"
+    ],
+    "hotel-mont-gueliz": [
+      "airport_transfer"
+    ],
+    "hotel-alkabir": [
+      "airport_transfer"
+    ],
+    "hotel-toulousain": [
+      "airport_transfer"
+    ],
+    "hotel-almas": [
+      "airport_transfer"
+    ],
+    "diwane-hotel-spa": [
+      "airport_transfer"
+    ],
+    "hotel-et-appart-hotel-les-ambassadeurs-marrakech": [
+      "airport_transfer"
+    ]
+  },
+  "serviceCatalog": {
+    "carismen": [
+      [
+        "Costumes sur mesure",
+        "Made-to-measure suits",
+        "بدلات حسب القياس",
+        "Trajes a medida"
+      ],
+      [
+        "Location de costumes de cérémonie",
+        "Formalwear rental",
+        "كراء بدلات المناسبات",
+        "Alquiler de ropa de ceremonia"
+      ],
+      [
+        "Essayages et retouches",
+        "Fittings and alterations",
+        "القياسات وتعديلات الملابس",
+        "Pruebas y arreglos"
+      ],
+      [
+        "Uniformes pour l’hôtellerie",
+        "Hospitality staff uniforms",
+        "ملابس موحدة للعاملين في الفنادق",
+        "Uniformes para hostelería"
+      ]
+    ]
+  }
+}

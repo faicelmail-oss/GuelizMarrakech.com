@@ -127,3 +127,8 @@ html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page
 /* A single conventional correction action, not an attribution or source panel. */
 .profile-correction{margin:1rem 0 1.5rem;display:flex;align-items:center}
 .profile-correction .action-secondary{font-size:.875rem;min-height:44px;text-decoration:none}
+
+/* Decision facts and genuine linked local context, within existing profile typography. */
+.meal-schedule{margin:0;padding:0}.meal-row{display:grid;grid-template-columns:minmax(85px,1fr) minmax(0,2fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--catalog-border,#ddd)}.meal-row dt{font-weight:750}.meal-row dd{margin:0;line-height:1.5}.meal-row small,.local-connections small{display:block;color:#52605d;font-size:.86rem;line-height:1.4;margin-top:3px}.meal-note{color:#53615d;font-size:.86rem;margin:14px 0 0;line-height:1.5}.local-connections{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:22px}.local-connections h3{margin:0 0 10px;font-size:1rem;font-weight:750}.local-connections ul{list-style:none;padding:0;margin:0}.local-connections li{padding:9px 0;border-bottom:1px solid var(--catalog-border,#ddd)}.local-connections a{font-weight:650;text-underline-offset:3px}.local-connections a:hover{text-decoration:underline}.local-connections a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+.profile-correction{gap:.65rem;flex-wrap:wrap}

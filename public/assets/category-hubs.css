@@ -274,3 +274,6 @@ html[dir=rtl] .category-hub .hub-entry.is-map-selected{box-shadow:inset -3px 0 v
 .category-hub .discovery-layout.map-is-expanded .hub-list{grid-column:1;grid-row:2;border:0;padding:0}
 @media(min-width:761px){.category-hub .discovery-layout.map-is-expanded .discovery-filters{max-width:650px}}
 @media(max-width:760px){.category-hub .hub-intro{padding:14px 0 18px}.category-hub .discovery-layout{grid-template-columns:1fr;gap:22px;padding-top:16px}.category-hub .discovery-sidebar,.category-hub .hub-list{grid-column:1;grid-row:auto;border:0;padding:0}.category-hub .discovery-filters{padding-bottom:14px;margin-bottom:14px}.category-hub .hub-intro p{font-size:14px}}
+
+/* Compact confirmed meal-day filters, no ornamental chrome. */
+.meal-selects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}.meal-selects label{display:flex;flex-direction:column;gap:4px;font-size:.82rem;font-weight:650;min-width:0}.meal-selects select{font:inherit;width:100%;padding:10px 8px;border:1px solid #b9c3c0;border-radius:4px;background:#fff;color:#172321;min-width:0}.meal-selects select:focus-visible{outline:2px solid #172321;outline-offset:2px}.meal-note{font-size:.82rem;line-height:1.45;color:#53615d;margin:.65rem 0 0}@media(max-width:350px){.meal-selects{grid-template-columns:1fr}}
