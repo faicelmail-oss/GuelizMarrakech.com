@@ -443,6 +443,50 @@
         "فتح الأبواب 18:30 وبداية العرض 19:00 حسب جهة بيع التذاكر الرسمية. التذاكر ابتداءً من 300 درهم؛ تحقق من التوفر والموعد عبر Ticket.ma.",
         "Apertura de puertas 18:30, espectáculo 19:00 según la taquilla oficial. Entradas anunciadas desde 300 MAD; confirma disponibilidad y horarios en Ticket.ma."
       ]
+    },
+    "matisse": {
+      "name": "Matisse Art Gallery",
+      "slug": "matisse-art-gallery",
+      "address": "61 rue de Yougoslavie, passage Ghandouri n°43, Guéliz, Marrakech",
+      "practical": [
+        "Confirmer les horaires et les conditions de visite auprès de la galerie.",
+        "Confirm opening hours and admission with the gallery.",
+        "تأكد من ساعات الزيارة وشروط الدخول لدى الرواق.",
+        "Confirma horarios y condiciones de acceso con la galería."
+      ]
+    },
+    "lao": {
+      "name": "LaÔ Marrakech",
+      "slug": "lao-marrakech",
+      "address": "14 rue Oued El Makhazine, place du 16 Novembre, 5e étage, Guéliz, Marrakech",
+      "practical": [
+        "Arrivée au choix de 20h à 22h ; réservation en ligne. Vérifier les places et les conditions.",
+        "Choose an arrival between 20:00 and 22:00; online reservations. Check seats and terms.",
+        "الوصول بين 20:00 و22:00 حسب الاختيار؛ الحجز إلكتروني. تحقق من التوفر والشروط.",
+        "Llegada a elegir entre 20:00 y 22:00; reserva en línea. Confirma disponibilidad y condiciones."
+      ]
+    },
+    "auberge": {
+      "name": "L’Auberge Espagnole",
+      "slug": "lauberge-espagnole",
+      "address": "Angle rue Tarik Ibn Ziad et rue Moulay Ali, Guéliz, Marrakech",
+      "practical": [
+        "Ouverture des portes à 19h. Acompte 50 % pour confirmation ; disponibilité à vérifier directement.",
+        "Doors open at 19:00. A 50% deposit confirms the reservation; check availability directly.",
+        "فتح الأبواب 19:00. تسبيق 50% لتأكيد الحجز؛ تحقق من التوفر مباشرة.",
+        "Apertura a las 19:00. Anticipo del 50 % para confirmar; consulta disponibilidad directamente."
+      ]
+    },
+    "rotisserie": {
+      "name": "Rôtisserie de la Paix",
+      "slug": "rotisserie-de-la-paix",
+      "address": "68 rue de Yougoslavie, Guéliz, Marrakech",
+      "practical": [
+        "Réserver en ligne ; acompte déduit de l’addition (200 MAD par adulte, 100 MAD par enfant de moins de 12 ans accompagné). Conditions et places à vérifier lors de la réservation.",
+        "Book online; deposit deducted from the bill (200 MAD per adult, 100 MAD per accompanied child under 12). Check terms and availability when booking.",
+        "الحجز إلكتروني؛ يخصم التسبيق من الفاتورة: 200 درهم للبالغ و100 درهم للطفل المرافق دون 12 سنة. تحقق من الشروط وتوفر الأماكن عند الحجز.",
+        "Reserva en línea; anticipo descontado de la cuenta (200 MAD por adulto, 100 MAD por menor de 12 años acompañado). Consulta condiciones y plazas al reservar."
+      ]
     }
   },
   "events": [
@@ -720,6 +764,154 @@
         "يفتتح الكوميدي الفرنسي من أصول مغربية جميل لو شلاغ برنامج نادي سلام كيليز بعرض Exode(s)، الذي يتناول الهوية والتربية وما تنقله الأجيال لبعضها. ويقام العرض في المسرح الصغير بحديقة روتيسري دو لا بي، المعلن عن سعة 250 مقعداً. ويندرج في مشروع ثقافي انطلق من لقاءات بين مراكش وآرل.",
         "El humorista franco-marroquí Djamil Le Shlag inaugura la programación de Salaam Guéliz con Exode(s), un espectáculo sobre la identidad, la educación y el legado entre generaciones. El pequeño teatro del jardín de la Rôtisserie de la Paix anuncia un aforo de 250 plazas. El proyecto nació de intercambios culturales entre Marrakech y Arlés."
       ]
+    },
+    {
+      "id": "matisse-signatures-2026",
+      "venue": "matisse",
+      "artist": [
+        "Sept artistes marocains",
+        "Seven Moroccan artists",
+        "سبعة فنانين مغاربة",
+        "Siete artistas marroquíes"
+      ],
+      "title": "Signatures",
+      "type": "ExhibitionEvent",
+      "start": "2026-12-19",
+      "end": "2027-01-30",
+      "url": "https://www.instagram.com/matisse.art.gallery/",
+      "description": [
+        "Exposition collective réunissant Abbès Saladi, Abderrahim Iqbi, Kamal Saki, Mahdi Alibouha, Mohamed Abouelouakar, Mohamed Drissi et Moulay Youssef Elkahfai. Leurs œuvres interrogent l’identité, la mémoire et la frontière entre réalité et représentation.",
+        "A group exhibition bringing together Abbès Saladi, Abderrahim Iqbi, Kamal Saki, Mahdi Alibouha, Mohamed Abouelouakar, Mohamed Drissi and Moulay Youssef Elkahfai. Their work explores identity, memory and the boundary between reality and representation.",
+        "معرض جماعي يجمع أعمال عباس صلادي وعبد الرحيم إقبي وكمال الساكي ومهدي عليبوها ومحمد أبو الوقار ومحمد الدريسي ومولاي يوسف الكحفاي. تتناول الأعمال الهوية والذاكرة والعلاقة بين الواقع وتمثيله.",
+        "Exposición colectiva de Abbès Saladi, Abderrahim Iqbi, Kamal Saki, Mahdi Alibouha, Mohamed Abouelouakar, Mohamed Drissi y Moulay Youssef Elkahfai. Sus obras exploran la identidad, la memoria y los límites entre realidad y representación."
+      ],
+      "sourceUrls": [
+        "https://familleactuelle.ma/marrakech-sept-signatures-de-lart-marocain-a-la-matisse-art-gallery/",
+        "https://lnt.ma/signatures-sept-artistes-marocains-reunis-a-marrakech/",
+        "https://culturama.ma/agenda/signatures-matisse-art-gallery-marrakech-2026-54e11979-40c6-4103-af19-ed7a9142ad55"
+      ],
+      "sourceLabel": [
+        "Instagram de la galerie",
+        "Gallery Instagram",
+        "إنستغرام الرواق",
+        "Instagram de la galería"
+      ]
+    },
+    {
+      "id": "lao-nye-2027",
+      "venue": "lao",
+      "artist": [
+        "Dîner et musique",
+        "Dinner and music",
+        "عشاء وموسيقى",
+        "Cena y música"
+      ],
+      "title": [
+        "Réveillon panoramique 2027",
+        "Panoramic New Year’s Eve 2027",
+        "ليلة رأس السنة 2027 بإطلالة بانورامية",
+        "Nochevieja panorámica 2027"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.laomarrakech.com/reveillon",
+      "description": [
+        "Dîner en sept services à 1 950 MAD par personne, avec chanteurs, violoniste et danseuses. Décompte à minuit, puis DJ à partir de 0h30 dans la salle panoramique.",
+        "Seven-course dinner at 1,950 MAD per person with singers, violinist and dancers. Midnight countdown, followed by a DJ from 00:30 in the panoramic dining room.",
+        "عشاء من سبعة أطباق بسعر 1950 درهماً للشخص مع مغنين وعازف كمان وراقصات. العد التنازلي عند منتصف الليل ثم دي جي ابتداءً من 00:30 في القاعة البانورامية.",
+        "Cena de siete pases por 1.950 MAD por persona, con cantantes, violinista y bailarinas. Cuenta atrás a medianoche y DJ desde las 00:30 en el comedor panorámico."
+      ],
+      "sourceUrls": [
+        "https://www.laomarrakech.com/reveillon",
+        "https://www.laomarrakech.com/live-show"
+      ],
+      "startTime": "20:00",
+      "lowPrice": 1950,
+      "currency": "MAD",
+      "sourceLabel": [
+        "Réserver",
+        "Book",
+        "الحجز",
+        "Reservar"
+      ]
+    },
+    {
+      "id": "auberge-nye-2027",
+      "venue": "auberge",
+      "artist": [
+        "Dîner et spectacles",
+        "Dinner and shows",
+        "عشاء وعروض",
+        "Cena y espectáculos"
+      ],
+      "title": [
+        "Las Doce Uvas : réveillon 2027",
+        "Las Doce Uvas: New Year’s Eve 2027",
+        "Las Doce Uvas: ليلة رأس السنة 2027",
+        "Las Doce Uvas: Nochevieja 2027"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.lauberge-espagnole-marrakech.com/reveillon-nouvel-an-marrakech",
+      "description": [
+        "Soirée autour de la tradition espagnole des douze raisins de minuit, avec dîner, flamenco, groupe musical, magicien et DJ. Prix par personne selon la zone : terrasse 850, bar 1 050, salons 1 150, reste du restaurant 1 250 MAD.",
+        "Dinner and entertainment centred on Spain’s midnight tradition of twelve grapes, with flamenco, live band, magician and DJ. Published rates per person: terrace 850, bar 1,050, lounges 1,150, other restaurant seating 1,250 MAD.",
+        "سهرة مستوحاة من تقليد تناول اثنتي عشرة حبة عنب عند منتصف الليل في إسبانيا، مع عشاء وفلامنكو وفرقة موسيقية وساحر ودي جي. سعر الشخص حسب المكان: التراس 850، البار 1050، الصالونات 1150، باقي المطعم 1250 درهماً.",
+        "Cena con flamenco, grupo en directo, mago y DJ en torno a la tradición española de las doce uvas. Tarifa por persona según zona: terraza 850, barra 1.050, salones 1.150 y resto del restaurante 1.250 MAD."
+      ],
+      "sourceUrls": [
+        "https://www.lauberge-espagnole-marrakech.com/reveillon-nouvel-an-marrakech"
+      ],
+      "startTime": "19:00",
+      "lowPrice": 850,
+      "currency": "MAD",
+      "sourceLabel": [
+        "Réserver",
+        "Book",
+        "الحجز",
+        "Reservar"
+      ]
+    },
+    {
+      "id": "rotisserie-nye-2027",
+      "venue": "rotisserie",
+      "artist": [
+        "Dîner à la carte",
+        "À la carte dinner",
+        "عشاء حسب الطلب",
+        "Cena a la carta"
+      ],
+      "title": [
+        "Réveillon à la carte",
+        "À la carte New Year’s Eve",
+        "عشاء رأس السنة حسب الطلب",
+        "Nochevieja a la carta"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://book.eat-now.io/rotisserie-de-la-paix/experience/cmxuibnzy0006k6d0q112o8w3?s=cmxuicivc000ck6d0syaqszz3",
+      "description": [
+        "Dîner en salle ou dans le jardin, sans menu imposé ni supplément annoncé. Entrées 100–145 MAD, plats 170–320 MAD, desserts 80 MAD. Arrivée de 20h à 21h et fin de soirée à 0h30 ; 8 convives maximum par table.",
+        "Dinner indoors or in the garden, with no advertised fixed menu or New Year surcharge. Starters 100–145 MAD, mains 170–320 MAD, desserts 80 MAD. Arrive 20:00–21:00; evening ends at 00:30. Up to eight guests per table.",
+        "عشاء في القاعة أو الحديقة دون قائمة مفروضة أو رسوم إضافية معلنة. المقبلات 100–145 درهماً والأطباق الرئيسية 170–320 والحلويات 80. الوصول بين 20:00 و21:00 والنهاية 00:30؛ ثمانية أشخاص كحد أقصى للطاولة.",
+        "Cena en el comedor o jardín, sin menú obligatorio ni suplemento anunciado. Entrantes 100–145 MAD, principales 170–320 MAD y postres 80 MAD. Llegada entre 20:00 y 21:00 y fin a las 00:30; máximo ocho personas por mesa."
+      ],
+      "sourceUrls": [
+        "https://www.visitmarrakech.com/fr/offres/reveillon-a-la-carte-a-la-rotisserie-de-la-paix",
+        "https://book.eat-now.io/rotisserie-de-la-paix/experience/cmxuibnzy0006k6d0q112o8w3?s=cmxuicivc000ck6d0syaqszz3"
+      ],
+      "startTime": "20:00",
+      "endTime": "00:30",
+      "sourceLabel": [
+        "Réserver",
+        "Book",
+        "الحجز",
+        "Reservar"
+      ],
+      "verificationNote": "Direct booking confirms deposit and current cancellation credit cutoff 28 Dec, conflicting older CRT date 21 Dec. Do not promise refund; direct terms apply. No fixed ticket price, deposit is not total meal price."
     }
   ],
   "sources": [
