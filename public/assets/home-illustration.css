@@ -1,0 +1,17 @@
+/* Approved Guéliz sketch masthead: all map controls and existing layout remain functional. */
+.hero.district-hero.illustrated-hero{grid-template-columns:minmax(0,48fr) minmax(0,52fr);gap:22px;min-height:0;align-items:stretch}
+.district-hero.illustrated-hero .hero-copy{background:#fff;color:#161b19;border-radius:0;padding:20px 20px 0 0;justify-content:flex-start;min-height:0;overflow:hidden}
+.illustrated-hero .hero-copy .eyebrow{color:#161b19;font-size:12px;font-weight:750;letter-spacing:.085em}
+.illustrated-hero .hero-copy h1{color:#121614;font-size:clamp(4rem,7.3vw,7.5rem);line-height:.96;letter-spacing:-.088em;margin:10px 0 12px}
+.illustrated-hero .hero-copy h1 .hero-title-dot{color:#f54a32;display:inline}
+.illustrated-hero .hero-copy p{color:#161b19;font-weight:550;font-size:clamp(.97rem,1.3vw,1.22rem);max-width:43ch;line-height:1.42;margin:0 0 16px}
+.illustrated-hero .hero-copy .primary{background:#161b19;border:1px solid #161b19;color:#fff;padding:12px 19px;margin:0 0 13px;border-radius:4px;font-weight:750}
+.illustrated-hero .hero-copy .primary:hover{color:#161b19;background:#fff}
+.illustrated-hero .hero-copy .primary:focus-visible{outline:2px solid #f54a32;outline-offset:3px}
+.illustrated-hero .district-landmark-art{margin:0;width:100%;display:block;position:relative;line-height:0}
+.illustrated-hero .district-landmark-art img{width:100%;height:auto;display:block;object-fit:contain}
+.illustrated-hero .district-panel{min-height:0}
+html[dir=rtl] .illustrated-hero .hero-copy{padding:20px 0 0 20px}
+html[dir=rtl] .illustrated-hero .hero-copy h1{letter-spacing:0;font-size:clamp(3.6rem,6.8vw,7rem);line-height:1.16}
+@media(max-width:900px){.hero.district-hero.illustrated-hero{grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:12px}.district-hero.illustrated-hero .hero-copy{padding:18px 8px 0 0}.illustrated-hero .hero-copy h1{font-size:clamp(3.35rem,8vw,6rem)}html[dir=rtl] .illustrated-hero .hero-copy{padding:18px 0 0 8px}}
+@media(max-width:650px){.hero.district-hero.illustrated-hero{display:flex;flex-direction:column;gap:12px;margin-top:12px}.district-hero.illustrated-hero .hero-copy,html[dir=rtl] .illustrated-hero .hero-copy{padding:12px 0 0}.illustrated-hero .hero-copy .eyebrow{font-size:11px}.illustrated-hero .hero-copy h1{font-size:clamp(3.65rem,15vw,5.75rem);margin:7px 0 10px}.illustrated-hero .hero-copy p{font-size:1rem;margin-bottom:12px}.illustrated-hero .hero-copy .primary{margin-bottom:8px}.illustrated-hero .district-landmark-art{margin:0 auto;width:100%;max-width:500px}.illustrated-hero .district-panel{min-height:0}html[dir=rtl] .illustrated-hero .hero-copy h1{font-size:clamp(3.5rem,15vw,5.75rem);line-height:1.1}}
