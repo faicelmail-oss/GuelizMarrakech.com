@@ -1,5 +1,5 @@
 """Private verified meal-service facts and local relationships; shared structured output."""
-import json,html,re,math
+import json,html,re,math,unicodedata
 from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -23,6 +23,7 @@ STREETS=[
 ('dmm-guide.json',None,['/rues/avenue-4eme-dmm/','/en/streets/avenue-4eme-dmm/','/ar/chawari/4eme-dmm/','/es/calles/avenida-4eme-dmm/'],['Avenue de la 4e D.M.M.','Avenue de la 4e D.M.M.','شارع الفرقة الرابعة الجبلية','Avenida de la 4.ª D.M.M.'])
 ]
 street_by={}
+from similar_addresses import recommendations
 for f,k,urls,labels in STREETS:
  v=json.loads((ROOT/f).read_text());v=v[k] if k else v
  for p in v['places']:street_by.setdefault(p['slug'],[]).append((urls,labels))
@@ -64,30 +65,65 @@ def km(a,b):
  x,y=[math.radians(v) for v in a];z,w=[math.radians(v) for v in b]
  q=math.sin((z-x)/2)**2+math.cos(x)*math.cos(z)*math.sin((w-y)/2)**2
  return 12742*math.asin(min(1,math.sqrt(q)))
+def street_text(s):
+ s=''.join(c for c in unicodedata.normalize('NFKD',str(s).casefold()) if not unicodedata.combining(c))
+ s=re.sub(r'[^a-z0-9]+',' ',s).strip()
+ for a,b in [('mohamed','mohammed'),('ziyad','ziad'),('bnou','ibn'),('ben ziad','ibn ziad'),('ed dahbi','eddahbi'),('beqal','beqal'),('bekal','beqal')]:s=s.replace(a,b)
+ return ' '+s+' '
+def exact_street(address,label):
+ # Only actual address text, not the street-guide membership (some guide entries are nearby).
+ a=street_text(address)
+ name=street_text(label).strip()
+ name=re.sub(r'^(?:rue|avenue|boulevard|av|bd)\s+(?:(?:de la|de l|du|de)\s+)?','',name)
+ if not name:return False
+ return bool(re.search(r'\b'+re.escape(name)+r'\b',a))
 def related_section(d,j,all_data,new):
- slug=d['slug']; bits=[]
+ slug=d['slug'];bits=[];seen={slug}
+ similar={x['slug'] for _,_,x in recommendations(d,all_data)}
  def link(url,label,secondary=''):
   return f'<li><a href="{e(url)}">{e(label)}</a>'+(f'<small>{e(secondary)}</small>' if secondary else '')+'</li>'
- street=[link(u[j],n[j]) for u,n in street_by.get(slug,[]) if u and n]
- if street:bits.append((['Dans cette rue','On this street','في هذا الشارع','En esta calle'][j],street))
+ # Street information is useful even without exact map coordinates. Use only actual
+ # establishment addresses that explicitly name the street, never assume proximity.
+ guides=street_by.get(slug,[])
+ exact=[(u,n) for u,n in guides if exact_street(d.get('address',''),n[0])]
+ if not exact:
+  exact=[(u,n) for _,_,u,n in STREETS if exact_street(d.get('address',''),n[0])]
+ for u,n in exact[:2]:
+  matches=[x for x in all_data if x['slug'] not in seen|similar and exact_street(x.get('address',''),n[0])]
+  def ordering(x):
+   dist=km(d['coord'],x['coord']) if d.get('coord') and x.get('coord') else float('inf')
+   # True distance when available; otherwise rank by compatible activity, not guessed distance.
+   complementary={'restaurant':{'cafe','culture','shop','walk'},'cafe':{'restaurant','shop','culture','walk'},'shop':{'restaurant','cafe','culture'},'hotel':{'restaurant','cafe','culture','health'},'cowork':{'cafe','restaurant'},'culture':{'cafe','restaurant','shop'},'health':{'cafe','health'},'services':{'cafe','services'}}
+   relevance=0 if x['category']==d['category'] else 1 if x['category'] in complementary.get(d['category'],set()) else 2
+   return (dist,relevance,x['name'].casefold())
+  matches.sort(key=ordering)
+  if matches:
+   chosen=matches[:4];seen.update(x['slug'] for x in chosen)
+   rows=[link(new(j,x),x['name'],x['types'][j]) for x in chosen]
+   guide='<a class="local-street-guide" href="'+e(u[j])+'">'+e(['Explorer la rue','Explore the street','اكتشف الشارع','Explorar la calle'][j])+'</a>'
+   bits.append((n[j],rows,guide))
  if d.get('coord'):
-  points=sorted([(km(d['coord'],x['coord']),x) for x in all_data if x['slug']!=slug and x['slug'] in LANDMARKS and x.get('coord')],key=lambda t:t[0])
-  ls=[link(new(j,x),LANDMARKS[x['slug']][j]) for dist,x in points[:3] if dist<=0.75]
-  if ls:bits.append((['Repères à proximité','Nearby landmarks','معالم قريبة','Lugares de referencia cercanos'][j],ls))
+  points=sorted([(km(d['coord'],x['coord']),x) for x in all_data if x['slug'] not in seen and x['slug'] in LANDMARKS and x.get('coord')],key=lambda t:t[0])
+  chosen=[x for dist,x in points[:3] if dist<=0.75];seen.update(x['slug'] for x in chosen)
+  if chosen:bits.append((['Repères à proximité','Nearby landmarks','معالم قريبة','Lugares de referencia cercanos'][j],[link(new(j,x),LANDMARKS[x['slug']][j]) for x in chosen],''))
   categories={'restaurant':{'culture','walk','shop','cafe'},'cafe':{'culture','walk','shop'},'hotel':{'restaurant','cafe','culture','health'},'shop':{'restaurant','cafe','culture'},'culture':{'restaurant','cafe','shop'},'health':{'cafe','services'},'services':{'cafe','shop'},'wellness':{'cafe','shop'},'cowork':{'cafe','restaurant'},'walk':{'cafe','restaurant','culture'},'night':{'restaurant','hotel'},'property':{'services','cafe'}}
-  near=sorted([(km(d['coord'],x['coord']),x) for x in all_data if x['slug']!=slug and x['slug'] not in LANDMARKS and x.get('coord') and x['category'] in categories.get(d['category'],set())],key=lambda t:t[0])
-  ls=[link(new(j,x),x['name'],x['types'][j]) for dist,x in near[:3] if dist<=0.45]
-  if ls:bits.append((['Adresses proches','Places nearby','عناوين قريبة','Lugares cercanos'][j],ls))
+  near=sorted([(km(d['coord'],x['coord']),x) for x in all_data if x['slug'] not in seen|similar and x['slug'] not in LANDMARKS and x.get('coord') and x['category'] in categories.get(d['category'],set())],key=lambda t:t[0])
+  chosen=[x for dist,x in near[:3] if dist<=0.45];seen.update(x['slug'] for x in chosen)
+  if chosen:bits.append((['Adresses proches','Places nearby','عناوين قريبة','Lugares cercanos'][j],[link(new(j,x),x['name'],x['types'][j]) for x in chosen],''))
  events=[]
  today=datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
  for ev in N['events']:
   if N['venues'][ev['venue']]['slug']!=slug or ev['end']<today:continue
   name=ev['title'][j] if isinstance(ev['title'],list) else ev['title']
-  events.append(link(NEWS[j]+'#'+ev['id'],name,ev['start']+(' – '+ev['end'] if ev['end']!=ev['start'] else '')))
- if events:bits.append((['À cette adresse','At this venue','فعاليات في هذا المكان','En este establecimiento'][j],events))
- if not bits:return ''
+  events.append(link(NEWS[j]+['evenement/','event/','hadath/','evento/'][j]+ev['id']+'/',name,ev['start']+(' – '+ev['end'] if ev['end']!=ev['start'] else '')))
+ if events:bits.append((['À cette adresse','At this venue','فعاليات في هذا المكان','En este establecimiento'][j],events,''))
+ if not bits:
+  if not (exact or guides):return ''
+  u,n=(exact or guides)[0]
+  label=['Explorer la rue','Explore the street','اكتشف الشارع','Explorar la calle'][j] if exact else ['Découvrir les environs','Explore the surrounding streets','اكتشف الشوارع القريبة','Descubrir las calles del entorno'][j]
+  return '<p class="local-connection-compact">'+e(label)+': <a href="'+e(u[j])+'">'+e(n[j])+'</a></p>'
  title=['Autour de cette adresse','Around this address','محيط هذا العنوان','Alrededor de este lugar'][j]
- return f'<section class="information-section" id="local-connections"><h2>{title}</h2><div class="local-connections">{"".join("<div><h3>"+e(label)+"</h3><ul>"+"".join(links)+"</ul></div>" for label,links in bits)}</div></section>'
+ return f'<section class="information-section" id="local-connections"><h2>{title}</h2><div class="local-connections">{"".join("<div><h3>"+e(label)+"</h3><ul>"+"".join(links)+"</ul>"+guide+"</div>" for label,links,guide in bits)}</div></section>'
 def structured(node,d,j):
  services=D['meals'].get(d['slug'],{}).get('services',{})
  offered=[]

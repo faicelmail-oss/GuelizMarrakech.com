@@ -207,7 +207,7 @@ for j in range(4):
   # New sections remain within the existing established-profile content column.
   additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)
   if additions:
-   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=related2"')
+   s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=street3"')
    m=re.search(r'<section\b[^>]*id="practical"[^>]*>.*?</section>',s,re.S)
    if m:s=s[:m.end()]+additions+s[m.end():]
    else:s=s.replace('</main>',additions+'</main>',1)
@@ -470,7 +470,7 @@ for u in indexed:
  if u in mapping.values():
   from public_hygiene import clean_profile
   s=clean_profile(s,u,ORIGIN)
-  s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=related2"')
+  s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=street3"')
  s=s.replace('/assets/community.js"','/assets/community.js?v=launch1"')
  if ORIGIN!=OLD_ORIGIN:s=s.replace(OLD_ORIGIN,ORIGIN)
  write(u,s)
