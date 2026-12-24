@@ -488,5 +488,37 @@
     ],
     "source": "Regional tourism board's exact OSM map link 31.63754,-8.01306; independent named MyGuide 31.637525,-8.01322 ~15m away, confirms same corner.",
     "verifiedDate": "2026-12-24"
+  },
+  "Bouillon Guéliz": {
+    "coordinates": [
+      31.6307005,
+      -8.0113639
+    ],
+    "source": "Noma's named Google Maps link contains verified Bouillon Guéliz Google place identifier 0xdafefbac186a365:0x96b4fe43fb0e8127 and named marker 31.6307005,-8.0113639; same link's Waze coordinate and nearby independent address of complex at 31.630665,-8.011354 support building, not confused with Matalane.",
+    "verifiedDate": "2026-12-24"
+  },
+  "Aramex Guéliz": {
+    "coordinates": [
+      31.6360125,
+      -8.014421875
+    ],
+    "source": "Official Aramex branch locator DC MARRAKECH MOHAMMED 5 exact address JXPP+C64, Bd Mohamed Zerktouni, Marrakech; recovery with Marrakech area prefix 8C3H yields 8C3HJXPP+C64, decoded center of 3m OLC cell at 31.6360125,-8.014421875. No street centroid.",
+    "verifiedDate": "2026-12-24"
+  },
+  "Crédit du Maroc Guéliz": {
+    "coordinates": [
+      31.6337159,
+      -8.010621243
+    ],
+    "source": "Official locator HTML named MARRAKECH GUELIZ node 3049, data-lat 31.633715900000 and data-lon -8.010621243000 with 215 Avenue Mohammed V address and professional advisers criterion; Waze named business official address corroboration.",
+    "verifiedDate": "2026-12-24"
+  },
+  "Crédit du Maroc Hassan II": {
+    "coordinates": [
+      31.63039993,
+      -8.015234643
+    ],
+    "source": "Official locator HTML named MARRAKECH HASSAN II nid 3050, data-lat 31.630399930000 and data-lon -8.015234643000 matching branch exact address and official phone. Conflicting erroneous third-party pin outside area excluded.",
+    "verifiedDate": "2026-12-24"
   }
 }

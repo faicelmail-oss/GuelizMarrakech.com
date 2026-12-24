@@ -2542,6 +2542,66 @@
       "gaps": [
         "Current official venue 17 screens vs tourism board older 16; primary prioritized. No confirmed minimum age, no guarantee space availability or fixed match schedule."
       ]
+    },
+    {
+      "name": "Bouillon Guéliz",
+      "slug": "bouillon-gueliz",
+      "sourceUrls": [
+        "https://latribunedemarrakech.com/bouillon-gueliz-restaurant-francais-marrakech/",
+        "https://consonews.ma/lancements/bouillon-gueliz-installe-lesprit-des-bistrots-parisiens-a-marrakech",
+        "https://platinumlist.net/guide/fr/le-bouillon-gueliz-marrakech/",
+        "https://lumentables.com/restaurants/marrakech/bouillon",
+        "https://noma.ma/food/bouillon",
+        "https://sam.ma/restaurant/le-bouillon-gueliz-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current local coverage explicitly kitchen until 23:30, opening noon to midnight; directory says closing 00:30. Exact closure and last order withheld; no direct menu, rating or parking claims; no primary full website verified."
+      ]
+    },
+    {
+      "name": "Aramex Guéliz",
+      "slug": "aramex-gueliz",
+      "sourceUrls": [
+        "https://www.aramex.com/ma/en/find-aramex-office",
+        "https://www.aramex.com/ma/fr/find-aramex-office",
+        "https://www.aramex.com/ma/fr",
+        "https://www.aramex.com/ma/en/faqs"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official displayed branch phone 21252271414 is malformed, withheld. No verified branch email; no freight/customs handling claim. Distinct from Lotissement Elmanar branch."
+      ]
+    },
+    {
+      "name": "Crédit du Maroc Guéliz",
+      "slug": "credit-du-maroc-gueliz",
+      "sourceUrls": [
+        "https://www.creditdumaroc.ma/agences/marrakech-gueliz",
+        "https://www.creditdumaroc.ma/trouver-une-agence",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/credit-du-maroc?to=place.ChIJCx0Vg47urw0Rp_nNS-HUMok"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No specific fee, ATM, forex, cash stock, credit eligibility or accessibility promised. Current primary phone overrides conflicting historic third-party number."
+      ]
+    },
+    {
+      "name": "Crédit du Maroc Hassan II",
+      "slug": "credit-du-maroc-hassan-ii",
+      "sourceUrls": [
+        "https://www.creditdumaroc.ma/agences/marrakech-hassan-ii",
+        "https://www.creditdumaroc.ma/trouver-une-agence",
+        "https://www.banques.ma/banque/credit-du-maroc/marrakech/marrakech-hassane-ii"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "No specific fees, credit or ATM/accessibility promise. No professional specialist designation at this branch."
+      ]
     }
   ]
 }
