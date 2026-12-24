@@ -64,6 +64,6 @@ def build(root,origin,read,write,data,new,graph,setgraph):
                 for link in links:
                     if link not in existing:existing.append(link)
                 entity['subjectOf']=existing
-            s=setgraph(s,g).replace('</head>','<link rel="stylesheet" href="/assets/venue-activity.css?v=1"></head>',1).replace('</body>','<script defer src="/assets/venue-activity.js?v=1"></script></body>',1)
+            s=setgraph(s,g).replace('</head>','<link rel="stylesheet" href="/assets/venue-activity.css?v=2"></head>',1).replace('</body>','<script defer src="/assets/venue-activity.js?v=1"></script></body>',1)
             write(path,s)
     print(f'Current venue activities: {sum(map(len,by.values()))} activities on {len(by)} venue profiles in four languages')

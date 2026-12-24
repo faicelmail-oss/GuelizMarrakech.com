@@ -110,13 +110,7 @@ def related_section(d,j,all_data,new):
   near=sorted([(km(d['coord'],x['coord']),x) for x in all_data if x['slug'] not in seen|similar and x['slug'] not in LANDMARKS and x.get('coord') and x['category'] in categories.get(d['category'],set())],key=lambda t:t[0])
   chosen=[x for dist,x in near[:3] if dist<=0.45];seen.update(x['slug'] for x in chosen)
   if chosen:bits.append((['Adresses proches','Places nearby','عناوين قريبة','Lugares cercanos'][j],[link(new(j,x),x['name'],x['types'][j]) for x in chosen],''))
- events=[]
- today=datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
- for ev in N['events']:
-  if N['venues'][ev['venue']]['slug']!=slug or ev['end']<today:continue
-  name=ev['title'][j] if isinstance(ev['title'],list) else ev['title']
-  events.append(link(NEWS[j]+['evenement/','event/','hadath/','evento/'][j]+ev['id']+'/',name,ev['start']+(' – '+ev['end'] if ev['end']!=ev['start'] else '')))
- if events:bits.append((['À cette adresse','At this venue','فعاليات في هذا المكان','En este establecimiento'][j],events,''))
+ # Current venue activity is rendered once, in the dedicated dated sidebar.
  if not bits:
   if not (exact or guides):return ''
   u,n=(exact or guides)[0]
