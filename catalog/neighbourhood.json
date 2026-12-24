@@ -15,7 +15,12 @@
       "https://carreedenshoppingcenter.ma/marwa/",
       "https://carreedenshoppingcenter.ma/nespresso/",
       "https://www.marwa.com/nos-magasins",
-      "https://www.nespresso.com/ma/fr/shopfinder"
+      "https://www.nespresso.com/ma/fr/shopfinder",
+      "https://uno.ma/apple-marrakech-carre-eden-uno",
+      "https://www.orange.ma/Agences-Orange/Agence-Orange-Carre-EDEN",
+      "https://www.kounouz.ma/fr/magasins",
+      "https://www.kounouz.ma/en/stores",
+      "https://kettanigroupe.com/kounouz-fashion-brand/"
     ],
     "title": [
       "Avenue Mohammed V",
@@ -68,6 +73,22 @@
           "Bakery and pastry shop, terrace and restaurant. Dinner from 18:30.",
           "مخبزة وحلويات وتراس ومطعم. العشاء ابتداءً من 18:30.",
           "Panadería, pastelería, terraza y restaurante. Cenas desde las 18:30."
+        ]
+      },
+      {
+        "slug": "kounouz-plaza",
+        "name": "Kounouz Plaza",
+        "address": [
+          "Marrakech Plaza · place du 16 Novembre",
+          "Marrakech Plaza · Place du 16 Novembre",
+          "مراكش بلازا · ساحة 16 نونبر",
+          "Marrakech Plaza · plaza del 16 de Noviembre"
+        ],
+        "detail": [
+          "Maison de mode marocaine : caftans, djellabas et jabadors pour femmes, hommes et enfants.",
+          "Moroccan fashion house: caftans, djellabas and jabadors for women, men and children.",
+          "دار أزياء مغربية للقفاطين والجلابيب والجبادورات للنساء والرجال والأطفال.",
+          "Firma de moda marroquí: caftanes, chilabas y jabadors para mujeres, hombres y niños."
         ]
       },
       {
@@ -196,6 +217,38 @@
           "Original and Vertuo machines and capsules; access from outside the mall.",
           "آلات وكبسولات أوريجينال وفيرتوو؛ الدخول من خارج المركز.",
           "Máquinas y cápsulas Original y Vertuo; acceso desde el exterior."
+        ]
+      },
+      {
+        "slug": "uno-carre-eden",
+        "name": "UNO Carré Eden",
+        "address": [
+          "Carré Eden",
+          "Carré Eden",
+          "كاري إيدن",
+          "Carré Eden"
+        ],
+        "detail": [
+          "Revendeur Apple ; appareils et accessoires, numéro et WhatsApp de la boutique.",
+          "Apple reseller; devices and accessories, branch phone and WhatsApp.",
+          "موزع آبل؛ أجهزة وملحقات، وهاتف وواتساب خاصان بالفرع.",
+          "Distribuidor Apple; dispositivos y accesorios, teléfono y WhatsApp de la sucursal."
+        ]
+      },
+      {
+        "slug": "orange-carre-eden",
+        "name": "Orange Carré Eden",
+        "address": [
+          "Carré Eden · B10, rez-de-chaussée",
+          "Carré Eden · B10, ground floor",
+          "كاري إيدن · B10، الطابق الأرضي",
+          "Carré Eden · B10, planta baja"
+        ],
+        "detail": [
+          "Échange de SIM, paiement de factures et renseignements internet.",
+          "SIM replacement, bill payments and internet enquiries.",
+          "تبديل الشريحة وأداء الفواتير والاستفسار عن الإنترنت.",
+          "Cambio de SIM, pago de facturas y consultas sobre internet."
         ]
       }
     ]

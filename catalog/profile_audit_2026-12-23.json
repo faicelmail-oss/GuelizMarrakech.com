@@ -2072,6 +2072,85 @@
       "gaps": [
         "Direct Instagram profile linked by multiple independent recent editorial sources but cannot read directly. No primary phone or hours confirmed, no map pin, no pricing or reservation promise. Current listening sessions source is secondary; keep permanent profile general rather than stale dates."
       ]
+    },
+    {
+      "name": "UNO Carré Eden",
+      "slug": "uno-carre-eden",
+      "sourceUrls": [
+        "https://uno.ma/apple-marrakech-carre-eden-uno",
+        "https://uno.ma/showroom",
+        "https://citybook.ma/marrakech/magasin-d-informatique/uno-carre-eden-apple-authorized-reseller-in-marrakech",
+        "https://support.apple.com/fr-fr/repair/verify-repair-provider"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official local branch locator, independent listing verify sales identity. Brand says authorized reseller, not independently verified as authorized repair centre. Do not promise repair, stock, financing or support scope. Primary named map exact coordinates verified (not viewport)."
+      ]
+    },
+    {
+      "name": "Electroplanet Guéliz",
+      "slug": "electroplanet-gueliz",
+      "sourceUrls": [
+        "https://www.electroplanet.ma/magasins/gueliz",
+        "https://www.asus.com/africa-fr/content/ou-acheter/",
+        "https://mapcarta.com/N2811105939",
+        "https://capri.ae/espacedeco/annuaire/electroplanet-electromenager-tv-hifi-multimedia-audio-et-jeux-video-12/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Brand contact number also used by other branches; not necessarily direct shop. Brand identifies Acima landmark; no assumption that neighbouring supermarket still trades under Acima. Brand shows delivery/install and financing offers, do not guarantee terms or free service. Coordinates from direct branch page and corroboration."
+      ]
+    },
+    {
+      "name": "Orange Carré Eden",
+      "slug": "orange-carre-eden",
+      "sourceUrls": [
+        "https://www.orange.ma/Agences-Orange/Agence-Orange-Carre-EDEN",
+        "https://www.orange.ma/Offres-services/Orange-Care/Experts-Orange",
+        "https://www.orange.ma/Offres-services/Orange-Care/Transfert-des-donnees",
+        "https://carreedenshoppingcenter.ma/orange/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Orange agency-specific page gives 10:00–19:30 without days; mall advertises 10:00–21:00/22:00, separate Orange service listing differs. No structured weekly hours, indicate main branch-specific published hours with caution. No precise branch pin, no tourist SIM price or documentation guarantee."
+      ]
+    },
+    {
+      "name": "Ben Rahal Art",
+      "slug": "ben-rahal-art",
+      "sourceUrls": [
+        "https://www.benrahalart.com/about-us/",
+        "https://www.benrahalart.com/contact/",
+        "https://www.petitfute.com/v48159-marrakech/c1085-maison-deco-jardin/c1066-artisanat-d-art/1958803-ben-rahal.html",
+        "https://www.telecontact.ma/annonceur/ben-rahal-boutique/3139639/marrakech.php"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official website describes experience over 60 years (not exact founding year), vintage textiles and regions, store hours 09–13/15–19 Mon–Sat; Petit Futé says closes 19:30, prefer direct. No exact map coordinates, no verification of age/condition of specific individual stock, no museum affiliation or customs guarantee."
+      ]
+    },
+    {
+      "name": "Kounouz Plaza",
+      "slug": "kounouz-plaza",
+      "sourceUrls": [
+        "https://www.kounouz.ma/fr/magasins",
+        "https://www.kounouz.ma/en/stores",
+        "https://kettanigroupe.com/kounouz-fashion-brand/",
+        "https://www.kounouz.ma/fr/11-femme",
+        "https://www.kounouz.ma/fr/19-homme",
+        "https://www.kounouz.ma/fr/136-enfants",
+        "https://www.kounouz.ma/fr/djellaba-femme/364-ensemble-djellaba-a-fleurs.html",
+        "https://www.tripadvisor.com/Attraction_Review-g293734-d24017294-Reviews-Kounouz_Plaza-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "The brand's French and English official store pages both identify the same Plaza branch and phone but report conflicting hours; English 10–22 daily corroborated by Google business listing while French 09–19 weekdays and 10–16 weekends; disclose discrepancy, no structured hours. E-mail is brand customer service not separate local inbox. No confirmed branch-specific stock, alterations, pricing, retail returns or custom orders. Parent group confirms workshop in Marrakech (not inside shop), artisanal trimmings and collaboration; no unsupported certification."
+      ]
     }
   ]
 }
