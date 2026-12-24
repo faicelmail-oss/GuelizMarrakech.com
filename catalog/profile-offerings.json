@@ -1363,6 +1363,662 @@
           ]
         ]
       ]
+    },
+    "zola-turkish-cuisine": {
+      "kind": "menu",
+      "url": "https://menu.zolamarrakech.com/",
+      "sources": [
+        "https://menu.zolamarrakech.com/",
+        "https://noma.ma/food/zola-turkish-cuisine"
+      ],
+      "note": [
+        "Quelques plats de la carte en ligne, prix en dirhams. Les prix et disponibilités peuvent évoluer.",
+        "Selected dishes from the online menu, priced in Moroccan dirhams. Prices and availability may change.",
+        "مختارات من القائمة الإلكترونية بالدرهم المغربي. قد تتغير الأسعار وتوفر الأطباق.",
+        "Selección de platos de la carta en línea en dírhams. Los precios y la disponibilidad pueden cambiar."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Petit-déjeuner",
+            "Breakfast",
+            "الفطور",
+            "Desayuno"
+          ],
+          "items": [
+            {
+              "name": [
+                "Œufs au choix",
+                "Eggs cooked to order",
+                "بيض حسب الاختيار",
+                "Huevos a elegir"
+              ],
+              "price": 45
+            },
+            {
+              "name": [
+                "Shakshuka",
+                "Shakshuka",
+                "شكشوكة",
+                "Shakshuka"
+              ],
+              "price": 59
+            },
+            {
+              "name": [
+                "Pancakes aux fruits rouges",
+                "Berry pancakes",
+                "بان كيك بالفواكه الحمراء",
+                "Panqueques con frutos rojos"
+              ],
+              "price": 69
+            }
+          ]
+        },
+        {
+          "name": [
+            "Mezze et entrées",
+            "Mezze and starters",
+            "المقبلات والمزة",
+            "Entrantes y mezze"
+          ],
+          "items": [
+            {
+              "name": [
+                "Soupe de lentilles",
+                "Lentil soup",
+                "شوربة العدس",
+                "Sopa de lentejas"
+              ],
+              "price": 49
+            },
+            {
+              "name": [
+                "Baba ganoush",
+                "Baba ganoush",
+                "بابا غنوج",
+                "Baba ganoush"
+              ],
+              "price": 45,
+              "detail": [
+                "Indiqué végétarien sur la carte",
+                "Listed as vegetarian",
+                "مصنف نباتياً في القائمة",
+                "Indicado como vegetariano en la carta"
+              ]
+            },
+            {
+              "name": [
+                "Houmous",
+                "Hummus",
+                "حمص",
+                "Hummus"
+              ],
+              "price": 49,
+              "detail": [
+                "Indiqué végétarien sur la carte",
+                "Listed as vegetarian",
+                "مصنف نباتياً في القائمة",
+                "Indicado como vegetariano en la carta"
+              ]
+            },
+            {
+              "name": [
+                "Assortiment de mezze",
+                "Mezze selection",
+                "تشكيلة مزة",
+                "Selección de mezze"
+              ],
+              "price": 149
+            }
+          ]
+        },
+        {
+          "name": [
+            "Pain turc et grillades",
+            "Turkish flatbreads and grills",
+            "الفطائر التركية والمشاوي",
+            "Pan plano turco y parrilla"
+          ],
+          "items": [
+            {
+              "name": [
+                "Lahmacun",
+                "Lahmacun",
+                "لحم بعجين",
+                "Lahmacun"
+              ],
+              "price": 89
+            },
+            {
+              "name": [
+                "Pide au fromage",
+                "Cheese pide",
+                "بيدا بالجبن",
+                "Pide de queso"
+              ],
+              "price": 95
+            },
+            {
+              "name": [
+                "Wrap de döner au poulet",
+                "Chicken döner wrap",
+                "لفافة دونر الدجاج",
+                "Wrap de döner de pollo"
+              ],
+              "price": 79
+            },
+            {
+              "name": [
+                "Kebab Adana",
+                "Adana kebab",
+                "كباب أضنة",
+                "Kebab Adana"
+              ],
+              "price": 149
+            },
+            {
+              "name": [
+                "İskender au poulet",
+                "Chicken İskender",
+                "إسكندر الدجاج",
+                "İskender de pollo"
+              ],
+              "price": 135
+            },
+            {
+              "name": [
+                "Kebabs mixtes pour deux",
+                "Mixed kebab platter for two",
+                "طبق مشاوي كباب لشخصين",
+                "Surtido de kebabs para dos"
+              ],
+              "price": 570
+            }
+          ]
+        },
+        {
+          "name": [
+            "Desserts et boissons",
+            "Desserts and drinks",
+            "الحلويات والمشروبات",
+            "Postres y bebidas"
+          ],
+          "items": [
+            {
+              "name": [
+                "Künefe au fromage",
+                "Cheese künefe",
+                "كنافة بالجبن",
+                "Künefe de queso"
+              ],
+              "price": 89
+            },
+            {
+              "name": [
+                "Thé turc",
+                "Turkish tea",
+                "شاي تركي",
+                "Té turco"
+              ],
+              "price": 15
+            },
+            {
+              "name": [
+                "Café turc",
+                "Turkish coffee",
+                "قهوة تركية",
+                "Café turco"
+              ],
+              "price": 25
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Peut-on manger végétarien ?",
+            "Are there vegetarian choices?",
+            "هل توجد خيارات نباتية؟",
+            "¿Hay opciones vegetarianas?"
+          ],
+          [
+            "La carte signale le baba ganoush, le houmous et plusieurs salades et mezze végétariens. Pour toute restriction stricte, vérifier les ingrédients et la préparation.",
+            "The menu marks baba ganoush, hummus and several salads and mezze as vegetarian. Confirm ingredients and preparation if you have strict dietary requirements.",
+            "تشير القائمة إلى بابا غنوج والحمص وعدة سلطات ومقبلات نباتية. تأكد من المكونات والتحضير عند وجود قيود غذائية صارمة.",
+            "La carta indica baba ganoush, hummus y varias ensaladas y mezze vegetarianos. Confirma los ingredientes y la preparación si tienes restricciones estrictas."
+          ]
+        ],
+        [
+          [
+            "Y a-t-il une assiette à partager ?",
+            "Is there a sharing platter?",
+            "هل يوجد طبق للمشاركة؟",
+            "¿Hay un plato para compartir?"
+          ],
+          [
+            "La carte propose un assortiment de kebabs pour deux personnes à 570 MAD.",
+            "The menu lists a mixed kebab platter for two at 570 MAD.",
+            "تضم القائمة طبق كباب مشكلاً لشخصين بسعر 570 درهماً.",
+            "La carta incluye un surtido de kebabs para dos por 570 MAD."
+          ]
+        ]
+      ]
+    },
+    "azalai-urban-souk": {
+      "kind": "menu",
+      "url": "https://azalaiurbansouk.com/menu.php?lang=fr",
+      "sources": [
+        "https://azalaiurbansouk.com/menu.php?lang=fr",
+        "https://azalaiurbansouk.com/menu.php?lang=en"
+      ],
+      "note": [
+        "Quelques plats de la carte en ligne, prix en dirhams. Les prix et disponibilités peuvent évoluer.",
+        "Selected dishes from the online menu, priced in Moroccan dirhams. Prices and availability may change.",
+        "مختارات من القائمة الإلكترونية بالدرهم المغربي. قد تتغير الأسعار وتوفر الأطباق.",
+        "Selección de platos de la carta en línea en dírhams. Los precios y la disponibilidad pueden cambiar."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Entrées",
+            "Starters",
+            "المقبلات",
+            "Entrantes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Aubergine fumée et chèvre frais",
+                "Smoked aubergine and goat cheese",
+                "باذنجان مدخن وجبن الماعز",
+                "Berenjena ahumada y queso de cabra"
+              ],
+              "price": 130,
+              "detail": [
+                "Indiqué végétarien sur la carte",
+                "Listed as vegetarian",
+                "مصنف نباتياً في القائمة",
+                "Indicado como vegetariano en la carta"
+              ]
+            },
+            {
+              "name": [
+                "Poulpe, mangue et avocat",
+                "Octopus, mango and avocado",
+                "أخطبوط ومانجو وأفوكادو",
+                "Pulpo, mango y aguacate"
+              ],
+              "price": 150
+            },
+            {
+              "name": [
+                "Tomate façon Jemaa el-Fna",
+                "Jemaa el-Fna-inspired tomato dish",
+                "طبق طماطم مستوحى من جامع الفنا",
+                "Tomate inspirado en Jemaa el-Fna"
+              ],
+              "price": 140,
+              "detail": [
+                "Indiqué végan sur la carte",
+                "Listed as vegan",
+                "مصنف نباتياً صرفاً في القائمة",
+                "Indicado como vegano en la carta"
+              ]
+            },
+            {
+              "name": [
+                "Briouate au poulet fumé",
+                "Smoked chicken briouate",
+                "بريوات بالدجاج المدخن",
+                "Briouate de pollo ahumado"
+              ],
+              "price": 120
+            }
+          ]
+        },
+        {
+          "name": [
+            "Plats",
+            "Main courses",
+            "الأطباق الرئيسية",
+            "Platos principales"
+          ],
+          "items": [
+            {
+              "name": [
+                "Pastilla de vermicelle aux légumes",
+                "Vegetable vermicelli pastilla",
+                "بسطيلة بالشعرية والخضر",
+                "Pastela de fideos con verduras"
+              ],
+              "price": 110,
+              "detail": [
+                "Indiqué végan sur la carte",
+                "Listed as vegan",
+                "مصنف نباتياً صرفاً في القائمة",
+                "Indicado como vegano en la carta"
+              ]
+            },
+            {
+              "name": [
+                "Risotto de lentilles au lait de coco",
+                "Lentil risotto with coconut milk",
+                "ريسوتو العدس بحليب جوز الهند",
+                "Risotto de lentejas con leche de coco"
+              ],
+              "price": 155
+            },
+            {
+              "name": [
+                "Pastilla de gambas",
+                "Prawn pastilla",
+                "بسطيلة بالقمرون",
+                "Pastela de gambas"
+              ],
+              "price": 170
+            },
+            {
+              "name": [
+                "Gnocchi à la truffe et aux champignons",
+                "Truffle and mushroom gnocchi",
+                "نيوكي بالكمأة والفطر",
+                "Gnocchi de trufa y setas"
+              ],
+              "price": 185
+            },
+            {
+              "name": [
+                "Poulet fermier et canard",
+                "Chicken and duck",
+                "دجاج بلدي وبط",
+                "Pollo de corral y pato"
+              ],
+              "price": 210
+            },
+            {
+              "name": [
+                "Filet de bar",
+                "Sea bass fillet",
+                "فيليه القاروص",
+                "Filete de lubina"
+              ],
+              "price": 260
+            }
+          ]
+        },
+        {
+          "name": [
+            "Desserts",
+            "Desserts",
+            "الحلويات",
+            "Postres"
+          ],
+          "items": [
+            {
+              "name": [
+                "Framboisier",
+                "Raspberry dessert",
+                "حلوى التوت العليق",
+                "Postre de frambuesa"
+              ],
+              "price": 95
+            },
+            {
+              "name": [
+                "Tarte mangue-chocolat",
+                "Mango and chocolate tart",
+                "تارت المانجو والشوكولاتة",
+                "Tarta de mango y chocolate"
+              ],
+              "price": 95
+            },
+            {
+              "name": [
+                "Pavlova aux fruits",
+                "Fruit pavlova",
+                "بافلوفا بالفواكه",
+                "Pavlova de fruta"
+              ],
+              "price": 95
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Quels plats végans figurent sur la carte ?",
+            "Which vegan dishes are listed?",
+            "ما الأطباق النباتية الصرفة في القائمة؟",
+            "¿Qué platos veganos figuran en la carta?"
+          ],
+          [
+            "Le plat de tomates et la pastilla de vermicelle aux légumes sont signalés végans. Pour une allergie ou une restriction stricte, confirmer la composition auprès du restaurant.",
+            "The tomato dish and vegetable vermicelli pastilla are marked vegan. For allergies or strict dietary restrictions, confirm the ingredients with the restaurant.",
+            "تصنف القائمة طبق الطماطم وبسطيلة الشعرية بالخضر نباتيين صرفاً. للحساسية أو القيود الغذائية الصارمة، تأكد من المكونات لدى المطعم.",
+            "El plato de tomate y la pastela de fideos con verduras figuran como veganos. Para alergias o restricciones estrictas, confirma los ingredientes con el restaurante."
+          ]
+        ]
+      ]
+    },
+    "la-trattoria": {
+      "kind": "menu",
+      "url": "https://www.latrattoriamarrakech.com/fr/nos-menus/",
+      "sources": [
+        "https://www.latrattoriamarrakech.com/fr/nos-menus/",
+        "https://www.latrattoriamarrakech.com/our-menu/",
+        "https://noma.ma/food/la-trattoria"
+      ],
+      "note": [
+        "Sélection de la carte officielle datée du 7 juin 2026, prix en dirhams. Le restaurant précise que la carte sur place peut différer.",
+        "Selected items from the official menu dated 7 June 2026, in Moroccan dirhams. The restaurant states the on-site menu may differ.",
+        "مختارات من القائمة الرسمية المؤرخة في 7 يونيو 2026 بالدرهم المغربي. يشير المطعم إلى أن القائمة في المكان قد تختلف.",
+        "Selección de la carta oficial del 7 de junio de 2026 en dírhams. El restaurante indica que la carta en el local puede variar."
+      ],
+      "groups": [
+        {
+          "name": [
+            "Antipasti",
+            "Starters",
+            "المقبلات",
+            "Entrantes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Bruschetta du chef",
+                "Chef’s bruschetta",
+                "بروشيتا الشيف",
+                "Bruschetta del chef"
+              ],
+              "price": 150
+            },
+            {
+              "name": [
+                "Burrata et tomates",
+                "Burrata and tomatoes",
+                "بوراتا وطماطم",
+                "Burrata y tomate"
+              ],
+              "price": 190
+            },
+            {
+              "name": [
+                "Aubergines à la parmigiana",
+                "Aubergine parmigiana",
+                "باذنجان بارميجيانا",
+                "Berenjena a la parmesana"
+              ],
+              "price": 170
+            },
+            {
+              "name": [
+                "Carpaccio de bœuf",
+                "Beef carpaccio",
+                "كارباتشيو اللحم البقري",
+                "Carpaccio de ternera"
+              ],
+              "price": 180
+            }
+          ]
+        },
+        {
+          "name": [
+            "Pâtes et risottos",
+            "Pasta and risotto",
+            "المعكرونة والريسوتو",
+            "Pasta y risotto"
+          ],
+          "items": [
+            {
+              "name": [
+                "Spaghetti à la tomate",
+                "Tomato spaghetti",
+                "سباغيتي بصلصة الطماطم",
+                "Espaguetis con tomate"
+              ],
+              "price": 150
+            },
+            {
+              "name": [
+                "Spaghetti au citron et safran",
+                "Lemon and saffron spaghetti",
+                "سباغيتي بالليمون والزعفران",
+                "Espaguetis al limón y azafrán"
+              ],
+              "price": 195
+            },
+            {
+              "name": [
+                "Penne au pesto",
+                "Penne with pesto",
+                "بيني بالبيستو",
+                "Penne al pesto"
+              ],
+              "price": 170
+            },
+            {
+              "name": [
+                "Raviolis ricotta-épinards",
+                "Ricotta and spinach ravioli",
+                "رافيولي بالريكوتا والسبانخ",
+                "Raviolis de ricotta y espinacas"
+              ],
+              "price": 180
+            },
+            {
+              "name": [
+                "Pappardelle à la crème de truffe",
+                "Pappardelle with truffle cream",
+                "بابارديلي بكريمة الكمأة",
+                "Pappardelle con crema de trufa"
+              ],
+              "price": 280
+            },
+            {
+              "name": [
+                "Risotto au safran et Saint-Jacques",
+                "Saffron and scallop risotto",
+                "ريسوتو بالزعفران والإسكالوب البحري",
+                "Risotto de azafrán y vieiras"
+              ],
+              "price": 260
+            }
+          ]
+        },
+        {
+          "name": [
+            "Poissons et viandes",
+            "Fish and meat",
+            "السمك واللحوم",
+            "Pescados y carnes"
+          ],
+          "items": [
+            {
+              "name": [
+                "Filet de Saint-Pierre grillé",
+                "Grilled John Dory fillet",
+                "فيليه سمك سان بيير مشوي",
+                "Filete de gallo a la parrilla"
+              ],
+              "price": 270
+            },
+            {
+              "name": [
+                "Saumon grillé",
+                "Grilled salmon",
+                "سلمون مشوي",
+                "Salmón a la parrilla"
+              ],
+              "price": 310
+            },
+            {
+              "name": [
+                "Filet de bœuf",
+                "Beef fillet",
+                "فيليه اللحم البقري",
+                "Solomillo de ternera"
+              ],
+              "price": 390
+            }
+          ]
+        },
+        {
+          "name": [
+            "Desserts",
+            "Desserts",
+            "الحلويات",
+            "Postres"
+          ],
+          "items": [
+            {
+              "name": [
+                "Tiramisu",
+                "Tiramisu",
+                "تيراميسو",
+                "Tiramisú"
+              ],
+              "price": 110
+            },
+            {
+              "name": [
+                "Tarte au citron",
+                "Lemon tart",
+                "تارت الليمون",
+                "Tarta de limón"
+              ],
+              "price": 110
+            },
+            {
+              "name": [
+                "Panna cotta aux framboises",
+                "Raspberry panna cotta",
+                "بانا كوتا بالتوت العليق",
+                "Panna cotta de frambuesa"
+              ],
+              "price": 110
+            }
+          ]
+        }
+      ],
+      "questions": [
+        [
+          [
+            "Les prix de la carte sont-ils à jour ?",
+            "Are the menu prices current?",
+            "هل أسعار القائمة حديثة؟",
+            "¿Están actualizados los precios de la carta?"
+          ],
+          [
+            "Le restaurant date sa carte du 7 juin 2026 et indique que les plats et tarifs peuvent varier selon les produits de saison et les coûts. Vérifier la carte sur place.",
+            "The restaurant dates its menu 7 June 2026 and notes that dishes and prices can vary with seasonal produce and costs. Check the on-site menu.",
+            "يؤرخ المطعم قائمته في 7 يونيو 2026 ويشير إلى أن الأطباق والأسعار قد تختلف حسب الموسم والتكاليف. راجع القائمة في المكان.",
+            "El restaurante fecha su carta el 7 de junio de 2026 e indica que platos y precios pueden variar según la temporada y los costes. Consulta la carta en el local."
+          ]
+        ]
+      ]
     }
   }
 }
