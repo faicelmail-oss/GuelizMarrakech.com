@@ -2712,6 +2712,68 @@
       "gaps": [
         "Current official hours 12–23:30 supersede third-party midnight. Current item prices not independently confirmed; omit. No guaranteed private room capacity, parking or wheelchair restroom specification. Postcode conflicting; omit postcode."
       ]
+    },
+    {
+      "name": "Red City Sushi",
+      "slug": "red-city-sushi",
+      "sourceUrls": [
+        "https://www.redcitysushi.com/",
+        "https://www.redcitysushi.com/carte",
+        "https://www.redcitysushi.com/reservation",
+        "https://lumentables.com/restaurants/marrakech/red-city-sushi",
+        "https://www.telecontact.ma/annonceur/red-city-sushi/3500743/marrakech.php"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official reservation service hours supersede contradictory third-party hours; no guarantee of instant booking, gluten-free or allergen-free options. No unsupported facilities or delivery terms."
+      ]
+    },
+    {
+      "name": "Zola Turkish Cuisine",
+      "slug": "zola-turkish-cuisine",
+      "sourceUrls": [
+        "https://menu.zolamarrakech.com/",
+        "https://lumentables.com/restaurants/marrakech/zola-turkish-cuisine",
+        "https://sam.ma/restaurant/zola-turkish-cuisine-marrakech",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d34015069-Reviews-Zola_Turkish_Cuisine-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official menu doesn't state service hours, SAM and RestaurantGuru differ; withhold exact schedule. No blanket halal or verified vegan claims. No rooftop/accessibility claims. Official menu subdomain works, root domain directory not useful."
+      ]
+    },
+    {
+      "name": "Nuit de Saïgon",
+      "slug": "nuit-de-saigon",
+      "sourceUrls": [
+        "https://www.foodyas.com/MA/Marrakesh/417898544742048/Nuit-De-Saigon",
+        "https://noma.ma/food/nuit-de-saigon",
+        "https://lumentables.com/restaurants/marrakech/nuit-de-saigon",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1035-cuisine-d-asie/c64-restaurant-vietnamien/2200067-nuit-de-saigon.html",
+        "https://vivre-le-maroc.com/lieu/nuit-de-saigon"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official website could not be opened; omit link to unavailable site, keep direct contact and Instagram. Hours conflict between owner social and directories; no daily hours or lunch filter. No unverified menu price, vegetarian guarantee or delivery terms."
+      ]
+    },
+    {
+      "name": "Crédit Agricole Mansour Dahbi",
+      "slug": "credit-agricole-mansour-dahbi",
+      "sourceUrls": [
+        "https://www.creditagricole.ma/sites/default/files/2025-11/Livret%20Re%CC%81seau%20CAM%202025%20VF.pdf#page=8",
+        "https://www.creditagricole.ma/fr/particulier/gestion-de-vos-comptes",
+        "https://www.creditagricole.ma/fr/faq",
+        "https://www.labelmarrakech.com/services/banque-et-assurance/credit-agricole-caisse-locale.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Current official branch listed in 2025 network. Secondary listed phone was fax in older official report; omit. No confirmed branch-specific hours, precise pin, ATM, forex or accessibility; no financial advice."
+      ]
     }
   ]
 }

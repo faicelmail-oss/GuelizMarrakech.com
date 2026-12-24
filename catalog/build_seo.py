@@ -204,6 +204,7 @@ UI=[['Voir la fiche','Itinéraire','Partager','Carte','Adresses','Sur la carte',
 ['Ver ficha','Cómo llegar','Compartir','Mapa','Direcciones','En el mapa','Lugares de Marrakech','Las direcciones sin posición verificada figuran abajo.','Elegir un lugar','Mapa de establecimientos','Buscar nombre o calle','Enlace copiado','Ficha','Todas las categorías','Categoría sin confirmar']]
 # Facets only use the published category or positively stated, reviewed services.
 CUISINES={'australian':['Australienne','Australian','أسترالية','Australiana'],'moroccan':['Marocaine','Moroccan','مغربية','Marroquí'],'french':['Française','French','فرنسية','Francesa'],'italian':['Italienne','Italian','إيطالية','Italiana'],'fusion':['Fusion & internationale','Fusion & international','عالمية ودمج المطابخ','Fusión e internacional'],'mediterranean':['Méditerranéenne','Mediterranean','متوسطية','Mediterránea']}
+CUISINES.update({'japanese':['Japonaise','Japanese','يابانية','Japonesa'],'turkish':['Turque','Turkish','تركية','Turca'],'vietnamese':['Vietnamienne','Vietnamese','فيتنامية','Vietnamita']})
 FEATURES={
  'terrace':['Terrasse','Terrace','تراس','Terraza'],
  'vegetarian':['Options végétariennes','Vegetarian options','خيارات نباتية','Opciones vegetarianas'],

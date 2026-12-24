@@ -114,3 +114,6 @@ T['photostudio']=('services','LocalBusiness','Studio photo et impression|Photo s
 T['tailor']=('shop','ClothingStore','Tailleur pour homme|Menswear tailor|خياط للأزياء الرجالية|Sastrería masculina','Costumes et confection sur mesure|Suits and made-to-measure tailoring|بدل وتفصيل حسب القياس|Trajes y confección a medida')
 T['bank']=('services','BankOrCreditUnion','Agence bancaire|Bank branch|وكالة بنكية|Sucursal bancaria','Services bancaires de proximité|Local banking services|خدمات بنكية محلية|Servicios bancarios de proximidad')
 T['parcelservice']=('services','LocalBusiness','Point de dépôt et retrait de colis|Parcel pickup and drop-off point|نقطة إيداع واستلام الطرود|Punto de recogida y entrega de paquetes','Retrait et dépôt de colis|Parcel pickup and drop-off|استلام وإيداع الطرود|Recogida y entrega de paquetes')
+T['japanese']=('food','Restaurant','Restaurant japonais|Japanese restaurant|مطعم ياباني|Restaurante japonés','Cuisine japonaise|Japanese cuisine|مطبخ ياباني|Cocina japonesa')
+T['turkish']=('food','Restaurant','Restaurant turc|Turkish restaurant|مطعم تركي|Restaurante turco','Cuisine turque|Turkish cuisine|مطبخ تركي|Cocina turca')
+T['vietnamese']=('food','Restaurant','Restaurant vietnamien|Vietnamese restaurant|مطعم فيتنامي|Restaurante vietnamita','Cuisine vietnamienne|Vietnamese cuisine|مطبخ فيتنامي|Cocina vietnamita')
