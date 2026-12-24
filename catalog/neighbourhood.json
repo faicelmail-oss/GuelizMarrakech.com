@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "street": {
     "sources": [
       "https://www.rahmouni.ma/fondation/",
@@ -179,6 +179,39 @@
         "تعلن المكتبة عن هذه اللقاءات؛ يرجى التأكد من شروط المشاركة وتوفر الأماكن.",
         "Booklore anuncia estos encuentros; confirme acceso y disponibilidad directamente."
       ]
+    },
+    "azar": {
+      "name": "Azar",
+      "slug": "azar",
+      "address": "Rue de Yougoslavie, angle boulevard Hassan II, Guéliz, Marrakech",
+      "practical": [
+        "La réservation est confirmée après paiement intégral ; minimum deux adultes, âge minimum 14 ans. Consulter les conditions officielles.",
+        "Full payment confirms the booking; minimum two adults, minimum age 14. Check official terms.",
+        "يتأكد الحجز بعد الدفع الكامل؛ شخصان بالغان على الأقل والحد الأدنى للعمر 14 سنة. راجع الشروط الرسمية.",
+        "La reserva se confirma con el pago íntegro; mínimo dos adultos y edad mínima de 14 años. Consulta las condiciones oficiales."
+      ]
+    },
+    "tapero": {
+      "name": "Tapero Restaurant",
+      "slug": "tapero-restaurant",
+      "address": "5 rue de la Liberté, Guéliz, Marrakech",
+      "practical": [
+        "Contacter le restaurant pour le menu, les disponibilités et l’heure de début de soirée.",
+        "Contact the restaurant for the menu, availability and event start time.",
+        "تواصل مع المطعم لتأكيد القائمة وتوفر الأماكن وموعد بداية السهرة.",
+        "Contacta con el restaurante para confirmar menú, disponibilidad y hora de inicio."
+      ]
+    },
+    "mb": {
+      "name": "Restaurant MB Marrakech",
+      "slug": "restaurant-mb-marrakech",
+      "address": "149 rue Khalid Ben El Oualid, Guéliz, Marrakech",
+      "practical": [
+        "Menu et réservation auprès du restaurant ; confirmer les horaires spéciaux et disponibilités.",
+        "Menu and bookings through the restaurant; confirm special hours and availability.",
+        "القائمة والحجز لدى المطعم؛ تحقق من أوقات الخدمة الخاصة وتوفر الأماكن.",
+        "Menú y reservas con el restaurante; confirma horarios especiales y disponibilidad."
+      ]
     }
   },
   "events": [
@@ -292,11 +325,90 @@
         "تقدم إليزا توفاتي كتاب Merci pour le non مع أسئلة الجمهور وتوقيع النسخ، 19:30–20:30.",
         "Elisa Tovati presenta Merci pour le non, con preguntas del público y firma, de 19:30 a 20:30."
       ]
+    },
+    {
+      "id": "azar-nye-2027",
+      "venue": "azar",
+      "artist": [
+        "Dîner-spectacle",
+        "Dinner show",
+        "عشاء مع عروض",
+        "Cena con espectáculo"
+      ],
+      "title": [
+        "Réveillon 2027",
+        "New Year’s Eve 2027",
+        "ليلة رأس السنة 2027",
+        "Nochevieja 2027"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "startTime": "20:00",
+      "endTime": "02:00",
+      "url": "https://www.azarmarrakech.com/reveillon-du-nouvel-an",
+      "description": [
+        "Soirée annoncée le 31 décembre de 20h à 2h, avec menu gastronomique, coupe de champagne, spectacles de danse, musiciens gnawa et DJ. Tarif annoncé : 2 900 MAD par personne, sous réserve de disponibilité.",
+        "The announced programme runs from 20:00 on 31 December to 02:00, with a special menu, glass of champagne, dance performances, Gnawa musicians and DJ. Published price: MAD 2,900 per person, subject to availability.",
+        "سهرة معلنة في 31 دجنبر من الثامنة مساء إلى الثانية صباحاً، مع قائمة خاصة وكأس شامبانيا وعروض رقص وموسيقى كناوة ودي جي. السعر المعلن 2900 درهم للشخص حسب توفر الأماكن.",
+        "Programa anunciado del 31 de diciembre de 20 a 2 h, con menú especial, copa de champán, danza, músicos gnawa y DJ. Tarifa publicada: 2.900 MAD por persona, sujeta a disponibilidad."
+      ]
+    },
+    {
+      "id": "tapero-nye-2027",
+      "venue": "tapero",
+      "artist": [
+        "Dîner et musique",
+        "Dinner and music",
+        "عشاء وموسيقى",
+        "Cena y música"
+      ],
+      "title": [
+        "Réveillon 2027",
+        "New Year’s Eve 2027",
+        "ليلة رأس السنة 2027",
+        "Nochevieja 2027"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://taperorestaurant.com/menu-restaurant-tapero/",
+      "description": [
+        "Le Tapero a publié son affiche et son menu du réveillon du 31 décembre, avec groupe live, danse orientale, djembé et DJ. Les horaires propres à cette soirée sont à confirmer.",
+        "Tapero has announced a special 31 December menu and programme featuring a live band, oriental dance, djembe and DJ. Confirm the event-specific hours directly.",
+        "نشر تابيرو إعلان وقائمة سهرة 31 دجنبر مع فرقة موسيقية حية ورقص شرقي وطبول دجيمبي ودي جي. يرجى تأكيد ساعات السهرة لدى المطعم.",
+        "Tapero ha publicado el menú y programa especial del 31 de diciembre con grupo en directo, danza oriental, djembé y DJ. Confirma los horarios específicos."
+      ]
+    },
+    {
+      "id": "mb-nye-2027",
+      "venue": "mb",
+      "artist": "Christophe Pionnier",
+      "title": [
+        "Dîner de la Saint-Sylvestre",
+        "New Year’s Eve dinner",
+        "عشاء ليلة رأس السنة",
+        "Cena de Nochevieja"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://restaurant-mb.com/la-saint-sylvestre-au-restaurant-mb-un-dernier-diner-pour-celebrer-2026/",
+      "description": [
+        "Menu spécialement composé par le chef Christophe Pionnier pour le dîner du 31 décembre. La carte officielle affiche 1 990 MAD par personne ; vérifier les places et les détails de service auprès du restaurant.",
+        "Chef Christophe Pionnier’s special menu for 31 December. The official menu advertises MAD 1,990 per person; confirm availability and service details directly.",
+        "قائمة خاصة أعدها الشيف كريستوف بيونييه لعشاء 31 دجنبر. تعلن القائمة الرسمية سعراً قدره 1990 درهماً للشخص؛ تحقق من توفر الأماكن وتفاصيل الخدمة لدى المطعم.",
+        "Menú especial del chef Christophe Pionnier para la cena del 31 de diciembre. La carta oficial anuncia 1.990 MAD por persona; confirma plazas y detalles con el restaurante."
+      ]
     }
   ],
   "sources": [
     "https://cmgmarrakech.com/",
     "https://cmgmarrakech.com/contact/",
-    "https://www.loftartgallery.net/en/contact/"
+    "https://www.loftartgallery.net/en/contact/",
+    "https://www.azarmarrakech.com/reveillon-du-nouvel-an",
+    "https://taperorestaurant.com/menu-restaurant-tapero/",
+    "https://restaurant-mb.com/la-saint-sylvestre-au-restaurant-mb-un-dernier-diner-pour-celebrer-2026/",
+    "https://restaurant-mb.com/en/menu/"
   ]
 }

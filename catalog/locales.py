@@ -76,3 +76,5 @@ T['rotisserie']=('food', 'Restaurant', 'Rôtisserie|Rotisserie restaurant|مطع
 T['bistrot']=('food', 'Restaurant', 'Bistrot français|French bistro|بيسترو فرنسي|Bistró francés', 'Cuisine française|French cooking|المطبخ الفرنسي|Cocina francesa')
 
 T['perfumery']=('shop', 'Store', 'Parfumerie & institut de beauté|Perfumery & beauty institute|متجر عطور ومعهد تجميل|Perfumería e instituto de belleza', 'Parfums • cosmétiques • soins|Fragrance • cosmetics • treatments|عطور • مستحضرات تجميل • عناية|Perfumes • cosmética • tratamientos')
+
+T['workwear']=('shop', 'ClothingStore', 'Vêtements professionnels|Workwear showroom|متجر الملابس المهنية|Ropa profesional', 'Uniformes • vêtements professionnels|Uniforms • workwear|أزياء مهنية • زي موحد|Uniformes • ropa de trabajo')

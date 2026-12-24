@@ -54,9 +54,13 @@ def shell(j,s,paths,title,desc,body,entities):
  return s
 def intro(j,kind,title,lead):
  return f'<nav class="breadcrumb"><a href="{explores[j]}">{e(labels[j][0])}</a><span aria-hidden="true">/</span><span aria-current="page">{e(title)}</span></nav><header class="nh-head"><p class="nh-kicker">{e(kind)}</p><h1>{e(title)}</h1><p>{e(lead)}</p></header>'
+def local_value(value,j):return value[j] if isinstance(value,list) else value
 def event_group(x,today):
- return 'archive' if x['end']<today else 'upcoming' if x['start']>today else 'current'
-today=datetime.datetime.now(ZoneInfo('Africa/Casablanca')).date().isoformat()
+ nowtime=local_now.strftime('%H:%M') if local_now.date().isoformat()==today else '00:00'
+ if x['end']<today or (x['end']==today and x.get('endTime') and nowtime>=x['endTime']):return 'archive'
+ if x['start']>today or (x['start']==today and x.get('startTime') and nowtime<x['startTime']):return 'upcoming'
+ return 'current'
+local_now=datetime.datetime.now(ZoneInfo('Africa/Casablanca'));today=local_now.date().isoformat()
 # Never allow an environment with a simulated earlier date to show pre-release content as future.
 today=max(today,data['reviewed'])
 def event_card(j,x):
@@ -66,7 +70,8 @@ def event_card(j,x):
   d=datetime.date.fromisoformat(s)
   return f'{d.day} {months[d.month-1]} {d.year}'
  dates=f'<time datetime="{x["start"]}">{fmt(x["start"])}</time>' + (f' – <time datetime="{x["end"]}">{fmt(x["end"])}</time>' if x['start']!=x['end'] else '')
- return f'<article class="nh-event" id="{e(x["id"])}" data-start="{x["start"]}" data-end="{x["end"]}"><p class="nh-date">{dates}</p><div><h3>{e(x["title"])}</h3><p class="nh-artist">{e(x["artist"])} · {e(v["name"])}</p><p>{e(x["description"][j])}</p><p class="nh-address">{e(v["address"])}</p><p class="nh-visit">{e(v["practical"][j])}</p><div class="nh-links"><a href="{purl(j,v["slug"])}">{e(labels[j][8])}</a><a href="{e(x["url"])}" rel="noopener noreferrer" target="_blank">{e(labels[j][9])}</a></div></div></article>'
+ timed=''.join(' data-'+k.replace('Time','-time')+'="'+e(x[k])+'"' for k in ['startTime','endTime'] if x.get(k))
+ return f'<article class="nh-event" id="{e(x["id"])}" data-start="{x["start"]}" data-end="{x["end"]}"{timed}><p class="nh-date">{dates}</p><div><h3>{e(local_value(x["title"],j))}</h3><p class="nh-artist">{e(local_value(x["artist"],j))} · {e(v["name"])}</p><p>{e(x["description"][j])}</p><p class="nh-address">{e(v["address"])}</p><p class="nh-visit">{e(v["practical"][j])}</p><div class="nh-links"><a href="{purl(j,v["slug"])}">{e(labels[j][8])}</a><a href="{e(x["url"])}" rel="noopener noreferrer" target="_blank">{e(labels[j][9])}</a></div></div></article>'
 for j in range(4):
  t=file(explores[j],base).read_text();d=data['street'];l=labels[j]
  t=re.sub(r'<section class="nh-entry"[^>]*>.*?</section>','',t,flags=re.S)
@@ -81,7 +86,7 @@ for j in range(4):
   events.sort(key=lambda x:x['end'] if g=='current' else x['start'],reverse=g=='archive')
   body+=f'<section class="nh-events" data-event-group="{g}"><h2>{e(label)}</h2><div class="nh-event-list">{"".join(event_card(j,x) for x in events)}</div><p class="nh-empty"{" hidden" if events else ""}>{e(l[13])}</p></section>'
  body+=f'<nav class="nh-bottom"><a href="{street[j]}">{e(d["title"][j])}</a></nav>'
- eventschema=[{'@type':x.get('type','ExhibitionEvent'),'name':x['title']+' – '+x['artist'],'startDate':x['start']+('T'+x['startTime']+':00+01:00' if x.get('startTime') else ''),'endDate':x['end']+('T'+x['endTime']+':00+01:00' if x.get('endTime') else ''),'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','eventStatus':'https://schema.org/EventScheduled','description':x['description'][j],'url':x['url'],'location':{'@type':'Place','name':data['venues'][x['venue']]['name'],'address':{'@type':'PostalAddress','streetAddress':data['venues'][x['venue']]['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}},'organizer':{'@type':'Organization','name':data['venues'][x['venue']]['name'],'url':HOST+purl(j,data['venues'][x['venue']]['slug'])}} for x in data['events']]
+ eventschema=[{'@type':x.get('type','ExhibitionEvent'),'name':local_value(x['title'],j)+' – '+local_value(x['artist'],j),'startDate':x['start']+('T'+x['startTime']+':00+01:00' if x.get('startTime') else ''),'endDate':x['end']+('T'+x['endTime']+':00+01:00' if x.get('endTime') else ''),'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','eventStatus':'https://schema.org/EventScheduled','description':x['description'][j],'url':x['url'],'location':{'@type':'Place','name':data['venues'][x['venue']]['name'],'address':{'@type':'PostalAddress','streetAddress':data['venues'][x['venue']]['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}},'organizer':{'@type':'Organization','name':data['venues'][x['venue']]['name'],'url':HOST+purl(j,data['venues'][x['venue']]['slug'])}} for x in data['events']]
  s=shell(j,t,news,l[2],news_desc[j],body,eventschema).replace('</body>','<script src="/assets/neighbourhood-events.js" defer></script></body>')
  write(news[j],s)
  if guide:

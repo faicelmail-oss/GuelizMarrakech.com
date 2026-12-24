@@ -1557,6 +1557,69 @@
       "gaps": [
         "Official store list branch address and phone verified; site link staging.bs.nw.ma is stale, use official store page. Directions links to map viewport without shop pin and differs from reliable Plaza location, omit shop coordinate. Group-wide services and catalogue stock cannot be guaranteed in each store."
       ]
+    },
+    {
+      "name": "Maison YZA Marrakech",
+      "slug": "maison-yza-marrakech",
+      "sourceUrls": [
+        "https://yza-shop.com/studio",
+        "https://yza-shop.com/contact",
+        "https://yza-shop.com/reservationatelier",
+        "https://yza-shop.com/histoire",
+        "https://www.visitmarrakech.com/fr/shopping/yza-atelier-boutique-dartisanat-feminin-a-gueliz"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official Google place ID link does not expose a coordinate; official tourism pin 31.63403,-8.01380 conflicts with adjacent Rôtisserie official pin by about 120m. No precise map point until verified; official street address retained. No promise of seeing particular artisan activity or a fixed creative-workshop schedule."
+      ]
+    },
+    {
+      "name": "Fadila El Gadi",
+      "slug": "fadila-el-gadi",
+      "sourceUrls": [
+        "https://www.fadilaelgadi.com/nos-boutiques/",
+        "https://www.fadilaelgadi.com/",
+        "https://www.fadilaelgadi.com/renseignements-et-commande/",
+        "https://www.petitfute.com/v48159-marrakech/c1168-shopping-mode-cadeaux/c1096-mode-habillement/c619-createur/1518185-fadila-el-gadi.html",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/fadila-el-gadi?to=place.ChIJkxK5jo7urw0RmfztGL-xPL4"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Brand confirms distinct Guéliz store at 61 Rue Yougoslavie, separate from Royal Mansour. No verified current opening hours. Passage and shop number 40 are independently reported; not asserting specific door number. Waze listing confirmed address but exact coordinates not reliably extractable."
+      ]
+    },
+    {
+      "name": "Librairie Papeterie Guéliz",
+      "slug": "librairie-papeterie-gueliz",
+      "sourceUrls": [
+        "https://maisondulivre.ma/annuaire/librairie-papeterie-gueliz/",
+        "https://www.goafricaonline.com/ma/715196-librairie-papeterie-gueliz",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/librairie-papeterie-gueliz-%28el-ouafi-oussama%29?to=place.ChIJ5SbXLNDvrw0Rf1EHdTYTSV8",
+        "https://www.yellowpages.ma/phone-212-524458200-LIBRAIRIE-PAPETERIE-GUELIZ-EL-OUAFI-OUSSAMA-Marrakech-MAEN45673.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Maison du Livre professional listing provides official contact and address, Google shortlink resolved to named EL OUAFI OUSSAMA exact pin. Waze/Yellow pages give rue Sourya 10; use association's precise building/shop label rather than duplicate listing. No independently verified official website or hours; third-party hours differ, omit."
+      ]
+    },
+    {
+      "name": "Arc en Ciel Confection Guéliz",
+      "slug": "arc-en-ciel-confection-gueliz",
+      "sourceUrls": [
+        "https://arcenciel.odoo.com/nos-magasin",
+        "https://arcenciel.odoo.com/contactus",
+        "https://arcenciel-groupe.com/Contact/",
+        "https://www.telecontact.ma/arc-en-ciel-confection/tailleurs/marrakech/3040546",
+        "https://ar.charika.ma/societe-confection-arc-en-ciel-12952"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official branch phone and address verified; official Google link resolves exact Arc en Ciel Confection coordinate, distinguish workshop at Al Massar and Marrakech Garden showroom. Email is company-wide. No verified branch opening hours."
+      ]
     }
   ]
 }
