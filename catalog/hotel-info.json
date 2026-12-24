@@ -1355,5 +1355,117 @@
         "No admite mascotas según web directa"
       ]
     }
+  },
+  "hotel-almas": {
+    "stars": 3,
+    "official": false,
+    "sources": [
+      "https://www.hotelalmasmarrakech.com/en/",
+      "https://www.hotelalmasmarrakech.com/en/pages/services-generaux",
+      "https://www.hotelalmasmarrakech.com/en/legal-notice",
+      "https://www.booking.com/hotel/ma/almas.html",
+      "https://www.hotels.com/ho458363/almas-hotel-marrakech-morocco/?equalTargetTab=tab-0",
+      "https://www.google.com/travel/hotels/entity/ChkIhK7Zxsf5vpGkARoML2cvMTF4YjB5eGN6EAE",
+      "https://arihmarrakechsafi.com/hotel/al-mas/"
+    ],
+    "classificationNote": "Current Hotels.com and Google hotel distribution list 3 stars; old OSM node tag in 2019 says 4 but is not a classification source. No authoritative classification certificate confirmed.",
+    "facts": {
+      "room": [
+        "Chambres simples, doubles ou twin et suites ; triples chez Booking",
+        "Single, double/twin rooms and suites; triple on Booking",
+        "غرف فردية ومزدوجة أو توأم وأجنحة؛ ثلاثية عبر Booking",
+        "Habitaciones individuales, dobles/twin y suites; triples en Booking"
+      ],
+      "family": [
+        "Enfants accueillis ; lits supplémentaires selon disponibilité",
+        "Children welcome; extra beds subject to availability",
+        "الأطفال مرحب بهم؛ الأسرّة الإضافية حسب التوفر",
+        "Niños admitidos; camas extra según disponibilidad"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ],
+      "ac": [
+        "Climatisation annoncée",
+        "Air conditioning listed",
+        "تكييف معلن",
+        "Aire acondicionado anunciado"
+      ],
+      "wifi": [
+        "Gratuit selon le site direct",
+        "Free according to the direct site",
+        "مجاني وفق الموقع المباشر",
+        "Gratuito según la web directa"
+      ],
+      "tv": [
+        "Télévision à écran plat",
+        "Flat-screen TV",
+        "تلفاز بشاشة مسطحة",
+        "Televisor de pantalla plana"
+      ],
+      "minibar": [
+        "Minibar annoncé dans les chambres",
+        "Minibar listed in rooms",
+        "ميني بار معلن بالغرف",
+        "Minibar anunciado en habitaciones"
+      ],
+      "laundry": [
+        "Blanchisserie sur demande",
+        "Laundry on request",
+        "غسيل ملابس عند الطلب",
+        "Lavandería bajo petición"
+      ],
+      "pool": [
+        "Piscine extérieure et terrasse ; confirmer accès",
+        "Outdoor pool and terrace; confirm access",
+        "مسبح خارجي وشرفة؛ تأكد من إمكانية الاستخدام",
+        "Piscina exterior y terraza; confirma acceso"
+      ],
+      "breakfast": [
+        "Buffet annoncé ; vérifier la formule",
+        "Buffet listed; check meal plan",
+        "بوفيه معلن؛ تحقق من نوع الحجز",
+        "Bufé anunciado; confirma régimen"
+      ],
+      "food": [
+        "Restaurant ; déjeuner et dîner à la carte annoncés",
+        "Restaurant; à la carte lunch and dinner listed",
+        "مطعم؛ غداء وعشاء حسب القائمة",
+        "Restaurante; almuerzo y cena a la carta anunciados"
+      ],
+      "clock": [
+        "Arrivée 15h–minuit ; départ jusqu’à 12h",
+        "Check-in 15:00–midnight; check-out by noon",
+        "الوصول 15 إلى منتصف الليل؛ المغادرة حتى 12",
+        "Entrada 15 h–medianoche; salida hasta 12 h"
+      ],
+      "desk": [
+        "Réception 24h/24",
+        "24-hour reception",
+        "استقبال على مدار الساعة",
+        "Recepción 24 horas"
+      ],
+      "parking": [
+        "Stationnement payant à proximité ; confirmer emplacement",
+        "Paid parking nearby; confirm location",
+        "موقف مدفوع قريب؛ تحقق من موقعه",
+        "Aparcamiento de pago próximo; confirma ubicación"
+      ],
+      "transfer": [
+        "Transfert aéroport sur demande ; vérifier le tarif",
+        "Airport pickup on request; confirm cost",
+        "نقل من المطار عند الطلب؛ تأكد من السعر",
+        "Traslado desde el aeropuerto bajo petición; confirma coste"
+      ],
+      "policy": [
+        "Animaux non admis selon le règlement",
+        "Pets not allowed according to hotel rules",
+        "لا يُسمح بالحيوانات وفق نظام الفندق",
+        "No admite mascotas según reglamento"
+      ]
+    }
   }
 }

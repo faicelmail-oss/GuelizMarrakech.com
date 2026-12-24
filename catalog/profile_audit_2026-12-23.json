@@ -2285,6 +2285,79 @@
       "gaps": [
         "Current official contact page and Waze named place corroborate exact current address and 24h access; older directory listings show Immeuble Stavroula, do not mix addresses. Distinguish opening from routine sample collection; no promise of clinical urgent care or out-of-hours test, or same-day turnaround for every test. Exact named place coordinates not independently established; omit. No accreditation claim."
       ]
+    },
+    {
+      "name": "Hôtel Almas",
+      "slug": "hotel-almas",
+      "sourceUrls": [
+        "https://www.hotelalmasmarrakech.com/en/",
+        "https://www.hotelalmasmarrakech.com/en/pages/services-generaux",
+        "https://www.hotelalmasmarrakech.com/en/legal-notice",
+        "https://arihmarrakechsafi.com/hotel/al-mas/",
+        "https://www.booking.com/hotel/ma/almas.html",
+        "https://www.google.com/travel/hotels/entity/ChkIhK7Zxsf5vpGkARoML2cvMTF4YjB5eGN6EAE",
+        "https://www.openstreetmap.org/node/2317357814",
+        "https://infozone.ma/en/directory/hotels/marrakech/Hotel_Almas"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official site and regional hotel association agree contact. Three-star classification listed by Google hotel distribution; not independently confirmed regulator classification, describe accordingly. Hotel services direct site describes pool as available vs older association report of construction. Nearby parking paid; direct site says public, Booking says private, do not claim exclusivity or on-site parking. Transfer and laundry on request; verify cost, accessibility, actual room availability and pool operation."
+      ]
+    },
+    {
+      "name": "UPRINT Guéliz",
+      "slug": "uprint-gueliz",
+      "sourceUrls": [
+        "https://uprint.ma/votre-imprimeur-a-marrakech",
+        "https://uprint.ma/agences",
+        "https://uprint.ma/a-propos",
+        "https://uprint.ma/services/impression-offset/",
+        "https://www.telecontact.ma/annonceur/uprint-red-city-print/3309482/marrakech.php",
+        "https://www.goafricaonline.com/ma/730821-uprint-impression-numerique-marrakech-maroc",
+        "https://latribunedemarrakech.com/wp-content/uploads/2019/05/web-TDM-n62.pdf#page=2"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official branch source confirms address, number and weekday/weekend hours; corroborated by Telecontact and GoAfrica. Location query links are not precise coordinates. UPRINT agency accepts client files, network separate event production site not open to clients; actual in-branch production scope not confirmed. No firm delivery or turnaround promise."
+      ]
+    },
+    {
+      "name": "LYS Imprimerie",
+      "slug": "lys-imprimerie",
+      "sourceUrls": [
+        "https://lysimprimerie.com/contact/",
+        "https://lysimprimerie.com/",
+        "https://lysimprimerie.com/services/",
+        "https://lysimprimerie.com/a-propos/",
+        "https://www.goafricaonline.com/ma/671342-lys-imprimerie",
+        "https://wepeko.com/ma/entreprise/lys-imprimerie"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official website lists current phone+secondary fixed line, email, WhatsApp, Instagram and detailed hours; direct schedule takes precedence over generic directory midnight default. No exact pinpoint coordinates from named map search. Do not promise delivery, minimum quantity or turnaround."
+      ]
+    },
+    {
+      "name": "Studio Victor Hugo",
+      "slug": "studio-victor-hugo",
+      "sourceUrls": [
+        "https://studiovictorhugo.ma/",
+        "https://studiovictorhugo.ma/contact.html",
+        "https://studiovictorhugo.ma/a-propos.html",
+        "https://studiovictorhugo.ma/services/laboratoire-photo.html",
+        "https://studiovictorhugo.ma/services/impression-documents.html",
+        "https://studiovictorhugo.ma/tarifs.html",
+        "https://www.marocannuaire.org/Annuaire/Details_infos.php?activite=Labo+photo&e=STUDIO-VICTOR-HUGO&id=337614&p=studio-victor-hugo&ville=MARRAKECH",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/studio-victor-hugo?to=place.ChIJIWI8eJjurw0Rk61d81IPJA4"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Direct site says opened 2016, verified hours 2 Dec 2026, named map/Waze confirms identity, exact coordinates not confirmed. No governmental accreditation or document acceptance claim. Do not publish sensitive document upload instructions or specific regulatory photo requirements from unverified provider; check relevant authority. Published prices subject to change."
+      ]
     }
   ]
 }
