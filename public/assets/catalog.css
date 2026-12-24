@@ -156,3 +156,61 @@ html[dir=rtl] .conventional-page .place-address,html[dir=rtl] .conventional-page
 .profile-questions dt{font-weight:750;line-height:1.4;margin:0 0 5px}
 .profile-questions dd{margin:0;line-height:1.6}
 @media(max-width:600px){.offer-groups{grid-template-columns:1fr;gap:16px}.offer-row,.room-row{gap:11px}}
+
+/* Listing recommendations are not the editorial category tile grid. */
+.catalog .information-section.related {
+  display:block;
+  grid-template-columns:none;
+  border:0;
+  border-top:1px solid #e3e7e4;
+  margin-top:32px;
+  padding:26px 0 0;
+  background:transparent;
+}
+.catalog .information-section.related .section-head {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px 24px;
+  margin:0 0 13px;
+}
+.catalog .information-section.related .section-head h2 {margin:0;line-height:1.35}
+.catalog .information-section.related a {
+  display:inline;
+  padding:0;
+  border:0;
+  background:transparent;
+  font-weight:650;
+  text-decoration:none;
+  color:#205d54;
+}
+.catalog .information-section.related a:hover,
+.catalog .information-section.related a:focus-visible {background:transparent;text-decoration:underline;text-underline-offset:3px}
+.catalog .information-section.related .section-head a {font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.catalog .information-section.related ul {
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(24px,4vw,70px);
+  row-gap:0;
+  list-style:none;
+}
+.catalog .information-section.related li {
+  border:0;
+  border-bottom:1px solid #e3e7e4;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-start;
+  padding:14px 0;
+  gap:4px;
+  min-width:0;
+}
+.catalog .information-section.related li a {font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+.catalog .information-section.related li span {font-size:13px;line-height:1.45;color:#63706a}
+@media(max-width:620px){
+ .catalog .information-section.related ul {grid-template-columns:1fr}
+ .catalog .information-section.related {margin-top:24px;padding-top:20px}
+}
