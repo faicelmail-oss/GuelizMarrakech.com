@@ -96,3 +96,5 @@ T['optician']=('health', 'Optician', 'Opticien|Optician|اختصاصي بصري�
 T['currencyexchange']=('services', 'FinancialService', 'Bureau de change|Currency exchange|مكتب صرف العملات|Cambio de divisas', 'Change de devises et services de proximité|Foreign exchange and local services|صرف العملات وخدمات محلية|Cambio de divisas y servicios de proximidad')
 
 T['restaurantlounge']=('night', 'Restaurant', 'Restaurant-lounge|Restaurant lounge|مطعم ولاونج|Restaurante-lounge', 'Restauration et soirées|Dining and nightlife|مطعم وسهرات|Restauración y vida nocturna')
+T['farmtotable']=('food','Restaurant','Restaurant de saison|Farm-to-table restaurant|مطعم بمكونات موسمية|Restaurante de temporada','Cuisine de saison et produits de ferme|Seasonal cooking and farm produce|مطبخ موسمي ومنتجات المزرعة|Cocina de temporada y productos de granja')
+T['australian']=('food','Restaurant','Restaurant australien contemporain|Modern Australian restaurant|مطعم أسترالي معاصر|Restaurante australiano contemporáneo','Cuisine australienne contemporaine|Contemporary Australian cooking|مطبخ أسترالي معاصر|Cocina australiana contemporánea')

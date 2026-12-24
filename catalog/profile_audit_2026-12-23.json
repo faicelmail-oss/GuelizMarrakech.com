@@ -1953,6 +1953,66 @@
       "gaps": [
         "Official current multilingual contact/menu verifies address, hours, last treatment 19:00, contact, menu and duo durations. Google link uses named CID 12027274517079824550, no verified exact coordinate. No medical/cosmetic effect claims, no made-up guarantees or prices, expired Dec 20 promotions omitted. No claim of lift or accessibility."
       ]
+    },
+    {
+      "name": "Farmers Marrakech",
+      "slug": "farmers-marrakech",
+      "sourceUrls": [
+        "https://www.farmersmarrakech.com/",
+        "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Farmers.html",
+        "https://www.myguidemarrakech.com/restaurants/farmers",
+        "https://mice.visitmarrakech.com/fr/prestataires/farmers-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Primary site and 50 Best confirm chef, seasonal menu, farm relationship and address. 2026 ranking is award result, not a user rating. No fixed dish, menu price, vegan guarantee or organic certification claim. Hours from current direct site, separate lunch and dinner; no Monday service listed."
+      ]
+    },
+    {
+      "name": "Blue Ribbon Marrakech",
+      "slug": "blue-ribbon-marrakech",
+      "sourceUrls": [
+        "https://www.blueribbonmarrakech.com/locations",
+        "https://www.blueribbonmarrakech.com/sustainable-menu",
+        "https://www.leguide-marrakech.com/fr/cafes/blue-ribbon"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official contact page gives exact shop 12, phone and regular hours. Named Google CID with viewport coordinates only; no verified independent exact pin. No Wi-Fi, halal, dietary cross contamination or certification claims. Direct site advertises 48-hour advance bread orders; no permanent prices."
+      ]
+    },
+    {
+      "name": "Plus61 Marrakech",
+      "slug": "plus61-marrakech",
+      "sourceUrls": [
+        "https://plus61.com/",
+        "https://plus61.com/visit",
+        "https://plus61.com/menu",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c110-cuisine-internationale-fusion/2060071-plus61.html",
+        "https://sam.ma/restaurant/plus-61"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Official site announces exceptional Sunday openings Dec 27 and Jan 3, 2027, no special NYE event. Regular Monday–Saturday shown with exceptional-hours caveat, Sunday not falsely displayed as absolute closed. Coordinates in third-party listings differ, official site identifies opposite cinema rather than exact pin."
+      ]
+    },
+    {
+      "name": "Pharmacie Centrale Guéliz",
+      "slug": "pharmacie-centrale-gueliz",
+      "sourceUrls": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-centrale",
+        "https://www.gardepharma.ma/pharmacie/3200",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/pharmacie-centrale-gueliz?to=place.ChIJKbhiOY7urw0RLDJD-mme-F8",
+        "https://mapcarta.com/fr/N8489492285"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-24",
+      "gaps": [
+        "Syndicat primary source states 166 av. Mohammed V next to Carré Eden; Waze and OSM list 166 rue Liberté for same named pharmacy and phone, but exact coordinates conflict by ~210m. Use professional union's published address and proximity, no map pin, no opening hours or permanence. No health advice."
+      ]
     }
   ]
 }
