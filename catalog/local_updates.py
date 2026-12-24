@@ -1,5 +1,6 @@
 """One authoritative local update/event dataset for discovery, pages and feeds."""
 from pathlib import Path
+from seo_quality import event_metadata
 import json,re,html,datetime
 from zoneinfo import ZoneInfo
 from xml.etree import ElementTree as ET
@@ -35,9 +36,9 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
  def venue_url(j,venue):return new(j,place_map[venue['slug']])
  def page(template,j,paths,title,desc,body,entity):
   u=paths[j];url=origin+u
-  s=meta(template,title+' | Guéliz Marrakech',desc,u,paths)
+  s=meta(template,title,desc,u,paths)
   s=lg(s,j,paths)
-  for key,val in [('twitter:title',title+' | Guéliz Marrakech'),('twitter:description',desc)]:
+  for key,val in [('twitter:title',title),('twitter:description',desc)]:
    s=re.sub(r'(<meta name="'+key+r'" content=")[^"]*(">)',lambda m:m[1]+esc(val)+m[2],s)
   s=s.replace('<meta property="og:type" content="website">','<meta property="og:type" content="article">')
   if entity.get('image'):
@@ -92,8 +93,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    body=header(j,title,desc)+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(v["practical"][j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
    if x['id']=='djamil-le-shlag-salaam-2026' and articles:
     a=articles[0];body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')
-   descmeta=title+' — '+x['start']+'. '+desc
-   meta_title=title+' — '+['Événement à Marrakech','Event in Marrakech','فعالية في مراكش','Evento en Marrakech'][j]
+   meta_title,descmeta=event_metadata(x,j,v,desc)
    write(u,page(template,j,paths,meta_title,descmeta,body,entity));added.append(u)
    lastmod[u]=x.get('reviewed',data['reviewed'])
    # Listing page routes to our standalone canonical event, while keeping venue/ticket actions.

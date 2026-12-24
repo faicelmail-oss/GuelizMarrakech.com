@@ -41,6 +41,9 @@ C={
  'walk':(['decouvrir','explore','iktashif','descubrir'],['Découvrir Guéliz à Marrakech','Explore Guéliz in Marrakech','اكتشف كيليز في مراكش','Descubre Guéliz en Marrakech'],['Découvrir Guéliz','Explore Guéliz','اكتشف كيليز','Descubrir Guéliz'],['Jardins, architecture et lieux emblématiques du quartier moderne de Marrakech. Découvrez Guéliz et ses repères.','Gardens, architecture and landmarks of modern Marrakech. Explore Guéliz and its surroundings.','حدائق وعمارة ومعالم الحي العصري بمراكش. اكتشف كيليز وأبرز نقاطه المرجعية.','Jardines, arquitectura y lugares emblemáticos del Marrakech moderno. Descubre Guéliz y sus alrededores.'])
 }
 
+from seo_quality import CATEGORY as SEARCH_CATEGORY
+for _key,_descs in SEARCH_CATEGORY.items():C[_key][3][:]=_descs
+
 # Editorial category introductions are distinct from profile pages and SEO metadata.
 HUB_COPY={
 'hotel':["Les hôtels de Guéliz couvrent plusieurs façons de séjourner à Marrakech : boutiques-hôtels, établissements avec spa et piscine, hôtels classiques et appart-hôtels. Les classifications et équipements permettent de choisir une adresse dans le quartier.","Guéliz offers several ways to stay in Marrakech, from boutique hotels and hotels with pools and spas to apartment hotels. Explore hotel classifications, facilities and locations across the neighbourhood.","تتنوع خيارات الإقامة في كيليز بين الفنادق البوتيكية والفنادق المزودة بمسابح ومراكز عناية والشقق الفندقية. اكتشف تصنيف كل فندق ومرافقه وموقعه في الحي.","Guéliz ofrece distintas formas de alojarse en Marrakech: hoteles boutique, establecimientos con piscina y spa y apartahoteles. Consulta la categoría, los servicios y la ubicación de cada alojamiento."],
@@ -158,7 +161,13 @@ def full_desc(d,j,s):
   typ=[f'Hôtel {stars} étoiles',f'{stars}-star hotel',f'فندق {stars} نجوم',f'Hotel de {stars} estrellas'][j]
  # Keep the location and useful navigation rather than make unverified marketing claims.
  safeaddr=address[:100] if len(address)<=100 else address.rsplit(' ',1)[0][:100]
- out=[f'{name} : {typ.lower()} à Guéliz, Marrakech. {safeaddr}. Coordonnées et informations pratiques.',f'{name}: {typ.lower()} in Guéliz, Marrakech. {safeaddr}. Contact details and practical information.',f'{name}، {typ} في كيليز بمراكش. {safeaddr}. معلومات الاتصال والزيارة.',f'{name}: {typ.lower()} en Guéliz, Marrakech. {safeaddr}. Contacto e información práctica.'][j]
+ services=d.get('profileServices',[])
+ service=services[j] if len(services)==4 else ''
+ details='; '.join(x.strip() for x in re.split(r' • | · |; ',service)[:3] if x.strip())
+ out=[f'{name} : {typ.lower()} à Guéliz, Marrakech. {safeaddr}.',f'{name}: {typ.lower()} in Guéliz, Marrakech. {safeaddr}.',f'{name}، {typ} في كيليز بمراكش. {safeaddr}.',f'{name}: {typ.lower()} en Guéliz, Marrakech. {safeaddr}.'][j]
+ if details:
+  candidate=[f'{name}, {typ.lower()} à Guéliz, Marrakech. {details}.',f'{name}, {typ.lower()} in Guéliz, Marrakech. {details}.',f'{name}، {typ} في كيليز بمراكش. {details}.',f'{name}, {typ.lower()} en Guéliz, Marrakech. {details}.'][j]
+  if len(candidate)<=185:out=candidate
  if len(out)>185:return out[:182].rsplit(' ',1)[0].rstrip(' .,:;')+'…'
  return out
 def profile_title(d,j):
@@ -480,6 +489,8 @@ from smart_search import build as build_smart_search
 build_smart_search(ROOT,ORIGIN,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES,FEATURES,hotelinfo,DECISIONS,OFFERINGS,indexed,lastmod)
 from live_programmes import build as build_live_programmes
 build_live_programmes(ROOT,ORIGIN,read,write,data,new,indexed,graph,setgraph)
+from seo_quality import audit_apply
+audit_apply(indexed,read,write,graph,setgraph,data)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')

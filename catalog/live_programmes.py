@@ -76,8 +76,8 @@ def build(root,origin,read,write,data,new,indexed,graph,setgraph):
   for x in events:
    s=s.replace(f'<article class="nh-event" id="{x["id"]}"',f'<article class="nh-event" data-programme-category="{category(x)}" id="{x["id"]}"')
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/live-programmes.css?v=2"></head>',1).replace('</body>','<script src="/assets/live-programmes.js?v=2" defer></script></body>',1);
-  from whats_on import redesign,TITLE,LEAD
+  from whats_on import redesign,WHAT_TITLE,WHAT_DESC
   s=redesign(root,s,j,d,url);g=graph(s)
   for n in g["@graph"]:
-   if n.get("@type")=="CollectionPage":n["name"]=TITLE[j];n["description"]=LEAD[j]
+   if n.get("@type")=="CollectionPage":n["name"]=WHAT_TITLE[j];n["description"]=WHAT_DESC[j]
   write(h,setgraph(s,g))

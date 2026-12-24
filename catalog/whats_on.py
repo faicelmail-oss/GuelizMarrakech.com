@@ -6,8 +6,7 @@ import html,json,re
 from live_programmes import LABELS,active,HEAD,STALE
 HUBS=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/']
 LEAF=['evenement/','event/','hadath/','evento/']
-TITLE=['Que se passe-t-il à Guéliz ?','What’s on in Guéliz','ماذا يجري في كيليز؟','Qué pasa en Guéliz']
-LEAD=['Sorties, cinéma, expositions, rencontres, ouvertures et soirées à Marrakech. Retrouvez ce qui se passe à Guéliz et préparez votre prochaine sortie.','Find films, exhibitions, talks, new openings and special evenings across Guéliz, Marrakech. See what’s happening and plan your next outing.','السينما والمعارض واللقاءات والافتتاحات والسهرات في كيليز بمراكش. اكتشف ما يجري في الحي وخطط لخرجتك المقبلة.','Cine, exposiciones, encuentros, aperturas y noches especiales en Guéliz, Marrakech. Descubre qué está pasando y planifica tu próxima salida.']
+from seo_quality import WHAT_H1 as TITLE,WHAT_LEAD as LEAD,WHAT_TITLE,WHAT_DESC
 FEATURE=['À découvrir','In the spotlight','في الواجهة','Destacado']
 NOW=['En ce moment et bientôt','Happening now and coming up','الآن وقريباً','Ahora y próximamente']
 NEWS=['Nouveautés','Local updates','مستجدات','Novedades']
@@ -78,7 +77,7 @@ def redesign(root,s,j,d,url):
  s=s.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('<script src="/assets/live-programmes.js?v=2" defer></script>','')
  s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=1" defer></script></body>',1)
  # Match the title and description to genuinely broader coverage, not only exhibitions.
- s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(TITLE[j])+' | Guéliz Marrakech</title>',s,count=1)
- for attr,key,val in [('name','description',LEAD[j]),('property','og:title',TITLE[j]+' | Guéliz Marrakech'),('property','og:description',LEAD[j]),('name','twitter:title',TITLE[j]+' | Guéliz Marrakech'),('name','twitter:description',LEAD[j])]:
+ s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(WHAT_TITLE[j])+'</title>',s,count=1)
+ for attr,key,val in [('name','description',WHAT_DESC[j]),('property','og:title',WHAT_TITLE[j]),('property','og:description',WHAT_DESC[j]),('name','twitter:title',WHAT_TITLE[j]),('name','twitter:description',WHAT_DESC[j])]:
   s=re.sub(r'<meta '+attr+'="'+key+'" content="[^"]*">',lambda m:f'<meta {attr}="{key}" content="{e(val)}">',s,count=1)
  return s
