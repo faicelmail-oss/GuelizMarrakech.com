@@ -29,3 +29,6 @@
 @media(max-width:850px){.hd-home .quicknav{grid-template-columns:repeat(3,minmax(0,1fr))}.hd-home .category-hubs nav{grid-template-columns:repeat(3,minmax(0,1fr))}.hd-streets nav{grid-template-columns:repeat(2,minmax(0,1fr))}.full-footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 @media(max-width:550px){.hd-home .quicknav{gap:6px;margin:12px 0 17px}.hd-home .quicknav a{padding:7px 5px;font-size:.75rem;min-height:40px}.hd-home .quicknav a svg{width:18px;height:18px}.hd-home .category-hubs nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.hd-home .category-hubs nav .home-category-link{gap:8px;min-height:42px;padding:9px;font-size:.8rem}.home-category-link svg{width:20px;height:20px}.hd-streets nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.hd-streets nav a{font-size:.85rem;padding:10px}.hd-home #vivre .living-copy{display:block}.hd-home #vivre .living-copy h2{margin:8px 0}.hd-home #vivre .living-links{margin-top:12px}.full-footer .footer-main{gap:24px 12px}.full-footer .footer-brand{grid-column:1/-1}.full-footer .footer-main>div:not(.footer-brand){font-size:.86rem}}
 @media(prefers-reduced-motion:reduce){.hd-home .quicknav a{transition:none}}
+
+/* Suggestions must sit above the illustration, not behind it. */
+.hd-home .hero-autocomplete{z-index:25;isolation:auto}.hd-home .district-landmark-art{z-index:0}

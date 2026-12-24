@@ -72,4 +72,4 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   for x in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',old,re.S):
    if re.search(r'privacy|legal|terms|confidential|mentions|politica|shurut|khususia',x[0],re.I):extra.append(a(x[0],re.sub('<[^>]+>','',html.unescape(x[1]))))
   body=f'<footer class="foot full-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand">{brand[0]}<p>{e(l[14])}</p></div><div><strong>{e(l[4])}</strong>{links[0]}{links[1]}{links[2]}{links[3]}{links[4]}{links[5]}{a(DIR[j],l[3])}</div><div><strong>{e(l[5])}</strong>{links[9]}{links[10]}{links[11]}{a(AGENDA[j],l[7])}{a(NEWS[j],l[8])}</div><div><strong>{e(l[6])}</strong>{links[6]}{links[7]}{links[8]}{a(PATHS[j],l[11])}{a(ABOUT[j],l[9])}{"".join(extra)}{credits[0] if credits else a(HOME[j]+"#credits",l[10])}</div></div>{bottom[0] if bottom else ""}</div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=1"></head>',1);write(u,s)
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=2"></head>',1);write(u,s)
