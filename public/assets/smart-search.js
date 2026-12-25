@@ -10,13 +10,14 @@ const vocab={
 };
 Object.assign(vocab.feature,{
  nightclub_access:'nightclub|nightclubs|night club|night clubs|club|clubs|discotheque|discotheques|boite de nuit|boites de nuit|discoteca|discotecas|ناد ليلي|نوادي ليليه|ملهى ليلي|علب ليليه',
- dinner_show:'dinner show|dinner shows|diner spectacle|diners spectacles|cena con espectaculo|cenas con espectaculo|عشاء مع عرض|عشاء مع عروض|عشاء استعراضي',
+ dinner_show:'dinner show|dinner shows|diner spectacle|diners spectacles|cena con espectaculo|cena espectaculo|cenas con espectaculo|عشاء عرض|عشاء مع عرض|عشاء مع عروض|عشاء استعراضي',
  live_music:'live music|live bands|live band|musique live|musique en direct|concert|concerts|musica en directo|musica en vivo|موسيقى حيه|حفله موسيقيه|فرق موسيقيه',
  rooftop:'rooftop|rooftops|rooftop bar|rooftop bars|toit terrasse|bar en azotea|azotea|تراس على السطح|سطح',
  cocktail_bar:'cocktail bar|cocktail bars|cocktails|bar a cocktails|cocteleria|coctelerias|بار كوكتيل|كوكتيلات',
  wine_bar:'wine bar|wine bars|bar a vin|bars a vin|bar de vinos|حانه نبيذ|بار نبيذ',
  dj:'dj|djs|dj sets|dj set|soiree dj|دي جي|ديجي',karaoke:'karaoke|كاريوكي'
 });
+const yearEndRe=/\b(?:new year(?: s)?(?: eve)?|nye|reveillon(?! (?:de )?noel)|nochevieja|fin de ano|ano nuevo|nouvel an)\b|راس السنه|السنه الجديده/u;
 const eventIntentRe=/\b(?:what s on|whats on|things to do|events?|evenements?|agenda|eventos?)\b|الفعاليات|فعاليات|احداث/u;
 const dateWords={tonight:/\b(?:tonight|this evening|ce soir|esta noche)\b|الليله|هاد الليله/u,tomorrow:/\b(?:tomorrow|demain|manana)\b|غدا/u,today:/\b(?:today|aujourd hui|hoy)\b|اليوم/u};
 const stop=new Set(tokens('a an the i me my want need looking look find where is are can you for with in on at to of and or some place places please good best around near nearby close from us it would like at least what do there restaurant in gueliz marrakech guéliz marrakesh je veux cherche trouver ou un une des du de le la les l d et avec sans dans sur pour au aux près proche moi mon ma endroit qui quelle quel en a el la los las un una unos unas quiero buscar donde con cerca de mi para por y o lugar lugares en favor que es مكان اريد بغيت ابحث على عن في من الى مع بالقرب قريب لي انا واش فين شي ديال مراكش جليز'));
@@ -26,7 +27,7 @@ function fuzzy(a,b){if(a===b)return true;if(Math.min(a.length,b.length)<4)return
 vocab.kind={pharmacy:'pharmacy|pharmacie|farmacia|صيدليه',dentist:'dentist|dentiste|dentista|طبيب اسنان',clinic:'clinic|clinique|clinica|عياده',optician:'optician|opticien|optica|نظارات|بصريات',medicallab:'medical laboratory|laboratoire analyse|laboratorio medico|مختبر تحاليل',bookshop:'bookshop|bookstore|librairie|libreria|مكتبه',tailor:'tailor|tailleur|sastre|خياط',printshop:'print shop|printer|imprimerie|imprenta|مطبعه',bank:'bank|banque|banco|بنك',bakery:'bakery|boulangerie|panaderia|مخبزه',bakerycafe:'patisserie|pastry shop|pasteleria|حلويات',museum:'museum|musee|museo|متحف',gallery:'gallery|galerie|galeria|رواق|معرض',cinema:'cinema|سينما',theatre:'theatre|teatro|مسرح',gym:'gym|fitness|gimnasio|salle de sport|رياضه',spa:'spa|hammam|حمام',salon:'salon|coiffeur|hairdresser|peluqueria|حلاق',garden:'garden|jardin|حديقه',park:'park|parque|منتزه',furniture:'furniture|meubles|muebles|اثاث',shoestore:'shoe shop|chaussures|zapateria|احذيه',mall:'shopping mall|centre commercial|centro comercial|مركز تجاري',supermarket:'supermarket|supermarche|supermercado|سوبر ماركت',cowork:'coworking|cowork|عمل مشترك'};
 const terms=Object.entries(vocab).flatMap(([kind,obj])=>Object.entries(obj).flatMap(([code,s])=>s.split('|').map(v=>({kind,code,parts:tokens(v)})))).sort((a,b)=>b.parts.length-a.parts.length||(({kind:0,feature:1,cuisine:2,category:3}[a.kind]??4)-({kind:0,feature:1,cuisine:2,category:3}[b.kind]??4)));
 function parse(q){
- let cleaned=normalize(q),when=null;for(const [k,re] of Object.entries(dateWords))if(re.test(cleaned)){when=k;cleaned=cleaned.replace(re,' ');break}let wantEvents=!!when||eventIntentRe.test(cleaned);cleaned=cleaned.replace(eventIntentRe,' ');let arr=tokens(cleaned.replace(/\bnear my (?:riad|hotel)\b|\bpres de mon (?:riad|hotel)\b/g,'nearby')), used=new Set, groups={category:[],kind:[],cuisine:[],feature:[],excluded:[]}, near=/(\bnear me\b|\bnearby\b|\bnear my (?:riad|hotel)\b|\bpres de moi\b|\bproche de moi\b|\bpres de mon (?:riad|hotel)\b|\bcerca de mi\b|بالقرب مني|قريب مني)/u.test(normalize(q)), star=null,live=/\b(open now|ouvert maintenant|abierto ahora)\b|مفتوح الان/u.test(normalize(q));
+ let cleaned=normalize(q),when=null;for(const [k,re] of Object.entries(dateWords))if(re.test(cleaned)){when=k;cleaned=cleaned.replace(re,' ');break}const yearEnd=yearEndRe.test(cleaned);let wantEvents=!!when||yearEnd||eventIntentRe.test(cleaned);if(yearEnd)cleaned=cleaned.replace(yearEndRe,' ').replace(/حفله|احتفال/g,' ');cleaned=cleaned.replace(eventIntentRe,' ');let arr=tokens(cleaned.replace(/\bnear my (?:riad|hotel)\b|\bpres de mon (?:riad|hotel)\b/g,'nearby')), used=new Set, groups={category:[],kind:[],cuisine:[],feature:[],excluded:[]}, near=/(\bnear me\b|\bnearby\b|\bnear my (?:riad|hotel)\b|\bpres de moi\b|\bproche de moi\b|\bpres de mon (?:riad|hotel)\b|\bcerca de mi\b|بالقرب مني|قريب مني)/u.test(normalize(q)), star=null,live=/\b(open now|ouvert maintenant|abierto ahora)\b|مفتوح الان/u.test(normalize(q));
  const n=normalize(q).match(/\b([1-5])\s*(?:stars?|etoiles?|estrellas?)\b|([1-5])\s*نجوم/u);if(n)star=Number(n[1]||n[2]);
  const neg=new Set(['not','without','sans','sin','لا','بدون']);
  for(let i=0;i<arr.length;i++){
@@ -39,7 +40,7 @@ function parse(q){
   for(let k=0;k<f.parts.length;k++)used.add(i+k);if(excluded)used.add(i-1)
  }
  let rest=arr.filter((w,i)=>!used.has(i)&&!stop.has(w)&&!['no','not','without','sin','بدون','لا','open','now','ouvert','maintenant','abierto','ahora','مفتوح','الان','star','stars','etoile','etoiles','estrellas','نجوم'].includes(w)&&!(star&&String(star)===w));
- return {...groups,terms:[...new Set(rest)],near,star,live,when,wantEvents}
+ return {...groups,terms:[...new Set(rest)],near,star,live,when,wantEvents,yearEnd}
 }
 function km(a,b){const rad=x=>x*Math.PI/180;const dlat=rad(a[0]-b[0]),dlon=rad(a[1]-b[1]);const h=Math.sin(dlat/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(dlon/2)**2;return 6371*2*Math.asin(Math.min(1,Math.sqrt(h)))}
 function localClock(now=new Date()){
@@ -56,6 +57,7 @@ function searchEvents(index,q,p,clock=localClock()){
  if(p.excluded.length||p.live||p.star||p.cuisine.length||p.kind.length||p.near)return [];
  const relevant=p.wantEvents||p.category.includes('night')||p.feature.some(x=>['nightclub_access','live_music','dinner_show','rooftop','dj'].includes(x));
  return source.filter(e=>{
+  if(p.yearEnd&&!/nye|new-year|sultanoel/.test(e.id)&&!yearEndRe.test(normalize([e.id,...(Array.isArray(e.title)?e.title:[e.title])].join(' ')))&&e.id!=='four-seasons-zest-sundown-20261231')return false;
   if(e.end<clock.date||(e.end===clock.date&&e.endTime&&Number(e.endTime.slice(0,2))*60+Number(e.endTime.slice(3,5))<=clock.minute))return false;
   const exact=(Array.isArray(e.title)?e.title:[e.title]).some(t=>normalize(t)===clean)||normalize(e.id)===clean;
   if(!relevant&&!exact)return false;
@@ -66,7 +68,7 @@ function searchEvents(index,q,p,clock=localClock()){
   if(!exact){
    const cats=[e.category];if(e.nightlife||(evening&&(e.category==='night'||e.type==='FoodEvent')))cats.push('night');if(e.type==='FoodEvent')cats.push('restaurant');if(e.type==='ExhibitionEvent'||e.type==='ComedyEvent'||e.type==='MusicEvent')cats.push('culture');
    if(p.category.length&&!p.category.some(c=>cats.includes(c)))return false;
-   if(p.feature.some(x=>!e.features.includes(x)))return false;
+   if(p.feature.some(x=>!e.features.includes(x)&&!(x==='dinner'&&e.type==='FoodEvent')))return false;
    const hay=tokens([e.id,e.venue,...(Array.isArray(e.title)?e.title:[e.title]),...(Array.isArray(e.description)?e.description:[e.description])].join(' '));
    if(p.terms.some(x=>!hay.some(y=>fuzzy(x,y))))return false;
   }
@@ -75,7 +77,8 @@ function searchEvents(index,q,p,clock=localClock()){
 }
 function search(index,q,origin,clock=localClock()){
  const p=parse(q), clean=normalize(q), rows=index.rows;
- const exactName=rows.filter(r=>normalize(r.name)===clean||normalize(r.slug)===clean);
+ const compactName=x=>normalize(String(x).replace(/[’']/g,''));
+ const exactName=rows.filter(r=>normalize(r.name)===clean||normalize(r.slug)===clean||(/[’']/.test(r.name)&&compactName(q).length>=4&&((compactName(r.name)===compactName(q))||((compactName(r.name)+' ').startsWith(compactName(q)+' ')&&compactName(r.name).split(' ')[0]===compactName(q).split(' ')[0]&&/[’']/.test(r.name.split(' ')[0])))));
  if(exactName.length){return {p,exact:exactName.map(r=>({...r,score:100,matches:[],missing:[],distance:origin&&r.coord?km(origin,r.coord):null})),other:[]}}
  const score=rows.map(r=>{
   const name=tokens(r.name), hay=tokens([r.name,r.address,r.labels.join(' '),r.text.flat().join(' ')].join(' '));

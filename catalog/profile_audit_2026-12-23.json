@@ -4112,6 +4112,85 @@
       "gaps": [
         "ARIH lists four-star classification, same reservation number as operator. No rates, day-pass availability, public spa access or airport-transfer prices inferred."
       ]
+    },
+    {
+      "name": "Four Seasons Resort Marrakech",
+      "slug": "four-seasons-resort-marrakech",
+      "sourceUrls": [
+        "https://www.fourseasons.com/marrakech/",
+        "https://www.fourseasons.com/marrakech/accommodations/",
+        "https://www.fourseasons.com/marrakech/services-and-amenities/",
+        "https://www.fourseasons.com/marrakech/services-and-amenities/family/",
+        "https://www.fourseasons.com/marrakech/meetings-and-events/meetings/",
+        "https://api.openstreetmap.org/api/0.6/way/253315643/full.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "Five-star classification advertised by Four Seasons; no independent government certificate, current room count, public pool access or general prices inferred."
+      ]
+    },
+    {
+      "name": "Novotel Marrakech Hivernage",
+      "slug": "novotel-marrakech-hivernage",
+      "sourceUrls": [
+        "https://all.accor.com/hotel/6218/index.en.shtml",
+        "https://arihmarrakechsafi.com/hotel/novotel-marrakech/",
+        "https://all.accor.com/hotel/6218/index.fr.shtml",
+        "https://api.openstreetmap.org/api/0.6/way/320221167/full.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "ARIH four-star; official GPS, accessible room count and shuttle conditions. No guessed public pool access, room rates or exact occupancy."
+      ]
+    },
+    {
+      "name": "Hôtel El Andalous Lounge & Spa",
+      "slug": "hotel-el-andalous-lounge-spa",
+      "sourceUrls": [
+        "https://www.elandalous-marrakech.com/",
+        "https://arihmarrakechsafi.com/hotel/el-andalous/",
+        "https://www.elandalous-marrakech.com/en/hotel-services/",
+        "https://secure2.e-gdscloud.com/elandalousloungespahotel/shoppingcart/hoteldetails.aspx?hotelid=15",
+        "https://api.openstreetmap.org/api/0.6/way/324752496/full.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "Four-star ARIH. Operator schedules may vary; no promise of non-resident access. Official named map link verified against footprint; exact hotel entrance not surveyed."
+      ]
+    },
+    {
+      "name": "Hôtel Meriem",
+      "slug": "hotel-meriem",
+      "sourceUrls": [
+        "https://www.hotelmeriem-marrakech.com/EN/hotel.html",
+        "https://arihmarrakechsafi.com/categories/hotel-4-etoiles/?city=marrakech",
+        "https://www.hotelmeriem-marrakech.com/EN/contact-and-map.html",
+        "https://www.hotelmeriem-marrakech.com/EN/services.html",
+        "https://www.hotelmeriem-marrakech.com/EN/rooms.html",
+        "https://api.openstreetmap.org/api/0.6/node/13360558793.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "Regional hotel association lists Meriem among 4-star hotels; operator rooms page contradicts number of suites (7/8), omit precise count; parking conditions conflict, no free parking claim; avoid stale offer."
+      ]
+    },
+    {
+      "name": "Bazz’art Restaurant Marrakech",
+      "slug": "bazzart-restaurant-marrakech",
+      "sourceUrls": [
+        "https://all.accor.com/hotel/6218/index.en.shtml",
+        "https://all.accor.com/hotel/6218/index.fr.shtml",
+        "https://arihmarrakechsafi.com/hotel/novotel-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "Official Accor restaurant listing confirms international menus and hours. Shared hotel property map point, no prices or menu specifics inferred. No mixing with separate lounge bar."
+      ]
     }
   ]
 }

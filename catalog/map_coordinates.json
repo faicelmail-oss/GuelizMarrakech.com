@@ -1243,5 +1243,45 @@
     ],
     "source": "Official contact page's named destination URL exact location (!3d31.628289!4d-8.0062242), corroborated by GeoNames ID 9884732 within 7 m.",
     "verifiedDate": "2026-12-26"
+  },
+  "Four Seasons Resort Marrakech": {
+    "coordinates": [
+      31.61982458,
+      -8.01732967
+    ],
+    "source": "Centroid of current named Four Seasons OSM resort property way 253315643, official hotel address/website and operator matched; property reference, not surveyed entrance.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Novotel Marrakech Hivernage": {
+    "coordinates": [
+      31.622722,
+      -8.002278
+    ],
+    "source": "Accor publishes exact GPS and named map; named historic Suite Novotel hotel building way 320221167 corroborates property identity and location.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Hôtel El Andalous Lounge & Spa": {
+    "coordinates": [
+      31.6205769,
+      -8.0071487
+    ],
+    "source": "Operator website named destination URL exact location, corroborated by mapped hotel building OpenStreetMap way 324752496.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Hôtel Meriem": {
+    "coordinates": [
+      31.63171893,
+      -8.01419433
+    ],
+    "source": "Official hotel contact and map place:latitude/longitude and map marker, verified named OSM Meriem node 13360558793 within 7 m.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Bazz’art Restaurant Marrakech": {
+    "coordinates": [
+      31.622722,
+      -8.002278
+    ],
+    "source": "Official Accor hotel GPS shared property point for named on-site restaurant; not a separate entrance coordinate.",
+    "verifiedDate": "2026-12-26"
   }
 }

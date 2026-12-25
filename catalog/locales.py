@@ -14,6 +14,7 @@ GROUPS={
 T={
 'moroccan':('food','Restaurant','Restaurant marocain|Moroccan restaurant|مطعم مغربي|Restaurante marroquí','Cuisine marocaine|Moroccan cooking|المطبخ المغربي|Cocina marroquí'),
 'fusion':('food','Restaurant','Restaurant fusion|Fusion restaurant|مطعم بمطبخ متنوع|Restaurante fusión','Cuisine fusion|Fusion cuisine|أطباق تجمع مطابخ مختلفة|Cocina fusión'),
+'international':('food','Restaurant','Restaurant international|International restaurant|مطعم عالمي|Restaurante internacional','Cuisine internationale|International cuisine|مطبخ عالمي|Cocina internacional'),
 'brasserie':('food','Restaurant','Brasserie|Brasserie|مطعم بطابع البراسري|Brasserie','Restauration à table|Sit-down dining|وجبات في المطعم|Servicio de mesa'),
 'french':('food','Restaurant','Restaurant français|French restaurant|مطعم فرنسي|Restaurante francés','Cuisine française|French cooking|المطبخ الفرنسي|Cocina francesa'),
 'cafe':('food','CafeOrCoffeeShop','Café-restaurant|Café & restaurant|مقهى ومطعم|Cafetería y restaurante','Café • restauration|Coffee • meals|قهوة • وجبات|Café • comidas'),

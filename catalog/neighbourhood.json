@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "street": {
     "sources": [
       "https://www.rahmouni.ma/fondation/",
@@ -726,6 +726,18 @@
         "Check Meydene’s official box office for seating category, admission rules and availability. The local showtime is the time listed in the program.",
         "راجع منصة تذاكر ميدين الرسمية لمعرفة فئة المقعد وشروط الدخول والتوفر. التوقيت المحلي للعرض هو المعلن في البرنامج.",
         "Consulta la taquilla oficial de Meydene para elegir la localidad y comprobar las condiciones de entrada y disponibilidad. La hora local es la anunciada en la programación."
+      ]
+    },
+    "four-seasons": {
+      "name": "Four Seasons Resort Marrakech",
+      "slug": "four-seasons-resort-marrakech",
+      "address": "1 boulevard de la Ménara, Hivernage, Marrakech",
+      "officialProgramme": "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+      "practical": [
+        "Renseignements et réservation directement auprès du resort : +212 524 359 200. Confirmez disponibilités, horaires exacts, accès des personnes non hébergées et conditions de paiement.",
+        "Contact the resort directly at +212 524 359 200 to request reservations. Confirm availability, exact timings, non-resident access and payment terms.",
+        "المعلومات والحجز مباشرة لدى المنتجع: +212 524 359 200. أكد التوفر والتوقيت وشروط دخول غير النزلاء والدفع.",
+        "Información y reservas directamente con el resort: +212 524 359 200. Confirma disponibilidad, horarios exactos, acceso de no alojados y condiciones de pago."
       ]
     }
   },
@@ -4980,6 +4992,200 @@
         "راني قباج بميدين: عرض 22 يناير",
         "Rhany en privé: espectáculo en Meydene, 22 de enero"
       ]
+    },
+    {
+      "id": "four-seasons-gala-nye-2027",
+      "venue": "four-seasons",
+      "title": [
+        "Réveillon 2027 : dîner de gala à Inara et Quattro",
+        "2027 New Year’s Eve Gala at Inara and Quattro",
+        "عشاء رأس السنة 2027 في إنارا وكواترو",
+        "Gala de Nochevieja 2027 en Inara y Quattro"
+      ],
+      "metaTitle": [
+        "Réveillon 2027 : dîner de gala à Inara et Quattro · Four Seasons Marrakech",
+        "2027 New Year’s Eve Gala at Inara and Quattro · Four Seasons Marrakech",
+        "عشاء رأس السنة 2027 في إنارا وكواترو · Four Seasons Marrakech",
+        "Gala de Nochevieja 2027 en Inara y Quattro · Four Seasons Marrakech"
+      ],
+      "artist": [
+        "Dîner et musique live",
+        "Dinner and live music",
+        "عشاء وموسيقى حية",
+        "Cena y música en directo"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.fourseasons.com/marrakech/dining/menus/new-years-eve-gala-dinner/",
+      "description": [
+        "Le 31 décembre, Four Seasons Marrakech organise son dîner de gala à Inara et Quattro avec musique live et passage à minuit. Menu annoncé à 4 200 MAD par personne, une coupe de champagne incluse.",
+        "On December 31, Four Seasons Marrakech hosts a gala at Inara and Quattro with live music and a midnight celebration. The published menu is MAD 4,200 per person including one glass of champagne.",
+        "ينظم فور سيزونز مراكش يوم 31 دجنبر عشاء احتفالياً في إنارا وكواترو مع موسيقى حية واحتفال منتصف الليل. السعر المعلن 4200 درهم للشخص، مع كأس شامبانيا.",
+        "El 31 de diciembre, Four Seasons Marrakech celebra su gala en Inara y Quattro con música en directo y celebración de medianoche. Menú anunciado: 4.200 MAD por persona con una copa de champán."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu officiel propose une succession de poissons, fruits de mer, bœuf à la truffe et dessert chocolaté ; options végétariennes annoncées. Consultez le menu intégral sur le site du resort.",
+            "Le programme festif confirme la musique et la célébration après minuit. L’heure de début exacte et les autres boissons ne sont pas précisées dans le menu tarifé ; demandez les modalités directement."
+          ],
+          [
+            "The published menu features several seafood courses, truffled beef and a chocolate dessert; vegetarian options are available. Consult the complete menu on the resort’s site.",
+            "The seasonal program confirms live music and celebrations past midnight. The priced menu does not specify the exact start or other beverage inclusions; confirm with the resort."
+          ],
+          [
+            "تتضمن القائمة الرسمية أطباقاً من السمك والمأكولات البحرية ولحم البقر بالكمأة وتحلية الشوكولاتة، مع خيارات نباتية. راجع القائمة الكاملة على موقع المنتجع.",
+            "يؤكد البرنامج الموسيقى والاحتفال بعد منتصف الليل. لا تحدد القائمة المسعرة وقت البداية بالضبط ولا المشروبات الأخرى المشمولة؛ أكد ذلك مباشرة."
+          ],
+          [
+            "El menú publicado incluye platos de pescado y marisco, ternera con trufa y postre de chocolate; hay opciones vegetarianas. Consulta el menú completo en la web del resort.",
+            "El programa confirma música y celebración pasada la medianoche. El menú con precio no precisa hora exacta de inicio ni otras bebidas incluidas; confirmar directamente."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.fourseasons.com/marrakech/dining/menus/new-years-eve-gala-dinner/",
+        "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+        "https://press.fourseasons.com/marrakech/hotel-news/2026/festive-season/"
+      ],
+      "sourceLabel": [
+        "Programme officiel et réservation",
+        "Official program and reservations",
+        "البرنامج الرسمي والحجز",
+        "Programa oficial y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Four Seasons Resort Marrakech",
+      "lowPrice": 4200,
+      "currency": "MAD"
+    },
+    {
+      "id": "four-seasons-kids-nye-2027",
+      "venue": "four-seasons",
+      "title": [
+        "Réveillon des enfants au Four Seasons",
+        "Four Seasons Kids’ New Year’s Eve Party",
+        "احتفال الأطفال برأس السنة في فور سيزونز",
+        "Fiesta infantil de Nochevieja en Four Seasons"
+      ],
+      "metaTitle": [
+        "Réveillon des enfants au Four Seasons · Four Seasons Marrakech",
+        "Four Seasons Kids’ New Year’s Eve Party · Four Seasons Marrakech",
+        "احتفال الأطفال برأس السنة في فور سيزونز · Four Seasons Marrakech",
+        "Fiesta infantil de Nochevieja en Four Seasons · Four Seasons Marrakech"
+      ],
+      "artist": [
+        "Dîner, jeux et animations pour enfants",
+        "Children’s dinner, games and entertainment",
+        "عشاء وألعاب وأنشطة للأطفال",
+        "Cena, juegos y animación infantil"
+      ],
+      "type": "Event",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+      "description": [
+        "Le resort annonce une fête de réveillon pour enfants et adolescents le 31 décembre au Young Adult Centre, avec dîner, jeux et animations. Tarif publié : 750 MAD par enfant.",
+        "The resort announces a December 31 celebration for children and teenagers at its Young Adult Centre, with dinner, games and entertainment. Advertised price: MAD 750 per child.",
+        "يعلن المنتجع عن احتفال للأطفال والمراهقين يوم 31 دجنبر في مركز الشباب مع عشاء وألعاب وأنشطة. السعر المعلن 750 درهماً للطفل.",
+        "El resort anuncia una fiesta el 31 de diciembre para niños y adolescentes en el Young Adult Centre, con cena, juegos y animación. Precio anunciado: 750 MAD por niño."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le site distingue cette soirée du gala des adultes. Les âges admissibles, heures et modalités d’encadrement de cette soirée spéciale ne sont pas publiés ; confirmez-les avant réservation.",
+            "Le resort propose par ailleurs un service de garde d’enfants sur demande préalable. Ne présumez pas qu’il soit inclus dans le tarif de la fête."
+          ],
+          [
+            "This party is separate from the adult gala. The special event’s exact age limits, hours and supervision arrangements are not published; confirm them before booking.",
+            "The resort separately offers babysitting by advance request; do not assume it is included in the party price."
+          ],
+          [
+            "الحفل منفصل عن سهرة الكبار. لم تعلن الأعمار المقبولة والمواعيد وشروط الإشراف الخاصة بهذه الليلة؛ أكدها قبل الحجز.",
+            "يوفر المنتجع خدمة رعاية الأطفال عند الطلب المسبق بشكل منفصل؛ لا تفترض أنها مشمولة بسعر الاحتفال."
+          ],
+          [
+            "La fiesta es distinta de la gala de adultos. No se publican las edades admitidas, horarios ni condiciones de supervisión de la celebración especial; confirmar antes de reservar.",
+            "El resort ofrece por separado cuidado infantil previa solicitud; no asumir que esté incluido en el precio de la fiesta."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+        "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+        "https://press.fourseasons.com/marrakech/hotel-news/2026/festive-season/"
+      ],
+      "sourceLabel": [
+        "Programme officiel et réservation",
+        "Official program and reservations",
+        "البرنامج الرسمي والحجز",
+        "Programa oficial y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Four Seasons Resort Marrakech",
+      "lowPrice": 750,
+      "currency": "MAD"
+    },
+    {
+      "id": "four-seasons-zest-sundown-20261231",
+      "venue": "four-seasons",
+      "title": [
+        "Sundown : dernier coucher de soleil de 2026 à Zest",
+        "Sundown: Last Sunset of 2026 at Zest",
+        "Sundown: آخر غروب شمس لعام 2026 في زيست",
+        "Sundown: Última puesta de sol de 2026 en Zest"
+      ],
+      "metaTitle": [
+        "Sundown : dernier coucher de soleil de 2026 à Zest · Four Seasons Marrakech",
+        "Sundown: Last Sunset of 2026 at Zest · Four Seasons Marrakech",
+        "Sundown: آخر غروب شمس لعام 2026 في زيست · Four Seasons Marrakech",
+        "Sundown: Última puesta de sol de 2026 en Zest · Four Seasons Marrakech"
+      ],
+      "artist": [
+        "Rooftop et apéritif de fin d’année",
+        "Rooftop pre-celebration drinks",
+        "أمسية على السطح قبل احتفال رأس السنة",
+        "Azotea y aperitivo de fin de año"
+      ],
+      "type": "Event",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+      "description": [
+        "Le programme festif du Four Seasons annonce Sundown au Zest Rooftop Lounge le 31 décembre, un rendez-vous autour du dernier coucher de soleil de l’année avant les festivités.",
+        "Four Seasons’ festive program announces Sundown at Zest Rooftop Lounge on December 31, for pre-celebration drinks around the year’s final sunset.",
+        "يعلن البرنامج الاحتفالي لفور سيزونز عن Sundown يوم 31 دجنبر في زيست لاونج فوق السطح، حول آخر غروب شمس في السنة قبل الاحتفالات.",
+        "El programa festivo de Four Seasons anuncia Sundown en Zest Rooftop Lounge el 31 de diciembre, un encuentro en torno a la última puesta de sol del año antes de la celebración."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Zest donne sur les jardins et l’Atlas. Le programme confirme la date mais ne fixe ni horaire exact ni tarif. Demandez les conditions d’accès et si la réservation est distincte du gala."
+          ],
+          [
+            "Zest overlooks the gardens and Atlas Mountains. The program confirms the date but does not publish an exact time or price; check access and whether it is booked separately from the gala."
+          ],
+          [
+            "يطل زيست على الحدائق والأطلس. يؤكد البرنامج التاريخ فقط دون ساعة محددة أو سعر؛ استفسر عن شروط الدخول وما إذا كان الحجز منفصلاً عن العشاء."
+          ],
+          [
+            "Zest tiene vistas a jardines y al Atlas. El programa confirma la fecha sin hora exacta ni precio; consultar acceso y si requiere reserva aparte de la gala."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.fourseasons.com/marrakech/seasonal/new-year/",
+        "https://press.fourseasons.com/marrakech/hotel-news/2026/festive-season/"
+      ],
+      "sourceLabel": [
+        "Programme officiel et réservation",
+        "Official program and reservations",
+        "البرنامج الرسمي والحجز",
+        "Programa oficial y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Four Seasons Resort Marrakech"
     }
   ],
   "sources": [
