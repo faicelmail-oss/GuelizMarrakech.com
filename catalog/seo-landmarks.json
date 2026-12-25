@@ -1016,6 +1016,24 @@
       ],
       "source": "Named Marrakech branch exact public coordinates https://rentechdigital.com/smartscraper/business-report-details/morocco/list-of-art-galleries-in-marrakesh-safi match official street number 64 and phone ending 9936 https://www.lagalerie38.com/contact/; official map names this specific Marrakech branch and is centered on identical latitude but horizontally shifted viewport. Coordinates used are the named point, not the embed viewport.",
       "verifiedDate": "2026-12-25"
+    },
+    "UPRINT Guéliz": {
+      "coordinates": [
+        31.6373268,
+        -8.0193275
+      ],
+      "source": "Named explicit destination https://www.google.com/maps/dir/?api=1&destination=31.6373268%2C-8.0193275 on https://citybook.ma/marrakech/imprimerie/uprint-1 with matching official phone +212524423186 and Residence Miramas address https://uprint.ma/votre-imprimeur-a-marrakech; corroboration named Waze https://www.waze.com/fr/live-map/directions/ma/marrakesh-safi/marrakesh/uprint?to=place.ChIJjbcas5Durw0RrAQmy_2sOP8.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "Lalla": {
+      "coordinates": [
+        31.6341004,
+        -8.0144898
+      ],
+      "source": "Named precise coordinates, exact matching street number and phone https://www.communesmaroc.com/fr/ville/marrakech/place/view/lalla-marrakech; official Guéliz boutique address 35 Bd El Mansour Eddahbi and +212 524 44 72 23 https://shoplalla.com/ (distinct from Sidi Ghanem office).",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
     }
   },
   "landmarks": [
