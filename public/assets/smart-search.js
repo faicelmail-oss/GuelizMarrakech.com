@@ -94,11 +94,18 @@ function search(index,q,origin,clock=localClock()){
  const compare=(a,b)=>{if(origin&&a.distance!=null&&b.distance!=null&&a.distance!==b.distance)return a.distance-b.distance;if(origin&&a.distance!=null&&b.distance==null)return -1;if(origin&&a.distance==null&&b.distance!=null)return 1;return b.score-a.score||a.name.localeCompare(b.name)};
  return {p,exact:score.filter(r=>r.required===r.matched).sort(compare),other:score.filter(r=>r.required!==r.matched).sort((a,b)=>b.matched-a.matched||b.score-a.score||compare(a,b)).slice(0,8)}
 }
-if(typeof module!=='undefined'&&module.exports){module.exports={normalize,parse,search,km,localClock,scheduledOpen,searchEvents};return}
+// The homepage's structured experience filters select exactly the same reviewed rows in full results.
+function experienceResults(index,preset,origin,clock){
+ const ids=new Set(preset.slugs),p={when:preset.kind==='tonight'?'tonight':null,nightlife:true,category:['night'],feature:[],kind:[],cuisine:[],excluded:[],terms:[],near:false,live:false,star:null,wantEvents:preset.kind==='tonight'};
+ const exact=index.rows.filter(r=>ids.has(r.slug)).map(r=>({...r,matches:[],missing:[],distance:origin&&r.coord?km(origin,r.coord):null})).sort((a,b)=>a.distance!=null&&b.distance!=null?a.distance-b.distance:a.name.localeCompare(b.name));
+ const events=p.when?searchEvents(index,'nightlife tonight',p,clock):[];
+ return {p,exact,other:[],events};
+}
+if(typeof module!=='undefined'&&module.exports){module.exports={normalize,parse,search,km,localClock,scheduledOpen,searchEvents,experienceResults};return}
 const init=async()=>{
  const form=document.querySelector('#smart-form');if(!form)return;const u=JSON.parse(document.querySelector('#smart-ui').textContent),lang=document.documentElement.lang,j=['fr','en','ar','es'].indexOf(lang);
  const $=s=>document.querySelector(s),query=$('#smart-query'),result=$('#smart-results'),status=$('#smart-status'),near=$('#smart-near'),start=$('#smart-start'),locStatus=$('#smart-location-status'),clear=$('#smart-clear'),origins=$('#smart-origins');
- let index,point=null,originLabel='',points=[],last='',ignoreTypedOrigin='',autoOrigin=false;
+ let index,point=null,originLabel='',points=[],last='',ignoreTypedOrigin='',autoOrigin=false,experience=null,initialPhrase='';
  function el(tag,text,cls){let n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
  function a(text,link){const n=el('a',text);n.href=link;return n}
  const extraUI={
@@ -122,7 +129,7 @@ const init=async()=>{
   main.append(h,el('p',ev.venue,'smart-note'),el('p',Array.isArray(ev.description)?ev.description[j]||ev.description[0]||'':ev.description||''));
   action.append(a(extraUI[5],ev.urls[j]||ev.urls[0]));out.append(main,action);return out;
  }
- function run(q){last=q;result.replaceChildren();if(!index){status.textContent=u[18];return}if(!q.trim()){status.textContent=u[18];return}let phrase=q;const nearMatch=normalize(q).match(/^(.*?)\b(?:near|close to|pres de|proche de|cerca de|junto a)\s+(.+)$/u)||normalize(q).match(/^(.*?)(?:بالقرب من|قريب من)\s+(.+)$/u);if(autoOrigin){point=null;originLabel='';start.value='';locStatus.textContent='';clear.hidden=true;autoOrigin=false}if(nearMatch&&ignoreTypedOrigin!==q){const target=nearMatch[2], candidates=points.filter(p=>normalize(p.n)===target||(p.a||[]).some(a=>normalize(a)===target));if(candidates.length===1){const p=candidates[0];point=p.c;originLabel=p.n;locStatus.textContent=p.n;start.value=p.n;clear.hidden=false;autoOrigin=true;phrase=nearMatch[1]+' nearby'}}const clock=localClock(),r=search(index,phrase,point,clock),events=searchEvents(index,phrase,r.p,clock);status.textContent=r.exact.length&&!r.p.when?u[7]+' ('+r.exact.length+')':events.length?'':r.p.when?extraUI[4]:u[9];
+ function run(q){last=q;result.replaceChildren();if(!index){status.textContent=u[18];return}if(!q.trim()){status.textContent=u[18];return}let phrase=q;const nearMatch=normalize(q).match(/^(.*?)\b(?:near|close to|pres de|proche de|cerca de|junto a)\s+(.+)$/u)||normalize(q).match(/^(.*?)(?:بالقرب من|قريب من)\s+(.+)$/u);if(autoOrigin){point=null;originLabel='';start.value='';locStatus.textContent='';clear.hidden=true;autoOrigin=false}if(nearMatch&&ignoreTypedOrigin!==q){const target=nearMatch[2], candidates=points.filter(p=>normalize(p.n)===target||(p.a||[]).some(a=>normalize(a)===target));if(candidates.length===1){const p=candidates[0];point=p.c;originLabel=p.n;locStatus.textContent=p.n;start.value=p.n;clear.hidden=false;autoOrigin=true;phrase=nearMatch[1]+' nearby'}}const clock=localClock(),preset=experience&&q===initialPhrase?experience:null,r=preset?experienceResults(index,preset,point,clock):search(index,phrase,point,clock),events=preset?r.events:searchEvents(index,phrase,r.p,clock);status.textContent=r.exact.length&&!r.p.when?u[7]+' ('+r.exact.length+')':events.length?'':r.p.when?extraUI[4]:u[9];
  if(events.length){result.append(el('h2',extraUI[0]+' ('+events.length+')'));events.forEach(ev=>result.append(renderEvent(ev)))}
  else if(r.p.when&&r.exact.length)result.append(el('p',extraUI[4],'smart-note'));
  if(r.p.live)result.append(el('p',extraUI[3],'smart-note'));
@@ -135,7 +142,7 @@ const init=async()=>{
  near.addEventListener('click',()=>{if(!navigator.geolocation){locStatus.textContent=u[12];return}near.disabled=true;navigator.geolocation.getCurrentPosition(pos=>{near.disabled=false;setPoint([pos.coords.latitude,pos.coords.longitude],u[11])},()=>{near.disabled=false;locStatus.textContent=u[12]},{enableHighAccuracy:false,timeout:10000,maximumAge:60000})});
  let typing;form.addEventListener('submit',e=>{e.preventDefault();clearTimeout(typing);run(query.value);});query.addEventListener('input',()=>{clearTimeout(typing);typing=setTimeout(()=>run(query.value),250)});
  start.addEventListener('change',()=>{const v=normalize(start.value),p=points.find(p=>normalize(p.n)===v||(p.a||[]).some(a=>normalize(a)===v));if(p)setPoint(p.c,p.n);else if(v)locStatus.textContent=u[12]});
- try{const rr=await fetch('/assets/gueliz-search-index.json',{credentials:'omit'});index=await rr.json();const data=await fetch('/assets/journey-origins.json',{credentials:'omit'}).then(r=>r.json()).catch(()=>({points:[]}));points=[...data.points,...index.rows.filter(r=>r.coord).map(r=>({n:r.name,c:r.coord,a:[]}))];for(const p of points){const o=el('option');o.value=p.n;origins.append(o)}const q=new URLSearchParams(location.search).get('q');if(q)query.value=q.slice(0,240);if(query.value)run(query.value)}catch(e){status.textContent=u[9]}
+ try{const rr=await fetch('/assets/gueliz-search-index.json',{credentials:'omit'});index=await rr.json();const data=await fetch('/assets/journey-origins.json',{credentials:'omit'}).then(r=>r.json()).catch(()=>({points:[]}));points=[...data.points,...index.rows.filter(r=>r.coord).map(r=>({n:r.name,c:r.coord,a:[]}))];for(const p of points){const o=el('option');o.value=p.n;origins.append(o)}const params=new URLSearchParams(location.search),q=params.get('q'),code=params.get('experience');if(q)query.value=q.slice(0,240);initialPhrase=query.value;if(code&&/^f[0-3]-\d{1,2}$/.test(code)){try{const all=await fetch('/assets/gueliz-experience-index.json',{credentials:'omit'}).then(r=>r.json());experience=all[code]||null}catch(e){experience=null}}if(query.value)run(query.value)}catch(e){status.textContent=u[9]}
 };
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
