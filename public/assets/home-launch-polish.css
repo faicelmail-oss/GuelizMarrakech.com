@@ -113,3 +113,30 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
  .hd-home .district-hero .map-wrap #map{height:clamp(300px,78vw,390px)}
  .hd-home .illustrated-hero .district-landmark-art img{max-height:290px;object-fit:contain;object-position:center bottom}
 }
+
+/* Desktop masthead: a compact, above-the-fold neighborhood introduction.
+   Tablet/mobile keep their existing proportions. The geographic map never changes. */
+@media(min-width:1000px){
+ .hd-home .hero.district-hero.illustrated-hero{align-items:start;gap:22px}
+ .hd-home .district-hero .map-wrap #map{height:clamp(290px,25vw,340px);min-height:0}
+ .hd-home .illustrated-hero .hero-copy{padding-block-start:8px}
+ .hd-home .illustrated-hero .hero-copy h1{font-size:clamp(3.5rem,5.6vw,5.6rem);margin-block:7px 10px}
+ .hd-home .illustrated-hero .hero-copy p{margin-block:0 10px}
+ .hd-home .illustrated-hero .hero-autocomplete{margin-block:5px 9px}
+ .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:215px;width:100%;object-fit:contain;object-position:center bottom}
+ html[dir=rtl] .hd-home .illustrated-hero .hero-copy h1{font-size:clamp(3.2rem,5.1vw,5.4rem)}
+}
+
+/* Smaller mobile hero and unobtrusive, accessible map-license control. */
+@media(max-width:650px){
+ .hd-home .district-hero .map-wrap #map{height:clamp(230px,62vw,300px)}
+ .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:215px;width:100%;object-fit:contain;object-position:center bottom}
+ .hd-home .illustrated-hero .hero-copy p{margin-block:0 10px}
+ .hd-home .illustrated-hero .hero-autocomplete{margin-block:5px 10px}
+}
+.district-map-credits{background:#ffffffed;color:#26332c;box-shadow:0 1px 5px #0002;border-radius:4px;position:relative;font-size:11px;line-height:1.35;padding:0;max-width:230px}
+.district-map-credits summary{cursor:pointer;list-style:none;padding:3px 7px;font-size:12px;font-weight:800;line-height:18px;text-align:right}
+.district-map-credits summary::-webkit-details-marker{display:none}
+.district-map-credits summary span{display:inline-grid;place-items:center;width:16px;height:16px;border:1px solid currentColor;border-radius:50%;font:700 11px/1 Arial,sans-serif}
+.district-map-credits .district-credit-links{padding:0 7px 5px;line-height:1.45;white-space:normal;text-align:right}
+.district-map-credits .district-credit-links a{color:#254943;text-decoration:underline;text-underline-offset:2px}

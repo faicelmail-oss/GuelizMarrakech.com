@@ -389,7 +389,7 @@ def cat_graph(j,k,items):
  return {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/','name':'Guéliz Marrakech','inLanguage':LANG},{'@type':'CollectionPage','@id':ORIGIN+u+'#webpage','url':ORIGIN+u,'name':C[k][1][j],'description':C[k][3][j],'inLanguage':LANG[j],'isPartOf':{'@id':ORIGIN+'/#website'},'breadcrumb':{'@id':ORIGIN+u+'#breadcrumb'},'mainEntity':{'@id':ORIGIN+u+'#list'}},crumbs(j,u,C[k][2][j]),{'@type':'ItemList','@id':ORIGIN+u+'#list','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':x['name'],'url':ORIGIN+new(j,x)} for i,x in enumerate(items)]}]}
 def add_assets(s):
  s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css?v=decision2"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision2"></head>',1)
- return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=decision1" defer></script></body>',1)
+ return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=credits2" defer></script></body>',1)
 # Retain editorial category hero when present; use the current directory wrapper for new categories.
 for j in range(4):
  for k in C:

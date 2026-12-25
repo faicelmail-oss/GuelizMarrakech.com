@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     atlasBounds=L.latLngBounds(extent);
     map=L.map(el,{scrollWheelZoom:false,keyboard:true,zoomControl:true,zoomSnap:.25,zoomDelta:.75,maxZoom:17.5,maxBounds:atlasBounds.pad(.06),maxBoundsViscosity:1,attributionControl:true}).setView([31.633,-8.010],14);
     map.attributionControl.setPrefix(false);
-    L.imageOverlay('/assets/gueliz-atlas-modern.webp',atlasBounds,{alt:words[2],interactive:false,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a>'}).addTo(map);
+    L.imageOverlay('/assets/gueliz-atlas-modern.webp',atlasBounds,{alt:words[2],interactive:false,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>'}).addTo(map);
     layer=L.layerGroup().addTo(map);refs=L.layerGroup().addTo(map);clusterLayer=L.layerGroup().addTo(map);lineLayer=L.layerGroup().addTo(map);originLayer=L.layerGroup().addTo(map);
     const district=L.divIcon({className:'atlas-district-title',html:'<span>GUÉLIZ</span>',iconSize:[130,30],iconAnchor:[65,15]});
     L.marker([31.641,-8.014],{icon:district,interactive:false,keyboard:false,zIndexOffset:-500}).addTo(refs);
