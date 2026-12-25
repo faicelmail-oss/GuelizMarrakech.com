@@ -95,3 +95,10 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 .institutional-footer .institutional-bottom a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:850px){.institutional-footer .institutional-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding:31px 0 24px}}
 @media(max-width:550px){.institutional-footer .institutional-brand{grid-column:1/-1}.institutional-footer .institutional-columns{gap:24px 12px}.institutional-footer .institutional-bottom{flex-direction:column;align-items:flex-start}}
+
+/* Keep the expanded geographic illustration and map viewport at the same aspect ratio, without letterboxing. */
+.hd-home .district-hero .map-wrap{align-self:start;min-height:0}
+.hd-home .district-hero .map-wrap #map{flex:0 0 auto;min-height:0;height:auto;width:100%;aspect-ratio:3000/2900;background:#e9d8bd}
+
+.hd-home .district-pin-compact .district-pin{width:20px;height:20px;border-width:1.5px;box-shadow:0 2px 3px #38261266}
+.hd-home .district-pin-compact .district-pin svg{width:12px;height:12px}

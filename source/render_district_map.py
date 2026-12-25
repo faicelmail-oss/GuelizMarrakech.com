@@ -8,7 +8,7 @@ from PIL import Image,ImageDraw,ImageFont
 import json,math,gzip,sys
 ROOT=Path(__file__).resolve().parents[1]
 tiles=Path(sys.argv[1] if len(sys.argv)>1 else '/tmp/gueliz-tiles')
-W,H=3000,1760;S=.8;LAT,LNG=31.634,-8.014;A=math.radians(-18);C=math.cos(A);SN=math.sin(A);PITCH=.75
+W,H=3000,2900;S=1.05;LAT,LNG=31.636,-8.014;A=math.radians(-18);C=math.cos(A);SN=math.sin(A);PITCH=.75
 # Coordinate conversion identical to the interactive client.
 def project(lat,lng):
  x=(lng-LNG)*111320*math.cos(math.radians(LAT)); y=(LAT-lat)*111320
@@ -137,4 +137,4 @@ for p,poly,t in sorted(layers.get('transportation_name',[]),key=lambda d:-sum(ma
 print('labels',seen)
 im.save(ROOT/'public/assets/district-map.webp','WEBP',quality=78,method=6)
 # Low-res preview for local visual inspection only.
-im.resize((1200,704)).save('/tmp/gueliz-map-preview.png')
+im.resize((1200,1160)).save('/tmp/gueliz-map-preview.png')

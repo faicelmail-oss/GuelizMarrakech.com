@@ -807,6 +807,114 @@
       "source": "Official Es Saadi Palace restaurant page establishes restaurant physically inside Palace; Palace building coordinates from https://www.openstreetmap.org/way/126302979, not invented separate entrances. Restaurant floor/address described in profile.",
       "precision": "building",
       "verifiedDate": "2026-12-25"
+    },
+    "Goworking Marrakech": {
+      "coordinates": [
+        31.634708,
+        -8.014145
+      ],
+      "source": "https://goworking.ma/en/contactez-nous/ official address 61 rue Yougoslavie, immeuble Ghandouri, level 3. Shared Passage Ghandouri building coordinate confirmed by named MACMA OSM node; building-level not invented office entrance.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "CWC Hub Coworking & Consulting": {
+      "coordinates": [
+        31.6351689,
+        -8.0152064
+      ],
+      "source": "https://www.coworking-consulting.ma/contact/ official 96 rue Mohamed El Beqal, 3rd floor; named Booklore/Farmers official map at same street number (shared premise, not floor-specific).",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Yahya Creation": {
+      "coordinates": [
+        31.634708,
+        -8.014145
+      ],
+      "source": "https://www.yahya-group.com/index.php/Contact; https://www.telecontact.ma/annonceur/yahya-creation/3150864/marrakech.php confirms 61 Rue Yougoslavie Passage Ghandouri shop 49. Map at confirmed shared Passage building.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Fadila El Gadi": {
+      "coordinates": [
+        31.634708,
+        -8.014145
+      ],
+      "source": "https://www.petitfute.com/v48159-marrakech/c1168-shopping-mode-cadeaux/c1096-mode-habillement/c619-createur/1518185-fadila-el-gadi.html confirms 61 rue Yougoslavie Passage Ghandouri shop 40, matches existing profile; pin for shared Passage Ghandouri building.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Guy Hoquet": {
+      "coordinates": [
+        31.633312,
+        -8.007359
+      ],
+      "source": "https://www.guy-hoquet.com/agence/maroc-marrakech official Marrakech Plaza C3D1, Place du 16 Novembre; shared named mall coordinate, not agency suite. Existing listing only, no agency promotion or new leads.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Beauty Success Marrakech Plaza": {
+      "coordinates": [
+        31.633312,
+        -8.007359
+      ],
+      "source": "https://beautysuccess.co/nos-points-de-vente/store/view/key/5 official branch at Marrakech Plaza corroborated existing audit; building-level center of confirmed complex.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Kounouz Plaza": {
+      "coordinates": [
+        31.633312,
+        -8.007359
+      ],
+      "source": "https://www.kounouz.ma/fr/magasins listing Marrakech Plaza branch; shared mall coordinate, not exact storefront.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "DeFacto Plaza": {
+      "coordinates": [
+        31.633312,
+        -8.007359
+      ],
+      "source": "https://www.defacto.com/en-ma/stores/marrakesh-gueliz-plaza-str-7843 official Guéliz Plaza store P1–P2; shared complex coordinate, not Carré Eden branch.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Lynx Optique Marrakech Plaza": {
+      "coordinates": [
+        31.633312,
+        -8.007359
+      ],
+      "source": "https://www.telecontact.ma/annonceur/lynx-optiqu/3133138/marrakech.php C15 Marrakech Plaza and brand official https://www.lynx-optique.com/opticien/maroc/opticien-marrakech; shared mall coordinate.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Orange Carré Eden": {
+      "coordinates": [
+        31.63497,
+        -8.01142
+      ],
+      "source": "https://www.orange.ma/Agences-Orange/Agence-Orange-Carre-EDEN official named branch, local B10; use verified Carré Eden building coordinate.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "MultiOptical Carré Eden": {
+      "coordinates": [
+        31.63497,
+        -8.01142
+      ],
+      "source": "https://carreedenshoppingcenter.ma/multioptical/ official mall tenant and https://www.telecontact.ma/annonceur/multi-optical/3283537/marrakech.php exact B76; shared building centre.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Napa Chapter One": {
+      "coordinates": [
+        31.6351689,
+        -8.0152064
+      ],
+      "source": "https://lumentables.com/restaurants/marrakech/napa-chapter-one confirms Magasin 10, 96 Bd Mohamed Zerktouni address and next to Farmers; existing Farmers named pin same building, not exact venue entrance.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [
