@@ -67,7 +67,7 @@ function renderSpots(){const term=normalizeHome($('#query').value).trim();const 
 function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#query').dispatchEvent(new Event('input'));if(scroll)$('#map').scrollIntoView({behavior:'smooth'});}
 """,s,count=1,flags=re.S)
   s=s.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop')?.addEventListener('click',()=>{$('#query').focus();$('#query').scrollIntoView({block:'center',behavior:'smooth'})})")
-  s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=always3d"')
+  s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=wide1"')
   s=s.replace('</body>',f'<script type="application/json" id="home-search-labels">{json.dumps([l[15],DIR[j]],ensure_ascii=False)}</script><script defer src="/assets/home-autocomplete.js?v=1"></script></body>',1)
   write(u,s)
  # Conventional footer: information and legal links only, no duplicate primary navigation.

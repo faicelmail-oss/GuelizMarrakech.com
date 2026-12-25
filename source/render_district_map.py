@@ -1,5 +1,5 @@
 """Generate an original axonometric geographic base map using downloaded OSM/OpenMapTiles data.
-Input: six zoom-14 PBFs of the Guéliz region from OpenFreeMap 2026-12-20 tiles.
+Input: nine zoom-14 PBFs of the Guéliz region from OpenFreeMap 2026-12-20 tiles.
 This is schematic cartography, not a photograph or a survey. Building elevations where recorded;
 otherwise a restrained schematic elevation. Tile precision limits apply.
 """
@@ -8,7 +8,7 @@ from PIL import Image,ImageDraw,ImageFont
 import json,math,gzip,sys
 ROOT=Path(__file__).resolve().parents[1]
 tiles=Path(sys.argv[1] if len(sys.argv)>1 else '/tmp/gueliz-tiles')
-W,H=3000,1760;S=1.18;LAT,LNG=31.635,-8.010;A=math.radians(-18);C=math.cos(A);SN=math.sin(A);PITCH=.75
+W,H=3000,1760;S=.8;LAT,LNG=31.634,-8.014;A=math.radians(-18);C=math.cos(A);SN=math.sin(A);PITCH=.75
 # Coordinate conversion identical to the interactive client.
 def project(lat,lng):
  x=(lng-LNG)*111320*math.cos(math.radians(LAT)); y=(LAT-lat)*111320
