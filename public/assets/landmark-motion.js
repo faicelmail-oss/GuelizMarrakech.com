@@ -21,7 +21,7 @@
   const artSource=new Image();
   let requestedSource='';
   artSource.decoding='async';
-  let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches;
+  let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches,compact=false;
   const pause=document.createElement('button');
   pause.type='button';pause.className='landmark-motion-pause';
   const locale=(document.documentElement?.lang||'en').slice(0,2);
@@ -50,6 +50,7 @@
     const i=img.getBoundingClientRect(), f=figure.getBoundingClientRect();
     const aspect=artSource.naturalWidth/artSource.naturalHeight;
     const w=Math.min(i.width,i.height*aspect), h=w/aspect;
+    compact=w<420;
     // The approved CSS places the object at center bottom.
     canvas.style.left=(i.left-f.left+(i.width-w)/2)+'px';
     canvas.style.top=(i.top-f.top+i.height-h)+'px';
@@ -68,8 +69,9 @@
     c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,bw,bh);
     c.setTransform(bw/w,0,0,bh/h,0,0);
     // Fine strips bend the original ink, instead of rotating a rectangular cutout.
-    for(let row=0;row<h;row+=2){
-      const sh=Math.min(2,h-row);
+    const strip=compact?4:2;
+    for(let row=0;row<h;row+=strip){
+      const sh=Math.min(strip,h-row);
       const f=Math.sin(t*1.35+phase+row*.009)+.22*Math.sin(t*2.7+phase*.6+row*.023);
       const dy=flag?Math.sin(Math.PI*row/h):Math.pow(1-row/h,.65);
       const shift=amp*f*dy*env;
@@ -182,7 +184,7 @@
   function cafeDoor(t,env){
     // The existing glass door under the Grand Café sign swings inward when guests arrive.
     const phase=t%9.4;
-    const opened=smooth((phase-.8)/.45)*(1-smooth((phase-4.9)/.65));
+    const opened=Math.max(smooth((phase-.8)/.45)*(1-smooth((phase-4.9)/.65)),smooth((phase-6.5)/.5)*(1-smooth((phase-8.8)/.6)));
     const x=779,y=338,w=15,h=44;
     ctx.save();ctx.globalAlpha=env;ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
     ctx.fillStyle='#2f2c26';ctx.fillRect(x,y,w,h);
@@ -193,7 +195,7 @@
     stroke('#554536',.7,c=>{c.moveTo(x+doorWidth,y+1);c.lineTo(x+doorWidth,y+h);});
     ctx.restore();
     // The doorman wears a dark jacket with a white shirt and reaches for the door.
-    ctx.save();ctx.globalAlpha=env;ctx.translate(775,383);ctx.scale(.93,.93);
+    ctx.save();ctx.globalAlpha=env;ctx.translate(773.5,382.4);ctx.scale(1.47,1.47);
     ctx.fillStyle='rgba(68,53,35,.18)';ctx.beginPath();ctx.ellipse(0,1,4,1,0,0,Math.PI*2);ctx.fill();
     stroke('#35312a',1.15,c=>{c.moveTo(-1,-7);c.lineTo(-2,0);c.moveTo(1,-7);c.lineTo(2,0);});
     ctx.fillStyle='#34423c';ctx.strokeStyle='#382e27';ctx.lineWidth=.5;
@@ -256,41 +258,67 @@
     }
     ctx.restore();
   }
-  // Routes have different speeds and offsets. All visibility transitions happen
-  // near doorways or edges rather than making people vanish in mid-stride.
+  // Every route begins and ends beyond an occluding edge, doorway or image boundary.
+  // This preserves opaque walkers instead of making them dissolve on the pavement.
   const routes=[
-    // Cinema: outgoing visitors, an arriving couple, a parent and child.
-    [241,687,164,716,1.08,1.58,8.4,.4,'#36596b','backpack'],
-    [272,687,209,716,1.09,1.48,9.1,3.0,'#ae694d','dress'],
-    [381,716,323,683,1.53,1.05,8.7,1.1,'#665a48','hat'],
-    [395,716,340,683,1.42,1.02,9.3,1.9,'#667b68','dress'],
-    [130,718,379,718,1.37,1.37,18,5.2,'#aa6a50','stroller'],
-    [185,717,364,717,.79,.79,15.2,8.4,'#d0a05a','child'],
-    // Théâtre Royal: two intersecting paths, stroller, parent and child.
-    [685,681,615,716,1.06,1.65,10.0,2.5,'#78674c','hat'],
-    [766,682,836,716,1.05,1.55,9.4,.1,'#953d34','dress'],
-    [929,718,803,682,1.55,1.06,11.3,4.0,'#4e625b','backpack'],
-    [607,719,930,719,1.47,1.47,23,11,'#aa795b','stroller'],
-    [900,718,723,714,.87,.87,13.8,2.6,'#b67b50','child'],
-    [885,718,710,714,1.47,1.47,14.4,2.8,'#5b7467','adult'],
-    // Café arrivals, departures and pedestrians along the visible pavement.
-    [802,388,789,381,.85,.66,9.4,.9,'#b19163','adult'],
-    [789,381,806,390,.69,.85,9.4,6.2,'#586e68','dress'],
-    [834,426,976,428,.93,.93,13.3,2.1,'#9b7955','hat'],
-    [976,429,837,426,.94,.94,14.1,7.3,'#486e66','dress'],
-    [836,428,977,429,.75,.75,15.2,10.7,'#8e5b45','backpack'],
-    [147,383,198,381,.69,.69,9.2,4.9,'#477277','hat']
+    // Cinema arrivals and departures through the columned auditorium entrance.
+    ['cinema',[[82,684,1.04],[161,686,1.23],[254,694,1.48],[350,711,1.65],[452,720,1.72]],11.4,.4,'#36596b','backpack'],
+    ['cinema',[[452,720,1.62],[353,711,1.46],[262,696,1.21],[164,687,1.08],[82,685,1.0]],11.7,3.8,'#ae694d','dress'],
+    ['cinema',[[80,683,1.02],[161,685,1.12],[275,694,1.37],[350,711,1.57],[455,721,1.69]],12.1,7.1,'#665a48','hat'],
+    // Théâtre entrances, with the stone jambs occluding the walkers at both ends.
+    ['theatre',[[609,685,1.01],[674,688,1.17],[746,698,1.38],[801,711,1.61],[871,715,1.68]],12.5,2.1,'#78674c','hat'],
+    ['theatre',[[870,716,1.65],[802,707,1.56],[746,697,1.32],[674,685,1.12],[609,683,1.0]],12.2,6.6,'#953d34','dress'],
+    ['theatre',[[609,685,1.04],[677,691,1.23],[746,700,1.34],[809,711,1.58],[871,716,1.68]],13.2,9.3,'#4e625b','backpack'],
+    // A continuous pedestrian promenade across both bottom scenes; genuine off-canvas exits.
+    ['street',[[-48,719,1.63],[1050,719,1.63]],35,8.2,'#aa795b','stroller'],
+    ['street',[[1040,724,1.72],[-45,724,1.72]],32,17,'#5b7467','adult'],
+    ['street',[[1056,724,1.02],[-29,724,1.02]],32,17,'#b67b50','child'],
+    ['street',[[-44,721,1.58],[1050,721,1.58]],37,22.0,'#805f51','dress'],
+    ['street',[[1050,716,1.55],[-45,716,1.55]],36,4.7,'#52707a','hat'],
+    // Café entrance has a backplane behind the theatre dome and front planters.
+    // Entrance figures are scaled to the actual 44-unit doorway; forefront figures are taller still.
+    ['cafeDoor',[[1032,429,2.03],[917,429,1.94],[843,426,1.81],[809,391,1.61],[790,382,1.49],[755,380,1.42]],14.8,1.6,'#b19163','adult'],
+    ['cafeDoor',[[753,380,1.42],[790,382,1.53],[809,392,1.67],[842,426,1.86],[918,429,1.98],[1032,429,2.05]],14.8,8.8,'#586e68','dress'],
+    ['cafeFront',[[799,428,2.02],[1034,428,2.02]],12.1,2.1,'#9b7955','hat'],
+    ['cafeFront',[[1035,432,2.17],[798,432,2.17]],13.4,6.3,'#486e66','dress'],
+    ['cafeFront',[[799,430,1.89],[1034,430,1.89]],13.7,9.5,'#8e5b45','backpack'],
+    // One visitor walks behind the garden greenery.
+    ['garden',[[109,383,.77],[226,381,.77]],10.7,3.7,'#477277','hat']
   ];
+  // Geometry is in the approved sketch's 1000x750 coordinate system.
+  // Behind-the-building clipping is based on actual visual jambs, the café's
+  // foreground dome, and the canvas edges; crossing figures stay fully opaque.
+  function clipScene(scene){
+    ctx.beginPath();
+    if(scene==='cinema'){ctx.rect(109,645,308,76);ctx.clip();return;}
+    if(scene==='theatre'){ctx.rect(650,642,177,76);ctx.clip();return;}
+    if(scene==='cafeFront'){ctx.rect(832,377,168,58);ctx.clip();return;}
+    if(scene==='garden'){ctx.rect(138,342,66,50);ctx.clip();return;}
+    if(scene==='cafeDoor'){
+      ctx.rect(778,325,222,110);ctx.clip();ctx.beginPath();ctx.rect(0,0,W,H);
+      // The theatre dome lies in front of the café; restore it by excluding its silhouette.
+      ctx.moveTo(659,436);ctx.quadraticCurveTo(673,383,748,380);
+      ctx.quadraticCurveTo(802,377,829,436);ctx.closePath();
+      ctx.clip('evenodd');return;
+    }
+    ctx.rect(0,0,W,H);ctx.clip();
+  }
+  function positionOnRoute(points,p){
+    const lens=points.slice(1).map((b,i)=>Math.hypot(b[0]-points[i][0],b[1]-points[i][1]));
+    let distance=p*lens.reduce((a,b)=>a+b,0),i=0;
+    while(i<lens.length-1&&distance>lens[i]){distance-=lens[i++];}
+    const a=points[i],b=points[i+1],q=Math.min(1,distance/Math.max(1,lens[i]));
+    return {x:a[0]+(b[0]-a[0])*q,y:a[1]+(b[1]-a[1])*q,scale:a[2]+(b[2]-a[2])*q,dir:b[0]>=a[0]?1:-1};
+  }
   function life(t,env){
-    const people=routes.map(([x0,y0,x1,y1,s0,s1,period,offset,color,kind],i)=>{
+    const people=routes.map(([scene,points,period,offset,color,kind],i)=>{
       const p=((t+offset)%period)/period;
-      return {x:x0+(x1-x0)*p,y:y0+(y1-y0)*p,scale:s0+(s1-s0)*p,phase:t+i*.51,dir:x1>=x0?1:-1,color,kind,alpha:env*Math.min(1,p*12,(1-p)*12)};
+      return {...positionOnRoute(points,p),scene,phase:t+i*.51,color,kind,alpha:env};
     });
-    // Tourists linger with cameras; stagger when they raise them.
-    people.push({x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env},
-      {x:425+Math.sin(t*.18)*2,y:710,scale:1.23,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env},
-      {x:477,y:412,scale:.64,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env});
-    people.sort((a,b)=>a.y-b.y).forEach(p=>walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind));
+    people.push({x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
+      {x:425+Math.sin(t*.18)*2,y:710,scale:1.23,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
+      {x:477,y:412,scale:.64,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env,scene:'street'});
+    people.sort((a,b)=>a.y-b.y).forEach(p=>{ctx.save();clipScene(p.scene);walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind);ctx.restore();});
   }
   function stop(){
     if(raf)cancelAnimationFrame(raf);raf=0;last=0;canvas.style.opacity='0';
@@ -298,7 +326,7 @@
   }
   function frame(now){
     if (!visible||paused||document.hidden||!ready){stop();return;}
-    if(!last||now-last>=40){
+    if(!last||now-last>=(compact?50:40)){
       elapsed+=last?Math.min(now-last,100):0;
       last=now;ctx.setTransform(sx,0,0,sy,0,0);ctx.clearRect(0,0,W,H);
       // A continuous clock: no reset, still phase or blackout between cycles.
