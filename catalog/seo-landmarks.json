@@ -1533,6 +1533,46 @@
       ],
       "source": "Official Accor hotel code 3569 exact published GPS and hotel address; named ODbL Sofitel lodging points within ~75m identify property complex, use current first-party coordinate rather than another former hotel label. So Lounge independently mapped.",
       "verifiedDate": "2026-12-25"
+    },
+    "Pointbar Marrakech": {
+      "coordinates": [
+        31.639014,
+        -8.014929
+      ],
+      "source": "Named ODbL Point Bar node 3353787898; operator and official tourism board agree 3 bis rue Abou Hayane Taouhidi and operator website; named node on matching block near Ibn Tofail.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Le Palace Marrakech": {
+      "coordinates": [
+        31.6244021,
+        -8.0040001
+      ],
+      "source": "Both directions links supplied by operator resolve to named Le Palace point 31.6244021,-8.0040001; separate operator schema point ~28m away, same property area; use mapped named destination, not neighboring Lotus Club.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Secret Room Marrakech": {
+      "coordinates": [
+        31.6241626,
+        -8.0032717
+      ],
+      "source": "Named coordinate in official operator contact directions redirect 31.6241626,-8.0032717; independently published My Guide point 31.624168,-8.003255 is within 2m. Embedded map viewport center not used.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Babouchka Marrakech": {
+      "coordinates": [
+        31.6219845,
+        -8.0005908
+      ],
+      "source": "Named geographic coordinate published by two local guides for identical current official street number 10 Haroun Errachid; matches Hivernage street and independent address verification. Reject inconsistent generic operator JSON-LD location 31.6295,-8.0166 far from Hivernage address. No exact entrance claim.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Buddha-Bar Marrakech": {
+      "coordinates": [
+        31.617633,
+        -8.009714
+      ],
+      "source": "Two venue-specific named ODbL POIs Buddha bar/Buddha-Bar within 8m on Avenue Prince Moulay Rachid, confirmed operator official address. Select matching venue point.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [

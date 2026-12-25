@@ -12,6 +12,11 @@ LABELS={
 }
 # Explicit classification by named place and category; references remain in profile audit.
 SOURCE={
+ 'pointbar-marrakech':['dj','cocktail_bar'],
+ 'le-palace-marrakech':['nightclub_access','dj','cocktail_bar','wine_bar'],
+ 'secret-room-marrakech':['nightclub_access','dj'],
+ 'babouchka-marrakech':['nightclub_access','dj','cocktail_bar'],
+ 'buddha-bar-marrakech':['dinner_show','dj','cocktail_bar'],
  'montecristo-marrakech':['nightclub_access','live_music','dj','cocktail_bar','dinner_show'],
  'barometre-marrakech':['cocktail_bar'],
  'so-lounge-marrakech':['nightclub_access','live_music','dj','cocktail_bar'],

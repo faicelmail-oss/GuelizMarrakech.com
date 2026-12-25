@@ -3371,6 +3371,88 @@
       "gaps": [
         "Official Accor 5-star classification, facilities and count. No prices or promise of spa access, pool day-pass, availability, or complimentary high-speed Wi-Fi. Not duplicate with separate So Lounge venue."
       ]
+    },
+    {
+      "name": "Pointbar Marrakech",
+      "slug": "pointbar-marrakech",
+      "sourceUrls": [
+        "https://www.pointbar-restaurant.com/",
+        "https://www.visitmarrakech.com/en/listing/dot-bar/",
+        "https://visitmarrakech.com/en/articles/watch-the-world-cup-at-pointbar-gueliz-marrakech",
+        "https://mapcarta.com/N3353787898"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No live band claim; DJ confirmed. No current prices, table availability, exact event schedule, or access guarantees."
+      ]
+    },
+    {
+      "name": "Le Palace Marrakech",
+      "slug": "le-palace-marrakech",
+      "sourceUrls": [
+        "https://le-palacemarrakech.com/contact-us",
+        "https://le-palacemarrakech.com/restaurant",
+        "https://le-palacemarrakech.com/music",
+        "https://le-palacemarrakech.com/menu",
+        "https://le-palacemarrakech.com/",
+        "https://maps.app.goo.gl/m17RFr7DiJAzParP6"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No guessed prices or guaranteed table. Operator gives dinner time both 19:30 and 20:00; only venue schedule used. NYE distinct event pending promotional asset review."
+      ]
+    },
+    {
+      "name": "Secret Room Marrakech",
+      "slug": "secret-room-marrakech",
+      "sourceUrls": [
+        "https://secretroommarrakech.com/",
+        "https://secretroommarrakech.com/contact/",
+        "https://secretroommarrakech.com/vip-service/",
+        "https://secretroommarrakech.com/event/",
+        "https://goo.gl/maps/PTNm9VVmCGmqWFDJ7",
+        "https://www.myguidemarrakech.com/nightlife/secret-room-marrakech-discotheque-boite-de-nuit"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Published hours conflict internally; no officialHours flag. No specific recurring event or free drink promotion treated as current. No restaurant claim."
+      ]
+    },
+    {
+      "name": "Babouchka Marrakech",
+      "slug": "babouchka-marrakech",
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/contact",
+        "https://babouchka-marrakech.com/en/",
+        "https://babouchka-marrakech.com/events",
+        "https://www.myguidemarrakech.com/fr/vie-nocturne/babouchka",
+        "https://visit-marrakech.com/place/babouchka-marrakech/",
+        "https://vivre-marrakech.com/actualites-news/tourisme-societe-marrakech/nouvelle-programmation-dj-soirees-babouchka-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Latest current schedule prioritized over legacy website. No arbitrary dress code, ticket price or table availability. Geographic inconsistency recorded; current named point supported by two published address-matching guides."
+      ]
+    },
+    {
+      "name": "Buddha-Bar Marrakech",
+      "slug": "buddha-bar-marrakech",
+      "sourceUrls": [
+        "https://www.buddhabar.com/en/restaurants/buddha-bar-marrakech/",
+        "https://www.buddhabar.com/restaurants/buddha-bar-marrakech/",
+        "https://buddhabar-marrakech.ma/the-atmosphere/",
+        "https://buddhabar-marrakech.ma/music/",
+        "https://buddhabar-marrakech.ma/mixology/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Local site pages were recently indexed but direct retrieval returns temporary error; hours clearly attributed to local operator pages, global official site independently verifies identity/contact. Do not copy placeholder menu or old prices."
+      ]
     }
   ]
 }
