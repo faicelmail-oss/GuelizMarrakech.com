@@ -144,3 +144,10 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 /* Keep the architecture substantial independently of the shorter map frame. */
 @media(min-width:1000px){.hd-home .illustrated-hero .district-landmark-art img{max-height:300px;object-position:center bottom}}
 @media(max-width:650px){.hd-home .illustrated-hero .district-landmark-art img{max-height:270px;object-position:center bottom}}
+
+/* Match the map to the full height of the illustrated masthead, without changing its artwork. */
+@media(min-width:651px){
+ .hd-home .hero.district-hero.illustrated-hero{align-items:stretch}
+ .hd-home .district-hero .district-panel{align-self:stretch;display:flex;flex-direction:column;min-height:0}
+ .hd-home .district-hero .district-panel #map{height:0;flex:1 1 0;min-height:290px;width:100%}
+}

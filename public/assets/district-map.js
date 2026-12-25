@@ -21,7 +21,7 @@ window.GuelizDistrict=(()=>{
     if(g)g.items.push(d);else groups.push({items:[d],pos,key});
   }
   for(const g of groups){
-    const d=g.items[0],title=g.items.map(a=>a.n).join(' · '),small=map.getZoom()-map.getMinZoom()<.75,sz=small?20:29;
+    const d=g.items[0],title=g.items.map(a=>a.n).join(' · '),small=map.getZoom()-map.getMinZoom()<1.25,sz=small?20:29;
     const m=L.marker(g.pos,{title,alt:title,keyboard:true,icon:L.divIcon({className:'district-leaf-pin'+(small?' district-pin-compact':''),html:markerElement(d),iconSize:[sz,sz+2],iconAnchor:[Math.floor(sz/2),sz+1]})}).addTo(layer);
     const label=document.createElement('span');label.textContent=g.items.length===1?d.n:g.items.slice(0,3).map(a=>a.n).join(' · ')+(g.items.length>3?'…':'');
     m.bindTooltip(label,{direction:'top',offset:[0,-17]});
@@ -36,7 +36,7 @@ window.GuelizDistrict=(()=>{
  function start(useFlat=false){const el=document.getElementById('map');if(!window.L){el.textContent=el.dataset.unavailable;return}if(map){resizeObserver?.disconnect();map.remove();el.replaceChildren()}flat=useFlat;geographyReady=flat;const b=flat?L.latLngBounds([31.615,-8.041],[31.652,-7.986]):L.latLngBounds(bounds);
  map=L.map(el,{crs:flat?L.CRS.EPSG3857:L.CRS.Simple,minZoom:flat?10:-7,maxZoom:flat?21:4,zoomSnap:0,zoomDelta:.75,scrollWheelZoom:false,maxBounds:b,maxBoundsViscosity:1,zoomControl:true,attributionControl:false});
  let fitZoom=map.getBoundsZoom(b,true);
- const initialCenter=flat?[31.6348,-8.0115]:project([31.6348,-8.0115]),initialOffset=.38;
+ const initialCenter=flat?[31.6348,-8.0115]:project([31.6348,-8.0115]),initialOffset=1.02;
  map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);map.setView(initialCenter,fitZoom+initialOffset,{animate:false,reset:true});
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>';
  // Credits remain accessible on the map in compliance with both data licenses.

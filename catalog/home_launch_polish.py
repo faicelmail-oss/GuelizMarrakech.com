@@ -68,7 +68,7 @@ function renderSpots(){const term=normalizeHome($('#query').value).trim();const 
 function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#query').dispatchEvent(new Event('input'));if(scroll)$('#map').scrollIntoView({behavior:'smooth'});}
 """,s,count=1,flags=re.S)
   s=s.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop')?.addEventListener('click',()=>{$('#query').focus();$('#query').scrollIntoView({block:'center',behavior:'smooth'})})")
-  s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=herozoom6"')
+  s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=herozoom7"')
   s=s.replace('</head>','<link rel="preload" as="image" href="/assets/district-map.webp?v=fullhero3"></head>',1)
   s=s.replace('</body>',f'<script type="application/json" id="home-search-labels">{json.dumps([l[15],DIR[j]],ensure_ascii=False)}</script><script defer src="/assets/home-autocomplete.js?v=1"></script></body>',1)
   write(u,s)
@@ -101,7 +101,7 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   legal=''.join(a(ROUTES[k][j],TITLES[k][j]) for k in ('legal','privacy','terms','cookies'))
   languages=''.join(a(x,l) for x,l in zip(HOME,['Français','English','العربية','Español']))
   body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p><div class="institutional-about">{a(ABOUT[j],menu[0])}</div></div><div><strong>{e(menu[1])}</strong>{a(cp+"#business",menu[4])}{a(cp+"#business",menu[5])}{a(cp+"#content",menu[6])}</div><div><strong>{e(menu[2])}</strong>{a(cp,menu[7])}{a(cp+"#content",menu[8])}{a(cp+"#privacy",menu[9])}</div><div><strong>{e(menu[3])}</strong>{legal}</div></div><div class="institutional-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span><nav aria-label="{e(menu[10])}">{languages}</nav></div></div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=12"></head>',1)
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=13"></head>',1)
   s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
   # Any legacy credits URL is redirected to the legal notice, where required license information remains.
   for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')
