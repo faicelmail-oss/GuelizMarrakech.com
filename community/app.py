@@ -1,5 +1,5 @@
 """Guéliz community service. Serves the existing crawlable site and same-origin API."""
-import os, re, json, secrets, hashlib, hmac, io, time, urllib.request, unicodedata
+import os, re, json, secrets, hashlib, hmac, io, time, urllib.request, urllib.error, unicodedata
 from pathlib import Path
 from datetime import datetime, timezone
 from functools import wraps
@@ -108,8 +108,28 @@ from correction import install as install_correction
 install_correction(app, db, PLACES, csrf, rate, fail, SITE)
 def send_verification(email,code):
  data=json.dumps({'from':EMAIL_FROM,'to':[email],'subject':'Guéliz Marrakech — Verify your account','text':f'Guéliz Marrakech\nVerification code / Code de confirmation / رمز التحقق / Código de verificación: {code}\nValid for 15 minutes. If you did not request this, ignore this message.'}).encode()
- req=urllib.request.Request('https://api.resend.com/emails',data=data,headers={'Authorization':'Bearer '+EMAIL_KEY,'Content-Type':'application/json'},method='POST')
- with urllib.request.urlopen(req,timeout=10) as res:res.read()
+ req=urllib.request.Request('https://api.resend.com/emails',data=data,headers={'Authorization':'Bearer '+EMAIL_KEY,'Content-Type':'application/json','User-Agent':'GuelizMarrakech/1.0'},method='POST')
+ try:
+  with urllib.request.urlopen(req,timeout=15) as res:res.read()
+ except urllib.error.HTTPError as ex:
+  # Log only a safe diagnostic category, not provider payloads, addresses, tokens or codes.
+  try:
+   obj=json.loads(ex.read(4096)); msg=str(obj.get('message','')).lower(); name=str(obj.get('name','')).lower()
+  except Exception:msg=name=''
+  if 'domain' in msg and ('verif' in msg or 'not allowed' in msg):reason='sender_domain_not_verified'
+  elif 'api key' in msg or name in ('invalid_api_key','missing_api_key','restricted_api_key'):reason='api_key_invalid_or_restricted'
+  elif 'from' in msg or 'sender' in msg:reason='sender_address_invalid_or_restricted'
+  elif 'test' in msg and 'email' in msg:reason='test_recipient_restriction'
+  elif ex.code==429:reason='rate_limit'
+  elif ex.code==401:reason='authentication_failed'
+  elif ex.code==403:reason='provider_permission_denied'
+  elif ex.code>=500:reason='provider_unavailable'
+  else:reason='provider_request_rejected'
+  app.logger.warning('Verification email delivery failed: HTTP %s, %s',ex.code,reason)
+  raise
+ except (urllib.error.URLError,TimeoutError) as ex:
+  app.logger.warning('Verification email delivery failed: network_or_timeout')
+  raise
 def challenge(m):
  code=str(secrets.randbelow(900000)+100000)
  digest=hashlib.sha256((SECRET+str(m['id'])+code).encode()).hexdigest()
