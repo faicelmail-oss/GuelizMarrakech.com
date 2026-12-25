@@ -776,5 +776,45 @@
     ],
     "source": "Named ODbL atlas pharmacy POI Pharmacie Al Filali صيدلية الفيلالي, within 19m of professional syndicate published direction 31.634984,-8.004269 and matching Résidence Bakouri address; separate named Atlas Sport POI next door.",
     "verifiedDate": "2026-12-25"
+  },
+  "The Bloom Room": {
+    "coordinates": [
+      31.6331134,
+      -8.0103726
+    ],
+    "source": "Finder named directions 31.6331134,-8.0103726 and LumenTables named directions 31.633114,-8.010372 agree within a meter; current official 104 Mansour Eddahbi and phone, about 13m from named boulevard. Discard old Rue Mekka address.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Bouquets et Fleurs": {
+    "coordinates": [
+      31.6399135,
+      -8.0190819
+    ],
+    "source": "Exact named Wepeko direction and OSM marker 31.6399135,-8.0190819, within 5.5 m of official embedded map centered at 31.6398654,-8.0190709; official address and phone match named Waze and public business listing.",
+    "verifiedDate": "2026-12-25"
+  },
+  "235th Barber Street Marrakech": {
+    "coordinates": [
+      31.637361,
+      -8.016114
+    ],
+    "source": "Named current ODbL hairdresser POI at courtyard, 11m from Mohammed El Beqal; independent WorldPlaces named coordinate within 14m of this point and Marocindex named Waze direction approx 30m; official exact courtyard address and telephone match.",
+    "verifiedDate": "2026-12-25"
+  },
+  "The White Factory Abdelkrim El Khattabi": {
+    "coordinates": [
+      31.636880171942284,
+      -8.017283862601138
+    ],
+    "source": "First-party explicitly published branch coordinates and exact landmark Shell Guéliz; 26m from named Boulevard Abdelkrim El Khattabi and 37m from named OSM Shell fuel station POI.",
+    "verifiedDate": "2026-12-25"
+  },
+  "The White Factory Moulay Rachid": {
+    "coordinates": [
+      31.6327073,
+      -8.0155825
+    ],
+    "source": "Named public directions at 31.6327073,-8.0155825 tied to this exact branch in visitor report; independently ODbL Laverie Self Service POI 31.632744,-8.015594 within 5m, named Waze confirms Moulay Rachid, phone and official site; operator branch locator point is 87m away, so prefer the corroborated named place plus actual mapped laundry location. No guessed address number.",
+    "verifiedDate": "2026-12-25"
   }
 }

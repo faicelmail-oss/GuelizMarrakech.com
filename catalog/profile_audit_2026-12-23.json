@@ -3215,6 +3215,81 @@
       "gaps": [
         "No current guard schedule or regular hours verified; no claimed product stock, clinical advice or accessibility. No first-party website."
       ]
+    },
+    {
+      "name": "The Bloom Room",
+      "slug": "the-bloom-room",
+      "sourceUrls": [
+        "https://www.thebloomroommarrakech.com/contact",
+        "https://www.thebloomroommarrakech.com/",
+        "https://www.thebloomroommarrakech.com/about",
+        "https://finder.ma/fr/biz/the-bloom-room-marrakech",
+        "https://lumentables.com/restaurants/marrakech/the-bloom-room?lang=fr"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official contact has outdated summer closure only; two secondary sources agree Mon–Sat 09–21 but do not publish hours as official. No accessibility, Wi-Fi, or stock claims."
+      ]
+    },
+    {
+      "name": "Bouquets et Fleurs",
+      "slug": "bouquets-et-fleurs",
+      "sourceUrls": [
+        "https://bouquetsetfleurs.ma/",
+        "https://wepeko.com/ma/entreprise/bouquets-et-fleurs",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakech/bouquets-et-fleurs?to=place.ChIJ85ze55Tvrw0R9ujBTUQTkQQ"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Use first-party store hours, not contradictory directories. No price promises or delivery availability guarantee."
+      ]
+    },
+    {
+      "name": "235th Barber Street Marrakech",
+      "slug": "235th-barber-street-marrakech",
+      "sourceUrls": [
+        "https://www.235thbarberstreetma.com/",
+        "https://www.235thbarberstreetma.com/services-store-Wv6vw/p/service-avanc-9cf75-khrne",
+        "https://marocindex.com/en/marrakech/hair-salon/235th-barber-street-marrakech",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/235th-barber-street-marrakech?to=place.ChIJpcECQ4Dvrw0RzgJwezu9lxw"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No unsupported celebrity endorsements, prices, accessibility, or claims of walk-in availability."
+      ]
+    },
+    {
+      "name": "The White Factory Abdelkrim El Khattabi",
+      "slug": "the-white-factory-abdelkrim-el-khattabi",
+      "sourceUrls": [
+        "https://the-white-factory.com/",
+        "https://the-white-factory.com/about/",
+        "https://the-white-factory.com/contact/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service."
+      ]
+    },
+    {
+      "name": "The White Factory Moulay Rachid",
+      "slug": "the-white-factory-moulay-rachid",
+      "sourceUrls": [
+        "https://the-white-factory.com/",
+        "https://the-white-factory.com/about/",
+        "https://the-white-factory.com/contact/",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/laverie-the-white-factory?to=place.ChIJcwGBlWnvrw0R1axg8ozDdfQ",
+        "https://www.tripadvisor.co.uk/ShowTopic-g293730-i9195-k14716814-o10-Laundry_services_across_Morocco-Morocco.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service."
+      ]
     }
   ]
 }

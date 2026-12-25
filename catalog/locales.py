@@ -121,3 +121,8 @@ T['vietnamese']=('food','Restaurant','Restaurant vietnamien|Vietnamese restauran
 T['nightclub']=('night','NightClub','Discothèque|Nightclub|نادٍ ليلي|Discoteca','DJ sets et spectacles|DJ sets and live performances|عروض دي جي وعروض حية|Sesiones de DJ y actuaciones en directo')
 
 T['sportstore']=('shop','SportingGoodsStore','Magasin de sport|Sporting goods store|متجر معدات وملابس رياضية|Tienda de deporte','Chaussures, vêtements et équipements sportifs|Athletic footwear, apparel and equipment|أحذية وملابس ومعدات رياضية|Calzado, ropa y material deportivo')
+
+T['florist']=('shop','Florist','Fleuriste|Florist|محل زهور|Floristería','Bouquets • composition florale|Bouquets • floral arrangements|باقات • تنسيقات الزهور|Ramos • arreglos florales')
+T['floristcafe']=('shop','Florist','Fleuriste & café|Florist & coffee shop|محل زهور ومقهى|Floristería y cafetería','Fleurs • café • décoration|Flowers • coffee • decor|زهور • مقهى • ديكور|Flores • café • decoración')
+T['barber']=('wellness','HairSalon','Barbier|Barbershop|حلاق رجالي|Barbería','Coiffure homme • barbe|Men’s haircuts • beard grooming|حلاقة الرجال • العناية باللحية|Corte masculino • barba')
+T['laundry']=('services','DryCleaningOrLaundry','Laverie automatique|Self-service laundromat|مغسلة ذاتية|Lavandería autoservicio','Lavage • séchage|Washing • drying|غسيل • تجفيف|Lavado • secado')
