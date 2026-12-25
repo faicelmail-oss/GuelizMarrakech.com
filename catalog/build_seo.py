@@ -540,8 +540,8 @@ for u in indexed:
  s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"><link rel="stylesheet" href="/assets/account-menu.css?v=6"></head>',1)
  if 'id="community-copy"' not in s:s=s.replace('</body>',ACCOUNT_COPY[lang]+'</body>',1)
  if not re.search(r'<script[^>]+src="/assets/community\.js(?:\?[^"]*)?"',s):
-  s=s.replace('</body>','<script defer src="/assets/community.js?v=review1"></script></body>',1)
- else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=review1"',s)
+  s=s.replace('</body>','<script defer src="/assets/community.js?v=review6"></script></body>',1)
+ else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=review6"',s)
  if u in mapping.values() and 'data-action="save"' not in s:
   save_label={'fr':'Enregistrer','en':'Save','ar':'حفظ','es':'Guardar'}[lang]
   save_button='<button type="button" class="community-action account-save-place" data-action="save" aria-pressed="false" aria-label="'+save_label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>'+save_label+'</span></button>'
@@ -555,8 +555,8 @@ for u in indexed:
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=5"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/review-experience.js?v=5"></script></body>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=6"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/review-experience.js?v=6"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
   b='<button type="button" class="accountbtn" data-action="account" aria-label="'+label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>'+label+'</span></button>'

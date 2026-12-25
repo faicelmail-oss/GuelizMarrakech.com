@@ -16,6 +16,11 @@ def context_sections(place):
 def quality_questions(place):
  sections=TAX['question_type_sets'].get(PLACE_TYPES.get(place),TAX['question_sets'][PLACES.get(place,'general')])
  return {key:TAX['questions'][key] for section in sections for key in section['questions']}
+def rating_fields(place):
+ allowed=quality_questions(place)
+ ordered=TAX['rating_preferences'].get(PLACES.get(place,'general'),TAX['rating_preferences']['general'])
+ return [key for key in ordered if key in allowed][:6]
+def valid_rating(v):return type(v) is int and 1<=v<=5
 SCHEMA="ALTER TABLE reviews ADD COLUMN IF NOT EXISTS details text NOT NULL DEFAULT '{}';"
 VERDICTS={'recommend':'yes','mixed':'no','not_recommend':'no'}
 SCORES={'excellent','good','needs_work'}
@@ -24,8 +29,17 @@ class Invalid(ValueError):pass
 
 def details(value, place, recommendation):
  if value is None:return {}
- if not isinstance(value,dict) or set(value)-{'verdict','headline','context','contexts','aspects','answers','visit_month','lang'}:raise Invalid('details')
+ if not isinstance(value,dict) or set(value)-{'verdict','headline','context','contexts','aspects','answers','visit_month','lang','rating','ratings'}:raise Invalid('details')
  result={}
+ rating=value.get('rating')
+ if rating is not None:
+  if not valid_rating(rating):raise Invalid('rating')
+  result['rating']=rating
+ ratings=value.get('ratings',{})
+ if not isinstance(ratings,dict) or set(ratings)-set(rating_fields(place)) or any(not valid_rating(v) for v in ratings.values()):raise Invalid('ratings')
+ if ratings:
+  if rating is None:raise Invalid('rating')
+  result['ratings']=ratings
  verdict=value.get('verdict')
  if verdict is not None:
   if not isinstance(verdict,str) or VERDICTS.get(verdict)!=recommendation:raise Invalid('verdict')
@@ -62,8 +76,13 @@ def details(value, place, recommendation):
 def payload(value, place):
  if not isinstance(value,dict):raise Invalid('review')
  body=value.get('text','');rec=value.get('recommend')
- if not isinstance(body,str) or not 20<=len(body.strip())<=2000 or any(ord(c)<32 and c not in '\r\n\t' for c in body) or rec not in ('yes','no'):raise Invalid('review')
- data=details(value.get('details'),place,rec)
+ raw=value.get('details')
+ rating=raw.get('rating') if isinstance(raw,dict) else None
+ if rating is not None:
+  if not valid_rating(rating):raise Invalid('rating')
+  rec='yes' if rating>=4 else 'no'
+ if not isinstance(body,str) or len(body.strip())>2000 or (rating is None and len(body.strip())<20) or any(ord(c)<32 and c not in '\r\n\t' for c in body) or rec not in ('yes','no'):raise Invalid('review')
+ data=details(raw,place,rec)
  return body.strip(),rec=='yes',json.dumps(data,ensure_ascii=False,separators=(',',':'),sort_keys=True)
 def decode(row,place=None):
  out=dict(row)
@@ -76,7 +95,8 @@ def decode(row,place=None):
 def moderation_summary(row):
  out=decode(row);d=out['details'];labels=TAX['labels']
  def lab(k):return labels.get(k,[k,k])[1]
- summary=[d.get('headline'),d.get('verdict'),d.get('visit_month'),lab(d['context']) if d.get('context') else None]
+ summary=[d.get('headline'),f"{d['rating']}/5" if 'rating' in d else d.get('verdict'),d.get('visit_month'),lab(d['context']) if d.get('context') else None]
+ summary.extend(f"{TAX['questions'][k]['label'][1]}: {v}/5" for k,v in d.get('ratings',{}).items())
  summary.extend(lab(k) for k in d.get('contexts',[]) if k!=d.get('context'))
  summary.extend(f"{lab(k)}: {v.replace('_',' ')}" for k,v in d.get('aspects',{}).items())
  summary.extend(f"{TAX['questions'][k]['label'][1]}: {TAX['answer_choices'][v][1]}" for k,v in d.get('answers',{}).items() if v!='not_applicable')

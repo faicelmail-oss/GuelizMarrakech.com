@@ -303,13 +303,20 @@ def place(p):
   mine={r['kind']:True for r in c.execute('SELECT kind FROM reactions WHERE place=%s AND member_id=%s',(p,m['id']))} if m else {}
   if m:mine['save']=bool(c.execute('SELECT 1 FROM saved_places WHERE place=%s AND member_id=%s',(p,m['id'])).fetchone())
   totals=c.execute("SELECT count(*) n,count(*) FILTER(WHERE recommend) positive FROM reviews WHERE place=%s AND status='approved'",(p,)).fetchone()
+  star_rows=c.execute("SELECT details FROM reviews WHERE place=%s AND status='approved'",(p,)).fetchall()
+  stars=[]
+  for row in star_rows:
+   try:
+    rating=json.loads(row['details']).get('rating')
+    if type(rating) is int and 1<=rating<=5:stars.append(rating)
+   except (ValueError,TypeError,AttributeError):pass
   reviews=c.execute("SELECT r.member_id,m.name,r.recommend,r.body text,r.details, to_char(r.created,'YYYY-MM-DD') date FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.place=%s AND r.status='approved' ORDER BY r.created DESC LIMIT 50",(p,)).fetchall()
   attached=c.execute("SELECT ph.id,ph.member_id FROM photos ph JOIN reviews r ON r.member_id=ph.member_id AND r.place=ph.place WHERE ph.place=%s AND ph.review_attached=true AND ph.status='approved' AND r.status='approved' ORDER BY ph.created",(p,)).fetchall()
   reply_by_member=public_replies(c,p)
   for review in reviews:
    mid=review.pop('member_id');review['reply']=reply_by_member.get(mid);review['photos']=[{'id':x['id']} for x in attached if x['member_id']==mid]
   photos=c.execute("SELECT id FROM photos ph WHERE place=%s AND status='approved' AND (review_attached=false OR EXISTS(SELECT 1 FROM reviews r WHERE r.member_id=ph.member_id AND r.place=ph.place AND r.status='approved')) ORDER BY created DESC LIMIT 40",(p,)).fetchall()
- return jsonify(likes=counts.get('like',0),follows=counts.get('follow',0),mine=mine,reviewCount=totals['n'],percent=round(100*totals['positive']/totals['n']) if totals['n'] else None,reviews=[decode_review(r,p) for r in reviews],photos=photos)
+ return jsonify(likes=counts.get('like',0),follows=counts.get('follow',0),mine=mine,reviewCount=totals['n'],ratedReviewCount=len(stars),averageRating=round(sum(stars)/len(stars),1) if stars else None,percent=round(100*totals['positive']/totals['n']) if totals['n'] else None,reviews=[decode_review(r,p) for r in reviews],photos=photos)
 @app.post('/api/places/<p>/<kind>')
 @protected
 def contribution(m,p,kind):

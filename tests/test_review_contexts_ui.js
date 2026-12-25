@@ -35,21 +35,26 @@ function button(d,label){const b=d.querySelectorAll('button').find(x=>x.textCont
 function questions(d){return d.querySelectorAll('select').filter(x=>x.name?.startsWith('quality-'))}
 function question(d,id){const el=questions(d).find(x=>x.name==='quality-'+id);assert(el,'missing '+id);return el}
 (async()=>{
- let f=fixture('en');await f.review.open({slug:'al-fassia-gueliz'});assert.equal(f.requested,'/assets/review-schema.json?v=5');let d=f.dialog;const restaurant=questions(d);assert(restaurant.length>=15);for(const v of ['food_taste','drinks','service_speed','staff_friendliness','atmosphere','seating','cleanliness','music_volume','value','booking_ease'])question(d,v);
- assert(!d.textContent.includes('What was the occasion?'));assert.equal(d.querySelectorAll('.review-context-choice').length,0);
- const chosen={food_taste:'excellent',drinks:'good',service_speed:'slow',staff_friendliness:'friendly',music_volume:'no_music',seating:'comfortable',cleanliness:'very_clean',value:'good',booking_ease:'not_applicable'};
+ let f=fixture('en');await f.review.open({slug:'al-fassia-gueliz'});assert.equal(f.requested,'/assets/review-schema.json?v=6');let d=f.dialog;
+ assert.equal(d.querySelectorAll('.review-star-main').length,1);assert.equal(d.querySelector('.review-star-main').querySelectorAll('button').length,5);
+ assert.equal(d.querySelectorAll('.review-star-aspect-row').length,6);
+ assert(!/I recommend|Mixed experience|What was the occasion/.test(d.textContent));
+ assert(d.textContent.includes('Food'));assert(d.textContent.includes('Service'));assert(d.textContent.includes('Atmosphere'));assert(d.textContent.includes('Add photos')||d.textContent.includes('Choose photos'));
+ const chosen={service_speed:'slow',staff_friendliness:'friendly',music_volume:'no_music',seating:'comfortable',booking_ease:'not_applicable'};
  for(const [k,v] of Object.entries(chosen)){const e=question(d,k);assert(e.children.find(o=>o.value===v),k+' '+v);e.value=v;await e.fire('change')}
- await button(d,'I recommend it').click();d.querySelector('textarea').value='Private fixture draft, never published.';await d.querySelector('textarea').fire('input');
+ await d.querySelector('.review-star-main').querySelectorAll('button')[4].click();
+ const aspects=d.querySelectorAll('.review-star-aspect-row');
+ await aspects[0].querySelectorAll('button')[3].click();await aspects[1].querySelectorAll('button')[4].click();
  const consensus=d.querySelectorAll('input').find(x=>x.type==='checkbox'&&!x.parent.hidden);consensus.checked=true;await consensus.fire('change');
- await button(d,'Submit my review').click();assert(f.last);assert.deepEqual({...f.last.data.details.answers},chosen);assert(!('context' in f.last.data.details));assert(!('contexts' in f.last.data.details));assert.equal(f.last.method,'POST');
+ await button(d,'Post review').click();assert(f.last);assert.equal(f.last.data.details.rating,5);assert.deepEqual({...f.last.data.details.ratings},{food_taste:4,service_quality:5});assert.deepEqual({...f.last.data.details.answers},chosen);assert.equal(f.last.data.text,'');assert(!('recommend' in f.last.data));assert(!('verdict' in f.last.data.details));
  for(const [type,yes,no] of [['hotel','bed_comfort','food_taste'],['pharmacy','privacy','music_volume'],['nightclub','sound_quality','bed_comfort'],['cinema','view_quality','food_taste'],['tailor','fit_result','music_volume'],['gym','equipment_quality','room_quality'],['agency','fee_transparency','food_taste'],['cowork','wifi_reliability','food_taste'],['clothingstore','fitting_comfort','music_volume'],['parcelservice','tracking','food_taste'],['park','maintenance','food_taste']]){
-  const slug=Object.keys(tax.places).find(k=>tax.places[k].type===type);let v=fixture('en');await v.review.open({slug});question(v.dialog,yes);assert(!questions(v.dialog).some(a=>a.name==='quality-'+no),type+' unexpected '+no)
+  const slug=Object.keys(tax.places).find(k=>tax.places[k].type===type);let v=fixture('en');await v.review.open({slug});
+  const label=tax.rating_labels[yes]?.[1]||tax.questions[yes].label[1];assert(v.dialog.textContent.includes(label)||questions(v.dialog).some(a=>a.name==='quality-'+yes),type+' missing '+yes);assert(!questions(v.dialog).some(a=>a.name==='quality-'+no),type+' unexpected '+no)
  }
  for(const [lang,idx] of [['fr',0],['ar',2],['es',3]]){
-  let v=fixture(lang);await v.review.open({slug:'al-fassia-gueliz'});assert.equal(questions(v.dialog).length,restaurant.length);assert(v.dialog.textContent.includes(tax.questions.food_taste.label[idx]));assert(v.dialog.textContent.includes(tax.answer_choices.no_music[idx]));
+  let v=fixture(lang);await v.review.open({slug:'al-fassia-gueliz'});assert.equal(v.dialog.querySelectorAll('.review-star-aspect-row').length,6);assert(v.dialog.textContent.includes(tax.rating_labels.food_taste[idx]));assert(v.dialog.textContent.includes(tax.answer_choices.no_music[idx]));
  }
- // Existing real reviews preserve their old context and photo workflow on edit.
  let e=fixture('en');await e.review.open({slug:'al-fassia-gueliz',review:{body:'Existing genuine review fixture.',recommend:true,details:{context:'family',contexts:['lunch'],aspects:{food:'good'},answers:{food_taste:'good'}}}});
- assert.equal(question(e.dialog,'food_taste').value,'good');await button(e.dialog,'Submit my review').click();assert.deepEqual([...e.last.data.details.contexts],['lunch']);assert.equal(e.last.data.details.context,'family');assert.equal(e.last.data.details.aspects.food,'good');
- console.log('Actual review JS: quality questions directly visible; optional question-specific answers, no occasion survey, eleven categories/types, four translations and legacy edit pass. No production writes.');
+ await e.dialog.querySelector('.review-star-main').querySelectorAll('button')[3].click();await button(e.dialog,'Post review').click();assert.deepEqual([...e.last.data.details.contexts],['lunch']);assert.equal(e.last.data.details.context,'family');assert.equal(e.last.data.details.aspects.food,'good');assert.equal(e.last.data.details.rating,4);
+ console.log('Stars, rating-only submission, subtype-specific questions, four languages, and legacy edit pass. No production writes.');
 })().catch(err=>{console.error(err);process.exitCode=1});

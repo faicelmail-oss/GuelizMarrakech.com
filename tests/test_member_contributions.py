@@ -252,6 +252,23 @@ class Tests(unittest.TestCase):
   rev=rows('SELECT revision FROM reviews')[0]['revision']
   self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
   self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['details']['answers'],chosen)
+ def test_star_review_and_real_aggregate(self):
+  from review_details import PLACE_TYPES,rating_fields
+  for place in PLACE_TYPES:self.assertGreaterEqual(len(rating_fields(place)),3,place)
+  url='/api/me/reviews/'+SLUG+'/edit'
+  data={'text':'','details':{'rating':5,'ratings':{'food_taste':4,'service_quality':5},'answers':{'music_volume':'no_music'}}}
+  self.assertEqual(post(self.a,url,data).status_code,200)
+  private=get(self.a,'/api/me/portal').json['reviews'][0]
+  self.assertEqual(private['details']['rating'],5);self.assertEqual(private['details']['ratings'],data['details']['ratings'])
+  for invalid in [0,6,True,'5',3.5]:
+   self.assertEqual(post(self.a,url,{'text':'','details':{'rating':invalid}}).status_code,400)
+  self.assertEqual(post(self.a,url,{'text':'','details':{'rating':5,'ratings':{'room_quality':5}}}).status_code,400)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['ratedReviewCount'],0)
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  rev=rows('SELECT revision FROM reviews')[0]['revision']
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
+  public=get(self.guest,'/api/places/'+SLUG).json
+  self.assertEqual(public['ratedReviewCount'],1);self.assertEqual(public['averageRating'],5);self.assertEqual(public['reviews'][0]['details']['rating'],5)
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)

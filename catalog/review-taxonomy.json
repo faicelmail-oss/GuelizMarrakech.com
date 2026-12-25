@@ -2515,7 +2515,7 @@
       "max": 3
     }
   },
-  "version": 5,
+  "version": 6,
   "answer_choices": {
     "excellent": [
       "Excellent",
@@ -2834,6 +2834,72 @@
       "Not applicable",
       "لا ينطبق",
       "No corresponde"
+    ],
+    "mad_under50": [
+      "< 50 MAD",
+      "< 50 MAD",
+      "< 50 MAD",
+      "< 50 MAD"
+    ],
+    "mad_50_99": [
+      "50–99 MAD",
+      "50–99 MAD",
+      "50–99 MAD",
+      "50–99 MAD"
+    ],
+    "mad_100_199": [
+      "100–199 MAD",
+      "100–199 MAD",
+      "100–199 MAD",
+      "100–199 MAD"
+    ],
+    "mad_200_299": [
+      "200–299 MAD",
+      "200–299 MAD",
+      "200–299 MAD",
+      "200–299 MAD"
+    ],
+    "mad_300_499": [
+      "300–499 MAD",
+      "300–499 MAD",
+      "300–499 MAD",
+      "300–499 MAD"
+    ],
+    "mad_500_plus": [
+      "500+ MAD",
+      "500+ MAD",
+      "500+ MAD",
+      "500+ MAD"
+    ],
+    "meal_breakfast": [
+      "Petit-déjeuner",
+      "Breakfast",
+      "فطور",
+      "Desayuno"
+    ],
+    "meal_brunch": [
+      "Brunch",
+      "Brunch",
+      "فطور متأخر",
+      "Brunch"
+    ],
+    "meal_lunch": [
+      "Déjeuner",
+      "Lunch",
+      "غداء",
+      "Almuerzo"
+    ],
+    "meal_dinner": [
+      "Dîner",
+      "Dinner",
+      "عشاء",
+      "Cena"
+    ],
+    "meal_snack": [
+      "Collation ou boissons",
+      "Snack or drinks",
+      "وجبة خفيفة أو مشروبات",
+      "Aperitivo o bebidas"
     ]
   },
   "answer_scales": {
@@ -2931,6 +2997,23 @@
       "yes",
       "partly",
       "no",
+      "not_applicable"
+    ],
+    "mad_price": [
+      "mad_under50",
+      "mad_50_99",
+      "mad_100_199",
+      "mad_200_299",
+      "mad_300_499",
+      "mad_500_plus",
+      "not_applicable"
+    ],
+    "meal_type": [
+      "meal_breakfast",
+      "meal_brunch",
+      "meal_lunch",
+      "meal_dinner",
+      "meal_snack",
       "not_applicable"
     ]
   },
@@ -3681,6 +3764,24 @@
         "كيف كان فضاء العناية والاسترخاء؟",
         "¿Qué tal era la zona de spa?"
       ]
+    },
+    "price_per_person": {
+      "scale": "mad_price",
+      "label": [
+        "Prix par personne (hors pourboire)",
+        "Price per person (excluding tip)",
+        "السعر للشخص الواحد (دون الإكرامية)",
+        "Precio por persona (sin propina)"
+      ]
+    },
+    "meal_type": {
+      "scale": "meal_type",
+      "label": [
+        "Repas",
+        "Meal",
+        "الوجبة",
+        "Comida"
+      ]
     }
   },
   "question_section_titles": {
@@ -3800,7 +3901,9 @@
           "value",
           "price_clarity",
           "booking_ease",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -3838,7 +3941,9 @@
         "questions": [
           "value",
           "price_clarity",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -4240,7 +4345,9 @@
           "value",
           "price_clarity",
           "booking_ease",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -4282,7 +4389,9 @@
           "value",
           "price_clarity",
           "booking_ease",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -4324,7 +4433,9 @@
           "value",
           "price_clarity",
           "booking_ease",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -4352,7 +4463,9 @@
           "cleanliness",
           "value",
           "price_clarity",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -4380,7 +4493,9 @@
           "cleanliness",
           "value",
           "price_clarity",
-          "access_ease"
+          "access_ease",
+          "price_per_person",
+          "meal_type"
         ]
       }
     ],
@@ -5495,6 +5610,319 @@
           "information_clarity"
         ]
       }
+    ]
+  },
+  "rating_preferences": {
+    "restaurant": [
+      "food_taste",
+      "service_quality",
+      "atmosphere",
+      "drinks",
+      "cleanliness",
+      "value"
+    ],
+    "cafe": [
+      "food_taste",
+      "drinks",
+      "atmosphere",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "hotel": [
+      "room_quality",
+      "service_quality",
+      "location",
+      "room_cleanliness",
+      "bed_comfort",
+      "value"
+    ],
+    "nightlife": [
+      "music_quality",
+      "atmosphere",
+      "drinks",
+      "sound_quality",
+      "staff_friendliness",
+      "value"
+    ],
+    "culture": [
+      "program_quality",
+      "content_quality",
+      "display_quality",
+      "view_quality",
+      "facilities",
+      "value"
+    ],
+    "shopping": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "staff_friendliness",
+      "value",
+      "cleanliness"
+    ],
+    "wellness": [
+      "hair_result",
+      "beard_result",
+      "treatment_quality",
+      "equipment_quality",
+      "professionalism",
+      "cleanliness",
+      "value"
+    ],
+    "health": [
+      "professionalism",
+      "listening",
+      "explanations",
+      "privacy",
+      "cleanliness",
+      "staff_friendliness"
+    ],
+    "property": [
+      "professionalism",
+      "information_accuracy",
+      "communication",
+      "reliability",
+      "fee_transparency"
+    ],
+    "cowork": [
+      "workstation",
+      "wifi_reliability",
+      "equipment_quality",
+      "facilities",
+      "cleanliness",
+      "value"
+    ],
+    "service": [
+      "fit_result",
+      "photo_result",
+      "printing_result",
+      "technical_support",
+      "output_quality",
+      "professionalism",
+      "reliability",
+      "communication",
+      "value"
+    ],
+    "landmark": [
+      "interest",
+      "maintenance",
+      "cleanliness",
+      "photo_opportunity",
+      "access_ease"
+    ],
+    "general": [
+      "service_quality",
+      "staff_friendliness",
+      "cleanliness",
+      "value",
+      "information_clarity"
+    ]
+  },
+  "rating_labels": {
+    "food_taste": [
+      "Cuisine",
+      "Food",
+      "الطعام",
+      "Comida"
+    ],
+    "service_quality": [
+      "Service",
+      "Service",
+      "الخدمة",
+      "Servicio"
+    ],
+    "atmosphere": [
+      "Ambiance",
+      "Atmosphere",
+      "الأجواء",
+      "Ambiente"
+    ],
+    "drinks": [
+      "Boissons",
+      "Drinks",
+      "المشروبات",
+      "Bebidas"
+    ],
+    "cleanliness": [
+      "Propreté",
+      "Cleanliness",
+      "النظافة",
+      "Limpieza"
+    ],
+    "value": [
+      "Rapport qualité-prix",
+      "Value for money",
+      "القيمة مقابل السعر",
+      "Relación calidad-precio"
+    ],
+    "room_quality": [
+      "Chambre",
+      "Room",
+      "الغرفة",
+      "Habitación"
+    ],
+    "location": [
+      "Emplacement",
+      "Location",
+      "الموقع",
+      "Ubicación"
+    ],
+    "room_cleanliness": [
+      "Propreté de la chambre",
+      "Room cleanliness",
+      "نظافة الغرفة",
+      "Limpieza de la habitación"
+    ],
+    "bed_comfort": [
+      "Confort du lit",
+      "Bed comfort",
+      "راحة السرير",
+      "Comodidad de la cama"
+    ],
+    "staff_friendliness": [
+      "Accueil",
+      "Staff friendliness",
+      "تعامل الموظفين",
+      "Amabilidad del personal"
+    ],
+    "music_quality": [
+      "Musique",
+      "Music",
+      "الموسيقى",
+      "Música"
+    ],
+    "sound_quality": [
+      "Qualité du son",
+      "Sound quality",
+      "جودة الصوت",
+      "Calidad del sonido"
+    ],
+    "program_quality": [
+      "Programmation",
+      "Program",
+      "البرنامج",
+      "Programación"
+    ],
+    "content_quality": [
+      "Contenu",
+      "Content",
+      "المحتوى",
+      "Contenido"
+    ],
+    "product_quality": [
+      "Qualité des produits",
+      "Product quality",
+      "جودة المنتجات",
+      "Calidad de los productos"
+    ],
+    "product_choice": [
+      "Choix",
+      "Selection",
+      "التنوع",
+      "Variedad"
+    ],
+    "staff_advice": [
+      "Conseils",
+      "Staff advice",
+      "نصائح الموظفين",
+      "Asesoramiento"
+    ],
+    "facilities": [
+      "Équipements",
+      "Facilities",
+      "المرافق",
+      "Instalaciones"
+    ],
+    "professionalism": [
+      "Professionnalisme",
+      "Professionalism",
+      "المهنية",
+      "Profesionalidad"
+    ],
+    "communication": [
+      "Communication",
+      "Communication",
+      "التواصل",
+      "Comunicación"
+    ],
+    "equipment_quality": [
+      "Équipements",
+      "Equipment",
+      "المعدات",
+      "Equipamiento"
+    ],
+    "privacy": [
+      "Confidentialité",
+      "Privacy",
+      "الخصوصية",
+      "Privacidad"
+    ],
+    "listening": [
+      "Écoute",
+      "Attentiveness",
+      "الإنصات",
+      "Escucha"
+    ],
+    "explanations": [
+      "Explications",
+      "Explanations",
+      "التوضيحات",
+      "Explicaciones"
+    ],
+    "treatment_quality": [
+      "Prestation",
+      "Treatment / service",
+      "جودة الخدمة",
+      "Tratamiento / servicio"
+    ],
+    "reliability": [
+      "Fiabilité",
+      "Reliability",
+      "الموثوقية",
+      "Fiabilidad"
+    ],
+    "information_accuracy": [
+      "Exactitude des informations",
+      "Information accuracy",
+      "دقة المعلومات",
+      "Exactitud de la información"
+    ],
+    "workstation": [
+      "Espace de travail",
+      "Workspace",
+      "مساحة العمل",
+      "Espacio de trabajo"
+    ],
+    "wifi_reliability": [
+      "Wi-Fi",
+      "Wi-Fi",
+      "الواي فاي",
+      "Wi-Fi"
+    ],
+    "output_quality": [
+      "Qualité du résultat",
+      "Quality of work",
+      "جودة العمل",
+      "Calidad del trabajo"
+    ],
+    "interest": [
+      "Intérêt du lieu",
+      "Interest",
+      "جاذبية المكان",
+      "Interés del lugar"
+    ],
+    "maintenance": [
+      "Entretien",
+      "Maintenance",
+      "الصيانة",
+      "Mantenimiento"
+    ],
+    "access_ease": [
+      "Accessibilité",
+      "Accessibility",
+      "سهولة الوصول",
+      "Accesibilidad"
     ]
   }
 }
