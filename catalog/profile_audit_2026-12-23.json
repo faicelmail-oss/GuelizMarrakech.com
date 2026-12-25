@@ -2940,6 +2940,75 @@
       "gaps": [
         "Unverified future availability and prices omitted."
       ]
+    },
+    {
+      "name": "Starbucks Carré Eden",
+      "slug": "starbucks-carre-eden",
+      "sourceUrls": [
+        "https://locations.starbucks.co.ma/fr/marrakech/carre-eden",
+        "https://locations.alshaya.com/starbucks/ma/marrakech/carre-eden",
+        "https://carreedenshoppingcenter.ma/starbucks/",
+        "https://www.starbucks.co.ma/fr/menu-food"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Item stock and special holiday hours not guaranteed. Building-level map placement; individual unit coordinates not asserted."
+      ]
+    },
+    {
+      "name": "Starbucks Gare de Marrakech",
+      "slug": "starbucks-gare-de-marrakech",
+      "sourceUrls": [
+        "https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech",
+        "https://locations.alshaya.com/starbucks/ma/marrakech/gare-de-marrakech",
+        "https://www.starbucks.co.ma/fr/menu-food"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Item stock and special holiday hours not guaranteed. Building-level map placement; individual unit coordinates not asserted."
+      ]
+    },
+    {
+      "name": "Planet Sport Carré Eden",
+      "slug": "planet-sport-carre-eden",
+      "sourceUrls": [
+        "https://planetsport.ma/fr/pointsdevente",
+        "https://carreedenshoppingcenter.ma/planet-sport/",
+        "https://planetsport.ma/fr/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Item stock and special holiday hours not guaranteed. Building-level map placement; individual unit coordinates not asserted."
+      ]
+    },
+    {
+      "name": "New Balance Marrakech Plaza",
+      "slug": "new-balance-marrakech-plaza",
+      "sourceUrls": [
+        "https://planetsport.ma/fr/pointsdevente",
+        "https://planetsport.ma/fr/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Item stock and special holiday hours not guaranteed. Building-level map placement; individual unit coordinates not asserted."
+      ]
+    },
+    {
+      "name": "Puma Marrakech Plaza",
+      "slug": "puma-marrakech-plaza",
+      "sourceUrls": [
+        "https://planetsport.ma/fr/pointsdevente",
+        "https://planetsport.ma/fr/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Item stock and special holiday hours not guaranteed. Building-level map placement; individual unit coordinates not asserted."
+      ]
     }
   ]
 }

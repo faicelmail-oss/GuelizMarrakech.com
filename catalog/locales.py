@@ -119,3 +119,5 @@ T['turkish']=('food','Restaurant','Restaurant turc|Turkish restaurant|مطعم �
 T['vietnamese']=('food','Restaurant','Restaurant vietnamien|Vietnamese restaurant|مطعم فيتنامي|Restaurante vietnamita','Cuisine vietnamienne|Vietnamese cuisine|مطبخ فيتنامي|Cocina vietnamita')
 
 T['nightclub']=('night','NightClub','Discothèque|Nightclub|نادٍ ليلي|Discoteca','DJ sets et spectacles|DJ sets and live performances|عروض دي جي وعروض حية|Sesiones de DJ y actuaciones en directo')
+
+T['sportstore']=('shop','SportingGoodsStore','Magasin de sport|Sporting goods store|متجر معدات وملابس رياضية|Tienda de deporte','Chaussures, vêtements et équipements sportifs|Athletic footwear, apparel and equipment|أحذية وملابس ومعدات رياضية|Calzado, ropa y material deportivo')

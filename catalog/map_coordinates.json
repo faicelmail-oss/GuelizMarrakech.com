@@ -632,5 +632,45 @@
     ],
     "source": "https://www.openstreetmap.org/node/3268195015",
     "verifiedDate": "2026-12-25"
+  },
+  "Starbucks Carré Eden": {
+    "coordinates": [
+      31.63497,
+      -8.01142
+    ],
+    "source": "https://locations.starbucks.co.ma/fr/marrakech/carre-eden; verified building-level position shared with existing anchor, not an individual unit.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Starbucks Gare de Marrakech": {
+    "coordinates": [
+      31.63043,
+      -8.01767
+    ],
+    "source": "https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech; verified building-level position shared with existing anchor, not an individual unit.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Planet Sport Carré Eden": {
+    "coordinates": [
+      31.63497,
+      -8.01142
+    ],
+    "source": "https://planetsport.ma/fr/pointsdevente; verified building-level position shared with existing anchor, not an individual unit.",
+    "verifiedDate": "2026-12-25"
+  },
+  "New Balance Marrakech Plaza": {
+    "coordinates": [
+      31.633312,
+      -8.007359
+    ],
+    "source": "https://planetsport.ma/fr/pointsdevente; verified building-level position shared with existing anchor, not an individual unit.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Puma Marrakech Plaza": {
+    "coordinates": [
+      31.633312,
+      -8.007359
+    ],
+    "source": "https://planetsport.ma/fr/pointsdevente; verified building-level position shared with existing anchor, not an individual unit.",
+    "verifiedDate": "2026-12-25"
   }
 }
