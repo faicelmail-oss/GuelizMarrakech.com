@@ -1,6 +1,8 @@
 """Static multilingual discovery interface, using only existing reviewed catalogue facts."""
 from pathlib import Path
 import json,re,html
+from verified_nightlife_search import LABELS, intervals, nightlife_facets, event_features
+from section_routes import eventpaths
 PATHS=['/recherche/','/en/search/','/ar/bahth/','/es/buscar/']
 HUBS=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/']
 HOMES=['/','/en/','/ar/','/es/']
@@ -15,7 +17,7 @@ def esc(s):return html.escape(str(s),quote=True)
 def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES,FEATURES,hotelinfo,decisions,offerings,indexed,lastmod):
  rows=[]
  for d in data:
-  slug=d['slug'];cuisines,features=row_facets(d);offer=offerings['profiles'].get(slug,{}) if 'profiles' in offerings else offerings.get(slug,{})
+  slug=d['slug'];cuisines,features=row_facets(d);features=list(dict.fromkeys(features+nightlife_facets(d)));offer=offerings['profiles'].get(slug,{}) if 'profiles' in offerings else offerings.get(slug,{})
   texts=[[] for _ in range(4)]
   for i in range(4):
    texts[i].append(d.get('profileServices',['']*4)[i])
@@ -30,8 +32,18 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
      v=item.get('name')
      if isinstance(v,list):texts[i].append(v[i])
      elif isinstance(v,str):texts[i].append(v)
-  rows.append({'name':d['name'],'slug':slug,'category':d['category'],'type':d['type'],'labels':d['types'],'cuisines':cuisines,'features':features,'text':texts,'summary':d.get('profileServices',['']*4),'address':d['address'],'urls':[new(i,d) for i in range(4)],'coord':d['coord'],'stars':hotelinfo.get(slug,{}).get('stars'),'directions':d['mapurl']})
- index={'rows':rows,'categories':{k:v[2] for k,v in C.items()},'cuisines':CUISINES,'features':FEATURES,'kindLabels':{r['type']:r['labels'] for r in rows},'lang':['fr','en','ar','es']}
+  rows.append({'name':d['name'],'slug':slug,'category':d['category'],'type':d['type'],'labels':d['types'],'cuisines':cuisines,'features':features,'text':texts,'summary':d.get('profileServices',['']*4),'address':d['address'],'urls':[new(i,d) for i in range(4)],'coord':d['coord'],'stars':hotelinfo.get(slug,{}).get('stars'),'directions':d['mapurl'],'hours':intervals(d)})
+ # Date-aware matching uses the same canonical calendar data, not a second feed.
+ calendar=json.loads((root/'catalog/neighbourhood.json').read_text())
+ events=[]
+ places_by_slug={x['slug']:x for x in rows}
+ for ev in calendar['events']:
+  v=calendar['venues'][ev['venue']]
+  place=places_by_slug.get(v['slug'])
+  if not place:continue
+  kind=ev.get('type') or 'ExhibitionEvent'
+  events.append({'id':ev['id'],'title':ev['title'] if isinstance(ev['title'],list) else [ev['title']]*4,'description':ev.get('description',['']*4) if isinstance(ev.get('description',['']*4),list) else [ev.get('description','')]*4,'venue':v['name'],'coord':place['coord'],'category':place['category'],'type':kind,'features':event_features(ev),'nightlife':ev.get('discoveryCategory')=='nightlife','start':ev['start'],'end':ev['end'],'startTime':ev.get('startTime'),'endTime':ev.get('endTime'),'urls':eventpaths(ev)})
+ index={'events':events,'rows':rows,'categories':{k:v[2] for k,v in C.items()},'cuisines':CUISINES,'features':{**FEATURES,**LABELS},'kindLabels':{r['type']:r['labels'] for r in rows},'lang':['fr','en','ar','es']}
  (root/'public/assets/gueliz-search-index.json').write_text(json.dumps(index,ensure_ascii=False,separators=(',',':')))
  for j,path in enumerate(PATHS):
   s=read(HUBS[j]);u=UI[j];title=TITLES[j];desc=LEADS[j];s=meta(s,title+' | Guéliz Marrakech',desc,path,PATHS);s=lg(s,j,PATHS)
@@ -56,5 +68,5 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
   page=re.sub(r'(<a class="searchbtn" href=")[^"]+(")',lambda m:m[1]+PATHS[j]+m[2],page,count=1)
   if path in HOMES:
    page=page.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop').addEventListener('click',()=>location.assign('"+PATHS[j]+"'))")
-  if 'smart-search.js?v=1' in page:page=page.replace('smart-search.js?v=1','smart-search.js?v=2')
+  if 'smart-search.js?v=1' in page:page=page.replace('smart-search.js?v=1','smart-search.js?v=3')
   write(path,page)
