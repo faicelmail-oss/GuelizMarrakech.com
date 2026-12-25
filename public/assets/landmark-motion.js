@@ -17,11 +17,22 @@
   // Preserve the image's layout, alt text, native responsive sources and crop.
   if (getComputedStyle(figure).position === 'static') figure.style.position='relative';
   figure.append(canvas);
-  const W=1000,H=750,DURATION=4800;
+  const W=1000,H=750;
   const artSource=new Image();
   let requestedSource='';
   artSource.decoding='async';
-  let sx=1,sy=1,visible=false,raf=0,start=0,last=0,played=false,ready=false;
+  let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches;
+  const pause=document.createElement('button');
+  pause.type='button';pause.className='landmark-motion-pause';
+  const locale=(document.documentElement?.lang||'en').slice(0,2);
+  const labels=({fr:['Mettre en pause l’animation','Reprendre l’animation'],en:['Pause illustration motion','Resume illustration motion'],ar:['إيقاف حركة الرسم مؤقتاً','استئناف حركة الرسم'],es:['Pausar la animación','Reanudar la animación']})[locale]||['Pause illustration motion','Resume illustration motion'];
+  Object.assign(pause.style,{position:'absolute',right:'2px',bottom:'2px',zIndex:'2',display:'grid',placeItems:'center',width:'30px',height:'30px',border:'1px solid #d5dad6',borderRadius:'4px',background:'#ffffffec',color:'#263d36',cursor:'pointer',padding:'5px',lineHeight:'1'});
+  figure.append(pause);
+  function updateControl(){
+    const label=labels[paused?1:0];pause.setAttribute('aria-label',label);pause.title=label;
+    pause.innerHTML=paused?'<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path d="M5 2l9 6-9 6z" fill="currentColor"/></svg>':'<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path d="M4 3h3v10H4zm5 0h3v10H9z" fill="currentColor"/></svg>';
+  }
+  updateControl();
   const patches = [
     // Garden palms / café palms / cinema approach / theatre palms
     [57,77,108,74,3.3,.15], [12,122,89,87,2.8,1.9],
@@ -151,77 +162,115 @@
   }
   const frames=[[199,584,28,37],[245,584,26,37],[291,584,27,37]];
   function posters(t,env) {
-    // The existing illustrated posters cycle vertically, no fabricated film ads.
+    // All three original movie illustrations cycle through their existing frames.
+    const period=5.1;
     for(let i=0;i<frames.length;i++) {
-      const [x,y,w,h]=frames[i],next=frames[(i+1)%frames.length];
-      const p=smooth((t-(.7+i*.22))/.65), q=p*p*(3-2*p);
-      if(!p)continue;
+      const [x,y,w,h]=frames[i],cycle=(t+i*.38)/period;
+      const n=Math.floor(cycle),phase=(cycle-n)*period;
+      const p=smooth((phase-4.1)/.85),q=p*p*(3-2*p);
+      const current=frames[(i+n)%frames.length],next=frames[(i+n+1)%frames.length];
       ctx.save();ctx.globalAlpha=env;ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
-      source(ctx,x,y,w,h,x,y-h*q,w,h);
+      source(ctx,...current,x,y-h*q,w,h);
       source(ctx,...next,x,y+h*(1-q),w,h);
       ctx.restore();
     }
   }
-  function walker(x,y,scale,phase,dir,coat,env) {
+  function walker(x,y,scale,phase,dir,coat,env,kind='adult') {
     ctx.save();ctx.translate(x,y);ctx.scale(scale*dir,scale);
     ctx.globalAlpha=env;ctx.fillStyle='rgba(72,52,32,.16)';ctx.beginPath();ctx.ellipse(0,1,4,1.1,0,0,Math.PI*2);ctx.fill();
-    const step=Math.sin(phase*8),bob=Math.abs(step)*.65;
+    const photo=kind==='photo',stroller=kind==='stroller',dress=kind==='dress'||stroller;
+    const step=photo?0:Math.sin(phase*8),bob=Math.abs(step)*.65;
     ctx.translate(0,-bob);
+    // Walking legs, shaded clothes, distinct heads and accessories.
     stroke('#45392e',1.25,c=>{c.moveTo(0,-7);c.lineTo(step*2.7,-3);c.lineTo(step*3.4,0);c.moveTo(0,-7);c.lineTo(-step*2.5,-3);c.lineTo(-step*3.2,0);});
     ctx.fillStyle=coat;ctx.strokeStyle='#4d4034';ctx.lineWidth=.55;
-    ctx.beginPath();ctx.moveTo(-2.2,-14);ctx.quadraticCurveTo(0,-15,2.1,-13.6);ctx.lineTo(1.7,-6.5);ctx.lineTo(-1.6,-6.5);ctx.closePath();ctx.fill();ctx.stroke();
-    stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.7-step*1.2,-8.7);c.moveTo(1.8,-13);c.lineTo(2.6+step*1.3,-9);});
+    ctx.beginPath();ctx.moveTo(-2.2,-14);ctx.quadraticCurveTo(0,-15,2.1,-13.6);ctx.lineTo(dress?3.2:1.7,dress?-4.5:-6.5);ctx.lineTo(dress?-3.2:-1.6,dress?-4.5:-6.5);ctx.closePath();ctx.fill();ctx.stroke();
+    if(stroller){
+      stroke('#544231',.8,c=>{c.moveTo(1.3,-13);c.lineTo(3,-10);c.lineTo(6,-10);c.moveTo(-1.7,-13);c.lineTo(-2.1,-9);});
+    }else if(photo){
+      const raising=.5+.5*Math.sin(phase*.9);
+      stroke('#544231',.8,c=>{c.moveTo(1.5,-13);c.lineTo(4,-11-raising*4);c.lineTo(5.5,-12-raising*4);c.moveTo(-1.4,-12.5);c.lineTo(2.5,-12.5-raising*3);});
+      ctx.fillStyle='#353b39';ctx.fillRect(4,-13.8-raising*4,3.8,2.5);
+      ctx.fillStyle='#7fa4a8';ctx.fillRect(6.6,-13.4-raising*4,1.1,1.3);
+    }else{
+      stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.7-step*1.2,-8.7);c.moveTo(1.8,-13);c.lineTo(2.6+step*1.3,-9);});
+    }
     ctx.fillStyle='#bd986d';ctx.beginPath();ctx.ellipse(0,-17,1.8,2.15,0,0,Math.PI*2);ctx.fill();ctx.stroke();
     ctx.fillStyle='#49392d';ctx.beginPath();ctx.ellipse(-.23,-18.05,1.65,1.05,-.2,0,Math.PI*2);ctx.fill();
+    if(dress){ctx.fillStyle='#715043';ctx.beginPath();ctx.ellipse(-1.1,-16.2,.95,2.9,-.35,0,Math.PI*2);ctx.fill();}
+    if(kind==='hat'||photo){
+      ctx.fillStyle='#bba274';ctx.beginPath();ctx.ellipse(0,-18.4,2.3,.62,0,0,Math.PI*2);ctx.fill();ctx.fillRect(-1.25,-20,2.5,1.6);
+    }
+    if(kind==='backpack'){ctx.fillStyle='#605c4b';ctx.strokeStyle='#403b2e';ctx.beginPath();ctx.rect(-3.7,-13.3,2.3,5.5);ctx.fill();ctx.stroke();}
+    if(stroller){
+      // A tiny stroller ahead of its walking parent, wheels turning with the gait.
+      ctx.translate(0,bob);
+      stroke('#52483c',.85,c=>{c.moveTo(5.5,-10);c.lineTo(8,-5);c.lineTo(13,-2);c.moveTo(8,-5);c.lineTo(6.4,-2);c.moveTo(6.4,-2);c.lineTo(13,-2);});
+      ctx.fillStyle='#687c77';ctx.strokeStyle='#49463a';ctx.lineWidth=.6;
+      ctx.beginPath();ctx.moveTo(7,-7.3);ctx.quadraticCurveTo(10.2,-11.2,13,-7.4);ctx.lineTo(13,-4.8);ctx.lineTo(7,-4.8);ctx.closePath();ctx.fill();ctx.stroke();
+      for(const wx of [6.8,12.7]){ctx.fillStyle='#3d3d35';ctx.beginPath();ctx.arc(wx,-.9,1.2,0,Math.PI*2);ctx.fill();stroke('#a79a7f',.38,c=>{c.moveTo(wx-.75*Math.cos(phase*8),-.9-.75*Math.sin(phase*8));c.lineTo(wx+.75*Math.cos(phase*8),-.9+.75*Math.sin(phase*8));});}
+    }
     ctx.restore();
   }
+  // Routes have different speeds and offsets. All visibility transitions happen
+  // near doorways or edges rather than making people vanish in mid-stride.
+  const routes=[
+    // Cinema: outgoing visitors, an arriving couple, a parent and child.
+    [241,687,164,716,1.08,1.58,8.4,.4,'#36596b','backpack'],
+    [272,687,209,716,1.09,1.48,9.1,3.0,'#ae694d','dress'],
+    [381,716,323,683,1.53,1.05,8.7,1.1,'#665a48','hat'],
+    [395,716,340,683,1.42,1.02,9.3,1.9,'#667b68','dress'],
+    [130,718,379,718,1.37,1.37,18,5.2,'#aa6a50','stroller'],
+    [185,717,364,717,.79,.79,15.2,8.4,'#d0a05a','child'],
+    // Théâtre Royal: two intersecting paths, stroller, parent and child.
+    [685,681,615,716,1.06,1.65,10.0,2.5,'#78674c','hat'],
+    [766,682,836,716,1.05,1.55,9.4,.1,'#953d34','dress'],
+    [929,718,803,682,1.55,1.06,11.3,4.0,'#4e625b','backpack'],
+    [607,719,930,719,1.47,1.47,23,11,'#aa795b','stroller'],
+    [900,718,723,714,.87,.87,13.8,2.6,'#b67b50','child'],
+    [885,718,710,714,1.47,1.47,14.4,2.8,'#5b7467','adult'],
+    // The café and garden remain quieter and the scale matches the back plane.
+    [708,374,777,374,.62,.62,9.7,2.1,'#b19163','adult'],
+    [812,374,751,374,.61,.61,10.9,7,'#586e68','dress'],
+    [147,383,198,381,.69,.69,9.2,4.9,'#477277','hat']
+  ];
   function life(t,env){
-    // Entrances and departures are legible at actual homepage scale.
-    // The cinema steps and theatre doorways supply the perspective.
-    const p=smooth((t-.05)/4.3), q=smooth((t-.18)/4.1);
-    const presence=env*Math.min(1,smooth(t/.35),smooth((4.8-t)/.5));
-    // Two moviegoers exit the auditorium; a third heads up the steps.
-    walker(246-p*53,691+p*23,1.28+p*.28,t,-1,'#36596b',presence);
-    walker(278-p*38,691+p*26,1.21+p*.26,t+.28,-1,'#ae694d',presence);
-    walker(354-p*43,715-p*32,1.72-p*.46,t+.62,-1,'#665a48',presence);
-    // The theatre has its own direction of travel, not a mirrored duplicate.
-    walker(686-p*41,687+p*25,1.16+p*.31,t+.13,-1,'#78674c',presence);
-    walker(767+q*48,684+q*29,1.15+q*.35,t+.51,1,'#953d34',presence);
-    walker(862-q*53,712-q*27,1.65-q*.38,t+.92,-1,'#4e625b',presence);
-    // Small guests inside the café terrace, scaled to the existing windows.
-    walker(731+q*22,374,.73,t,1,'#b19163',presence*.88);
-    walker(786-q*13,374,.66,t+.4,-1,'#586e68',presence*.82);
+    const people=routes.map(([x0,y0,x1,y1,s0,s1,period,offset,color,kind],i)=>{
+      const p=((t+offset)%period)/period;
+      return {x:x0+(x1-x0)*p,y:y0+(y1-y0)*p,scale:s0+(s1-s0)*p,phase:t+i*.51,dir:x1>=x0?1:-1,color,kind,alpha:env*Math.min(1,p*12,(1-p)*12)};
+    });
+    // Tourists linger with cameras; stagger when they raise them.
+    people.push({x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env},
+      {x:425+Math.sin(t*.18)*2,y:710,scale:1.23,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env},
+      {x:477,y:412,scale:.64,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env});
+    people.sort((a,b)=>a.y-b.y).forEach(p=>walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind));
   }
   function stop(){
-    if(raf)cancelAnimationFrame(raf);raf=0;start=0;last=0;canvas.style.opacity='0';
+    if(raf)cancelAnimationFrame(raf);raf=0;last=0;canvas.style.opacity='0';
     ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);
   }
   function frame(now){
-    if (!visible||reduce.matches||document.hidden||!ready){stop();return;}
-    if (!start)start=now;
-    const ms=now-start;
-    if(ms>=DURATION){stop();return;}
-    if(now-last>=33){
+    if (!visible||paused||document.hidden||!ready){stop();return;}
+    if(!last||now-last>=40){
+      elapsed+=last?Math.min(now-last,100):0;
       last=now;ctx.setTransform(sx,0,0,sy,0,0);ctx.clearRect(0,0,W,H);
-      // Fade to the exact original on both ends; no abrupt freeze or jump.
-      const env=Math.min(smooth(ms/420),smooth((DURATION-ms)/650));
-      const t=ms/1000;canvas.style.opacity='1';
+      // A continuous clock: no reset, still phase or blackout between cycles.
+      const env=smooth(elapsed/420),t=elapsed/1000;canvas.style.opacity='1';
       patches.forEach(p=>warp(p,t,env));water(t,env);moroccanFlag(t,env);posters(t,env);life(t,env);
     }
     raf=requestAnimationFrame(frame);
   }
   function play(){
-    if(reduce.matches||!visible||!ready||document.hidden||raf)return;
-    start=0;last=0;raf=requestAnimationFrame(frame);
+    if(paused||!visible||!ready||document.hidden||raf)return;
+    last=0;raf=requestAnimationFrame(frame);
   }
-  function initial(){fit();if(visible&&!played&&ready){played=true;play();}}
+  function initial(){fit();if(visible&&ready)play();}
   new ResizeObserver(initial).observe(img);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)initial();else stop();},{threshold:.08}).observe(figure);
   artSource.addEventListener('load',initial);
   img.addEventListener('load',initial);
-  figure.addEventListener('pointerenter',play,{passive:true});
-  figure.addEventListener('pointerdown',play,{passive:true});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
-  reduce.addEventListener?.('change',()=>{if(reduce.matches)stop();else{played=false;initial();}});
+  pause.addEventListener('click',()=>{paused=!paused;updateControl();if(paused)stop();else play();});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else play();});
+  reduce.addEventListener?.('change',()=>{paused=reduce.matches;updateControl();if(paused)stop();else initial();});
   initial();
 })();
