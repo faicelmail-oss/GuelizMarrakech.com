@@ -3862,6 +3862,73 @@
       "gaps": [
         "No clinical outcomes, prices, insurance acceptance, department-specific schedule, emergency response guarantees or advice asserted. Official contact number verified."
       ]
+    },
+    {
+      "name": "Royal Tennis Club de Marrakech",
+      "slug": "royal-tennis-club-de-marrakech",
+      "sourceUrls": [
+        "https://grandprixhassan2.com/contact/",
+        "https://www.atptour.com/en/tournaments/casablanca/360/overview",
+        "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026-updated.pdf",
+        "https://www.frmt.ma/wp-content/uploads/2024/02/rassemblement-par-equipes-zone-sud.pdf",
+        "https://jubopadel.com/worldwide-presence/royal-tennis-club-of-marrakech/",
+        "https://www.cnom.org.ma/index.php/fr/actualites/grand-prix-hassan-ii-2026-cloture-de-la-40e-edition-marrakech",
+        "https://www.openstreetmap.org/way/126302996",
+        "https://www.waze.com/en-GB/live-map/directions/ma/marrakech-safi/marrakech/royal-tennis-club-de-marrakech?to=place.ChIJR-cclozurw0RjW9NAdzdZ_g"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No precise 2027 venue or final date confirmed by organizer; calendar note only, not a confirmed venue-specific event. No membership price/hours guaranteed. Contact is official tournament site phone, not verified independent membership email."
+      ]
+    },
+    {
+      "name": "La Cuisine de Mona",
+      "slug": "la-cuisine-de-mona",
+      "sourceUrls": [
+        "https://www.lacuisinedemona.com/",
+        "https://www.lacuisinedemona.com/en/",
+        "https://www.openstreetmap.org/node/5382888226",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1037-cuisine-du-proche-et-moyen-orient/c99-restaurant-libanais/356467-la-cuisine-de-mona.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No copied review quotes, no unsupported diet accommodation, no dynamic prices."
+      ]
+    },
+    {
+      "name": "L’Ardoise du Marché",
+      "slug": "lardoise-du-marche",
+      "sourceUrls": [
+        "https://ardoise-marrakech.com/",
+        "https://ardoise-marrakech.com/contactez-nous/",
+        "https://ardoise-marrakech.com/a-propos/",
+        "https://ardoise-marrakech.com/brasserie-a-marrakech-gueliz/",
+        "https://ardoise-marrakech.com/reserver/",
+        "https://vinokech.com/contactez-nous/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Vinøkech by L’Ardoise older site claims same address; only current L’Ardoise profile added, do not add separate business without confirmation. Conflicting generic footer hours withheld from structured opening hours."
+      ]
+    },
+    {
+      "name": "Loulou’s Marrakech",
+      "slug": "loulous-marrakech",
+      "sourceUrls": [
+        "https://loulousmarrakech.com/",
+        "https://loulousmarrakech.com/contact/",
+        "https://loulousmarrakech.com/menu/",
+        "https://loulousmarrakech.com/the-show/",
+        "https://loulousmarrakech.com/celebrate-new-years-2027-loulous-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No current availability or generic show guarantee. Specific NYE package separately cited and dated."
+      ]
     }
   ]
 }

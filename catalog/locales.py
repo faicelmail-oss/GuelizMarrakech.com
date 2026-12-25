@@ -136,3 +136,6 @@ T['familyentertainment']=('culture','AmusementPark','Loisirs en famille|Family e
 T['culturalcenter']=('culture','CivicStructure','Centre culturel|Cultural center|مركز ثقافي|Centro cultural','Parcours • théâtre • expositions|Experiences • theater • exhibitions|مسارات • مسرح • معارض|Recorridos • teatro • exposiciones')
 
 T['spanish']=('food','Restaurant','Restaurant espagnol|Spanish restaurant|مطعم إسباني|Restaurante español','Cuisine espagnole|Spanish cuisine|المطبخ الإسباني|Cocina española')
+
+T['lebanese']=('food','Restaurant','Restaurant libanais|Lebanese restaurant|مطعم لبناني|Restaurante libanés','Cuisine libanaise|Lebanese cuisine|المطبخ اللبناني|Cocina libanesa')
+T['tennisclub']=('wellness','SportsActivityLocation','Club de tennis|Tennis club|نادي تنس|Club de tenis','Tennis • activités sportives|Tennis • sports activities|تنس • أنشطة رياضية|Tenis • actividades deportivas')

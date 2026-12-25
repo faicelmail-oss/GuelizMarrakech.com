@@ -1123,5 +1123,37 @@
     ],
     "source": "Named OSM hospital building/way 339711680 near university and CHU Ibn Tofail, corroborated by official exact address in Camp El Ghoul and independent medical directory. Building point, not entrance.",
     "verifiedDate": "2026-12-25"
+  },
+  "Royal Tennis Club de Marrakech": {
+    "coordinates": [
+      31.6289625,
+      -8.008859375
+    ],
+    "source": "Official tournament contact + FRMT confirm Rue Oued El Makhazine venue, public named location code JXHR+HFJ Marrakech resolves to 31.6289625,-8.008859375 adjacent to named complex courts OSM ways 126302996 and 126303009 (<10 m); venue property point, not gate.",
+    "verifiedDate": "2026-12-25"
+  },
+  "La Cuisine de Mona": {
+    "coordinates": [
+      31.639568,
+      -8.019775
+    ],
+    "source": "Own restaurant website JSON-LD coordinates match OSM named La cuisine de Mona (node 5382888226, about 14m) at residence Mamoune 5 no 115B.",
+    "verifiedDate": "2026-12-25"
+  },
+  "L’Ardoise du Marché": {
+    "coordinates": [
+      31.630472333592582,
+      -8.006702398154316
+    ],
+    "source": "Current official L’Ardoise site contact JSON-LD explicitly lists this position for Immeuble Jaffa.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Loulou’s Marrakech": {
+    "coordinates": [
+      31.6201532,
+      -8.0098791
+    ],
+    "source": "Restaurant official contact and programme pages publish named map destination coordinates 31.6201532,-8.0098791 and Boulevard Mohammed VI Hivernage address.",
+    "verifiedDate": "2026-12-25"
   }
 }

@@ -67,5 +67,6 @@ def event_features(e):
     if e['id']=='es-saadi-mosalini-recital-20261226':f.add('live_music')
     if e['id'] in ('azar-nye-2027','comptoir-darna-nye-2027','palais-jad-mahal-nye-2027'):f.add('dinner_show')
     if e['id']=='epicurien-nye-2027':f.add('live_music')
+    if e['id']=='loulous-nye-2027':f.update(('dinner_show','live_music','dj'))
     if e['id']=='rooftop-garden-nobu-nye-2027':f.add('rooftop')
     return sorted(f)

@@ -679,6 +679,18 @@
         "راجع صفحة الفيلم الرسمية للتأكد من النسخة والمواعيد؛ يمكن شراء التذاكر من الشباك. تحقق من أي تغيير في البرنامج قبل الذهاب.",
         "Consulta la ficha oficial de la película para confirmar versión y horarios; las entradas se pueden comprar en taquilla. Comprueba los cambios de programación antes de acudir."
       ]
+    },
+    "loulous": {
+      "name": "Loulou’s Marrakech",
+      "slug": "loulous-marrakech",
+      "address": "Boulevard Mohammed VI, Hivernage, Marrakech",
+      "officialProgramme": "https://loulousmarrakech.com/celebrate-new-years-2027-loulous-marrakech/",
+      "practical": [
+        "Réservations auprès du restaurant : +212 660 40 06 00. Les choix du menu sont demandés avant le 27 décembre. Confirmez disponibilités, heure d’arrivée et conditions de paiement.",
+        "Reservations directly with the restaurant: +212 660 40 06 00. Menu choices are requested before December 27. Confirm availability, arrival time and payment conditions.",
+        "للحجز مباشرة لدى المطعم: +212 660 40 06 00. يُطلب تحديد اختيارات القائمة قبل 27 دجنبر. أكد التوفر وموعد الوصول وشروط الدفع.",
+        "Reservas directamente con el restaurante: +212 660 40 06 00. Solicitan elegir los platos antes del 27 de diciembre. Confirma disponibilidad, llegada y condiciones de pago."
+      ]
     }
   },
   "events": [
@@ -4163,6 +4175,71 @@
         "durationMinutes": 70,
         "version": "VOSTFR"
       }
+    },
+    {
+      "id": "loulous-nye-2027",
+      "venue": "loulous",
+      "title": [
+        "Réveillon 2027 : dîner en cinq services et spectacle",
+        "New Year’s Eve Five-Course Dinner and Show",
+        "عشاء رأس السنة 2027 من خمسة أطباق مع عرض",
+        "Cena y espectáculo de Nochevieja 2027 de cinco pases"
+      ],
+      "artist": [
+        "Dîner, artistes et DJ",
+        "Dinner, performers and DJ",
+        "عشاء وفنانون ودي جي",
+        "Cena, artistas y DJ"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://loulousmarrakech.com/celebrate-new-years-2027-loulous-marrakech/",
+      "description": [
+        "Le 31 décembre, Loulou’s annonce un dîner en cinq services avec spectacle itinérant : lounge 2 500 MAD, scène 3 500 MAD par personne, hors boissons en supplément.",
+        "On December 31, Loulou’s advertises a five-course dinner with roaming performances: MAD 2,500 lounge or MAD 3,500 stage seating per person, with additional drinks charged separately.",
+        "يعلن لولوز يوم 31 دجنبر عن عشاء من خمسة أطباق وعروض متنقلة: 2500 درهم في اللاونج أو 3500 درهم في منطقة المسرح للشخص، مع المشروبات الإضافية برسوم منفصلة.",
+        "El 31 de diciembre, Loulou’s anuncia una cena de cinco pases con espectáculo itinerante: 2.500 MAD en el lounge o 3.500 MAD junto al escenario por persona; bebidas adicionales aparte."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le forfait comprend un verre d’accueil, cinq services, les animations et le passage à minuit. Les artistes annoncés incluent chant, danse, gnaoua, guitare et DJ. Un menu végétarien est proposé sur demande.",
+            "La zone lounge (2 500 MAD) et la zone scène (3 500 MAD) n’imposent pas de bouteille. La zone scène et VIP avec bouteille (3 500 MAD) exige en supplément au moins une bouteille par table, deux à partir de six convives.",
+            "La maison demande le règlement intégral pour confirmer la table et les choix d’entrée, de plat et de dessert avant le 27 décembre. Depuis le 21 décembre, les réservations sont non remboursables selon ses conditions. Vérifiez directement les disponibilités et l’heure d’arrivée."
+          ],
+          [
+            "The package includes a welcome drink, five courses, entertainment and the midnight celebration. Scheduled performers include singers, dancers, Gnaoua musicians, a guitarist and DJ. A vegetarian menu is available on request.",
+            "Lounge seating (MAD 2,500) and stage seating (MAD 3,500) have no bottle requirement. The stage and VIP bottle zone (MAD 3,500) additionally requires at least one bottle per table, or two for groups of six or more.",
+            "The venue requires full payment to confirm a table and asks for each guest’s starter, main and dessert choices before December 27. Its cancellation terms are nonrefundable from December 21. Confirm seating availability and arrival time directly."
+          ],
+          [
+            "تشمل الصيغة مشروب استقبال وخمسة أطباق وعروضاً واحتفال منتصف الليل. يضم البرنامج المعلن الغناء والرقص وكناوة وعازف غيتار ودي جي. تتوفر قائمة نباتية عند الطلب.",
+            "منطقة اللاونج (2500 درهم) ومنطقة المسرح (3500 درهم) لا تشترطان شراء زجاجة. أما منطقة المسرح وVIP بالزجاجة (3500 درهم) فتشترط شراء زجاجة إضافية على الأقل لكل طاولة، وزجاجتين لستة أشخاص فأكثر.",
+            "تشترط الدار الدفع الكامل لتأكيد الطاولة وتطلب اختيار المقبلات والطبق الرئيسي والتحلية قبل 27 دجنبر. وفق شروطها، لا تُسترد المبالغ ابتداء من 21 دجنبر. أكد التوفر وموعد الوصول مباشرة."
+          ],
+          [
+            "El paquete incluye bebida de bienvenida, cinco pases, actuaciones y celebración de medianoche. Anuncian cantantes, bailarines, música gnaoua, guitarra y DJ. Hay menú vegetariano bajo petición.",
+            "La zona lounge (2.500 MAD) y la zona escenario (3.500 MAD) no exigen botella. La zona escenario y VIP con botella (3.500 MAD) exige además una botella por mesa como mínimo, o dos a partir de seis comensales.",
+            "El local exige pago completo para confirmar mesa y pide elegir entrante, plato principal y postre antes del 27 de diciembre. Sus condiciones no permiten reembolso desde el 21 de diciembre. Confirma disponibilidad y hora de llegada directamente."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://loulousmarrakech.com/celebrate-new-years-2027-loulous-marrakech/",
+        "https://loulousmarrakech.com/wp-content/uploads/2026/10/loulous-new-years-eve-2026-brochure-en.pdf",
+        "https://loulousmarrakech.com/wp-content/uploads/2026/10/loulous-new-years-eve-menu-2026-en.pdf"
+      ],
+      "sourceLabel": [
+        "Programme officiel, plan de salle et réservation",
+        "Official program, seating plan and reservations",
+        "البرنامج الرسمي وخريطة القاعة والحجز",
+        "Programa oficial, plano de mesas y reservas"
+      ],
+      "organizerName": "Loulou’s Marrakech",
+      "reviewed": "2026-12-25",
+      "lowPrice": 2500,
+      "currency": "MAD"
     }
   ],
   "sources": [

@@ -1137,7 +1137,8 @@
         "turkish",
         "vietnamese",
         "rotisserie",
-        "spanish"
+        "spanish",
+        "lebanese"
       ],
       "aspects": [
         "food",
@@ -1612,7 +1613,8 @@
         "salon",
         "salonspa",
         "gymspa",
-        "barber"
+        "barber",
+        "tennisclub"
       ],
       "aspects": [
         "facilities",
@@ -5859,6 +5861,40 @@
         "questions": [
           "organization",
           "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "tennisclub": [
+      {
+        "key": "wellness",
+        "questions": [
+          "equipment_quality",
+          "equipment_availability",
+          "facilities"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "punctuality",
+          "appointment_ease"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "atmosphere"
         ]
       },
       {
