@@ -1,0 +1,111 @@
+"""Run against actual Flask app routes, local SQLite adapter only; no live writes."""
+import os,re,sys,sqlite3,tempfile,shutil,unittest
+from pathlib import Path
+from datetime import datetime
+from unittest.mock import patch
+from werkzeug.security import generate_password_hash
+import psycopg
+HERE=Path(__file__).resolve().parent
+BASE=HERE.parent
+TMP=tempfile.TemporaryDirectory()
+ROOT=Path(TMP.name)
+shutil.copytree(BASE/'community',ROOT/'community')
+for d in ('catalog','public'):(ROOT/d).symlink_to(BASE/d,target_is_directory=True)
+sys.path.insert(0,str(ROOT/'community'))
+DB=ROOT/'member.sqlite'
+ORIGIN='https://guelizmarrakech.com'
+class Conn:
+ def __init__(self):
+  self.c=sqlite3.connect(DB);self.c.row_factory=lambda c,r:dict(zip([x[0] for x in c.description],r));self.c.create_function('now',0,lambda:datetime.now().isoformat());self.c.create_function('to_char',2,lambda v,_:v[:10]);self.c.execute('PRAGMA foreign_keys=ON')
+ def __enter__(self):return self
+ def __exit__(self,typ,val,tb):
+  self.c.rollback() if typ else self.c.commit();self.c.close()
+ def execute(self,q,args=()):
+  if 'pg_advisory_xact_lock' in q or 'CREATE TABLE IF NOT EXISTS' in q or q.startswith('ALTER TABLE reviews ADD COLUMN'):return self.c.execute('SELECT 1')
+  q=q.replace('%s','?').replace(' FOR UPDATE','')
+  return self.c.execute(q,args)
+
+def init():
+ with sqlite3.connect(DB) as c:
+  c.executescript('''
+  CREATE TABLE member(id INTEGER PRIMARY KEY,name TEXT,email TEXT,username TEXT,password TEXT,session_version INTEGER DEFAULT 0,verified BOOLEAN);
+  CREATE TABLE reviews(member_id INTEGER,place TEXT,recommend BOOLEAN,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,revision TEXT DEFAULT '',PRIMARY KEY(member_id,place));
+  CREATE TABLE photos(id TEXT PRIMARY KEY,member_id INTEGER,place TEXT,body BLOB,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
+  CREATE TABLE saved_places(member_id INTEGER,place TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(member_id,place));
+  CREATE TABLE reactions(member_id INTEGER,place TEXT,kind TEXT,PRIMARY KEY(member_id,place,kind));
+  CREATE TABLE corrections(id INTEGER PRIMARY KEY,place TEXT,lang TEXT,body TEXT,status TEXT,created TEXT);
+  CREATE TABLE moderation_audit(target TEXT,kind TEXT,status TEXT);
+  CREATE TABLE attempt(key TEXT,minute INTEGER,count INTEGER,PRIMARY KEY(key,minute));
+  CREATE TABLE member_identity(provider TEXT,member_id INTEGER);
+  ''')
+  c.executemany('INSERT INTO member(id,name,username,password,verified) VALUES(?,?,?,?,?)',[(1,'A','a-user',generate_password_hash('local-password-1'),1),(2,'B','b-user',generate_password_hash('local-password-2'),1)])
+init()
+os.environ.update(DATABASE_URL='local-test-never-production',SESSION_SECRET='S'*64,COMMUNITY_MODERATOR_KEY='M'*32,COMMUNITY_MODE='username',COMMUNITY_REGISTRATION='true',COMMUNITY_STAGING='false',PUBLIC_ORIGIN=ORIGIN)
+with patch.object(psycopg,'connect',lambda *_a,**_k:Conn()):import app as module
+module.app.config.update(TESTING=True)
+SLUG=next(iter(module.PLACES));BODY='An original local-only review with twenty characters.';NEW='An edited contribution that requires a fresh review.';PID='local-test-photo-1'
+
+def rows(q,args=()):
+ with Conn() as c:return c.execute(q,args).fetchall()
+
+def get(c,path):return c.get(path,base_url=ORIGIN)
+def csrf(c):return get(c,'/api/session').json['csrf']
+def post(c,path,body=None,token=True,origin=ORIGIN):return c.post(path,base_url=ORIGIN,json=body or {},headers={'Origin':origin,'X-CSRF-Token':csrf(c) if token else 'bad'})
+def modpost(c,path,body):return c.post(path,base_url=ORIGIN,data={**body,'csrf':csrf(c)},headers={'Origin':ORIGIN})
+
+class Tests(unittest.TestCase):
+ def setUp(self):
+  self.patch=patch.object(psycopg,'connect',lambda *_a,**_k:Conn());self.patch.start()
+  with Conn() as c:
+   for t in ('reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
+   c.execute('INSERT INTO reviews(member_id,place,recommend,body,status,revision) VALUES(?,?,?,?,?,?)',(1,SLUG,True,BODY,'approved','old-rev'))
+   c.execute('INSERT INTO photos(id,member_id,place,body,status) VALUES(?,?,?,?,?)',(PID,1,SLUG,b'local-bytes','pending'))
+  self.a=module.app.test_client();self.b=module.app.test_client();self.guest=module.app.test_client();self.mod=module.app.test_client()
+  for c,u,p in ((self.a,'a-user','local-password-1'),(self.b,'b-user','local-password-2')):self.assertEqual(post(c,'/api/auth/login',{'username':u,'password':p}).status_code,200)
+ def tearDown(self):self.patch.stop()
+ def test_review_isolation_csrf_edit_delete_and_public(self):
+  path='/api/me/reviews/'+SLUG
+  self.assertEqual(post(self.guest,path+'/edit',{'text':NEW,'recommend':'no'}).status_code,401)
+  self.assertEqual(post(self.b,path+'/edit',{'text':NEW,'recommend':'no'}).status_code,404)
+  self.assertEqual(post(self.a,path+'/edit',{'text':NEW,'recommend':'no'},False).status_code,403)
+  self.assertEqual(post(self.a,path+'/edit',{'text':NEW,'recommend':'no'},origin='https://evil.test').status_code,403)
+  self.assertEqual(post(self.a,path+'/edit',{'text':'short','recommend':'yes'}).status_code,400)
+  self.assertEqual(post(self.a,path+'/edit',{'text':NEW,'recommend':True}).status_code,400)
+  r=post(self.a,path+'/edit',{'text':NEW,'recommend':'no'});self.assertEqual(r.status_code,200);self.assertEqual(r.json['review']['status'],'pending');self.assertEqual(r.json['review']['body'],NEW);self.assertFalse(r.json['review']['recommend'])
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
+  self.assertEqual(get(self.a,'/api/me/portal').json['reviews'][0]['body'],NEW);self.assertEqual(get(self.b,'/api/me/portal').json['reviews'],[])
+  self.assertEqual(post(self.b,path+'/delete').status_code,404)
+  self.assertEqual(post(self.a,path+'/delete').status_code,200);self.assertEqual(rows('SELECT * FROM reviews'),[])
+  self.assertEqual(post(self.a,path+'/delete').status_code,404)
+ def test_stale_moderation_cannot_publish_new_review(self):
+  path='/api/me/reviews/'+SLUG
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  post(self.a,path+'/edit',{'text':NEW,'recommend':'yes'})
+  rev=rows('SELECT revision FROM reviews')[0]['revision'];self.assertNotEqual(rev,'old-rev')
+  r=get(self.mod,'/moderation');self.assertEqual(r.status_code,200);self.assertIn(rev,r.get_data(as_text=True))
+  wrong={'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':'old-rev','review_status':'pending'}
+  self.assertEqual(modpost(self.mod,'/moderation/decision',wrong).status_code,409)
+  self.assertEqual(rows('SELECT status FROM reviews')[0]['status'],'pending')
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{**wrong,'review_revision':rev}).status_code,303)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['text'],NEW)
+ def test_photo_owner_preview_delete_and_no_public_pending(self):
+  p='/api/me/photos/'+PID
+  self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)
+  r=get(self.a,p);self.assertEqual(r.status_code,200);self.assertIn('no-store',r.headers['Cache-Control']);self.assertEqual(r.data,b'local-bytes')
+  self.assertEqual(post(self.b,p+'/delete').status_code,404);self.assertEqual(post(self.a,p+'/delete',token=False).status_code,403);self.assertEqual(post(self.a,p+'/delete').status_code,200);self.assertEqual(get(self.a,p).status_code,404)
+ def test_saved_idempotent_and_isolated(self):
+  p='/api/me/saved/'+SLUG
+  self.assertEqual(post(self.a,p,{'saved':'false'}).status_code,400)
+  for _ in range(2):self.assertTrue(post(self.a,p,{'saved':True}).json['saved'])
+  self.assertEqual(len(rows('SELECT * FROM saved_places')),1)
+  self.assertTrue(get(self.a,'/api/places/'+SLUG).json['mine']['save']);self.assertFalse(get(self.b,'/api/places/'+SLUG).json['mine']['save'])
+  post(self.b,p,{'saved':False});self.assertEqual(len(rows('SELECT * FROM saved_places')),1)
+  for _ in range(2):self.assertFalse(post(self.a,p,{'saved':False}).json['saved'])
+  self.assertEqual(rows('SELECT * FROM saved_places'),[])
+ def test_rate_limit(self):
+  import hashlib,time
+  key=hashlib.sha256((module.SECRET+'member-contribution:1').encode()).hexdigest()
+  with Conn() as c:c.execute('INSERT INTO attempt(key,minute,count) VALUES(?,?,?)',(key,int(time.time()//3600),60))
+  self.assertEqual(post(self.a,'/api/me/saved/'+SLUG,{'saved':True}).status_code,429)
+
+if __name__=='__main__':unittest.main(verbosity=2)

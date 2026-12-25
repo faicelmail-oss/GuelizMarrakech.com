@@ -50,15 +50,21 @@ CREATE INDEX IF NOT EXISTS photos_place ON photos(place,status);
 CREATE INDEX IF NOT EXISTS reactions_place ON reactions(place,kind);
 CREATE TABLE IF NOT EXISTS attempt (key text NOT NULL,minute bigint NOT NULL,count int NOT NULL,PRIMARY KEY(key,minute));
 """
+from member_contributions import SCHEMA as MEMBER_CONTRIBUTION_SCHEMA, install as install_member_contributions
 from provider_auth import SCHEMA as PROVIDER_SCHEMA, enabled_methods, install as install_provider_auth
 from owner_claim import SCHEMA as OWNER_SCHEMA, install as install_owner_claims
+from owner_workspace import SCHEMA as OWNER_WORKSPACE_SCHEMA, install as install_owner_workspace
+from business_qa import SCHEMA as QA_SCHEMA, install as install_business_qa
 from site_contact import SCHEMA as CONTACT_SCHEMA, install as install_site_contact
 from property_intake import SCHEMA as PROPERTY_SCHEMA, install as install_property_intake
 with db() as c:
  c.execute('SELECT pg_advisory_xact_lock(903781)')
  c.execute(SCHEMA)
+ c.execute(MEMBER_CONTRIBUTION_SCHEMA)
  c.execute(PROVIDER_SCHEMA)
  c.execute(OWNER_SCHEMA)
+ c.execute(OWNER_WORKSPACE_SCHEMA)
+ c.execute(QA_SCHEMA)
  c.execute(CONTACT_SCHEMA)
  c.execute(PROPERTY_SCHEMA)
 def fail(message,code=400):return jsonify(error=message),code
@@ -310,7 +316,7 @@ def contribution(m,p,kind):
  elif kind=='review':
   data=request.get_json(silent=True) or {};body=str(data.get('text','')).strip();rec=data.get('recommend')
   if not 20<=len(body)<=2000 or rec not in ('yes','no'):return fail('invalid')
-  with db() as c:c.execute("INSERT INTO reviews(member_id,place,recommend,body) VALUES(%s,%s,%s,%s) ON CONFLICT(member_id,place) DO UPDATE SET body=EXCLUDED.body,recommend=EXCLUDED.recommend,status='pending',created=now()",(m['id'],p,rec=='yes',body))
+  with db() as c:c.execute("INSERT INTO reviews(member_id,place,recommend,body,revision) VALUES(%s,%s,%s,%s,%s) ON CONFLICT(member_id,place) DO UPDATE SET body=EXCLUDED.body,recommend=EXCLUDED.recommend,status='pending',created=now(),revision=EXCLUDED.revision",(m['id'],p,rec=='yes',body,secrets.token_urlsafe(24)))
  elif kind=='photo':
   if not rate('photo:'+str(m['id']),5):return fail('rate',429)
   if request.form.get('rights')!='yes':return fail('rights_required')
@@ -357,7 +363,7 @@ def static(path):
 # Owner-only moderation console. All decisions are POST + CSRF, never GET.
 def is_moderator():
  return bool(MOD_KEY and len(MOD_KEY)>=24 and session.get('moderator_until',0)>time.time() and secrets.compare_digest(session.get('moderator_proof',''),hmac.new(SECRET.encode(),MOD_KEY.encode(),hashlib.sha256).hexdigest()))
-MOD_HTML="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Guéliz · Moderation</title><style>body{font:16px system-ui;color:#182c28;background:#f5f7f5;max-width:1000px;margin:40px auto;padding:0 20px}h1{font-size:30px}h2{font-size:20px}article{background:white;border:1px solid #dfe6e2;padding:20px;margin:14px 0;border-radius:6px}label{display:block}input,button,select{font:inherit;padding:10px;border:1px solid #bac8c0;border-radius:4px}button{background:#215c54;color:white;cursor:pointer}form{margin:10px 0}img{max-width:100%;max-height:300px;object-fit:contain}p{white-space:pre-wrap;overflow-wrap:anywhere}small{color:#60716b}</style></head><body><h1>Guéliz · Moderation</h1>{% if error %}<p role="alert">{{error}}</p>{% endif %}{% if not authorized %}<form method="post" action="/moderation/login"><input name="csrf" type="hidden" value="{{csrf}}"><label>Moderator access key <input type="password" name="key" autocomplete="current-password" required></label><p><button>Sign in</button></p></form>{% else %}<form method="post" action="/moderation/logout"><input name="csrf" type="hidden" value="{{csrf}}"><button>Sign out</button></form><p><a href="/moderation/owners">Business verification and owner proposals</a> · <a href="/moderation/contact">Contact and privacy requests</a> · <a href="/moderation/property">Real estate requests</a></p><h2>Information corrections awaiting review ({{corrections|length}})</h2>{% for r in corrections %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.lang}} · {{r.created}}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="correction"><input type="hidden" name="id" value="{{r.id}}"><button name="status" value="approved">Mark resolved</button> <button name="status" value="rejected">Dismiss</button></form></article>{% else %}<p>No pending corrections.</p>{% endfor %}<h2>Reviews awaiting moderation ({{reviews|length}})</h2>{% for r in reviews %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.name}} · {% if r.recommend %}Recommends{% else %}Does not recommend{% endif %}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="review"><input type="hidden" name="member" value="{{r.member_id}}"><input type="hidden" name="place" value="{{r.place}}"><button name="status" value="approved">Approve</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No pending reviews.</p>{% endfor %}<h2>Photos awaiting moderation ({{photos|length}})</h2>{% for p in photos %}<article><strong>{{places.get(p.place,p.place)}}</strong><small> · {{p.name}}</small><p><img src="/moderation/photo/{{p.id}}" alt="Submitted photo awaiting moderation"></p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="photo"><input type="hidden" name="id" value="{{p.id}}"><button name="status" value="approved">Approve</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No pending photos.</p>{% endfor %}<h2>Published contributions</h2>{% for r in published_reviews %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.name}}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="review"><input type="hidden" name="member" value="{{r.member_id}}"><input type="hidden" name="place" value="{{r.place}}"><button name="status" value="rejected">Remove from public view</button></form></article>{% endfor %}{% for p in published_photos %}<article><strong>{{places.get(p.place,p.place)}}</strong><p><img src="/moderation/photo/{{p.id}}" alt="Published community photo"></p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="photo"><input type="hidden" name="id" value="{{p.id}}"><button name="status" value="rejected">Remove from public view</button></form></article>{% endfor %}{% endif %}</body></html>"""
+MOD_HTML="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Guéliz · Moderation</title><style>body{font:16px system-ui;color:#182c28;background:#f5f7f5;max-width:1000px;margin:40px auto;padding:0 20px}h1{font-size:30px}h2{font-size:20px}article{background:white;border:1px solid #dfe6e2;padding:20px;margin:14px 0;border-radius:6px}label{display:block}input,button,select{font:inherit;padding:10px;border:1px solid #bac8c0;border-radius:4px}button{background:#215c54;color:white;cursor:pointer}form{margin:10px 0}img{max-width:100%;max-height:300px;object-fit:contain}p{white-space:pre-wrap;overflow-wrap:anywhere}small{color:#60716b}</style></head><body><h1>Guéliz · Moderation</h1>{% if error %}<p role="alert">{{error}}</p>{% endif %}{% if not authorized %}<form method="post" action="/moderation/login"><input name="csrf" type="hidden" value="{{csrf}}"><label>Moderator access key <input type="password" name="key" autocomplete="current-password" required></label><p><button>Sign in</button></p></form>{% else %}<form method="post" action="/moderation/logout"><input name="csrf" type="hidden" value="{{csrf}}"><button>Sign out</button></form><p><a href="/moderation/owners">Business verification and owner proposals</a> · <a href="/moderation/questions">Business questions and answers</a> · <a href="/moderation/contact">Contact and privacy requests</a> · <a href="/moderation/property">Real estate requests</a></p><h2>Information corrections awaiting review ({{corrections|length}})</h2>{% for r in corrections %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.lang}} · {{r.created}}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="correction"><input type="hidden" name="id" value="{{r.id}}"><button name="status" value="approved">Mark resolved</button> <button name="status" value="rejected">Dismiss</button></form></article>{% else %}<p>No pending corrections.</p>{% endfor %}<h2>Reviews awaiting moderation ({{reviews|length}})</h2>{% for r in reviews %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.name}} · {% if r.recommend %}Recommends{% else %}Does not recommend{% endif %}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="review"><input type="hidden" name="member" value="{{r.member_id}}"><input type="hidden" name="place" value="{{r.place}}"><input type="hidden" name="review_revision" value="{{r.revision}}"><input type="hidden" name="review_status" value="{{r.status}}"><button name="status" value="approved">Approve</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No pending reviews.</p>{% endfor %}<h2>Photos awaiting moderation ({{photos|length}})</h2>{% for p in photos %}<article><strong>{{places.get(p.place,p.place)}}</strong><small> · {{p.name}}</small><p><img src="/moderation/photo/{{p.id}}" alt="Submitted photo awaiting moderation"></p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="photo"><input type="hidden" name="id" value="{{p.id}}"><button name="status" value="approved">Approve</button> <button name="status" value="rejected">Reject</button></form></article>{% else %}<p>No pending photos.</p>{% endfor %}<h2>Published contributions</h2>{% for r in published_reviews %}<article><strong>{{places.get(r.place,r.place)}}</strong><small> · {{r.name}}</small><p>{{r.body}}</p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="review"><input type="hidden" name="member" value="{{r.member_id}}"><input type="hidden" name="place" value="{{r.place}}"><input type="hidden" name="review_revision" value="{{r.revision}}"><input type="hidden" name="review_status" value="{{r.status}}"><button name="status" value="rejected">Remove from public view</button></form></article>{% endfor %}{% for p in published_photos %}<article><strong>{{places.get(p.place,p.place)}}</strong><p><img src="/moderation/photo/{{p.id}}" alt="Published community photo"></p><form method="post" action="/moderation/decision"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="photo"><input type="hidden" name="id" value="{{p.id}}"><button name="status" value="rejected">Remove from public view</button></form></article>{% endfor %}{% endif %}</body></html>"""
 @app.get('/moderation')
 def moderation():
  if not MOD_KEY or len(MOD_KEY)<24:abort(404)
@@ -365,9 +371,9 @@ def moderation():
  if auth:
   with db() as c:
    corrections=c.execute("SELECT id,place,lang,body,created FROM corrections WHERE status='pending' ORDER BY created LIMIT 100").fetchall()
-   reviews=c.execute("SELECT r.member_id,r.place,r.body,r.recommend,m.name FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.status='pending' ORDER BY r.created LIMIT 100").fetchall()
+   reviews=c.execute("SELECT r.member_id,r.place,r.body,r.recommend,r.revision,r.status,m.name FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.status='pending' ORDER BY r.created LIMIT 100").fetchall()
    photos=c.execute("SELECT p.id,p.place,m.name FROM photos p JOIN member m ON p.member_id=m.id WHERE p.status='pending' ORDER BY p.created LIMIT 100").fetchall()
-   published_reviews=c.execute("SELECT r.member_id,r.place,r.body,r.recommend,m.name FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.status='approved' ORDER BY r.created DESC LIMIT 100").fetchall()
+   published_reviews=c.execute("SELECT r.member_id,r.place,r.body,r.recommend,r.revision,r.status,m.name FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.status='approved' ORDER BY r.created DESC LIMIT 100").fetchall()
    published_photos=c.execute("SELECT id,place FROM photos WHERE status='approved' ORDER BY created DESC LIMIT 100").fetchall()
  return render_template_string(MOD_HTML,authorized=auth,csrf=csrf(),corrections=corrections,reviews=reviews,photos=photos,published_reviews=published_reviews,published_photos=published_photos,places=PLACES,error=None)
 def mod_post_guard():
@@ -396,7 +402,11 @@ def mod_decision():
    member_id=request.form.get('member','');p=request.form.get('place','')
    if not member_id.isdigit() or p not in PLACES:abort(400)
    target=member_id+':'+p
-   changed=c.execute('UPDATE reviews SET status=%s WHERE member_id=%s AND place=%s returning member_id',(status,int(member_id),p)).fetchone()
+   revision=request.form.get('review_revision');previous=request.form.get('review_status')
+   if revision is None or len(revision)>80 or previous not in ('pending','approved'):abort(409)
+   if previous=='approved' and status!='rejected':abort(409)
+   changed=c.execute('UPDATE reviews SET status=%s WHERE member_id=%s AND place=%s AND revision=%s AND status=%s returning member_id',(status,int(member_id),p,revision,previous)).fetchone()
+   if not changed:abort(409)
   elif kind=='correction':
    target=request.form.get('id','')
    if not target.isdigit() or len(target)>18:abort(400)
@@ -416,6 +426,12 @@ def mod_photo(pid):
  return send_file(io.BytesIO(r['body']),mimetype='image/webp')
 
 # Owner verification and private, moderated owner proposals.
+install_member_contributions(app, db, protected, fail, rate, PLACES)
 install_owner_claims(app, db, PLACES, csrf, rate, member, is_moderator, SITE, REGISTRATION, MODE)
+install_owner_workspace(app, db, PLACES,
+    {slug(x['name']):x for x in json.loads((ROOT/'catalog/establishments.json').read_text())},
+    csrf, rate, member, SITE, REGISTRATION)
+
+install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, SITE)
 install_site_contact(app, db, csrf, rate, is_moderator)
 install_property_intake(app, db, csrf, rate, is_moderator)

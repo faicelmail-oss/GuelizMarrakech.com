@@ -532,20 +532,29 @@ def canonical_hosts(s):
 # Final shared rhythm and account styles, after all individual component styles.
 for u in indexed:
  s=read(u);lang=next((LANG[i] for i in [1,2,3] if u.startswith('/'+PREFIX[i])),LANG[0])
- s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"><link rel="stylesheet" href="/assets/account-menu.css?v=5"></head>',1)
+ s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"><link rel="stylesheet" href="/assets/account-menu.css?v=6"></head>',1)
  if 'id="community-copy"' not in s:s=s.replace('</body>',ACCOUNT_COPY[lang]+'</body>',1)
  if not re.search(r'<script[^>]+src="/assets/community\.js(?:\?[^"]*)?"',s):
-  s=s.replace('</body>','<script defer src="/assets/community.js?v=account3"></script></body>',1)
- else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=account3"',s)
+  s=s.replace('</body>','<script defer src="/assets/community.js?v=ecosystem1"></script></body>',1)
+ else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=ecosystem1"',s)
  if u in mapping.values() and 'data-action="save"' not in s:
   save_label={'fr':'Enregistrer','en':'Save','ar':'حفظ','es':'Guardar'}[lang]
   save_button='<button type="button" class="community-action account-save-place" data-action="save" aria-pressed="false" aria-label="'+save_label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>'+save_label+'</span></button>'
   s=re.sub(r'(<button\b[^>]*data-action="like"[^>]*>.*?</button>)',lambda m:m[1]+save_button,s,count=1,flags=re.S)
+ if u in mapping.values():
+  question_title={'fr':'Questions et réponses','en':'Questions and answers','ar':'الأسئلة والأجوبة','es':'Preguntas y respuestas'}[lang]
+  qhtml='<section id="business-questions" class="information-section"><div class="section-head"><h2>'+question_title+'</h2></div><div id="business-qa-content" aria-live="polite"></div></section>'
+  s=s.replace('<section id="reviews"',qhtml+'<section id="reviews"',1)
+  s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=1"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
   b='<button type="button" class="accountbtn" data-action="account" aria-label="'+label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>'+label+'</span></button>'
   s=s.replace('<div class="tools">','<div class="tools">'+b,1)
  write(u,canonical_hosts(s))
+from account_pages import build as build_account_pages
+build_account_pages(OUT,ORIGIN,read,write,indexed)
 # Legacy HTML and generated assets cannot expose infrastructure host names either.
 for path in OUT.rglob('*'):
  if path.is_file() and path.suffix in {'.html','.js','.json','.xml','.txt'}:
