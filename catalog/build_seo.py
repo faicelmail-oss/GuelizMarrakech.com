@@ -87,7 +87,7 @@ def hub_intro(j,k,title,items,photo='',credit=''):
  return f'<section class="hub-intro hub-intro-{k}"><div class="hub-intro-copy"><h1>{heading}</h1><p>{esc(HUB_COPY[k][j])}</p></div></section>'
 def category(d):
  group=T[d['type']][0]
- if group=='food':return 'cafe' if d['type'] in ('cafe','bakery','bakerycafe') else 'restaurant'
+ if group=='food':return 'cafe' if d['type'] in ('cafe','bakery','bakerycafe','icecream') else 'restaurant'
  if d['type'] in ('cowork','wellnesscowork'):return 'cowork'
  return group
 for d in data:

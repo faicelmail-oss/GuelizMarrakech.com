@@ -126,3 +126,7 @@ T['florist']=('shop','Florist','Fleuriste|Florist|محل زهور|Floristería',
 T['floristcafe']=('shop','Florist','Fleuriste & café|Florist & coffee shop|محل زهور ومقهى|Floristería y cafetería','Fleurs • café • décoration|Flowers • coffee • decor|زهور • مقهى • ديكور|Flores • café • decoración')
 T['barber']=('wellness','HairSalon','Barbier|Barbershop|حلاق رجالي|Barbería','Coiffure homme • barbe|Men’s haircuts • beard grooming|حلاقة الرجال • العناية باللحية|Corte masculino • barba')
 T['laundry']=('services','DryCleaningOrLaundry','Laverie automatique|Self-service laundromat|مغسلة ذاتية|Lavandería autoservicio','Lavage • séchage|Washing • drying|غسيل • تجفيف|Lavado • secado')
+
+T['postoffice']=('services','PostOffice','Bureau de poste|Post office|مكتب بريد|Oficina de correos','Courrier • services postaux|Mail • postal services|المراسلات • الخدمات البريدية|Correspondencia • servicios postales')
+T['carrental']=('services','AutoRental','Location de voitures|Car rental agency|وكالة كراء السيارات|Alquiler de coches','Location de véhicules • retrait et retour|Vehicle rentals • pickup and return|كراء السيارات • الاستلام والإرجاع|Alquiler de vehículos • recogida y devolución')
+T['icecream']=('food','IceCreamShop','Glacier|Ice cream shop|محل آيس كريم|Heladería','Glaces • sorbets • desserts|Ice creams • sorbets • desserts|آيس كريم • سوربيه • حلويات|Helados • sorbetes • postres')

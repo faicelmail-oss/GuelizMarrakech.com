@@ -1236,7 +1236,8 @@
         "bakery",
         "chocolatier",
         "coffeeboutique",
-        "floristcafe"
+        "floristcafe",
+        "icecream"
       ],
       "aspects": [
         "food",
@@ -1818,7 +1819,9 @@
         "telecom",
         "photostudio",
         "tailor",
-        "tourismboard"
+        "tourismboard",
+        "postoffice",
+        "carrental"
       ],
       "aspects": [
         "welcome",
@@ -3782,6 +3785,42 @@
         "الوجبة",
         "Comida"
       ]
+    },
+    "vehicle_condition": {
+      "scale": "quality",
+      "label": [
+        "Dans quel état était le véhicule ?",
+        "What was the condition of the vehicle?",
+        "كيف كانت حالة السيارة؟",
+        "¿En qué estado estaba el vehículo?"
+      ]
+    },
+    "pickup_ease": {
+      "scale": "ease",
+      "label": [
+        "La prise en charge était-elle simple ?",
+        "How easy was vehicle pickup?",
+        "ما مدى سهولة تسلم السيارة؟",
+        "¿Fue sencilla la recogida?"
+      ]
+    },
+    "return_ease": {
+      "scale": "ease",
+      "label": [
+        "La restitution était-elle simple ?",
+        "How easy was vehicle return?",
+        "ما مدى سهولة إرجاع السيارة؟",
+        "¿Fue sencilla la devolución?"
+      ]
+    },
+    "icecream_taste": {
+      "scale": "quality",
+      "label": [
+        "Comment étaient les glaces ou desserts ?",
+        "How were the ice creams or desserts?",
+        "كيف كانت المثلجات أو الحلويات؟",
+        "¿Qué tal estaban los helados o postres?"
+      ]
     }
   },
   "question_section_titles": {
@@ -5610,6 +5649,100 @@
           "information_clarity"
         ]
       }
+    ],
+    "carrental": [
+      {
+        "key": "professional",
+        "questions": [
+          "vehicle_condition",
+          "pickup_ease",
+          "return_ease",
+          "professionalism",
+          "reliability",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "information_accuracy",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "fee_transparency",
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "postoffice": [
+      {
+        "key": "professional",
+        "questions": [
+          "tracking",
+          "reliability",
+          "deadline",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "information_accuracy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "icecream": [
+      {
+        "key": "food",
+        "questions": [
+          "icecream_taste",
+          "food_quality",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_speed",
+          "staff_friendliness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating",
+          "atmosphere",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease",
+          "price_per_person"
+        ]
+      }
     ]
   },
   "rating_preferences": {
@@ -5622,6 +5755,7 @@
       "value"
     ],
     "cafe": [
+      "icecream_taste",
       "food_taste",
       "drinks",
       "atmosphere",
@@ -5694,6 +5828,9 @@
       "value"
     ],
     "service": [
+      "vehicle_condition",
+      "pickup_ease",
+      "return_ease",
       "fit_result",
       "photo_result",
       "printing_result",
@@ -5923,6 +6060,30 @@
       "Accessibility",
       "سهولة الوصول",
       "Accesibilidad"
+    ],
+    "vehicle_condition": [
+      "État du véhicule",
+      "Vehicle condition",
+      "حالة السيارة",
+      "Estado del vehículo"
+    ],
+    "pickup_ease": [
+      "Prise en charge",
+      "Pickup",
+      "الاستلام",
+      "Recogida"
+    ],
+    "return_ease": [
+      "Restitution",
+      "Return",
+      "الإرجاع",
+      "Devolución"
+    ],
+    "icecream_taste": [
+      "Glaces et desserts",
+      "Ice cream and desserts",
+      "المثلجات والحلويات",
+      "Helados y postres"
     ]
   }
 }

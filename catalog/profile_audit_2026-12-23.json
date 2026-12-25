@@ -2767,12 +2767,14 @@
         "https://www.creditagricole.ma/sites/default/files/2025-11/Livret%20Re%CC%81seau%20CAM%202025%20VF.pdf#page=8",
         "https://www.creditagricole.ma/fr/particulier/gestion-de-vos-comptes",
         "https://www.creditagricole.ma/fr/faq",
-        "https://www.labelmarrakech.com/services/banque-et-assurance/credit-agricole-caisse-locale.html"
+        "https://www.labelmarrakech.com/services/banque-et-assurance/credit-agricole-caisse-locale.html",
+        "https://www.creditagricole.ma/fr/trouvez-une-agence",
+        "https://www.creditagricole.ma/fr/vactory/locator/list/all"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-25",
       "gaps": [
-        "Current official branch listed in 2025 network. Secondary listed phone was fax in older official report; omit. No confirmed branch-specific hours, precise pin, ATM, forex or accessibility; no financial advice."
+        "Exact operator locator matched name/address/phone and resolved coordinate; branch hours remain unconfirmed."
       ]
     },
     {
@@ -3523,6 +3525,74 @@
       "reviewed": "2026-12-25",
       "gaps": [
         "Confirm category details, check-in hours and fees directly. Property footprint center, not asserted entrance."
+      ]
+    },
+    {
+      "name": "Poste Principale Marrakech",
+      "slug": "poste-principale-marrakech",
+      "sourceUrls": [
+        "https://data.gov.ma/data/dataset/liste-des-agences-de-poste-maroc-avec-coordonnees-spatiales",
+        "https://www.openstreetmap.org/node/2907753787",
+        "https://www.albaridbank.ma/sites/default/files/2025-05/liste_des_agences_operation_douar_shemsy.pdf",
+        "https://www.albaridbank.ma/fr/nos-sites"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Agency existence and address confirmed by official government dataset and 2025 bank network PDF; current counter hours/phone not directly confirmed. No claim of every network service at this branch."
+      ]
+    },
+    {
+      "name": "Oliveri Carré Eden",
+      "slug": "oliveri-carre-eden",
+      "sourceUrls": [
+        "https://oliveri.ma/",
+        "https://oliveri.ma/acceuil-2/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Brand store and products official; mall property point only; no unsourced hours, allergen or dietary claims."
+      ]
+    },
+    {
+      "name": "SIXT Marrakech Gare",
+      "slug": "sixt-marrakech-gare",
+      "sourceUrls": [
+        "https://www.sixt.ma/location-voiture/maroc/marrakech/marrakech-centre/",
+        "https://www.sixt.fr/location-voiture/maroc/marrakech/marrakech-centre/",
+        "https://www.sixt.co.uk/car-hire/morocco/marrakech/marrakech-center/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Phone omitted: no verified branch-specific number. Structured data omits afternoon but visible official hours include them; use visible branch schedule. No claim of guaranteed vehicle or rates."
+      ]
+    },
+    {
+      "name": "Avis Marrakech Centre-Ville",
+      "slug": "avis-marrakech-centre-ville",
+      "sourceUrls": [
+        "https://www.avis.ma/location-voiture-maroc/agences-centre-ville/location-voiture-marrakech",
+        "https://www.avis.fr/services-avis/location-voiture/afrique/maroc/marrakech/marrakech-location-de-voiture"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official Morocco locator is more specific than older generic extended-hour promotional page. No prices or inventory guaranteed."
+      ]
+    },
+    {
+      "name": "Hertz Marrakech Gare ONCF",
+      "slug": "hertz-marrakech-gare-oncf",
+      "sourceUrls": [
+        "https://www.hertz.ma/agences-location-voiture-maroc/marrakech-gare",
+        "https://en.hertz.ma/agencies-car-rental-morocco/marrakech-train-station"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official station branch contact and geocoordinates; operator structured postal code 20000 is inconsistent with Marrakech, so omitted. No asserted hours or prices."
       ]
     }
   ]

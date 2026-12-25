@@ -1608,6 +1608,48 @@
         -8.0155
       ],
       "source": "OSM named property way 322475194 center, exact address/contact match; property point not entrance."
+    },
+    "Poste Principale Marrakech": {
+      "coordinates": [
+        31.6327077,
+        -8.0091851
+      ],
+      "source": "Official Poste Maroc open dataset row 1527 (agency code 70000, rounded 31.633,-8.009), named OSM node 2907753787 updated June 2026; property location, not surveyed entrance."
+    },
+    "Oliveri Carré Eden": {
+      "coordinates": [
+        31.63497,
+        -8.01142
+      ],
+      "source": "Official Oliveri store list identifies Carré Eden unit B84; verified shared shopping-center property point; no individual indoor-unit coordinate asserted."
+    },
+    "SIXT Marrakech Gare": {
+      "coordinates": [
+        31.634511947631836,
+        -8.015880584716797
+      ],
+      "source": "SIXT official branch GeoCoordinates and address in JSON-LD."
+    },
+    "Avis Marrakech Centre-Ville": {
+      "coordinates": [
+        31.634722,
+        -8.013056
+      ],
+      "source": "Avis Morocco official branch availability and GeoData station code RA1, address 137 Avenue Mohammed V."
+    },
+    "Hertz Marrakech Gare ONCF": {
+      "coordinates": [
+        31.629853,
+        -8.017856
+      ],
+      "source": "Hertz official branch GeoCoordinates in AutoRental structured data; station-area location, not surveyed rental counter."
+    },
+    "Crédit Agricole Mansour Dahbi": {
+      "coordinates": [
+        31.633976,
+        -8.013734
+      ],
+      "source": "Crédit Agricole du Maroc official locator /fr/vactory/locator/list/all, exact branch MARRAKECH MANSOUR EDDAHBI-AB, 22 Rue Mansour Eddahbi, telephone matches official annual report; precise published branch point."
     }
   },
   "landmarks": [
