@@ -82,14 +82,75 @@
     tone(url);
     canvas.width=artSource.naturalWidth;canvas.height=artSource.naturalHeight;
     sx=canvas.width/W;sy=canvas.height/H;
-    for(const {p,buffer} of patches){buffer.width=Math.ceil(p[2]*sx);buffer.height=Math.ceil(p[3]*sy);}
+    for(const patch of patches){const {p,buffer}=patch;if(p[0]===503||p[0]===817){prepareCrown(patch);}else{buffer.width=Math.ceil(p[2]*sx);buffer.height=Math.ceil(p[3]*sy);}}
     ready=w>0&&h>0;
   }
   function source(c,x,y,w,h,dx,dy,dw,dh) {
     c.drawImage(tonedReady?daylight:artSource,x*sx,y*sy,w*sx,h*sy,dx,dy,dw,dh);
   }
+  function prepareCrown(patch) {
+    // Smooth inverse deformation of the actual ink. No moving strips or chopped
+    // rectangles: each point bends with a continuous field rooted in the crown.
+    const [x,y,w,h]=patch.p,large=x===503;
+    const px=Math.round(x*sx),py=Math.round(y*sy);
+    const bw=Math.min(artSource.naturalWidth-px,Math.round(w*sx));
+    const bh=Math.min(artSource.naturalHeight-py,Math.round(h*sy));
+    if(patch.field?.url===requestedSource&&patch.field?.bw===bw&&patch.field?.bh===bh)return;
+    const c=patch.c;
+    try{
+      patch.buffer.width=bw;patch.buffer.height=bh;
+      c.setTransform(1,0,0,1,0,0);
+      c.drawImage(tonedReady?daylight:artSource,px,py,bw,bh,0,0,bw,bh);
+      const original=c.getImageData(0,0,bw,bh),out=c.createImageData(bw,bh);
+      const coefficients=new Float32Array(bw*bh*4),active=[];
+      const cx=large?651:936,cy=large?142:170;
+      const ease=n=>{n=smooth(n);return n*n*(3-2*n);};
+      for(let j=0;j<bh;j++){
+        const Y=(py+j)/sy;
+        for(let i=0;i<bw;i++){
+          const X=(px+i)/sx,dx=X-cx,dy=Y-cy,dist=Math.hypot(dx,dy);
+          const edge=ease(i/(sx*14))*ease((bw-1-i)/(sx*14))*ease(j/(sy*9))*ease((bh-1-j)/(sy*13));
+          if(edge<.001)continue;
+          // The trunk and surrounding architecture must never move. Fronds
+          // above the roofline bend; leave the part crossing the façade fixed.
+          const trunk=1-ease((Y-cy+14)/22)*(1-ease((Math.abs(dx)-12)/17));
+          const roofY=large?150-(X-651)*.135:135+(X-936)*.06;
+          const building=large&&X<643?1:1-ease((Y-roofY+6)/24);
+          const foliage=edge*trunk*building*ease(dist/43);
+          if(foliage<.002)continue;
+          const angle=Math.atan2(dy,dx);
+          const phase=(large?.65:1.55)+.42*Math.sin(angle*3)+.21*Math.cos(angle*5);
+          const amp=(large?.025:.031)*foliage;
+          // Leaf tips arc by a few pixels while the crown remains anchored.
+          const u=-dy*amp*sx,v=dx*amp*sy,k=j*bw+i,at=k*4;
+          coefficients[at]=u*Math.cos(phase);coefficients[at+1]=u*Math.sin(phase);
+          coefficients[at+2]=v*Math.cos(phase);coefficients[at+3]=v*Math.sin(phase);
+          active.push(k);
+        }
+      }
+      patch.field={url:requestedSource,bw,bh,px,py,original,out,coefficients,active};
+    }catch(e){patch.field=null;}
+  }
+  function swayCrown(patch,t,env){
+    prepareCrown(patch);
+    const f=patch.field;if(!f)return; // static is safer than imperfect movement
+    const {bw,bh,px,py,original,out,coefficients,active}=f,d=original.data,o=out.data;
+    const sn=Math.sin(t*.92)*env,cs=Math.cos(t*.92)*env;
+    o.set(d);
+    for(let n=0;n<active.length;n++){
+      const k=active[n],at=k*4,x=k%bw,y=(k/bw)|0;
+      const ix=Math.max(0,Math.min(bw-1.001,x-coefficients[at]*sn-coefficients[at+1]*cs));
+      const iy=Math.max(0,Math.min(bh-1.001,y-coefficients[at+2]*sn-coefficients[at+3]*cs));
+      const x0=ix|0,y0=iy|0,fx=ix-x0,fy=iy-y0;
+      const a=(y0*bw+x0)*4,b=a+4,c=a+bw*4,e=c+4;
+      for(let ch=0;ch<3;ch++)o[at+ch]=(d[a+ch]*(1-fx)+d[b+ch]*fx)*(1-fy)+(d[c+ch]*(1-fx)+d[e+ch]*fx)*fy;
+    }
+    patch.c.putImageData(out,0,0);
+    ctx.drawImage(patch.buffer,px/sx,py/sy,bw/sx,bh/sy);
+  }
   function warp(patch,t,env) {
     const {p,buffer,c}=patch,[x,y,w,h,amp,phase]=p;
+    if(x===503||x===817){swayCrown(patch,t,env);return;}
     const bw=buffer.width,bh=buffer.height,flag=x===744;
     c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,bw,bh);
     c.setTransform(bw/w,0,0,bh/h,0,0);
@@ -114,13 +175,7 @@
     g=c.createLinearGradient(0,0,0,h);
     g.addColorStop(0,'transparent');g.addColorStop(.075,'black');g.addColorStop(.83,'black');g.addColorStop(1,'transparent');
     c.fillStyle=g;c.fillRect(0,0,w,h);c.globalCompositeOperation='source-over';
-    if(x===503||x===817){
-      // Exclude the café trunks entirely; only fronds respond to the same theater breeze.
-      ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);
-      if(x===503)ctx.rect(631,124,39,88);else ctx.rect(932,172,26,43);
-      ctx.clip('evenodd');
-      ctx.drawImage(buffer,x,y,w,h);ctx.restore();
-    }else ctx.drawImage(buffer,x,y,w,h);
+    ctx.drawImage(buffer,x,y,w,h);
   }
   function stroke(col,weight,draw) {
     ctx.strokeStyle=col;ctx.lineWidth=weight;ctx.lineCap='round';ctx.lineJoin='round';
