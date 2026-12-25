@@ -1034,6 +1034,33 @@
       "source": "Named precise coordinates, exact matching street number and phone https://www.communesmaroc.com/fr/ville/marrakech/place/view/lalla-marrakech; official Guéliz boutique address 35 Bd El Mansour Eddahbi and +212 524 44 72 23 https://shoplalla.com/ (distinct from Sidi Ghanem office).",
       "verifiedDate": "2026-12-25",
       "precision": "building"
+    },
+    "AtelierKEL": {
+      "coordinates": [
+        31.6343098,
+        -8.0131932
+      ],
+      "source": "https://www.goafricaonline.com/ma/676304-atelierkel (named firm directions daddr, same 7 Rue de la Liberté, website and phone as official https://atelierkel.com/); licensed OSM street geometry within 10m, between number 5 Tapero and the remainder of Rue de la Liberté.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "Gainz Express": {
+      "coordinates": [
+        31.6381976,
+        -8.0165975
+      ],
+      "source": "https://www.goafricaonline.com/ma/747635-gainz-express (named Guéliz gym directions daddr; exact 15 rue Med El Bequal, Immeuble Clarisse matches https://gainzexpress.ma/index.html; OSM Rue Mohammed El Bekal 11m away; no other branch substituted).",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "BKS Immobilier": {
+      "coordinates": [
+        31.6334661,
+        -8.0098079
+      ],
+      "source": "https://www.goafricaonline.com/ma/601164-bks-immobilier-agences-immobilieres-marrakech-maroc and https://www.goafricaonline.com/ma/661526-bks-immobilier (identical named directions, address 212 Mohammed V Centre Elite, same phone as https://bks-immobilier.com/biens/location-local-commercial-gueliz-marrakech/); OSM Boulevard Mohammed V 7m away.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
     }
   },
   "landmarks": [
