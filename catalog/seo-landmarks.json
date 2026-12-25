@@ -948,6 +948,31 @@
       "precision": "building",
       "source": "Same building verified by official spaces https://lblassa.art/about/ at 38 rue Tariq Bnou Ziad and https://lblassa.com/, which shares exact address; https://marocindex.com/marrakech/conseil-et-informatique/coworking-l-blassa named Waze destination is building-level only for Art Space.",
       "verifiedDate": "2026-12-25"
+    },
+    "Mawli Spa": {
+      "coordinates": [
+        31.634413,
+        -8.009155
+      ],
+      "source": "Named exact coordinates and full address https://www.myguidemarrakech.com/wellness/mawli-spa; official https://mawlispa.com/ corroborates Centre d’affaires Opéra 10 angle rue Loubnane/rue Hassania.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "DHL Service Point Guéliz": {
+      "coordinates": [
+        31.6366027,
+        -8.01791
+      ],
+      "source": "Same named branch and exact address 113 Bd Abdelkrim Al Khattabi in corroborating https://www.courierslist.com/detail/morocco/marrakesh/delivery-service/658646/dhl-service-point-marrakesh-gueliz-sp and https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/dhl-service-point-%28marrakesh-gueliz-sp%29?to=place.ChIJj_5f5yfvrw0RNgLy2ifUPfw links official DHL locator branch RBAGL0.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Laboratoire Victor Hugo": {
+      "coordinates": [
+        31.6408924,
+        -8.0269564
+      ],
+      "source": "Named Waze destination https://waze.com/ul?ll=31.6408924%2C-8.0269564&navigate=yes from https://marocindex.com/marrakech/laboratoire-d-analyses/laboratoire-victor-hugo-d-analyses-medicales. Exact current address confirmed by official https://laboratoire-victorhugo.ma/nous-contacter and Waze named location; older Stavroula address/secondary coordinate differs and is not used.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [
