@@ -226,6 +226,32 @@ class Tests(unittest.TestCase):
   self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['details']['contexts'],chosen)
   self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'context':'family'}}).status_code,200)
   self.assertEqual(get(self.a,'/api/me/portal').json['reviews'][0]['details']['context'],'family')
+ def test_quality_questions_and_answers_for_every_establishment(self):
+  from review_details import PLACE_TYPES,PLACES as GROUPS,TAX,quality_questions,details as validate_details
+  for place,typ in PLACE_TYPES.items():
+   questions=quality_questions(place)
+   self.assertTrue(len(questions)>=7,place)
+   self.assertTrue(all(len(v['label'])==4 and all(len(TAX['answer_choices'][k])==4 for k in TAX['answer_scales'][v['scale']]) for v in questions.values()),place)
+   selected={k:TAX['answer_scales'][v['scale']][0] for k,v in questions.items()}
+   self.assertEqual(validate_details({'answers':selected},place,'yes')['answers'],selected)
+   self.assertEqual(validate_details({'answers':{}},place,'yes'),{})
+  def allowed(typ):
+   slug=next(p for p,t in PLACE_TYPES.items() if t==typ)
+   return quality_questions(slug)
+  restaurant=allowed('moroccan')
+  self.assertTrue({'food_taste','drinks','service_speed','staff_friendliness','atmosphere','seating','cleanliness','music_volume','value','booking_ease'}.issubset(restaurant))
+  self.assertNotIn('room_quality',restaurant)
+  self.assertIn('room_quality',allowed('hotel'));self.assertIn('wifi_reliability',allowed('cowork'));self.assertIn('equipment_quality',allowed('gym'));self.assertIn('product_quality',allowed('clothingstore'));self.assertIn('view_quality',allowed('cinema'));self.assertIn('privacy',allowed('pharmacy'));self.assertIn('music_volume',allowed('nightclub'));self.assertIn('fee_transparency',allowed('agency'));self.assertIn('tracking',allowed('parcelservice'))
+  path='/api/me/reviews/'+SLUG+'/edit';chosen={'food_taste':'excellent','service_speed':'slow','music_volume':'no_music','cleanliness':'very_clean','seating':'not_applicable','booking_ease':'easy','value':'good'}
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'answers':chosen,'lang':'en'}}).status_code,200)
+  private=get(self.a,'/api/me/portal').json['reviews'][0];self.assertEqual(private['details']['answers'],chosen)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'answers':{'room_quality':'excellent'}}}).status_code,400)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'answers':{'music_volume':'excellent'}}}).status_code,400)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'answers':['food_taste']}}).status_code,400)
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  rev=rows('SELECT revision FROM reviews')[0]['revision']
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['details']['answers'],chosen)
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)

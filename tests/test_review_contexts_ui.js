@@ -7,7 +7,7 @@ for(const [group,g] of Object.entries(tax.groups))for(const type of g.types)type
 const slug=name=>name.normalize('NFKD').replace(/[^\x00-\x7F]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 tax.places=Object.fromEntries(records.map(x=>[slug(x.name),{name:x.name,group:types[x.type]||'general',type:x.type}]));
 class Element{
- constructor(tag){this.tagName=tag.toLowerCase();this.children=[];this.attrs={};this.handlers={};this._text='';this.className='';this.style={};this.disabled=false;this.checked=false;this.value='';this.open=true;this.classList={add:(...x)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),...x])].join(' ')},contains:x=>this.className.split(/\s+/).includes(x)}}
+ constructor(tag){this.tagName=tag.toLowerCase();this.children=[];this.attrs={};this.handlers={};this._text='';this.className='';this.style={};this.disabled=false;this.checked=false;this.value='';this.open=true;this.classList={add:(...x)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),...x])].join(' ')},contains:x=>this.className.split(/\s+/).includes(x),toggle:(x,on)=>{let a=this.className.split(/\s+/).filter(Boolean);if(on&&!a.includes(x))a.push(x);if(!on)a=a.filter(y=>y!==x);this.className=a.join(' ');return !!on}}}
  set textContent(v){this._text=String(v);this.children=[]}get textContent(){return this._text+this.children.map(x=>typeof x==='string'?x:x.textContent).join('')}
  append(...items){for(const x of items){if(typeof x==='object'){if(x.parent){let i=x.parent.children.indexOf(x);if(i>=0)x.parent.children.splice(i,1)}x.parent=this}this.children.push(x)}}
  replaceChildren(...items){for(const x of this.children)if(typeof x==='object')x.parent=null;this.children=[];this._text='';this.append(...items)}
@@ -17,6 +17,7 @@ class Element{
  addEventListener(ev,fn){(this.handlers[ev]||=[]).push(fn)}
  async fire(ev){for(const fn of this.handlers[ev]||[])await fn({target:this,preventDefault(){}})}
  focus(){}
+ scrollIntoView(){}
  close(){this.open=false;this.fire('close')}
  click(){if(!this.disabled)return this.fire('click')}
  matches(sel){if(sel.startsWith('.'))return this.className.split(/\s+/).includes(sel.slice(1));return this.tagName===sel}
@@ -31,21 +32,24 @@ function fixture(lang){
  vm.runInNewContext(fs.readFileSync(path.join(ROOT,'public/assets/review-experience.js'),'utf8'),box);return{review:box.window.GuelizReview,get dialog(){return dialog},get last(){return last},get requested(){return requested}};
 }
 function button(d,label){const b=d.querySelectorAll('button').find(x=>x.textContent===label);assert.ok(b,'missing '+label);return b}
-function options(d){return d.querySelectorAll('.review-context-choice').map(x=>x.textContent)}
+function questions(d){return d.querySelectorAll('select').filter(x=>x.name?.startsWith('quality-'))}
+function question(d,id){const el=questions(d).find(x=>x.name==='quality-'+id);assert(el,'missing '+id);return el}
 (async()=>{
- let f=fixture('en');await f.review.open({slug:'al-fassia-gueliz'});assert.equal(f.requested,'/assets/review-schema.json?v=4');let d=f.dialog;const restaurant=options(d);assert(restaurant.length>=40);for(const v of ['Lunch','Dinner','Brunch','Ramadan iftar','Business meal','Birthday','With children','Takeout','Delivery'])assert(restaurant.includes(v),v);assert(!restaurant.includes('Dancing'));
- for(const v of ['Lunch','Dinner','Brunch'])await button(d,v).click();
- assert(button(d,'Breakfast').disabled);assert.equal(button(d,'Lunch').getAttribute('aria-pressed'),'true');
- await button(d,'Dinner').click();assert(!button(d,'Breakfast').disabled);await button(d,'Birthday').click();await button(d,'Family visit').click();await button(d,'With children').click();await button(d,'Dined in').click();
+ let f=fixture('en');await f.review.open({slug:'al-fassia-gueliz'});assert.equal(f.requested,'/assets/review-schema.json?v=5');let d=f.dialog;const restaurant=questions(d);assert(restaurant.length>=15);for(const v of ['food_taste','drinks','service_speed','staff_friendliness','atmosphere','seating','cleanliness','music_volume','value','booking_ease'])question(d,v);
+ assert(!d.textContent.includes('What was the occasion?'));assert.equal(d.querySelectorAll('.review-context-choice').length,0);
+ const chosen={food_taste:'excellent',drinks:'good',service_speed:'slow',staff_friendliness:'friendly',music_volume:'no_music',seating:'comfortable',cleanliness:'very_clean',value:'good',booking_ease:'not_applicable'};
+ for(const [k,v] of Object.entries(chosen)){const e=question(d,k);assert(e.children.find(o=>o.value===v),k+' '+v);e.value=v;await e.fire('change')}
  await button(d,'I recommend it').click();d.querySelector('textarea').value='Private fixture draft, never published.';await d.querySelector('textarea').fire('input');
  const consensus=d.querySelectorAll('input').find(x=>x.type==='checkbox'&&!x.parent.hidden);consensus.checked=true;await consensus.fire('change');
- await button(d,'Add more details').click();d=f.dialog;await button(d,'Back').click();d=f.dialog;assert.equal(button(d,'Lunch').getAttribute('aria-pressed'),'true');assert.equal(button(d,'Birthday').getAttribute('aria-pressed'),'true');
- await button(d,'Submit my review').click();assert(f.last);assert.deepEqual([...f.last.data.details.contexts].sort(),['birthday','brunch','children','dining','family','lunch'].sort());assert.equal(f.last.method,'POST');
- for(const [type,yes,no] of [['nightclub','Dancing','Breakfast'],['pharmacy','Prescription pickup','Date night'],['cinema','Movie screening','Cocktails'],['tailor','Custom tailoring','Prescription pickup'],['hotel','Short stay','Movie screening']]){
-  let s=Object.keys(tax.places).find(k=>tax.places[k].type===type);let v=fixture('en');await v.review.open({slug:s});let values=options(v.dialog);assert(values.includes(yes),type+' missing '+yes);assert(!values.includes(no),type+' unexpected '+no)
+ await button(d,'Submit my review').click();assert(f.last);assert.deepEqual({...f.last.data.details.answers},chosen);assert(!('context' in f.last.data.details));assert(!('contexts' in f.last.data.details));assert.equal(f.last.method,'POST');
+ for(const [type,yes,no] of [['hotel','bed_comfort','food_taste'],['pharmacy','privacy','music_volume'],['nightclub','sound_quality','bed_comfort'],['cinema','view_quality','food_taste'],['tailor','fit_result','music_volume'],['gym','equipment_quality','room_quality'],['agency','fee_transparency','food_taste'],['cowork','wifi_reliability','food_taste'],['clothingstore','fitting_comfort','music_volume'],['parcelservice','tracking','food_taste'],['park','maintenance','food_taste']]){
+  const slug=Object.keys(tax.places).find(k=>tax.places[k].type===type);let v=fixture('en');await v.review.open({slug});question(v.dialog,yes);assert(!questions(v.dialog).some(a=>a.name==='quality-'+no),type+' unexpected '+no)
  }
  for(const [lang,idx] of [['fr',0],['ar',2],['es',3]]){
-  let v=fixture(lang);await v.review.open({slug:'al-fassia-gueliz'});let values=options(v.dialog);assert.equal(values.length,restaurant.length);assert(values.includes(tax.labels.iftar[idx]));assert(values.includes(tax.labels.business_meal[idx]))
+  let v=fixture(lang);await v.review.open({slug:'al-fassia-gueliz'});assert.equal(questions(v.dialog).length,restaurant.length);assert(v.dialog.textContent.includes(tax.questions.food_taste.label[idx]));assert(v.dialog.textContent.includes(tax.answer_choices.no_music[idx]));
  }
- console.log('Actual review JS: 40 restaurant options, independent multi-selection, caps, back navigation, submitted payload, five specialized types, all four translations pass. No production writes.');
+ // Existing real reviews preserve their old context and photo workflow on edit.
+ let e=fixture('en');await e.review.open({slug:'al-fassia-gueliz',review:{body:'Existing genuine review fixture.',recommend:true,details:{context:'family',contexts:['lunch'],aspects:{food:'good'},answers:{food_taste:'good'}}}});
+ assert.equal(question(e.dialog,'food_taste').value,'good');await button(e.dialog,'Submit my review').click();assert.deepEqual([...e.last.data.details.contexts],['lunch']);assert.equal(e.last.data.details.context,'family');assert.equal(e.last.data.details.aspects.food,'good');
+ console.log('Actual review JS: quality questions directly visible; optional question-specific answers, no occasion survey, eleven categories/types, four translations and legacy edit pass. No production writes.');
 })().catch(err=>{console.error(err);process.exitCode=1});

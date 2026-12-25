@@ -2515,5 +2515,2986 @@
       "max": 3
     }
   },
-  "version": 4
+  "version": 5,
+  "answer_choices": {
+    "excellent": [
+      "Excellent",
+      "Excellent",
+      "ممتاز",
+      "Excelente"
+    ],
+    "good": [
+      "Bien",
+      "Good",
+      "جيد",
+      "Bien"
+    ],
+    "fair": [
+      "Correct",
+      "Fair",
+      "مقبول",
+      "Aceptable"
+    ],
+    "poor": [
+      "Médiocre",
+      "Poor",
+      "ضعيف",
+      "Malo"
+    ],
+    "very_fast": [
+      "Très rapide",
+      "Very fast",
+      "سريع جداً",
+      "Muy rápido"
+    ],
+    "fast": [
+      "Rapide",
+      "Fast",
+      "سريع",
+      "Rápido"
+    ],
+    "reasonable": [
+      "Raisonnable",
+      "Reasonable",
+      "معقول",
+      "Razonable"
+    ],
+    "slow": [
+      "Lent",
+      "Slow",
+      "بطيء",
+      "Lento"
+    ],
+    "very_slow": [
+      "Très lent",
+      "Very slow",
+      "بطيء جداً",
+      "Muy lento"
+    ],
+    "very_friendly": [
+      "Très aimable",
+      "Very friendly",
+      "ودود جداً",
+      "Muy amable"
+    ],
+    "friendly": [
+      "Aimable",
+      "Friendly",
+      "ودود",
+      "Amable"
+    ],
+    "neutral": [
+      "Neutre",
+      "Neutral",
+      "محايد",
+      "Neutral"
+    ],
+    "unfriendly": [
+      "Peu aimable",
+      "Unfriendly",
+      "غير ودود",
+      "Poco amable"
+    ],
+    "very_clean": [
+      "Très propre",
+      "Very clean",
+      "نظيف جداً",
+      "Muy limpio"
+    ],
+    "clean": [
+      "Propre",
+      "Clean",
+      "نظيف",
+      "Limpio"
+    ],
+    "needs_cleaning": [
+      "À améliorer",
+      "Needs cleaning",
+      "يحتاج إلى تنظيف",
+      "Necesita limpieza"
+    ],
+    "dirty": [
+      "Sale",
+      "Dirty",
+      "متسخ",
+      "Sucio"
+    ],
+    "very_comfortable": [
+      "Très confortable",
+      "Very comfortable",
+      "مريح جداً",
+      "Muy cómodo"
+    ],
+    "comfortable": [
+      "Confortable",
+      "Comfortable",
+      "مريح",
+      "Cómodo"
+    ],
+    "uncomfortable": [
+      "Peu confortable",
+      "Uncomfortable",
+      "غير مريح",
+      "Incómodo"
+    ],
+    "very_easy": [
+      "Très facile",
+      "Very easy",
+      "سهل جداً",
+      "Muy fácil"
+    ],
+    "easy": [
+      "Facile",
+      "Easy",
+      "سهل",
+      "Fácil"
+    ],
+    "difficult": [
+      "Difficile",
+      "Difficult",
+      "صعب",
+      "Difícil"
+    ],
+    "very_difficult": [
+      "Très difficile",
+      "Very difficult",
+      "صعب جداً",
+      "Muy difícil"
+    ],
+    "no_music": [
+      "Pas de musique",
+      "No music",
+      "بدون موسيقى",
+      "Sin música"
+    ],
+    "soft": [
+      "Discrète",
+      "Soft",
+      "هادئة",
+      "Suave"
+    ],
+    "moderate": [
+      "Modérée",
+      "Moderate",
+      "معتدلة",
+      "Moderada"
+    ],
+    "loud": [
+      "Forte",
+      "Loud",
+      "مرتفعة",
+      "Alta"
+    ],
+    "too_loud": [
+      "Trop forte",
+      "Too loud",
+      "مرتفعة جداً",
+      "Demasiado alta"
+    ],
+    "quiet": [
+      "Calme",
+      "Quiet",
+      "هادئ",
+      "Tranquilo"
+    ],
+    "some_noise": [
+      "Bruit modéré",
+      "Moderate noise",
+      "ضوضاء معتدلة",
+      "Ruido moderado"
+    ],
+    "noisy": [
+      "Bruyant",
+      "Noisy",
+      "صاخب",
+      "Ruidoso"
+    ],
+    "very_noisy": [
+      "Très bruyant",
+      "Very noisy",
+      "صاخب جداً",
+      "Muy ruidoso"
+    ],
+    "very_clear": [
+      "Très clair",
+      "Very clear",
+      "واضح جداً",
+      "Muy claro"
+    ],
+    "clear": [
+      "Clair",
+      "Clear",
+      "واضح",
+      "Claro"
+    ],
+    "unclear": [
+      "Peu clair",
+      "Unclear",
+      "غير واضح",
+      "Poco claro"
+    ],
+    "reliable": [
+      "Fiable",
+      "Reliable",
+      "مستقر",
+      "Fiable"
+    ],
+    "mostly_reliable": [
+      "Assez fiable",
+      "Mostly reliable",
+      "مستقر غالباً",
+      "Bastante fiable"
+    ],
+    "unreliable": [
+      "Peu fiable",
+      "Unreliable",
+      "غير مستقر",
+      "Poco fiable"
+    ],
+    "not_available": [
+      "Indisponible",
+      "Unavailable",
+      "غير متوفر",
+      "No disponible"
+    ],
+    "plenty": [
+      "Très bon choix",
+      "Plenty of choice",
+      "خيارات كثيرة",
+      "Mucha variedad"
+    ],
+    "adequate": [
+      "Choix suffisant",
+      "Adequate choice",
+      "خيارات كافية",
+      "Variedad suficiente"
+    ],
+    "limited": [
+      "Choix limité",
+      "Limited choice",
+      "خيارات محدودة",
+      "Variedad limitada"
+    ],
+    "on_time": [
+      "À l’heure",
+      "On time",
+      "في الموعد",
+      "A tiempo"
+    ],
+    "slight_delay": [
+      "Petit retard",
+      "Slight delay",
+      "تأخير بسيط",
+      "Pequeño retraso"
+    ],
+    "long_delay": [
+      "Long retard",
+      "Long delay",
+      "تأخير طويل",
+      "Retraso importante"
+    ],
+    "uncrowded": [
+      "Peu fréquenté",
+      "Not crowded",
+      "غير مزدحم",
+      "Poco concurrido"
+    ],
+    "busy": [
+      "Fréquenté",
+      "Busy",
+      "مزدحم نسبياً",
+      "Concurrido"
+    ],
+    "very_crowded": [
+      "Très fréquenté",
+      "Very crowded",
+      "مزدحم جداً",
+      "Muy concurrido"
+    ],
+    "yes": [
+      "Oui",
+      "Yes",
+      "نعم",
+      "Sí"
+    ],
+    "partly": [
+      "En partie",
+      "Partly",
+      "جزئياً",
+      "En parte"
+    ],
+    "no": [
+      "Non",
+      "No",
+      "لا",
+      "No"
+    ],
+    "not_applicable": [
+      "Non concerné",
+      "Not applicable",
+      "لا ينطبق",
+      "No corresponde"
+    ]
+  },
+  "answer_scales": {
+    "quality": [
+      "excellent",
+      "good",
+      "fair",
+      "poor",
+      "not_applicable"
+    ],
+    "speed": [
+      "very_fast",
+      "fast",
+      "reasonable",
+      "slow",
+      "very_slow",
+      "not_applicable"
+    ],
+    "friendliness": [
+      "very_friendly",
+      "friendly",
+      "neutral",
+      "unfriendly",
+      "not_applicable"
+    ],
+    "cleanliness": [
+      "very_clean",
+      "clean",
+      "needs_cleaning",
+      "dirty",
+      "not_applicable"
+    ],
+    "comfort": [
+      "very_comfortable",
+      "comfortable",
+      "neutral",
+      "uncomfortable",
+      "not_applicable"
+    ],
+    "ease": [
+      "very_easy",
+      "easy",
+      "difficult",
+      "very_difficult",
+      "not_applicable"
+    ],
+    "music": [
+      "no_music",
+      "soft",
+      "moderate",
+      "loud",
+      "too_loud",
+      "not_applicable"
+    ],
+    "noise": [
+      "quiet",
+      "some_noise",
+      "noisy",
+      "very_noisy",
+      "not_applicable"
+    ],
+    "clarity": [
+      "very_clear",
+      "clear",
+      "neutral",
+      "unclear",
+      "not_applicable"
+    ],
+    "reliability": [
+      "reliable",
+      "mostly_reliable",
+      "unreliable",
+      "not_available",
+      "not_applicable"
+    ],
+    "selection": [
+      "plenty",
+      "adequate",
+      "limited",
+      "not_applicable"
+    ],
+    "punctuality": [
+      "on_time",
+      "slight_delay",
+      "long_delay",
+      "not_applicable"
+    ],
+    "crowd": [
+      "uncrowded",
+      "busy",
+      "very_crowded",
+      "not_applicable"
+    ],
+    "yesno": [
+      "yes",
+      "partly",
+      "no",
+      "not_applicable"
+    ]
+  },
+  "questions": {
+    "food_taste": {
+      "scale": "quality",
+      "label": [
+        "Quel était le goût des plats ?",
+        "How did the food taste?",
+        "كيف كان مذاق الأطباق؟",
+        "¿Qué tal estaba el sabor de la comida?"
+      ]
+    },
+    "food_quality": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité des plats ?",
+        "How was the quality of the food?",
+        "كيف كانت جودة الأطباق؟",
+        "¿Qué tal era la calidad de la comida?"
+      ]
+    },
+    "drinks": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité des boissons ?",
+        "How were the drinks?",
+        "كيف كانت جودة المشروبات؟",
+        "¿Qué tal estaban las bebidas?"
+      ]
+    },
+    "menu_variety": {
+      "scale": "selection",
+      "label": [
+        "Le menu offrait-il assez de choix ?",
+        "How much choice was on the menu?",
+        "هل كانت خيارات القائمة متنوعة؟",
+        "¿Había suficiente variedad en la carta?"
+      ]
+    },
+    "service_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était le service ?",
+        "How was the service?",
+        "كيف كانت الخدمة؟",
+        "¿Qué tal fue el servicio?"
+      ]
+    },
+    "service_speed": {
+      "scale": "speed",
+      "label": [
+        "Le service était-il rapide ?",
+        "How fast was the service?",
+        "هل كانت الخدمة سريعة؟",
+        "¿Fue rápido el servicio?"
+      ]
+    },
+    "staff_friendliness": {
+      "scale": "friendliness",
+      "label": [
+        "Le personnel était-il aimable ?",
+        "How friendly were the staff?",
+        "هل كان العاملون ودودين؟",
+        "¿Fue amable el personal?"
+      ]
+    },
+    "attentiveness": {
+      "scale": "quality",
+      "label": [
+        "Le personnel était-il attentif ?",
+        "How attentive were the staff?",
+        "هل اهتم العاملون بطلباتك؟",
+        "¿Fue atento el personal?"
+      ]
+    },
+    "atmosphere": {
+      "scale": "quality",
+      "label": [
+        "Comment était l’ambiance ?",
+        "How was the atmosphere?",
+        "كيف كانت الأجواء؟",
+        "¿Qué tal era el ambiente?"
+      ]
+    },
+    "seating": {
+      "scale": "comfort",
+      "label": [
+        "Les sièges étaient-ils confortables ?",
+        "How comfortable was the seating?",
+        "هل كانت المقاعد مريحة؟",
+        "¿Eran cómodos los asientos?"
+      ]
+    },
+    "cleanliness": {
+      "scale": "cleanliness",
+      "label": [
+        "Le lieu était-il propre ?",
+        "How clean was the place?",
+        "هل كان المكان نظيفاً؟",
+        "¿Estaba limpio el lugar?"
+      ]
+    },
+    "music_volume": {
+      "scale": "music",
+      "label": [
+        "Quel était le volume de la musique ?",
+        "How loud was the music?",
+        "كيف كان مستوى صوت الموسيقى؟",
+        "¿Qué volumen tenía la música?"
+      ]
+    },
+    "noise_level": {
+      "scale": "noise",
+      "label": [
+        "Quel était le niveau de bruit ?",
+        "How noisy was it?",
+        "كيف كان مستوى الضوضاء؟",
+        "¿Cuánto ruido había?"
+      ]
+    },
+    "value": {
+      "scale": "quality",
+      "label": [
+        "Quel était le rapport qualité-prix ?",
+        "How was the value for money?",
+        "كيف كانت الجودة مقارنة بالسعر؟",
+        "¿Qué tal la relación calidad-precio?"
+      ]
+    },
+    "booking_ease": {
+      "scale": "ease",
+      "label": [
+        "Était-il facile de réserver ?",
+        "How easy was it to make a reservation?",
+        "هل كان الحجز سهلاً؟",
+        "¿Fue fácil reservar?"
+      ]
+    },
+    "access_ease": {
+      "scale": "ease",
+      "label": [
+        "Était-il facile d’accéder au lieu ?",
+        "How easy was it to access the premises?",
+        "هل كان الوصول إلى المكان سهلاً؟",
+        "¿Fue fácil acceder al lugar?"
+      ]
+    },
+    "price_clarity": {
+      "scale": "clarity",
+      "label": [
+        "Les prix étaient-ils clairs ?",
+        "How clear were the prices?",
+        "هل كانت الأسعار واضحة؟",
+        "¿Estaban claros los precios?"
+      ]
+    },
+    "order_accuracy": {
+      "scale": "yesno",
+      "label": [
+        "Votre commande était-elle correcte ?",
+        "Was your order accurate?",
+        "هل كان طلبك صحيحاً؟",
+        "¿Era correcto tu pedido?"
+      ]
+    },
+    "room_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était la chambre ?",
+        "How was the room?",
+        "كيف كانت الغرفة؟",
+        "¿Qué tal era la habitación?"
+      ]
+    },
+    "bed_comfort": {
+      "scale": "comfort",
+      "label": [
+        "Le lit était-il confortable ?",
+        "How comfortable was the bed?",
+        "هل كان السرير مريحاً؟",
+        "¿Era cómoda la cama?"
+      ]
+    },
+    "room_cleanliness": {
+      "scale": "cleanliness",
+      "label": [
+        "La chambre était-elle propre ?",
+        "How clean was the room?",
+        "هل كانت الغرفة نظيفة؟",
+        "¿Estaba limpia la habitación?"
+      ]
+    },
+    "room_noise": {
+      "scale": "noise",
+      "label": [
+        "La chambre était-elle calme ?",
+        "How noisy was the room?",
+        "هل كانت الغرفة هادئة؟",
+        "¿Cuánto ruido había en la habitación?"
+      ]
+    },
+    "check_in": {
+      "scale": "ease",
+      "label": [
+        "L’arrivée et le départ étaient-ils simples ?",
+        "How easy were check-in and check-out?",
+        "هل كان تسجيل الدخول والمغادرة سهلاً؟",
+        "¿Fueron sencillos el registro y la salida?"
+      ]
+    },
+    "breakfast_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était le petit-déjeuner ?",
+        "How was the breakfast?",
+        "كيف كان الفطور؟",
+        "¿Qué tal fue el desayuno?"
+      ]
+    },
+    "wifi_reliability": {
+      "scale": "reliability",
+      "label": [
+        "La connexion Wi-Fi était-elle fiable ?",
+        "How reliable was the Wi-Fi?",
+        "هل كان اتصال الواي فاي مستقراً؟",
+        "¿Era fiable la conexión wifi?"
+      ]
+    },
+    "facilities": {
+      "scale": "quality",
+      "label": [
+        "Les équipements étaient-ils satisfaisants ?",
+        "How were the facilities?",
+        "كيف كانت المرافق؟",
+        "¿Qué tal eran las instalaciones?"
+      ]
+    },
+    "location": {
+      "scale": "quality",
+      "label": [
+        "L’emplacement vous convenait-il ?",
+        "How convenient was the location?",
+        "هل كان الموقع مناسباً لك؟",
+        "¿Era conveniente la ubicación?"
+      ]
+    },
+    "sound_quality": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité du son ?",
+        "How was the sound quality?",
+        "كيف كانت جودة الصوت؟",
+        "¿Qué tal era la calidad del sonido?"
+      ]
+    },
+    "music_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était la programmation musicale ?",
+        "How was the music and entertainment?",
+        "كيف كانت الموسيقى والترفيه؟",
+        "¿Qué tal la música y el entretenimiento?"
+      ]
+    },
+    "entry_wait": {
+      "scale": "speed",
+      "label": [
+        "L’attente à l’entrée était-elle courte ?",
+        "How fast was entry?",
+        "هل كان الدخول سريعاً؟",
+        "¿Fue rápido el acceso?"
+      ]
+    },
+    "crowd_level": {
+      "scale": "crowd",
+      "label": [
+        "Le lieu était-il bondé ?",
+        "How crowded was it?",
+        "هل كان المكان مزدحماً؟",
+        "¿Estaba muy concurrido?"
+      ]
+    },
+    "felt_safe": {
+      "scale": "yesno",
+      "label": [
+        "Vous sentiez-vous à l’aise et en sécurité ?",
+        "Did you feel comfortable and safe?",
+        "هل شعرت بالراحة والأمان؟",
+        "¿Te sentiste cómodo y seguro?"
+      ]
+    },
+    "program_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était la programmation ?",
+        "How was the program?",
+        "كيف كان البرنامج؟",
+        "¿Qué tal era la programación?"
+      ]
+    },
+    "content_quality": {
+      "scale": "quality",
+      "label": [
+        "Le contenu présenté était-il intéressant ?",
+        "How interesting was the content?",
+        "هل كان المحتوى المعروض ممتعاً؟",
+        "¿Era interesante el contenido?"
+      ]
+    },
+    "information_clarity": {
+      "scale": "clarity",
+      "label": [
+        "Les informations étaient-elles claires ?",
+        "How clear was the information?",
+        "هل كانت المعلومات واضحة؟",
+        "¿Era clara la información?"
+      ]
+    },
+    "signage": {
+      "scale": "clarity",
+      "label": [
+        "La signalétique était-elle claire ?",
+        "How clear was the signage?",
+        "هل كانت اللوحات الإرشادية واضحة؟",
+        "¿Era clara la señalización?"
+      ]
+    },
+    "ticket_process": {
+      "scale": "ease",
+      "label": [
+        "Était-il facile d’obtenir un billet ?",
+        "How easy was ticketing?",
+        "هل كان الحصول على تذكرة سهلاً؟",
+        "¿Fue fácil conseguir entradas?"
+      ]
+    },
+    "view_quality": {
+      "scale": "quality",
+      "label": [
+        "Voyait-on bien depuis sa place ?",
+        "How good was the view from your seat?",
+        "هل كانت الرؤية جيدة من مقعدك؟",
+        "¿Se veía bien desde tu asiento?"
+      ]
+    },
+    "display_quality": {
+      "scale": "quality",
+      "label": [
+        "La présentation des œuvres était-elle soignée ?",
+        "How was the exhibition presentation?",
+        "كيف كانت طريقة عرض الأعمال؟",
+        "¿Qué tal era la presentación de las obras?"
+      ]
+    },
+    "product_quality": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité des produits ?",
+        "How was the product quality?",
+        "كيف كانت جودة المنتجات؟",
+        "¿Qué tal era la calidad de los productos?"
+      ]
+    },
+    "product_choice": {
+      "scale": "selection",
+      "label": [
+        "Le choix de produits était-il suffisant ?",
+        "How much choice was available?",
+        "هل كان تنوع المنتجات كافياً؟",
+        "¿Había suficiente variedad de productos?"
+      ]
+    },
+    "find_product": {
+      "scale": "ease",
+      "label": [
+        "Était-il facile de trouver ce que vous cherchiez ?",
+        "How easy was it to find what you needed?",
+        "هل وجدت ما تبحث عنه بسهولة؟",
+        "¿Fue fácil encontrar lo que buscabas?"
+      ]
+    },
+    "staff_advice": {
+      "scale": "quality",
+      "label": [
+        "Les conseils du personnel étaient-ils utiles ?",
+        "How helpful was the staff’s advice?",
+        "هل كانت نصائح العاملين مفيدة؟",
+        "¿Fue útil el asesoramiento del personal?"
+      ]
+    },
+    "checkout": {
+      "scale": "speed",
+      "label": [
+        "Le passage en caisse était-il rapide ?",
+        "How fast was checkout?",
+        "هل كان الدفع سريعاً؟",
+        "¿Fue rápido el paso por caja?"
+      ]
+    },
+    "organization": {
+      "scale": "quality",
+      "label": [
+        "Le lieu était-il bien organisé ?",
+        "How well organized was the place?",
+        "هل كان المكان منظماً؟",
+        "¿Estaba bien organizado el lugar?"
+      ]
+    },
+    "aftercare": {
+      "scale": "quality",
+      "label": [
+        "Comment était le service après-vente ?",
+        "How was the after-sales service?",
+        "كيف كانت خدمة ما بعد البيع؟",
+        "¿Qué tal fue el servicio posventa?"
+      ]
+    },
+    "fitting_comfort": {
+      "scale": "comfort",
+      "label": [
+        "Les cabines d’essayage étaient-elles confortables ?",
+        "How comfortable were the fitting rooms?",
+        "هل كانت غرف القياس مريحة؟",
+        "¿Eran cómodos los probadores?"
+      ]
+    },
+    "equipment_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était le matériel ?",
+        "How was the equipment?",
+        "كيف كانت المعدات؟",
+        "¿Qué tal era el equipamiento?"
+      ]
+    },
+    "equipment_availability": {
+      "scale": "yesno",
+      "label": [
+        "Le matériel souhaité était-il disponible ?",
+        "Was the equipment you needed available?",
+        "هل توفرت المعدات التي احتجتها؟",
+        "¿Estaba disponible el equipamiento que necesitabas?"
+      ]
+    },
+    "appointment_ease": {
+      "scale": "ease",
+      "label": [
+        "Était-il facile de prendre rendez-vous ?",
+        "How easy was it to get an appointment?",
+        "هل كان حجز الموعد سهلاً؟",
+        "¿Fue fácil conseguir cita?"
+      ]
+    },
+    "punctuality": {
+      "scale": "punctuality",
+      "label": [
+        "Le rendez-vous a-t-il commencé à l’heure ?",
+        "Did the appointment start on time?",
+        "هل بدأ الموعد في الوقت المحدد؟",
+        "¿Empezó la cita a tiempo?"
+      ]
+    },
+    "treatment_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était la prestation ?",
+        "How was the treatment or service?",
+        "كيف كانت جودة الخدمة المقدمة؟",
+        "¿Qué tal fue el tratamiento o servicio?"
+      ]
+    },
+    "privacy": {
+      "scale": "quality",
+      "label": [
+        "Votre intimité était-elle respectée ?",
+        "How well was your privacy respected?",
+        "هل تم احترام خصوصيتك؟",
+        "¿Se respetó tu privacidad?"
+      ]
+    },
+    "professionalism": {
+      "scale": "quality",
+      "label": [
+        "Comment était le professionnalisme de l’équipe ?",
+        "How professional was the team?",
+        "كيف كانت مهنية الفريق؟",
+        "¿Qué tal fue la profesionalidad del equipo?"
+      ]
+    },
+    "listening": {
+      "scale": "quality",
+      "label": [
+        "L’équipe était-elle à votre écoute ?",
+        "How well did the team listen to you?",
+        "هل أصغى الفريق إليك جيداً؟",
+        "¿El equipo te escuchó atentamente?"
+      ]
+    },
+    "explanations": {
+      "scale": "clarity",
+      "label": [
+        "Les explications étaient-elles compréhensibles ?",
+        "How clear were the explanations?",
+        "هل كانت التوضيحات مفهومة؟",
+        "¿Eran comprensibles las explicaciones?"
+      ]
+    },
+    "waiting_time": {
+      "scale": "speed",
+      "label": [
+        "Comment était le temps d’attente ?",
+        "How was the waiting time?",
+        "كيف كانت مدة الانتظار؟",
+        "¿Qué tal fue el tiempo de espera?"
+      ]
+    },
+    "administration": {
+      "scale": "ease",
+      "label": [
+        "Les formalités étaient-elles simples ?",
+        "How easy was the paperwork?",
+        "هل كانت الإجراءات الإدارية سهلة؟",
+        "¿Fueron sencillos los trámites?"
+      ]
+    },
+    "availability": {
+      "scale": "yesno",
+      "label": [
+        "Ce dont vous aviez besoin était-il disponible ?",
+        "Was what you needed available?",
+        "هل توفر ما احتجته؟",
+        "¿Estaba disponible lo que necesitabas?"
+      ]
+    },
+    "responsiveness": {
+      "scale": "speed",
+      "label": [
+        "L’équipe répondait-elle rapidement ?",
+        "How quickly did the team respond?",
+        "هل كان رد الفريق سريعاً؟",
+        "¿Respondía rápido el equipo?"
+      ]
+    },
+    "needs_understood": {
+      "scale": "yesno",
+      "label": [
+        "Vos besoins étaient-ils bien compris ?",
+        "Did the team understand your needs?",
+        "هل فهم الفريق احتياجاتك؟",
+        "¿Comprendió el equipo tus necesidades?"
+      ]
+    },
+    "information_accuracy": {
+      "scale": "quality",
+      "label": [
+        "Les informations étaient-elles précises ?",
+        "How accurate was the information?",
+        "هل كانت المعلومات دقيقة؟",
+        "¿Qué tan precisa era la información?"
+      ]
+    },
+    "fee_transparency": {
+      "scale": "clarity",
+      "label": [
+        "Les honoraires et frais étaient-ils clairement expliqués ?",
+        "How clear were the fees and charges?",
+        "هل تم توضيح الرسوم والتكاليف؟",
+        "¿Estaban claros los honorarios y gastos?"
+      ]
+    },
+    "reliability": {
+      "scale": "quality",
+      "label": [
+        "Les engagements annoncés ont-ils été respectés ?",
+        "How reliably were commitments met?",
+        "هل تم احترام الالتزامات المعلنة؟",
+        "¿Se cumplieron los compromisos?"
+      ]
+    },
+    "workstation": {
+      "scale": "comfort",
+      "label": [
+        "Les postes de travail étaient-ils confortables ?",
+        "How comfortable were the workstations?",
+        "هل كانت أماكن العمل مريحة؟",
+        "¿Eran cómodos los puestos de trabajo?"
+      ]
+    },
+    "power_access": {
+      "scale": "yesno",
+      "label": [
+        "Les prises électriques étaient-elles accessibles ?",
+        "Were power outlets readily accessible?",
+        "هل كانت مقابس الكهرباء سهلة الوصول؟",
+        "¿Había enchufes accesibles?"
+      ]
+    },
+    "meeting_space": {
+      "scale": "quality",
+      "label": [
+        "Comment étaient les espaces de réunion ?",
+        "How were the meeting spaces?",
+        "كيف كانت فضاءات الاجتماعات؟",
+        "¿Qué tal eran los espacios de reunión?"
+      ]
+    },
+    "output_quality": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité du résultat ?",
+        "How was the quality of the result?",
+        "كيف كانت جودة النتيجة؟",
+        "¿Qué tal fue la calidad del resultado?"
+      ]
+    },
+    "deadline": {
+      "scale": "punctuality",
+      "label": [
+        "Le délai annoncé a-t-il été respecté ?",
+        "Was the promised time met?",
+        "هل تم احترام الأجل المعلن؟",
+        "¿Se respetó el plazo acordado?"
+      ]
+    },
+    "communication": {
+      "scale": "clarity",
+      "label": [
+        "La communication était-elle claire ?",
+        "How clear was the communication?",
+        "هل كان التواصل واضحاً؟",
+        "¿Era clara la comunicación?"
+      ]
+    },
+    "maintenance": {
+      "scale": "quality",
+      "label": [
+        "Le lieu était-il bien entretenu ?",
+        "How well maintained was the place?",
+        "هل كان المكان معتنى به؟",
+        "¿Estaba bien cuidado el lugar?"
+      ]
+    },
+    "interest": {
+      "scale": "quality",
+      "label": [
+        "Le lieu vous a-t-il intéressé ?",
+        "How interesting was the place?",
+        "هل كان المكان مثيراً للاهتمام؟",
+        "¿Qué tan interesante era el lugar?"
+      ]
+    },
+    "photo_opportunity": {
+      "scale": "quality",
+      "label": [
+        "Le lieu se prêtait-il bien aux photos ?",
+        "How good was it for taking photos?",
+        "هل كان المكان مناسباً للتصوير؟",
+        "¿Qué tal era el lugar para hacer fotos?"
+      ]
+    },
+    "ticket_info": {
+      "scale": "clarity",
+      "label": [
+        "Les informations sur les départs étaient-elles claires ?",
+        "How clear was travel information?",
+        "هل كانت معلومات الرحلات واضحة؟",
+        "¿Era clara la información sobre las salidas?"
+      ]
+    },
+    "tracking": {
+      "scale": "clarity",
+      "label": [
+        "Le suivi de votre envoi était-il clair ?",
+        "How clear was shipment tracking?",
+        "هل كانت متابعة الإرسال واضحة؟",
+        "¿Era claro el seguimiento del envío?"
+      ]
+    },
+    "fit_result": {
+      "scale": "quality",
+      "label": [
+        "Le résultat des retouches ou du sur-mesure vous convenait-il ?",
+        "How was the fit of the finished garment?",
+        "هل كان مقاس الملابس بعد التعديل مناسباً؟",
+        "¿Qué tal quedó el ajuste de la prenda?"
+      ]
+    },
+    "photo_result": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité des photos ?",
+        "How was the quality of the photos?",
+        "كيف كانت جودة الصور؟",
+        "¿Qué tal era la calidad de las fotos?"
+      ]
+    },
+    "printing_result": {
+      "scale": "quality",
+      "label": [
+        "Quelle était la qualité de l’impression ?",
+        "How was the print quality?",
+        "كيف كانت جودة الطباعة؟",
+        "¿Qué tal era la calidad de impresión?"
+      ]
+    },
+    "technical_support": {
+      "scale": "quality",
+      "label": [
+        "L’assistance technique était-elle utile ?",
+        "How helpful was technical support?",
+        "هل كانت المساعدة التقنية مفيدة؟",
+        "¿Fue útil la asistencia técnica?"
+      ]
+    },
+    "hair_result": {
+      "scale": "quality",
+      "label": [
+        "Le résultat de la coiffure ou de la coupe vous convenait-il ?",
+        "How satisfied were you with the haircut or styling?",
+        "هل أعجبتك نتيجة قص أو تصفيف الشعر؟",
+        "¿Qué tal quedó el corte o peinado?"
+      ]
+    },
+    "beard_result": {
+      "scale": "quality",
+      "label": [
+        "Le résultat de la coupe ou de la barbe vous convenait-il ?",
+        "How was the haircut or beard trim?",
+        "كيف كانت نتيجة قص الشعر أو تهذيب اللحية؟",
+        "¿Qué tal quedó el corte o arreglo de barba?"
+      ]
+    },
+    "pool_facilities": {
+      "scale": "quality",
+      "label": [
+        "Comment était l’espace piscine ?",
+        "How was the pool area?",
+        "كيف كانت مرافق المسبح؟",
+        "¿Qué tal era la zona de piscina?"
+      ]
+    },
+    "spa_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment était l’espace bien-être ?",
+        "How was the spa or wellness area?",
+        "كيف كان فضاء العناية والاسترخاء؟",
+        "¿Qué tal era la zona de spa?"
+      ]
+    }
+  },
+  "question_section_titles": {
+    "food": [
+      "Cuisine et boissons",
+      "Food and drinks",
+      "المأكولات والمشروبات",
+      "Comida y bebidas"
+    ],
+    "service": [
+      "Service et accueil",
+      "Service and staff",
+      "الخدمة والاستقبال",
+      "Servicio y personal"
+    ],
+    "setting": [
+      "Ambiance et confort",
+      "Atmosphere and comfort",
+      "الأجواء والراحة",
+      "Ambiente y comodidad"
+    ],
+    "practical": [
+      "Informations pratiques",
+      "Practical details",
+      "تفاصيل عملية",
+      "Información práctica"
+    ],
+    "room": [
+      "Chambre et séjour",
+      "Room and stay",
+      "الغرفة والإقامة",
+      "Habitación y estancia"
+    ],
+    "facilities": [
+      "Équipements et confort",
+      "Facilities and comfort",
+      "المرافق والراحة",
+      "Instalaciones y comodidad"
+    ],
+    "culture": [
+      "Contenu et expérience",
+      "Content and experience",
+      "المحتوى والتجربة",
+      "Contenido y experiencia"
+    ],
+    "shopping": [
+      "Produits et choix",
+      "Products and selection",
+      "المنتجات والاختيار",
+      "Productos y variedad"
+    ],
+    "wellness": [
+      "Prestation et équipements",
+      "Treatment and facilities",
+      "الخدمة والمرافق",
+      "Servicio e instalaciones"
+    ],
+    "care": [
+      "Accueil et qualité de l’accompagnement",
+      "Care experience",
+      "الاستقبال وجودة المواكبة",
+      "Experiencia de atención"
+    ],
+    "professional": [
+      "Qualité de l’accompagnement",
+      "Professional service",
+      "جودة المواكبة المهنية",
+      "Servicio profesional"
+    ],
+    "work": [
+      "Conditions de travail",
+      "Working conditions",
+      "ظروف العمل",
+      "Condiciones de trabajo"
+    ],
+    "place": [
+      "Qualité du lieu",
+      "The place itself",
+      "جودة المكان",
+      "El lugar"
+    ]
+  },
+  "question_sets": {
+    "restaurant": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "food_quality",
+          "drinks",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_quality",
+          "service_speed",
+          "staff_friendliness",
+          "attentiveness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "seating",
+          "cleanliness",
+          "music_volume",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "cafe": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "drinks",
+          "food_quality",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_speed",
+          "staff_friendliness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "seating",
+          "cleanliness",
+          "noise_level",
+          "music_volume",
+          "wifi_reliability"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "hotel": [
+      {
+        "key": "room",
+        "questions": [
+          "room_quality",
+          "bed_comfort",
+          "room_cleanliness",
+          "room_noise"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "check_in",
+          "staff_friendliness",
+          "attentiveness",
+          "service_quality"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "breakfast_quality",
+          "facilities",
+          "wifi_reliability"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "location",
+          "value",
+          "price_clarity",
+          "access_ease",
+          "booking_ease"
+        ]
+      }
+    ],
+    "nightlife": [
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_quality",
+          "sound_quality",
+          "music_volume",
+          "crowd_level",
+          "felt_safe",
+          "seating",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "drinks",
+          "entry_wait",
+          "staff_friendliness",
+          "service_speed"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "culture": [
+      {
+        "key": "culture",
+        "questions": [
+          "content_quality",
+          "program_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "ticket_process",
+          "waiting_time"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "facilities",
+          "cleanliness",
+          "seating",
+          "signage",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity"
+        ]
+      }
+    ],
+    "shopping": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "wellness": [
+      {
+        "key": "wellness",
+        "questions": [
+          "treatment_quality",
+          "equipment_quality",
+          "equipment_availability"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "professionalism",
+          "listening",
+          "punctuality"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating",
+          "atmosphere",
+          "privacy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "appointment_ease",
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "health": [
+      {
+        "key": "care",
+        "questions": [
+          "staff_friendliness",
+          "professionalism",
+          "listening",
+          "explanations",
+          "privacy"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "waiting_time",
+          "punctuality",
+          "appointment_ease",
+          "administration",
+          "availability"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "facilities",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity"
+        ]
+      }
+    ],
+    "property": [
+      {
+        "key": "professional",
+        "questions": [
+          "responsiveness",
+          "needs_understood",
+          "information_accuracy",
+          "professionalism",
+          "communication",
+          "reliability"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "punctuality",
+          "administration"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "fee_transparency",
+          "appointment_ease"
+        ]
+      }
+    ],
+    "cowork": [
+      {
+        "key": "work",
+        "questions": [
+          "wifi_reliability",
+          "workstation",
+          "noise_level",
+          "power_access",
+          "meeting_space",
+          "equipment_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "responsiveness",
+          "booking_ease"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "facilities",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity"
+        ]
+      }
+    ],
+    "service": [
+      {
+        "key": "professional",
+        "questions": [
+          "output_quality",
+          "information_accuracy",
+          "reliability",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "deadline",
+          "professionalism"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "landmark": [
+      {
+        "key": "place",
+        "questions": [
+          "interest",
+          "maintenance",
+          "cleanliness",
+          "photo_opportunity",
+          "crowd_level",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "signage",
+          "seating",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "information_clarity"
+        ]
+      }
+    ],
+    "general": [
+      {
+        "key": "service",
+        "questions": [
+          "service_quality",
+          "staff_friendliness",
+          "responsiveness",
+          "information_clarity"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ]
+  },
+  "question_type_sets": {
+    "dinnershow": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "food_quality",
+          "drinks",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_quality",
+          "service_speed",
+          "staff_friendliness",
+          "attentiveness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_quality",
+          "sound_quality",
+          "music_volume",
+          "seating",
+          "cleanliness",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "restaurantlounge": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "food_quality",
+          "drinks",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_quality",
+          "service_speed",
+          "staff_friendliness",
+          "attentiveness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_quality",
+          "sound_quality",
+          "music_volume",
+          "seating",
+          "cleanliness",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "restaurantbar": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "food_quality",
+          "drinks",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_quality",
+          "service_speed",
+          "staff_friendliness",
+          "attentiveness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_quality",
+          "sound_quality",
+          "music_volume",
+          "seating",
+          "cleanliness",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "bakery": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "food_quality",
+          "drinks",
+          "product_choice"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_speed",
+          "staff_friendliness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "cleanliness",
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "chocolatier": [
+      {
+        "key": "food",
+        "questions": [
+          "food_taste",
+          "food_quality",
+          "drinks",
+          "product_choice"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "service_speed",
+          "staff_friendliness",
+          "order_accuracy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "cleanliness",
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "hotelspa": [
+      {
+        "key": "room",
+        "questions": [
+          "room_quality",
+          "bed_comfort",
+          "room_cleanliness",
+          "room_noise"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "check_in",
+          "staff_friendliness",
+          "attentiveness",
+          "service_quality"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "breakfast_quality",
+          "facilities",
+          "spa_quality",
+          "pool_facilities",
+          "wifi_reliability"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "location",
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "aparthotel": [
+      {
+        "key": "room",
+        "questions": [
+          "room_quality",
+          "bed_comfort",
+          "room_cleanliness",
+          "room_noise",
+          "facilities"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "check_in",
+          "staff_friendliness",
+          "responsiveness"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "wifi_reliability",
+          "cleanliness",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "location",
+          "value",
+          "price_clarity",
+          "booking_ease"
+        ]
+      }
+    ],
+    "nightclub": [
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_quality",
+          "sound_quality",
+          "music_volume",
+          "crowd_level",
+          "felt_safe",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "drinks",
+          "entry_wait",
+          "staff_friendliness",
+          "service_speed"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "cocktailbar": [
+      {
+        "key": "food",
+        "questions": [
+          "drinks",
+          "food_taste",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "service_quality",
+          "service_speed"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_volume",
+          "seating",
+          "cleanliness",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "winebar": [
+      {
+        "key": "food",
+        "questions": [
+          "drinks",
+          "food_taste",
+          "menu_variety"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "service_quality",
+          "service_speed"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "atmosphere",
+          "music_volume",
+          "seating",
+          "cleanliness",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "booking_ease",
+          "access_ease"
+        ]
+      }
+    ],
+    "cinema": [
+      {
+        "key": "culture",
+        "questions": [
+          "program_quality",
+          "content_quality",
+          "view_quality",
+          "sound_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "ticket_process",
+          "entry_wait",
+          "staff_friendliness",
+          "information_clarity"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "seating",
+          "cleanliness",
+          "signage",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "theatre": [
+      {
+        "key": "culture",
+        "questions": [
+          "program_quality",
+          "content_quality",
+          "view_quality",
+          "sound_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "ticket_process",
+          "entry_wait",
+          "staff_friendliness",
+          "information_clarity"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "seating",
+          "cleanliness",
+          "signage",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "key": "culture",
+        "questions": [
+          "content_quality",
+          "display_quality",
+          "program_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "ticket_process"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "signage",
+          "access_ease",
+          "facilities"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "museum": [
+      {
+        "key": "culture",
+        "questions": [
+          "content_quality",
+          "display_quality",
+          "program_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "ticket_process"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "signage",
+          "access_ease",
+          "facilities"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "culturalinstitute": [
+      {
+        "key": "culture",
+        "questions": [
+          "content_quality",
+          "program_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "booking_ease"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "seating",
+          "cleanliness",
+          "signage",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity"
+        ]
+      }
+    ],
+    "clothingstore": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product",
+          "fitting_comfort"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "boutique": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product",
+          "fitting_comfort"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "shoestore": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product",
+          "fitting_comfort"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "moroccanfashion": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product",
+          "fitting_comfort"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "workwear": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product",
+          "fitting_comfort"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "gym": [
+      {
+        "key": "wellness",
+        "questions": [
+          "equipment_quality",
+          "equipment_availability",
+          "facilities"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "listening",
+          "punctuality"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "atmosphere",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "gymspa": [
+      {
+        "key": "wellness",
+        "questions": [
+          "equipment_quality",
+          "equipment_availability",
+          "facilities"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "listening",
+          "punctuality"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "atmosphere",
+          "noise_level"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
+    ],
+    "spa": [
+      {
+        "key": "wellness",
+        "questions": [
+          "treatment_quality",
+          "spa_quality",
+          "facilities"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "listening",
+          "punctuality"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating",
+          "atmosphere",
+          "privacy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "appointment_ease",
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "salonspa": [
+      {
+        "key": "wellness",
+        "questions": [
+          "treatment_quality",
+          "spa_quality",
+          "facilities"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "listening",
+          "punctuality"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating",
+          "atmosphere",
+          "privacy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "appointment_ease",
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "salon": [
+      {
+        "key": "wellness",
+        "questions": [
+          "hair_result",
+          "treatment_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "listening",
+          "punctuality"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating",
+          "atmosphere"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "appointment_ease",
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "barber": [
+      {
+        "key": "wellness",
+        "questions": [
+          "beard_result",
+          "treatment_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "professionalism",
+          "staff_friendliness",
+          "listening",
+          "waiting_time"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "cleanliness",
+          "seating",
+          "atmosphere"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "pharmacy": [
+      {
+        "key": "care",
+        "questions": [
+          "staff_advice",
+          "staff_friendliness",
+          "explanations",
+          "privacy"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "availability",
+          "waiting_time",
+          "professionalism"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "access_ease",
+          "organization"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity"
+        ]
+      }
+    ],
+    "optician": [
+      {
+        "key": "care",
+        "questions": [
+          "staff_advice",
+          "explanations",
+          "professionalism"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "availability",
+          "appointment_ease",
+          "waiting_time",
+          "staff_friendliness",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "medicallab": [
+      {
+        "key": "care",
+        "questions": [
+          "staff_friendliness",
+          "professionalism",
+          "explanations",
+          "privacy"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "waiting_time",
+          "punctuality",
+          "administration",
+          "deadline"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "facilities",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity"
+        ]
+      }
+    ],
+    "bank": [
+      {
+        "key": "professional",
+        "questions": [
+          "information_accuracy",
+          "communication",
+          "reliability",
+          "privacy"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "professionalism",
+          "administration"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "fee_transparency",
+          "access_ease"
+        ]
+      }
+    ],
+    "currencyexchange": [
+      {
+        "key": "professional",
+        "questions": [
+          "information_accuracy",
+          "communication",
+          "reliability",
+          "privacy"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "professionalism",
+          "administration"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "fee_transparency",
+          "access_ease"
+        ]
+      }
+    ],
+    "parcelservice": [
+      {
+        "key": "professional",
+        "questions": [
+          "tracking",
+          "reliability",
+          "deadline",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "information_accuracy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "tailor": [
+      {
+        "key": "professional",
+        "questions": [
+          "fit_result",
+          "output_quality",
+          "deadline",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "professionalism",
+          "waiting_time"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "printshop": [
+      {
+        "key": "professional",
+        "questions": [
+          "printing_result",
+          "output_quality",
+          "deadline",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "information_accuracy"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "photostudio": [
+      {
+        "key": "professional",
+        "questions": [
+          "photo_result",
+          "output_quality",
+          "deadline",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "professionalism",
+          "waiting_time"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value"
+        ]
+      }
+    ],
+    "telecom": [
+      {
+        "key": "professional",
+        "questions": [
+          "technical_support",
+          "information_accuracy",
+          "reliability",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "professionalism"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value",
+          "access_ease"
+        ]
+      }
+    ],
+    "station": [
+      {
+        "key": "place",
+        "questions": [
+          "ticket_info",
+          "signage",
+          "organization",
+          "crowd_level",
+          "cleanliness",
+          "maintenance"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "ticket_process",
+          "waiting_time",
+          "information_clarity"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "seating",
+          "facilities",
+          "access_ease"
+        ]
+      }
+    ],
+    "garden": [
+      {
+        "key": "place",
+        "questions": [
+          "interest",
+          "maintenance",
+          "cleanliness",
+          "photo_opportunity",
+          "crowd_level",
+          "atmosphere"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "signage",
+          "seating",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "information_clarity"
+        ]
+      }
+    ],
+    "park": [
+      {
+        "key": "place",
+        "questions": [
+          "interest",
+          "maintenance",
+          "cleanliness",
+          "photo_opportunity",
+          "crowd_level",
+          "atmosphere"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "signage",
+          "seating",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "information_clarity"
+        ]
+      }
+    ]
+  }
 }

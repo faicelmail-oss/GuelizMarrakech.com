@@ -13,6 +13,9 @@ def context_sections(place):
  group=TAX['groups'][PLACES.get(place,'general')]
  override=TAX.get('context_type_overrides',{}).get(PLACE_TYPES.get(place))
  return [override if override and sec['key']==override['key'] else sec for sec in group['context_sections']]
+def quality_questions(place):
+ sections=TAX['question_type_sets'].get(PLACE_TYPES.get(place),TAX['question_sets'][PLACES.get(place,'general')])
+ return {key:TAX['questions'][key] for section in sections for key in section['questions']}
 SCHEMA="ALTER TABLE reviews ADD COLUMN IF NOT EXISTS details text NOT NULL DEFAULT '{}';"
 VERDICTS={'recommend':'yes','mixed':'no','not_recommend':'no'}
 SCORES={'excellent','good','needs_work'}
@@ -21,7 +24,7 @@ class Invalid(ValueError):pass
 
 def details(value, place, recommendation):
  if value is None:return {}
- if not isinstance(value,dict) or set(value)-{'verdict','headline','context','contexts','aspects','visit_month','lang'}:raise Invalid('details')
+ if not isinstance(value,dict) or set(value)-{'verdict','headline','context','contexts','aspects','answers','visit_month','lang'}:raise Invalid('details')
  result={}
  verdict=value.get('verdict')
  if verdict is not None:
@@ -47,6 +50,11 @@ def details(value, place, recommendation):
  aspects=value.get('aspects',{})
  if not isinstance(aspects,dict) or set(aspects)-set(group['aspects']) or any(not isinstance(v,str) or v not in SCORES for v in aspects.values()):raise Invalid('aspects')
  if aspects:result['aspects']=aspects
+ answers=value.get('answers',{})
+ allowed_questions=quality_questions(place)
+ if not isinstance(answers,dict) or len(answers)>30 or set(answers)-set(allowed_questions):raise Invalid('answers')
+ if any(not isinstance(v,str) or v not in TAX['answer_scales'][allowed_questions[k]['scale']] for k,v in answers.items()):raise Invalid('answers')
+ if answers:result['answers']=answers
  month=value.get('visit_month','')
  if not isinstance(month,str) or (month and (not re.fullmatch(r'20[0-9]{2}-(0[1-9]|1[0-2])',month) or month>date.today().strftime('%Y-%m'))):raise Invalid('month')
  if month:result['visit_month']=month
@@ -71,5 +79,6 @@ def moderation_summary(row):
  summary=[d.get('headline'),d.get('verdict'),d.get('visit_month'),lab(d['context']) if d.get('context') else None]
  summary.extend(lab(k) for k in d.get('contexts',[]) if k!=d.get('context'))
  summary.extend(f"{lab(k)}: {v.replace('_',' ')}" for k,v in d.get('aspects',{}).items())
+ summary.extend(f"{TAX['questions'][k]['label'][1]}: {TAX['answer_choices'][v][1]}" for k,v in d.get('answers',{}).items() if v!='not_applicable')
  out['details_summary']=' · '.join(v for v in summary if v)
  return out
