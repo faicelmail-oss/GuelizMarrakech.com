@@ -35,7 +35,9 @@ window.GuelizDistrict=(()=>{
  }
  function start(useFlat=false){const el=document.getElementById('map');if(!window.L){el.textContent=el.dataset.unavailable;return}if(map){resizeObserver?.disconnect();map.remove();el.replaceChildren()}flat=useFlat;geographyReady=flat;const b=flat?L.latLngBounds([31.615,-8.041],[31.652,-7.986]):L.latLngBounds(bounds);
  map=L.map(el,{crs:flat?L.CRS.EPSG3857:L.CRS.Simple,minZoom:flat?10:-7,maxZoom:flat?21:4,zoomSnap:0,zoomDelta:.75,scrollWheelZoom:false,maxBounds:b,maxBoundsViscosity:1,zoomControl:true,attributionControl:false});
- let fitZoom=map.getBoundsZoom(b,true);map.setView(b.getCenter(),fitZoom);map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);
+ let fitZoom=map.getBoundsZoom(b,true);
+ const initialCenter=flat?[31.6348,-8.0115]:project([31.6348,-8.0115]),initialOffset=.38;
+ map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);map.setView(initialCenter,fitZoom+initialOffset,{animate:false,reset:true});
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>';
  // Credits remain accessible on the map in compliance with both data licenses.
  // Show the required attribution for at least five seconds once the image is visible;
@@ -53,10 +55,10 @@ window.GuelizDistrict=(()=>{
  layer=L.layerGroup().addTo(map);map.on('zoomend',render);render();
  // The hero width changes after fonts/images and the scrollbar settle. Refit the exact
  // geographic image at its overview zoom, rather than preserving a stale pixel origin.
- const fitAfterResize=()=>{if(!map)return;const wasOverview=Math.abs(map.getZoom()-fitZoom)<.01;
+ const fitAfterResize=()=>{if(!map)return;const wasOverview=Math.abs(map.getZoom()-fitZoom-initialOffset)<.01;
    map.invalidateSize({pan:false,animate:false});const next=map.getBoundsZoom(b,true);
    fitZoom=next;map.setMinZoom(next);map.setMaxZoom(next+3);
-   if(wasOverview)map.setView(b.getCenter(),next,{animate:false,reset:true});
+   if(wasOverview)map.setView(initialCenter,next+initialOffset,{animate:false,reset:true});
    render();
  };
  if(typeof ResizeObserver==='function'){resizeObserver=new ResizeObserver(()=>fitAfterResize());resizeObserver.observe(el);}

@@ -140,3 +140,7 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 .district-map-credits summary span{display:inline-grid;place-items:center;width:16px;height:16px;border:1px solid currentColor;border-radius:50%;font:700 11px/1 Arial,sans-serif}
 .district-map-credits .district-credit-links{padding:0 7px 5px;line-height:1.45;white-space:normal;text-align:right}
 .district-map-credits .district-credit-links a{color:#254943;text-decoration:underline;text-underline-offset:2px}
+
+/* Keep the architecture substantial independently of the shorter map frame. */
+@media(min-width:1000px){.hd-home .illustrated-hero .district-landmark-art img{max-height:300px;object-position:center bottom}}
+@media(max-width:650px){.hd-home .illustrated-hero .district-landmark-art img{max-height:270px;object-position:center bottom}}
