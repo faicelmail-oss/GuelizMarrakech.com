@@ -564,6 +564,16 @@ for u in indexed:
  write(u,canonical_hosts(s))
 from account_pages import build as build_account_pages
 build_account_pages(OUT,ORIGIN,read,write,indexed)
+# Seasonal decoration is a passive, self-expiring browser layer, not a content or layout change.
+holiday_count=0
+for holiday_path in OUT.rglob('*.html'):
+ holiday_html=holiday_path.read_text(encoding='utf-8')
+ if '</head>' not in holiday_html or '</body>' not in holiday_html or re.search(r'<meta[^>]+http-equiv=["\']?refresh',holiday_html,re.I):continue
+ if '/assets/holiday-2026.js' in holiday_html:continue
+ holiday_html=holiday_html.replace('</head>','<link rel="stylesheet" href="/assets/holiday-2026.css?v=1"></head>',1)
+ holiday_html=holiday_html.replace('</body>','<script defer src="/assets/holiday-2026.js?v=1"></script></body>',1)
+ holiday_path.write_text(holiday_html,encoding='utf-8');holiday_count+=1
+print(f'Holiday decoration attached to {holiday_count} viewable pages.')
 # Legacy HTML and generated assets cannot expose infrastructure host names either.
 for path in OUT.rglob('*'):
  if path.is_file() and path.suffix in {'.html','.js','.json','.xml','.txt'}:
