@@ -1429,6 +1429,30 @@
       ],
       "source": "Exact named first-party embedded map in https://mongthai-marrakech.com/contact/ agrees with named Waze link published by Marocindex for same building/floor/phone, within 16 m of arterial street.",
       "verifiedDate": "2026-12-25"
+    },
+    "Vincini Bottier": {
+      "coordinates": [
+        31.6380947,
+        -8.0135908
+      ],
+      "source": "First-party contact page links directly to named boutique Waze coordinates https://waze.com/ul?ll=31.6380947%2C-8.0135908&z=18; OSM Rue Ibn Aicha 13m from point. Exact address and telephone corroborated independently. Older directory coordinate conflicts and is rejected.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Scènes de Lin": {
+      "coordinates": [
+        31.636315,
+        -8.01046
+      ],
+      "source": "Exact named ODbL POI Scenes de Lin at 70 Rue de la Liberté (OSM node 5053062321), about 10m from named street, Waze and official operator confirm same exact branch/address.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Pharmacie El Filali": {
+      "coordinates": [
+        31.634877,
+        -8.004409
+      ],
+      "source": "Named ODbL atlas pharmacy POI Pharmacie Al Filali صيدلية الفيلالي, within 19m of professional syndicate published direction 31.634984,-8.004269 and matching Résidence Bakouri address; separate named Atlas Sport POI next door.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [

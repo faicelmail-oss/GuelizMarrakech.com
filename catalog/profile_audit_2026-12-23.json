@@ -3172,6 +3172,49 @@
       "gaps": [
         "No medical efficacy claims, elevator or wheelchair accessibility asserted."
       ]
+    },
+    {
+      "name": "Vincini Bottier",
+      "slug": "vincini-bottier",
+      "sourceUrls": [
+        "https://www.vincinibottier.com/",
+        "https://www.vincinibottier.com/contact/",
+        "https://www.marrakechcode.com/vincini-bottier/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No turnaround, prices or accessibility promised."
+      ]
+    },
+    {
+      "name": "Scènes de Lin",
+      "slug": "scenes-de-lin",
+      "sourceUrls": [
+        "https://scenes-de-lin.com/le-showroom/",
+        "https://scenes-de-lin.com/collection/",
+        "https://mapcarta.com/N5053062321",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/scenes-de-lin-marrakech-conceptstore?to=place.ChIJy1WkNjLurw0Rfj0G0IZgxao"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No guarantee of stock, delivery, lead time or accessibility."
+      ]
+    },
+    {
+      "name": "Pharmacie El Filali",
+      "slug": "pharmacie-el-filali",
+      "sourceUrls": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-el-filali",
+        "https://lematin.ma/pharmacie/marrakech/gueliz/el-filali",
+        "https://saidalia.ma/fr/p/marrakech-pharmacie-el-filali/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No current guard schedule or regular hours verified; no claimed product stock, clinical advice or accessibility. No first-party website."
+      ]
     }
   ]
 }
