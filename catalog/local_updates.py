@@ -68,6 +68,11 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    card=match[0] if match else ''
    entity={'@type':x.get('type','ExhibitionEvent'),'@id':origin+paths[0]+'#event','url':origin+u,'name':title,'description':desc,'startDate':iso(x['start'],x.get('startTime')),'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'Place','@id':origin+venue_url(0,v)+'#place','name':v['name'],'url':origin+venue_url(j,v),'address':{'@type':'PostalAddress','streetAddress':v['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}}}
    if x['start']!=x['end'] or x.get('endTime') or not x.get('startTime'):entity['endDate']=iso(x['end'],x.get('endTime'))
+   if x.get('type')=='ScreeningEvent' and x.get('film'):
+    film=x['film'];work={'@type':'Movie','name':film['title'],'url':x['url'],'duration':'PT'+str(film['durationMinutes'])+'M'}
+    if film.get('director'):work['director']={'@type':'Person','name':film['director']}
+    entity['workPresented']=work
+
    if x.get('image') and not x.get('imageIllustrative'):entity['image']=x['image']
    if x.get('organizerName'):entity['organizer']={'@type':'Organization','name':x['organizerName']}
    if x.get('performerName'):entity['performer']={'@type':'Person','name':x['performerName']}
@@ -76,7 +81,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if info:
     explanation=''.join('<p>'+esc(q)+'</p>' for q in info[j])
    else:explanation=''
-   types={'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'EducationEvent':['Atelier','Workshop','ورشة','Taller'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
+   types={'ScreeningEvent':['Projection de cinéma','Film screening','عرض فيلم','Proyección de cine'],'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'EducationEvent':['Atelier','Workshop','ورشة','Taller'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
    kind=types.get(x.get('type','ExhibitionEvent'),types['Event'])[j]
    if x.get('discoveryCategory')=='nightlife':kind=['Soirée en discothèque','Nightclub event','سهرة في نادٍ ليلي','Noche de discoteca'][j]
    if 'booklore' in x['id']:kind=['Rencontre littéraire','Literary event','لقاء أدبي','Encuentro literario'][j]

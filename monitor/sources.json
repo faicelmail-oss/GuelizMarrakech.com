@@ -850,5 +850,29 @@
     "url": "https://le-palacemarrakech.com/book-new-years-eve-marrakech",
     "kind": "event_detail",
     "hours": 6
+  },
+  {
+    "place": "cinema-leila-alaoui",
+    "url": "https://cinemaleilaalaoui.com/",
+    "kind": "cinema_programme_candidate",
+    "hours": 6
+  },
+  {
+    "place": "cinema-leila-alaoui",
+    "url": "https://cinemaleilaalaoui.com/tarifs",
+    "kind": "cinema_practical",
+    "hours": 48
+  },
+  {
+    "place": "institut-francais-de-marrakech",
+    "url": "https://if-maroc.org/marrakech/evenements/",
+    "kind": "calendar",
+    "hours": 12
+  },
+  {
+    "place": "meydene-marrakech",
+    "url": "https://meydene.mapado.com/",
+    "kind": "calendar",
+    "hours": 12
   }
 ]

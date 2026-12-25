@@ -3594,6 +3594,111 @@
       "gaps": [
         "Official station branch contact and geocoordinates; operator structured postal code 20000 is inconsistent with Marrakech, so omitted. No asserted hours or prices."
       ]
+    },
+    {
+      "name": "Menara Mall",
+      "slug": "menara-mall",
+      "sourceUrls": [
+        "https://www.menaramall.com/",
+        "https://www.menaramall.com/contact",
+        "https://www.menaramall.com/shops",
+        "https://www.menaramall.com/entertainment",
+        "https://www.openstreetmap.org/node/3320049181"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Mall property only. Official contact provides general email; no verified direct phone."
+      ]
+    },
+    {
+      "name": "Kidzo Menara Mall",
+      "slug": "kidzo-menara-mall",
+      "sourceUrls": [
+        "https://www.menaramall.com/entertainment",
+        "https://www.menaramall.com/contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Published facility list is not a safety guarantee; confirm individual restrictions, pricing and operation."
+      ]
+    },
+    {
+      "name": "King Jouet Carré Eden",
+      "slug": "king-jouet-carre-eden",
+      "sourceUrls": [
+        "https://king-jouet.ma/nosmagasins/",
+        "https://carreedenshoppingcenter.ma/king-jouet/",
+        "https://king-jouet.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Branch existence official; network catalog does not prove stock. No direct phone/hours."
+      ]
+    },
+    {
+      "name": "M Avenue Marrakech",
+      "slug": "m-avenue-marrakech",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/infos-pratiques/",
+        "https://m-avenue.ma/que-faire-a-marrakech-en-une-journee-a-m-avenue-shopping-culture-et-bonnes-tables/",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Property-level operator address + tourism-board geo; individual schedules vary, minimum hours cited in practical copy only."
+      ]
+    },
+    {
+      "name": "Meydene Marrakech",
+      "slug": "meydene-marrakech",
+      "sourceUrls": [
+        "https://meydene.com/",
+        "https://m-avenue.ma/meydene-a-m-avenue-le-rendez-vous-culturel-immersif-de-marrakech/",
+        "https://meydene.mapado.com/",
+        "https://cdr.fondationhiba.ma/repertoire/detail-fiche-lieux-culturel/?id=377",
+        "https://www.openstreetmap.org/node/13296769234"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Current session and tariff availability only via booking; separate venue, no unconfirmed fixed prices or direct phone."
+      ]
+    },
+    {
+      "name": "Institut français de Marrakech",
+      "slug": "institut-francais-de-marrakech",
+      "sourceUrls": [
+        "https://if-maroc.org/marrakech/contact-acces/",
+        "https://if-maroc.org/marrakech/mediatheques/",
+        "https://if-maroc.org/marrakech/",
+        "https://www.openstreetmap.org/node/1808261609",
+        "https://www.ville-marrakech.ma/images/stories/pdf/ccf/calendrier.pdf#page=43",
+        "https://www.kidakech.ma/etablissement/institut-francais-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Public reception hours verified; other service schedules vary. Campus map point not exact gate."
+      ]
+    },
+    {
+      "name": "Cinéma Leila Alaoui",
+      "slug": "cinema-leila-alaoui",
+      "sourceUrls": [
+        "https://cinemaleilaalaoui.com/",
+        "https://cinemaleilaalaoui.com/contact",
+        "https://cinemaleilaalaoui.com/tarifs",
+        "https://www.openstreetmap.org/node/13714242501"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Prices from official tariff page as checked December 25, no guarantee of future prices or admission. No unsourced concessions or hours."
+      ]
     }
   ]
 }

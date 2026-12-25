@@ -130,3 +130,7 @@ T['laundry']=('services','DryCleaningOrLaundry','Laverie automatique|Self-servic
 T['postoffice']=('services','PostOffice','Bureau de poste|Post office|مكتب بريد|Oficina de correos','Courrier • services postaux|Mail • postal services|المراسلات • الخدمات البريدية|Correspondencia • servicios postales')
 T['carrental']=('services','AutoRental','Location de voitures|Car rental agency|وكالة كراء السيارات|Alquiler de coches','Location de véhicules • retrait et retour|Vehicle rentals • pickup and return|كراء السيارات • الاستلام والإرجاع|Alquiler de vehículos • recogida y devolución')
 T['icecream']=('food','IceCreamShop','Glacier|Ice cream shop|محل آيس كريم|Heladería','Glaces • sorbets • desserts|Ice creams • sorbets • desserts|آيس كريم • سوربيه • حلويات|Helados • sorbetes • postres')
+
+T['toyshop']=('shop','Store','Magasin de jeux et jouets|Toy and game store|متجر ألعاب|Juguetería','Jouets • jeux de société • éveil|Toys • board games • early learning|ألعاب • ألعاب جماعية • تنمية المهارات|Juguetes • juegos de mesa • estimulación')
+T['familyentertainment']=('culture','AmusementPark','Loisirs en famille|Family entertainment center|فضاء ترفيه عائلي|Centro de ocio familiar','Jeux et attractions • activités en famille|Games and attractions • family activities|ألعاب وأنشطة عائلية|Juegos y atracciones • actividades familiares')
+T['culturalcenter']=('culture','CivicStructure','Centre culturel|Cultural center|مركز ثقافي|Centro cultural','Parcours • théâtre • expositions|Experiences • theater • exhibitions|مسارات • مسرح • معارض|Recorridos • teatro • exposiciones')

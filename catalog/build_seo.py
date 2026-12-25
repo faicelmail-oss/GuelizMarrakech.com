@@ -623,7 +623,9 @@ class Audit(HTMLParser):
   if tag=='script' and self.ldbuf is not None:self.ld.append(json.loads(self.ldbuf));self.ldbuf=None
 audit={};seen_titles=set();seen_descriptions=set()
 for u in indexed:
- a=Audit();a.feed(read(u));audit[u]=a
+ a=Audit();html_page=read(u);a.feed(html_page);audit[u]=a
+ if u in mapping.values():
+  assert 'class="side-info"' in html_page and 'data-action="review"' in html_page and 'data-action="save"' in html_page and '/assets/review-experience.js' in html_page,('Profile is missing the current contribution layout',u)
  assert a.canonical==[ORIGIN+u] and a.h1==1 and a.title.strip() and len(a.desc)==1 and a.desc[0].strip(),('SEO metadata',u)
  assert set(a.alts)==set(LANG+['x-default']),('Invalid hreflang',u)
  assert 'noindex' not in ' '.join(a.robots).lower(),('Noindex canonical page',u)

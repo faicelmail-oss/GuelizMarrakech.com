@@ -1482,7 +1482,9 @@
         "culturalinstitute",
         "cinema",
         "theatre",
-        "architecture"
+        "architecture",
+        "familyentertainment",
+        "culturalcenter"
       ],
       "aspects": [
         "experience",
@@ -1562,7 +1564,8 @@
         "workwear",
         "finegrocery",
         "florist",
-        "artdecor"
+        "artdecor",
+        "toyshop"
       ],
       "aspects": [
         "selection",
@@ -3821,6 +3824,24 @@
         "كيف كانت المثلجات أو الحلويات؟",
         "¿Qué tal estaban los helados o postres?"
       ]
+    },
+    "activity_quality": {
+      "scale": "quality",
+      "label": [
+        "Comment étaient les attractions ou activités ?",
+        "How were the attractions or activities?",
+        "كيف كانت الأنشطة أو الألعاب؟",
+        "¿Qué tal estaban las atracciones o actividades?"
+      ]
+    },
+    "family_suitability": {
+      "scale": "quality",
+      "label": [
+        "L’expérience était-elle adaptée à votre famille ?",
+        "How suitable was the experience for your family?",
+        "هل كانت التجربة مناسبة لأسرتك؟",
+        "¿Qué tan adecuada fue la experiencia para tu familia?"
+      ]
     }
   },
   "question_section_titles": {
@@ -5743,6 +5764,110 @@
           "price_per_person"
         ]
       }
+    ],
+    "familyentertainment": [
+      {
+        "key": "culture",
+        "questions": [
+          "activity_quality",
+          "family_suitability",
+          "program_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "ticket_process",
+          "waiting_time"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "cleanliness",
+          "facilities",
+          "felt_safe",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity"
+        ]
+      }
+    ],
+    "culturalcenter": [
+      {
+        "key": "culture",
+        "questions": [
+          "content_quality",
+          "program_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "ticket_process",
+          "waiting_time"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "facilities",
+          "cleanliness",
+          "seating",
+          "signage",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity"
+        ]
+      }
+    ],
+    "toyshop": [
+      {
+        "key": "shopping",
+        "questions": [
+          "product_quality",
+          "product_choice",
+          "find_product"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "staff_advice",
+          "checkout",
+          "aftercare"
+        ]
+      },
+      {
+        "key": "setting",
+        "questions": [
+          "organization",
+          "cleanliness"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity",
+          "access_ease"
+        ]
+      }
     ]
   },
   "rating_preferences": {
@@ -5780,6 +5905,8 @@
       "value"
     ],
     "culture": [
+      "activity_quality",
+      "family_suitability",
       "program_quality",
       "content_quality",
       "display_quality",
@@ -6084,6 +6211,18 @@
       "Ice cream and desserts",
       "المثلجات والحلويات",
       "Helados y postres"
+    ],
+    "activity_quality": [
+      "Activités",
+      "Activities",
+      "الأنشطة",
+      "Actividades"
+    ],
+    "family_suitability": [
+      "Expérience en famille",
+      "Family experience",
+      "التجربة العائلية",
+      "Experiencia familiar"
     ]
   }
 }

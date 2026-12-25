@@ -76,7 +76,7 @@ def build(root,read,write):
   for k,lab,q in [('nightclub_access',t[15],['discothèques','nightclubs','نوادي ليلية','discotecas'][j]),('dinner_show',t[16],['dîner spectacle','dinner shows','عشاء مع عرض','cenas con espectáculo'][j]),('live_music',t[17],['musique live','live music','موسيقى حية','música en directo'][j]),('rooftop',t[18],['rooftop','rooftop bars','تراس على السطح','bares en azoteas'][j]),('cocktail_bar',t[19],['bar à cocktails','cocktail bars','بار كوكتيل','coctelerías'][j])]:
    add(2,lab,q,[r for r in rows if k in r['features']])
   add(3,t[6],['art & culture','art culture','الفن والثقافة','arte y cultura'][j],culture)
-  for k in ['gallery','museum','cinema','theatre','bookshop','culturalinstitute']:
+  for k in ['gallery','museum','cinema','theatre','bookshop','culturalinstitute','culturalcenter','familyentertainment']:
    lab=idx['kindLabels'][k][j];add(3,lab,lab,[r for r in culture if r['type']==k])
   events=[{'name':ev['title'][j],'detail':ev['venue'],'note':ev['startTime'] or '', 'url':ev['urls'][j],'date':ev['start'],'end':ev['end']} for ev in idx['events'] if ev['nightlife']]
   payload=json.dumps({'data':data,'events':events,'text':t[20:],'lang':['fr','en','ar','es'][j]},ensure_ascii=False).replace('</','<\\/')
