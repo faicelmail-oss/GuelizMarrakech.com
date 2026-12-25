@@ -1,5 +1,7 @@
 """Generate an original axonometric geographic base map using downloaded OSM/OpenMapTiles data.
-Input: nine zoom-14 PBFs of the Guéliz region from OpenFreeMap 2026-12-20 tiles.
+Input: nine previously cached zoom-14 PBFs of Guéliz, 2026-12-20.
+Plus raw public OpenStreetMap ways from https://api.openstreetmap.org/api/0.6/map?bbox=-8.007,31.6145,-7.999,31.6168 (2026-12-25), ODbL.
+The stored district-map-extension.osm is the reproducible edge dataset; no additional OpenFreeMap requests.
 This is schematic cartography, not a photograph or a survey. Building elevations where recorded;
 otherwise a restrained schematic elevation. Tile precision limits apply.
 """
@@ -8,11 +10,11 @@ from PIL import Image,ImageDraw,ImageFont
 import json,math,gzip,sys
 ROOT=Path(__file__).resolve().parents[1]
 tiles=Path(sys.argv[1] if len(sys.argv)>1 else '/tmp/gueliz-tiles')
-W,H=3000,2900;S=1.05;LAT,LNG=31.636,-8.014;A=math.radians(-18);C=math.cos(A);SN=math.sin(A);PITCH=.75
+W,H=3500,2900;OX,OY=1500,1450;S=1.05;LAT,LNG=31.636,-8.014;A=math.radians(-18);C=math.cos(A);SN=math.sin(A);PITCH=.75
 # Coordinate conversion identical to the interactive client.
 def project(lat,lng):
  x=(lng-LNG)*111320*math.cos(math.radians(LAT)); y=(LAT-lat)*111320
- return (W/2+(x*C-y*SN)*S,H/2+(x*SN+y*C)*S*PITCH)
+ return (OX+(x*C-y*SN)*S,OY+(x*SN+y*C)*S*PITCH)
 def var(b,i):
  v=0;s=0
  while True:
@@ -67,6 +69,27 @@ for p in tiles.glob('*.pbf'):
    for poly in seg:
     if len(poly)<2 or max(x for x,y in poly)<-30 or min(x for x,y in poly)>W+30 or max(y for x,y in poly)<-30 or min(y for x,y in poly)>H+30:continue
     layers.setdefault(name,[]).append((props,poly,ff.get(3)))
+# Raw OSM extension (official map API, recorded bbox), covering only the small southeastern tile gap.
+import xml.etree.ElementTree as ET
+root=ET.parse(Path(sys.argv[2]) if len(sys.argv)>2 else Path(__file__).with_name('district-map-extension.osm')).getroot()
+nodes={n.attrib['id']:(float(n.attrib['lat']),float(n.attrib['lon'])) for n in root.findall('node')}
+for way in root.findall('way'):
+ tags={t.attrib['k']:t.attrib['v'] for t in way.findall('tag')}
+ ids=[n.attrib['ref'] for n in way.findall('nd')]
+ if any(i not in nodes for i in ids):continue
+ poly=[project(*nodes[i]) for i in ids]
+ if len(poly)<2:continue
+ cl=tags.get('highway')
+ if cl:
+  klass={'primary':'primary','secondary':'secondary','tertiary':'tertiary','residential':'minor','unclassified':'minor','service':'service','track':'track','footway':'path','path':'path','cycleway':'path','pedestrian':'path'}.get(cl,'minor')
+  layers.setdefault('transportation',[]).append(({'class':klass},poly,2))
+ elif ids[0]==ids[-1]:
+  if tags.get('landuse') in ['orchard','forest','village_green','grass']:
+   layers.setdefault('landcover',[]).append(({'class':'wood' if tags['landuse'] in ['orchard','forest'] else 'grass'},poly,3))
+  elif tags.get('leisure') in ['park','garden','pitch','recreation_ground']:
+   layers.setdefault('park',[]).append(({'class':tags['leisure']},poly,3))
+  elif tags.get('natural') in ['wood','water']:
+   layers.setdefault('water' if tags['natural']=='water' else 'landcover',[]).append(({'class':tags['natural']},poly,3))
 print({k:len(v) for k,v in layers.items()})
 im=Image.new('RGB',(W,H),'#e9d8bd');draw=ImageDraw.Draw(im)
 # Warm rose-toned city blocks with parks and genuine mapped greenery.
@@ -137,4 +160,4 @@ for p,poly,t in sorted(layers.get('transportation_name',[]),key=lambda d:-sum(ma
 print('labels',seen)
 im.save(ROOT/'public/assets/district-map.webp','WEBP',quality=78,method=6)
 # Low-res preview for local visual inspection only.
-im.resize((1200,1160)).save('/tmp/gueliz-map-preview.png')
+im.resize((1400,1160)).save(ROOT/'preview.png')

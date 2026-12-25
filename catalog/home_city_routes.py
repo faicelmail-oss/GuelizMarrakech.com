@@ -86,7 +86,7 @@ def build(root,read,write):
   s=s.replace(m[0],section,1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-city-routes.css?v=7"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/home-city-routes.js?v=7"></script></body>',1)
-  s=s.replace('/assets/district-map.js?v=herozoom9','/assets/district-map.js?v=cityroutes1')
+  s=s.replace('/assets/district-map.js?v=herozoom10','/assets/district-map.js?v=cityroutes2')
   write(u,s)
 
  (root/'public/assets/gueliz-experience-index.json').write_text(json.dumps(presets,ensure_ascii=False,separators=(',',':')))
