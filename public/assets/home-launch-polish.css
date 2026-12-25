@@ -98,7 +98,18 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 
 /* Keep the expanded geographic illustration and map viewport at the same aspect ratio, without letterboxing. */
 .hd-home .district-hero .map-wrap{align-self:start;min-height:0}
-.hd-home .district-hero .map-wrap #map{flex:0 0 auto;min-height:0;height:auto;width:100%;aspect-ratio:3000/2900;background:#e9d8bd}
+.hd-home .district-hero .map-wrap #map{flex:0 0 auto;min-height:0;height:clamp(365px,35vw,470px);width:100%;background:#e9d8bd}
 
 .hd-home .district-pin-compact .district-pin{width:20px;height:20px;border-width:1.5px;box-shadow:0 2px 3px #38261266}
 .hd-home .district-pin-compact .district-pin svg{width:12px;height:12px}
+
+/* Slightly shorter landing hero; keep every approved landmark in the picture. */
+@media(min-width:651px){
+ .hd-home .illustrated-hero .hero-copy{padding-block-start:12px}
+ .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:320px;width:100%;object-fit:contain;object-position:center bottom}
+ .hd-home .illustrated-hero .hero-copy h1{font-size:clamp(3.9rem,6.6vw,6.6rem)}
+}
+@media(max-width:650px){
+ .hd-home .district-hero .map-wrap #map{height:clamp(300px,78vw,390px)}
+ .hd-home .illustrated-hero .district-landmark-art img{max-height:290px;object-fit:contain;object-position:center bottom}
+}

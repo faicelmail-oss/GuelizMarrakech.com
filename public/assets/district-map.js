@@ -5,12 +5,12 @@ window.GuelizDistrict=(()=>{
  const W=3000,H=2900,S=1.05,LAT=31.636,LNG=-8.014,A=-18*Math.PI/180,C=Math.cos(A),SN=Math.sin(A),PITCH=.75;
  const bounds=[[0,0],[H,W]],colors={food:'#e65236',night:'#784dac',hotel:'#ad6735',culture:'#225bbb',shop:'#df8b1d',health:'#248b7b',wellness:'#cf3d82',property:'#327c4f',services:'#546275',walk:'#4d8c36'};
  const paths={food:'M4 3v7c0 3 6 3 6 0V3M7 3v18M17 3c-3 3-3 7 0 9h3M20 3v18',night:'M3 3h18l-9 10L3 3Zm9 10v8M7 21h10',hotel:'M3 18V5m18 13v-7H3m0 4h18M6 11V8h5v3m2 0V8h5a3 3 0 0 1 3 3',culture:'M3 21h18M5 18V9m5 9V9m4 9V9m5 9V9M2 7l10-5 10 5Z',shop:'M3 8h18l-1 13H4L3 8Zm5 1V6a4 4 0 0 1 8 0v3',health:'M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z',wellness:'M3 10v4m3-7v10m12-10v10m3-7v4M6 12h12',property:'M3 11l9-8 9 8v10H3V11Zm6 10v-7h6v7',services:'M3 7h18v14H3V7Zm5 0V3h8v4M3 12h18m-11 0v3h4v-3',walk:'M12 21v-7m0 0c-6 0-8-4-7-8 4 0 6 2 7 5 1-3 3-5 7-5 1 4-1 8-7 8Z'};
- let map,layer,pending=[],catalog=[],init=false,flat=false,resizeObserver;
+ let map,layer,pending=[],catalog=[],init=false,flat=false,resizeObserver,geographyReady=false;
  function project(c){const x=(c[1]-LNG)*111320*Math.cos(LAT*Math.PI/180),y=(LAT-c[0])*111320;return [H-(H/2+(x*SN+y*C)*S*PITCH),W/2+(x*C-y*SN)*S]}
  const icon=(group)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[group]+'"/></svg>';
  function markerElement(d){const a=document.createElement('span');a.className='district-pin';a.style.setProperty('--pin',colors[d.c]||'#546275');a.innerHTML=icon(d.c);return a.outerHTML}
  function render(){
-  if(!map)return;
+  if(!map||!layer||!geographyReady)return;
   const root=document.getElementById('district-count');
   if(root){const n=pending.filter(d=>catalog[d.index]).length;root.textContent=n+' / '+pending.length+' '+root.dataset.label}
   layer.clearLayers();
@@ -33,17 +33,17 @@ window.GuelizDistrict=(()=>{
     },{maxWidth:270});
   }
  }
- function start(useFlat=false){const el=document.getElementById('map');if(!window.L){el.textContent=el.dataset.unavailable;return}if(map){resizeObserver?.disconnect();map.remove();el.replaceChildren()}flat=useFlat;const b=flat?L.latLngBounds([31.615,-8.041],[31.652,-7.986]):L.latLngBounds(bounds);
+ function start(useFlat=false){const el=document.getElementById('map');if(!window.L){el.textContent=el.dataset.unavailable;return}if(map){resizeObserver?.disconnect();map.remove();el.replaceChildren()}flat=useFlat;geographyReady=flat;const b=flat?L.latLngBounds([31.615,-8.041],[31.652,-7.986]):L.latLngBounds(bounds);
  map=L.map(el,{crs:flat?L.CRS.EPSG3857:L.CRS.Simple,minZoom:flat?10:-7,maxZoom:flat?21:4,zoomSnap:0,zoomDelta:.75,scrollWheelZoom:false,maxBounds:b,maxBoundsViscosity:1,zoomControl:true,attributionControl:true});
- let fitZoom=map.getBoundsZoom(b,false);map.setView(b.getCenter(),fitZoom);map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);
+ let fitZoom=map.getBoundsZoom(b,true);map.setView(b.getCenter(),fitZoom);map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://www.openmaptiles.org/">OpenMapTiles</a>';
  if(flat)L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,maxZoom:21,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
- else{const im=L.imageOverlay('/assets/district-map.webp?v=fullhero3',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('error',()=>{el.setAttribute('aria-label',el.dataset.unavailable);})}
+ else{const im=L.imageOverlay('/assets/district-map.webp?v=fullhero3',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('load',()=>{geographyReady=true;render()});im.on('error',()=>{geographyReady=false;el.setAttribute('aria-label',el.dataset.unavailable);})}
  layer=L.layerGroup().addTo(map);map.on('zoomend',render);render();
  // The hero width changes after fonts/images and the scrollbar settle. Refit the exact
  // geographic image at its overview zoom, rather than preserving a stale pixel origin.
  const fitAfterResize=()=>{if(!map)return;const wasOverview=Math.abs(map.getZoom()-fitZoom)<.01;
-   map.invalidateSize({pan:false,animate:false});const next=map.getBoundsZoom(b,false);
+   map.invalidateSize({pan:false,animate:false});const next=map.getBoundsZoom(b,true);
    fitZoom=next;map.setMinZoom(next);map.setMaxZoom(next+3);
    if(wasOverview)map.setView(b.getCenter(),next,{animate:false,reset:true});
    render();
