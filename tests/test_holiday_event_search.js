@@ -8,5 +8,7 @@ for(const q of ['New Year family','réveillon enfants','fin de año niños','ر�
 for(const q of ['New Year nightclub','réveillon boîte de nuit','nochevieja discoteca','رأس السنة نادي ليلي'])assert(!ids(q).some(x=>x.startsWith('four-seasons-')),q);
 assert(ids('réveillon rooftop').includes('four-seasons-zest-sundown-20261231'));
 assert.equal(parse('réveillon de Noël').yearEnd,false);
+for(const q of ['new year dinner mövenpick','réveillon dîner mövenpick','new year dinner es saadi'])assert(!ids(q).some(x=>x.includes('brunch')),q);
+assert(ids('new year dinner mövenpick').includes('movenpick-royal-ballroom-nye-2027'));
 for(const q of ['Bazzart','Bazz’art','Bazz’art restaurant','international restaurant','restaurant international','restaurante internacional','مطعم عالمي'])assert(search(i,q).exact.some(x=>x.slug==='bazzart-restaurant-marrakech'),q);
 console.log('Holiday event intent, four locales, family versus adult nightlife, apostrophe names, international food passed.');

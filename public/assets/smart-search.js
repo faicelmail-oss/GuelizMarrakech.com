@@ -68,7 +68,7 @@ function searchEvents(index,q,p,clock=localClock()){
   if(!exact){
    const cats=[e.category];if(e.nightlife||(evening&&(e.category==='night'||e.type==='FoodEvent')))cats.push('night');if(e.type==='FoodEvent')cats.push('restaurant');if(e.type==='ExhibitionEvent'||e.type==='ComedyEvent'||e.type==='MusicEvent')cats.push('culture');
    if(p.category.length&&!p.category.some(c=>cats.includes(c)))return false;
-   if(p.feature.some(x=>!e.features.includes(x)&&!(x==='dinner'&&e.type==='FoodEvent')))return false;
+   if(p.feature.some(x=>!e.features.includes(x)&&!(x==='dinner'&&e.type==='FoodEvent'&&!/brunch|برانش/.test(normalize((Array.isArray(e.title)?e.title:[e.title]).join(' ')))&&(e.features.includes('dinner_show')||/\b(?:dinner|diner|cena)\b|عشاء/.test(normalize([...(Array.isArray(e.title)?e.title:[e.title]),...(Array.isArray(e.description)?e.description:[e.description])].join(' ')))))))return false;
    const hay=tokens([e.id,e.venue,...(Array.isArray(e.title)?e.title:[e.title]),...(Array.isArray(e.description)?e.description:[e.description])].join(' '));
    if(p.terms.some(x=>!hay.some(y=>fuzzy(x,y))))return false;
   }
