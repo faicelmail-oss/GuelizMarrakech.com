@@ -8,7 +8,7 @@ from pathlib import Path
 import json,re,html,unicodedata,os,urllib.parse,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parent.parent
 OUT=ROOT/'public'
-ORIGIN=os.environ.get('GUELIZ_CANONICAL_ORIGIN','https://gueliz-marrakech.onrender.com').rstrip('/')
+ORIGIN=os.environ.get('GUELIZ_CANONICAL_ORIGIN','https://guelizmarrakech.com').rstrip('/')
 OLD_ORIGIN='https://gueliz-marrakech.onrender.com'
 LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablissement','place','makan','establecimiento']
 DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
@@ -511,7 +511,10 @@ from remove_archive_photos import build as remove_archive_photos
 remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 # Final shared rhythm layer: all canonical templates, after their component styles.
 for u in indexed:
- s=read(u);s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"></head>',1);write(u,s)
+ s=read(u);s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"></head>',1)
+ if ORIGIN!=OLD_ORIGIN:
+  s=s.replace(OLD_ORIGIN,ORIGIN).replace(urllib.parse.quote(OLD_ORIGIN,safe=''),urllib.parse.quote(ORIGIN,safe=''))
+ write(u,s)
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')
