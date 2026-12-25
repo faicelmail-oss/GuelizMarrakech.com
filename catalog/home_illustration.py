@@ -21,5 +21,5 @@ def build(root,read,write):
   replacement=m[1].replace('hero district-hero','hero district-hero illustrated-hero')+copy+art+m[4]
   s=s[:m.start()]+replacement+s[m.end():]
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-illustration.css?v=2"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/landmark-motion.js?v=2"></script></body>',1)
+  s=s.replace('</body>','<script defer src="/assets/landmark-motion.js?v=3"></script></body>',1)
   write(u,s)

@@ -18,6 +18,9 @@
   if (getComputedStyle(figure).position === 'static') figure.style.position='relative';
   figure.append(canvas);
   const W=1000,H=750,DURATION=4800;
+  const artSource=new Image();
+  let requestedSource='';
+  artSource.decoding='async';
   let sx=1,sy=1,visible=false,raf=0,start=0,last=0,played=false,ready=false;
   const patches = [
     // Garden palms / café palms / cinema approach / theatre palms
@@ -31,20 +34,23 @@
   const smooth=x=>Math.min(1,Math.max(0,x));
   function fit() {
     if (!img.complete || !img.naturalWidth) return;
+    const url=img.currentSrc||img.src;
+    if(url!==requestedSource){ready=false;stop();requestedSource=url;artSource.src=url;}
+    if(!artSource.complete||!artSource.naturalWidth)return;
     const i=img.getBoundingClientRect(), f=figure.getBoundingClientRect();
-    const aspect=img.naturalWidth/img.naturalHeight;
+    const aspect=artSource.naturalWidth/artSource.naturalHeight;
     const w=Math.min(i.width,i.height*aspect), h=w/aspect;
     // The approved CSS places the object at center bottom.
     canvas.style.left=(i.left-f.left+(i.width-w)/2)+'px';
     canvas.style.top=(i.top-f.top+i.height-h)+'px';
     canvas.style.width=w+'px'; canvas.style.height=h+'px';
-    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+    canvas.width=artSource.naturalWidth;canvas.height=artSource.naturalHeight;
     sx=canvas.width/W;sy=canvas.height/H;
     for(const {p,buffer} of patches){buffer.width=Math.ceil(p[2]*sx);buffer.height=Math.ceil(p[3]*sy);}
     ready=w>0&&h>0;
   }
   function source(c,x,y,w,h,dx,dy,dw,dh) {
-    c.drawImage(img,x*sx,y*sy,w*sx,h*sy,dx,dy,dw,dh);
+    c.drawImage(artSource,x*sx,y*sy,w*sx,h*sy,dx,dy,dw,dh);
   }
   function warp(patch,t,env) {
     const {p,buffer,c}=patch,[x,y,w,h,amp,phase]=p;
@@ -211,6 +217,7 @@
   function initial(){fit();if(visible&&!played&&ready){played=true;play();}}
   new ResizeObserver(initial).observe(img);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)initial();else stop();},{threshold:.08}).observe(figure);
+  artSource.addEventListener('load',initial);
   img.addEventListener('load',initial);
   figure.addEventListener('pointerenter',play,{passive:true});
   figure.addEventListener('pointerdown',play,{passive:true});
