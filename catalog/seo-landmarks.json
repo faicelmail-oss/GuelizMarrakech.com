@@ -1097,6 +1097,51 @@
       "source": "https://mapstr.com/place/HHedBeJOQr exact named destination Apple Maps coordinates, matching https://sook-paris.com/shops/ Guéliz rue des Vieux Marrakchis and named Waze https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/sook-paris?to=place.ChIJwUrJMJfvrw0RkXVBNRomtdU same phone +212681478103 and website; not the Medina branch. Other same street point at 31.6359736,-8.012364.",
       "verifiedDate": "2026-12-25",
       "precision": "building"
+    },
+    "Some Slowconcept": {
+      "coordinates": [
+        31.6337984,
+        -8.0126009
+      ],
+      "source": "Named directions from https://mapstr.com/place/vKopB0Jwd6g/some-slowconcept-marrakech-shopping-restaurant-deco-concept_store-boutique and https://finder.ma/biz/some-slowconcept and https://www.communesmaroc.com/fr/ville/marrakech/place/view/some-slowconcept-marrakech match exact coordinate and 76 Bd Mansour Eddahbi. Organizer SBAH EL CLUB published Dec 13 2026 event at same venue https://www.eventbrite.com/e/synchro-in-city-vol-iii-registration-2005393650392; current stockist https://the-vintage-factory.store/en/pages/les-points-de-vente. OSM named point within 17m.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "Fitlife": {
+      "coordinates": [
+        31.63333,
+        -8.01199
+      ],
+      "source": "Exact address 75 Bd El Mansour Eddahbi from https://www.telecontact.ma/annonceur/club-fitlife-sportcentre/3240735/marrakech.php and https://www.clubs.ma/marrakech/club-fitlife; same building hotel official https://penthousemarrakech.com/contact.html and exact named OSM http://www.openstreetmap.org/node/13639005987 via https://mapcarta.com/N13639005987; Planet of Hotels confirms Fitlife 10m from Penthouse https://en.planetofhotels.com/morocco/marrakech/penthouse-marrakech. OSM number 75 matches within 1m.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "Bloom House": {
+      "coordinates": [
+        31.6364876,
+        -8.0190975
+      ],
+      "source": "https://www.corner.inc/place/pVPgNABnMw79 named directions with exact Google Place ID and explicit coordinates, exact official address https://www.bloomhousemarrakech.com/fr/contact.htm 20 Rue du Capitaine Arrigui and same official website; OSM street 20m away. Official homepage embedded map camera is shifted 200m and not used as destination.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "Loft Art Gallery Marrakech": {
+      "coordinates": [
+        31.6339282,
+        -8.0133128
+      ],
+      "source": "https://www.corner.inc/place/p2vHjoGioDNQ named directions exact place ID ChIJM-Jv7pPvrw0RevdvAo4nAIY and coordinates; official https://www.loftartgallery.net/contact/ confirms 60 Boulevard El Mansour Eddahbi Marrakech, OSM street 12m away. Distinct from Casablanca and Le Loft restaurant.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
+    },
+    "La Truffe Épicerie Fine": {
+      "coordinates": [
+        31.6344368,
+        -8.0095535
+      ],
+      "source": "Recent https://consonews.ma/lancements/la-truffe-epicerie-fine-prepare-les-fetes-a-marrakech and https://camarche.ma/les-bonnes-adresses-des-fetes-la-truffe-epicerie-fine-marrakech-met-les-petits-plats-dans-les-grands/ confirm exact 49 Rue Loubnane. Building-level directions at same number https://www.goafricaonline.com/ma/661790-fourniture-scolaire-marrakech-cash-bureau and https://wepeko.com/ma/entreprise/fourniture-scolaire-marrakech-cash-bureau-2; independently named Fifth Avenue at same number https://klip.ma/fr/shop/fifth-avenue-marrakech points 4m away. OSM street 11m away.",
+      "verifiedDate": "2026-12-25",
+      "precision": "building"
     }
   },
   "landmarks": [
