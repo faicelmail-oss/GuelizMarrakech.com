@@ -503,6 +503,8 @@ from site_legal import build as build_site_legal
 build_site_legal(ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
 from home_launch_polish import build as build_home_launch_polish
 build_home_launch_polish(ROOT,read,write,indexed,hub)
+from home_city_routes import build as build_city_routes
+build_city_routes(ROOT,read,write)
 from seo_quality import audit_apply
 audit_apply(indexed,read,write,graph,setgraph,data)
 from property_hub import build as build_property_hub
