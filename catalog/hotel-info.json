@@ -1937,5 +1937,289 @@
         "Bufé en Le Jardin; suplemento según reserva"
       ]
     }
+  },
+  "movenpick-hotel-mansour-eddahbi-marrakech": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://all.accor.com/hotel/B4P6/index.fr.shtml",
+      "https://all.accor.com/hotel/B4P6/index.en.shtml",
+      "https://all.accor.com/a/fr/limitless/decouvrir-nos-hotels/movenpick-mansour-eddahbi-marrakech.html"
+    ],
+    "facts": {
+      "room": [
+        "503 chambres",
+        "503 rooms",
+        "503 غرف",
+        "503 habitaciones"
+      ],
+      "clock": [
+        "15 h / 12 h",
+        "3 PM / noon",
+        "15:00 / 12:00",
+        "15:00 / 12:00"
+      ],
+      "pool": [
+        "Piscines chauffées",
+        "Heated pools",
+        "مسابح مدفأة",
+        "Piscinas climatizadas"
+      ],
+      "spa": [
+        "Spa",
+        "Spa",
+        "سبا",
+        "Spa"
+      ],
+      "gym": [
+        "Salle de fitness",
+        "Fitness facilities",
+        "قاعة اللياقة",
+        "Gimnasio"
+      ],
+      "family": [
+        "44 chambres communicantes, club enfants",
+        "44 connecting rooms, kids’ club",
+        "44 غرفة متصلة ونادي أطفال",
+        "44 habitaciones comunicadas, club infantil"
+      ],
+      "access": [
+        "8 chambres accessibles",
+        "8 accessible rooms",
+        "8 غرف مهيأة",
+        "8 habitaciones accesibles"
+      ],
+      "meeting": [
+        "8 salles, accès au Palais des Congrès",
+        "8 meeting rooms, convention center access",
+        "8 قاعات، اتصال بقصر المؤتمرات",
+        "8 salas, acceso al Palacio de Congresos"
+      ],
+      "wifi": [
+        "Wi-Fi",
+        "Wi-Fi",
+        "واي فاي",
+        "Wifi"
+      ],
+      "parking": [
+        "Parking",
+        "Parking",
+        "موقف سيارات",
+        "Aparcamiento"
+      ],
+      "breakfast": [
+        "Buffet ou à la carte selon formule",
+        "Buffet or à la carte by offer",
+        "بوفيه أو حسب القائمة وفق العرض",
+        "Bufé o carta según tarifa"
+      ]
+    }
+  },
+  "kenzi-rose-garden": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://www.kenzi-hotels.com/kenzi-rose-garden/",
+      "https://www.kenzi-hotels.com/en/kenzi-rose-garden",
+      "https://www.kenzi-hotels.com/en/kenzi-rose-garden/location-and-contact"
+    ],
+    "facts": {
+      "room": [
+        "384 unités, dont 10 suites",
+        "384 units including 10 suites",
+        "384 وحدة منها 10 أجنحة",
+        "384 unidades, entre ellas 10 suites"
+      ],
+      "pool": [
+        "Piscine",
+        "Swimming pool",
+        "مسبح",
+        "Piscina"
+      ],
+      "spa": [
+        "Spa",
+        "Spa",
+        "سبا",
+        "Spa"
+      ],
+      "food": [
+        "Trois espaces de restauration annoncés",
+        "Three dining settings listed",
+        "ثلاثة فضاءات للأكل معلنة",
+        "Tres espacios gastronómicos anunciados"
+      ],
+      "meeting": [
+        "Salles de conférence",
+        "Conference rooms",
+        "قاعات مؤتمرات",
+        "Salas de conferencias"
+      ],
+      "wifi": [
+        "Gratuit",
+        "Free",
+        "مجاني",
+        "Gratis"
+      ],
+      "parking": [
+        "Gratuit, borne de recharge annoncée",
+        "Free, charging station listed",
+        "مجاني، محطة شحن معلنة",
+        "Gratuito, estación de recarga anunciada"
+      ],
+      "access": [
+        "10 chambres accessibles",
+        "10 accessible rooms",
+        "10 غرف مهيأة",
+        "10 habitaciones accesibles"
+      ]
+    }
+  },
+  "savoy-le-grand-hotel-marrakech": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech",
+      "https://visitmarrakech.com/fr/hebergements/savoy-le-grand-hotel"
+    ],
+    "facts": {
+      "room": [
+        "446 chambres selon l’exploitant",
+        "446 guestrooms per operator",
+        "446 غرفة حسب المشغّل",
+        "446 habitaciones según el operador"
+      ],
+      "pool": [
+        "Plusieurs piscines",
+        "Multiple pools",
+        "عدة مسابح",
+        "Varias piscinas"
+      ],
+      "food": [
+        "Plusieurs restaurants",
+        "Several restaurants",
+        "عدة مطاعم",
+        "Varios restaurantes"
+      ],
+      "meeting": [
+        "Salles de réunion",
+        "Meeting rooms",
+        "قاعات اجتماعات",
+        "Salas de reuniones"
+      ]
+    }
+  },
+  "longue-vie-hotels-marrakech": {
+    "stars": 4,
+    "official": true,
+    "sources": [
+      "https://longueviehotels.com/fr/home-fr",
+      "https://longueviehotels.com/fr/hebergement",
+      "https://longueviehotels.com/fr/services-2",
+      "https://longueviehotels.com/",
+      "https://documentationjuridiquemarocaine.gov.ma/ar/bo-en-ligne/view/11758#page=125"
+    ],
+    "facts": {
+      "room": [
+        "90 chambres et suites",
+        "90 rooms and suites",
+        "90 غرفة وجناحاً",
+        "90 habitaciones y suites"
+      ],
+      "pool": [
+        "Piscine sur le toit",
+        "Rooftop pool",
+        "مسبح على السطح",
+        "Piscina en azotea"
+      ],
+      "spa": [
+        "Spa",
+        "Spa",
+        "سبا",
+        "Spa"
+      ],
+      "food": [
+        "Campino et Rooftop by Ritzi",
+        "Campino and Rooftop by Ritzi",
+        "كامبينو وروفتوب باي ريتزي",
+        "Campino y Rooftop by Ritzi"
+      ],
+      "meeting": [
+        "Deux salles de 300 et 120 m²",
+        "Two rooms, 300 and 120 m²",
+        "قاعتان 300 و120 م²",
+        "Dos salas de 300 y 120 m²"
+      ],
+      "wifi": [
+        "Wi-Fi",
+        "Wi-Fi",
+        "واي فاي",
+        "Wifi"
+      ],
+      "breakfast": [
+        "Buffet, horaires variables semaine/week-end",
+        "Buffet, weekday/weekend hours differ",
+        "بوفيه بمواعيد مختلفة بين الأسبوع ونهايته",
+        "Bufé, horario variable entre semana y fin de semana"
+      ]
+    }
+  },
+  "bluesea-le-printemps": {
+    "stars": 4,
+    "official": true,
+    "sources": [
+      "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/",
+      "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/habitaciones/",
+      "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/location/"
+    ],
+    "facts": {
+      "room": [
+        "Doubles, vue piscine, suites junior et familiales",
+        "Double, pool-view, junior suite and family categories",
+        "غرف مزدوجة، إطلالة المسبح، أجنحة جونيور وعائلية",
+        "Dobles, vistas a piscina, suites junior y familiares"
+      ],
+      "pool": [
+        "Piscine extérieure",
+        "Outdoor pool",
+        "مسبح خارجي",
+        "Piscina exterior"
+      ],
+      "food": [
+        "Restaurant et bar",
+        "Restaurant and bar",
+        "مطعم وبار",
+        "Restaurante y bar"
+      ],
+      "breakfast": [
+        "Buffet",
+        "Buffet",
+        "بوفيه",
+        "Bufé"
+      ],
+      "wifi": [
+        "Gratuit",
+        "Free",
+        "مجاني",
+        "Gratis"
+      ],
+      "parking": [
+        "Gratuit selon disponibilité",
+        "Free subject to availability",
+        "مجاني حسب التوفر",
+        "Gratuito según disponibilidad"
+      ],
+      "ac": [
+        "Climatisation",
+        "Air conditioning",
+        "تكييف الهواء",
+        "Aire acondicionado"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ]
+    }
   }
 }

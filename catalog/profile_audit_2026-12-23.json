@@ -3453,6 +3453,77 @@
       "gaps": [
         "Local site pages were recently indexed but direct retrieval returns temporary error; hours clearly attributed to local operator pages, global official site independently verifies identity/contact. Do not copy placeholder menu or old prices."
       ]
+    },
+    {
+      "name": "Mövenpick Hotel Mansour Eddahbi Marrakech",
+      "slug": "movenpick-hotel-mansour-eddahbi-marrakech",
+      "sourceUrls": [
+        "https://all.accor.com/hotel/B4P6/index.fr.shtml",
+        "https://all.accor.com/hotel/B4P6/index.en.shtml",
+        "https://all.accor.com/a/fr/limitless/decouvrir-nos-hotels/movenpick-mansour-eddahbi-marrakech.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Room availability, access terms and supplements vary; no rates asserted."
+      ]
+    },
+    {
+      "name": "Kenzi Rose Garden",
+      "slug": "kenzi-rose-garden",
+      "sourceUrls": [
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/",
+        "https://www.kenzi-hotels.com/en/kenzi-rose-garden",
+        "https://www.kenzi-hotels.com/en/kenzi-rose-garden/location-and-contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official property address confirmed; named estate center only, no verified entrance. Confirm package inclusions and access terms."
+      ]
+    },
+    {
+      "name": "Savoy Le Grand Hotel Marrakech",
+      "slug": "savoy-le-grand-hotel-marrakech",
+      "sourceUrls": [
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech",
+        "https://visitmarrakech.com/fr/hebergements/savoy-le-grand-hotel"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Operator currently says 446 rooms; regional board lists 444 units (different count). Prefer current operator count with attribution; do not combine suite counts. Pool count/charges and room availability not independently confirmed."
+      ]
+    },
+    {
+      "name": "Longue Vie Hotels Marrakech",
+      "slug": "longue-vie-hotels-marrakech",
+      "sourceUrls": [
+        "https://longueviehotels.com/fr/home-fr",
+        "https://longueviehotels.com/fr/hebergement",
+        "https://longueviehotels.com/fr/services-2",
+        "https://longueviehotels.com/",
+        "https://documentationjuridiquemarocaine.gov.ma/ar/bo-en-ligne/view/11758#page=125"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Verified named property location, not surveyed entrance; do not use alternate tour operator point across the street. Exact prices and check-in times withheld."
+      ]
+    },
+    {
+      "name": "BLUESEA Le Printemps",
+      "slug": "bluesea-le-printemps",
+      "sourceUrls": [
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/",
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/habitaciones/",
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/location/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Confirm category details, check-in hours and fees directly. Property footprint center, not asserted entrance."
+      ]
     }
   ]
 }

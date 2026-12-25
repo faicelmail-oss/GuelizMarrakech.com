@@ -896,5 +896,40 @@
     ],
     "source": "Two venue-specific named ODbL POIs Buddha bar/Buddha-Bar within 8m on Avenue Prince Moulay Rachid, confirmed operator official address. Select matching venue point.",
     "verifiedDate": "2026-12-25"
+  },
+  "Mövenpick Hotel Mansour Eddahbi Marrakech": {
+    "coordinates": [
+      31.6244222,
+      -8.0157307
+    ],
+    "source": "Accor official Hotel GeoCoordinates; property position"
+  },
+  "Kenzi Rose Garden": {
+    "coordinates": [
+      31.62276,
+      -8.00625
+    ],
+    "source": "OSM named hotel estate way 126302818, geometry representative center; official Avenue Président Kennedy confirms property, not entrance."
+  },
+  "Savoy Le Grand Hotel Marrakech": {
+    "coordinates": [
+      31.61784,
+      -8.00985
+    ],
+    "source": "OSM named hotel node 6797096413 corroborated by public named property point at 31.61779,-8.00984; operator address Avenue Prince Moulay Rachid."
+  },
+  "Longue Vie Hotels Marrakech": {
+    "coordinates": [
+      31.6291817,
+      -8.0180431
+    ],
+    "source": "OSM named hotel node 10108914566 inside building way 1209466538, official and Gazette corner address matched to named OSM street junction; property point not surveyed entrance."
+  },
+  "BLUESEA Le Printemps": {
+    "coordinates": [
+      31.63429,
+      -8.0155
+    ],
+    "source": "OSM named property way 322475194 center, exact address/contact match; property point not entrance."
   }
 }
