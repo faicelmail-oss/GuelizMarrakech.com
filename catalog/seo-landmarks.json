@@ -1853,6 +1853,34 @@
         -8.0167539
       ],
       "source": "Verified M Avenue complex representative point from regional tourism board; official tenant/venue and plan confirm property. Not a surveyed entrance or indoor location."
+    },
+    "Le Méridien N’Fis Marrakech": {
+      "coordinates": [
+        31.619424,
+        -8.008121
+      ],
+      "source": "Marriott official property GeoCoordinates and directions link; named OSM hotel node 1634467260 approximately 42 m away, same resort property."
+    },
+    "Kennedy Hospitality Resort Marrakech": {
+      "coordinates": [
+        31.62358,
+        -8.00768
+      ],
+      "source": "Operator website published own map coordinates, corroborated by the named OSM node 954684004 about 22 m away."
+    },
+    "Dar Rhizlane": {
+      "coordinates": [
+        31.6226245,
+        -8.008197
+      ],
+      "source": "Official Dar Rhizlane website businessLocationCoordinates, named OSM hotel node 14071646901 within 22 m. Other GeoNames entries conflict, excluded."
+    },
+    "Dellarosa Boutique Hotel & Spa": {
+      "coordinates": [
+        31.628289,
+        -8.0062242
+      ],
+      "source": "Official contact page's named destination URL exact location (!3d31.628289!4d-8.0062242), corroborated by GeoNames ID 9884732 within 7 m."
     }
   },
   "landmarks": [

@@ -4044,6 +4044,74 @@
       "gaps": [
         "No verified direct branch phone, opening hours, product inventory or appointments."
       ]
+    },
+    {
+      "name": "Le Méridien N’Fis Marrakech",
+      "slug": "le-meridien-nfis-marrakech",
+      "sourceUrls": [
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/",
+        "https://arihmarrakechsafi.com/hotel/le-meridien-nfis/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/rooms/",
+        "https://www.marriott.com/fr/hotels/rakmd-le-meridien-nfis/experiences/",
+        "https://api.openstreetmap.org/api/0.6/node/1634467260.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "Classification five stars in operator site and regional hotel association. No assumed rates, access for non-guests or government certificate; accessibility caveat included."
+      ]
+    },
+    {
+      "name": "Kennedy Hospitality Resort Marrakech",
+      "slug": "kennedy-hospitality-resort-marrakech",
+      "sourceUrls": [
+        "https://www.kennedyhospitalityresort.com/en/",
+        "https://arihmarrakechsafi.com/hotel/kennedy-hospitality-resort-marrakech/",
+        "https://www.kennedyhospitalityresort.com/en/rooms",
+        "https://www.kennedyhospitalityresort.com/en/rooms/bungalow",
+        "https://www.kennedyhospitalityresort.com/en/meetings",
+        "https://www.kennedyhospitalityresort.com/en/spa",
+        "https://api.openstreetmap.org/api/0.6/node/954684004.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "Four-star classification corroborated by ARIH and hotel. No expired day-pass price; no capacity inferred from room bed count. Operator phone used; other number listed by association."
+      ]
+    },
+    {
+      "name": "Dar Rhizlane",
+      "slug": "dar-rhizlane",
+      "sourceUrls": [
+        "https://www.dar-rhizlane.com/en",
+        "https://arihmarrakechsafi.com/hotel/dar-rhizlane/",
+        "https://www.dar-rhizlane.com/en/hebergement",
+        "https://www.dar-rhizlane.com/en/cookingclasses",
+        "https://www.dar-rhizlane.com/en/restaurant",
+        "https://www.dar-rhizlane.com/spa",
+        "https://api.openstreetmap.org/api/0.6/node/14071646901.json"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "ARIH explicitly identifies maison d'hôtes; no hotel star classification, room count or public pool access assumed. Official site's unrelated directions link to a different region excluded; internal official business coordinates agree with OSM named point."
+      ]
+    },
+    {
+      "name": "Dellarosa Boutique Hotel & Spa",
+      "slug": "dellarosa-boutique-hotel-spa",
+      "sourceUrls": [
+        "https://www.dellarosa-marrakech.com/",
+        "https://arihmarrakechsafi.com/hotel/dellarosa-boutique-hotel/",
+        "https://www.dellarosa-marrakech.com/en/contact-us/",
+        "https://www.dellarosa-marrakech.com/seminaire/",
+        "https://mapcarta.com/32115142"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-26",
+      "gaps": [
+        "ARIH lists four-star classification, same reservation number as operator. No rates, day-pass availability, public spa access or airport-transfer prices inferred."
+      ]
     }
   ]
 }

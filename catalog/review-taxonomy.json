@@ -1334,7 +1334,8 @@
         "hotel",
         "hotelspa",
         "boutiquehotel",
-        "aparthotel"
+        "aparthotel",
+        "guesthouse"
       ],
       "aspects": [
         "room",
@@ -5942,6 +5943,44 @@
         "questions": [
           "value",
           "price_clarity"
+        ]
+      }
+    ],
+    "guesthouse": [
+      {
+        "key": "room",
+        "questions": [
+          "room_quality",
+          "bed_comfort",
+          "room_cleanliness",
+          "room_noise"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "check_in",
+          "staff_friendliness",
+          "attentiveness",
+          "service_quality"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "breakfast_quality",
+          "facilities",
+          "wifi_reliability"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "location",
+          "value",
+          "price_clarity",
+          "access_ease",
+          "booking_ease"
         ]
       }
     ]
