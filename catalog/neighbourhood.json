@@ -566,10 +566,10 @@
       "address": "Rue Ibrahim El Mazini, Hivernage, Marrakech",
       "officialProgramme": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
       "practical": [
-        "Salle Jean Bauchet au Palace, distinct de l’Hôtel historique. Réservation auprès de la conciergerie : +212 524 33 74 00 ou info@essaadi.com.",
-        "Salle Jean Bauchet at the Palace, not the historic hotel. Reservations through the concierge: +212 524 33 74 00 or info@essaadi.com.",
-        "قاعة Jean Bauchet داخل قصر السعدي وليس الفندق التاريخي. الحجز لدى الكونسيرج على ‎+212 524 33 74 00 أو info@essaadi.com.",
-        "Sala Jean Bauchet del Palace, distinta del hotel histórico. Reservas en conserjería: +212 524 33 74 00 o info@essaadi.com."
+        "Réservations auprès du Palace Es Saadi : +212 524 33 74 00. Le restaurant ou la salle dépend du rendez-vous.",
+        "Reservations through Es Saadi Palace: +212 524 33 74 00. Check the restaurant or hall for the specific event.",
+        "الحجز لدى قصر السعدي على ‎+212 524 33 74 00. تحقق من المطعم أو القاعة الخاصة بالموعد.",
+        "Reservas en Es Saadi Palace: +212 524 33 74 00. Consulta el restaurante o la sala de cada evento."
       ]
     },
     "lalla": {
@@ -630,6 +630,18 @@
         "Rooftop Garden reservations: +212 670 03 44 22. Confirm seating times and availability.",
         "للحجز في Rooftop Garden: ‎+212 670 03 44 22. يرجى تأكيد التوفر والتوقيت.",
         "Reservas Rooftop Garden: +212 670 03 44 22. Confirma horarios y disponibilidad."
+      ]
+    },
+    "epicurien": {
+      "name": "L’Épicurien",
+      "slug": "lepicurien",
+      "address": "Rue Ibrahim El Mazini, accès par le Casino, Hivernage, Marrakech",
+      "officialProgramme": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "practical": [
+        "Informations et réservations : +212 663 05 57 04. L’accès se fait par le Casino de Marrakech.",
+        "Reservations: +212 663 05 57 04. Access is through Casino de Marrakech.",
+        "للحجز والاستفسار: ‎+212 663 05 57 04. الدخول عبر كازينو مراكش.",
+        "Reservas: +212 663 05 57 04. Se accede por el Casino de Marrakech."
       ]
     }
   },
@@ -1575,7 +1587,7 @@
       "type": "Event",
       "discoveryCategory": "nightlife",
       "start": "2026-12-31",
-      "end": "2026-12-31",
+      "end": "2027-01-01",
       "url": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261231/new-years-eve/",
       "sourceLabel": [
         "Demander une réservation",
@@ -1584,34 +1596,36 @@
         "Solicitar reserva"
       ],
       "description": [
-        "La soirée de la Saint-Sylvestre est annoncée au Theatro le 31 décembre avec trois DJ et 25 performers selon son affiche.",
-        "Theatro advertises a New Year's Eve club night on December 31 with three DJs and 25 performers on its event poster.",
-        "يعلن تياترو عن سهرة ليلة رأس السنة يوم 31 دجنبر بمشاركة ثلاثة دي جي و25 مؤدياً حسب الملصق الرسمي.",
-        "Theatro anuncia Nochevieja el 31 de diciembre con tres DJ y 25 artistas, según el cartel oficial."
+        "La Saint-Sylvestre au Theatro est annoncée avec trois DJ et 25 performers. Billet annoncé à 600 MAD, accès 18 ans et plus.",
+        "Theatro’s New Year’s Eve club night features three DJs and 25 performers. Published ticket price: MAD 600; ages 18 and up.",
+        "سهرة رأس السنة في تياترو بمشاركة ثلاثة دي جي و25 مؤدياً. التذكرة بـ600 درهم والدخول لمن بلغ 18 سنة.",
+        "Nochevieja en Theatro con tres DJ y 25 artistas. Entrada anunciada de 600 MAD; mayores de 18 años."
       ],
       "detail": {
         "paragraphs": [
           [
             "Il s’agit d’un réveillon en discothèque, avec musique et performances sur scène, à distinguer d’un dîner de réveillon. L’événement se déroule dans le complexe Es Saadi de l’Hivernage.",
-            "L’affiche indique le nombre de DJ et de performers, pas leurs noms ni les horaires de passage. Aucun tarif fiable, menu ou condition d’admission n’est indiqué dans la page consultée."
+            "Le programme du resort indique une entrée à 600 MAD pour les adultes de 18 ans et plus. La version française annonce 23h30–5h, la version anglaise minuit–5h. Confirmez l’ouverture auprès du club : +212 664 86 03 39. Les horaires de passage des artistes ne sont pas publiés."
           ],
           [
             "This is a nightclub celebration with music and stage performers, rather than a restaurant dinner package. The venue is inside the Es Saadi resort in Hivernage.",
-            "The poster specifies three DJs and 25 performers, but not their names or set times. The published event page does not confirm a ticket price, meal, or entry terms."
+            "The resort brochure lists a MAD 600 ticket for adults ages 18 and up. Its French edition says 11:30 PM–5 AM and English midnight–5 AM. Confirm opening with the club at +212 664 86 03 39. Artist set times are not published."
           ],
           [
             "يتعلق الأمر بسهرة رأس السنة في نادٍ ليلي مع الموسيقى وعروض على المسرح، وليس بعشاء رأس السنة. تقام في منتجع السعدي بالحي الشتوي.",
-            "يذكر الملصق عدد الدي جي والمؤدين دون أسمائهم أو أوقات عروضهم. لا تحدد الصفحة سعر الدخول أو الوجبات أو شروط القبول."
+            "يعلن برنامج المنتجع عن تذكرة بـ600 درهم للبالغين من 18 سنة. يذكر النص الفرنسي 23:30–05:00 والإنجليزي منتصف الليل–05:00. أكد وقت الدخول على ‎+212 664 86 03 39. لم تنشر أوقات عروض الفنانين."
           ],
           [
             "Es una celebración de Nochevieja en discoteca con música y actuaciones en el escenario, no un paquete de cena. Se celebra en el complejo Es Saadi de Hivernage.",
-            "El cartel indica tres DJ y 25 artistas, pero no sus nombres ni horarios. La página no confirma un precio de entrada, cena ni condiciones de acceso."
+            "El programa del complejo anuncia entrada de 600 MAD para mayores de 18 años. La versión francesa indica 23:30–5 h y la inglesa medianoche–5 h. Confirma la apertura en +212 664 86 03 39. No se publican los horarios de los artistas."
           ]
         ]
       },
       "sourceUrls": [
         "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261231/new-years-eve/",
-        "https://www.essaadi.com/theatro-night-club"
+        "https://www.essaadi.com/theatro-night-club",
+        "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+        "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf"
       ],
       "image": "https://venueeventartist.com/imateq/event/446/5042/401362801238/500SC0/401364326665.jpeg",
       "imageAlt": [
@@ -1622,14 +1636,17 @@
       ],
       "imageSource": "https://theatromarrakech.uvtix.com/uvuser/instagram/event/uv704464679dt261231/new-years-eve/",
       "organizerName": "Theatro Marrakech",
-      "reviewed": "2026-12-24",
-      "verificationNote": "Official venue calendar and its exact original event artwork. Date confirmed, artist times/price/availability not stated. Regular venue hours must not be used as event start or end.",
+      "reviewed": "2026-12-25",
+      "verificationNote": "Official Es Saadi 2027 program confirms ticket MAD 600 and age 18+; French schedule says 23:30, English midnight, both until 05:00. Keep start time unstructured and mention difference. Artist names/set time not published.",
       "metaTitle": [
         "Réveillon du Nouvel An | Theatro Marrakech · 31 déc.",
         "New Year’s Eve at Theatro | Theatro Marrakech · Dec 31",
         "سهرة رأس السنة في تياترو | تياترو مراكش 31 دجنبر",
         "Nochevieja en Theatro | Theatro Marrakech · 31 dic."
-      ]
+      ],
+      "endTime": "05:00",
+      "lowPrice": 600,
+      "currency": "MAD"
     },
     {
       "id": "theatro-theodora-20270102",
@@ -2308,6 +2325,401 @@
         ]
       },
       "reviewed": "2026-12-25"
+    },
+    {
+      "id": "theatro-short-lived-20261225",
+      "venue": "theatro",
+      "title": [
+        "Soirée Short Lived",
+        "Short Lived club night",
+        "سهرة Short Lived",
+        "Noche Short Lived"
+      ],
+      "artist": "Short Lived",
+      "type": "Event",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "url": "https://theatromarrakech.uvtix.com/event/uv704464679dt261225/short-lived/",
+      "description": [
+        "Le vendredi 25 décembre, Short Lived figure au programme du Theatro, entre le jour de Noël et les concerts de la fin de semaine.",
+        "Short Lived is on Theatro’s Friday, December 25 schedule, before the weekend’s guest appearances.",
+        "سهرة Short Lived مدرجة في برنامج تياترو يوم الجمعة 25 دجنبر، قبل عروض نهاية الأسبوع.",
+        "Short Lived figura en la agenda de Theatro el viernes 25 de diciembre, antes de las actuaciones del fin de semana."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Soirée en discothèque dans l’ancien théâtre du resort Es Saadi. Le calendrier confirme la date et l’affiche ; ni les artistes ni le tarif ne sont renseignés. Les horaires habituels du club sont indiqués séparément."
+          ],
+          [
+            "This is a nightclub event in the former theater at Es Saadi. The calendar confirms the date and flyer, but does not name performers or list a price. The club’s usual hours are listed separately."
+          ],
+          [
+            "سهرة في النادي الليلي الذي يشغل المسرح السابق لمنتجع السعدي. تؤكد الروزنامة الموعد والملصق دون ذكر الفنانين أو سعر الدخول. التوقيت العادي للنادي مبين بشكل منفصل."
+          ],
+          [
+            "Noche de discoteca en el antiguo teatro del complejo Es Saadi. La agenda confirma la fecha y el cartel, pero no identifica artistas ni precio. El horario habitual del club aparece por separado."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.theatromarrakech.com/events/",
+        "https://theatromarrakech.uvtix.com/event/uv704464679dt261225/short-lived/"
+      ],
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401196662202/500SC0/401196662547.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Short Lived",
+        "Official event flyer: Short Lived",
+        "الملصق الرسمي: Short Lived",
+        "Cartel oficial: Short Lived"
+      ],
+      "imageSource": "https://www.theatromarrakech.com/events/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "theatro-dont-believe-the-hype-20261230",
+      "venue": "theatro",
+      "title": [
+        "Soirée Don’t Believe The Hype",
+        "Don’t Believe The Hype club night",
+        "سهرة Don’t Believe The Hype",
+        "Noche Don’t Believe The Hype"
+      ],
+      "artist": "Don’t Believe The Hype",
+      "type": "Event",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "url": "https://theatromarrakech.uvtix.com/event/uv704464679dt261230/dont-believe-the-hype/",
+      "description": [
+        "Le mercredi 30 décembre, Theatro propose sa soirée Don’t Believe The Hype, à la veille du réveillon.",
+        "Theatro lists its Don’t Believe The Hype club night on Wednesday, December 30, the evening before New Year’s Eve.",
+        "يبرمج تياترو سهرة Don’t Believe The Hype يوم الأربعاء 30 دجنبر، عشية رأس السنة.",
+        "Theatro programa Don’t Believe The Hype el miércoles 30 de diciembre, la víspera de Nochevieja."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Soirée en discothèque dans l’ancien théâtre du resort Es Saadi. Le calendrier confirme la date et l’affiche ; ni les artistes ni le tarif ne sont renseignés. Les horaires habituels du club sont indiqués séparément."
+          ],
+          [
+            "This is a nightclub event in the former theater at Es Saadi. The calendar confirms the date and flyer, but does not name performers or list a price. The club’s usual hours are listed separately."
+          ],
+          [
+            "سهرة في النادي الليلي الذي يشغل المسرح السابق لمنتجع السعدي. تؤكد الروزنامة الموعد والملصق دون ذكر الفنانين أو سعر الدخول. التوقيت العادي للنادي مبين بشكل منفصل."
+          ],
+          [
+            "Noche de discoteca en el antiguo teatro del complejo Es Saadi. La agenda confirma la fecha y el cartel, pero no identifica artistas ni precio. El horario habitual del club aparece por separado."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.theatromarrakech.com/events/",
+        "https://theatromarrakech.uvtix.com/event/uv704464679dt261230/dont-believe-the-hype/"
+      ],
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "image": "https://venueeventartist.com/imateq/event/446/5042/401196649127/500SC0/401196649357.jpeg",
+      "imageAlt": [
+        "Affiche officielle : Don’t Believe The Hype",
+        "Official event flyer: Don’t Believe The Hype",
+        "الملصق الرسمي: Don’t Believe The Hype",
+        "Cartel oficial: Don’t Believe The Hype"
+      ],
+      "imageSource": "https://www.theatromarrakech.com/events/",
+      "organizerName": "Theatro Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "es-saadi-christmas-brunch-20261225",
+      "venue": "es-saadi-palace",
+      "title": [
+        "Brunch de Noël au Lagon & Jardin",
+        "Christmas brunch at Lagon & Jardin",
+        "برانش عيد الميلاد في Lagon & Jardin",
+        "Brunch de Navidad en Lagon & Jardin"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dining and celebration",
+        "لقاء واحتفال",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "url": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "description": [
+        "Le 25 décembre de 13h à 16h, brunch de Noël au Palace Es Saadi avec ambiance musicale de variété française, à partir de 900 MAD par adulte.",
+        "Christmas Day brunch from 1 to 4 PM at Es Saadi Palace, with French chanson and adult brunch from MAD 900.",
+        "برانش عيد الميلاد بقصر السعدي يوم 25 دجنبر من 13:00 إلى 16:00، على أنغام الأغاني الفرنسية، ابتداء من 900 درهم للبالغ.",
+        "Brunch navideño el 25 de diciembre de 13 a 16 h en Es Saadi Palace, con ambiente musical francés, desde 900 MAD por adulto."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le restaurant Lagon & Jardin accueille un déjeuner festif au Palace. La musique est consacrée à la chanson française.",
+            "Le programme affiche trois formules adultes : brunch 900 MAD, avec une coupe de champagne 1 150 MAD, avec day pass 1 300 MAD. Confirmez la disponibilité auprès du Palace."
+          ],
+          [
+            "Lagon & Jardin hosts a festive lunch at the Palace with a French chanson soundtrack.",
+            "The adult packages are brunch MAD 900, brunch with a glass of champagne MAD 1,150, and brunch with a day pass MAD 1,300. Confirm availability directly."
+          ],
+          [
+            "يستضيف مطعم Lagon & Jardin غداءً احتفالياً في القصر مع أجواء موسيقية فرنسية.",
+            "يعلن البرنامج عن ثلاث صيغ للبالغين: برانش بـ900 درهم، برانش مع كأس شامبانيا بـ1150 درهماً، وبرناش مع بطاقة دخول نهارية بـ1300 درهم. تأكد من توفر الأماكن لدى القصر."
+          ],
+          [
+            "Lagon & Jardin celebra un almuerzo festivo en el Palace con música francesa.",
+            "Las opciones para adultos son brunch por 900 MAD, con copa de champán por 1.150 MAD o con day pass por 1.300 MAD. Confirma la disponibilidad directamente."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+        "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf"
+      ],
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "image": "https://www.essaadi.com/wp-content/uploads/LagonJardin-Brunch-Marrakech-Septembre-2025-8484-367x550.jpg",
+      "imageAlt": [
+        "Photo du brunch au Lagon & Jardin",
+        "Venue photo of brunch at Lagon & Jardin",
+        "صورة برانش مطعم Lagon & Jardin",
+        "Foto del brunch en Lagon & Jardin"
+      ],
+      "imageSource": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "organizerName": "Palace Es Saadi Marrakech",
+      "reviewed": "2026-12-25",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "lowPrice": 900,
+      "currency": "MAD",
+      "imageIllustrative": true
+    },
+    {
+      "id": "es-saadi-grand-siecle-nye-2027",
+      "venue": "es-saadi-palace",
+      "title": [
+        "Réveillon 2027 : soirée Grand Siècle",
+        "New Year’s Eve: Grand Siècle gala",
+        "ليلة رأس السنة 2027: سهرة Grand Siècle",
+        "Nochevieja 2027: gala Grand Siècle"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dining and celebration",
+        "لقاء واحتفال",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "description": [
+        "Le 31 décembre, cocktail de 20h à 21h et dîner festif d’inspiration Versailles à la salle Jean Bauchet. Adulte 4 000 MAD, enfant de moins de 12 ans 2 000 MAD, hors boissons.",
+        "December 31 gala inspired by Versailles in Salle Jean Bauchet: cocktail from 8 to 9 PM, then dinner. Adults MAD 4,000, children under 12 MAD 2,000, excluding beverages.",
+        "يوم 31 دجنبر، استقبال من 20:00 إلى 21:00 ثم عشاء احتفالي بطابع فرساي في قاعة Jean Bauchet. السعر 4000 درهم للبالغ و2000 درهم للطفل دون 12 سنة، دون المشروبات.",
+        "Gala del 31 de diciembre inspirada en Versalles en la sala Jean Bauchet: cóctel de 20 a 21 h y después cena. Adultos 4.000 MAD, menores de 12 años 2.000 MAD, bebidas aparte."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "La décoration reprend l’univers des fêtes de Versailles, avec dîner animé dans la salle Jean Bauchet du Palace. Le repas commence à 21h, après le cocktail d’accueil.",
+            "Le menu détaillé est disponible auprès de la conciergerie. Une formule enfant est proposée sur demande à la réservation. Contact : +212 524 33 74 00."
+          ],
+          [
+            "The celebration recreates the atmosphere of Versailles in the Palace’s Jean Bauchet hall. Dinner starts at 9 PM after the welcome reception.",
+            "Ask the concierge for the complete menu and mention any children’s meals when reserving. Contact: +212 524 33 74 00."
+          ],
+          [
+            "تستوحي السهرة أجواء احتفالات فرساي داخل قاعة Jean Bauchet بالقصر. يبدأ العشاء في الساعة 21:00 بعد الاستقبال.",
+            "القائمة التفصيلية متاحة لدى الكونسيرج. اطلب قائمة الأطفال عند الحجز. الهاتف: ‎+212 524 33 74 00."
+          ],
+          [
+            "La decoración evoca las celebraciones de Versalles en el salón Jean Bauchet del Palace. La cena empieza a las 21 h después de la recepción.",
+            "El menú completo se solicita en conserjería. Indica si necesitas menú infantil al reservar. Contacto: +212 524 33 74 00."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+        "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf"
+      ],
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "image": "https://www.essaadi.com/wp-content/uploads/FFA-40x59cm-460x550.jpg",
+      "imageAlt": [
+        "Affiche du réveillon Grand Siècle 2027",
+        "Official Grand Siècle 2027 New Year’s Eve poster",
+        "ملصق سهرة Grand Siècle 2027",
+        "Cartel oficial de la gala Grand Siècle 2027"
+      ],
+      "imageSource": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "organizerName": "Palace Es Saadi Marrakech",
+      "reviewed": "2026-12-25",
+      "startTime": "20:00"
+    },
+    {
+      "id": "epicurien-nye-2027",
+      "venue": "epicurien",
+      "title": [
+        "Réveillon 2027 : dîner et live band",
+        "New Year’s Eve dinner and live band",
+        "عشاء رأس السنة 2027 مع فرقة حية",
+        "Cena de Nochevieja 2027 y música en directo"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dining and celebration",
+        "لقاء واحتفال",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "description": [
+        "Le 31 décembre à partir de 20h30, dîner festif avec The Kech Experience. À partir de 2 600 MAD par personne, réservé aux adultes de 18 ans et plus.",
+        "December 31 dinner and live performance by The Kech Experience from 8:30 PM. From MAD 2,600 per person; adults 18 and up.",
+        "عشاء احتفالي يوم 31 دجنبر ابتداء من الساعة 20:30 مع فرقة The Kech Experience. ابتداء من 2600 درهم للشخص، للبالغين من 18 سنة.",
+        "Cena del 31 de diciembre desde las 20:30 h con actuación de The Kech Experience. Desde 2.600 MAD por persona; mayores de 18 años."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner de la Saint-Sylvestre associe bistronomie et spectacle musical. Le groupe The Kech Experience accompagne le repas et la fête avec un répertoire mêlant classiques et titres contemporains.",
+            "Le restaurant se situe dans l’ensemble Es Saadi, avec accès par le Casino. L’événement est distinct de la soirée du Theatro et le prix varie selon la réservation. Demandez le menu et les conditions au +212 663 05 57 04."
+          ],
+          [
+            "The evening combines upscale bistro dining and music from house band The Kech Experience, with a mix of classic and contemporary selections.",
+            "Access is through the casino at Es Saadi. This is separate from the Theatro nightclub’s New Year’s Eve event; the published initial price is not a guaranteed total. Request the exact menu and terms at +212 663 05 57 04."
+          ],
+          [
+            "يجمع العشاء بين أطباق البيسترو الراقية والعرض الموسيقي لفرقة The Kech Experience، التي تقدم أعمالاً كلاسيكية ومعاصرة.",
+            "الدخول عبر الكازينو في منتجع السعدي. السهرة منفصلة عن احتفال تياترو، والسعر المعلن هو سعر ابتدائي. اطلب القائمة والشروط الدقيقة على ‎+212 663 05 57 04."
+          ],
+          [
+            "La velada combina cocina de bistró refinada y música de The Kech Experience, con un repertorio de clásicos y temas contemporáneos.",
+            "Se accede por el casino de Es Saadi. Es una fiesta distinta de la Nochevieja de Theatro y la tarifa anunciada es orientativa de partida. Solicita el menú y las condiciones en +212 663 05 57 04."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/",
+        "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+        "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf"
+      ],
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "image": "https://www.essaadi.com/wp-content/uploads/Slider-Index-Epicurien-02.jpg",
+      "imageAlt": [
+        "Photo du restaurant L’Épicurien",
+        "Venue photo of L’Épicurien",
+        "صورة مطعم L’Épicurien",
+        "Foto del restaurante L’Épicurien"
+      ],
+      "imageSource": "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/",
+      "organizerName": "L’Épicurien",
+      "reviewed": "2026-12-25",
+      "startTime": "20:30",
+      "lowPrice": 2600,
+      "currency": "MAD",
+      "imageIllustrative": true
+    },
+    {
+      "id": "es-saadi-new-year-brunch-20270101",
+      "venue": "es-saadi-palace",
+      "title": [
+        "Brunch du Nouvel An au Lagon & Jardin",
+        "New Year’s Day brunch at Lagon & Jardin",
+        "برانش رأس السنة في Lagon & Jardin",
+        "Brunch de Año Nuevo en Lagon & Jardin"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dining and celebration",
+        "لقاء واحتفال",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "url": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "description": [
+        "Le 1er janvier, brunch festif au Palace Es Saadi avec ambiance musicale. 1 100 MAD par adulte, ou 1 750 MAD avec coupe de champagne et day pass, hors boissons.",
+        "January 1 festive brunch at Es Saadi Palace with music. MAD 1,100 per adult or MAD 1,750 with a glass of champagne and day pass, excluding drinks.",
+        "برانش احتفالي يوم فاتح يناير في قصر السعدي مع أجواء موسيقية. 1100 درهم للبالغ أو 1750 درهماً مع كأس شامبانيا وبطاقة دخول نهارية، دون المشروبات.",
+        "Brunch festivo el 1 de enero en Es Saadi Palace con música. 1.100 MAD por adulto o 1.750 MAD con copa de champán y day pass, bebidas aparte."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Lagon & Jardin propose un déjeuner pour accueillir 2027, avec cuisine et ambiance musicale. Le programme prévoit une formule brunch seule et une formule combinée avec accès à la journée.",
+            "Le programme français indique 13h–16h et la version anglaise 12h30–16h. Confirmez l’heure de début, les modalités du day pass et la disponibilité auprès du Palace avant de vous déplacer."
+          ],
+          [
+            "Lagon & Jardin welcomes 2027 with lunch and music. Choose brunch only or the package that includes a glass of champagne and day access.",
+            "The French schedule lists 1–4 PM, while the English program lists 12:30–4 PM. Confirm the start time, day-pass conditions and availability with the Palace."
+          ],
+          [
+            "يستقبل مطعم Lagon & Jardin عام 2027 بغداء احتفالي مع الموسيقى. يمكن اختيار البرانش وحده أو الصيغة التي تشمل كأس شامبانيا ودخولاً نهارياً.",
+            "يذكر البرنامج الفرنسي التوقيت من 13:00 إلى 16:00 والنسخة الإنجليزية من 12:30 إلى 16:00. أكد موعد البداية وشروط الدخول النهاري والتوفر لدى القصر."
+          ],
+          [
+            "Lagon & Jardin recibe 2027 con un almuerzo acompañado de música. Se puede elegir el brunch solo o la opción con copa de champán y acceso de día.",
+            "El horario en francés indica de 13 a 16 h y el inglés de 12:30 a 16 h. Confirma la hora de inicio, las condiciones del day pass y la disponibilidad con el Palace."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+        "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf"
+      ],
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "image": "https://www.essaadi.com/wp-content/uploads/LagonJardin-Brunch-Marrakech-Septembre-2025-8484-367x550.jpg",
+      "imageAlt": [
+        "Photo du brunch au Lagon & Jardin",
+        "Venue photo of brunch at Lagon & Jardin",
+        "صورة برانش مطعم Lagon & Jardin",
+        "Foto del brunch en Lagon & Jardin"
+      ],
+      "imageSource": "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+      "organizerName": "Palace Es Saadi Marrakech",
+      "reviewed": "2026-12-25",
+      "endTime": "16:00",
+      "lowPrice": 1100,
+      "currency": "MAD",
+      "imageIllustrative": true
     }
   ],
   "sources": [
@@ -2328,6 +2740,12 @@
     "https://www.comptoirmarrakech.com/reveillon-nouvel-an-2027-a-marrakech-diner-spectacle-au-comptoir-darna.html",
     "https://www.nobuhotels.com/marrakech/new-years-eve/",
     "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nobu-restau-2027.pdf",
-    "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nye-rooftop-2027.pdf"
+    "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nye-rooftop-2027.pdf",
+    "https://www.theatromarrakech.com/events/",
+    "https://theatromarrakech.uvtix.com/event/uv704464679dt261225/short-lived/",
+    "https://theatromarrakech.uvtix.com/event/uv704464679dt261230/dont-believe-the-hype/",
+    "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
+    "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf",
+    "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/"
   ]
 }
