@@ -71,3 +71,7 @@
 @media(prefers-reduced-motion:no-preference){.auth-dialog[open]{animation:auth-enter .18s ease-out}@keyframes auth-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
 
 .community-dialog.auth-dialog{overflow-x:hidden;overflow-y:auto}.auth-dialog .auth-form,.auth-dialog .auth-input-wrap,.auth-dialog .auth-provider,.auth-dialog .auth-tabs{min-width:0;max-width:100%}
+
+/* Bookmark uses its own SVG; suppress legacy generic pseudo-icon. */
+.conventional .community-bar .community-action.account-save-place::before{content:none!important;display:none!important}.conventional .community-bar .account-save-place svg{width:24px;height:24px;flex-shrink:0}
+@media(max-width:600px){.conventional .community-bar .account-save-place svg{width:22px;height:22px}}
