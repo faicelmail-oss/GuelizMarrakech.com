@@ -62,7 +62,7 @@ def event_features(e):
     f=set()
     if e.get('discoveryCategory')=='nightlife':
         f.add('nightclub_access')
-        if any(s in e['id'] for s in ('viga','jon-rocca','raphymotion','hype','short-lived','nye')):f.add('dj')
+        if e['id'].startswith('babouchka-') or any(s in e['id'] for s in ('viga','jon-rocca','raphymotion','hype','short-lived','nye')):f.add('dj')
         if any(s in e['id'] for s in ('vacra','theodora')):f.add('live_music')
     if e['id']=='es-saadi-mosalini-recital-20261226':f.add('live_music')
     if e['id'] in ('azar-nye-2027','comptoir-darna-nye-2027','palais-jad-mahal-nye-2027'):f.add('dinner_show')

@@ -643,6 +643,30 @@
         "للحجز والاستفسار: ‎+212 663 05 57 04. الدخول عبر كازينو مراكش.",
         "Reservas: +212 663 05 57 04. Se accede por el Casino de Marrakech."
       ]
+    },
+    "babouchka": {
+      "name": "Babouchka Marrakech",
+      "slug": "babouchka-marrakech",
+      "address": "10 rue Haroun Errachid, Hivernage, Marrakech",
+      "officialProgramme": "https://babouchka-marrakech.com/en/events",
+      "practical": [
+        "La discothèque affiche une ouverture habituelle de minuit à 5h. Confirmez l’heure des portes, les conditions d’entrée et les réservations auprès du club : +212 616 60 94 70.",
+        "The club publishes regular opening hours of midnight to 5 AM. Confirm doors, admission conditions and table requests with the club: +212 616 60 94 70.",
+        "يعلن النادي ساعات العمل المعتادة من منتصف الليل إلى 05:00. تأكد من موعد فتح الأبواب وشروط الدخول والحجز لدى النادي: ‎+212 616 60 94 70.",
+        "La discoteca anuncia su horario habitual de medianoche a 5 h. Confirma la apertura, el acceso y las reservas con el local: +212 616 60 94 70."
+      ]
+    },
+    "le-palace": {
+      "name": "Le Palace Marrakech",
+      "slug": "le-palace-marrakech",
+      "address": "Avenue Echouhada, rue Ahmed Chawqui, Hivernage, Marrakech",
+      "officialProgramme": "https://le-palacemarrakech.com/new-years-eve-2027-marrakech",
+      "practical": [
+        "Réservation : +212 524 45 89 01 ou WhatsApp +212 675 48 01 01 ; conditions de dépôt et d’annulation communiquées par l’établissement.",
+        "Reservations: +212 524 45 89 01 or WhatsApp +212 675 48 01 01; the venue confirms deposit and cancellation conditions.",
+        "للحجز ‎+212 524 45 89 01 أو واتساب ‎+212 675 48 01 01؛ يؤكد المكان شروط العربون والإلغاء عند الحجز.",
+        "Reservas: +212 524 45 89 01 o WhatsApp +212 675 48 01 01; el local confirma las condiciones de depósito y cancelación."
+      ]
     }
   },
   "events": [
@@ -2720,6 +2744,532 @@
       "lowPrice": 1100,
       "currency": "MAD",
       "imageIllustrative": true
+    },
+    {
+      "id": "babouchka-ajna-20261225",
+      "venue": "babouchka",
+      "title": [
+        "Winter Celebration : AJNA",
+        "Winter Celebration: AJNA",
+        "سهرة Winter Celebration مع AJNA",
+        "AJNA en Winter Celebration"
+      ],
+      "artist": "AJNA",
+      "type": "Event",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "Babouchka annonce AJNA aux platines pour sa soirée Winter Celebration du vendredi 25 décembre.",
+        "Babouchka has announced AJNA for its Christmas Day Winter Celebration club night on Friday, December 25.",
+        "يعلن بابوشكا عن ظهور AJNA في سهرة Winter Celebration يوم الجمعة 25 دجنبر.",
+        "Babouchka anuncia a AJNA en su fiesta Winter Celebration del viernes 25 de diciembre."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Babouchka annonce AJNA aux platines pour sa soirée Winter Celebration du vendredi 25 décembre.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "Babouchka has announced AJNA for its Christmas Day Winter Celebration club night on Friday, December 25.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يعلن بابوشكا عن ظهور AJNA في سهرة Winter Celebration يوم الجمعة 25 دجنبر.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "Babouchka anuncia a AJNA en su fiesta Winter Celebration del viernes 25 de diciembre.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/BqN2RIbzVlfSsHLz5W3OPySowc.jpg?width=1376&height=1376",
+      "imageAlt": [
+        "Affiche officielle : AJNA",
+        "Official event flyer: AJNA",
+        "الملصق الرسمي: AJNA",
+        "Cartel oficial: AJNA"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "babouchka-residents-20261226",
+      "venue": "babouchka",
+      "title": [
+        "Soirée des DJ résidents",
+        "Resident DJs night",
+        "سهرة منسقي الأغاني المقيمين",
+        "Noche de DJ residentes"
+      ],
+      "artist": [
+        "DJ résidents",
+        "Resident DJs",
+        "منسقو الأغاني المقيمون",
+        "DJ residentes"
+      ],
+      "type": "Event",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "Le programme du samedi 26 décembre prévoit une soirée avec les DJ résidents du Babouchka.",
+        "Babouchka’s Saturday, December 26 program features its resident DJs.",
+        "يبرمج بابوشكا سهرة لمنسقي الأغاني المقيمين يوم السبت 26 دجنبر.",
+        "La programación de Babouchka para el sábado 26 de diciembre anuncia una noche de DJ residentes."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le programme du samedi 26 décembre prévoit une soirée avec les DJ résidents du Babouchka.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "Babouchka’s Saturday, December 26 program features its resident DJs.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يبرمج بابوشكا سهرة لمنسقي الأغاني المقيمين يوم السبت 26 دجنبر.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "La programación de Babouchka para el sábado 26 de diciembre anuncia una noche de DJ residentes.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/hh4z1bOamQAFkDHARyLFAqXyKPE.jpg?width=1973&height=2466",
+      "imageAlt": [
+        "Photo du club utilisée dans l’annonce de cette soirée",
+        "Venue photo used in the club’s event announcement",
+        "صورة النادي المستخدمة في إعلان السهرة",
+        "Foto del local utilizada en el anuncio de la fiesta"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife",
+      "imageIllustrative": true
+    },
+    {
+      "id": "babouchka-ochok-20261227",
+      "venue": "babouchka",
+      "title": [
+        "Winter Celebration : OCHOK",
+        "Winter Celebration: OCHOK",
+        "سهرة Winter Celebration مع OCHOK",
+        "OCHOK en Winter Celebration"
+      ],
+      "artist": "OCHOK",
+      "type": "Event",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "Le dimanche 27 décembre, OCHOK est à l’affiche de Winter Celebration au Babouchka.",
+        "OCHOK is billed for the Winter Celebration at Babouchka on Sunday, December 27.",
+        "يشارك OCHOK في سهرة Winter Celebration يوم الأحد 27 دجنبر في بابوشكا.",
+        "OCHOK figura en el cartel de Winter Celebration en Babouchka el domingo 27 de diciembre."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dimanche 27 décembre, OCHOK est à l’affiche de Winter Celebration au Babouchka.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "OCHOK is billed for the Winter Celebration at Babouchka on Sunday, December 27.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يشارك OCHOK في سهرة Winter Celebration يوم الأحد 27 دجنبر في بابوشكا.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "OCHOK figura en el cartel de Winter Celebration en Babouchka el domingo 27 de diciembre.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/nujTPoe9Ah5UgRdapasNpfqKtA.png?width=1200&height=1200",
+      "imageAlt": [
+        "Affiche officielle : OCHOK",
+        "Official event flyer: OCHOK",
+        "الملصق الرسمي: OCHOK",
+        "Cartel oficial: OCHOK"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "babouchka-kimotion-20261228",
+      "venue": "babouchka",
+      "title": [
+        "Winter Celebration : KIMOTION",
+        "Winter Celebration: KIMOTION",
+        "سهرة Winter Celebration مع KIMOTION",
+        "KIMOTION en Winter Celebration"
+      ],
+      "artist": "KIMOTION",
+      "type": "Event",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "KIMOTION est annoncé au Babouchka le lundi 28 décembre dans la série Winter Celebration.",
+        "KIMOTION is on Babouchka’s Winter Celebration schedule for Monday, December 28.",
+        "يشارك KIMOTION في برنامج Winter Celebration في بابوشكا يوم الاثنين 28 دجنبر.",
+        "KIMOTION figura en la programación Winter Celebration de Babouchka el lunes 28 de diciembre."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "KIMOTION est annoncé au Babouchka le lundi 28 décembre dans la série Winter Celebration.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "KIMOTION is on Babouchka’s Winter Celebration schedule for Monday, December 28.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يشارك KIMOTION في برنامج Winter Celebration في بابوشكا يوم الاثنين 28 دجنبر.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "KIMOTION figura en la programación Winter Celebration de Babouchka el lunes 28 de diciembre.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/ElROaiydpSCNE8gSafwlwFPQ8.jpg?width=1376&height=1376",
+      "imageAlt": [
+        "Affiche officielle : KIMOTION",
+        "Official event flyer: KIMOTION",
+        "الملصق الرسمي: KIMOTION",
+        "Cartel oficial: KIMOTION"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "babouchka-adam-trigger-20261229",
+      "venue": "babouchka",
+      "title": [
+        "Soirée ADAM TRIGGER",
+        "ADAM TRIGGER club night",
+        "سهرة ADAM TRIGGER",
+        "Noche ADAM TRIGGER"
+      ],
+      "artist": "ADAM TRIGGER",
+      "type": "Event",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "Babouchka annonce ADAM TRIGGER pour le mardi 29 décembre, pendant la semaine des fêtes.",
+        "Babouchka lists ADAM TRIGGER for its holiday-week event on Tuesday, December 29.",
+        "يعلن بابوشكا عن سهرة ADAM TRIGGER يوم الثلاثاء 29 دجنبر ضمن برنامج فترة الأعياد.",
+        "Babouchka anuncia a ADAM TRIGGER el martes 29 de diciembre, durante la semana festiva."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Babouchka annonce ADAM TRIGGER pour le mardi 29 décembre, pendant la semaine des fêtes.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "Babouchka lists ADAM TRIGGER for its holiday-week event on Tuesday, December 29.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يعلن بابوشكا عن سهرة ADAM TRIGGER يوم الثلاثاء 29 دجنبر ضمن برنامج فترة الأعياد.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "Babouchka anuncia a ADAM TRIGGER el martes 29 de diciembre, durante la semana festiva.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/hh4z1bOamQAFkDHARyLFAqXyKPE.jpg?width=1973&height=2466",
+      "imageAlt": [
+        "Photo du club utilisée dans l’annonce de cette soirée",
+        "Venue photo used in the club’s event announcement",
+        "صورة النادي المستخدمة في إعلان السهرة",
+        "Foto del local utilizada en el anuncio de la fiesta"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife",
+      "imageIllustrative": true
+    },
+    {
+      "id": "babouchka-aryme-20261230",
+      "venue": "babouchka",
+      "title": [
+        "Winter Celebration : ARYMÉ",
+        "Winter Celebration: ARYMÉ",
+        "سهرة Winter Celebration مع ARYMÉ",
+        "ARYMÉ en Winter Celebration"
+      ],
+      "artist": "ARYMÉ",
+      "type": "Event",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "ARYMÉ figure sur l’affiche de Winter Celebration du mercredi 30 décembre, la veille du réveillon.",
+        "ARYMÉ is billed for the Wednesday, December 30 Winter Celebration, the night before New Year’s Eve.",
+        "يظهر ARYMÉ في ملصق سهرة Winter Celebration يوم الأربعاء 30 دجنبر، عشية رأس السنة.",
+        "ARYMÉ figura en el cartel de Winter Celebration del miércoles 30 de diciembre, la víspera de Nochevieja."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "ARYMÉ figure sur l’affiche de Winter Celebration du mercredi 30 décembre, la veille du réveillon.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "ARYMÉ is billed for the Wednesday, December 30 Winter Celebration, the night before New Year’s Eve.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يظهر ARYMÉ في ملصق سهرة Winter Celebration يوم الأربعاء 30 دجنبر، عشية رأس السنة.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "ARYMÉ figura en el cartel de Winter Celebration del miércoles 30 de diciembre, la víspera de Nochevieja.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/FuXSxO8xrNfhG1p4LKtysmF95qM.jpg?width=1376&height=1376",
+      "imageAlt": [
+        "Affiche officielle : ARYMÉ",
+        "Official event flyer: ARYMÉ",
+        "الملصق الرسمي: ARYMÉ",
+        "Cartel oficial: ARYMÉ"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "babouchka-nye-20261231",
+      "venue": "babouchka",
+      "title": [
+        "Réveillon 2027 au Babouchka",
+        "New Year’s Eve at Babouchka",
+        "ليلة رأس السنة 2027 في بابوشكا",
+        "Nochevieja 2027 en Babouchka"
+      ],
+      "artist": [
+        "DJ résidents",
+        "Resident DJs",
+        "منسقو الأغاني المقيمون",
+        "DJ residentes"
+      ],
+      "type": "Event",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://babouchka-marrakech.com/en/events",
+      "description": [
+        "La Saint-Sylvestre du jeudi 31 décembre est annoncée au Babouchka avec ses DJ résidents.",
+        "Babouchka announces a New Year’s Eve club night on Thursday, December 31 with resident DJs.",
+        "يعلن بابوشكا عن سهرة رأس السنة يوم الخميس 31 دجنبر مع منسقي الأغاني المقيمين.",
+        "Babouchka anuncia su fiesta de Nochevieja del jueves 31 de diciembre con sus DJ residentes."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "La Saint-Sylvestre du jeudi 31 décembre est annoncée au Babouchka avec ses DJ résidents.",
+            "L’annonce du club confirme le jour et la programmation. Le tarif, l’heure du set et les disponibilités ne sont pas publiés pour cette date. Consultez la réservation officielle avant de vous déplacer."
+          ],
+          [
+            "Babouchka announces a New Year’s Eve club night on Thursday, December 31 with resident DJs.",
+            "The club’s schedule confirms the date and lineup. Ticket price, set time, and availability are not published for this date. Check the official reservation channel before visiting."
+          ],
+          [
+            "يعلن بابوشكا عن سهرة رأس السنة يوم الخميس 31 دجنبر مع منسقي الأغاني المقيمين.",
+            "يؤكد برنامج النادي التاريخ والمشاركة. لم تُنشر سعر التذكرة أو ساعة العرض أو التوفر لهذه الليلة. تحقق لدى النادي قبل التوجه."
+          ],
+          [
+            "Babouchka anuncia su fiesta de Nochevieja del jueves 31 de diciembre con sus DJ residentes.",
+            "La agenda confirma la fecha y programación. El precio, la hora de actuación y la disponibilidad no están publicados para esta fecha. Consulta el canal oficial antes de acudir."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "sourceLabel": [
+        "Programme et réservations",
+        "Schedule and reservations",
+        "البرنامج والحجز",
+        "Agenda y reservas"
+      ],
+      "image": "https://framerusercontent.com/images/hh4z1bOamQAFkDHARyLFAqXyKPE.jpg?width=1973&height=2466",
+      "imageAlt": [
+        "Photo du club utilisée dans l’annonce de cette soirée",
+        "Venue photo used in the club’s event announcement",
+        "صورة النادي المستخدمة في إعلان السهرة",
+        "Foto del local utilizada en el anuncio de la fiesta"
+      ],
+      "imageSource": "https://babouchka-marrakech.com/en/events",
+      "organizerName": "Babouchka Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife",
+      "imageIllustrative": true
+    },
+    {
+      "id": "le-palace-nye-2027",
+      "venue": "le-palace",
+      "title": [
+        "Réveillon 2027 : dîner de gala et DJ au Palace",
+        "New Year’s Eve gala dinner and DJ at Le Palace",
+        "عشاء رأس السنة 2027 وسهرة دي جي في لو بالاس",
+        "Gala de Nochevieja 2027 y DJ en Le Palace"
+      ],
+      "artist": [
+        "DJ invité",
+        "Guest DJ",
+        "دي جي ضيف",
+        "DJ invitado"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "startTime": "20:00",
+      "endTime": "03:00",
+      "url": "https://le-palacemarrakech.com/book-new-years-eve-marrakech",
+      "description": [
+        "Le 31 décembre à 20h, Le Palace annonce un dîner de gala à 290 € par personne, avec coupe de champagne et DJ invité à minuit.",
+        "On December 31 at 8 PM, Le Palace advertises a €290-per-person gala dinner including a glass of champagne and a guest DJ at midnight.",
+        "يعلن لو بالاس عن عشاء احتفالي يوم 31 دجنبر عند 20:00 بسعر 290 يورو للشخص، مع كأس شامبانيا ودي جي ضيف عند منتصف الليل.",
+        "El 31 de diciembre a las 20 h, Le Palace anuncia una cena de gala de 290 € por persona, con copa de champán y DJ invitado a medianoche."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu annoncé comprend ravioles de foie gras à la truffe noire et carpaccio de daurade, puis au choix des noix de Saint-Jacques à l’huile de truffe ou un tournedos Rossini, et un dessert chocolat, café et caramel.",
+            "L’annonce fixe la soirée de 20h à 3h du matin, avec DJ invité dès minuit. Une tenue de soirée élégante est demandée ; le service voiturier est annoncé gratuit. Réservation et conditions de table à confirmer auprès du Palace."
+          ],
+          [
+            "The published gala menu includes foie gras ravioli with black truffle and sea bream carpaccio, a choice of scallops with truffle oil or tournedos Rossini, followed by a chocolate, coffee, and caramel dessert.",
+            "The official event schedule runs from 8 PM until 3 AM, with the guest DJ from midnight. Formal evening attire is requested and complimentary valet is advertised. Confirm table availability and conditions directly."
+          ],
+          [
+            "تتضمن القائمة المعلنة رافيولي كبد الإوز بالكمأة السوداء وكارباتشيو سمك الدنيس، ثم اختيار الإسكالوب بزيت الكمأة أو تورنيدو روسيني، وتحلية بالشوكولاتة والقهوة والكراميل.",
+            "البرنامج من 20:00 حتى 03:00 صباحاً، مع دي جي ضيف عند منتصف الليل. يُطلب لباس سهرة أنيق وتُعلن خدمة ركن سيارات مجانية. أكد توفر الطاولة والشروط مباشرة."
+          ],
+          [
+            "El menú anunciado incluye raviolis de foie gras con trufa negra y carpaccio de dorada, elección entre vieiras con aceite de trufa o tournedos Rossini, y postre de chocolate, café y caramelo.",
+            "El horario oficial es de 20 h a 3 h, con DJ invitado desde medianoche. Se solicita vestimenta elegante y se anuncia aparcacoches gratuito. Confirma la disponibilidad y condiciones de mesa directamente."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://le-palacemarrakech.com/new-years-eve-2027-marrakech",
+        "https://le-palacemarrakech.com/book-new-years-eve-marrakech"
+      ],
+      "sourceLabel": [
+        "Menu et réservation",
+        "Menu and reservations",
+        "القائمة والحجز",
+        "Menú y reservas"
+      ],
+      "image": "https://le-palacemarrakech.com/images/restaurant-international/le-palace-marrakech-new-years-eve-2027-banner-wide.webp",
+      "imageAlt": [
+        "Image de la terrasse festive publiée pour le réveillon",
+        "Festive terrace image published for New Year’s Eve",
+        "صورة التراس الاحتفالي المنشورة لرأس السنة",
+        "Imagen de la terraza festiva publicada para Nochevieja"
+      ],
+      "imageIllustrative": true,
+      "imageSource": "https://le-palacemarrakech.com/new-years-eve-2027-marrakech",
+      "organizerName": "Le Palace Marrakech",
+      "reviewed": "2026-12-25",
+      "discoveryCategory": "nightlife",
+      "lowPrice": 290,
+      "currency": "EUR"
     }
   ],
   "sources": [
@@ -2746,6 +3296,11 @@
     "https://theatromarrakech.uvtix.com/event/uv704464679dt261230/dont-believe-the-hype/",
     "https://www.essaadi.com/actualites/decouvrez-la-programmation-feerique-de-la-maison-es-saadi-2027/",
     "https://www.essaadi.com/wp-content/uploads/FFA-PROGRAMME-27-11-2027.pdf",
-    "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/"
+    "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/",
+    "https://babouchka-marrakech.com/en/events",
+    "https://babouchka-marrakech.com/events",
+    "https://babouchka-marrakech.com/en/contact",
+    "https://le-palacemarrakech.com/new-years-eve-2027-marrakech",
+    "https://le-palacemarrakech.com/book-new-years-eve-marrakech"
   ]
 }
