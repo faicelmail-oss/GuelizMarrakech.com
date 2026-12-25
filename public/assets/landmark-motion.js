@@ -28,9 +28,9 @@
   let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches,compact=false;
   let tonedReady=false,tonedURL='';
   const patches = [
-    // A barely perceptible breeze in the large café palm crown only.
+    // Café and theater fronds use the same wind profile; their trunks remain fixed.
     [57,77,108,74,3.3,.15], [12,122,89,87,2.8,1.9],
-    [503,1,297,207,1.65,.7],
+    [503,1,297,207,4.0,.7], [817,76,176,139,4.0,1.6],
     [411,422,161,119,4.0,2.8], [832,441,164,132,4.0,1.6]
   ].map(p => {
     const buffer=document.createElement('canvas');
@@ -49,11 +49,13 @@
       for(let y=0;y<dh;y++){
         const ly=y/dh*H;
         const v=smooth(ly/13)*smooth((203-ly)/73);
+        const theatreSky=smooth((ly-425)/27)*smooth((591-ly)/75);
         for(let x=0;x<dw;x++){
           const lx=x/dw*W,idx=(y*dw+x)*4;
           const r=d[idx],g=d[idx+1],b=d[idx+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);
           const edge=smooth(lx/95)*smooth((1000-lx)/95);
-          const sky=.74*v*edge*smooth((lo-230)/22)*smooth((22-(hi-lo))/15);
+          const theatreEdge=smooth((lx-465)/98)*smooth((1000-lx)/85);
+          const sky=.74*Math.max(v*edge,theatreSky*theatreEdge)*smooth((lo-230)/22)*smooth((22-(hi-lo))/15);
           const lift=c=>c+(255-c)*.065;
           d[idx]=lift(r)*(1-sky)+177*sky;
           d[idx+1]=lift(g)*(1-sky)+221*sky;
@@ -95,8 +97,7 @@
     const strip=compact?4:2;
     for(let row=0;row<h;row+=strip){
       const sh=Math.min(strip,h-row);
-      const cafe=x===503;
-      const f=cafe?Math.sin(t*.72+phase+row*.011)+.12*Math.sin(t*1.43+row*.025):Math.sin(t*1.35+phase+row*.009)+.22*Math.sin(t*2.7+phase*.6+row*.023);
+      const f=Math.sin(t*1.35+phase+row*.009)+.22*Math.sin(t*2.7+phase*.6+row*.023);
       const dy=flag?Math.sin(Math.PI*row/h):Math.pow(1-row/h,.65);
       const shift=amp*f*dy*env;
       source(c,x+Math.max(0,-shift),y+row,w-Math.abs(shift),sh,Math.max(0,shift),row,w-Math.abs(shift),sh);
@@ -113,9 +114,11 @@
     g=c.createLinearGradient(0,0,0,h);
     g.addColorStop(0,'transparent');g.addColorStop(.075,'black');g.addColorStop(.83,'black');g.addColorStop(1,'transparent');
     c.fillStyle=g;c.fillRect(0,0,w,h);c.globalCompositeOperation='source-over';
-    if(x===503){
-      // Exclude the trunk entirely; only the outer fronds respond to the breeze.
-      ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.rect(631,124,39,88);ctx.clip('evenodd');
+    if(x===503||x===817){
+      // Exclude the café trunks entirely; only fronds respond to the same theater breeze.
+      ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);
+      if(x===503)ctx.rect(631,124,39,88);else ctx.rect(932,172,26,43);
+      ctx.clip('evenodd');
       ctx.drawImage(buffer,x,y,w,h);ctx.restore();
     }else ctx.drawImage(buffer,x,y,w,h);
   }
