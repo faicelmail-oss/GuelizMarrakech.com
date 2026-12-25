@@ -185,6 +185,18 @@ class Tests(unittest.TestCase):
   self.assertEqual(modpost(self.b,base,{**data,'ref':newref}).status_code,303)
   self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/delete').status_code,200)
   self.assertEqual(rows('SELECT * FROM owner_review_replies'),[])
+ def test_same_domain_moderation_alias(self):
+  base='/owner/moderation'
+  guest=get(self.guest,base);self.assertEqual(guest.status_code,200);self.assertIn('action="/owner/moderation/login"',guest.get_data(as_text=True));self.assertIn('no-store',guest.headers['Cache-Control'])
+  self.assertEqual(get(self.guest,base+'/review-replies').status_code,403)
+  self.assertEqual(get(self.guest,base+'/invalid').status_code,404)
+  self.assertEqual(get(self.guest,base+'/decision').status_code,405)
+  login=modpost(self.mod,base+'/login',{'key':'M'*32});self.assertEqual(login.status_code,303);self.assertEqual(login.headers['Location'],base)
+  self.assertEqual(get(self.mod,base+'/review-replies').status_code,200)
+  content=get(self.mod,base).get_data(as_text=True)
+  self.assertIn('href="/owner/moderation/review-replies"',content);self.assertIn('action="/owner/moderation/decision"',content)
+  response=modpost(self.mod,base+'/logout',{});self.assertEqual(response.status_code,303);self.assertEqual(response.headers['Location'],base)
+  self.assertEqual(get(self.mod,base+'/review-replies').status_code,403)
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)

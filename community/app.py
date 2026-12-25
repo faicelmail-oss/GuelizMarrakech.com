@@ -3,7 +3,7 @@ import os, re, json, secrets, hashlib, hmac, io, time, urllib.request, urllib.er
 from pathlib import Path
 from datetime import datetime, timezone
 from functools import wraps
-from flask import Flask, request, jsonify, session, send_file, send_from_directory, abort, redirect, render_template_string
+from flask import Flask, request, jsonify, session, send_file, send_from_directory, abort, redirect, render_template_string, make_response
 from werkzeug.security import generate_password_hash, check_password_hash
 from werkzeug.middleware.proxy_fix import ProxyFix
 from PIL import Image, ImageOps
@@ -453,3 +453,43 @@ install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, 
 install_owner_review_replies(app, db, PLACES, csrf, rate, member, is_moderator, SITE)
 install_site_contact(app, db, csrf, rate, is_moderator)
 install_property_intake(app, db, csrf, rate, is_moderator)
+# The public domain already proxies /owner/* to this application. Keep the
+# moderation console on that same domain, without exposing alternate hosting.
+# Exact allowlist, original views and their authentication/CSRF checks; no new
+# privileged operations. Legacy moderator URLs remain valid.
+@app.route('/owner/moderation',methods=['GET'])
+@app.route('/owner/moderation/<path:part>',methods=['GET','POST'])
+def same_domain_moderation(part=''):
+ routes={
+  '':('moderation',{'GET'}),'login':('mod_login',{'POST'}),
+  'logout':('mod_logout',{'POST'}),'decision':('mod_decision',{'POST'}),
+  'owners':('owner_moderation',{'GET','POST'}),
+  'questions':('qa_moderation',{'GET','POST'}),
+  'review-replies':('moderate_review_replies',{'GET','POST'}),
+  'contact':('contact_inbox',{'GET','POST'}),
+  'property':('admin',{'GET','POST'})
+ }
+ args={}
+ if part in routes:
+  endpoint,methods=routes[part]
+ else:
+  found=re.fullmatch(r'(photo|property/photo)/([A-Za-z0-9_-]{1,80})',part)
+  if not found:abort(404)
+  endpoint='mod_photo' if found[1]=='photo' else 'admin_photo'
+  methods={'GET'};args={'pid':found[2]}
+ if request.method not in methods:abort(405)
+ response=make_response(app.view_functions[endpoint](**args))
+ location=response.headers.get('Location','')
+ if location=='/moderation' or location.startswith('/moderation/'):
+  response.headers['Location']='/owner'+location
+ if response.mimetype=='text/html' and not response.direct_passthrough:
+  value=response.get_data(as_text=True)
+  # Only real href, src, and form-action attributes (escaped user content is
+  # not markup); do not change unrelated domain, text or resource URLs.
+  value=re.sub(r'(\b(?:href|src|action)=")(/moderation(?=[/"]))',r'\1/owner\2',value)
+  response.set_data(value)
+ response.headers['Cache-Control']='no-store, private'
+ response.headers['X-Robots-Tag']='noindex,nofollow,noarchive'
+ response.headers['Referrer-Policy']='no-referrer'
+ return response
+
