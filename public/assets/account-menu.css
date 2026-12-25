@@ -69,3 +69,5 @@
 .auth-dialog>p[role=status]:empty{display:none}
 @media(max-width:480px){.community-dialog.auth-dialog{width:calc(100vw - 24px);padding:26px 20px 20px;border-radius:13px;max-height:calc(100dvh - 24px)}.auth-brand{margin-bottom:18px}.auth-dialog .auth-intro{margin-bottom:16px}.auth-dialog .auth-form{gap:10px}.auth-tabs{margin-bottom:15px}}
 @media(prefers-reduced-motion:no-preference){.auth-dialog[open]{animation:auth-enter .18s ease-out}@keyframes auth-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
+
+.community-dialog.auth-dialog{overflow-x:hidden;overflow-y:auto}.auth-dialog .auth-form,.auth-dialog .auth-input-wrap,.auth-dialog .auth-provider,.auth-dialog .auth-tabs{min-width:0;max-width:100%}
