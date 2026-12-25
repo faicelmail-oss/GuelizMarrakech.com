@@ -97,8 +97,8 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 @media(max-width:550px){.institutional-footer .institutional-brand{grid-column:1/-1}.institutional-footer .institutional-columns{gap:24px 12px}.institutional-footer .institutional-bottom{flex-direction:column;align-items:flex-start}}
 
 /* Keep the expanded geographic illustration and map viewport at the same aspect ratio, without letterboxing. */
-.hd-home .district-hero .map-wrap{align-self:start;min-height:0}
-.hd-home .district-hero .map-wrap #map{flex:0 0 auto;min-height:0;height:clamp(365px,35vw,470px);width:100%;background:#e9d8bd}
+.hd-home .district-hero .district-panel{align-self:start;min-height:0}
+.hd-home .district-hero .district-panel #map{flex:0 0 auto;min-height:0;height:clamp(365px,35vw,470px);width:100%;background:#e9d8bd}
 
 .hd-home .district-pin-compact .district-pin{width:20px;height:20px;border-width:1.5px;box-shadow:0 2px 3px #38261266}
 .hd-home .district-pin-compact .district-pin svg{width:12px;height:12px}
@@ -110,7 +110,7 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
  .hd-home .illustrated-hero .hero-copy h1{font-size:clamp(3.9rem,6.6vw,6.6rem)}
 }
 @media(max-width:650px){
- .hd-home .district-hero .map-wrap #map{height:clamp(300px,78vw,390px)}
+ .hd-home .district-hero .district-panel #map{height:clamp(300px,78vw,390px)}
  .hd-home .illustrated-hero .district-landmark-art img{max-height:290px;object-fit:contain;object-position:center bottom}
 }
 
@@ -118,18 +118,18 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
    Tablet/mobile keep their existing proportions. The geographic map never changes. */
 @media(min-width:1000px){
  .hd-home .hero.district-hero.illustrated-hero{align-items:start;gap:22px}
- .hd-home .district-hero .map-wrap #map{height:clamp(290px,25vw,340px);min-height:0}
+ .hd-home .district-hero .district-panel #map{height:clamp(290px,25vw,340px);min-height:0}
  .hd-home .illustrated-hero .hero-copy{padding-block-start:8px}
  .hd-home .illustrated-hero .hero-copy h1{font-size:clamp(3.5rem,5.6vw,5.6rem);margin-block:7px 10px}
  .hd-home .illustrated-hero .hero-copy p{margin-block:0 10px}
  .hd-home .illustrated-hero .hero-autocomplete{margin-block:5px 9px}
- .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:215px;width:100%;object-fit:contain;object-position:center bottom}
+ .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:195px;width:100%;object-fit:contain;object-position:center bottom}
  html[dir=rtl] .hd-home .illustrated-hero .hero-copy h1{font-size:clamp(3.2rem,5.1vw,5.4rem)}
 }
 
 /* Smaller mobile hero and unobtrusive, accessible map-license control. */
 @media(max-width:650px){
- .hd-home .district-hero .map-wrap #map{height:clamp(230px,62vw,300px)}
+ .hd-home .district-hero .district-panel #map{height:clamp(230px,62vw,300px)}
  .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:215px;width:100%;object-fit:contain;object-position:center bottom}
  .hd-home .illustrated-hero .hero-copy p{margin-block:0 10px}
  .hd-home .illustrated-hero .hero-autocomplete{margin-block:5px 10px}
