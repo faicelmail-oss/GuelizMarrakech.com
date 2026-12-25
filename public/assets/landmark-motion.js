@@ -10,42 +10,63 @@
   canvas.setAttribute('aria-hidden', 'true');
   Object.assign(canvas.style, {
     position:'absolute', pointerEvents:'none', display:'block', opacity:'0',
-    maxWidth:'none', maxHeight:'none', zIndex:'1', direction:'ltr'
+    maxWidth:'none', maxHeight:'none', zIndex:'2', direction:'ltr'
   });
   const ctx = canvas.getContext('2d', {alpha:true});
   if (!ctx) return;
   // Preserve the image's layout, alt text, native responsive sources and crop.
   if (getComputedStyle(figure).position === 'static') figure.style.position='relative';
-  figure.append(canvas);
+  const daylight=document.createElement('canvas');daylight.className='landmark-daylight-layer';
+  daylight.setAttribute('aria-hidden','true');
+  Object.assign(daylight.style,{position:'absolute',pointerEvents:'none',display:'block',opacity:'0',maxWidth:'none',maxHeight:'none',zIndex:'1',direction:'ltr'});
+  const dc=daylight.getContext('2d',{alpha:false,willReadFrequently:true});
+  figure.append(daylight);figure.append(canvas);
   const W=1000,H=750;
   const artSource=new Image();
   let requestedSource='';
   artSource.decoding='async';
   let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches,compact=false;
-  const pause=document.createElement('button');
-  pause.type='button';pause.className='landmark-motion-pause';
-  const locale=(document.documentElement?.lang||'en').slice(0,2);
-  const labels=({fr:['Mettre en pause l’animation','Reprendre l’animation'],en:['Pause illustration motion','Resume illustration motion'],ar:['إيقاف حركة الرسم مؤقتاً','استئناف حركة الرسم'],es:['Pausar la animación','Reanudar la animación']})[locale]||['Pause illustration motion','Resume illustration motion'];
-  Object.assign(pause.style,{position:'absolute',right:'2px',bottom:'2px',zIndex:'2',display:'grid',placeItems:'center',width:'30px',height:'30px',border:'1px solid #d5dad6',borderRadius:'4px',background:'#ffffffec',color:'#263d36',cursor:'pointer',padding:'5px',lineHeight:'1'});
-  figure.append(pause);
-  function updateControl(){
-    const label=labels[paused?1:0];pause.setAttribute('aria-label',label);pause.title=label;
-    pause.innerHTML=paused?'<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path d="M5 2l9 6-9 6z" fill="currentColor"/></svg>':'<svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><path d="M4 3h3v10H4zm5 0h3v10H9z" fill="currentColor"/></svg>';
-  }
-  updateControl();
+  let tonedReady=false,tonedURL='';
   const patches = [
-    // Garden, cinema and theatre palms; the Grand Café palms stay still.
+    // A barely perceptible breeze in the large café palm crown only.
     [57,77,108,74,3.3,.15], [12,122,89,87,2.8,1.9],
+    [503,1,297,207,1.65,.7],
     [411,422,161,119,4.0,2.8], [832,441,164,132,4.0,1.6]
   ].map(p => {
     const buffer=document.createElement('canvas');
     return {p,buffer,c:buffer.getContext('2d')};
   });
   const smooth=x=>Math.min(1,Math.max(0,x));
+  function tone(url) {
+    if(!dc||tonedURL===url)return;
+    tonedURL=url;tonedReady=false;daylight.style.opacity='0';
+    daylight.width=artSource.naturalWidth;daylight.height=artSource.naturalHeight;
+    try{
+      dc.drawImage(artSource,0,0);
+      const dw=daylight.width,dh=daylight.height,data=dc.getImageData(0,0,dw,dh),d=data.data;
+      // Preserve every ink line and detail while lifting the dense shadows.
+      // Tint only near-white sky pixels around the upper silhouettes.
+      for(let y=0;y<dh;y++){
+        const ly=y/dh*H;
+        const v=smooth(ly/13)*smooth((203-ly)/73);
+        for(let x=0;x<dw;x++){
+          const lx=x/dw*W,idx=(y*dw+x)*4;
+          const r=d[idx],g=d[idx+1],b=d[idx+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);
+          const edge=smooth(lx/95)*smooth((1000-lx)/95);
+          const sky=.74*v*edge*smooth((lo-230)/22)*smooth((22-(hi-lo))/15);
+          const lift=c=>c+(255-c)*.065;
+          d[idx]=lift(r)*(1-sky)+177*sky;
+          d[idx+1]=lift(g)*(1-sky)+221*sky;
+          d[idx+2]=lift(b)*(1-sky)+245*sky;
+        }
+      }
+      dc.putImageData(data,0,0);tonedReady=true;daylight.style.opacity='1';
+    }catch(e){daylight.style.opacity='0';tonedReady=false;}
+  }
   function fit() {
     if (!img.complete || !img.naturalWidth) return;
     const url=img.currentSrc||img.src;
-    if(url!==requestedSource){ready=false;stop();requestedSource=url;artSource.src=url;}
+    if(url!==requestedSource){ready=false;stop();tonedReady=false;daylight.style.opacity='0';requestedSource=url;artSource.src=url;}
     if(!artSource.complete||!artSource.naturalWidth)return;
     const i=img.getBoundingClientRect(), f=figure.getBoundingClientRect();
     const aspect=artSource.naturalWidth/artSource.naturalHeight;
@@ -55,13 +76,15 @@
     canvas.style.left=(i.left-f.left+(i.width-w)/2)+'px';
     canvas.style.top=(i.top-f.top+i.height-h)+'px';
     canvas.style.width=w+'px'; canvas.style.height=h+'px';
+    for(const k of ['left','top','width','height'])daylight.style[k]=canvas.style[k];
+    tone(url);
     canvas.width=artSource.naturalWidth;canvas.height=artSource.naturalHeight;
     sx=canvas.width/W;sy=canvas.height/H;
     for(const {p,buffer} of patches){buffer.width=Math.ceil(p[2]*sx);buffer.height=Math.ceil(p[3]*sy);}
     ready=w>0&&h>0;
   }
   function source(c,x,y,w,h,dx,dy,dw,dh) {
-    c.drawImage(artSource,x*sx,y*sy,w*sx,h*sy,dx,dy,dw,dh);
+    c.drawImage(tonedReady?daylight:artSource,x*sx,y*sy,w*sx,h*sy,dx,dy,dw,dh);
   }
   function warp(patch,t,env) {
     const {p,buffer,c}=patch,[x,y,w,h,amp,phase]=p;
@@ -72,7 +95,8 @@
     const strip=compact?4:2;
     for(let row=0;row<h;row+=strip){
       const sh=Math.min(strip,h-row);
-      const f=Math.sin(t*1.35+phase+row*.009)+.22*Math.sin(t*2.7+phase*.6+row*.023);
+      const cafe=x===503;
+      const f=cafe?Math.sin(t*.72+phase+row*.011)+.12*Math.sin(t*1.43+row*.025):Math.sin(t*1.35+phase+row*.009)+.22*Math.sin(t*2.7+phase*.6+row*.023);
       const dy=flag?Math.sin(Math.PI*row/h):Math.pow(1-row/h,.65);
       const shift=amp*f*dy*env;
       source(c,x+Math.max(0,-shift),y+row,w-Math.abs(shift),sh,Math.max(0,shift),row,w-Math.abs(shift),sh);
@@ -89,7 +113,11 @@
     g=c.createLinearGradient(0,0,0,h);
     g.addColorStop(0,'transparent');g.addColorStop(.075,'black');g.addColorStop(.83,'black');g.addColorStop(1,'transparent');
     c.fillStyle=g;c.fillRect(0,0,w,h);c.globalCompositeOperation='source-over';
-    ctx.drawImage(buffer,x,y,w,h);
+    if(x===503){
+      // Exclude the trunk entirely; only the outer fronds respond to the breeze.
+      ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.rect(631,124,39,88);ctx.clip('evenodd');
+      ctx.drawImage(buffer,x,y,w,h);ctx.restore();
+    }else ctx.drawImage(buffer,x,y,w,h);
   }
   function stroke(col,weight,draw) {
     ctx.strokeStyle=col;ctx.lineWidth=weight;ctx.lineCap='round';ctx.lineJoin='round';
@@ -312,8 +340,8 @@
   }
   function life(t,env){
     const people=routes.map(([scene,points,period,offset,color,kind],i)=>{
-      const p=((t+offset)%period)/period;
-      return {...positionOnRoute(points,p),scene,phase:t+i*.51,color,kind,alpha:env};
+      const p=((t*.60+offset)%period)/period;
+      return {...positionOnRoute(points,p),scene,phase:t*.68+i*.51,color,kind,alpha:env};
     });
     people.push({x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
       {x:425+Math.sin(t*.18)*2,y:710,scale:1.23,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
@@ -331,7 +359,7 @@
       last=now;ctx.setTransform(sx,0,0,sy,0,0);ctx.clearRect(0,0,W,H);
       // A continuous clock: no reset, still phase or blackout between cycles.
       const env=smooth(elapsed/420),t=elapsed/1000;canvas.style.opacity='1';
-      patches.forEach(p=>warp(p,t,env));water(t,env);gardenBirds(t,env);cafeDoor(t,env);moroccanFlag(t,env);posters(t,env);life(t,env);
+      patches.forEach(p=>warp(p,t,env));water(t,env);gardenBirds(t,env);cafeDoor(t*.60,env);moroccanFlag(t,env);posters(t,env);life(t,env);
     }
     raf=requestAnimationFrame(frame);
   }
@@ -344,8 +372,7 @@
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)initial();else stop();},{threshold:.08}).observe(figure);
   artSource.addEventListener('load',initial);
   img.addEventListener('load',initial);
-  pause.addEventListener('click',()=>{paused=!paused;updateControl();if(paused)stop();else play();});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else play();});
-  reduce.addEventListener?.('change',()=>{paused=reduce.matches;updateControl();if(paused)stop();else initial();});
+  reduce.addEventListener?.('change',()=>{paused=reduce.matches;if(paused)stop();else initial();});
   initial();
 })();
