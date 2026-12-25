@@ -3699,6 +3699,80 @@
       "gaps": [
         "Prices from official tariff page as checked December 25, no guarantee of future prices or admission. No unsourced concessions or hours."
       ]
+    },
+    {
+      "name": "Grand Plaza Marrakech",
+      "slug": "grand-plaza-marrakech",
+      "sourceUrls": [
+        "https://grandplazamarrakech.com/en/",
+        "https://grandplazamarrakech.com/en/contact-us/",
+        "https://grandplazamarrakech.com/en/seminars/",
+        "https://grandplazamarrakech.com/our-offers/",
+        "https://www.openstreetmap.org/node/2623275286",
+        "https://mapcarta.com/N2623275286"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No star category asserted because official public materials conflict. Room sizes and rates withheld."
+      ]
+    },
+    {
+      "name": "Café de la Gare Marrakech",
+      "slug": "cafe-de-la-gare-marrakech",
+      "sourceUrls": [
+        "https://cafedelagaremarrakech.com/",
+        "https://cafedelagaremarrakech.com/cafe-de-la-gare/",
+        "https://visitmarrakech.com/en/articles/cafe-de-la-gare-a-new-elegant-address-in-the-heart-of-marrakech",
+        "https://grandplazamarrakech.com/en/contact-us/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Sunday breakfast and current complete opening hours not specified on footer; no guessed schedule."
+      ]
+    },
+    {
+      "name": "Bowling Marrakech Grand Plaza",
+      "slug": "bowling-marrakech-grand-plaza",
+      "sourceUrls": [
+        "https://grandplazamarrakech.com/our-offers/",
+        "https://grandplazamarrakech.com/en/our-offers/",
+        "https://grandplazamarrakech.com/wp-content/uploads/2025/02/BOWLING-FLYER_compressed.pdf"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No current general admission price/hours asserted; older hotel resident promotion not treated as current. Direct phone from official flyer."
+      ]
+    },
+    {
+      "name": "Carrefour Market Menara Mall",
+      "slug": "carrefour-market-menara-mall",
+      "sourceUrls": [
+        "https://www.menaramall.com/shops/carrefour-market",
+        "https://www.menaramall.com/services",
+        "https://www.menaramall.com/contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No verified direct branch phone. No product stock or prices claimed."
+      ]
+    },
+    {
+      "name": "MonJouet Menara Mall",
+      "slug": "monjouet-menara-mall",
+      "sourceUrls": [
+        "https://www.menaramall.com/shops/monjouet",
+        "https://www.menaramall.com/en/shops/monjouet",
+        "https://www.menaramall.com/contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official mall lists no direct phone or floor, stock and prices not claimed."
+      ]
     }
   ]
 }

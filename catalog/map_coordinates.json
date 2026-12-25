@@ -1035,5 +1035,45 @@
     ],
     "source": "Named OSM cinema node April 2026 matches official street, telephone, email and domain. Cinema building point, not asserted entrance.",
     "verifiedDate": "2026-12-25"
+  },
+  "Grand Plaza Marrakech": {
+    "coordinates": [
+      31.62952,
+      -8.01624
+    ],
+    "source": "Named OSM hotel node on Avenue Mohammed VI, opposite station and Théâtre Royal, matches hotel’s official intersection. Property center.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Café de la Gare Marrakech": {
+    "coordinates": [
+      31.62952,
+      -8.01624
+    ],
+    "source": "Tourism board confirms Café de la Gare inside Grand Plaza at named intersection; verified shared hotel marker, not individual door.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Bowling Marrakech Grand Plaza": {
+    "coordinates": [
+      31.62952,
+      -8.01624
+    ],
+    "source": "Hotel official leisure page and bowling flyer confirm same complex. Shared verified property marker.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Carrefour Market Menara Mall": {
+    "coordinates": [
+      31.6186366,
+      -8.0092535
+    ],
+    "source": "Official mall directory lists supermarket on ground floor; shared property marker, not exact entrance.",
+    "verifiedDate": "2026-12-25"
+  },
+  "MonJouet Menara Mall": {
+    "coordinates": [
+      31.6186366,
+      -8.0092535
+    ],
+    "source": "Official mall directory lists store inside shopping gallery; shared verified property pin, no indoor unit.",
+    "verifiedDate": "2026-12-25"
   }
 }
