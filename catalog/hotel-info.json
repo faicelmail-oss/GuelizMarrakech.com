@@ -1753,5 +1753,125 @@
         "Le Saadi, Jardin d’Hiver, Autour de la Piscine"
       ]
     }
+  },
+  "hivernage-hotel-spa": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://www.hivernage-hotel.com/",
+      "https://www.hivernage-hotel.com/faqs/",
+      "https://www.hivernage-hotel.com/hotel-spa-marrakech/",
+      "https://www.visitmarrakech.com/fr/hebergements/hivernage-hotel-spa"
+    ],
+    "facts": {
+      "room": [
+        "Doubles, lits jumeaux et suites",
+        "Double and twin rooms and suites",
+        "غرف مزدوجة وبسريرين وأجنحة",
+        "Dobles, twin y suites"
+      ],
+      "pool": [
+        "Piscine",
+        "Swimming pool",
+        "مسبح",
+        "Piscina"
+      ],
+      "breakfast": [
+        "Buffet",
+        "Buffet",
+        "بوفيه",
+        "Bufé"
+      ],
+      "food": [
+        "La Table du Marché et sa boutique",
+        "La Table du Marché and its bakery",
+        "La Table du Marché والمحل التابع له",
+        "La Table du Marché y su tienda"
+      ],
+      "spa": [
+        "Hammam, sauna, massages, bain à remous",
+        "Hammam, sauna, massages, whirlpool",
+        "حمام وساونا وتدليك وحوض استرخاء",
+        "Hammam, sauna, masajes e hidromasaje"
+      ],
+      "gym": [
+        "Salle de fitness",
+        "Fitness room",
+        "قاعة لياقة",
+        "Gimnasio"
+      ],
+      "parking": [
+        "Privé gratuit selon disponibilité",
+        "Free private parking subject to availability",
+        "خاص مجاني حسب التوفر",
+        "Privado gratuito según disponibilidad"
+      ],
+      "transfer": [
+        "Navette sur demande",
+        "Shuttle on request",
+        "نقل عند الطلب",
+        "Traslado bajo solicitud"
+      ]
+    }
+  },
+  "nobu-hotel-marrakech": {
+    "stars": 0,
+    "official": false,
+    "sources": [
+      "https://www.nobuhotels.com/marrakech/stay/amenities/",
+      "https://www.nobuhotels.com/marrakech/explore/faq/",
+      "https://www.visitmarrakech.com/en/stays/nobu-hotel",
+      "https://www.hilton.com/en/hotels/raknmlx-nobu-hotel-marrakech/hotel-location/"
+    ],
+    "facts": {
+      "room": [
+        "71 suites",
+        "71 suites",
+        "71 جناحاً",
+        "71 suites"
+      ],
+      "clock": [
+        "15:00 / 12:00",
+        "3 PM / noon",
+        "15:00 / 12:00",
+        "15:00 / 12:00"
+      ],
+      "food": [
+        "Nobu, Rooftop Garden",
+        "Nobu, Rooftop Garden",
+        "نوبو وروفتوب غاردن",
+        "Nobu, Rooftop Garden"
+      ],
+      "pool": [
+        "Piscines intérieure et en terrasse",
+        "Indoor and rooftop pools",
+        "مسابح داخلية وفوق السطح",
+        "Piscinas interior y en la azotea"
+      ],
+      "spa": [
+        "Pearl Spa, hammam, soins et sauna",
+        "Pearl Spa, hammam, treatments and sauna",
+        "سبا بيرل وحمام وعلاجات وساونا",
+        "Pearl Spa, hammam, tratamientos y sauna"
+      ],
+      "gym": [
+        "Fitness pour les résidents",
+        "Fitness for hotel guests",
+        "اللياقة لنزلاء الفندق",
+        "Gimnasio para huéspedes"
+      ],
+      "parking": [
+        "Privé gratuit",
+        "Free private parking",
+        "خاص مجاني",
+        "Privado gratuito"
+      ],
+      "transfer": [
+        "Transfert aéroport avec supplément",
+        "Airport transfer for a fee",
+        "نقل المطار مقابل رسوم",
+        "Traslado al aeropuerto de pago"
+      ]
+    }
   }
 }

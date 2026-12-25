@@ -1349,6 +1349,54 @@
       "source": "https://planetsport.ma/fr/pointsdevente; verified building-level position shared with existing anchor, not an individual unit.",
       "verifiedDate": "2026-12-25",
       "precision": "building"
+    },
+    "Comptoir Darna": {
+      "coordinates": [
+        31.62372,
+        -8.0031
+      ],
+      "source": "https://www.openstreetmap.org/node/3264548126 ; named OSM point with matching official website/phone/street, Mapcarta 31.62372,-8.00310.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Palais Jad Mahal": {
+      "coordinates": [
+        31.62201,
+        -8.00022
+      ],
+      "source": "https://www.openstreetmap.org/node/3265126973 ; named OSM venue with matching phone and official website. Other named entrance sources within 18 m.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Hivernage Hotel & Spa": {
+      "coordinates": [
+        31.62235,
+        -8.00129
+      ],
+      "source": "https://www.visitmarrakech.com/fr/hebergements/hivernage-hotel-spa ; CRT map link https://www.openstreetmap.org/?mlat=31.62235&mlon=-8.00129 matches OSM named hotel building 577202734 within 3 m.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Nobu Hotel Marrakech": {
+      "coordinates": [
+        31.6224,
+        -8.00064
+      ],
+      "source": "https://www.visitmarrakech.com/en/stays/nobu-hotel ; CRT official map link https://www.openstreetmap.org/?mlat=31.62240&mlon=-8.00064 ; hotel building location, confirmed operator address. Restaurant and rooftop share property location.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Nobu Restaurant Marrakech": {
+      "coordinates": [
+        31.6224,
+        -8.00064
+      ],
+      "source": "https://www.visitmarrakech.com/en/stays/nobu-hotel ; CRT official map link https://www.openstreetmap.org/?mlat=31.62240&mlon=-8.00064 ; hotel building location, confirmed operator address. Restaurant and rooftop share property location.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Rooftop Garden Nobu": {
+      "coordinates": [
+        31.6224,
+        -8.00064
+      ],
+      "source": "https://www.visitmarrakech.com/en/stays/nobu-hotel ; CRT official map link https://www.openstreetmap.org/?mlat=31.62240&mlon=-8.00064 ; hotel building location, confirmed operator address. Restaurant and rooftop share property location.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [

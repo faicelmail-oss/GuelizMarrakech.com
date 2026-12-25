@@ -3009,6 +3009,108 @@
       "gaps": [
         "Item stock and special holiday hours not guaranteed. Building-level map placement; individual unit coordinates not asserted."
       ]
+    },
+    {
+      "name": "Comptoir Darna",
+      "slug": "comptoir-darna",
+      "sourceUrls": [
+        "https://www.comptoirmarrakech.com/",
+        "https://www.comptoirmarrakech.com/en/faq",
+        "https://www.comptoirmarrakech.com/carte-restaurant",
+        "https://www.comptoirmarrakech.com/en/comptoir-darna-restaurant-marrakech-eat-dance.html",
+        "https://www.openstreetmap.org/node/3264548126",
+        "https://mapcarta.com/N3264548126"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Hours by distinct service; kitchen closes 00:30 weekdays. Special holiday menus, prices and performers require dated confirmation."
+      ]
+    },
+    {
+      "name": "Palais Jad Mahal",
+      "slug": "palais-jad-mahal",
+      "sourceUrls": [
+        "https://www.palaisjadmahal.com/fr",
+        "https://www.palaisjadmahal.com/fr/menu",
+        "https://www.palaisjadmahal.com/fr/contact",
+        "https://www.palaisjadmahal.com/fr/lounge-bar",
+        "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+        "https://www.openstreetmap.org/node/3265126973",
+        "https://mapcarta.com/N3265126973"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Festive menus dated Dec 25 and Dec 31 monitored separately; no permanent holiday prices or unverified artist names."
+      ]
+    },
+    {
+      "name": "Hivernage Hotel & Spa",
+      "slug": "hivernage-hotel-spa",
+      "sourceUrls": [
+        "https://www.hivernage-hotel.com/",
+        "https://www.hivernage-hotel.com/contactez-nous/",
+        "https://www.hivernage-hotel.com/faqs/",
+        "https://www.hivernage-hotel.com/hotel-spa-marrakech/",
+        "https://www.hivernage-hotel.com/restaurant-hivernage-marrakech/",
+        "https://www.visitmarrakech.com/fr/hebergements/hivernage-hotel-spa",
+        "https://www.openstreetmap.org/way/577202734"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Check-in/out conflicting booking channels not asserted; spa access and additional fees depend on booking."
+      ]
+    },
+    {
+      "name": "Nobu Hotel Marrakech",
+      "slug": "nobu-hotel-marrakech",
+      "sourceUrls": [
+        "https://www.nobuhotels.com/marrakech/",
+        "https://www.nobuhotels.com/marrakech/contact-us/",
+        "https://www.nobuhotels.com/marrakech/stay/amenities/",
+        "https://www.nobuhotels.com/marrakech/wellness/the-pearl-spa/",
+        "https://www.nobuhotels.com/marrakech/explore/faq/",
+        "https://www.visitmarrakech.com/en/stays/nobu-hotel",
+        "https://www.hilton.com/en/hotels/raknmlx-nobu-hotel-marrakech/hotel-location/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No government star classification confirmed from operator or CRT; omit star label. No guaranteed access or rates."
+      ]
+    },
+    {
+      "name": "Nobu Restaurant Marrakech",
+      "slug": "nobu-restaurant-marrakech",
+      "sourceUrls": [
+        "https://www.noburestaurants.com/nobu-marrakech/home",
+        "https://www.noburestaurants.com/nobu-marrakech/contact-and-hours",
+        "https://www.noburestaurants.com/nobu-marrakech/menus",
+        "https://www.nobuhotels.com/marrakech/dining/nobu-marrakech/",
+        "https://www.visitmarrakech.com/en/stays/nobu-hotel"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Conflicting official closing hours: no complete structured hours asserted. Dishes not guaranteed on holiday menu."
+      ]
+    },
+    {
+      "name": "Rooftop Garden Nobu",
+      "slug": "rooftop-garden-nobu",
+      "sourceUrls": [
+        "https://www.nobuhotels.com/marrakech/dining/rooftop-garden-restaurant-sushi-bar/",
+        "https://www.nobuhotels.com/marrakech/fr/dining/rooftop-garden-restaurant-sushi-bar/",
+        "https://www.nobuhotels.com/marrakech/contact-us/",
+        "https://www.visitmarrakech.com/en/stays/nobu-hotel"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Pool access for outsiders not confirmed; restaurant hours only used, bar hours inconsistent."
+      ]
     }
   ]
 }
