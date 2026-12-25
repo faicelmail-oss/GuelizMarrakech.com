@@ -1075,5 +1075,53 @@
     ],
     "source": "Official mall directory lists store inside shopping gallery; shared verified property pin, no indoor unit.",
     "verifiedDate": "2026-12-25"
+  },
+  "Ibis Marrakech Centre Gare": {
+    "coordinates": [
+      31.62975,
+      -8.018305
+    ],
+    "source": "Accor official hotel details explicitly publish this GPS point and station address.",
+    "verifiedDate": "2026-12-25"
+  },
+  "2Ciels Luxury Boutique Hotel & Spa": {
+    "coordinates": [
+      31.629268,
+      -8.008111
+    ],
+    "source": "Official 2Ciels contact page map marker declares latitude 31.629268 longitude -8.008111 at hotel address.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Patrón de la Mer Marrakech": {
+    "coordinates": [
+      31.6294416,
+      -8.0079952
+    ],
+    "source": "Restaurant official contact JSON-LD and named map link explicitly declare lat 31.6294416, lon -8.0079952, inside 2Ciels property.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Lola Sky Lounge Marrakech": {
+    "coordinates": [
+      31.629268,
+      -8.008111
+    ],
+    "source": "Hotel and restaurant official websites explicitly identify the rooftop lounge in 2Ciels; shared property marker, not separate entrance.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Europcar Marrakech Guéliz": {
+    "coordinates": [
+      31.6362438,
+      -8.0129458
+    ],
+    "source": "Morocco Europcar official branch RAKC01 links named map pin 31.6362438,-8.0129458, corroborated within 10 m by OSM node 2197609706 with same address and phone. Global Europcar schema 31.6363,-8.0134 is nearby rounded point; Morocco agency source most precise.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Polyclinique Les Narcisses": {
+    "coordinates": [
+      31.64024,
+      -8.01973
+    ],
+    "source": "Named OSM hospital building/way 339711680 near university and CHU Ibn Tofail, corroborated by official exact address in Camp El Ghoul and independent medical directory. Building point, not entrance.",
+    "verifiedDate": "2026-12-25"
   }
 }

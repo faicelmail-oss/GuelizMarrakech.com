@@ -59,7 +59,7 @@ def build(root,read,write):
    presets[code]={'slugs':[r['slug'] for r in rs],'kind':kind}
    data[mode].append({'label':label,'url':SEARCH[j]+'?'+urlencode({'q':query,'experience':code}),'count':len(rs),'items':[item(r,mode) for r in sample],'kind':kind})
   add(0,t[6],restaurant,foods)
-  for k in ['moroccan','french','italian','japanese','mediterranean','fusion','turkish','vietnamese','australian']:
+  for k in ['moroccan','french','italian','spanish','japanese','mediterranean','fusion','turkish','vietnamese','australian']:
    lab=idx['cuisines'][k][j]
    add(0,lab,restaurant+' '+(['international','international','عالمي','internacional'][j] if k=='fusion' else lab),[r for r in foods if k in r['cuisines']])
   add(0,catlabel('cafe'),['café','cafés','مقاهي','cafés'][j],cafes)

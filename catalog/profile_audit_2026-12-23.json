@@ -3773,6 +3773,95 @@
       "gaps": [
         "Official mall lists no direct phone or floor, stock and prices not claimed."
       ]
+    },
+    {
+      "name": "Ibis Marrakech Centre Gare",
+      "slug": "ibis-marrakech-centre-gare",
+      "sourceUrls": [
+        "https://all.accor.com/hotel/2034/index.fr.shtml",
+        "https://all.accor.com/hotel/2034/index.en.shtml"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No unverified hotel star classification, dynamic rates, or parking guarantee."
+      ]
+    },
+    {
+      "name": "2Ciels Luxury Boutique Hotel & Spa",
+      "slug": "2ciels-luxury-boutique-hotel-spa",
+      "sourceUrls": [
+        "https://2ciels.com/en/hotel/",
+        "https://2ciels.com/en/contact/",
+        "https://2ciels.com/en/room/charme-room-1/",
+        "https://2ciels.com/fr/restauration/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No star classification or room rate asserted."
+      ]
+    },
+    {
+      "name": "Patrón de la Mer Marrakech",
+      "slug": "patron-de-la-mer-marrakech",
+      "sourceUrls": [
+        "https://patrondelamer.com/",
+        "https://patrondelamer.com/contact/",
+        "https://patrondelamer.com/en/restaurant/",
+        "https://2ciels.com/fr/restauration/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Regular opening hours published by operator; no specific music or dinner-show date assumed."
+      ]
+    },
+    {
+      "name": "Lola Sky Lounge Marrakech",
+      "slug": "lola-sky-lounge-marrakech",
+      "sourceUrls": [
+        "https://patrondelamer.com/rooftop-marrakech/",
+        "https://2ciels.com/fr/restauration/",
+        "https://2ciels.com/en/contact/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No independently published complete lounge hours, no event date or price asserted. Phone from operator’s lounge page."
+      ]
+    },
+    {
+      "name": "Europcar Marrakech Guéliz",
+      "slug": "europcar-marrakech-gueliz",
+      "sourceUrls": [
+        "https://europcar.ma/agence/RAKC01",
+        "https://www.europcar.com/en-jo/places/car-rental-morocco/marrakech/marrakech",
+        "https://www.openstreetmap.org/node/2197609706",
+        "https://mapcarta.com/N2197609706"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Global website lists other hours; local Morocco branch explicitly shows split schedule and Sunday morning. No price or availability guarantee."
+      ]
+    },
+    {
+      "name": "Polyclinique Les Narcisses",
+      "slug": "polyclinique-les-narcisses",
+      "sourceUrls": [
+        "https://www.polycliniquelesnarcisses.com/",
+        "https://www.polycliniquelesnarcisses.com/contact/",
+        "https://www.polycliniquelesnarcisses.com/nos-centres-polyclinique-les-narcisses-a-marrakech/",
+        "https://www.openstreetmap.org/way/339711680",
+        "https://mapcarta.com/W339711680",
+        "https://rdvmedical.ma/vitrines/polyclinique-les-narcisses"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No clinical outcomes, prices, insurance acceptance, department-specific schedule, emergency response guarantees or advice asserted. Official contact number verified."
+      ]
     }
   ]
 }

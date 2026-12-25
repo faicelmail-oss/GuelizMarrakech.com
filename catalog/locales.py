@@ -134,3 +134,5 @@ T['icecream']=('food','IceCreamShop','Glacier|Ice cream shop|محل آيس كر�
 T['toyshop']=('shop','Store','Magasin de jeux et jouets|Toy and game store|متجر ألعاب|Juguetería','Jouets • jeux de société • éveil|Toys • board games • early learning|ألعاب • ألعاب جماعية • تنمية المهارات|Juguetes • juegos de mesa • estimulación')
 T['familyentertainment']=('culture','AmusementPark','Loisirs en famille|Family entertainment center|فضاء ترفيه عائلي|Centro de ocio familiar','Jeux et attractions • activités en famille|Games and attractions • family activities|ألعاب وأنشطة عائلية|Juegos y atracciones • actividades familiares')
 T['culturalcenter']=('culture','CivicStructure','Centre culturel|Cultural center|مركز ثقافي|Centro cultural','Parcours • théâtre • expositions|Experiences • theater • exhibitions|مسارات • مسرح • معارض|Recorridos • teatro • exposiciones')
+
+T['spanish']=('food','Restaurant','Restaurant espagnol|Spanish restaurant|مطعم إسباني|Restaurante español','Cuisine espagnole|Spanish cuisine|المطبخ الإسباني|Cocina española')
