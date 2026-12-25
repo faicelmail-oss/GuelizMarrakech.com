@@ -106,8 +106,18 @@ def protected(f):
 def place_ok(p):return p in PLACES
 from correction import install as install_correction
 install_correction(app, db, PLACES, csrf, rate, fail, SITE)
-def send_verification(email,code):
- data=json.dumps({'from':EMAIL_FROM,'to':[email],'subject':'Guéliz Marrakech — Verify your account','text':f'Guéliz Marrakech\nVerification code / Code de confirmation / رمز التحقق / Código de verificación: {code}\nValid for 15 minutes. If you did not request this, ignore this message.'}).encode()
+def send_verification(email,code,lang='en',purpose='verify'):
+ locales={'fr':('/', 'Vérifiez votre adresse e-mail','Vérifier mon adresse','Réinitialisez votre mot de passe','Réinitialiser mon mot de passe','Lien valable 15 minutes. Si vous n’êtes pas à l’origine de cette demande, ignorez ce message.'),
+ 'en':('/en/','Verify your account','Verify my email','Reset your password','Reset my password','Valid for 15 minutes. If you did not request this, ignore this message.'),
+ 'ar':('/ar/','تأكيد بريدك الإلكتروني','تأكيد بريدي الإلكتروني','إعادة تعيين كلمة المرور','إعادة تعيين كلمة المرور','الرابط صالح لمدة 15 دقيقة. إذا لم تطلب ذلك، فتجاهل الرسالة.'),
+ 'es':('/es/','Verifica tu correo','Verificar mi correo','Restablece tu contraseña','Restablecer mi contraseña','Válido durante 15 minutos. Si no lo solicitaste, ignora este mensaje.')}
+ path,verify_title,verify_cta,reset_title,reset_cta,foot=locales.get(lang,locales['en'])
+ title,cta=(reset_title,reset_cta) if purpose=='reset' else (verify_title,verify_cta)
+ url=SITE+path+'#'+('reset-password' if purpose=='reset' else 'verify-email')+'='+code
+ fallback='' if purpose=='reset' else f'\nVerification code / Code de confirmation / رمز التحقق / Código de verificación: {code}'
+ html_fallback='' if purpose=='reset' else f'<p style="font-size:15px">Verification code / Code de confirmation / رمز التحقق / Código de verificación: <strong>{code}</strong></p>'
+ html_body=f'<div style="font:16px Arial,sans-serif;color:#192725;max-width:560px;margin:32px auto;padding:24px;border:1px solid #e2e6e2"><h1 style="font-size:28px;letter-spacing:-1px">guéliz<span style="color:#f44a36">.</span></h1><h2 style="font-size:22px">{title}</h2><p><a href="{url}" style="display:inline-block;background:#24574e;color:#fff;text-decoration:none;padding:14px 22px;border-radius:6px;font-weight:bold">{cta}</a></p>{html_fallback}<p style="font-size:14px;color:#52615c">{foot}</p></div>'
+ data=json.dumps({'from':EMAIL_FROM,'to':[email],'subject':'Guéliz Marrakech — '+title,'text':f'Guéliz Marrakech\n{cta}: {url}{fallback}\n{foot}','html':html_body}).encode()
  req=urllib.request.Request('https://api.resend.com/emails',data=data,headers={'Authorization':'Bearer '+EMAIL_KEY,'Content-Type':'application/json','User-Agent':'GuelizMarrakech/1.0'},method='POST')
  try:
   with urllib.request.urlopen(req,timeout=15) as res:res.read()
@@ -203,7 +213,9 @@ def get_session():
 @app.post('/api/auth/register')
 def register():
  data=request.get_json(silent=True) or {};method=data.get('method',MODE)
- if method=='username':return register_username()
+ if method=='username':
+  if 'email' in auth_methods():return fail('method_unavailable',503)
+  return register_username()
  if method=='email':return register_email(data)
  return fail('method_unavailable',503)
 @app.post('/api/auth/login')

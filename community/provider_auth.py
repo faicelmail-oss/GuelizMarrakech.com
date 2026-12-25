@@ -20,6 +20,12 @@ CREATE TABLE IF NOT EXISTS pending_email_signup (
  password_hash text NOT NULL, code_hash text NOT NULL, expires timestamptz NOT NULL
 );
 CREATE INDEX IF NOT EXISTS pending_email_expiry ON pending_email_signup(expires);
+CREATE TABLE IF NOT EXISTS email_password_reset (
+ member_id bigint PRIMARY KEY REFERENCES member ON DELETE CASCADE,
+ token_hash text NOT NULL UNIQUE,
+ expires timestamptz NOT NULL
+);
+CREATE INDEX IF NOT EXISTS email_password_reset_expiry ON email_password_reset(expires);
 """
 LANG_HOME = {'fr':'/', 'en':'/en/', 'ar':'/ar/', 'es':'/es/'}
 
@@ -61,7 +67,7 @@ def install(app, *, db, rate, fail, csrf, login_member, new_recovery,
    exists=c.execute('SELECT id FROM member WHERE email=%s',(email,)).fetchone()
    if exists: return fail('unavailable',409)
    c.execute("INSERT INTO pending_email_signup VALUES(%s,%s,%s,%s,%s,now()+interval '15 minutes')",(ticket_hash,email,name,generate_password_hash(pw),digest(ticket+code)))
-  try: send_verification(email,code)
+  try: send_verification(email,code,data.get('lang','en'))
   except Exception:
    with db() as c: c.execute('DELETE FROM pending_email_signup WHERE ticket_hash=%s',(ticket_hash,))
    return fail('delivery_unavailable',503)
@@ -101,6 +107,38 @@ def install(app, *, db, rate, fail, csrf, login_member, new_recovery,
    row=c.execute('UPDATE member SET password=%s,recovery_hash=%s,session_version=session_version+1 WHERE email=%s AND recovery_hash=%s AND verified=true RETURNING *',(generate_password_hash(pw),recovery_digest(replacement),email,recovery_digest(code))).fetchone()
   if not row:return fail('invalid',401)
   return login_member(row,replacement)
+
+ @app.post('/api/auth/email-reset/request')
+ def request_email_reset():
+  if not email_enabled():return fail('method_unavailable',503)
+  data=request.get_json(silent=True) or {};email=normalize(data)
+  if not email_valid(email):return fail('invalid')
+  if not rate('email-reset-ip:'+request.remote_addr,12) or not rate('email-reset-address:'+email,4):return fail('rate',429)
+  token=secrets.token_urlsafe(32)
+  with db() as c:
+   row=c.execute('SELECT id FROM member WHERE email=%s AND verified=true',(email,)).fetchone()
+   c.execute('DELETE FROM email_password_reset WHERE expires<now()')
+   if row:c.execute("INSERT INTO email_password_reset(member_id,token_hash,expires) VALUES(%s,%s,now()+interval '15 minutes') ON CONFLICT(member_id) DO UPDATE SET token_hash=EXCLUDED.token_hash,expires=EXCLUDED.expires",(row['id'],digest(token)))
+  if row:
+   try:send_verification(email,token,data.get('lang','en'),'reset')
+   except Exception:
+    with db() as c:c.execute('DELETE FROM email_password_reset WHERE token_hash=%s',(digest(token),))
+  # Identical response whether or not an account exists.
+  return jsonify(ok=True)
+
+ @app.post('/api/auth/email-reset/complete')
+ def complete_email_reset():
+  if not email_enabled():return fail('method_unavailable',503)
+  data=request.get_json(silent=True) or {};token=str(data.get('token',''));pw=str(data.get('password',''))
+  if not re.fullmatch(r'[A-Za-z0-9_-]{43}',token) or not 12<=len(pw)<=128:return fail('invalid')
+  if not rate('email-reset-complete:'+request.remote_addr,20):return fail('rate',429)
+  newcode=new_recovery()
+  with db() as c:
+   row=c.execute('DELETE FROM email_password_reset WHERE token_hash=%s AND expires>now() RETURNING member_id',(digest(token),)).fetchone()
+   if not row:return fail('invalid',401)
+   m=c.execute('UPDATE member SET password=%s,recovery_hash=%s,session_version=session_version+1 WHERE id=%s AND verified=true RETURNING *',(generate_password_hash(pw),recovery_digest(newcode),row['member_id'])).fetchone()
+  if not m:return fail('invalid',401)
+  return login_member(m,newcode)
 
  from authlib.integrations.flask_client import OAuth
  oauth=OAuth(app)
