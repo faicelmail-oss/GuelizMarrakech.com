@@ -36,7 +36,7 @@ window.GuelizDistrict=(()=>{
  function start(useFlat=false){const el=document.getElementById('map');if(!window.L){el.textContent=el.dataset.unavailable;return}if(map){resizeObserver?.disconnect();map.remove();el.replaceChildren()}flat=useFlat;geographyReady=flat;const b=flat?L.latLngBounds([31.615,-8.041],[31.652,-7.986]):L.latLngBounds(bounds);
  map=L.map(el,{crs:flat?L.CRS.EPSG3857:L.CRS.Simple,minZoom:flat?10:-7,maxZoom:flat?21:4,zoomSnap:0,zoomDelta:.75,scrollWheelZoom:false,maxBounds:b,maxBoundsViscosity:1,zoomControl:true,attributionControl:false});
  let fitZoom=map.getBoundsZoom(b,true);
- const initialCenter=flat?[31.6348,-8.0115]:project([31.6348,-8.0115]),initialOffset=1.02;
+ const initialCenter=flat?[31.6348,-8.0115]:project([31.6348,-8.0115]),initialOffset=1.77;
  map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);map.setView(initialCenter,fitZoom+initialOffset,{animate:false,reset:true});
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>';
  // Credits remain accessible on the map in compliance with both data licenses.

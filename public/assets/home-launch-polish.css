@@ -151,3 +151,15 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
  .hd-home .district-hero .district-panel{align-self:stretch;display:flex;flex-direction:column;min-height:0}
  .hd-home .district-hero .district-panel #map{height:0;flex:1 1 0;min-height:290px;width:100%}
 }
+
+/* A broader architectural illustration and a shorter, accessible search box. */
+.hd-home .illustrated-hero .hero-autocomplete{margin-block:3px 4px}
+.hd-home .illustrated-hero .hero-autocomplete label{margin-bottom:5px}
+.hd-home .illustrated-hero .hero-search-field input{padding:7px 12px;min-height:40px;line-height:1.35;box-sizing:border-box}
+.hd-home .illustrated-hero .hero-search-field button{width:44px}
+@media(min-width:651px){
+ .hd-home .illustrated-hero .district-landmark-art img{height:auto;max-height:360px;width:100%;object-fit:contain;object-position:center bottom}
+}
+@media(max-width:650px){
+ .hd-home .illustrated-hero .district-landmark-art img{max-height:300px}
+}
