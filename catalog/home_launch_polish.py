@@ -24,6 +24,11 @@ def build(root,read,write,indexed,hub):
   hero=re.sub(r'<div class="district-foot"[^>]*>.*?</div>','',hero,count=1,flags=re.S)
   form=f'<form class="hero-autocomplete" action="{PATHS[j]}" method="get" role="search"><label for="query">{e(l[0])}</label><div class="hero-search-field"><input id="query" name="q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="home-suggestions" autocomplete="off" placeholder="{e(l[1])}" required maxlength="240"><button type="submit" aria-label="{e(l[2])}"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button></div><div id="home-suggestions" role="listbox" hidden></div></form>'
   hero=hero.replace('<figure class="district-landmark-art">',form+'<figure class="district-landmark-art">',1)
+  # Required licensed-data credits: adjacent to the interactive map, not over the illustration.
+  credits='<span class="district-adjacent-credits">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a></span>'
+  hero=hero.replace('</h2></div></div><div id="district-filters">','</h2></div>'+credits+'</div><div id="district-filters">',1)
+  assert 'district-adjacent-credits' in hero
+
   s=s.replace(m[0],hero,1)
   s=re.sub(r'<section class="smart-home hd-search">.*?</section>','',s,count=1,flags=re.S)
   # Remove only redundant homepage listing. Crawlable full catalogue remains linked.
@@ -68,7 +73,7 @@ function renderSpots(){const term=normalizeHome($('#query').value).trim();const 
 function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#query').dispatchEvent(new Event('input'));if(scroll)$('#map').scrollIntoView({behavior:'smooth'});}
 """,s,count=1,flags=re.S)
   s=s.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop')?.addEventListener('click',()=>{$('#query').focus();$('#query').scrollIntoView({block:'center',behavior:'smooth'})})")
-  s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=herozoom8"')
+  s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=herozoom9"')
   s=s.replace('</head>','<link rel="preload" as="image" href="/assets/district-map.webp?v=fullhero3"></head>',1)
   s=s.replace('</body>',f'<script type="application/json" id="home-search-labels">{json.dumps([l[15],DIR[j]],ensure_ascii=False)}</script><script defer src="/assets/home-autocomplete.js?v=1"></script></body>',1)
   write(u,s)
@@ -101,7 +106,7 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   legal=''.join(a(ROUTES[k][j],TITLES[k][j]) for k in ('legal','privacy','terms','cookies'))
   languages=''.join(a(x,l) for x,l in zip(HOME,['Français','English','العربية','Español']))
   body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p><div class="institutional-about">{a(ABOUT[j],menu[0])}</div></div><div><strong>{e(menu[1])}</strong>{a(cp+"#business",menu[4])}{a(cp+"#business",menu[5])}{a(cp+"#content",menu[6])}</div><div><strong>{e(menu[2])}</strong>{a(cp,menu[7])}{a(cp+"#content",menu[8])}{a(cp+"#privacy",menu[9])}</div><div><strong>{e(menu[3])}</strong>{legal}</div></div><div class="institutional-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span><nav aria-label="{e(menu[10])}">{languages}</nav></div></div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=14"></head>',1)
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=15"></head>',1)
   s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
   # Any legacy credits URL is redirected to the legal notice, where required license information remains.
   for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')

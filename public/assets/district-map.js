@@ -39,19 +39,9 @@ window.GuelizDistrict=(()=>{
  const initialCenter=flat?[31.6348,-8.0115]:project([31.6348,-8.0115]),initialOffset=1.77;
  map.setMinZoom(fitZoom);map.setMaxZoom(fitZoom+3);map.setView(initialCenter,fitZoom+initialOffset,{animate:false,reset:true});
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>';
- // Credits remain accessible on the map in compliance with both data licenses.
- // Show the required attribution for at least five seconds once the image is visible;
- // then collapse it to a small information control, unless the reader is interacting.
- const creditControl=L.control({position:'bottomright'});let creditBox;
- creditControl.onAdd=()=>{creditBox=document.createElement('details');creditBox.className='district-map-credits';creditBox.open=true;
-  const labels={fr:'Crédits de la carte',en:'Map credits',ar:'مصادر الخريطة',es:'Créditos del mapa'},label=labels[document.documentElement.lang.slice(0,2)]||labels.en;
-  const summary=document.createElement('summary');summary.setAttribute('aria-label',label);summary.title=label;summary.innerHTML='<span aria-hidden="true">i</span>';
-  const links=document.createElement('div');links.className='district-credit-links';links.innerHTML=attribution;
-  creditBox.append(summary,links);L.DomEvent.disableClickPropagation(creditBox);L.DomEvent.disableScrollPropagation(creditBox);return creditBox;};
- creditControl.addTo(map);
- function collapseCredit(){setTimeout(()=>{if(creditBox?.isConnected&&!creditBox.matches(':hover')&&!creditBox.contains(document.activeElement))creditBox.open=false;},5000)}
- if(flat){L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,maxZoom:21}).addTo(map);collapseCredit();}
- else{const im=L.imageOverlay('/assets/district-map.webp?v=fullhero3',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('load',()=>{geographyReady=true;render();collapseCredit()});im.on('error',()=>{geographyReady=false;el.setAttribute('aria-label',el.dataset.unavailable);})}
+ // The rendered map has its linked data credits immediately adjacent in the panel header.
+ if(flat){L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,maxZoom:21}).addTo(map);}
+ else{const im=L.imageOverlay('/assets/district-map.webp?v=fullhero3',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('load',()=>{geographyReady=true;render()});im.on('error',()=>{geographyReady=false;el.setAttribute('aria-label',el.dataset.unavailable);})}
  layer=L.layerGroup().addTo(map);map.on('zoomend',render);render();
  // The hero width changes after fonts/images and the scrollbar settle. Refit the exact
  // geographic image at its overview zoom, rather than preserving a stale pixel origin.

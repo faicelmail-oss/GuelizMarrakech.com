@@ -163,3 +163,8 @@ html[dir=rtl] .hd-home .quicknav.city-signs .city-sign-copy strong,html[dir=rtl]
 @media(max-width:650px){
  .hd-home .illustrated-hero .district-landmark-art img{max-height:300px}
 }
+
+/* Map data attribution in the header alongside the map, never over the artwork. */
+.hd-home .district-head{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+.hd-home .district-adjacent-credits{font-size:11px;line-height:1.35;color:#46534a;direction:ltr;unicode-bidi:isolate}
+.hd-home .district-adjacent-credits a{color:inherit;text-decoration:underline;text-underline-offset:2px}
