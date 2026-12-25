@@ -546,7 +546,7 @@ for u in indexed:
   qhtml='<section id="business-questions" class="information-section"><div class="section-head"><h2>'+question_title+'</h2></div><div id="business-qa-content" aria-live="polite"></div></section>'
   s=s.replace('<section id="reviews"',qhtml+'<section id="reviews"',1)
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=1"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
