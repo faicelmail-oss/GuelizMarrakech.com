@@ -32,12 +32,12 @@ def build(OUT,ORIGIN,read,write,indexed):
             s=re.sub(r'<meta (?:property|name)="(?:og:|twitter:)[^"]*"[^>]*>','',s,flags=re.I)
             s=re.sub(r'<script type="application/ld\+json">.*?</script>','',s,flags=re.S)
             s=re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>','',s,flags=re.I)
-            s=s.replace('</head>',f'<meta name="robots" content="noindex,nofollow,noarchive"><link rel="canonical" href="{ORIGIN}{route}"><link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
+            s=s.replace('</head>',f'<meta name="robots" content="noindex,nofollow,noarchive"><link rel="canonical" href="{ORIGIN}{route}"><link rel="stylesheet" href="/assets/account-portal.css?v=2"><link rel="stylesheet" href="/assets/review-experience.css?v=1"></head>',1)
             # Localized language switch links on private pages lead to equivalent account route, not a contact page.
             for other,paths in routes.items():
                 contact=CONTACT[other]
                 s=s.replace(f'href="{contact}" hreflang="{other}"',f'href="{paths[k]}" hreflang="{other}"')
-            s=s.replace('</body>','<script src="/assets/account-portal.js?v=2" defer></script></body>',1)
+            s=s.replace('</body>','<script src="/assets/review-experience.js?v=1" defer></script><script src="/assets/account-portal.js?v=3" defer></script></body>',1)
             write(route,s)
             assert 'noindex,nofollow,noarchive' in s and 'data-account-page' in s
     print('Generated 20 private account pages, excluded from the public sitemap.')

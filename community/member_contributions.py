@@ -6,6 +6,7 @@ import io
 import re
 import secrets
 from flask import request, jsonify, send_file
+from review_details import payload as review_payload, decode as decode_review, Invalid as InvalidReview
 
 # Existing reviews keep their data; all new/revised reviews receive a fresh nonce.
 SCHEMA = "ALTER TABLE reviews ADD COLUMN IF NOT EXISTS revision text NOT NULL DEFAULT '';"
@@ -24,17 +25,12 @@ def install(app, db, protected, fail, rate, PLACES):
  def edit_review(m,p):
   if not valid_place(p):return fail('not_found',404)
   if not own_mutation(m):return fail('rate',429)
-  data=request.get_json(silent=True)
-  if not isinstance(data,dict):return fail('invalid')
-  body=data.get('text','');rec=data.get('recommend')
-  if not isinstance(body,str):return fail('invalid')
-  body=body.strip()
-  if not 20<=len(body)<=2000 or '\x00' in body or rec not in ('yes','no'):return fail('invalid')
+  try:body,rec,details=review_payload(request.get_json(silent=True),p)
+  except InvalidReview:return fail('invalid')
   with db() as c:
-   # Never create a new contribution on an edit endpoint, and match the current owner.
-   row=c.execute("UPDATE reviews SET body=%s,recommend=%s,status='pending',created=now(),revision=%s WHERE member_id=%s AND place=%s RETURNING body,recommend,status,to_char(created,'YYYY-MM-DD') date",(body,rec=='yes',secrets.token_urlsafe(24),m['id'],p)).fetchone()
+   row=c.execute("UPDATE reviews SET body=%s,recommend=%s,status='pending',created=now(),revision=%s,details=%s WHERE member_id=%s AND place=%s RETURNING body,recommend,status,details,to_char(created,'YYYY-MM-DD') date",(body,rec,secrets.token_urlsafe(24),details,m['id'],p)).fetchone()
   if not row:return fail('not_found',404)
-  return jsonify(ok=True,review=dict(row,slug=p,name=PLACES[p]))
+  return jsonify(ok=True,review=dict(decode_review(row,p),slug=p,name=PLACES[p]))
 
  @app.post('/api/me/reviews/<p>/delete')
  @protected

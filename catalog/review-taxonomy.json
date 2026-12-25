@@ -1,0 +1,724 @@
+{
+  "labels": {
+    "food": [
+      "Cuisine",
+      "Food",
+      "الأكل",
+      "Comida"
+    ],
+    "drink": [
+      "Boissons",
+      "Drinks",
+      "المشروبات",
+      "Bebidas"
+    ],
+    "service": [
+      "Service",
+      "Service",
+      "الخدمة",
+      "Servicio"
+    ],
+    "atmosphere": [
+      "Ambiance",
+      "Atmosphere",
+      "الأجواء",
+      "Ambiente"
+    ],
+    "value": [
+      "Rapport qualité-prix",
+      "Value for money",
+      "القيمة مقابل السعر",
+      "Relación calidad-precio"
+    ],
+    "room": [
+      "Chambre",
+      "Room",
+      "الغرفة",
+      "Habitación"
+    ],
+    "cleanliness": [
+      "Propreté",
+      "Cleanliness",
+      "النظافة",
+      "Limpieza"
+    ],
+    "location": [
+      "Emplacement",
+      "Location",
+      "الموقع",
+      "Ubicación"
+    ],
+    "comfort": [
+      "Confort",
+      "Comfort",
+      "الراحة",
+      "Comodidad"
+    ],
+    "music": [
+      "Musique et programmation",
+      "Music and entertainment",
+      "الموسيقى والبرنامج",
+      "Música y programación"
+    ],
+    "selection": [
+      "Choix proposé",
+      "Selection",
+      "الاختيار المتاح",
+      "Selección"
+    ],
+    "quality": [
+      "Qualité des produits",
+      "Product quality",
+      "جودة المنتجات",
+      "Calidad de productos"
+    ],
+    "advice": [
+      "Conseils et accueil",
+      "Help and advice",
+      "النصيحة والاستقبال",
+      "Atención y asesoramiento"
+    ],
+    "experience": [
+      "Expérience proposée",
+      "Experience",
+      "التجربة",
+      "Experiencia"
+    ],
+    "programme": [
+      "Programmation",
+      "Program",
+      "البرنامج",
+      "Programación"
+    ],
+    "access": [
+      "Accès et organisation",
+      "Access and organization",
+      "سهولة الوصول والتنظيم",
+      "Acceso y organización"
+    ],
+    "welcome": [
+      "Accueil",
+      "Welcome",
+      "الاستقبال",
+      "Atención"
+    ],
+    "clarity": [
+      "Clarté des informations",
+      "Clarity of information",
+      "وضوح المعلومات",
+      "Claridad de la información"
+    ],
+    "waiting": [
+      "Temps d’attente",
+      "Waiting time",
+      "مدة الانتظار",
+      "Tiempo de espera"
+    ],
+    "facilities": [
+      "Équipements",
+      "Facilities",
+      "المرافق",
+      "Instalaciones"
+    ],
+    "communication": [
+      "Communication",
+      "Communication",
+      "التواصل",
+      "Comunicación"
+    ],
+    "reliability": [
+      "Fiabilité du service",
+      "Reliability",
+      "موثوقية الخدمة",
+      "Fiabilidad del servicio"
+    ],
+    "professionalism": [
+      "Professionnalisme",
+      "Professionalism",
+      "المهنية",
+      "Profesionalidad"
+    ],
+    "workspace": [
+      "Espace de travail",
+      "Workspace",
+      "فضاء العمل",
+      "Espacio de trabajo"
+    ],
+    "internet": [
+      "Connexion internet",
+      "Internet connection",
+      "الاتصال بالإنترنت",
+      "Conexión a Internet"
+    ],
+    "equipment": [
+      "Matériel et équipements",
+      "Equipment",
+      "المعدات والتجهيزات",
+      "Equipamiento"
+    ],
+    "wayfinding": [
+      "Orientation sur place",
+      "Wayfinding",
+      "التوجيه في المكان",
+      "Orientación"
+    ],
+    "interest": [
+      "Intérêt du lieu",
+      "Interest of the place",
+      "أهمية المكان",
+      "Interés del lugar"
+    ],
+    "dining": [
+      "Sur place",
+      "Dined in",
+      "تناول الطعام في المكان",
+      "En el local"
+    ],
+    "takeaway": [
+      "À emporter",
+      "Takeout",
+      "طلب سفري",
+      "Para llevar"
+    ],
+    "delivery": [
+      "Livraison",
+      "Delivery",
+      "التوصيل",
+      "A domicilio"
+    ],
+    "breakfast": [
+      "Petit-déjeuner",
+      "Breakfast",
+      "فطور",
+      "Desayuno"
+    ],
+    "lunch": [
+      "Déjeuner",
+      "Lunch",
+      "غداء",
+      "Almuerzo"
+    ],
+    "dinner": [
+      "Dîner",
+      "Dinner",
+      "عشاء",
+      "Cena"
+    ],
+    "coffee": [
+      "Pause café",
+      "Coffee break",
+      "استراحة قهوة",
+      "Pausa de café"
+    ],
+    "leisure": [
+      "Séjour loisirs",
+      "Leisure stay",
+      "إقامة سياحية",
+      "Estancia de ocio"
+    ],
+    "work": [
+      "Déplacement professionnel",
+      "Business stay",
+      "إقامة عمل",
+      "Viaje de trabajo"
+    ],
+    "family": [
+      "En famille",
+      "Family visit",
+      "زيارة عائلية",
+      "En familia"
+    ],
+    "friends": [
+      "Entre amis",
+      "With friends",
+      "مع الأصدقاء",
+      "Con amigos"
+    ],
+    "solo": [
+      "En solo",
+      "Solo visit",
+      "زيارة فردية",
+      "En solitario"
+    ],
+    "couple": [
+      "En couple",
+      "As a couple",
+      "مع الشريك",
+      "En pareja"
+    ],
+    "concert": [
+      "Concert ou spectacle",
+      "Live show",
+      "حفل أو عرض",
+      "Concierto o espectáculo"
+    ],
+    "nightout": [
+      "Soirée",
+      "Night out",
+      "سهرة",
+      "Salida nocturna"
+    ],
+    "purchase": [
+      "Achat",
+      "Purchase",
+      "شراء",
+      "Compra"
+    ],
+    "browse": [
+      "Découverte",
+      "Browsing",
+      "استكشاف",
+      "Mirar productos"
+    ],
+    "appointment": [
+      "Sur rendez-vous",
+      "Appointment",
+      "موعد مسبق",
+      "Con cita"
+    ],
+    "walkin": [
+      "Sans rendez-vous",
+      "Walk-in",
+      "دون موعد",
+      "Sin cita"
+    ],
+    "visit": [
+      "Visite",
+      "Visit",
+      "زيارة",
+      "Visita"
+    ],
+    "event": [
+      "Événement",
+      "Event",
+      "فعالية",
+      "Evento"
+    ],
+    "workday": [
+      "Journée de travail",
+      "Workday",
+      "يوم عمل",
+      "Jornada de trabajo"
+    ],
+    "meeting": [
+      "Réunion",
+      "Meeting",
+      "اجتماع",
+      "Reunión"
+    ],
+    "training": [
+      "Entraînement",
+      "Workout",
+      "تدريب",
+      "Entrenamiento"
+    ],
+    "treatment": [
+      "Soin ou prestation",
+      "Treatment or service",
+      "جلسة عناية أو خدمة",
+      "Tratamiento o servicio"
+    ],
+    "enquiry": [
+      "Renseignement",
+      "Inquiry",
+      "استفسار",
+      "Consulta"
+    ],
+    "viewing": [
+      "Visite d’un bien",
+      "Property viewing",
+      "زيارة عقار",
+      "Visita a un inmueble"
+    ],
+    "transaction": [
+      "Démarche ou achat",
+      "Transaction or purchase",
+      "معاملة أو شراء",
+      "Trámite o compra"
+    ]
+  },
+  "groups": {
+    "restaurant": {
+      "types": [
+        "moroccan",
+        "french",
+        "socialrestaurant",
+        "bistrot",
+        "brasserie",
+        "italian",
+        "fusion",
+        "restaurantlounge",
+        "restaurantbar",
+        "dinnershow",
+        "japanese",
+        "mediterranean",
+        "farmtotable",
+        "australian",
+        "turkish",
+        "vietnamese",
+        "rotisserie"
+      ],
+      "aspects": [
+        "food",
+        "service",
+        "atmosphere",
+        "value"
+      ],
+      "contexts": [
+        "lunch",
+        "dinner",
+        "breakfast",
+        "dining",
+        "takeaway",
+        "delivery",
+        "family",
+        "friends",
+        "couple",
+        "solo"
+      ],
+      "prompt": [
+        "Qu’avez-vous commandé ? Parlez des plats, de l’accueil et de l’ambiance.",
+        "What did you order? Tell us about the food, service, and atmosphere.",
+        "ماذا طلبت؟ أخبرنا عن الأكل والخدمة والأجواء.",
+        "¿Qué pediste? Cuéntanos cómo fueron la comida, el servicio y el ambiente."
+      ]
+    },
+    "cafe": {
+      "types": [
+        "cafe",
+        "bakerycafe",
+        "bakery",
+        "chocolatier",
+        "coffeeboutique",
+        "floristcafe"
+      ],
+      "aspects": [
+        "food",
+        "drink",
+        "service",
+        "atmosphere",
+        "value"
+      ],
+      "contexts": [
+        "coffee",
+        "breakfast",
+        "lunch",
+        "dining",
+        "takeaway",
+        "friends",
+        "solo"
+      ],
+      "prompt": [
+        "Qu’avez-vous pris ? Comment était l’accueil ou l’espace pour se retrouver ?",
+        "What did you have? How was the service or the space for meeting up?",
+        "ماذا تناولت؟ كيف كان الاستقبال والمكان؟",
+        "¿Qué tomaste? ¿Cómo fue la atención o el espacio?"
+      ]
+    },
+    "hotel": {
+      "types": [
+        "hotel",
+        "hotelspa",
+        "boutiquehotel",
+        "aparthotel"
+      ],
+      "aspects": [
+        "room",
+        "cleanliness",
+        "service",
+        "comfort",
+        "location",
+        "value"
+      ],
+      "contexts": [
+        "leisure",
+        "work",
+        "family",
+        "couple",
+        "solo"
+      ],
+      "prompt": [
+        "Comment étaient la chambre, la propreté, le confort et les services ?",
+        "How was the room, cleanliness, comfort, and service?",
+        "كيف كانت الغرفة والنظافة والراحة والخدمات؟",
+        "¿Cómo fueron la habitación, la limpieza, la comodidad y el servicio?"
+      ]
+    },
+    "nightlife": {
+      "types": [
+        "nightclub",
+        "cocktailbar",
+        "winebar"
+      ],
+      "aspects": [
+        "music",
+        "atmosphere",
+        "service",
+        "value"
+      ],
+      "contexts": [
+        "nightout",
+        "concert",
+        "friends",
+        "couple"
+      ],
+      "prompt": [
+        "Que s’est-il passé pendant la soirée ? Musique, accueil, ambiance ?",
+        "What was the evening like? Music, service, atmosphere?",
+        "كيف كانت السهرة؟ الموسيقى والخدمة والأجواء؟",
+        "¿Cómo fue la noche? Música, servicio, ambiente."
+      ]
+    },
+    "culture": {
+      "types": [
+        "gallery",
+        "museum",
+        "culturalinstitute",
+        "cinema",
+        "theatre",
+        "architecture"
+      ],
+      "aspects": [
+        "experience",
+        "programme",
+        "welcome",
+        "access",
+        "value"
+      ],
+      "contexts": [
+        "visit",
+        "event",
+        "family",
+        "friends",
+        "solo"
+      ],
+      "prompt": [
+        "Qu’avez-vous vu ou appris ? Comment était l’organisation de la visite ?",
+        "What did you see or learn? How was the visit organized?",
+        "ماذا شاهدت أو تعلمت؟ كيف كان تنظيم الزيارة؟",
+        "¿Qué viste o aprendiste? ¿Cómo se organizó la visita?"
+      ]
+    },
+    "shopping": {
+      "types": [
+        "clothingstore",
+        "boutique",
+        "sportstore",
+        "stationery",
+        "mall",
+        "homestore",
+        "furniture",
+        "electronics",
+        "rugshop",
+        "moroccanfashion",
+        "shoestore",
+        "leatherstore",
+        "bookshop",
+        "supermarket",
+        "market",
+        "giftshop",
+        "perfumery",
+        "workwear",
+        "finegrocery",
+        "florist",
+        "artdecor"
+      ],
+      "aspects": [
+        "selection",
+        "quality",
+        "advice",
+        "value"
+      ],
+      "contexts": [
+        "purchase",
+        "browse",
+        "visit"
+      ],
+      "prompt": [
+        "Qu’avez-vous trouvé ? Parlez du choix, de la qualité et des conseils.",
+        "What did you find? Tell us about the selection, quality, and advice.",
+        "ماذا وجدت؟ تحدث عن الاختيار والجودة والنصائح.",
+        "¿Qué encontraste? Cuéntanos sobre la selección, la calidad y el asesoramiento."
+      ]
+    },
+    "wellness": {
+      "types": [
+        "gym",
+        "spa",
+        "salon",
+        "salonspa",
+        "gymspa",
+        "barber"
+      ],
+      "aspects": [
+        "facilities",
+        "cleanliness",
+        "welcome",
+        "professionalism",
+        "value"
+      ],
+      "contexts": [
+        "training",
+        "treatment",
+        "appointment",
+        "walkin"
+      ],
+      "prompt": [
+        "Quel service avez-vous utilisé ? Parlez de l’accueil et des installations.",
+        "Which service did you use? Tell us about staff and facilities.",
+        "ما الخدمة التي استخدمتها؟ تحدث عن الاستقبال والمرافق.",
+        "¿Qué servicio utilizaste? Cuéntanos sobre la atención y las instalaciones."
+      ]
+    },
+    "health": {
+      "types": [
+        "pharmacy",
+        "optician",
+        "dentist",
+        "clinic",
+        "medicallab"
+      ],
+      "aspects": [
+        "welcome",
+        "clarity",
+        "waiting",
+        "facilities"
+      ],
+      "contexts": [
+        "appointment",
+        "walkin",
+        "enquiry"
+      ],
+      "prompt": [
+        "Parlez de l’accueil, de l’attente et des informations reçues. Évitez les détails médicaux privés.",
+        "Describe the welcome, waiting time, and information received. Avoid private medical details.",
+        "تحدث عن الاستقبال ومدة الانتظار والمعلومات. تجنب التفاصيل الطبية الخاصة.",
+        "Describe la atención, la espera y la información recibida. Evita datos médicos privados."
+      ]
+    },
+    "property": {
+      "types": [
+        "agency",
+        "agencycommercial"
+      ],
+      "aspects": [
+        "communication",
+        "clarity",
+        "professionalism",
+        "reliability"
+      ],
+      "contexts": [
+        "enquiry",
+        "viewing",
+        "transaction"
+      ],
+      "prompt": [
+        "Comment s’est passée votre recherche ou votre visite ? Les informations étaient-elles claires ?",
+        "How was your inquiry or viewing? Were the details clear?",
+        "كيف مرّ استفسارك أو زيارتك؟ هل كانت المعلومات واضحة؟",
+        "¿Cómo fue tu consulta o visita? ¿La información era clara?"
+      ]
+    },
+    "cowork": {
+      "types": [
+        "cowork",
+        "wellnesscowork"
+      ],
+      "aspects": [
+        "workspace",
+        "internet",
+        "equipment",
+        "welcome",
+        "value"
+      ],
+      "contexts": [
+        "workday",
+        "meeting",
+        "event"
+      ],
+      "prompt": [
+        "Comment étaient l’espace, la connexion et les équipements ?",
+        "How were the workspace, internet, and equipment?",
+        "كيف كانت مساحة العمل والإنترنت والمعدات؟",
+        "¿Cómo fueron el espacio de trabajo, Internet y el equipamiento?"
+      ]
+    },
+    "service": {
+      "types": [
+        "bank",
+        "printshop",
+        "parcelservice",
+        "laundry",
+        "currencyexchange",
+        "telecom",
+        "photostudio",
+        "tailor",
+        "tourismboard"
+      ],
+      "aspects": [
+        "welcome",
+        "communication",
+        "clarity",
+        "reliability",
+        "value"
+      ],
+      "contexts": [
+        "appointment",
+        "walkin",
+        "enquiry",
+        "transaction"
+      ],
+      "prompt": [
+        "Quel service avez-vous utilisé ? Décrivez l’accueil et la qualité du suivi.",
+        "Which service did you use? Describe the welcome and follow-through.",
+        "ما الخدمة التي استخدمتها؟ صف الاستقبال والمتابعة.",
+        "¿Qué servicio utilizaste? Describe la atención y el seguimiento."
+      ]
+    },
+    "landmark": {
+      "types": [
+        "park",
+        "station",
+        "garden"
+      ],
+      "aspects": [
+        "access",
+        "cleanliness",
+        "interest",
+        "wayfinding"
+      ],
+      "contexts": [
+        "visit",
+        "family",
+        "friends",
+        "solo"
+      ],
+      "prompt": [
+        "Qu’avez-vous aimé lors de la visite ? L’accès et les alentours étaient-ils pratiques ?",
+        "What did you enjoy about the visit? How was access and the surrounding area?",
+        "ما الذي أعجبك في الزيارة؟ كيف كان الوصول والمحيط؟",
+        "¿Qué disfrutaste de la visita? ¿Cómo fue el acceso y el entorno?"
+      ]
+    },
+    "general": {
+      "types": [],
+      "aspects": [
+        "experience",
+        "welcome",
+        "clarity",
+        "value"
+      ],
+      "contexts": [
+        "visit",
+        "enquiry",
+        "transaction"
+      ],
+      "prompt": [
+        "Qu’est-ce qui vous a marqué ?",
+        "What stood out about your experience?",
+        "ما الذي لفت انتباهك في تجربتك؟",
+        "¿Qué destacarías de tu experiencia?"
+      ]
+    }
+  }
+}

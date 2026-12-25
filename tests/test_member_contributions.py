@@ -29,7 +29,7 @@ def init():
  with sqlite3.connect(DB) as c:
   c.executescript('''
   CREATE TABLE member(id INTEGER PRIMARY KEY,name TEXT,email TEXT,username TEXT,password TEXT,session_version INTEGER DEFAULT 0,verified BOOLEAN);
-  CREATE TABLE reviews(member_id INTEGER,place TEXT,recommend BOOLEAN,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,revision TEXT DEFAULT '',PRIMARY KEY(member_id,place));
+  CREATE TABLE reviews(member_id INTEGER,place TEXT,recommend BOOLEAN,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,revision TEXT DEFAULT '',details TEXT NOT NULL DEFAULT '{}',PRIMARY KEY(member_id,place));
   CREATE TABLE photos(id TEXT PRIMARY KEY,member_id INTEGER,place TEXT,body BLOB,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE saved_places(member_id INTEGER,place TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(member_id,place));
   CREATE TABLE reactions(member_id INTEGER,place TEXT,kind TEXT,PRIMARY KEY(member_id,place,kind));
@@ -88,6 +88,23 @@ class Tests(unittest.TestCase):
   self.assertEqual(rows('SELECT status FROM reviews')[0]['status'],'pending')
   self.assertEqual(modpost(self.mod,'/moderation/decision',{**wrong,'review_revision':rev}).status_code,303)
   self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['text'],NEW)
+ def test_structured_review_fields_and_moderation(self):
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  from review_details import PLACES as GROUPS,TAX
+  group=TAX['groups'][GROUPS[SLUG]]
+  details={'verdict':'mixed','headline':'Detailed local test','context':group['contexts'][0],'aspects':{group['aspects'][0]:'good'},'lang':'en','visit_month':'2026-01'}
+  r=post(self.a,'/api/me/reviews/'+SLUG+'/edit',{'text':NEW,'recommend':'no','details':details})
+  self.assertEqual(r.status_code,200);self.assertEqual(r.json['review']['details'],details)
+  private=get(self.a,'/api/me/portal').json['reviews'][0];self.assertEqual(private['details'],details)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
+  self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/edit',{'text':NEW,'recommend':'yes','details':details}).status_code,400)
+  self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/edit',{'text':NEW,'recommend':'no','details':{**details,'aspects':{'invented_aspect':'excellent'}}}).status_code,400)
+  rev=rows('SELECT revision FROM reviews')[0]['revision']
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
+  public=get(self.guest,'/api/places/'+SLUG).json['reviews'][0];self.assertEqual(public['details'],details)
+  self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/delete').status_code,200)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
+  created=post(self.a,'/api/places/'+SLUG+'/review',{'text':BODY,'recommend':'no','details':details});self.assertEqual(created.status_code,200);self.assertEqual(get(self.a,'/api/me/portal').json['reviews'][0]['details'],details);self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)
