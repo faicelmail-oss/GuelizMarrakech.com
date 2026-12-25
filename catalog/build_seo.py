@@ -43,7 +43,7 @@ C={
 
 from seo_quality import CATEGORY as SEARCH_CATEGORY
 for _key,_descs in SEARCH_CATEGORY.items():C[_key][3][:]=_descs
-from nightlife_discovery import TITLES as NIGHT_TITLES, HEADINGS as NIGHT_HEADINGS, INTRO as NIGHT_INTRO, DESCS as NIGHT_DESCS, section as nightlife_section
+from nightlife_discovery import TITLES as NIGHT_TITLES, HEADINGS as NIGHT_HEADINGS, INTRO as NIGHT_INTRO, DESCS as NIGHT_DESCS, section as nightlife_section, linked_venue_section
 C["night"][1][:]=NIGHT_TITLES
 C["night"][3][:]=NIGHT_DESCS
 
@@ -219,7 +219,7 @@ for j in range(4):
    offering_schema(business,d,j)
   s=setgraph(s,g)
   # New sections remain within the existing established-profile content column.
-  additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)
+  additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)+linked_venue_section(d,j,data,new)
   if additions:
    s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=street3"')
    m=re.search(r'<section\b[^>]*id="practical"[^>]*>.*?</section>',s,re.S)

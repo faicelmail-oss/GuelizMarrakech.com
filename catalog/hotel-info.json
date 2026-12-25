@@ -1873,5 +1873,69 @@
         "Traslado al aeropuerto de pago"
       ]
     }
+  },
+  "sofitel-marrakech-palais-imperial-spa": {
+    "stars": 5,
+    "official": true,
+    "sources": [
+      "https://all.accor.com/hotel/3569/index.en.shtml",
+      "https://all.accor.com/hotel/3569/index.fr.shtml"
+    ],
+    "facts": {
+      "room": [
+        "330 chambres, dont suites",
+        "330 rooms including suites",
+        "330 غرفة منها أجنحة",
+        "330 habitaciones, incluidas suites"
+      ],
+      "clock": [
+        "15:00 / 12:00",
+        "3 PM / noon",
+        "15:00 / 12:00",
+        "15:00 / 12:00"
+      ],
+      "pool": [
+        "4 piscines, dont une chauffée",
+        "4 pools including one heated pool",
+        "4 مسابح منها واحد مدفأ",
+        "4 piscinas, una climatizada"
+      ],
+      "spa": [
+        "Sofitel Spa (accès avec supplément selon formule)",
+        "Sofitel Spa (fee depending on booking)",
+        "سبا سوفيتيل (رسوم حسب الحجز)",
+        "Sofitel Spa (suplemento según reserva)"
+      ],
+      "gym": [
+        "Centre de remise en forme",
+        "Fitness center",
+        "مركز لياقة",
+        "Gimnasio"
+      ],
+      "food": [
+        "Le Jardin, L’Oasis, L’Orangerie, So Lounge",
+        "Le Jardin, L’Oasis, L’Orangerie, So Lounge",
+        "لو جاردان ولوازيس ولورانجري وسو لاونج",
+        "Le Jardin, L’Oasis, L’Orangerie, So Lounge"
+      ],
+      "parking": [
+        "Parking privé extérieur fermé",
+        "Enclosed private outdoor parking",
+        "موقف خاص خارجي مغلق",
+        "Aparcamiento privado exterior cerrado"
+      ],
+      "wifi": [
+        "Wi-Fi ; haut débit selon formule",
+        "Wi-Fi; high-speed access depending on booking",
+        "واي فاي؛ إنترنت سريع حسب الحجز",
+        "Wifi; acceso de alta velocidad según reserva"
+      ],
+      "breakfast": [
+        "Buffet au Jardin, supplément selon réservation",
+        "Buffet at Le Jardin; fee depending on booking",
+        "بوفيه لو جاردان؛ رسوم حسب الحجز",
+        "Bufé en Le Jardin; suplemento según reserva"
+      ]
+    }
   }
 }

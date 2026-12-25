@@ -3290,6 +3290,87 @@
       "gaps": [
         "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service."
       ]
+    },
+    {
+      "name": "Montecristo Marrakech",
+      "slug": "montecristo-marrakech",
+      "sourceUrls": [
+        "https://www.montecristo-marrakech.com/",
+        "https://www.montecristo-marrakech.com/en/booking/",
+        "https://www.montecristo-marrakech.com/en/live-bar-marrakesh/",
+        "https://www.montecristo-marrakech.com/en/skyy-club-marrakesh/",
+        "https://mapcarta.com/N1724623330",
+        "https://marocindex.com/en/marrakech/restaurant/montecristo"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No inferred door charge, dress code, guaranteed admission, setlist, or ticket availability. Distinct club spaces within same venue not separate businesses."
+      ]
+    },
+    {
+      "name": "Baromètre Marrakech",
+      "slug": "barometre-marrakech",
+      "sourceUrls": [
+        "https://www.lebarometre.net/",
+        "https://lebarometre.net/reservations/",
+        "https://www.visitmarrakech.com/en/restaurants/barometre",
+        "https://mice.visitmarrakech.com/listing/barometre/",
+        "https://mapcarta.com/N6322847706"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Operator contact confirmed by tourism board convention bureau. Hours conflict and direct website currently returns technical challenge in shell while search indexes operator page; detailed timetable deliberately not shown as confirmed weekly hours. No price, availability, access, or reservation guarantee."
+      ]
+    },
+    {
+      "name": "So Lounge Marrakech",
+      "slug": "so-lounge-marrakech",
+      "sourceUrls": [
+        "https://sofitel.accor.com/en/hotels/3569/R007.restaurant.html",
+        "https://sofitel.accor.com/fr/hotels/3569/R007.restaurant.html",
+        "https://all.accor.com/hotel/3569/index.en.shtml",
+        "https://mapcarta.com/N6629707285",
+        "https://www.visitmarrakech.com/en/listing/sofitel/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official hotel reservation line used, not claimed independent lounge phone. No guarantee of particular performers, admission, drink prices, seating or access to hotel guest amenities."
+      ]
+    },
+    {
+      "name": "The Lotus Club",
+      "slug": "the-lotus-club",
+      "sourceUrls": [
+        "https://www.lelotusclub.com/contact-us/",
+        "https://www.lelotusclub.com/nightlife-experience-in-marrakech/",
+        "https://www.visitmarrakech.com/en/restaurants/the-lotus-club",
+        "https://mapcarta.com/N5882990385",
+        "https://marocindex.com/en/marrakech/restaurant/the-lotus-club",
+        "https://www.lelotusclub.com/fr/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No exact artist lineup, price, door policy, dress code, or wheelchair claims. Venue pin matches official tourism board, no claim of entrance location."
+      ]
+    },
+    {
+      "name": "Sofitel Marrakech Palais Impérial & Spa",
+      "slug": "sofitel-marrakech-palais-imperial-spa",
+      "sourceUrls": [
+        "https://all.accor.com/hotel/3569/index.en.shtml",
+        "https://all.accor.com/hotel/3569/index.fr.shtml",
+        "https://sofitel.accor.com/en/hotels/3569/R007.restaurant.html",
+        "https://www.visitmarrakech.com/en/listing/sofitel/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Official Accor 5-star classification, facilities and count. No prices or promise of spa access, pool day-pass, availability, or complimentary high-speed Wi-Fi. Not duplicate with separate So Lounge venue."
+      ]
     }
   ]
 }

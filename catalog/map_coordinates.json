@@ -816,5 +816,45 @@
     ],
     "source": "Named public directions at 31.6327073,-8.0155825 tied to this exact branch in visitor report; independently ODbL Laverie Self Service POI 31.632744,-8.015594 within 5m, named Waze confirms Moulay Rachid, phone and official site; operator branch locator point is 87m away, so prefer the corroborated named place plus actual mapped laundry location. No guessed address number.",
     "verifiedDate": "2026-12-25"
+  },
+  "Montecristo Marrakech": {
+    "coordinates": [
+      31.638681,
+      -8.016409
+    ],
+    "source": "Exact named ODbL nightclub POI at 20 Rue Ibn Aicha; independently named Marocindex directions [31.6387498,-8.0164002] within 8m match current official street number; reject unrelated Annuaire Gratuit pin outside this street.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Baromètre Marrakech": {
+    "coordinates": [
+      31.637082,
+      -8.014038
+    ],
+    "source": "Exact named ODbL restaurant POI with Rue Moulay Ali address. Official Visit Marrakech named structured coordinates [31.637257,-8.013961] within 21m; same current street and operator site.",
+    "verifiedDate": "2026-12-25"
+  },
+  "So Lounge Marrakech": {
+    "coordinates": [
+      31.622055,
+      -8.002644
+    ],
+    "source": "Exact named venue-specific ODbL So Lounge bar POI within Sofitel resort gardens, corroborated by official Accor location address and Visit Marrakech resort listing; official Accor restaurant directions are generic hotel center [31.62175,-8.002805] about 37m away, therefore mapped separately using named lounge point.",
+    "verifiedDate": "2026-12-25"
+  },
+  "The Lotus Club": {
+    "coordinates": [
+      31.624714,
+      -8.004452
+    ],
+    "source": "Exact named ODbL venue POI [31.624714,-8.004452] agrees within 2m with official Visit Marrakech venue structured coordinates [31.6247074,-8.0044376], street and telephone agree with operator. Separate public named direction [31.6244339,-8.0040724] is 47m away; use tourism-board confirmed exact point.",
+    "verifiedDate": "2026-12-25"
+  },
+  "Sofitel Marrakech Palais Impérial & Spa": {
+    "coordinates": [
+      31.62175,
+      -8.002805
+    ],
+    "source": "Official Accor hotel code 3569 exact published GPS and hotel address; named ODbL Sofitel lodging points within ~75m identify property complex, use current first-party coordinate rather than another former hotel label. So Lounge independently mapped.",
+    "verifiedDate": "2026-12-25"
   }
 }
