@@ -1,8 +1,8 @@
 """Private owner verification + moderated proposal queue.
 No automated outreach, fetched proof, or mutation of the public catalogue.
 """
-import secrets
-from urllib.parse import urlencode
+import secrets,re,ipaddress
+from urllib.parse import urlencode,urlsplit
 from flask import abort, request, redirect, render_template_string
 from correction import route_path
 
@@ -26,6 +26,17 @@ CREATE TABLE IF NOT EXISTS owner_claims (
 CREATE UNIQUE INDEX IF NOT EXISTS owner_claim_active_member ON owner_claims(member_id,place) WHERE status IN ('pending','approved');
 CREATE UNIQUE INDEX IF NOT EXISTS owner_claim_verified_place ON owner_claims(place) WHERE status='approved';
 CREATE INDEX IF NOT EXISTS owner_claim_queue ON owner_claims(status,created);
+CREATE TABLE IF NOT EXISTS owner_claim_details (
+ claim_id bigint PRIMARY KEY REFERENCES owner_claims ON DELETE CASCADE,
+ first_name text NOT NULL CHECK(char_length(first_name) BETWEEN 1 AND 80),
+ last_name text NOT NULL CHECK(char_length(last_name) BETWEEN 1 AND 80),
+ role_code text NOT NULL CHECK(role_code IN ('owner','co_owner','director','manager','authorized_representative','other')),
+ role_detail text NOT NULL DEFAULT '' CHECK(char_length(role_detail)<=120),
+ email text NOT NULL CHECK(char_length(email) BETWEEN 6 AND 254),
+ phone text NOT NULL CHECK(char_length(phone) BETWEEN 7 AND 40),
+ website text NOT NULL DEFAULT '' CHECK(char_length(website)<=500),
+ business_page text NOT NULL DEFAULT '' CHECK(char_length(business_page)<=500)
+);
 CREATE TABLE IF NOT EXISTS owner_proposals (
  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
  claim_id bigint NOT NULL REFERENCES owner_claims ON DELETE CASCADE,
@@ -52,21 +63,138 @@ COPY = {
 'title':'Gestiona tu establecimiento','lead':'¿Representas a este establecimiento? Solicita acceso para gestionar su ficha. Verificaremos tu solicitud antes de concederte el acceso.','login':'Inicia sesión para continuar','username':'Nombre de usuario','password':'Contraseña','signin':'Iniciar sesión','account':'Crear una cuenta o recuperar el acceso','afterlogin':'Tras iniciar sesión, vuelve a esta página.','privacy':'Tu solicitud, datos de contacto y pruebas son privados. No envíes documentos de identidad, archivos confidenciales ni contraseñas.','role':'Tu cargo en el establecimiento','contact':'Datos públicos de contacto profesional','contacthelp':'Indica el teléfono, correo profesional o sitio web que el establecimiento ya ha publicado.','proof':'Información pública para verificar tu función','proofhelp':'Por ejemplo, la dirección de una página oficial u otro dato que pueda verificarse de forma independiente. Los enlaces no se abren automáticamente.','claim':'Solicitar la gestión de esta ficha','confirm':'Confirmo que represento al establecimiento y acepto la verificación de mi función.','pending':'Tu solicitud está pendiente de verificación. Todavía no te permite gestionar la ficha.','challenge':'Código de verificación del establecimiento','challengehelp':'Puedes mostrar temporalmente este código en tu web oficial o cuenta del establecimiento accesible al público e indicarnos dónde aparece. También puedes acordar una comprobación manual por los contactos oficiales. Guéliz Marrakech debe verificar la representación de forma independiente.','saveproof':'Actualizar los datos de verificación','withdraw':'Retirar mi solicitud','revoke':'Renunciar a la gestión de esta ficha','confirmwithdraw':'Confirmo la retirada.','approved':'Tu función ha sido verificada. Puedes proponer cambios que se revisarán antes de publicarse.','proposal':'Proponer un cambio','kind':'Tipo de cambio','body':'Información para añadir o corregir','bodyhelp':'Indica los detalles exactos y, si es posible, una referencia pública. Para una foto, indica dónde está disponible y tu permiso de publicación.','submit':'Enviar para revisión','history':'Mis propuestas','empty':'Aún no hay propuestas.','previous':'Solicitudes anteriores','back':'Volver a la ficha','invalid':'Revisa los datos solicitados.','rate':'Demasiados intentos. Prueba más tarde.','conflict':'Ya existe una solicitud activa o se ha alcanzado el límite.','signinerr':'No se pudo iniciar sesión. Revisa los datos de tu cuenta.','closed':'Las nuevas solicitudes no están disponibles temporalmente.','saved':'Se ha guardado tu solicitud.','statuses':['Pendiente','Verificada','Rechazada','Retirada','Revocada','Aceptada para publicación','Publicada'],'kinds':['Horario','Contacto','Productos y servicios','Carta y precios','Descripción','Fotos','Otros']}
 }
 STYLE = """.owner-workspace-link{display:inline-flex;min-height:44px;align-items:center;padding:11px 20px;background:#17201f;color:#fff;text-decoration:none!important;font-weight:700;border-radius:4px}body{margin:0;color:#172321;background:#fff;font:16px/1.6 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:30px 22px 64px}header{font-weight:800;font-size:23px;margin-bottom:32px;letter-spacing:-.7px}h1{font-size:clamp(28px,6vw,42px);line-height:1.13;margin:0 0 12px}h2{font-size:21px;margin:32px 0 12px}.name{font-weight:650;margin-bottom:20px}label{display:block;font-weight:650;margin-top:16px}input:not([type=hidden]):not([type=checkbox]),textarea,select{box-sizing:border-box;width:100%;margin:7px 0 12px;font:inherit;padding:12px;border:1px solid #87938f;border-radius:4px}textarea{resize:vertical;min-height:110px}input[type=checkbox]{margin-inline-end:7px}button{background:#192c28;color:white;border:0;border-radius:3px;padding:12px 25px;font:inherit;font-weight:700;cursor:pointer;margin-top:12px;min-height:44px}button:disabled{opacity:.6}a{color:inherit;text-decoration:underline;text-underline-offset:3px}.notice{font-size:.95rem;color:#475653}.error{color:#9e2920}.back{display:inline-block;margin-top:28px}.row{border-top:1px solid #e4e9e5;padding:16px 0}.row p{overflow-wrap:anywhere;white-space:pre-wrap}.code{display:inline-block;padding:8px 12px;border:1px solid #87938f;font-size:1.05rem;letter-spacing:.08em}form+form{margin-top:24px}:focus-visible{outline:2px solid #d94732;outline-offset:3px}"""
-HTML = """<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{{t.title}} · Guéliz Marrakech</title><style>{{style}}</style></head>
-<body><main><header>guéliz <small>Marrakech</small></header><h1>{{t.title}}</h1><p class="name">{{name}}</p><p>{{t.lead}}</p>
-{% if error %}<p role="alert" class="error">{{error}}</p>{% endif %}
-{% if not m %}<h2>{{t.login}}</h2><p>{{account_help}}</p><p><a class="owner-workspace-link owner-account-link" href="{{account_path}}">{{account_label}}</a></p><p class="notice">{{t.afterlogin}}</p>
+# Structured contact information is stored separately so existing claims,
+# approval statuses, audit records and references remain unchanged.
+ROLE_CODES=('owner','co_owner','director','manager','authorized_representative','other')
+ROLE_NAMES={'owner':'Owner / founder','co_owner':'Co-owner','director':'Director / legal representative','manager':'Manager','authorized_representative':'Authorized staff representative','other':'Other authorized representative'}
+FORM_COPY={
+'fr':dict(title='Demander la gestion de cette fiche',lead='Votre demande concerne cet établissement. Notre équipe vérifie votre rôle avant de vous donner accès à son espace professionnel.',identity='Vos coordonnées professionnelles',verification='Vérification de l’établissement',required='* Champs obligatoires',first='Prénom',last='Nom',role='Fonction dans l’établissement',choose='Sélectionnez votre fonction',roles=['Propriétaire / fondateur','Copropriétaire','Directeur / représentant légal','Responsable / gérant','Membre du personnel autorisé','Autre représentant autorisé'],role_detail='Précisions sur votre fonction (obligatoires si « Autre »)',email='Adresse e-mail professionnelle',phone='Téléphone professionnel',contact_note='Ces coordonnées servent à votre demande de vérification. Elles ne seront pas ajoutées à la fiche publique.',website='Site internet officiel (facultatif)',business_page='Page officielle ou fiche publique (facultatif)',links_help='Indiquez les liens publics exacts de votre établissement. Si vous n’avez pas de site, vous pouvez indiquer son compte professionnel ou une fiche publique fiable.',evidence='Informations complémentaires (facultatif)',evidence_help='Expliquez comment nous pouvons vérifier votre autorisation à partir de coordonnées ou d’informations professionnelles publiques. Aucun lien n’est ouvert automatiquement.',privacy='Votre demande et les coordonnées fournies restent privées. N’envoyez aucun mot de passe, document d’identité ou fichier confidentiel. Le compte utilisateur et l’envoi de ce formulaire ne constituent pas une preuve de votre rôle.',confirm='Je confirme être autorisé à représenter cet établissement et accepte la vérification manuelle de ma demande.',submit='Envoyer ma demande',review='Examen de votre demande',pending='Demande en cours de vérification',approved='Accès professionnel vérifié',account='Mon compte',details='Coordonnées soumises',legacy='Demande existante',legacy_note='Cette demande a été déposée avec l’ancien formulaire. Ses informations sont conservées et pourront être vérifiées.',empty_note='Aucune proposition',invalid='Vérifiez les champs obligatoires, les coordonnées et les liens publics.',phone_hint='Par exemple : +212 6 12 34 56 78',error_title='Veuillez vérifier votre demande.',back='Retour à la fiche'),
+'en':dict(title='Request to manage this listing',lead='You are requesting access to this establishment. Our team verifies your role before granting access to its business workspace.',identity='Your professional details',verification='Business verification',required='* Required fields',first='First name',last='Last name',role='Your role at the establishment',choose='Select your professional role',roles=['Owner / founder','Co-owner','Director / legal representative','Manager','Authorized staff representative','Other authorized representative'],role_detail='Role details (required if “Other”)',email='Work email address',phone='Work phone number',contact_note='These details are used for your verification request. They will not be added to the public listing.',website='Official website (optional)',business_page='Official business page or public listing (optional)',links_help='Provide the exact public links for your establishment. If it has no website, you can provide its professional social account or a reliable public listing.',evidence='Additional information (optional)',evidence_help='Explain how your authority can be independently verified using public business contact details or official information. Links are not visited automatically.',privacy='Your request and submitted contact details remain private. Do not send passwords, identity documents or confidential files. A user account or form submission does not prove your authority.',confirm='I confirm that I am authorized to represent this establishment and agree to manual review of this request.',submit='Submit my request',review='Review of your request',pending='Request awaiting verification',approved='Verified business access',account='My account',details='Submitted professional details',legacy='Existing request',legacy_note='This request was submitted using the previous form. Its information remains available and can be verified.',empty_note='No proposals yet',invalid='Check all required fields, contact details and public links.',phone_hint='For example: +212 6 12 34 56 78',error_title='Please check your request.',back='Back to listing'),
+'ar':dict(title='طلب إدارة صفحة المؤسسة',lead='تطلب صلاحية إدارة صفحة هذه المؤسسة. يتحقق فريقنا من صفتك قبل منحك إمكانية الوصول إلى فضاء المهنيين.',identity='بياناتك المهنية',verification='التحقق من المؤسسة',required='* حقول إلزامية',first='الاسم الشخصي',last='الاسم العائلي',role='صفتك داخل المؤسسة',choose='اختر صفتك المهنية',roles=['المالك أو المؤسس','شريك في الملكية','مدير أو ممثل قانوني','مسؤول أو مسير','موظف مخول بتمثيل المؤسسة','ممثل مخول آخر'],role_detail='تفاصيل الصفة المهنية (إلزامي إذا اخترت «أخرى»)',email='البريد الإلكتروني المهني',phone='رقم الهاتف المهني',contact_note='تستخدم هذه البيانات في طلب التحقق ولن تُضاف إلى صفحة المؤسسة العامة.',website='الموقع الإلكتروني الرسمي (اختياري)',business_page='الصفحة الرسمية أو دليل عام للمؤسسة (اختياري)',links_help='أدخل الروابط العامة الدقيقة لمؤسستك. إذا لم يكن لها موقع إلكتروني، يمكنك تقديم رابط حسابها المهني أو دليل عام موثوق.',evidence='معلومات إضافية (اختياري)',evidence_help='وضح كيف يمكن التحقق بشكل مستقل من صلاحية تمثيلك عبر بيانات الاتصال المهنية المنشورة أو المعلومات الرسمية. لا يتم فتح الروابط تلقائياً.',privacy='يظل طلبك وبيانات الاتصال المقدمة خاصة. لا ترسل كلمات مرور أو وثائق هوية أو ملفات سرية. لا يثبت حساب المستخدم أو إرسال هذا الطلب صفتك داخل المؤسسة.',confirm='أؤكد أنني مخول بتمثيل المؤسسة وأوافق على مراجعة طلبي يدوياً.',submit='إرسال طلبي',review='مراجعة الطلب',pending='الطلب قيد التحقق',approved='تم التحقق من صلاحية الإدارة',account='حسابي',details='البيانات المهنية المقدمة',legacy='الطلب السابق',legacy_note='تم تقديم هذا الطلب عبر النموذج السابق. تظل معلوماته محفوظة ومتاحة للتحقق.',empty_note='لا توجد اقتراحات بعد',invalid='راجع الحقول الإلزامية وبيانات الاتصال والروابط العامة.',phone_hint='مثال: ‎+212 6 12 34 56 78',error_title='يرجى مراجعة طلبك.',back='العودة إلى صفحة المؤسسة'),
+'es':dict(title='Solicitar la gestión de esta ficha',lead='Solicitas acceso a este establecimiento. Nuestro equipo verifica tu función antes de darte acceso a su espacio profesional.',identity='Tus datos profesionales',verification='Verificación del establecimiento',required='* Campos obligatorios',first='Nombre',last='Apellidos',role='Tu cargo en el establecimiento',choose='Selecciona tu cargo profesional',roles=['Propietario o fundador','Copropietario','Director o representante legal','Responsable o gerente','Empleado autorizado','Otro representante autorizado'],role_detail='Detalles de tu cargo (obligatorio si eliges «Otro»)',email='Correo electrónico profesional',phone='Teléfono profesional',contact_note='Estos datos se utilizan para la verificación. No se añadirán a la ficha pública.',website='Web oficial (opcional)',business_page='Página oficial o ficha pública (opcional)',links_help='Indica los enlaces públicos exactos del establecimiento. Si no tiene web, puedes indicar su perfil profesional o una ficha pública fiable.',evidence='Información adicional (opcional)',evidence_help='Explica cómo podemos verificar de forma independiente tu autorización mediante contactos profesionales públicos o información oficial. No se abren los enlaces automáticamente.',privacy='Tu solicitud y los datos de contacto facilitados son privados. No envíes contraseñas, documentos de identidad ni archivos confidenciales. Tener una cuenta o enviar este formulario no demuestra tu autorización.',confirm='Confirmo que estoy autorizado para representar este establecimiento y acepto la revisión manual de mi solicitud.',submit='Enviar mi solicitud',review='Revisión de tu solicitud',pending='Solicitud pendiente de verificación',approved='Acceso profesional verificado',account='Mi cuenta',details='Datos profesionales facilitados',legacy='Solicitud existente',legacy_note='Esta solicitud se presentó con el formulario anterior. Sus datos se conservan para la verificación.',empty_note='Aún no hay propuestas',invalid='Revisa los campos obligatorios, los datos de contacto y los enlaces públicos.',phone_hint='Por ejemplo: +212 6 12 34 56 78',error_title='Revisa tu solicitud.',back='Volver a la ficha')
+}
+ACCOUNT={'fr':'/compte/','en':'/en/account/','ar':'/ar/hisabi/','es':'/es/cuenta/'}
+HOME={'fr':'/','en':'/en/','ar':'/ar/','es':'/es/'}
+FORM_FIELDS=('first_name','last_name','role','role_detail','email','phone','website','business_page','proof')
+class InvalidClaim(ValueError):pass
+
+def claim_text(value,minimum,maximum,multiline=False):
+    if not isinstance(value,str):raise InvalidClaim
+    value=value.strip()
+    if not minimum<=len(value)<=maximum or any((ord(ch)<32 and not(multiline and ch in '\n\t')) or ord(ch)==127 for ch in value) or '<' in value or '>' in value:raise InvalidClaim
+    return value
+
+def claim_link(value):
+    value=claim_text(value,0,500)
+    if not value:return ''
+    try:
+        p=urlsplit(value);host=p.hostname
+        if p.scheme not in ('https','http') or not host or p.username or p.password or '\\' in value or any(ch.isspace() for ch in value) or p.port not in (443,80,None):raise InvalidClaim
+        host=host.rstrip('.').lower().encode('idna').decode('ascii')
+        if '.' not in host or host.endswith(('.local','.localhost','.internal','.test','.invalid','.onion')) or not re.fullmatch(r'[a-z0-9.-]+',host) or '..' in host:raise InvalidClaim
+        try:ipaddress.ip_address(host)
+        except ValueError:pass
+        else:raise InvalidClaim
+        if re.fullmatch(r'[0-9.]+',host):raise InvalidClaim
+    except (ValueError,UnicodeError):raise InvalidClaim
+    return value
+
+def parse_claim(form):
+    first=claim_text(form.get('first_name',''),1,80);last=claim_text(form.get('last_name',''),1,80)
+    if not any(ch.isalpha() for ch in first) or not any(ch.isalpha() for ch in last):raise InvalidClaim
+    role=form.get('role','')
+    if role not in ROLE_CODES:raise InvalidClaim
+    detail=claim_text(form.get('role_detail',''),2 if role=='other' else 0,120)
+    email=claim_text(form.get('email',''),6,254)
+    if not re.fullmatch(r'[^\s@<>(),;:]+@[^\s@<>(),;:]+\.[^\s@<>(),;:]+',email):raise InvalidClaim
+    phone=claim_text(form.get('phone',''),7,40)
+    if not re.fullmatch(r'[+0-9(). -]+',phone) or not 7<=len(re.sub(r'[^0-9]','',phone))<=16:raise InvalidClaim
+    proof=claim_text(form.get('proof',''),0,1500,True)
+    website=claim_link(form.get('website',''))
+    business_page=claim_link(form.get('business_page',''))
+    if form.get('confirm')!='yes':raise InvalidClaim
+    return {'first_name':first,'last_name':last,'role_code':role,'role_detail':detail,'email':email,'phone':phone,'website':website,'business_page':business_page,'proof':proof}
+
+CLAIM_STYLE="""
+@font-face{font-family:ClaimCairo;src:url('/assets/cairo-display.ttf') format('truetype');font-display:swap}
+:root{--ink:#17201f;--red:#f7482c;--line:#deded3}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Manrope,Arial,sans-serif}
+html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:ClaimCairo,Arial,sans-serif;letter-spacing:0}
+.claim-shell{max-width:1280px;margin:auto;padding:0 clamp(20px,4vw,48px)}
+.claim-mast{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-top:22px;padding-bottom:22px}
+.claim-brand{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none}.claim-brand img{width:37px;height:37px;object-fit:contain}
+.claim-brand strong{font-family:'Space Grotesk',Arial,sans-serif;font-size:31px;letter-spacing:-.09em;line-height:.95}.claim-brand small{display:block;font:800 9px/1.1 Arial,sans-serif;text-transform:uppercase;letter-spacing:.23em;margin-top:6px}
+.claim-account{font-size:.92rem;font-weight:750}.claim-account:hover,.claim-back:hover{color:var(--red)}
+.claim-main{max-width:800px;margin:auto;padding:34px clamp(20px,4vw,48px) 65px}
+.claim-back{display:inline-block;font-size:.88rem;text-decoration:underline;text-underline-offset:3px;font-weight:700;margin-bottom:24px}
+.claim-main h1{font-size:clamp(2rem,4vw,3.55rem);line-height:1.04;letter-spacing:-.055em;font-weight:750;margin:0 0 15px;overflow-wrap:anywhere}
+.claim-name{font-size:1.16rem;font-weight:800;margin-bottom:10px}
+.claim-lead{font-size:1rem;color:#59635b;margin-bottom:25px;line-height:1.55}
+.claim-intro{border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:23px}
+.claim-main h2{font-size:1.36rem;letter-spacing:-.025em;line-height:1.25;margin:0 0 10px}
+.claim-section{padding:21px 0;border-bottom:1px solid var(--line)}
+.claim-section:last-child{border-bottom:0}
+.claim-section legend{font-family:'Space Grotesk',Arial,sans-serif;color:var(--ink);font-weight:750;font-size:1.36rem;margin-bottom:3px}
+html[lang=ar] .claim-section legend{font-family:ClaimCairo,Arial,sans-serif}
+fieldset.claim-section{border:0;border-bottom:1px solid var(--line);margin:0;padding:20px 0;min-width:0}
+.claim-note{color:#59635b;font-size:.9rem;line-height:1.55;margin:5px 0 10px}
+.claim-required{font-size:.82rem;color:#59635b;margin:0 0 3px}
+.claim-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;row-gap:16px}
+.claim-field{display:block;min-width:0;line-height:1.45;font-weight:700;font-size:.9rem;margin:0}
+.claim-field.span{grid-column:1/-1}
+.claim-field input,.claim-field select,.claim-field textarea{display:block;width:100%;margin-top:7px;min-height:44px;background:white;color:var(--ink);border:1px solid #aeb8b3;border-radius:4px;padding:10px 12px;font:inherit;font-weight:500;box-sizing:border-box}
+.claim-field select{cursor:pointer;min-width:0}.claim-field textarea{resize:vertical;min-height:112px}
+.claim-field input[dir=ltr]{text-align:left}
+.claim-consent{display:flex;align-items:flex-start;gap:10px;font-weight:700;font-size:.92rem;line-height:1.5;margin:16px 0}
+.claim-consent input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:var(--ink)}
+.claim-primary,.claim-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 22px;font:inherit;font-weight:750;border:1px solid var(--ink);border-radius:4px;cursor:pointer;text-decoration:none!important}
+.claim-primary{color:#fff;background:var(--ink)}.claim-primary:hover{background:#34413e}.claim-secondary{background:#fff;color:var(--ink)}.claim-secondary:hover{background:#f2f4f3}
+.claim-status{font-weight:750;font-size:.88rem;display:inline-block;background:#fff4d0;border:1px solid #e6d494;padding:6px 11px;margin:0 0 8px;border-radius:3px}
+.claim-status.approved{background:#e8f4e3;border-color:#bad1b4}
+.claim-code{display:inline-block;padding:8px 13px;border:1px solid #aeb8b3;letter-spacing:.08em;font-size:1.02rem;max-width:100%;overflow-wrap:anywhere;margin:8px 0}
+.claim-data{margin:10px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 15px}.claim-data div{border-top:1px solid var(--line);padding:10px 0;min-width:0}.claim-data dt{font-size:.79rem;font-weight:750;color:#59635b}.claim-data dd{margin:4px 0 0;overflow-wrap:anywhere;font-size:.94rem}
+.claim-error{color:#a12720;border-inline-start:3px solid #a12720;padding:8px 12px;margin:12px 0;font-weight:700;font-size:.92rem}
+.claim-history article{border-top:1px solid var(--line);padding:12px 0}.claim-history article p{font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:600px){.claim-mast{padding-top:16px;padding-bottom:16px}.claim-brand strong{font-size:28px}.claim-brand img{width:31px;height:31px}.claim-main{padding-top:22px}.claim-back{margin-bottom:20px}.claim-grid,.claim-data{grid-template-columns:1fr;row-gap:14px}.claim-section{padding:18px 0}.claim-primary{width:100%}.claim-secondary{width:100%}}
+"""
+HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>{{f.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css"><style>{{style|safe}}</style></head>
+<body><header class="claim-mast claim-shell"><a class="claim-brand" href="{{public}}{{home}}" aria-label="Guéliz Marrakech"><img src="/assets/gueliz-icon.svg" alt=""><span><strong>guéliz</strong><small>Marrakech</small></span></a><a class="claim-account" href="{{account_path}}">{{f.account}}</a></header>
+<main class="claim-main" id="main"><a class="claim-back" href="{{back}}">{{f.back}}</a>
+<div class="claim-intro"><h1>{{f.title}}</h1><p class="claim-name">{{name}}</p><p class="claim-lead">{{f.lead}}</p></div>
+{% if error %}<p role="alert" class="claim-error">{{error}}</p>{% endif %}
+{% if not m %}<section class="claim-section"><h2>{{t.login}}</h2><p class="claim-note">{{account_help}}</p><p><a class="claim-primary owner-account-link" href="{{account_path}}">{{account_label}}</a></p><p class="claim-note">{{t.afterlogin}}</p></section>
 {% elif not enabled %}<p>{{t.closed}}</p>
 {% elif active %}
-{% if active.status=='pending' %}<p role="status">{{t.pending}}</p><h2>{{t.challenge}}</h2><code class="code" dir="ltr">{{active.challenge}}</code><p>{{t.challengehelp}}</p>
-<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="proof"><input type="hidden" name="claim_id" value="{{active.id}}"><label>{{t.proof}}<textarea name="proof" maxlength="1500">{{active.proof}}</textarea></label><button>{{t.saveproof}}</button></form>
-{% elif active.status=='approved' %}<p role="status">{{t.approved}}</p><p><a class="owner-workspace-link" href="/owner/workspace?lang={{lang}}&amp;place={{slug}}">{{workspace_label}}</a></p>{% endif %}
-<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="withdraw"><input type="hidden" name="claim_id" value="{{active.id}}"><label><input type="checkbox" name="confirm" value="yes" required>{{t.confirmwithdraw}}</label><button>{{t.revoke if active.status=='approved' else t.withdraw}}</button></form>
-{% else %}<p class="notice">{{t.privacy}}</p><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="claim"><label>{{t.role}}<input name="role" minlength="2" maxlength="120" required></label><label>{{t.contact}}<input name="contact" minlength="5" maxlength="180" required></label><p class="notice">{{t.contacthelp}}</p><label>{{t.proof}}<textarea name="proof" maxlength="1500"></textarea></label><p class="notice">{{t.proofhelp}}</p><label><input type="checkbox" name="confirm" value="yes" required>{{t.confirm}}</label><button>{{t.claim}}</button></form>{% endif %}
-{% if m %}<h2>{{t.history}}</h2>{% for p in proposals %}<article class="row"><strong>{{kind_labels[p.kind]}} · {{status_labels[p.status]}}</strong><p>{{p.body}}</p></article>{% else %}<p>{{t.empty}}</p>{% endfor %}{% if previous %}<h2>{{t.previous}}</h2>{% for c in previous %}<p>{{status_labels[c.status]}} · {{c.updated}}</p>{% endfor %}{% endif %}{% endif %}
-<a class="back" href="{{back}}">{{t.back}}</a></main></body></html>"""
+{% if active.status=='pending' %}<section class="claim-section"><span class="claim-status">{{f.pending}}</span><p class="claim-note">{{t.pending}}</p><h2>{{t.challenge}}</h2><code class="claim-code" dir="ltr">{{active.challenge}}</code><p class="claim-note">{{t.challengehelp}}</p></section>
+{% if active.first_name %}<section class="claim-section"><h2>{{f.details}}</h2><p class="claim-note">{{f.contact_note}}</p><dl class="claim-data"><div><dt>{{f.first}}</dt><dd>{{active.first_name}}</dd></div><div><dt>{{f.last}}</dt><dd>{{active.last_name}}</dd></div><div><dt>{{f.role}}</dt><dd>{{role_labels.get(active.role_code,active.role)}}{% if active.role_detail %} · {{active.role_detail}}{% endif %}</dd></div><div><dt>{{f.email}}</dt><dd dir="auto">{{active.email}}</dd></div><div><dt>{{f.phone}}</dt><dd dir="ltr">{{active.phone}}</dd></div></dl></section>
+{% else %}<section class="claim-section"><h2>{{f.legacy}}</h2><p class="claim-note">{{f.legacy_note}}</p></section>{% endif %}
+<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="proof"><input type="hidden" name="claim_id" value="{{active.id}}"><section class="claim-section"><h2>{{f.verification}}</h2><div class="claim-grid">{% if active.first_name %}<label class="claim-field">{{f.website}}<input type="url" name="website" dir="ltr" maxlength="500" value="{{draft.get('website',active.website)}}"></label><label class="claim-field">{{f.business_page}}<input type="url" name="business_page" dir="ltr" maxlength="500" value="{{draft.get('business_page',active.business_page)}}"></label>{% endif %}<label class="claim-field span">{{f.evidence}}<textarea name="proof" maxlength="1500">{{draft.get('proof',active.proof)}}</textarea></label></div><p class="claim-note">{{f.evidence_help}}</p><button class="claim-primary">{{t.saveproof}}</button></section></form>
+{% elif active.status=='approved' %}<section class="claim-section"><span class="claim-status approved">{{f.approved}}</span><p class="claim-note">{{t.approved}}</p><p><a class="claim-primary owner-workspace-link" href="/owner/workspace?lang={{lang}}&amp;place={{slug}}">{{workspace_label}}</a></p></section>{% endif %}
+<form method="post" class="claim-section"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="withdraw"><input type="hidden" name="claim_id" value="{{active.id}}"><label class="claim-consent"><input type="checkbox" name="confirm" value="yes" required>{{t.confirmwithdraw}}</label><button class="claim-secondary">{{t.revoke if active.status=='approved' else t.withdraw}}</button></form>
+{% else %}
+<p class="claim-required">{{f.required}}</p>
+<form method="post" id="business-claim-form"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="claim">
+<fieldset class="claim-section"><legend>{{f.identity}}</legend><div class="claim-grid">
+<label class="claim-field">{{f.first}} *<input name="first_name" autocomplete="given-name" maxlength="80" required value="{{draft.get('first_name','')}}"></label>
+<label class="claim-field">{{f.last}} *<input name="last_name" autocomplete="family-name" maxlength="80" required value="{{draft.get('last_name','')}}"></label>
+<label class="claim-field span">{{f.role}} *<select name="role" required><option value="">{{f.choose}}</option>{% for key,label in role_labels.items() %}<option value="{{key}}" {% if draft.get('role')==key %}selected{% endif %}>{{label}}</option>{% endfor %}</select></label>
+<label class="claim-field span">{{f.role_detail}}<input name="role_detail" autocomplete="organization-title" maxlength="120" value="{{draft.get('role_detail','')}}"></label>
+<label class="claim-field">{{f.email}} *<input name="email" type="email" autocomplete="email" dir="ltr" maxlength="254" inputmode="email" required value="{{draft.get('email','')}}"></label>
+<label class="claim-field">{{f.phone}} *<input name="phone" type="tel" autocomplete="tel" dir="ltr" maxlength="40" inputmode="tel" required placeholder="{{f.phone_hint}}" value="{{draft.get('phone','')}}"></label>
+</div><p class="claim-note">{{f.contact_note}}</p></fieldset>
+<fieldset class="claim-section"><legend>{{f.verification}}</legend><div class="claim-grid">
+<label class="claim-field">{{f.website}}<input name="website" type="url" autocomplete="url" dir="ltr" maxlength="500" placeholder="https://" value="{{draft.get('website','')}}"></label>
+<label class="claim-field">{{f.business_page}}<input name="business_page" type="url" dir="ltr" maxlength="500" placeholder="https://" value="{{draft.get('business_page','')}}"></label>
+</div><p class="claim-note">{{f.links_help}}</p><label class="claim-field">{{f.evidence}}<textarea name="proof" maxlength="1500">{{draft.get('proof','')}}</textarea></label><p class="claim-note">{{f.evidence_help}}</p></fieldset>
+<section class="claim-section"><p class="claim-note">{{f.privacy}}</p><label class="claim-consent"><input type="checkbox" name="confirm" value="yes" required {% if draft.get('confirm')=='yes' %}checked{% endif %}>{{f.confirm}}</label><button class="claim-primary" type="submit">{{f.submit}}</button></section>
+</form>
+{% endif %}
+{% if m and (active or previous or proposals) %}<section class="claim-section claim-history"><h2>{{t.history}}</h2>{% for p in proposals %}<article><strong>{{kind_labels[p.kind]}} · {{status_labels[p.status]}}</strong><p>{{p.body}}</p></article>{% else %}<p class="claim-note">{{f.empty_note}}</p>{% endfor %}{% if previous %}<h2>{{t.previous}}</h2>{% for c in previous %}<p class="claim-note">{{status_labels[c.status]}} · {{c.updated}}</p>{% endfor %}{% endif %}</section>{% endif %}
+</main></body></html>"""
+
 MOD_HTML = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Business verification · Guéliz Marrakech</title><style>{{style}}main{max-width:1000px}</style></head><body><main><header>guéliz <small>Marrakech</small></header><h1>Business verification</h1><p><a href="/moderation">Return to moderation</a></p><p>Never grant management access based solely on a username or submission. Independently confirm control of the published business website or account using the challenge, or verify through an independently sourced official business contact. Do not disclose private claim information to other users. Evidence links below are untrusted text, not opened automatically.</p>
-<h2>Pending claims ({{pending|length}})</h2>{% for c in pending %}<article class="row"><h3>{{places.get(c.place,c.place)}} · request {{c.id}}</h3><p>Account ID: {{c.member_id}} · Role: {{c.role}}<br>Public business contact: {{c.contact}}<br>Challenge: {{c.challenge}}<br>Proof supplied: {{c.proof}}</p>{% if c.place in taken %}<p class="error">Another owner already holds verified access. Revoke that access only after checking independently.</p>{% endif %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="claim"><input type="hidden" name="id" value="{{c.id}}"><label>Verification method (required to approve)<select name="method"><option value="">Select</option><option value="official_web_challenge">Challenge on independently confirmed official website or business account</option><option value="official_contact">Independent verification through published official business contact</option></select></label><label>Private verification record / reason (at least 15 characters to approve)<textarea name="note" maxlength="1000"></textarea></label><label><input type="checkbox" name="verified" value="yes">I independently verified this claimant’s authority using the selected method.</label><button name="status" value="approved" {% if c.place in taken %}disabled{% endif %}>Approve role</button> <button name="status" value="rejected">Reject request</button></form></article>{% else %}<p>No pending claims.</p>{% endfor %}
+<h2>Pending claims ({{pending|length}})</h2>{% for c in pending %}<article class="row"><h3>{{places.get(c.place,c.place)}} · request {{c.id}}</h3><p>Account ID: {{c.member_id}} · Role: {{c.role}}{% if c.first_name %}<br>Claimant name (private): {{c.first_name}} {{c.last_name}}<br>Role details: {{c.role_detail}}<br>Submitted work email: {{c.email}}<br>Submitted work phone: {{c.phone}}<br>Public website supplied: {{c.website}}<br>Public business page supplied: {{c.business_page}}{% else %}<br>Legacy submitted contact: {{c.contact}}{% endif %}<br>Challenge: {{c.challenge}}<br>Evidence supplied: {{c.proof}}<br><strong>Submitted contact and links are not verified; independently confirm the official public business contact or website before approving.</strong></p>{% if c.place in taken %}<p class="error">Another owner already holds verified access. Revoke that access only after checking independently.</p>{% endif %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="claim"><input type="hidden" name="id" value="{{c.id}}"><label>Verification method (required to approve)<select name="method"><option value="">Select</option><option value="official_web_challenge">Challenge on independently confirmed official website or business account</option><option value="official_contact">Independent verification through published official business contact</option></select></label><label>Private verification record / reason (at least 15 characters to approve)<textarea name="note" maxlength="1000"></textarea></label><label><input type="checkbox" name="verified" value="yes">I independently verified this claimant’s authority using the selected method.</label><button name="status" value="approved" {% if c.place in taken %}disabled{% endif %}>Approve role</button> <button name="status" value="rejected">Reject request</button></form></article>{% else %}<p>No pending claims.</p>{% endfor %}
 <h2>Verified access ({{approved|length}})</h2>{% for c in approved %}<article class="row"><strong>{{places.get(c.place,c.place)}} · account ID {{c.member_id}}</strong><p>{{c.decision_note}}</p><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="claim"><input type="hidden" name="id" value="{{c.id}}"><label>Revocation reason<input name="note" minlength="10" maxlength="1000" required></label><button name="status" value="revoked">Revoke access</button></form></article>{% else %}<p>No verified owners.</p>{% endfor %}
 <h2>Owner proposals ({{proposals|length}})</h2><p>Accepting a proposal makes it ready for manual review and catalogue publication. It does not change the public profile. Mark as published only after the actual source edit is live and checked.</p>{% for p in proposals %}<article class="row"><strong>{{places.get(p.place,p.place)}} · {{p.kind}} · {{p.status}}</strong><p>{{p.body}}</p><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="proposal"><input type="hidden" name="id" value="{{p.id}}"><label>Private review note<input name="note" maxlength="1000"></label>{% if p.status=='pending' %}<button name="status" value="accepted">Accept for publication</button>{% elif p.status=='accepted' %}<label><input type="checkbox" name="published" value="yes">I checked this exact update on the live public profile.</label><button name="status" value="published">Mark published</button>{% endif %} <button name="status" value="rejected">Reject proposal</button></form></article>{% else %}<p>No outstanding owner proposals.</p>{% endfor %}</main></body></html>"""
 
@@ -103,14 +231,14 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
         legacy={'fr':'/etablissement/','en':'/en/place/','ar':'/ar/makan/','es':'/es/establecimiento/'}[lang]+slug+'/'
         m=member()
         if m and not m['verified']:m=None
-        def page(error=None,code=200):
+        def page(error=None,code=200,draft=None):
             active=None;previous=[];proposals=[]
             if m:
                 with db() as c:
-                    active=c.execute("SELECT id,status,challenge,proof FROM owner_claims WHERE member_id=%s AND place=%s AND status IN ('pending','approved')",(m['id'],slug)).fetchone()
+                    active=c.execute("SELECT q.id,q.status,q.challenge,q.proof,q.role,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.member_id=%s AND q.place=%s AND q.status IN ('pending','approved')",(m['id'],slug)).fetchone()
                     previous=c.execute("SELECT status,updated FROM owner_claims WHERE member_id=%s AND place=%s AND status NOT IN ('pending','approved') ORDER BY updated DESC LIMIT 20",(m['id'],slug)).fetchall()
                     proposals=c.execute("SELECT p.kind,p.body,p.status FROM owner_proposals p JOIN owner_claims q ON q.id=p.claim_id WHERE q.member_id=%s AND q.place=%s ORDER BY p.created DESC LIMIT 100",(m['id'],slug)).fetchall()
-            return private(render_template_string(HTML,lang=lang,t=t,slug=slug,workspace_label={"fr":"Ouvrir mon espace professionnel","en":"Open my business workspace","ar":"فتح فضاء المهنيين","es":"Abrir mi espacio profesional"}[lang],style=STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=PUBLIC+{"fr":"/compte/","en":"/en/account/","ar":"/ar/hisabi/","es":"/es/cuenta/"}[lang],account_help={"fr":"Utilisez votre compte Guéliz pour vérifier votre identité de connexion avant de déposer une demande.","en":"Use your Guéliz account to sign in or register before submitting a request.","ar":"استخدم حساب كيليز لتسجيل الدخول أو إنشاء حساب قبل تقديم الطلب.","es":"Utiliza tu cuenta de Guéliz para iniciar sesión o registrarte antes de presentar la solicitud."}[lang],account_label={"fr":"Se connecter ou créer un compte","en":"Sign in or create an account","ar":"تسجيل الدخول أو إنشاء حساب","es":"Iniciar sesión o crear una cuenta"}[lang],m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
+            return private(render_template_string(HTML,lang=lang,t=t,f=FORM_COPY[lang],role_labels=dict(zip(ROLE_CODES,FORM_COPY[lang]['roles'])),draft=draft or {},public=PUBLIC,home=HOME[lang],slug=slug,workspace_label={"fr":"Ouvrir mon espace professionnel","en":"Open my business workspace","ar":"فتح فضاء المهنيين","es":"Abrir mi espacio profesional"}[lang],style=CLAIM_STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=PUBLIC+{"fr":"/compte/","en":"/en/account/","ar":"/ar/hisabi/","es":"/es/cuenta/"}[lang],account_help={"fr":"Utilisez votre compte Guéliz pour vérifier votre identité de connexion avant de déposer une demande.","en":"Use your Guéliz account to sign in or register before submitting a request.","ar":"استخدم حساب كيليز لتسجيل الدخول أو إنشاء حساب قبل تقديم الطلب.","es":"Utiliza tu cuenta de Guéliz para iniciar sesión o registrarte antes de presentar la solicitud."}[lang],account_label={"fr":"Se connecter ou créer un compte","en":"Sign in or create an account","ar":"تسجيل الدخول أو إنشاء حساب","es":"Iniciar sesión o crear una cuenta"}[lang],m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
         if request.method=='GET':return page()
         guard()
         if not m:abort(401)
@@ -119,15 +247,17 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
             return page(t['rate'],429)
         action=request.form.get('action')
         if action=='claim':
-            role=request.form.get('role','').strip();contact=request.form.get('contact','').strip();proof=request.form.get('proof','').strip()
-            if not (2<=len(role)<=120 and 5<=len(contact)<=180 and len(proof)<=1500 and request.form.get('confirm')=='yes'):
-                return page(t['invalid'],400)
+            draft={key:request.form.get(key,'')[:2000] for key in (*FORM_FIELDS,'confirm')}
+            try:details=parse_claim(request.form)
+            except InvalidClaim:return page(FORM_COPY[lang]['invalid'],400,draft)
+            role=ROLE_NAMES[details['role_code']]
             with db() as c:
                 lock(c)
                 if c.execute("SELECT count(*) n FROM owner_claims WHERE member_id=%s AND status='pending'",(m['id'],)).fetchone()['n']>=5:
-                    return page(t['conflict'],409)
-                row=c.execute("INSERT INTO owner_claims(member_id,place,lang,role,contact,proof,challenge) VALUES(%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING RETURNING id",(m['id'],slug,lang,role,contact,proof,'GZ-'+secrets.token_hex(12).upper())).fetchone()
-                if not row:return page(t['conflict'],409)
+                    return page(t['conflict'],409,draft)
+                row=c.execute("INSERT INTO owner_claims(member_id,place,lang,role,contact,proof,challenge) VALUES(%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING RETURNING id",(m['id'],slug,lang,role,details['phone'],details['proof'],'GZ-'+secrets.token_hex(12).upper())).fetchone()
+                if not row:return page(t['conflict'],409,draft)
+                c.execute("INSERT INTO owner_claim_details(claim_id,first_name,last_name,role_code,role_detail,email,phone,website,business_page) VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s)",(row['id'],details['first_name'],details['last_name'],details['role_code'],details['role_detail'],details['email'],details['phone'],details['website'],details['business_page']))
         elif action in ('proof','withdraw','propose'):
             ident=own_id()
             with db() as c:
@@ -136,9 +266,16 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
                 if not row:abort(403)
                 if action=='proof':
                     if row['status']!='pending':abort(403)
-                    proof=request.form.get('proof','').strip()
-                    if not 1<=len(proof)<=1500:return page(t['invalid'],400)
+                    draft={key:request.form.get(key,'')[:2000] for key in ('proof','website','business_page')}
+                    try:
+                        proof=claim_text(request.form.get('proof',''),0,1500,True)
+                        links=c.execute("SELECT website,business_page FROM owner_claim_details WHERE claim_id=%s",(ident,)).fetchone()
+                        if links:
+                            website=claim_link(request.form.get('website',links['website']))
+                            business_page=claim_link(request.form.get('business_page',links['business_page']))
+                    except InvalidClaim:return page(FORM_COPY[lang]['invalid'],400,draft)
                     c.execute("UPDATE owner_claims SET proof=%s,updated=now() WHERE id=%s",(proof,ident))
+                    if links:c.execute("UPDATE owner_claim_details SET website=%s,business_page=%s WHERE claim_id=%s",(website,business_page,ident))
                 elif action=='withdraw':
                     if request.form.get('confirm')!='yes':abort(400)
                     c.execute("UPDATE owner_claims SET status='withdrawn',updated=now() WHERE id=%s",(ident,))
@@ -158,7 +295,7 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
         if not is_moderator():abort(403)
         if request.method=='GET':
             with db() as c:
-                pending=c.execute("SELECT id,place,member_id,role,contact,proof,challenge FROM owner_claims WHERE status='pending' ORDER BY created LIMIT 200").fetchall()
+                pending=c.execute("SELECT q.id,q.place,q.member_id,q.role,q.contact,q.proof,q.challenge,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.status='pending' ORDER BY q.created LIMIT 200").fetchall()
                 approved=c.execute("SELECT id,place,member_id,decision_note FROM owner_claims WHERE status='approved' ORDER BY updated DESC LIMIT 500").fetchall()
                 taken={r['place'] for r in c.execute("SELECT place FROM owner_claims WHERE status='approved'").fetchall()}
                 proposals=c.execute("SELECT p.id,p.kind,p.body,p.status,q.place FROM owner_proposals p JOIN owner_claims q ON q.id=p.claim_id WHERE p.status IN ('pending','accepted') AND q.status='approved' ORDER BY p.created LIMIT 200").fetchall()
@@ -170,12 +307,14 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
         with db() as c:
             lock(c)
             if kind=='claim':
-                row=c.execute("SELECT id,place,status FROM owner_claims WHERE id=%s FOR UPDATE",(int(ident),)).fetchone()
+                row=c.execute("SELECT id,place,status,member_id FROM owner_claims WHERE id=%s FOR UPDATE",(int(ident),)).fetchone()
                 if not row:abort(404)
                 if status=='approved':
                     method=request.form.get('method')
                     if row['status']!='pending' or method not in ('official_web_challenge','official_contact') or request.form.get('verified')!='yes' or len(note)<15:abort(400)
                     if row['place'] not in places:abort(409)
+                    claimant=c.execute('SELECT verified FROM member WHERE id=%s',(row['member_id'],)).fetchone()
+                    if not claimant or not claimant['verified']:abort(409)
                     if c.execute("SELECT id FROM owner_claims WHERE place=%s AND status='approved'",(row['place'],)).fetchone():abort(409)
                     note=method+': '+note
                 elif status=='rejected':

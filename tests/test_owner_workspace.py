@@ -60,7 +60,7 @@ def check(r,s):
     assert r.status_code==s,(r.status_code,r.get_data(as_text=True)[:500])
     return r
 def claim(c,place):
-    r=form(c,'/owner/'+place,{'action':'claim','role':'Manager','contact':'business@example.test','proof':'PRIVATE CLAIM PROOF','confirm':'yes'})
+    r=form(c,'/owner/'+place,{'action':'claim','first_name':'LOCAL','last_name':'CLAIMANT','role':'manager','email':'private-claimant@example.com','phone':'+212600000001','website':'https://example.com/business','business_page':'https://example.com/listing','proof':'PRIVATE CLAIM PROOF','confirm':'yes'})
     check(r,303)
 def approve(admin,ident):
     check(form(admin,'/moderation/owners',{'kind':'claim','id':ident,'status':'approved','method':'official_contact','verified':'yes','note':'Fixture-only independent authority check'}),303)
@@ -74,10 +74,18 @@ check(get(guest,api),401);check(get(bad,api),401);check(post(guest,pa,contact),4
 assert check(get(guest,'/api/places/alpha/ownership'),200).json=={'verified':False}
 assert check(get(a,api),200).json['businesses']==[]
 check(get(a,api+'/alpha'),403);check(post(a,pa,contact),403)
+# All four authenticated forms expose proper native typed fields, required role/name/contact.
+for lang,label in [('fr','Prénom'),('en','First name'),('ar','الاسم الشخصي'),('es','Nombre')]:
+    h=check(get(a,'/owner/alpha?lang='+lang),200).get_data(as_text=True)
+    assert 'id="business-claim-form"' in h and label in h and 'name="first_name"' in h and 'name="last_name"' in h and 'name="role" required' in h
+    assert 'name="email" type="email"' in h and 'name="phone" type="tel"' in h and 'name="website" type="url"' in h and 'name="business_page" type="url"' in h
+    assert 'preferred' not in h.lower() and 'claim-brand' in h and 'noindex,nofollow,noarchive' in h
+    if lang=='ar':assert 'dir="rtl"' in h
+    assert 'https://gueliz-marrakech.onrender.com' not in h
 claim(a,'alpha')
 assert not check(get(a,api),200).json['businesses']
 assert check(get(guest,'/api/places/alpha/ownership'),200).json=={'verified':False}
-r=get(a,api);assert r.json['requests'][0]['status']=='pending' and 'PRIVATE' not in r.get_data(as_text=True)
+r=get(a,api);assert r.json['requests'][0]['status']=='pending' and 'PRIVATE' not in r.get_data(as_text=True) and 'private-claimant@example.com' not in r.get_data(as_text=True)
 check(get(a,api+'/alpha'),403);check(post(a,pa,contact),403)
 cid=rows("SELECT id FROM owner_claims WHERE place='alpha'")[0]['id'];approve(admin,cid)
 assert check(get(guest,'/api/places/alpha/ownership'),200).json=={'verified':True}

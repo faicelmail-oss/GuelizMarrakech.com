@@ -23,7 +23,7 @@ class Conn:
   self.c.rollback() if typ else self.c.commit();self.c.close()
  def execute(self,q,args=()):
   if 'pg_advisory_xact_lock' in q or 'CREATE TABLE IF NOT EXISTS' in q or q.startswith(('ALTER TABLE reviews ADD COLUMN','ALTER TABLE photos ADD COLUMN')):return self.c.execute('SELECT 1')
-  q=q.replace('%s','?').replace(' FOR UPDATE','')
+  q=re.sub(r' FOR UPDATE(?: OF [a-z,]+)?','',q.replace('%s','?'))
   return self.c.execute(q,args)
 
 def init():
@@ -38,6 +38,10 @@ def init():
   CREATE TABLE moderation_audit(target TEXT,kind TEXT,status TEXT);
   CREATE TABLE attempt(key TEXT,minute INTEGER,count INTEGER,PRIMARY KEY(key,minute));
   CREATE TABLE member_identity(provider TEXT,member_id INTEGER);
+  CREATE TABLE owner_claims(id INTEGER PRIMARY KEY,member_id INTEGER,place TEXT,status TEXT);
+  CREATE TABLE owner_review_replies(id TEXT PRIMARY KEY,reviewer_id INTEGER,place TEXT,claim_id INTEGER,review_revision TEXT,revision TEXT,lang TEXT,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,updated TEXT DEFAULT CURRENT_TIMESTAMP,FOREIGN KEY(reviewer_id,place) REFERENCES reviews(member_id,place) ON DELETE CASCADE,UNIQUE(reviewer_id,place,claim_id));
+  CREATE TABLE business_questions(id INTEGER PRIMARY KEY,place TEXT,body TEXT,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
+  CREATE TABLE business_answers(id INTEGER PRIMARY KEY,question_id INTEGER,claim_id INTEGER,body TEXT,status TEXT);
   ''')
   c.executemany('INSERT INTO member(id,name,username,password,verified) VALUES(?,?,?,?,?)',[(1,'A','a-user',generate_password_hash('local-password-1'),1),(2,'B','b-user',generate_password_hash('local-password-2'),1)])
 init()
@@ -58,7 +62,7 @@ class Tests(unittest.TestCase):
  def setUp(self):
   self.patch=patch.object(psycopg,'connect',lambda *_a,**_k:Conn());self.patch.start()
   with Conn() as c:
-   for t in ('reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
+   for t in ('owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
    c.execute('INSERT INTO reviews(member_id,place,recommend,body,status,revision) VALUES(?,?,?,?,?,?)',(1,SLUG,True,BODY,'approved','old-rev'))
    c.execute('INSERT INTO photos(id,member_id,place,body,status) VALUES(?,?,?,?,?)',(PID,1,SLUG,b'local-bytes','pending'))
   self.a=module.app.test_client();self.b=module.app.test_client();self.guest=module.app.test_client();self.mod=module.app.test_client()
@@ -140,6 +144,47 @@ class Tests(unittest.TestCase):
   self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/delete').status_code,200)
   self.assertEqual(rows('SELECT count(*) n FROM photos WHERE review_attached=true')[0]['n'],0)
   self.assertEqual(rows('SELECT count(*) n FROM photos WHERE review_attached=false')[0]['n'],1)
+ def test_verified_owner_review_replies(self):
+  base='/owner/engagement?lang=en&place='+SLUG
+  self.assertEqual(get(self.guest,base).status_code,403)
+  self.assertEqual(get(self.b,base).status_code,403)
+  with Conn() as c:c.execute("INSERT INTO owner_claims VALUES(5,2,?,'pending')",(SLUG,))
+  self.assertEqual(get(self.b,base).status_code,403)
+  with Conn() as c:c.execute("UPDATE owner_claims SET status='approved' WHERE id=5")
+  self.assertEqual(get(self.a,base).status_code,403)
+  page=get(self.b,base);self.assertEqual(page.status_code,200);self.assertIn(BODY,page.get_data(as_text=True));self.assertIn('Your response',page.get_data(as_text=True))
+  self.assertEqual(get(self.b,base+'&tab=questions').status_code,200)
+  ref=re.search(r'name="ref" value="([^"]+)"',page.get_data(as_text=True))[1]
+  answer='Thanks for sharing your experience. We appreciate this feedback.'
+  data={'ref':ref,'action':'reply','body':answer}
+  self.assertEqual(modpost(self.a,base,data).status_code,403)
+  self.assertEqual(modpost(self.b,base,{**data,'ref':'invalid'}).status_code,400)
+  self.assertEqual(modpost(self.b,base,{**data,'body':'Contact us at test@example.com'}).status_code,200)
+  self.assertEqual(rows('SELECT * FROM owner_review_replies'),[])
+  self.assertEqual(modpost(self.b,base,data).status_code,303)
+  self.assertIsNone(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['reply'])
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  mod=get(self.mod,'/moderation/review-replies');self.assertEqual(mod.status_code,200);body=mod.get_data(as_text=True);self.assertIn(answer,body);ident=re.search(r'name="id" value="([^"]+)"',body)[1];token=re.search(r'name="token" value="([^"]+)"',body)[1]
+  # Edit pending reply; stale approval must fail.
+  self.assertEqual(modpost(self.b,base,{**data,'body':answer+' Thank you.'}).status_code,303)
+  self.assertEqual(modpost(self.mod,'/moderation/review-replies',{'id':ident,'token':token,'status':'approved'}).status_code,409)
+  token=re.search(r'name="token" value="([^"]+)"',get(self.mod,'/moderation/review-replies').get_data(as_text=True))[1]
+  self.assertEqual(modpost(self.mod,'/moderation/review-replies',{'id':ident,'token':token,'status':'approved'}).status_code,303)
+  public=get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['reply']
+  self.assertEqual(public['attribution'],'verified_business');self.assertNotIn('reviewer_id',public);self.assertNotIn('claim_id',public);self.assertEqual(get(self.a,'/api/me/portal').json['reviews'][0]['reply'],public);self.assertEqual(get(self.b,'/api/me/portal').json['reviews'],[])
+  with Conn() as c:c.execute("UPDATE owner_claims SET status='revoked' WHERE id=5")
+  self.assertIsNone(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['reply'])
+  self.assertEqual(modpost(self.b,base,data).status_code,403)
+  with Conn() as c:c.execute("UPDATE owner_claims SET status='approved' WHERE id=5")
+  self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/edit',{'text':NEW,'recommend':'yes'}).status_code,200)
+  self.assertEqual(modpost(self.b,base,data).status_code,409)
+  rev=rows('SELECT revision FROM reviews')[0]['revision']
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
+  self.assertIsNone(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['reply'])
+  newref=re.search(r'name="ref" value="([^"]+)"',get(self.b,base).get_data(as_text=True))[1]
+  self.assertEqual(modpost(self.b,base,{**data,'ref':newref}).status_code,303)
+  self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/delete').status_code,200)
+  self.assertEqual(rows('SELECT * FROM owner_review_replies'),[])
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)

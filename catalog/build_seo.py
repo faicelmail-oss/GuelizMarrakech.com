@@ -555,8 +555,8 @@ for u in indexed:
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=2"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/review-experience.js?v=2"></script></body>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=3"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/review-experience.js?v=3"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
   b='<button type="button" class="accountbtn" data-action="account" aria-label="'+label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>'+label+'</span></button>'
