@@ -915,6 +915,39 @@
       "source": "https://lumentables.com/restaurants/marrakech/napa-chapter-one confirms Magasin 10, 96 Bd Mohamed Zerktouni address and next to Farmers; existing Farmers named pin same building, not exact venue entrance.",
       "precision": "building",
       "verifiedDate": "2026-12-25"
+    },
+    "Pharmacie Centrale Guéliz": {
+      "coordinates": [
+        31.63515,
+        -8.01257
+      ],
+      "source": "Named OSM node 8489492285 https://mapcarta.com/N8489492285, 110m west of Carré Eden and corroborated to within 10m by same-name/address/phone listing https://www.annuaire-gratuit.ma/pharmacies/pharmacie-centrale-s243913.html. Professional syndicate confirms address 166 Av. Mohamed V next to Carré Eden https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-centrale; its linked point differs by 200m and is withheld in favor of corroborated named place.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Studio Victor Hugo": {
+      "coordinates": [
+        31.6401589,
+        -8.0246389
+      ],
+      "source": "Named exact GPS, same phone and exact address facing lycée in https://www.annuaire-gratuit.ma/commerce-de-detail/studio-victor-hugo-s258663.html; business official https://studiovictorhugo.ma/contact.html confirms address and phone, map school https://mapcarta.com/W329017053 confirms vicinity.",
+      "verifiedDate": "2026-12-25"
+    },
+    "L’BLASSA Coworking": {
+      "coordinates": [
+        31.635403,
+        -8.0109674
+      ],
+      "source": "Named exact Waze destination https://waze.com/ul?ll=31.635403%2C-8.0109674&navigate=yes in https://marocindex.com/marrakech/conseil-et-informatique/coworking-l-blassa; N4 immeuble 38 rue Tariq Bnou Ziad directly corroborated by official https://lblassa.com/.",
+      "verifiedDate": "2026-12-25"
+    },
+    "L’BLASSA Art Space": {
+      "coordinates": [
+        31.635403,
+        -8.0109674
+      ],
+      "precision": "building",
+      "source": "Same building verified by official spaces https://lblassa.art/about/ at 38 rue Tariq Bnou Ziad and https://lblassa.com/, which shares exact address; https://marocindex.com/marrakech/conseil-et-informatique/coworking-l-blassa named Waze destination is building-level only for Art Space.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [
