@@ -139,3 +139,4 @@ T['spanish']=('food','Restaurant','Restaurant espagnol|Spanish restaurant|مطع
 
 T['lebanese']=('food','Restaurant','Restaurant libanais|Lebanese restaurant|مطعم لبناني|Restaurante libanés','Cuisine libanaise|Lebanese cuisine|المطبخ اللبناني|Cocina libanesa')
 T['tennisclub']=('wellness','SportsActivityLocation','Club de tennis|Tennis club|نادي تنس|Club de tenis','Tennis • activités sportives|Tennis • sports activities|تنس • أنشطة رياضية|Tenis • actividades deportivas')
+T['conferencecenter']=('culture','EventVenue','Palais des congrès|Convention center|قصر المؤتمرات|Palacio de congresos','Congrès • expositions • concerts • galas|Conferences • exhibitions • concerts • galas|مؤتمرات ومعارض وحفلات|Congresos • exposiciones • conciertos • galas')

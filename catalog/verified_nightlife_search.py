@@ -68,5 +68,8 @@ def event_features(e):
     if e['id'] in ('azar-nye-2027','comptoir-darna-nye-2027','palais-jad-mahal-nye-2027'):f.add('dinner_show')
     if e['id']=='epicurien-nye-2027':f.add('live_music')
     if e['id']=='loulous-nye-2027':f.update(('dinner_show','live_music','dj'))
+    if e['id']=='movenpick-royal-ballroom-nye-2027':f.update(('dinner_show','live_music','dj'))
+    if e['id']=='movenpick-sultanoel-2027':f.add('family')
+    if e['id'] in ('lemma-walid-rahmani-noureddine-rajraji-20261226','hajib-on-tour-20270102','hamid-el-kasri-20270122','le-choeur-du-sud-20270123','meydene-layali-al-bahja-20261226','meydene-rhany-en-prive-20270122'):f.add('live_music')
     if e['id']=='rooftop-garden-nobu-nye-2027':f.add('rooftop')
     return sorted(f)

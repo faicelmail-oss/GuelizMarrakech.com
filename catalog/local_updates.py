@@ -81,7 +81,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if info:
     explanation=''.join('<p>'+esc(q)+'</p>' for q in info[j])
    else:explanation=''
-   types={'ScreeningEvent':['Projection de cinéma','Film screening','عرض فيلم','Proyección de cine'],'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'EducationEvent':['Atelier','Workshop','ورشة','Taller'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
+   types={'ScreeningEvent':['Projection de cinéma','Film screening','عرض فيلم','Proyección de cine'],'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'TheaterEvent':['Pièce de théâtre','Theater performance','مسرحية','Obra de teatro'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'EducationEvent':['Atelier','Workshop','ورشة','Taller'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
    kind=types.get(x.get('type','ExhibitionEvent'),types['Event'])[j]
    if x.get('discoveryCategory')=='nightlife':kind=['Soirée en discothèque','Nightclub event','سهرة في نادٍ ليلي','Noche de discoteca'][j]
    if 'booklore' in x['id']:kind=['Rencontre littéraire','Literary event','لقاء أدبي','Encuentro literario'][j]

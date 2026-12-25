@@ -1486,7 +1486,8 @@
         "theatre",
         "architecture",
         "familyentertainment",
-        "culturalcenter"
+        "culturalcenter",
+        "conferencecenter"
       ],
       "aspects": [
         "experience",
@@ -5903,6 +5904,43 @@
           "value",
           "price_clarity",
           "access_ease"
+        ]
+      }
+    ],
+    "conferencecenter": [
+      {
+        "key": "culture",
+        "questions": [
+          "program_quality",
+          "content_quality",
+          "sound_quality",
+          "view_quality"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "information_clarity",
+          "ticket_process",
+          "entry_wait"
+        ]
+      },
+      {
+        "key": "facilities",
+        "questions": [
+          "facilities",
+          "seating",
+          "cleanliness",
+          "signage",
+          "access_ease"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "value",
+          "price_clarity"
         ]
       }
     ]
