@@ -1397,6 +1397,38 @@
       ],
       "source": "https://www.visitmarrakech.com/en/stays/nobu-hotel ; CRT official map link https://www.openstreetmap.org/?mlat=31.62240&mlon=-8.00064 ; hotel building location, confirmed operator address. Restaurant and rooftop share property location.",
       "verifiedDate": "2026-12-25"
+    },
+    "Lyne Coffee": {
+      "coordinates": [
+        31.6351478,
+        -8.0046636
+      ],
+      "source": "Two named directions agree exactly: https://marocindex.com/marrakech/restaurant/lyne-coffee and https://noma.ma/food/lyne-coffee; official legal notice no. 2 Imam Malik and matching business phone; named OSM Atlas Sport 32 m away and Omar barber shop 80 m away, consistent with local address.",
+      "verifiedDate": "2026-12-25"
+    },
+    "POKA by Katsura": {
+      "coordinates": [
+        31.63246,
+        -8.003792
+      ],
+      "source": "Named Poka POI in ODbL atlas tiles (map-pois.json) 9m from Marocindex named Waze 31.6323926,-8.0037442; official residence, street and telephone verified.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Zushi Restaurant": {
+      "coordinates": [
+        31.631579,
+        -8.016828
+      ],
+      "source": "Named Zushi Marrakech restaurant POI in OpenStreetMap/OpenFreeMap cached atlas, 21 m from Mohammed VI opposite train station; official branch list and independent local publication confirm exact station branch.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Mong Thai Therapy": {
+      "coordinates": [
+        31.6330595,
+        -8.004693
+      ],
+      "source": "Exact named first-party embedded map in https://mongthai-marrakech.com/contact/ agrees with named Waze link published by Marocindex for same building/floor/phone, within 16 m of arterial street.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [

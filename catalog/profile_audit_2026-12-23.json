@@ -3111,6 +3111,67 @@
       "gaps": [
         "Pool access for outsiders not confirmed; restaurant hours only used, bar hours inconsistent."
       ]
+    },
+    {
+      "name": "Lyne Coffee",
+      "slug": "lyne-coffee",
+      "sourceUrls": [
+        "https://lynecoffee.com/",
+        "https://marocindex.com/marrakech/restaurant/lyne-coffee",
+        "https://noma.ma/food/lyne-coffee"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No allergy cross contamination, Wi-Fi, or wheelchair access independently established. Prices not copied."
+      ]
+    },
+    {
+      "name": "POKA by Katsura",
+      "slug": "poka-by-katsura",
+      "sourceUrls": [
+        "https://pokamarrakech.com/",
+        "https://pokamarrakech.com/contact/",
+        "https://pokamarrakech.com/menu/",
+        "https://marocindex.com/marrakech/restaurant/poka-by-katsura",
+        "https://visitmarrakech.com/listing/poka-by-katsura/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Tourism board lists noon–midnight daily; current other source lists split shifts and closed Mondays; omit structured hours. Accessibility and dietary restrictions not confirmed."
+      ]
+    },
+    {
+      "name": "Zushi Restaurant",
+      "slug": "zushi-restaurant",
+      "sourceUrls": [
+        "https://zushi.ma/",
+        "https://www.madein.city/marrakech/fr/places/zushi-marrakech-hky2rjw9f9l8t55iblg6bb5w/",
+        "https://www.reserved.ma/fr/booking/zushi-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Operator phone and hours are group-published; no unsupported branch-specific allergy, parking or wheelchair claims."
+      ]
+    },
+    {
+      "name": "Mong Thai Therapy",
+      "slug": "mong-thai-therapy",
+      "sourceUrls": [
+        "https://mongthai-marrakech.com/",
+        "https://mongthai-marrakech.com/contact/",
+        "https://mongthai-marrakech.com/tarifs/",
+        "https://mongthai-marrakech.com/nos-massages/",
+        "https://mongthai-marrakech.com/massage-thailandais-a-domicile/",
+        "https://marocindex.com/marrakech/spa/mong-thai-therapy"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No medical efficacy claims, elevator or wheelchair accessibility asserted."
+      ]
     }
   ]
 }
