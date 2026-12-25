@@ -973,6 +973,49 @@
       ],
       "source": "Named Waze destination https://waze.com/ul?ll=31.6408924%2C-8.0269564&navigate=yes from https://marocindex.com/marrakech/laboratoire-d-analyses/laboratoire-victor-hugo-d-analyses-medicales. Exact current address confirmed by official https://laboratoire-victorhugo.ma/nous-contacter and Waze named location; older Stavroula address/secondary coordinate differs and is not used.",
       "verifiedDate": "2026-12-25"
+    },
+    "Massinart Marrakech": {
+      "coordinates": [
+        31.6436087,
+        -8.0190748
+      ],
+      "source": "Official Marrakech showroom map embeds explicit designation q=31.6436087,-8.0190748, https://massinart.ma/pages/galerie-art-marrakech and https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s31.6436087,-8.0190748; exact address 23 Boulevard Abdelkrim Khattabi opposite university library confirmed https://massinart.ma/pages/nos-points-de-vente. OpenStreetMap named university library is 75 m away, consistent with address.",
+      "verifiedDate": "2026-12-25"
+    },
+    "Laforain Immobilier": {
+      "coordinates": [
+        31.6380087,
+        -8.0097728
+      ],
+      "source": "Named exact Waze destination https://waze.com/ul?ll=31.6380087%2C-8.0097728&navigate=yes from https://marocindex.com/marrakech/immobilier/laforain-immobilier; official https://laforain-immobilier.com/contact/ confirms Espace Guéliz, 23 Avenue Yacoub El Mansour, floor 5 office 44.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Promo Immo": {
+      "coordinates": [
+        31.6357364,
+        -8.0148086
+      ],
+      "source": "Named exact Waze destination https://waze.com/ul?ll=31.6357364%2C-8.0148086&navigate=yes from https://marocindex.com/marrakech/immobilier/promo-immo-annonces-immobilieres-en-ligne-a-marrakech; official https://www.promoimmomarrakech.com/contact confirms building 35/36 floor 2 office 9; separate building point corroborates https://www.addresshistoryafrica.com/MA/boulevard-mohamed-zerktouni-immeuble-35-36-bureau-n-9-marrakech-40000-morocco.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "Galerie Noir sur Blanc": {
+      "coordinates": [
+        31.634902,
+        -8.0139564
+      ],
+      "source": "Named exact public coordinates on https://rentechdigital.com/smartscraper/business-report-details/morocco/list-of-art-galleries-in-marrakesh-safi with matching street number and phone ending 2416; Ministry of Culture https://mjcc.gov.ma/wp-content/uploads/2025/12/cd-catalogue-nuit-des-galeries-2025.pdf#page=116 confirms address and full phone; current named Waze https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/galerie-noir-sur-blanc?to=place.ChIJW9gn35Hurw0RN_MHhloqbHs confirms building and phone.",
+      "precision": "building",
+      "verifiedDate": "2026-12-25"
+    },
+    "La Galerie 38": {
+      "coordinates": [
+        31.6341177,
+        -8.0097417
+      ],
+      "source": "Named Marrakech branch exact public coordinates https://rentechdigital.com/smartscraper/business-report-details/morocco/list-of-art-galleries-in-marrakesh-safi match official street number 64 and phone ending 9936 https://www.lagalerie38.com/contact/; official map names this specific Marrakech branch and is centered on identical latitude but horizontally shifted viewport. Coordinates used are the named point, not the embed viewport.",
+      "verifiedDate": "2026-12-25"
     }
   },
   "landmarks": [
