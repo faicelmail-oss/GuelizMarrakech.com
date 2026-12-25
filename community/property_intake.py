@@ -69,7 +69,7 @@ def parse_form(kind,f,files):
 def install(app,db,csrf,rate,is_moderator):
  def secure_headers():return {'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'no-referrer'}
  def guard():
-  if request.headers.get('Origin') not in {'https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
+  if request.headers.get('Origin') not in {'https://guelizmarrakech.com','https://www.guelizmarrakech.com','https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
  def cleanup(c):
   c.execute("UPDATE estate_requests SET status='closed',updated=now() WHERE kind='offer' AND status='published' AND updated < now()-interval '60 days'")
   c.execute("DELETE FROM estate_requests WHERE status IN ('closed','rejected','pending','matched') AND updated < now()-interval '180 days'")
@@ -77,7 +77,7 @@ def install(app,db,csrf,rate,is_moderator):
  def intake(kind):
   if kind not in ('offer','search'):abort(404)
   lang=request.args.get('lang','fr');lang=lang if lang in LANGS else 'fr';j=LANGS.index(lang);t=FORM[j]
-  host=request.args.get('site','');host=host if host in HOSTS else 'https://gueliz-marrakech.onrender.com'
+  host=request.args.get('site','');host=host if host in HOSTS else 'https://guelizmarrakech.com'
   typ=request.args.get('type','');typ=typ if typ in TYPES else ''
   deal=request.args.get('deal','sale');deal=deal if deal in DEALS else 'sale';ref=request.args.get('ref','')
   ref=ref if kind=='search' and valid_id(ref) else ''

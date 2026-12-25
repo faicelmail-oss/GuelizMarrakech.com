@@ -129,7 +129,7 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
     intro,lead=CONTACT_INTRO[j]
     routes=[]
     for topic,label,desc,action in CONTACT_COPY[j]:
-     href='https://gueliz-community.onrender.com/site-contact?'+urlencode({'lang':LANGS[j],'site':origin,'topic':topic})
+     href='https://guelizmarrakech.com/site-contact?'+urlencode({'lang':LANGS[j],'site':origin,'topic':topic})
      routes.append(f'<section class="contact-route" id="{topic}"><div><h2>{e(label)}</h2><p>{e(desc)}</p></div><a class="contact-route-link" href="{e(href)}">{e(action)}</a></section>')
     sections=f'<div class="contact-intro"><p class="contact-strap">{e(intro)}</p><p>{e(lead)}</p></div><div class="contact-routes">{"".join(routes)}</div><p class="contact-privacy"><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
    if key in ['privacy','terms','legal']:sections+=f'<p><a class="legal-action" href="{ROUTES["contact"][j]}">{e(TITLES["contact"][j])}</a></p>'

@@ -2,7 +2,7 @@
 import html,json,re,sys
 from urllib.parse import urlencode
 from pathlib import Path
-BACKEND='https://gueliz-community.onrender.com'
+BACKEND='https://guelizmarrakech.com'
 def build(root,origin,read,write,meta,lg,setgraph,crumbs):
  sys.path.insert(0,str(root/'community'))
  from property_copy import LANGS,PATHS,TITLE,DESC,TYPES,DEALS,LAND,EXTRA,PERIODS,FIELDS

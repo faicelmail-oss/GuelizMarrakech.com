@@ -1,7 +1,7 @@
 """Public presentation: research evidence stays in private catalog files."""
 import re,html
 from urllib.parse import urlencode
-CORRECTION_ORIGIN='https://gueliz-community.onrender.com'
+CORRECTION_ORIGIN='https://guelizmarrakech.com'
 LANGS=['fr','en','ar','es']
 LABEL=['Signaler une erreur','Report incorrect information','الإبلاغ عن معلومة غير صحيحة','Comunicar un error']
 OWNER_LABEL=['Je représente cet établissement','I represent this establishment','أمثل هذه المؤسسة','Represento a este establecimiento']
@@ -31,6 +31,6 @@ def clean_profile(s, path=None, public_origin=None):
         s=s.replace('</main>',button+'</main>',1)
     elif 'class="action-secondary owner-claim-link"' not in s:
         s=re.sub(r'(<div class="profile-correction">.*?)(</div>)',lambda m:m[1]+owner_link+m[2],s,count=1,flags=re.S)
-    s=re.sub(r'(<a class="action-secondary" href=")https://gueliz-community\.onrender\.com/correction/[^"]+(">)',lambda m:m[1]+html.escape(href,quote=True)+m[2],s)
-    s=re.sub(r'(<a class="action-secondary owner-claim-link" href=")https://gueliz-community\.onrender\.com/owner/[^"]+(">)',lambda m:m[1]+html.escape(owner_href,quote=True)+m[2],s)
+    s=re.sub(r'(<a class="action-secondary" href=")https://(?:gueliz-community\.onrender\.com|guelizmarrakech\.com)/correction/[^"]+(">)',lambda m:m[1]+html.escape(href,quote=True)+m[2],s)
+    s=re.sub(r'(<a class="action-secondary owner-claim-link" href=")https://(?:gueliz-community\.onrender\.com|guelizmarrakech\.com)/owner/[^"]+(">)',lambda m:m[1]+html.escape(owner_href,quote=True)+m[2],s)
     return s

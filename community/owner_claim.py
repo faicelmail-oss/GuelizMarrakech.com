@@ -6,8 +6,8 @@ from urllib.parse import urlencode
 from flask import abort, request, redirect, render_template_string
 from correction import route_path
 
-PUBLIC = 'https://gueliz-marrakech.onrender.com'
-PUBLIC_HOSTS={PUBLIC,'https://guelizmarrakech.com','https://www.guelizmarrakech.com'}
+PUBLIC = 'https://guelizmarrakech.com'
+PUBLIC_HOSTS={PUBLIC,'https://www.guelizmarrakech.com','https://gueliz-marrakech.onrender.com'}
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS owner_claims (
  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,

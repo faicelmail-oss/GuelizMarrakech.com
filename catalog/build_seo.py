@@ -516,12 +516,39 @@ from property_hub import build as build_property_hub
 build_property_hub(ROOT,ORIGIN,read,write,meta,lg,setgraph,crumbs)
 from remove_archive_photos import build as remove_archive_photos
 remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
-# Final shared rhythm layer: all canonical templates, after their component styles.
+# Keep account and all public community form routes on the canonical origin.
+ACCOUNT_ROUTES={slug(d['name']):{LANG[j]:new(j,d) for j in range(4)} for d in data}
+(OUT/'assets/account-place-routes.json').write_text(json.dumps(ACCOUNT_ROUTES,ensure_ascii=False,separators=(',',':')))
+ACCOUNT_COPY={}
+for j,home in enumerate(['/','/en/','/ar/','/es/']):
+ m=re.search(r'<script type="application/json" id="community-copy">.*?</script>',read(home),re.S)
+ assert m,('missing community translations',home)
+ ACCOUNT_COPY[LANG[j]]=m[0]
+HOST_ALIASES=('https://gueliz-community.onrender.com',OLD_ORIGIN)
+def canonical_hosts(s):
+ for host in HOST_ALIASES:
+  s=s.replace(host,ORIGIN).replace(urllib.parse.quote(host,safe=''),urllib.parse.quote(ORIGIN,safe=''))
+ return s
+# Final shared rhythm and account styles, after all individual component styles.
 for u in indexed:
- s=read(u);s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"></head>',1)
- if ORIGIN!=OLD_ORIGIN:
-  s=s.replace(OLD_ORIGIN,ORIGIN).replace(urllib.parse.quote(OLD_ORIGIN,safe=''),urllib.parse.quote(ORIGIN,safe=''))
- write(u,s)
+ s=read(u);lang=next((LANG[i] for i in [1,2,3] if u.startswith('/'+PREFIX[i])),LANG[0])
+ s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"><link rel="stylesheet" href="/assets/account-menu.css?v=1"></head>',1)
+ if 'id="community-copy"' not in s:s=s.replace('</body>',ACCOUNT_COPY[lang]+'</body>',1)
+ if not re.search(r'<script[^>]+src="/assets/community\.js(?:\?[^"]*)?"',s):
+  s=s.replace('</body>','<script defer src="/assets/community.js?v=account1"></script></body>',1)
+ else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=account1"',s)
+ if 'data-action="account"' not in s and '<div class="tools">' in s:
+  label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
+  b='<button type="button" class="accountbtn" data-action="account" aria-label="'+label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>'+label+'</span></button>'
+  s=s.replace('<div class="tools">','<div class="tools">'+b,1)
+ write(u,canonical_hosts(s))
+# Legacy HTML and generated assets cannot expose infrastructure host names either.
+for path in OUT.rglob('*'):
+ if path.is_file() and path.suffix in {'.html','.js','.json','.xml','.txt'}:
+  value=path.read_text(encoding='utf-8')
+  cleaned=canonical_hosts(value)
+  if cleaned!=value:path.write_text(cleaned,encoding='utf-8')
+
 # Rebuild sitemap from canonical HTML and reciprocal localized alternate links only.
 S='http://www.sitemaps.org/schemas/sitemap/0.9';X='http://www.w3.org/1999/xhtml';ET.register_namespace('',S);ET.register_namespace('xhtml',X)
 root=ET.Element('{'+S+'}urlset')
@@ -576,7 +603,7 @@ for u in indexed:
   if x.startswith('/') and not x.startswith('//'):
    url=urllib.parse.urlparse(x).path
    assert url not in all_redirects,('Legacy internal link',u,url)
-   assert url in indexed or (OUT/url.lstrip('/')).is_file(),('Broken internal link',u,url)
+   assert url in indexed or (OUT/url.lstrip('/')).is_file() or url=='/site-contact' or re.fullmatch(r'/(?:correction|owner)/[a-z0-9-]+',url) or re.fullmatch(r'/real-estate/(?:offer|search|listings|photo/[a-f0-9]{32})',url),('Broken internal link',u,url)
 for u,a in audit.items():
  for v in a.alts.values():
   x=urllib.parse.urlparse(v).path

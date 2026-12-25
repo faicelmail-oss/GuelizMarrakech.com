@@ -18,11 +18,11 @@ def install(app,db,csrf,rate,is_moderator):
     @app.route('/site-contact',methods=['GET','POST'])
     def public_contact():
         lang=request.args.get('lang','fr');lang=lang if lang in COPY else 'fr';t=COPY[lang]
-        host=request.args.get('site','');host=host if host in HOSTS else 'https://gueliz-marrakech.onrender.com'
+        host=request.args.get('site','');host=host if host in HOSTS else 'https://guelizmarrakech.com'
         back,privacy,label=PATHS[lang];topic=request.args.get('topic','general');topic=topic if topic in TOPICS else 'general'
         def page(ok=False,error=False,status=200):return render_template_string(HTML,lang=lang,t=t,csrf=csrf(),ok=ok,error=error,topic=topic,topics=TOPICS,privacy=host+privacy,privacy_label=label,back=host+back),status,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'no-referrer'}
         if request.method=='GET':return page()
-        if request.headers.get('Origin') not in {'https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
+        if request.headers.get('Origin') not in {'https://guelizmarrakech.com','https://www.guelizmarrakech.com','https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
         if not rate('contact:'+request.remote_addr,5):return page(error=True,status=429)
         email=request.form.get('email','').strip();body=request.form.get('body','').strip();topic=request.form.get('topic','')
         if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email) or len(email)>254 or not 10<=len(body)<=4000 or topic not in TOPICS:return page(error=True,status=400)
@@ -33,7 +33,7 @@ def install(app,db,csrf,rate,is_moderator):
     def contact_inbox():
         if not is_moderator():return redirect('/moderation',303)
         if request.method=='POST':
-            if request.headers.get('Origin') not in {'https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
+            if request.headers.get('Origin') not in {'https://guelizmarrakech.com','https://www.guelizmarrakech.com','https://gueliz-community.onrender.com',request.host_url.rstrip('/')} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
             i=request.form.get('id','')
             if not i.isdecimal() or len(i)>18:abort(400)
             with db() as c:c.execute('UPDATE site_contact SET resolved=now() WHERE id=%s AND resolved IS NULL',(int(i),))

@@ -25,7 +25,7 @@ def install(app, db, places, csrf, rate, fail, site):
         t=LANGS[lang]
         path=route_path(slug,lang,(request.form.get('return','') if request.method=='POST' else request.args.get('return','')))
         public=request.args.get('site','')
-        public=public if public in PUBLIC_HOSTS else (site if site in PUBLIC_HOSTS else 'https://gueliz-marrakech.onrender.com')
+        public=public if public in PUBLIC_HOSTS else (site if site in PUBLIC_HOSTS else 'https://guelizmarrakech.com')
         success=request.method=='GET' and request.args.get('sent')=='1' and session.pop('correction_sent',None)==slug
         def page(error=None,body='',code=200):
             return render_template_string(HTML,lang=lang,t=t,name=places[slug],csrf=csrf(),path=path,back=public+path,success=success,error=error,body=body),code,{'Cache-Control':'no-store','X-Robots-Tag':'noindex,nofollow'}

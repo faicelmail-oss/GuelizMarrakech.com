@@ -1,0 +1,29 @@
+/* Guéliz account navigation: same palette, typography and compact spacing as the site. */
+.gueliz-account-menu{position:fixed;z-index:1100;box-sizing:border-box;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:auto;background:#fff;color:#192725;border:1px solid #d5dad6;border-radius:8px;box-shadow:0 12px 35px #17372b20;padding:8px;isolation:isolate;text-align:start;font-family:inherit}
+.gueliz-account-menu-heading{padding:10px 12px 12px;font-size:15px;line-height:1.35;font-weight:800;border-bottom:1px solid #e8ebe8;margin-bottom:4px;overflow-wrap:anywhere}
+.gueliz-account-menu-heading small{display:block;color:#63716c;font-size:12px;font-weight:550;margin-top:3px}
+.gueliz-account-item{display:flex;align-items:center;gap:12px;box-sizing:border-box;width:100%;border:0;border-radius:5px;background:#fff;color:#192725;padding:11px 12px;text-align:start;min-height:44px;font:inherit;font-size:14px;font-weight:680;cursor:pointer}
+.gueliz-account-item svg{flex:0 0 19px;color:#24574e}
+.gueliz-account-item:hover,.gueliz-account-item:focus-visible{background:#edf4f0;color:#153b32;outline:2px solid #397768;outline-offset:-2px}
+.gueliz-account-menu hr{border:0;border-top:1px solid #e8ebe8;margin:5px 7px}
+.community-dialog{box-sizing:border-box;border:1px solid #cbd4ce;border-radius:9px;padding:24px;width:min(504px,calc(100vw - 28px));max-width:calc(100vw - 28px);max-height:85dvh;overflow:auto;color:#192725;background:white;box-shadow:0 15px 48px #132f2930;text-align:start;font:inherit}
+.community-dialog::backdrop{background:#18302970}
+.community-dialog h2{font-size:clamp(23px,5vw,28px);line-height:1.25;margin:7px 0 18px;font-weight:800;letter-spacing:-.03em}
+.community-dialog .close{float:inline-end;border:0;background:transparent;color:#253d36;font-size:26px;line-height:1;cursor:pointer;padding:5px 10px}
+.community-dialog label{display:grid;gap:7px;margin:12px 0;font-size:14px;font-weight:650;line-height:1.45}
+.community-dialog input:not([type=checkbox]):not([type=radio]),.community-dialog textarea{box-sizing:border-box;width:100%;border:1px solid #b9c5be;border-radius:4px;padding:12px;font:inherit;min-height:44px;background:white;color:#192725}
+.community-dialog input[type=checkbox],.community-dialog input[type=radio]{width:auto;margin-inline-end:7px;vertical-align:middle}
+.community-dialog label:has(input[type=checkbox]),.community-dialog label:has(input[type=radio]){display:flex;align-items:flex-start;gap:7px;font-weight:500}
+.community-dialog .action-main{background:#23594f;color:white;border:1px solid #23594f;border-radius:4px;padding:11px 18px;min-height:44px;font:inherit;font-weight:700;cursor:pointer}
+.community-dialog .community-action,.community-dialog .account-danger{background:transparent;color:#25594e;border:1px solid #c7d2ca;border-radius:4px;padding:10px 14px;min-height:44px;font:inherit;cursor:pointer;margin:8px 6px 0 0}
+.community-dialog .account-danger{color:#9e392f;border-color:#e4c4bf}
+.community-dialog .quiet{font-size:14px;color:#5a6963;line-height:1.5}
+.community-dialog a{color:#18584f;text-decoration:underline;text-underline-offset:3px}
+.community-dialog .account-section-title{border-bottom:1px solid #e2e8e4;font-size:17px;font-weight:800;padding:7px 0;margin:20px 0 10px}
+.community-dialog .account-place-row{display:flex;flex-direction:column;gap:5px;padding:12px 0;border-bottom:1px solid #e3e8e4;overflow-wrap:anywhere}
+.community-dialog .account-place-row a{font-weight:750;color:#285d52}
+.community-dialog .account-place-row small{color:#60716b;font-size:12px}
+.community-dialog .account-place-row p{margin:4px 0;white-space:pre-wrap}
+.community-dialog .account-place-row img{width:min(180px,100%);height:auto;object-fit:contain}
+.community-dialog .gueliz-account-item{margin:0}
+@media(max-width:480px){.community-dialog{padding:20px;max-height:86dvh}.gueliz-account-menu{box-shadow:0 8px 25px #17372b24}.gueliz-account-menu-heading{font-size:14px}}

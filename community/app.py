@@ -49,12 +49,14 @@ CREATE INDEX IF NOT EXISTS photos_place ON photos(place,status);
 CREATE INDEX IF NOT EXISTS reactions_place ON reactions(place,kind);
 CREATE TABLE IF NOT EXISTS attempt (key text NOT NULL,minute bigint NOT NULL,count int NOT NULL,PRIMARY KEY(key,minute));
 """
+from provider_auth import SCHEMA as PROVIDER_SCHEMA, enabled_methods, install as install_provider_auth
 from owner_claim import SCHEMA as OWNER_SCHEMA, install as install_owner_claims
 from site_contact import SCHEMA as CONTACT_SCHEMA, install as install_site_contact
 from property_intake import SCHEMA as PROPERTY_SCHEMA, install as install_property_intake
 with db() as c:
  c.execute('SELECT pg_advisory_xact_lock(903781)')
  c.execute(SCHEMA)
+ c.execute(PROVIDER_SCHEMA)
  c.execute(OWNER_SCHEMA)
  c.execute(CONTACT_SCHEMA)
  c.execute(PROPERTY_SCHEMA)
@@ -126,6 +128,9 @@ def login_member(m,code=None):
  response={'user':public_user(m),'csrf':csrf()}
  if code:response['recoveryCode']=code
  return jsonify(response)
+def auth_methods():return enabled_methods(REGISTRATION,EMAIL_KEY,EMAIL_FROM)
+register_email,login_email,verify_email,recover_email=install_provider_auth(app,db=db,rate=rate,fail=fail,csrf=csrf,login_member=login_member,new_recovery=new_recovery,recovery_digest=recovery_digest,send_verification=send_verification,site=SITE,methods=auth_methods,member=member)
+
 def register_username():
  data=request.get_json(silent=True) or {};name=str(data.get('name','')).strip();username=normalized_username(data.get('username',''));pw=str(data.get('password',''))
  if not rate('reg:'+request.remote_addr,20):return fail('rate',429)
@@ -144,8 +149,11 @@ def login_username():
  return login_member(m)
 @app.post('/api/auth/recover')
 def recover():
- if MODE!='username':return fail('not_found',404)
- data=request.get_json(silent=True) or {};username=normalized_username(data.get('username',''));code=str(data.get('code','')).strip();pw=str(data.get('password',''))
+ data=request.get_json(silent=True) or {}
+ method=data.get('method',MODE)
+ if method=='email':return recover_email(data)
+ if method!='username':return fail('method_unavailable',503)
+ username=normalized_username(data.get('username',''));code=str(data.get('code','')).strip();pw=str(data.get('password',''))
  if not rate('recover:'+request.remote_addr,20) or not rate('recover-name:'+username,10):return fail('rate',429)
  if not 12<=len(pw)<=128 or not re.fullmatch(r'[A-Za-z0-9_-]{43}',code):return fail('invalid')
  replacement=new_recovery()
@@ -166,28 +174,26 @@ def rotate_recovery(m):
  return jsonify(recoveryCode=code)
 
 @app.get('/api/session')
-def get_session():return jsonify(user=public_user(member()),csrf=csrf(),enabled=REGISTRATION,mode=MODE)
+def get_session():
+ m=member();u=public_user(m)
+ if u:
+  with db() as c:u['providers']=[r['provider'] for r in c.execute('SELECT provider FROM member_identity WHERE member_id=%s',(m['id'],)).fetchall()]
+ return jsonify(user=u,csrf=csrf(),enabled=REGISTRATION,mode=MODE,methods=auth_methods())
 @app.post('/api/auth/register')
 def register():
- if MODE=='username':return register_username()
- data=request.get_json(silent=True) or {};email=str(data.get('email','')).strip().lower();name=str(data.get('name','')).strip();pw=str(data.get('password',''))
- if not rate('reg:'+request.remote_addr,8):return fail('rate',429)
- if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email) or len(email)>254 or not 2<=len(name)<=60 or not 12<=len(pw)<=128:return fail('invalid')
- with db() as c:
-  m=c.execute('INSERT INTO member(email,name,password) VALUES(%s,%s,%s) ON CONFLICT(email) DO NOTHING RETURNING id,email',(email,name,generate_password_hash(pw))).fetchone()
- if not m:return fail('unavailable')
- return challenge(m)
+ data=request.get_json(silent=True) or {};method=data.get('method',MODE)
+ if method=='username':return register_username()
+ if method=='email':return register_email(data)
+ return fail('method_unavailable',503)
 @app.post('/api/auth/login')
 def login():
- if MODE=='username':return login_username()
- data=request.get_json(silent=True) or {};email=str(data.get('email','')).strip().lower();pw=str(data.get('password',''))
- if not rate('login:'+request.remote_addr,30) or not rate('login-email:'+email,12):return fail('rate',429)
- with db() as c:m=c.execute('SELECT * FROM member WHERE email=%s',(email,)).fetchone()
- if not m or len(pw)>128 or not check_password_hash(m['password'],pw):return fail('invalid',401)
- if not m['verified']:return challenge(m)
- session.clear();session.permanent=True;session['uid']=m['id'];return jsonify(user=public_user(m),csrf=csrf())
+ data=request.get_json(silent=True) or {};method=data.get('method',MODE)
+ if method=='username':return login_username()
+ if method=='email':return login_email(data)
+ return fail('method_unavailable',503)
 @app.post('/api/auth/verify')
 def verify():
+ if session.get('email_signup'):return verify_email(request.get_json(silent=True) or {})
  pending=session.get('pending');code=str((request.get_json(silent=True) or {}).get('code',''))
  if not pending or not rate('verify:'+str(pending),10):return fail('invalid',429)
  digest=hashlib.sha256((SECRET+str(pending)+code).encode()).hexdigest()
@@ -195,16 +201,19 @@ def verify():
   row=c.execute('DELETE FROM verification WHERE member_id=%s AND code_hash=%s AND expires>now() RETURNING member_id',(pending,digest)).fetchone()
   if not row:return fail('invalid')
   m=c.execute('UPDATE member SET verified=true WHERE id=%s RETURNING *',(pending,)).fetchone()
- session.clear();session.permanent=True;session['uid']=m['id'];return jsonify(user=public_user(m),csrf=csrf())
+ return login_member(m)
 @app.post('/api/auth/logout')
 def logout():session.clear();return jsonify(ok=True)
 @app.post('/api/me/delete')
 @protected
 def delete(m):
- pw=str((request.get_json(silent=True) or {}).get('password',''))
+ data=request.get_json(silent=True) or {};pw=str(data.get('password',''))
  with db() as c:
-  row=c.execute('SELECT password FROM member WHERE id=%s',(m['id'],)).fetchone()
-  if not row or len(pw)>128 or not check_password_hash(row['password'],pw):return fail('invalid',401)
+  row=c.execute('SELECT password FROM member WHERE id=%s FOR UPDATE',(m['id'],)).fetchone()
+  if not row:return fail('invalid',401)
+  social=c.execute('SELECT provider FROM member_identity WHERE member_id=%s',(m['id'],)).fetchone()
+  recent_social=social and data.get('confirm')=='delete' and 0<=time.time()-session.get('provider_reauth_at',0)<=600
+  if not recent_social and (len(pw)>128 or not check_password_hash(row['password'],pw)):return fail('invalid',401)
   c.execute('DELETE FROM member WHERE id=%s',(m['id'],))
  session.clear();return jsonify(ok=True)
 @app.get('/api/me/follows')
@@ -212,10 +221,36 @@ def delete(m):
 def follows(m):
  with db() as c:rows=c.execute("SELECT place FROM reactions WHERE member_id=%s AND kind='follow'",(m['id'],)).fetchall()
  return jsonify(places=[{'slug':r['place'],'name':PLACES[r['place']]} for r in rows if r['place'] in PLACES])
+@app.get('/api/me/portal')
+@protected
+def account_portal(m):
+ with db() as c:
+  reactions=c.execute("SELECT place,kind FROM reactions WHERE member_id=%s ORDER BY place,kind",(m['id'],)).fetchall()
+  reviews=c.execute("SELECT place,recommend,body,status,to_char(created,'YYYY-MM-DD') date FROM reviews WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
+  photos=c.execute("SELECT id,place,status,to_char(created,'YYYY-MM-DD') date FROM photos WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
+  providers=c.execute("SELECT provider FROM member_identity WHERE member_id=%s ORDER BY provider",(m['id'],)).fetchall()
+ places={}
+ for r in reactions:
+  if r['place'] in PLACES:
+   item=places.setdefault(r['place'],{'slug':r['place'],'name':PLACES[r['place']],'kinds':[]});item['kinds'].append(r['kind'])
+ def contributions(rows):
+  return [dict(r,slug=r['place'],name=PLACES.get(r['place'],r['place'])) for r in rows if r['place'] in PLACES]
+ return jsonify(profile={'name':m['name'],'username':m.get('username'),'email':m.get('email'),'providers':[r['provider'] for r in providers]},places=list(places.values()),reviews=contributions(reviews),photos=contributions(photos))
+
+@app.post('/api/me/settings')
+@protected
+def account_settings(m):
+ if not rate('settings:'+str(m['id']),20):return fail('rate',429)
+ data=request.get_json(silent=True) or {};name=str(data.get('name','')).strip()
+ if not 2<=len(name)<=60 or any(ord(x)<32 for x in name):return fail('invalid')
+ with db() as c:
+  row=c.execute('UPDATE member SET name=%s WHERE id=%s RETURNING name,username,verified',(name,m['id'])).fetchone()
+ return jsonify(user=public_user(row),csrf=csrf())
+
 @app.get('/api/places/<p>')
 def place(p):
  if not place_ok(p):return fail('not_found',404)
- m=None if request.headers.get('Origin') in PUBLIC_ORIGINS else member()
+ m=None if request.headers.get('Origin') not in {None,SITE,request.host_url.rstrip('/')} else member()
  with db() as c:
   counts={r['kind']:r['n'] for r in c.execute('SELECT kind,count(*) n FROM reactions WHERE place=%s GROUP BY kind',(p,))}
   mine={r['kind']:True for r in c.execute('SELECT kind FROM reactions WHERE place=%s AND member_id=%s',(p,m['id']))} if m else {}
