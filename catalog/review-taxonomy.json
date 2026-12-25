@@ -335,6 +335,786 @@
       "Transaction or purchase",
       "معاملة أو شراء",
       "Trámite o compra"
+    ],
+    "brunch": [
+      "Brunch",
+      "Brunch",
+      "فطور متأخر",
+      "Brunch"
+    ],
+    "snack": [
+      "Goûter ou encas",
+      "Snack or afternoon break",
+      "وجبة خفيفة",
+      "Merienda o tentempié"
+    ],
+    "tasting": [
+      "Dégustation",
+      "Tasting",
+      "تذوق",
+      "Degustación"
+    ],
+    "dessert": [
+      "Dessert",
+      "Dessert",
+      "تحلية",
+      "Postre"
+    ],
+    "aperitif": [
+      "Apéritif",
+      "Aperitif or drinks",
+      "مشروبات قبل العشاء",
+      "Aperitivo o copas"
+    ],
+    "business_meal": [
+      "Repas professionnel",
+      "Business meal",
+      "وجبة عمل",
+      "Comida de negocios"
+    ],
+    "casual_meal": [
+      "Repas du quotidien",
+      "Casual meal",
+      "وجبة عادية",
+      "Comida informal"
+    ],
+    "birthday": [
+      "Anniversaire",
+      "Birthday",
+      "عيد ميلاد",
+      "Cumpleaños"
+    ],
+    "anniversary": [
+      "Anniversaire de couple",
+      "Anniversary",
+      "ذكرى زواج أو ارتباط",
+      "Aniversario de pareja"
+    ],
+    "celebration": [
+      "Autre célébration",
+      "Other celebration",
+      "احتفال آخر",
+      "Otra celebración"
+    ],
+    "romantic": [
+      "Rendez-vous romantique",
+      "Date night",
+      "موعد رومانسي",
+      "Cita romántica"
+    ],
+    "date": [
+      "Rendez-vous",
+      "Date",
+      "موعد",
+      "Cita"
+    ],
+    "tourism": [
+      "Séjour touristique",
+      "Tourist visit",
+      "زيارة سياحية",
+      "Visita turística"
+    ],
+    "local_discovery": [
+      "Découverte du quartier",
+      "Exploring the neighborhood",
+      "اكتشاف الحي",
+      "Descubrir el barrio"
+    ],
+    "colleagues": [
+      "Avec des collègues",
+      "With colleagues",
+      "مع زملاء العمل",
+      "Con compañeros de trabajo"
+    ],
+    "children": [
+      "Avec des enfants",
+      "With children",
+      "مع أطفال",
+      "Con niños"
+    ],
+    "group": [
+      "En groupe",
+      "In a group",
+      "ضمن مجموعة",
+      "En grupo"
+    ],
+    "other_context": [
+      "Autre occasion",
+      "Other occasion",
+      "مناسبة أخرى",
+      "Otra ocasión"
+    ],
+    "remote_work": [
+      "Travail à distance",
+      "Remote work",
+      "العمل عن بُعد",
+      "Teletrabajo"
+    ],
+    "study": [
+      "Études ou lecture",
+      "Studying or reading",
+      "الدراسة أو القراءة",
+      "Estudio o lectura"
+    ],
+    "pastry": [
+      "Pâtisserie",
+      "Pastries",
+      "حلويات ومخبوزات",
+      "Pastelería"
+    ],
+    "bakery_purchase": [
+      "Achat de pain ou de viennoiseries",
+      "Bread or bakery purchase",
+      "شراء الخبز أو المخبوزات",
+      "Compra de pan o bollería"
+    ],
+    "short_stay": [
+      "Court séjour",
+      "Short stay",
+      "إقامة قصيرة",
+      "Estancia corta"
+    ],
+    "long_stay": [
+      "Long séjour",
+      "Extended stay",
+      "إقامة طويلة",
+      "Estancia larga"
+    ],
+    "overnight": [
+      "Une nuit ou étape",
+      "Overnight stop",
+      "مبيت ليلة واحدة",
+      "Estancia de una noche"
+    ],
+    "weekend": [
+      "Week-end",
+      "Weekend break",
+      "عطلة نهاية الأسبوع",
+      "Fin de semana"
+    ],
+    "conference": [
+      "Congrès ou séminaire",
+      "Conference or seminar",
+      "مؤتمر أو ندوة",
+      "Congreso o seminario"
+    ],
+    "honeymoon": [
+      "Lune de miel",
+      "Honeymoon",
+      "شهر العسل",
+      "Luna de miel"
+    ],
+    "day_use": [
+      "Journée à l’hôtel",
+      "Day use",
+      "قضاء يوم في الفندق",
+      "Uso diurno"
+    ],
+    "hotel_dining": [
+      "Restaurant de l’hôtel",
+      "Hotel dining",
+      "مطعم الفندق",
+      "Restaurante del hotel"
+    ],
+    "spa_visit": [
+      "Spa ou bien-être",
+      "Spa or wellness visit",
+      "زيارة السبا أو الاسترخاء",
+      "Visita al spa"
+    ],
+    "pool": [
+      "Piscine",
+      "Pool day",
+      "يوم في المسبح",
+      "Día de piscina"
+    ],
+    "private_event": [
+      "Événement privé",
+      "Private event",
+      "مناسبة خاصة",
+      "Evento privado"
+    ],
+    "dj": [
+      "Soirée DJ",
+      "DJ night",
+      "سهرة دي جي",
+      "Noche de DJ"
+    ],
+    "dancing": [
+      "Danse",
+      "Dancing",
+      "رقص",
+      "Baile"
+    ],
+    "cocktails": [
+      "Cocktails",
+      "Cocktails",
+      "كوكتيلات",
+      "Cócteles"
+    ],
+    "wine": [
+      "Dégustation de vin",
+      "Wine tasting",
+      "تذوق النبيذ",
+      "Cata de vinos"
+    ],
+    "afterwork": [
+      "Afterwork",
+      "After-work gathering",
+      "لقاء بعد العمل",
+      "Afterwork"
+    ],
+    "dinner_show": [
+      "Dîner-spectacle",
+      "Dinner show",
+      "عشاء مع عرض",
+      "Cena con espectáculo"
+    ],
+    "rooftop": [
+      "Rooftop ou terrasse",
+      "Rooftop or terrace",
+      "سطح أو تراس",
+      "Azotea o terraza"
+    ],
+    "live_music": [
+      "Musique live",
+      "Live music",
+      "موسيقى مباشرة",
+      "Música en directo"
+    ],
+    "exhibition": [
+      "Exposition",
+      "Exhibition",
+      "معرض",
+      "Exposición"
+    ],
+    "guided_tour": [
+      "Visite guidée",
+      "Guided tour",
+      "جولة مع مرشد",
+      "Visita guiada"
+    ],
+    "workshop": [
+      "Atelier",
+      "Workshop",
+      "ورشة",
+      "Taller"
+    ],
+    "opening": [
+      "Vernissage",
+      "Gallery opening",
+      "افتتاح معرض",
+      "Inauguración de exposición"
+    ],
+    "screening": [
+      "Séance de cinéma",
+      "Movie screening",
+      "عرض فيلم",
+      "Proyección de cine"
+    ],
+    "premiere": [
+      "Avant-première",
+      "Premiere",
+      "عرض أول",
+      "Estreno"
+    ],
+    "performance": [
+      "Spectacle",
+      "Performance",
+      "عرض فني",
+      "Espectáculo"
+    ],
+    "festival": [
+      "Festival",
+      "Festival",
+      "مهرجان",
+      "Festival"
+    ],
+    "course": [
+      "Cours ou formation",
+      "Course or class",
+      "درس أو دورة",
+      "Curso o clase"
+    ],
+    "lecture": [
+      "Conférence ou rencontre",
+      "Talk or discussion",
+      "محاضرة أو لقاء",
+      "Charla o encuentro"
+    ],
+    "research": [
+      "Recherche ou consultation",
+      "Research or study",
+      "بحث أو مطالعة",
+      "Investigación o consulta"
+    ],
+    "gift": [
+      "Achat d’un cadeau",
+      "Gift shopping",
+      "شراء هدية",
+      "Compra de regalo"
+    ],
+    "fitting": [
+      "Essayage",
+      "Fitting",
+      "تجربة الملابس أو الأحذية",
+      "Prueba de ropa o calzado"
+    ],
+    "daily_shopping": [
+      "Courses du quotidien",
+      "Everyday shopping",
+      "تسوق يومي",
+      "Compras diarias"
+    ],
+    "special_order": [
+      "Commande spéciale",
+      "Special order",
+      "طلب خاص",
+      "Pedido especial"
+    ],
+    "pickup": [
+      "Retrait d’une commande",
+      "Order pickup",
+      "استلام طلب",
+      "Recogida de pedido"
+    ],
+    "exchange_return": [
+      "Échange ou retour",
+      "Exchange or return",
+      "تبديل أو إرجاع",
+      "Cambio o devolución"
+    ],
+    "after_sales": [
+      "Service après-vente",
+      "After-sales service",
+      "خدمة ما بعد البيع",
+      "Servicio posventa"
+    ],
+    "consultation": [
+      "Consultation",
+      "Consultation",
+      "استشارة",
+      "Consulta"
+    ],
+    "massage": [
+      "Massage",
+      "Massage",
+      "تدليك",
+      "Masaje"
+    ],
+    "hammam": [
+      "Hammam",
+      "Hammam",
+      "حمام تقليدي",
+      "Hammam"
+    ],
+    "facial": [
+      "Soin du visage",
+      "Facial",
+      "عناية بالوجه",
+      "Tratamiento facial"
+    ],
+    "haircut": [
+      "Coupe de cheveux",
+      "Haircut",
+      "قص الشعر",
+      "Corte de pelo"
+    ],
+    "styling": [
+      "Coiffage ou brushing",
+      "Hair styling",
+      "تصفيف الشعر",
+      "Peinado"
+    ],
+    "hair_color": [
+      "Coloration",
+      "Hair coloring",
+      "صباغة الشعر",
+      "Coloración"
+    ],
+    "nails": [
+      "Manucure ou pédicure",
+      "Nail care",
+      "العناية بالأظافر",
+      "Manicura o pedicura"
+    ],
+    "beard": [
+      "Taille de barbe",
+      "Beard trim",
+      "تهذيب اللحية",
+      "Arreglo de barba"
+    ],
+    "group_class": [
+      "Cours collectif",
+      "Group class",
+      "حصة جماعية",
+      "Clase grupal"
+    ],
+    "personal_training": [
+      "Coaching individuel",
+      "Personal training",
+      "تدريب شخصي",
+      "Entrenamiento personal"
+    ],
+    "trial": [
+      "Séance d’essai",
+      "Trial visit",
+      "حصة تجريبية",
+      "Sesión de prueba"
+    ],
+    "membership": [
+      "Abonnement",
+      "Membership",
+      "اشتراك",
+      "Abono"
+    ],
+    "prescription": [
+      "Ordonnance",
+      "Prescription pickup",
+      "صرف وصفة طبية",
+      "Recogida de receta"
+    ],
+    "advice_visit": [
+      "Demande de conseil",
+      "Seeking advice",
+      "طلب نصيحة",
+      "Solicitud de asesoramiento"
+    ],
+    "checkup": [
+      "Consultation de contrôle",
+      "Checkup",
+      "فحص دوري",
+      "Revisión"
+    ],
+    "followup": [
+      "Suivi",
+      "Follow-up",
+      "متابعة",
+      "Seguimiento"
+    ],
+    "test_visit": [
+      "Analyse ou examen",
+      "Test or examination",
+      "تحليل أو فحص",
+      "Análisis o examen"
+    ],
+    "glasses": [
+      "Lunettes ou lentilles",
+      "Glasses or contact lenses",
+      "نظارات أو عدسات",
+      "Gafas o lentillas"
+    ],
+    "repair": [
+      "Réparation ou réglage",
+      "Repair or adjustment",
+      "إصلاح أو ضبط",
+      "Reparación o ajuste"
+    ],
+    "buy": [
+      "Projet d’achat",
+      "Buying inquiry",
+      "مشروع شراء",
+      "Consulta de compra"
+    ],
+    "rent": [
+      "Projet de location",
+      "Rental inquiry",
+      "مشروع كراء",
+      "Consulta de alquiler"
+    ],
+    "sell": [
+      "Mise en vente",
+      "Selling inquiry",
+      "عرض للبيع",
+      "Consulta de venta"
+    ],
+    "let_property": [
+      "Mise en location",
+      "Letting inquiry",
+      "عرض للكراء",
+      "Poner en alquiler"
+    ],
+    "commercial_property": [
+      "Local professionnel",
+      "Commercial property",
+      "عقار مهني أو تجاري",
+      "Inmueble comercial"
+    ],
+    "valuation": [
+      "Évaluation d’un bien",
+      "Property valuation",
+      "تقييم عقار",
+      "Tasación de inmueble"
+    ],
+    "documents": [
+      "Documents ou formalités",
+      "Documents or paperwork",
+      "وثائق أو إجراءات",
+      "Documentación o trámites"
+    ],
+    "day_pass": [
+      "Pass journée",
+      "Day pass",
+      "اشتراك يومي",
+      "Pase de un día"
+    ],
+    "desk": [
+      "Poste de travail",
+      "Desk booking",
+      "حجز مكتب",
+      "Reserva de escritorio"
+    ],
+    "office": [
+      "Bureau privé",
+      "Private office",
+      "مكتب خاص",
+      "Oficina privada"
+    ],
+    "call": [
+      "Appel ou visioconférence",
+      "Call or video meeting",
+      "مكالمة أو اجتماع مرئي",
+      "Llamada o videollamada"
+    ],
+    "networking": [
+      "Rencontre professionnelle",
+      "Networking",
+      "لقاء مهني",
+      "Networking"
+    ],
+    "account_open": [
+      "Ouverture de compte",
+      "Opening an account",
+      "فتح حساب",
+      "Apertura de cuenta"
+    ],
+    "cash_service": [
+      "Opération au guichet",
+      "Cash or teller service",
+      "معاملة في الشباك",
+      "Operación en ventanilla"
+    ],
+    "transfer": [
+      "Virement ou transfert",
+      "Transfer service",
+      "تحويل مالي",
+      "Transferencia"
+    ],
+    "card_service": [
+      "Carte bancaire",
+      "Card service",
+      "خدمة البطاقة البنكية",
+      "Servicio de tarjeta"
+    ],
+    "exchange_currency": [
+      "Change de devises",
+      "Currency exchange",
+      "صرف العملات",
+      "Cambio de divisas"
+    ],
+    "send_parcel": [
+      "Envoi de colis",
+      "Sending a parcel",
+      "إرسال طرد",
+      "Envío de paquete"
+    ],
+    "collect_parcel": [
+      "Retrait de colis",
+      "Collecting a parcel",
+      "استلام طرد",
+      "Recogida de paquete"
+    ],
+    "printing": [
+      "Impression",
+      "Printing",
+      "طباعة",
+      "Impresión"
+    ],
+    "copying": [
+      "Photocopie ou scan",
+      "Copying or scanning",
+      "نسخ أو مسح ضوئي",
+      "Fotocopia o escaneo"
+    ],
+    "laundry": [
+      "Lavage ou pressing",
+      "Laundry or dry cleaning",
+      "غسل أو تنظيف جاف",
+      "Lavandería o tintorería"
+    ],
+    "alterations": [
+      "Retouches",
+      "Alterations",
+      "تعديل الملابس",
+      "Arreglos de ropa"
+    ],
+    "custom_tailoring": [
+      "Sur-mesure",
+      "Custom tailoring",
+      "خياطة حسب الطلب",
+      "Confección a medida"
+    ],
+    "passport_photo": [
+      "Photo d’identité",
+      "ID photo",
+      "صورة للوثائق",
+      "Foto de identidad"
+    ],
+    "portrait": [
+      "Séance photo",
+      "Photo session",
+      "جلسة تصوير",
+      "Sesión de fotos"
+    ],
+    "sim": [
+      "Carte SIM ou forfait",
+      "SIM card or mobile plan",
+      "بطاقة SIM أو باقة الهاتف",
+      "Tarjeta SIM o tarifa"
+    ],
+    "installation": [
+      "Installation ou dépannage",
+      "Installation or troubleshooting",
+      "تركيب أو إصلاح",
+      "Instalación o asistencia técnica"
+    ],
+    "tour_information": [
+      "Informations touristiques",
+      "Travel information",
+      "معلومات سياحية",
+      "Información turística"
+    ],
+    "walk": [
+      "Promenade",
+      "Walk",
+      "نزهة",
+      "Paseo"
+    ],
+    "photography": [
+      "Photographie",
+      "Photography",
+      "تصوير",
+      "Fotografía"
+    ],
+    "relaxation": [
+      "Détente",
+      "Relaxation",
+      "استرخاء",
+      "Relajación"
+    ],
+    "exercise": [
+      "Activité physique",
+      "Exercise",
+      "نشاط بدني",
+      "Ejercicio"
+    ],
+    "arrival": [
+      "Arrivée à Marrakech",
+      "Arriving in Marrakech",
+      "الوصول إلى مراكش",
+      "Llegada a Marrakech"
+    ],
+    "departure": [
+      "Départ de Marrakech",
+      "Leaving Marrakech",
+      "مغادرة مراكش",
+      "Salida de Marrakech"
+    ],
+    "connection": [
+      "Correspondance",
+      "Connection",
+      "رحلة مواصلة",
+      "Conexión"
+    ],
+    "ticket": [
+      "Achat de billet",
+      "Ticket purchase",
+      "شراء تذكرة",
+      "Compra de billete"
+    ],
+    "pick_up_traveler": [
+      "Accompagner un voyageur",
+      "Picking up or dropping off a traveler",
+      "استقبال أو مرافقة مسافر",
+      "Recoger o acompañar a un viajero"
+    ],
+    "architecture_visit": [
+      "Architecture et patrimoine",
+      "Architecture and heritage",
+      "الهندسة المعمارية والتراث",
+      "Arquitectura y patrimonio"
+    ],
+    "iftar": [
+      "Ftour (rupture du jeûne)",
+      "Ramadan iftar",
+      "فطور رمضان",
+      "Iftar de Ramadán"
+    ],
+    "suhoor": [
+      "S’hour",
+      "Ramadan suhoor",
+      "سحور رمضان",
+      "Suhur de Ramadán"
+    ],
+    "tea_break": [
+      "Pause thé",
+      "Tea break",
+      "استراحة شاي",
+      "Pausa para tomar té"
+    ],
+    "quick_bite": [
+      "Repas sur le pouce",
+      "Quick bite",
+      "وجبة سريعة",
+      "Comida rápida e informal"
+    ],
+    "holiday_meal": [
+      "Repas de fête",
+      "Holiday meal",
+      "وجبة بمناسبة عيد",
+      "Comida festiva"
+    ],
+    "engagement": [
+      "Fiançailles",
+      "Engagement celebration",
+      "حفل خطوبة",
+      "Celebración de compromiso"
+    ],
+    "wedding": [
+      "Mariage",
+      "Wedding celebration",
+      "حفل زفاف",
+      "Boda"
+    ],
+    "reunion": [
+      "Retrouvailles",
+      "Reunion",
+      "لقاء بعد غياب",
+      "Reencuentro"
+    ],
+    "graduation": [
+      "Diplôme ou réussite",
+      "Graduation or achievement",
+      "تخرج أو احتفال بنجاح",
+      "Graduación o logro"
+    ],
+    "first_visit": [
+      "Première visite",
+      "First visit",
+      "الزيارة الأولى",
+      "Primera visita"
+    ],
+    "regular_visit": [
+      "Adresse habituelle",
+      "Regular visit",
+      "زيارة معتادة",
+      "Visita habitual"
+    ],
+    "work_break": [
+      "Pause au travail",
+      "Work break",
+      "استراحة عمل",
+      "Pausa laboral"
     ]
   },
   "groups": {
@@ -381,6 +1161,72 @@
         "What did you order? Tell us about the food, service, and atmosphere.",
         "ماذا طلبت؟ أخبرنا عن الأكل والخدمة والأجواء.",
         "¿Qué pediste? Cuéntanos cómo fueron la comida, el servicio y el ambiente."
+      ],
+      "context_sections": [
+        {
+          "key": "meal",
+          "options": [
+            "breakfast",
+            "brunch",
+            "lunch",
+            "dinner",
+            "snack",
+            "dessert",
+            "coffee",
+            "aperitif",
+            "tasting",
+            "tea_break",
+            "quick_bite",
+            "iftar",
+            "suhoor"
+          ],
+          "max": 3
+        },
+        {
+          "key": "format",
+          "options": [
+            "dining",
+            "takeaway",
+            "delivery"
+          ],
+          "max": 2
+        },
+        {
+          "key": "purpose",
+          "options": [
+            "casual_meal",
+            "business_meal",
+            "birthday",
+            "anniversary",
+            "celebration",
+            "romantic",
+            "tourism",
+            "local_discovery",
+            "holiday_meal",
+            "engagement",
+            "wedding",
+            "reunion",
+            "graduation",
+            "first_visit",
+            "regular_visit",
+            "work_break",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "company",
+          "options": [
+            "solo",
+            "couple",
+            "friends",
+            "family",
+            "children",
+            "colleagues",
+            "group"
+          ],
+          "max": 2
+        }
       ]
     },
     "cafe": {
@@ -413,6 +1259,70 @@
         "What did you have? How was the service or the space for meeting up?",
         "ماذا تناولت؟ كيف كان الاستقبال والمكان؟",
         "¿Qué tomaste? ¿Cómo fue la atención o el espacio?"
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "coffee",
+            "breakfast",
+            "brunch",
+            "lunch",
+            "snack",
+            "pastry",
+            "bakery_purchase",
+            "dessert",
+            "tasting",
+            "tea_break",
+            "quick_bite",
+            "iftar"
+          ],
+          "max": 3
+        },
+        {
+          "key": "format",
+          "options": [
+            "dining",
+            "takeaway",
+            "delivery"
+          ],
+          "max": 2
+        },
+        {
+          "key": "purpose",
+          "options": [
+            "remote_work",
+            "study",
+            "meeting",
+            "afterwork",
+            "business_meal",
+            "casual_meal",
+            "birthday",
+            "tourism",
+            "local_discovery",
+            "holiday_meal",
+            "reunion",
+            "graduation",
+            "first_visit",
+            "regular_visit",
+            "work_break",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "company",
+          "options": [
+            "solo",
+            "couple",
+            "friends",
+            "family",
+            "children",
+            "colleagues",
+            "group"
+          ],
+          "max": 2
+        }
       ]
     },
     "hotel": {
@@ -442,6 +1352,49 @@
         "How was the room, cleanliness, comfort, and service?",
         "كيف كانت الغرفة والنظافة والراحة والخدمات؟",
         "¿Cómo fueron la habitación, la limpieza, la comodidad y el servicio?"
+      ],
+      "context_sections": [
+        {
+          "key": "stay",
+          "options": [
+            "short_stay",
+            "long_stay",
+            "overnight",
+            "weekend",
+            "leisure",
+            "work",
+            "conference",
+            "honeymoon",
+            "day_use",
+            "wedding"
+          ],
+          "max": 3
+        },
+        {
+          "key": "activity",
+          "options": [
+            "hotel_dining",
+            "spa_visit",
+            "pool",
+            "private_event",
+            "meeting",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "company",
+          "options": [
+            "solo",
+            "couple",
+            "friends",
+            "family",
+            "children",
+            "colleagues",
+            "group"
+          ],
+          "max": 2
+        }
       ]
     },
     "nightlife": {
@@ -467,6 +1420,58 @@
         "What was the evening like? Music, service, atmosphere?",
         "كيف كانت السهرة؟ الموسيقى والخدمة والأجواء؟",
         "¿Cómo fue la noche? Música, servicio, ambiente."
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "nightout",
+            "cocktails",
+            "wine",
+            "aperitif",
+            "tasting",
+            "live_music",
+            "dj",
+            "dancing",
+            "concert",
+            "afterwork",
+            "dinner_show",
+            "rooftop",
+            "private_event"
+          ],
+          "max": 4
+        },
+        {
+          "key": "purpose",
+          "options": [
+            "birthday",
+            "anniversary",
+            "romantic",
+            "celebration",
+            "tourism",
+            "local_discovery",
+            "engagement",
+            "reunion",
+            "graduation",
+            "first_visit",
+            "regular_visit",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "company",
+          "options": [
+            "solo",
+            "couple",
+            "friends",
+            "family",
+            "children",
+            "colleagues",
+            "group"
+          ],
+          "max": 2
+        }
       ]
     },
     "culture": {
@@ -497,6 +1502,41 @@
         "What did you see or learn? How was the visit organized?",
         "ماذا شاهدت أو تعلمت؟ كيف كان تنظيم الزيارة؟",
         "¿Qué viste o aprendiste? ¿Cómo se organizó la visita?"
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "exhibition",
+            "guided_tour",
+            "workshop",
+            "opening",
+            "screening",
+            "premiere",
+            "performance",
+            "concert",
+            "festival",
+            "course",
+            "lecture",
+            "research",
+            "architecture_visit",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "company",
+          "options": [
+            "solo",
+            "couple",
+            "friends",
+            "family",
+            "children",
+            "colleagues",
+            "group"
+          ],
+          "max": 2
+        }
       ]
     },
     "shopping": {
@@ -539,6 +1579,25 @@
         "What did you find? Tell us about the selection, quality, and advice.",
         "ماذا وجدت؟ تحدث عن الاختيار والجودة والنصائح.",
         "¿Qué encontraste? Cuéntanos sobre la selección, la calidad y el asesoramiento."
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "purchase",
+            "browse",
+            "daily_shopping",
+            "gift",
+            "fitting",
+            "special_order",
+            "pickup",
+            "exchange_return",
+            "after_sales",
+            "advice_visit",
+            "other_context"
+          ],
+          "max": 3
+        }
       ]
     },
     "wellness": {
@@ -568,6 +1627,37 @@
         "Which service did you use? Tell us about staff and facilities.",
         "ما الخدمة التي استخدمتها؟ تحدث عن الاستقبال والمرافق.",
         "¿Qué servicio utilizaste? Cuéntanos sobre la atención y las instalaciones."
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "training",
+            "group_class",
+            "personal_training",
+            "trial",
+            "membership",
+            "massage",
+            "hammam",
+            "facial",
+            "haircut",
+            "styling",
+            "hair_color",
+            "nails",
+            "beard",
+            "treatment",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "format",
+          "options": [
+            "appointment",
+            "walkin"
+          ],
+          "max": 1
+        }
       ]
     },
     "health": {
@@ -594,6 +1684,32 @@
         "Describe the welcome, waiting time, and information received. Avoid private medical details.",
         "تحدث عن الاستقبال ومدة الانتظار والمعلومات. تجنب التفاصيل الطبية الخاصة.",
         "Describe la atención, la espera y la información recibida. Evita datos médicos privados."
+      ],
+      "context_sections": [
+        {
+          "key": "health_service",
+          "options": [
+            "consultation",
+            "checkup",
+            "followup",
+            "prescription",
+            "advice_visit",
+            "test_visit",
+            "glasses",
+            "repair",
+            "enquiry",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "format",
+          "options": [
+            "appointment",
+            "walkin"
+          ],
+          "max": 1
+        }
       ]
     },
     "property": {
@@ -617,6 +1733,33 @@
         "How was your inquiry or viewing? Were the details clear?",
         "كيف مرّ استفسارك أو زيارتك؟ هل كانت المعلومات واضحة؟",
         "¿Cómo fue tu consulta o visita? ¿La información era clara?"
+      ],
+      "context_sections": [
+        {
+          "key": "professional",
+          "options": [
+            "buy",
+            "rent",
+            "sell",
+            "let_property",
+            "commercial_property",
+            "valuation",
+            "enquiry",
+            "viewing",
+            "transaction",
+            "documents",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "format",
+          "options": [
+            "appointment",
+            "walkin"
+          ],
+          "max": 1
+        }
       ]
     },
     "cowork": {
@@ -641,6 +1784,28 @@
         "How were the workspace, internet, and equipment?",
         "كيف كانت مساحة العمل والإنترنت والمعدات؟",
         "¿Cómo fueron el espacio de trabajo, Internet y el equipamiento?"
+      ],
+      "context_sections": [
+        {
+          "key": "professional",
+          "options": [
+            "workday",
+            "day_pass",
+            "desk",
+            "office",
+            "meeting",
+            "call",
+            "conference",
+            "event",
+            "remote_work",
+            "study",
+            "networking",
+            "trial",
+            "membership",
+            "other_context"
+          ],
+          "max": 3
+        }
       ]
     },
     "service": {
@@ -673,6 +1838,27 @@
         "Which service did you use? Describe the welcome and follow-through.",
         "ما الخدمة التي استخدمتها؟ صف الاستقبال والمتابعة.",
         "¿Qué servicio utilizaste? Describe la atención y el seguimiento."
+      ],
+      "context_sections": [
+        {
+          "key": "professional",
+          "options": [
+            "enquiry",
+            "transaction",
+            "documents",
+            "advice_visit",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "format",
+          "options": [
+            "appointment",
+            "walkin"
+          ],
+          "max": 1
+        }
       ]
     },
     "landmark": {
@@ -698,6 +1884,37 @@
         "What did you enjoy about the visit? How was access and the surrounding area?",
         "ما الذي أعجبك في الزيارة؟ كيف كان الوصول والمحيط؟",
         "¿Qué disfrutaste de la visita? ¿Cómo fue el acceso y el entorno?"
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "walk",
+            "photography",
+            "relaxation",
+            "exercise",
+            "guided_tour",
+            "visit",
+            "event",
+            "tourism",
+            "local_discovery",
+            "other_context"
+          ],
+          "max": 3
+        },
+        {
+          "key": "company",
+          "options": [
+            "solo",
+            "couple",
+            "friends",
+            "family",
+            "children",
+            "colleagues",
+            "group"
+          ],
+          "max": 2
+        }
       ]
     },
     "general": {
@@ -718,7 +1935,585 @@
         "What stood out about your experience?",
         "ما الذي لفت انتباهك في تجربتك؟",
         "¿Qué destacarías de tu experiencia?"
+      ],
+      "context_sections": [
+        {
+          "key": "activity",
+          "options": [
+            "visit",
+            "enquiry",
+            "transaction",
+            "advice_visit",
+            "other_context"
+          ],
+          "max": 2
+        }
       ]
     }
-  }
+  },
+  "context_titles": {
+    "activity": [
+      "Qu’avez-vous fait ?",
+      "What did you do?",
+      "ماذا فعلت خلال زيارتك؟",
+      "¿Qué hiciste?"
+    ],
+    "meal": [
+      "Type de repas",
+      "What did you have?",
+      "نوع الوجبة",
+      "¿Qué tipo de comida?"
+    ],
+    "format": [
+      "Type de service",
+      "Service type",
+      "نوع الخدمة",
+      "Tipo de servicio"
+    ],
+    "purpose": [
+      "Motif de la visite",
+      "Reason for your visit",
+      "سبب الزيارة",
+      "Motivo de la visita"
+    ],
+    "company": [
+      "Avec qui ?",
+      "Who were you with?",
+      "مع من؟",
+      "¿Con quién?"
+    ],
+    "stay": [
+      "Type de séjour",
+      "Type of stay",
+      "نوع الإقامة",
+      "Tipo de estancia"
+    ],
+    "health_service": [
+      "Type de démarche",
+      "Type of visit",
+      "نوع الزيارة",
+      "Tipo de visita"
+    ],
+    "professional": [
+      "Votre démarche",
+      "What did you need?",
+      "ما الخدمة التي احتجتها؟",
+      "¿Qué necesitabas?"
+    ],
+    "travel": [
+      "Motif du passage",
+      "Travel purpose",
+      "سبب المرور",
+      "Motivo del desplazamiento"
+    ]
+  },
+  "context_type_overrides": {
+    "restaurantbar": {
+      "key": "meal",
+      "options": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner",
+        "snack",
+        "dessert",
+        "coffee",
+        "aperitif",
+        "cocktails",
+        "wine",
+        "live_music",
+        "tea_break",
+        "quick_bite",
+        "iftar",
+        "suhoor"
+      ],
+      "max": 3
+    },
+    "restaurantlounge": {
+      "key": "meal",
+      "options": [
+        "breakfast",
+        "brunch",
+        "lunch",
+        "dinner",
+        "snack",
+        "dessert",
+        "coffee",
+        "aperitif",
+        "cocktails",
+        "wine",
+        "live_music",
+        "tea_break",
+        "quick_bite",
+        "iftar",
+        "suhoor"
+      ],
+      "max": 3
+    },
+    "dinnershow": {
+      "key": "meal",
+      "options": [
+        "dinner",
+        "dinner_show",
+        "live_music",
+        "concert",
+        "tasting",
+        "cocktails",
+        "aperitif"
+      ],
+      "max": 3
+    },
+    "nightclub": {
+      "key": "activity",
+      "options": [
+        "nightout",
+        "dj",
+        "dancing",
+        "live_music",
+        "concert",
+        "cocktails",
+        "private_event"
+      ],
+      "max": 3
+    },
+    "cocktailbar": {
+      "key": "activity",
+      "options": [
+        "cocktails",
+        "wine",
+        "aperitif",
+        "tasting",
+        "snack",
+        "dinner",
+        "dining",
+        "live_music",
+        "afterwork",
+        "rooftop"
+      ],
+      "max": 4
+    },
+    "winebar": {
+      "key": "activity",
+      "options": [
+        "cocktails",
+        "wine",
+        "aperitif",
+        "tasting",
+        "snack",
+        "dinner",
+        "dining",
+        "live_music",
+        "afterwork",
+        "rooftop"
+      ],
+      "max": 4
+    },
+    "bakery": {
+      "key": "activity",
+      "options": [
+        "breakfast",
+        "brunch",
+        "pastry",
+        "bakery_purchase",
+        "snack",
+        "dessert",
+        "coffee",
+        "gift",
+        "tea_break",
+        "quick_bite"
+      ],
+      "max": 3
+    },
+    "coffeeboutique": {
+      "key": "activity",
+      "options": [
+        "coffee",
+        "tasting",
+        "purchase",
+        "gift",
+        "advice_visit",
+        "snack",
+        "tea_break",
+        "quick_bite"
+      ],
+      "max": 3
+    },
+    "cinema": {
+      "key": "activity",
+      "options": [
+        "screening",
+        "premiere",
+        "festival",
+        "event",
+        "private_event",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "theatre": {
+      "key": "activity",
+      "options": [
+        "performance",
+        "concert",
+        "premiere",
+        "festival",
+        "guided_tour",
+        "workshop",
+        "private_event",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "gallery": {
+      "key": "activity",
+      "options": [
+        "exhibition",
+        "opening",
+        "guided_tour",
+        "workshop",
+        "lecture",
+        "research",
+        "photography",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "museum": {
+      "key": "activity",
+      "options": [
+        "exhibition",
+        "opening",
+        "guided_tour",
+        "workshop",
+        "lecture",
+        "research",
+        "photography",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "culturalinstitute": {
+      "key": "activity",
+      "options": [
+        "course",
+        "lecture",
+        "workshop",
+        "exhibition",
+        "screening",
+        "concert",
+        "festival",
+        "research",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "architecture": {
+      "key": "activity",
+      "options": [
+        "architecture_visit",
+        "consultation",
+        "guided_tour",
+        "enquiry",
+        "research",
+        "photography",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "gym": {
+      "key": "activity",
+      "options": [
+        "training",
+        "group_class",
+        "personal_training",
+        "trial",
+        "membership",
+        "relaxation",
+        "spa_visit",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "gymspa": {
+      "key": "activity",
+      "options": [
+        "training",
+        "group_class",
+        "personal_training",
+        "trial",
+        "membership",
+        "relaxation",
+        "spa_visit",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "spa": {
+      "key": "activity",
+      "options": [
+        "massage",
+        "hammam",
+        "facial",
+        "treatment",
+        "relaxation",
+        "consultation",
+        "pool",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "salon": {
+      "key": "activity",
+      "options": [
+        "haircut",
+        "styling",
+        "hair_color",
+        "nails",
+        "facial",
+        "treatment",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "salonspa": {
+      "key": "activity",
+      "options": [
+        "haircut",
+        "styling",
+        "hair_color",
+        "nails",
+        "facial",
+        "treatment",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "barber": {
+      "key": "activity",
+      "options": [
+        "haircut",
+        "beard",
+        "styling",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "pharmacy": {
+      "key": "health_service",
+      "options": [
+        "prescription",
+        "advice_visit",
+        "purchase",
+        "enquiry",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "optician": {
+      "key": "health_service",
+      "options": [
+        "glasses",
+        "repair",
+        "advice_visit",
+        "consultation",
+        "checkup",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "dentist": {
+      "key": "health_service",
+      "options": [
+        "consultation",
+        "checkup",
+        "followup",
+        "enquiry",
+        "documents",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "clinic": {
+      "key": "health_service",
+      "options": [
+        "consultation",
+        "checkup",
+        "followup",
+        "enquiry",
+        "documents",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "medicallab": {
+      "key": "health_service",
+      "options": [
+        "test_visit",
+        "documents",
+        "enquiry",
+        "followup",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "bank": {
+      "key": "professional",
+      "options": [
+        "account_open",
+        "cash_service",
+        "transfer",
+        "card_service",
+        "documents",
+        "enquiry",
+        "advice_visit",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "currencyexchange": {
+      "key": "professional",
+      "options": [
+        "exchange_currency",
+        "enquiry",
+        "transaction",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "parcelservice": {
+      "key": "professional",
+      "options": [
+        "send_parcel",
+        "collect_parcel",
+        "enquiry",
+        "documents",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "printshop": {
+      "key": "professional",
+      "options": [
+        "printing",
+        "copying",
+        "documents",
+        "special_order",
+        "pickup",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "laundry": {
+      "key": "professional",
+      "options": [
+        "laundry",
+        "alterations",
+        "pickup",
+        "enquiry",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "tailor": {
+      "key": "professional",
+      "options": [
+        "alterations",
+        "custom_tailoring",
+        "fitting",
+        "pickup",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "photostudio": {
+      "key": "professional",
+      "options": [
+        "passport_photo",
+        "portrait",
+        "photography",
+        "printing",
+        "pickup",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "telecom": {
+      "key": "professional",
+      "options": [
+        "sim",
+        "installation",
+        "enquiry",
+        "after_sales",
+        "exchange_return",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "tourismboard": {
+      "key": "professional",
+      "options": [
+        "tour_information",
+        "documents",
+        "enquiry",
+        "advice_visit",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "station": {
+      "key": "activity",
+      "options": [
+        "arrival",
+        "departure",
+        "connection",
+        "ticket",
+        "pick_up_traveler",
+        "enquiry",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "park": {
+      "key": "activity",
+      "options": [
+        "walk",
+        "photography",
+        "relaxation",
+        "exercise",
+        "visit",
+        "event",
+        "local_discovery",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "garden": {
+      "key": "activity",
+      "options": [
+        "walk",
+        "photography",
+        "relaxation",
+        "exercise",
+        "visit",
+        "event",
+        "local_discovery",
+        "other_context"
+      ],
+      "max": 3
+    },
+    "florist": {
+      "key": "activity",
+      "options": [
+        "purchase",
+        "gift",
+        "special_order",
+        "pickup",
+        "delivery",
+        "advice_visit",
+        "other_context"
+      ],
+      "max": 3
+    }
+  },
+  "version": 4
 }

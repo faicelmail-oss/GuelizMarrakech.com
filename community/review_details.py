@@ -6,7 +6,13 @@ ROOT=Path(__file__).resolve().parents[1]
 TAX=json.loads((ROOT/'catalog/review-taxonomy.json').read_text())
 TYPES={t:key for key,g in TAX['groups'].items() for t in g['types']}
 def slug(s):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
-PLACES={slug(r['name']):TYPES.get(r['type'],'general') for r in json.loads((ROOT/'catalog/establishments.json').read_text())}
+RECORDS=json.loads((ROOT/'catalog/establishments.json').read_text())
+PLACE_TYPES={slug(r['name']):r['type'] for r in RECORDS}
+PLACES={p:TYPES.get(t,'general') for p,t in PLACE_TYPES.items()}
+def context_sections(place):
+ group=TAX['groups'][PLACES.get(place,'general')]
+ override=TAX.get('context_type_overrides',{}).get(PLACE_TYPES.get(place))
+ return [override if override and sec['key']==override['key'] else sec for sec in group['context_sections']]
 SCHEMA="ALTER TABLE reviews ADD COLUMN IF NOT EXISTS details text NOT NULL DEFAULT '{}';"
 VERDICTS={'recommend':'yes','mixed':'no','not_recommend':'no'}
 SCORES={'excellent','good','needs_work'}
@@ -15,7 +21,7 @@ class Invalid(ValueError):pass
 
 def details(value, place, recommendation):
  if value is None:return {}
- if not isinstance(value,dict) or set(value)-{'verdict','headline','context','aspects','visit_month','lang'}:raise Invalid('details')
+ if not isinstance(value,dict) or set(value)-{'verdict','headline','context','contexts','aspects','visit_month','lang'}:raise Invalid('details')
  result={}
  verdict=value.get('verdict')
  if verdict is not None:
@@ -32,6 +38,12 @@ def details(value, place, recommendation):
  context=value.get('context','')
  if not isinstance(context,str) or context and context not in group['contexts']:raise Invalid('context')
  if context:result['context']=context
+ selections=value.get('contexts',[])
+ if not isinstance(selections,list) or len(selections)>12 or any(not isinstance(k,str) for k in selections) or len(set(selections))!=len(selections):raise Invalid('contexts')
+ sections=context_sections(place)
+ allowed={k for sec in sections for k in sec['options']}
+ if set(selections)-allowed or any(sum(k in sec['options'] for k in selections)>sec['max'] for sec in sections):raise Invalid('contexts')
+ if selections:result['contexts']=selections
  aspects=value.get('aspects',{})
  if not isinstance(aspects,dict) or set(aspects)-set(group['aspects']) or any(not isinstance(v,str) or v not in SCORES for v in aspects.values()):raise Invalid('aspects')
  if aspects:result['aspects']=aspects
@@ -57,6 +69,7 @@ def moderation_summary(row):
  out=decode(row);d=out['details'];labels=TAX['labels']
  def lab(k):return labels.get(k,[k,k])[1]
  summary=[d.get('headline'),d.get('verdict'),d.get('visit_month'),lab(d['context']) if d.get('context') else None]
+ summary.extend(lab(k) for k in d.get('contexts',[]) if k!=d.get('context'))
  summary.extend(f"{lab(k)}: {v.replace('_',' ')}" for k,v in d.get('aspects',{}).items())
  out['details_summary']=' · '.join(v for v in summary if v)
  return out

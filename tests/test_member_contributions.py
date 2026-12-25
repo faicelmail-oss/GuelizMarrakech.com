@@ -197,6 +197,35 @@ class Tests(unittest.TestCase):
   self.assertIn('href="/owner/moderation/review-replies"',content);self.assertIn('action="/owner/moderation/decision"',content)
   response=modpost(self.mod,base+'/logout',{});self.assertEqual(response.status_code,303);self.assertEqual(response.headers['Location'],base)
   self.assertEqual(get(self.mod,base+'/review-replies').status_code,403)
+ def test_contexts_are_specific_optional_and_multiple(self):
+  from review_details import PLACE_TYPES,PLACES as GROUPS,TAX,context_sections,details as validate_details
+  for place,typ in PLACE_TYPES.items():
+   sections=context_sections(place);options=[k for sec in sections for k in sec['options']]
+   self.assertEqual(len(options),len(set(options)),place);self.assertTrue(all(len(TAX['labels'][k])==4 for k in options),place)
+   self.assertTrue(all(0<sec['max']<=len(sec['options']) for sec in sections),place)
+   chosen=[k for sec in sections for k in sec['options'][:1]]
+   self.assertEqual(validate_details({'contexts':chosen},place,'yes')['contexts'],chosen)
+   self.assertEqual(validate_details({'contexts':[]},place,'yes'),{})
+  def allowed(typ):
+   slug=next(p for p,t in PLACE_TYPES.items() if t==typ)
+   return {v for sec in context_sections(slug) for v in sec['options']}
+  self.assertTrue({'lunch','dinner','brunch','business_meal','family','birthday','takeaway','delivery','solo'}.issubset(allowed('moroccan')))
+  self.assertNotIn('dancing',allowed('moroccan'));self.assertIn('dancing',allowed('nightclub'));self.assertNotIn('breakfast',allowed('nightclub'))
+  self.assertIn('screening',allowed('cinema'));self.assertNotIn('screening',allowed('dentist'))
+  self.assertIn('prescription',allowed('pharmacy'));self.assertNotIn('prescription',allowed('gym'))
+  path='/api/me/reviews/'+SLUG+'/edit';chosen=['lunch','dining','birthday','family','children']
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'contexts':chosen,'lang':'en'}}).status_code,200)
+  private=get(self.a,'/api/me/portal').json['reviews'][0];self.assertEqual(private['details']['contexts'],chosen)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'contexts':['nightout']}}).status_code,400)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'contexts':['lunch','dinner','breakfast','brunch']}}).status_code,400)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'contexts':['lunch','lunch']}}).status_code,400)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'contexts':'lunch'}}).status_code,400)
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  rev=rows('SELECT revision FROM reviews')[0]['revision']
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'][0]['details']['contexts'],chosen)
+  self.assertEqual(post(self.a,path,{'text':NEW,'recommend':'yes','details':{'context':'family'}}).status_code,200)
+  self.assertEqual(get(self.a,'/api/me/portal').json['reviews'][0]['details']['context'],'family')
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)
