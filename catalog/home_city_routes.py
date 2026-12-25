@@ -23,31 +23,43 @@ COPY=[
 ]
 def e(s):return html.escape(html.unescape(s),quote=True)
 def svg(path):return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+path+'"/></svg>'
+# Original geometric symbols: compact solid vector signs, not emoji or stock outline icons.
+MOTIFS=[
+'M3 3h7v7H3z M14 3h7v18h-7z M3 14h7v7H3z',
+'M12 2c5 0 9 4 9 9 0 6-5 10-10 10-3 0-5-1-7-3 6 1 11-4 11-10 0-2-1-4-3-6z',
+'M3 21V10L12 3l9 7v11h-5V11l-4-3-4 3v10z',
+'M3 3h18v5H3z M3 10h12v5H3z M3 17h18v4H3z',
+'M3 11l9-8 9 8v10h-7v-7h-4v7H3z',
+'M3 3h8v8H3z M13 3h8v8h-8z M3 13h8v8H3z M13 13h8v8h-8z'
+]
+def motif(path):
+ return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="'+path+'"/></svg>'
 def build(root,read,write):
  for j,u in enumerate(HOME):
   s=read(u);kicker,tabs,subs=COPY[j]
   m=re.search(r'<nav class="quicknav city-signs".*?</nav>',s,re.S);assert m
   rows=re.findall(r'<a href="([^"]+)" class="city-sign city-sign-\d+"><span class="city-sign-copy"><strong>(.*?)</strong><small>(.*?)</small></span>.*?</a>',m[0],re.S);assert len(rows)==6,(u,len(rows))
-  # A single editorial navigation rail, with a vector motif and responsive magnetic indicator.
   links=[]
   for i,(href,label,short) in enumerate(rows):
-   links.append(f'<a href="{href}" class="urban-route" style="--route-color:{COLOR[i]};--route-tint:{TINT[i]}" data-route="{i}"><span class="urban-route-symbol">{svg(QUICK_GLYPHS[i])}</span><span class="urban-route-type">{label}</span><span class="urban-route-detail">{short}</span></a>')
-  rail=f'<nav class="urban-ribbon" aria-label="{e(kicker)}"><div class="urban-ribbon-track" aria-hidden="true"><i></i></div><div class="urban-ribbon-links">{"".join(links)}</div></nav>'
+   links.append(f'<a href="{href}" class="quarter-jump" style="--jump-ink:{COLOR[i]}"><span class="quarter-symbol">{motif(MOTIFS[i])}</span><span class="quarter-label">{label}</span></a>')
+  rail=f'<nav class="quarter-wayfinding" aria-label="{e(kicker)}">{"".join(links)}</nav>'
   s=s.replace(m[0],rail,1)
   m=re.search(r'<section class="category-hubs city-index">.*?</section>',s,re.S);assert m
   title=re.search(r'<h2>(.*?)</h2>',m[0],re.S)[1]
   rows=re.findall(r'<a href="([^"]+)" class="home-category-link"><span>(.*?)</span>(<svg.*?</svg>)</a>',m[0],re.S)
   assert len(rows)==12,(u,len(rows))
-  buttons=[];panels=[]
+  panels=[]
   for g in range(3):
-   buttons.append(f'<button type="button" class="city-route-tab" id="route-tab-{g}" role="tab" data-line="{g}" aria-controls="route-panel-{g}" aria-selected="{str(g==0).lower()}" style="--line:{GROUPCOLOR[g]}"><i aria-hidden="true"></i><span>{e(tabs[g])}</span></button>')
-   nodes=[]
+   items=[]
    for n,(href,label,icon) in enumerate(rows[g*4:g*4+4]):
-    nodes.append(f'<a class="city-stop city-stop-{n}" href="{href}"><span class="city-stop-marker">{icon}</span><span class="city-stop-label">{label}</span><span class="city-stop-extra">{e(subs[g*4+n])}</span></a>')
-   panels.append(f'<div class="city-route-panel" id="route-panel-{g}" role="tabpanel" aria-labelledby="route-tab-{g}" style="--line:{GROUPCOLOR[g]};--line-tint:{GROUPTINT[g]}"><div class="city-route-diagram"><svg class="city-route-canvas" aria-hidden="true" focusable="false"><path class="city-route-ghost"/><path class="city-route-path"/><circle class="city-route-tracer" r="4"/></svg>{"".join(nodes)}</div></div>')
-  atlas=f'<section class="city-atlas" aria-labelledby="city-atlas-title"><div class="city-atlas-top"><h2 id="city-atlas-title">{title}</h2><div class="city-route-tabs" role="tablist" aria-label="{e(html.unescape(title))}">{"".join(buttons)}<span class="city-tab-ink" aria-hidden="true"></span></div></div><div class="city-atlas-stage">{"".join(panels)}</div></section>'
-  s=s.replace(m[0],atlas,1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-city-routes.css?v=1"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/home-city-routes.js?v=1"></script></body>',1)
+    items.append(f'<a class="quarter-destination" href="{href}"><span class="quarter-destination-label">{label}</span><span class="quarter-destination-mark" aria-hidden="true"></span></a>')
+   palette=['#f3d9ce','#d9e3f2','#f2dfaf'][g]
+   dark=['#9c3224','#234a81','#70500b'][g]
+   mini=' · '.join(html.unescape(row[1]) for row in rows[g*4:g*4+4])
+   panels.append(f'<details class="quarter-chapter" style="--chapter-paper:{palette};--chapter-ink:{dark}"'+(' open' if g==0 else '')+f'><summary><span class="quarter-chapter-numeral" aria-hidden="true">0{g+1}</span><span class="quarter-chapter-name">{e(tabs[g])}</span><span class="quarter-chapter-switch" aria-hidden="true"></span><span class="quarter-chapter-preview">{e(mini)}</span></summary><div class="quarter-chapter-body"><div class="quarter-destinations">{"".join(items)}</div></div></details>')
+  section=f'<section class="quarter-explorer" aria-labelledby="quarter-explorer-title"><h2 id="quarter-explorer-title">{title}</h2><div class="quarter-chapters">{"".join(panels)}</div></section>'
+  s=s.replace(m[0],section,1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-city-routes.css?v=2"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/home-city-routes.js?v=2"></script></body>',1)
   s=s.replace('/assets/district-map.js?v=herozoom9','/assets/district-map.js?v=cityroutes1')
   write(u,s)
