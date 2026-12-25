@@ -43,6 +43,9 @@ C={
 
 from seo_quality import CATEGORY as SEARCH_CATEGORY
 for _key,_descs in SEARCH_CATEGORY.items():C[_key][3][:]=_descs
+from nightlife_discovery import TITLES as NIGHT_TITLES, HEADINGS as NIGHT_HEADINGS, INTRO as NIGHT_INTRO, DESCS as NIGHT_DESCS, section as nightlife_section
+C["night"][1][:]=NIGHT_TITLES
+C["night"][3][:]=NIGHT_DESCS
 
 # Editorial category introductions are distinct from profile pages and SEO metadata.
 HUB_COPY={
@@ -59,6 +62,7 @@ HUB_COPY={
 'services':["Cabinets, bureaux et professionnels de Guéliz participent à l’activité économique de la ville nouvelle. Retrouvez les services proposés, les coordonnées et les lieux d’activité.","Offices, practices and independent professionals are part of Guéliz’s local economy. Explore their services, contact details and business addresses.","تساهم المكاتب والمهنيون المستقلون في النشاط الاقتصادي لحي جليز. تعرّف على الخدمات وعناوين العمل وبيانات الاتصال.","Oficinas, despachos y profesionales independientes forman parte de la economía local de Guéliz. Consulta sus servicios, contactos y direcciones."],
 'walk':["Des grands boulevards aux jardins et rues commerçantes, Guéliz raconte l’histoire du Marrakech moderne. Explorez ses repères architecturaux, ses adresses culturelles et les lieux qui structurent le quartier.","From wide boulevards to gardens and shopping streets, Guéliz tells the story of modern Marrakech. Explore its architecture, cultural addresses and neighbourhood landmarks.","من الشوارع الواسعة إلى الحدائق والشوارع التجارية، يروي جليز قصة مراكش الحديثة. اكتشف معالمه المعمارية والثقافية والأماكن التي ترسم ملامح الحي.","De los grandes bulevares a los jardines y calles comerciales, Guéliz cuenta la historia del Marrakech moderno. Descubre sus hitos arquitectónicos, culturales y lugares emblemáticos."]
 }
+HUB_COPY["night"]=NIGHT_INTRO
 HUB_ICONS={
 'hotel':'M17 51V14h30v37M11 51h42M23 22h3m12 0h3m-18 9h3m12 0h3M27 51V39h10v12',
 'restaurant':'M13 13v15c0 6 8 8 8 1V13m-4 0v15m0 7v17M46 52V13c-9 7-11 13-11 22h11M25 43h8',
@@ -79,7 +83,7 @@ def hub_intro(j,k,title,items,photo='',credit=''):
   icon='<svg class="discovery-illustration" viewBox="0 0 128 90" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="64" cy="45" r="31"/><circle cx="64" cy="45" r="22"/><path d="M17 13v21c0 5 4 9 9 9s9-4 9-9V13M23 13v22m6-22v22m-3 8v33M108 76V13c-10 6-14 17-14 30h14"/><circle cx="64" cy="45" r="13" stroke="currentColor" stroke-width="1.5"/></svg>'
  else:icon=f'<svg class="discovery-illustration" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{HUB_ICONS[k]}"/></svg>'
  image=f'<div class="discovery-photo">{photo}{credit}</div>' if photo else f'<div class="discovery-art">{icon}</div>'
- heading=esc(title)
+ heading=esc(NIGHT_HEADINGS[j] if k=="night" else title)
  return f'<section class="hub-intro hub-intro-{k}"><div class="hub-intro-copy"><h1>{heading}</h1><p>{esc(HUB_COPY[k][j])}</p></div></section>'
 def category(d):
  group=T[d['type']][0]
@@ -410,6 +414,7 @@ for j in range(4):
    m=re.search(r'<section class="editorial-advice">.*?</section>',s,re.S)
    if m:advice=m[0]
    guides=''.join(re.findall(r'<section class="nh-entry"[^>]*>.*?</section>',s,re.S))
+  if k=="night":advice=nightlife_section(j,data,new)
   preserved=hub_intro(j,k,title,items,photo,credit)
   section='<div class="discovery-layout"><div class="discovery-sidebar">'+category_filters(j,k,items)+category_map(j,k,items)+'</div>'+category_list(j,k,items)+'</div>'+guides+advice+category_links(j,[x for x in C if x!=k])
   if k=='walk' and u in original:
