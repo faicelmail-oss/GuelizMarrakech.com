@@ -27,3 +27,7 @@
 .community-dialog .account-place-row img{width:min(180px,100%);height:auto;object-fit:contain}
 .community-dialog .gueliz-account-item{margin:0}
 @media(max-width:480px){.community-dialog{padding:20px;max-height:86dvh}.gueliz-account-menu{box-shadow:0 8px 25px #17372b24}.gueliz-account-menu-heading{font-size:14px}}
+.account-save-place{display:inline-flex!important;align-items:center;gap:6px;min-height:44px}
+.account-save-place svg{width:18px;height:18px;flex-shrink:0}
+.account-save-place[aria-pressed=true]{color:#fff;background:#24574e;border-color:#24574e}
+.account-save-place[aria-pressed=true] svg{fill:currentColor}

@@ -40,6 +40,7 @@ CREATE UNIQUE INDEX IF NOT EXISTS member_username_unique ON member(username) WHE
 CREATE TABLE IF NOT EXISTS moderation_audit (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, target text NOT NULL, kind text NOT NULL, status text NOT NULL, created timestamptz NOT NULL DEFAULT now());
 CREATE TABLE IF NOT EXISTS verification (member_id bigint PRIMARY KEY REFERENCES member ON DELETE CASCADE,code_hash text NOT NULL,expires timestamptz NOT NULL);
 CREATE TABLE IF NOT EXISTS reactions (member_id bigint REFERENCES member ON DELETE CASCADE,place text NOT NULL,kind text NOT NULL CHECK(kind IN ('like','follow')),PRIMARY KEY(member_id,place,kind));
+CREATE TABLE IF NOT EXISTS saved_places (member_id bigint REFERENCES member ON DELETE CASCADE,place text NOT NULL,created timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(member_id,place));
 CREATE TABLE IF NOT EXISTS reviews (member_id bigint REFERENCES member ON DELETE CASCADE,place text NOT NULL,recommend boolean NOT NULL,body text NOT NULL,status text NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','approved','rejected')),created timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(member_id,place));
 CREATE TABLE IF NOT EXISTS photos (id text PRIMARY KEY,member_id bigint REFERENCES member ON DELETE CASCADE,place text NOT NULL,body bytea NOT NULL,status text NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','approved','rejected')),created timestamptz NOT NULL DEFAULT now());
 CREATE TABLE IF NOT EXISTS corrections (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,place text NOT NULL,lang text NOT NULL CHECK(lang IN ('fr','en','ar','es')),body text NOT NULL CHECK(char_length(body) BETWEEN 10 AND 2000),status text NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','approved','rejected')),created timestamptz NOT NULL DEFAULT now());
@@ -225,7 +226,7 @@ def follows(m):
 @protected
 def account_portal(m):
  with db() as c:
-  reactions=c.execute("SELECT place,kind FROM reactions WHERE member_id=%s ORDER BY place,kind",(m['id'],)).fetchall()
+  reactions=c.execute("SELECT place,kind FROM reactions WHERE member_id=%s UNION ALL SELECT place,'save' kind FROM saved_places WHERE member_id=%s ORDER BY place,kind",(m['id'],m['id'])).fetchall()
   reviews=c.execute("SELECT place,recommend,body,status,to_char(created,'YYYY-MM-DD') date FROM reviews WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
   photos=c.execute("SELECT id,place,status,to_char(created,'YYYY-MM-DD') date FROM photos WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
   providers=c.execute("SELECT provider FROM member_identity WHERE member_id=%s ORDER BY provider",(m['id'],)).fetchall()
@@ -254,6 +255,7 @@ def place(p):
  with db() as c:
   counts={r['kind']:r['n'] for r in c.execute('SELECT kind,count(*) n FROM reactions WHERE place=%s GROUP BY kind',(p,))}
   mine={r['kind']:True for r in c.execute('SELECT kind FROM reactions WHERE place=%s AND member_id=%s',(p,m['id']))} if m else {}
+  if m:mine['save']=bool(c.execute('SELECT 1 FROM saved_places WHERE place=%s AND member_id=%s',(p,m['id'])).fetchone())
   totals=c.execute("SELECT count(*) n,count(*) FILTER(WHERE recommend) positive FROM reviews WHERE place=%s AND status='approved'",(p,)).fetchone()
   reviews=c.execute("SELECT m.name,r.recommend,r.body text, to_char(r.created,'YYYY-MM-DD') date FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.place=%s AND r.status='approved' ORDER BY r.created DESC LIMIT 50",(p,)).fetchall()
   photos=c.execute("SELECT id FROM photos WHERE place=%s AND status='approved' ORDER BY created DESC LIMIT 40",(p,)).fetchall()
@@ -263,7 +265,12 @@ def place(p):
 def contribution(m,p,kind):
  if not place_ok(p):return fail('not_found',404)
  if not rate('write:'+str(m['id']),100):return fail('rate',429)
- if kind in ('follow','like'):
+ if kind=='save':
+  with db() as c:
+   c.execute('SELECT id FROM member WHERE id=%s FOR UPDATE',(m['id'],))
+   removed=c.execute('DELETE FROM saved_places WHERE member_id=%s AND place=%s RETURNING place',(m['id'],p)).fetchone()
+   if not removed:c.execute('INSERT INTO saved_places(member_id,place) VALUES(%s,%s)',(m['id'],p))
+ elif kind in ('follow','like'):
   with db() as c:
    c.execute('SELECT id FROM member WHERE id=%s FOR UPDATE',(m['id'],))
    removed=c.execute('DELETE FROM reactions WHERE member_id=%s AND place=%s AND kind=%s RETURNING kind',(m['id'],p,kind)).fetchone()
