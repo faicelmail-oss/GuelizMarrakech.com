@@ -34,9 +34,8 @@
   }
   updateControl();
   const patches = [
-    // Garden palms / café palms / cinema approach / theatre palms
+    // Garden, cinema and theatre palms; the Grand Café palms stay still.
     [57,77,108,74,3.3,.15], [12,122,89,87,2.8,1.9],
-    [503,1,297,207,6.1,.7], [817,76,176,139,4.5,2.1],
     [411,422,161,119,4.0,2.8], [832,441,164,132,4.0,1.6]
   ].map(p => {
     const buffer=document.createElement('canvas');
@@ -104,10 +103,11 @@
       let dx=Math.sin(t*3+y*.46)*1.6*env;
       source(ctx,194+dx,y,278,1.5,194,y,278,1.5);
     }
+    ctx.globalAlpha=env*.48;ctx.fillStyle='#267db4';ctx.fillRect(194,397,278,25);
     for(let i=0;i<8;i++){
       const n=(t*.42+i/8)%1,x=220+i*29;
       ctx.globalAlpha=env*Math.sin(n*Math.PI)*.78;
-      stroke(i%2?'#e4f0a8':'#a9d8df',1,c=>{c.moveTo(x-3+n*5,406+Math.sin(i)*5);c.quadraticCurveTo(x+7+n*7,403+Math.sin(i)*5,x+15+n*6,406+Math.sin(i)*5);});
+      stroke(i%2?'#d6eeff':'#8ed5ff',1,c=>{c.moveTo(x-3+n*5,406+Math.sin(i)*5);c.quadraticCurveTo(x+7+n*7,403+Math.sin(i)*5,x+15+n*6,406+Math.sin(i)*5);});
     }
     ctx.restore();
     // A continuous fountain jet rises from the real nozzle and falls back into the bowl.
@@ -134,7 +134,7 @@
     for(let k=0;k<4;k++){
       const p=(t*.72+k*.25)%1;
       ctx.globalAlpha=env*Math.sin(p*Math.PI)*.9;
-      stroke(k%2?'#dceab2':'#b8e3df',1.1,c=>{c.ellipse(336,412,8+p*47,1+p*2.7,0,0,Math.PI*2);});
+      stroke(k%2?'#d6efff':'#a2dcff',1.1,c=>{c.ellipse(336,412,8+p*47,1+p*2.7,0,0,Math.PI*2);});
     }
     ctx.restore();
   }
@@ -158,6 +158,50 @@
     const cx=21.5,cy=13.2,r=7.1,pts=[];
     for(let k=0;k<5;k++){const a=-Math.PI/2+k*2*Math.PI/5;const xx=cx+r*Math.cos(a),yy=cy+r*Math.sin(a);pts.push([x0+xx,y0+yy+wave(xx)]);}
     stroke('#124f32',1.8,c=>{c.moveTo(...pts[0]);for(let k of [2,4,1,3,0])c.lineTo(...pts[k]);});
+    ctx.restore();
+  }
+  function gardenBirds(t,env){
+    // A few hand-inked little birds above the garden, with articulated wings.
+    const birds=[[0,19,1,'#227a79','#d5aa51'],[4.2,21,.78,'#336e91','#d8af66'],[9.9,23,.9,'#49685a','#ba7848']];
+    for(const [offset,period,scale,body,breast] of birds){
+      const p=((t+offset)%period)/period, x=43+p*428;
+      const y=49+Math.sin(p*Math.PI*2+offset)*15+Math.sin(t*.85+offset)*4;
+      const flap=Math.sin(t*7.9+offset*1.7), wing=flap*4.6;
+      ctx.save();ctx.globalAlpha=env*Math.min(1,p*12,(1-p)*12);ctx.translate(x,y);ctx.scale(scale,scale);
+      // Long tail, feathered wings, compact body and beak.
+      ctx.strokeStyle='#3c4336';ctx.lineWidth=.52;ctx.lineJoin='round';
+      ctx.fillStyle=body;ctx.beginPath();ctx.moveTo(-2,1);ctx.lineTo(-8,3);ctx.lineTo(-5,-1);ctx.closePath();ctx.fill();ctx.stroke();
+      ctx.fillStyle=breast;ctx.beginPath();ctx.ellipse(0,0,3.8,1.9,-.08,0,Math.PI*2);ctx.fill();ctx.stroke();
+      ctx.fillStyle=body;ctx.beginPath();ctx.moveTo(-1,-.2);ctx.quadraticCurveTo(-3,-3-wing,-4,-7-wing);ctx.quadraticCurveTo(2,-5-wing,3,-1);ctx.closePath();ctx.fill();ctx.stroke();
+      ctx.fillStyle=body;ctx.beginPath();ctx.moveTo(-1,.35);ctx.quadraticCurveTo(-3,2+wing,-5,5+wing);ctx.quadraticCurveTo(0,5+wing,3,1);ctx.closePath();ctx.fill();ctx.stroke();
+      ctx.fillStyle=body;ctx.beginPath();ctx.arc(3.2,-.7,1.45,0,Math.PI*2);ctx.fill();ctx.stroke();
+      ctx.fillStyle='#c9a664';ctx.beginPath();ctx.moveTo(4.3,-1);ctx.lineTo(6,-.5);ctx.lineTo(4.4,.15);ctx.closePath();ctx.fill();
+      ctx.restore();
+    }
+  }
+  function cafeDoor(t,env){
+    // The existing glass door under the Grand Café sign swings inward when guests arrive.
+    const phase=t%9.4;
+    const opened=smooth((phase-.8)/.45)*(1-smooth((phase-4.9)/.65));
+    const x=779,y=338,w=15,h=44;
+    ctx.save();ctx.globalAlpha=env;ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
+    ctx.fillStyle='#2f2c26';ctx.fillRect(x,y,w,h);
+    ctx.fillStyle='#403a31';ctx.fillRect(x+4,y+2,w-5,h-2);
+    stroke('#71604b',.7,c=>{c.moveTo(x+10,y+5);c.lineTo(x+10,y+h);});
+    const doorWidth=w*(1-.79*opened);
+    source(ctx,x,y,w,h,x,y,doorWidth,h);
+    stroke('#554536',.7,c=>{c.moveTo(x+doorWidth,y+1);c.lineTo(x+doorWidth,y+h);});
+    ctx.restore();
+    // The doorman wears a dark jacket with a white shirt and reaches for the door.
+    ctx.save();ctx.globalAlpha=env;ctx.translate(775,383);ctx.scale(.93,.93);
+    ctx.fillStyle='rgba(68,53,35,.18)';ctx.beginPath();ctx.ellipse(0,1,4,1,0,0,Math.PI*2);ctx.fill();
+    stroke('#35312a',1.15,c=>{c.moveTo(-1,-7);c.lineTo(-2,0);c.moveTo(1,-7);c.lineTo(2,0);});
+    ctx.fillStyle='#34423c';ctx.strokeStyle='#382e27';ctx.lineWidth=.5;
+    ctx.beginPath();ctx.moveTo(-2.3,-14);ctx.lineTo(2.2,-14);ctx.lineTo(2,-6.5);ctx.lineTo(-2,-6.5);ctx.closePath();ctx.fill();ctx.stroke();
+    ctx.fillStyle='#e7e2d2';ctx.beginPath();ctx.moveTo(-.9,-14);ctx.lineTo(.9,-14);ctx.lineTo(0,-10);ctx.closePath();ctx.fill();
+    stroke('#423c32',.85,c=>{c.moveTo(2,-13);c.lineTo(4+3.6*opened,-11-1.6*opened);c.lineTo(5.5+4*opened,-10-1.8*opened);c.moveTo(-2,-13);c.lineTo(-3,-8);});
+    ctx.fillStyle='#b88d65';ctx.beginPath();ctx.ellipse(0,-17,1.75,2.05,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='#40382a';ctx.beginPath();ctx.ellipse(0,-18.3,1.7,.75,0,0,Math.PI*2);ctx.fill();
     ctx.restore();
   }
   const frames=[[199,584,28,37],[245,584,26,37],[291,584,27,37]];
@@ -229,9 +273,12 @@
     [607,719,930,719,1.47,1.47,23,11,'#aa795b','stroller'],
     [900,718,723,714,.87,.87,13.8,2.6,'#b67b50','child'],
     [885,718,710,714,1.47,1.47,14.4,2.8,'#5b7467','adult'],
-    // The café and garden remain quieter and the scale matches the back plane.
-    [708,374,777,374,.62,.62,9.7,2.1,'#b19163','adult'],
-    [812,374,751,374,.61,.61,10.9,7,'#586e68','dress'],
+    // Café arrivals, departures and pedestrians along the visible pavement.
+    [802,388,789,381,.85,.66,9.4,.9,'#b19163','adult'],
+    [789,381,806,390,.69,.85,9.4,6.2,'#586e68','dress'],
+    [834,426,976,428,.93,.93,13.3,2.1,'#9b7955','hat'],
+    [976,429,837,426,.94,.94,14.1,7.3,'#486e66','dress'],
+    [836,428,977,429,.75,.75,15.2,10.7,'#8e5b45','backpack'],
     [147,383,198,381,.69,.69,9.2,4.9,'#477277','hat']
   ];
   function life(t,env){
@@ -256,7 +303,7 @@
       last=now;ctx.setTransform(sx,0,0,sy,0,0);ctx.clearRect(0,0,W,H);
       // A continuous clock: no reset, still phase or blackout between cycles.
       const env=smooth(elapsed/420),t=elapsed/1000;canvas.style.opacity='1';
-      patches.forEach(p=>warp(p,t,env));water(t,env);moroccanFlag(t,env);posters(t,env);life(t,env);
+      patches.forEach(p=>warp(p,t,env));water(t,env);gardenBirds(t,env);cafeDoor(t,env);moroccanFlag(t,env);posters(t,env);life(t,env);
     }
     raf=requestAnimationFrame(frame);
   }
