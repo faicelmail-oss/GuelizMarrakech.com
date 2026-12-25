@@ -75,7 +75,7 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   s=s.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop')?.addEventListener('click',()=>{$('#query').focus();$('#query').scrollIntoView({block:'center',behavior:'smooth'})})")
   s=s.replace('/assets/district-map.js"','/assets/district-map.js?v=herozoom9"')
   s=s.replace('</head>','<link rel="preload" as="image" href="/assets/district-map.webp?v=fullhero3"></head>',1)
-  s=s.replace('</body>',f'<script type="application/json" id="home-search-labels">{json.dumps([l[15],DIR[j]],ensure_ascii=False)}</script><script defer src="/assets/home-autocomplete.js?v=1"></script></body>',1)
+  s=s.replace('</body>',f'<script type="application/json" id="home-search-labels">{json.dumps([l[15],DIR[j]],ensure_ascii=False)}</script><script defer src="/assets/home-autocomplete.js?v=2"></script></body>',1)
   write(u,s)
  # Conventional footer: information and legal links only, no duplicate primary navigation.
  from site_legal import ROUTES,TITLES
