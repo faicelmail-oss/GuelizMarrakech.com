@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-25",
   "street": {
     "sources": [
       "https://www.rahmouni.ma/fondation/",
@@ -582,6 +582,54 @@
         "Workshop starts at 2:30 PM on December 29. Contact ARGUMENT on Instagram (@argument.bijoux) for details and reservations; confirm the price, duration, and available spots.",
         "الورشة يوم 29 دجنبر على الساعة 14:30. للاستفسار والحجز تواصلوا مع ARGUMENT عبر إنستغرام (@argument.bijoux) لمعرفة الثمن والمدة وتوفر الأماكن.",
         "El taller comienza el 29 de diciembre a las 14:30. Contacta con ARGUMENT en Instagram (@argument.bijoux) para consultar precio, duración y disponibilidad."
+      ]
+    },
+    "jad": {
+      "name": "Palais Jad Mahal",
+      "slug": "palais-jad-mahal",
+      "address": "Rue Haroun Errachid, Hivernage, Marrakech",
+      "officialProgramme": "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+      "practical": [
+        "Réservations : +212 524 43 69 84. Vérifiez la disponibilité et les horaires du 31 décembre.",
+        "Reservations: +212 524 43 69 84. Confirm availability and December 31 seating times.",
+        "للحجز: ‎+212 524 43 69 84. يرجى تأكيد التوفر وموعد الوصول يوم 31 دجنبر.",
+        "Reservas: +212 524 43 69 84. Confirma disponibilidad y horario del 31 de diciembre."
+      ]
+    },
+    "comptoir": {
+      "name": "Comptoir Darna",
+      "slug": "comptoir-darna",
+      "address": "Avenue Echouhada, Hivernage, Marrakech",
+      "officialProgramme": "https://www.comptoirmarrakech.com/events",
+      "practical": [
+        "Réservations : +212 524 43 77 02. Confirmez le créneau et les disponibilités avant de payer.",
+        "Reservations: +212 524 43 77 02. Confirm seating time and availability before payment.",
+        "للحجز: ‎+212 524 43 77 02. أكد وقت الوصول وتوفر الأماكن قبل الأداء.",
+        "Reservas: +212 524 43 77 02. Confirma horario y disponibilidad antes de pagar."
+      ]
+    },
+    "nobu-rest": {
+      "name": "Nobu Restaurant Marrakech",
+      "slug": "nobu-restaurant-marrakech",
+      "address": "Angle avenue Echouhada et rue du Temple, Hivernage, Marrakech",
+      "officialProgramme": "https://www.nobuhotels.com/marrakech/new-years-eve/",
+      "practical": [
+        "Réservations : +212 667 78 51 52. La brochure précise les menus ; demandez l’horaire d’arrivée.",
+        "Reservations: +212 667 78 51 52. The brochure details menus; ask for your arrival time.",
+        "للحجز: ‎+212 667 78 51 52. تفاصيل القوائم في البرنامج الرسمي؛ استفسر عن موعد الوصول.",
+        "Reservas: +212 667 78 51 52. Consulta los menús en el programa oficial y confirma la hora de llegada."
+      ]
+    },
+    "nobu-roof": {
+      "name": "Rooftop Garden Nobu",
+      "slug": "rooftop-garden-nobu",
+      "address": "Angle avenue Echouhada et rue du Temple, Hivernage, Marrakech",
+      "officialProgramme": "https://www.nobuhotels.com/marrakech/new-years-eve/",
+      "practical": [
+        "Réservations Rooftop Garden : +212 670 03 44 22. Confirmez horaires et places disponibles.",
+        "Rooftop Garden reservations: +212 670 03 44 22. Confirm seating times and availability.",
+        "للحجز في Rooftop Garden: ‎+212 670 03 44 22. يرجى تأكيد التوفر والتوقيت.",
+        "Reservas Rooftop Garden: +212 670 03 44 22. Confirma horarios y disponibilidad."
       ]
     }
   },
@@ -1992,6 +2040,274 @@
         "Taller de creación de joyas en Marrakech | Lalla, 29 dic."
       ],
       "reviewed": "2026-12-25"
+    },
+    {
+      "id": "palais-jad-mahal-nye-2027",
+      "venue": "jad",
+      "title": [
+        "Réveillon 2027 : dîner en huit services",
+        "New Year’s Eve Eight-Course Dinner",
+        "عشاء رأس السنة 2027 من ثمانية أطباق",
+        "Cena de Nochevieja 2027 de ocho pases"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dinner and celebration",
+        "عشاء وسهرة",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+      "description": [
+        "Dîner gastronomique en huit services le 31 décembre : 3 500 MAD en salle et 4 000 MAD au lounge, par personne, hors boissons.",
+        "An eight-course New Year’s Eve dinner on December 31: MAD 3,500 in the main dining room or MAD 4,000 in the lounge, per person, excluding drinks.",
+        "عشاء رأس السنة يوم 31 دجنبر من ثمانية أطباق، بسعر 3500 درهم للشخص في القاعة الرئيسية أو 4000 درهم في اللاونج، دون المشروبات.",
+        "Cena de Nochevieja de ocho pases el 31 de diciembre: 3.500 MAD por persona en el comedor o 4.000 MAD en el lounge, bebidas aparte."
+      ],
+      "image": "https://www.palaisjadmahal.com/images/spectacle-hero/ambiance.webp",
+      "imageAlt": [
+        "Photo de la scène du Palais Jad Mahal",
+        "Venue photo of Palais Jad Mahal’s stage",
+        "صورة لمسرح قصر جاد محل",
+        "Foto del escenario del Palais Jad Mahal"
+      ],
+      "imageSource": "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+      "sourceUrls": [
+        "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "organizerName": "Palais Jad Mahal",
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu du 31 décembre commence par une coupe de champagne puis enchaîne saumon mariné, noix de Saint-Jacques, turbot aux langoustines et truffe, fromage et dessert aux fruits rouges. C’est une formule imposée, distincte des trois menus de fêtes proposés dès le 25 décembre.",
+            "Le Palais Jad Mahal est une adresse de dîner-spectacle avec salle principale et bar lounge. Choisissez l’espace à la réservation et demandez directement les horaires précis du réveillon et les éventuelles adaptations du menu."
+          ],
+          [
+            "The December 31 menu starts with champagne, then moves through salmon, scallops, turbot with langoustines and truffle, cheese, and a berry dessert. It is a set menu, separate from the three holiday menus introduced December 25.",
+            "The venue combines dining and entertainment, with a choice of main dining room or lounge. Confirm specific arrival time and dietary adaptations when booking."
+          ],
+          [
+            "تبدأ القائمة بكأس شامبانيا، ثم سمك السلمون المتبل والمحار والتوربو مع القشريات والكمأة، فالجبن وتحلية بالفواكه الحمراء. هذه قائمة موحدة تختلف عن قوائم الأعياد الثلاث المتاحة منذ 25 دجنبر.",
+            "يجمع المطعم بين العشاء والعروض، مع اختيار القاعة الرئيسية أو اللاونج. عند الحجز، استفسر عن موعد الوصول وإمكانية تكييف القائمة مع نظامك الغذائي."
+          ],
+          [
+            "La cena empieza con champán y continúa con salmón marinado, vieiras, rodaballo con cigalas y trufa, queso y postre de frutos rojos. Es un menú cerrado, diferente de los tres menús festivos disponibles desde el 25 de diciembre.",
+            "El establecimiento combina gastronomía y espectáculo, con comedor principal y lounge. Confirma la hora de llegada y las posibles adaptaciones alimentarias al reservar."
+          ]
+        ]
+      },
+      "reviewed": "2026-12-25",
+      "imageIllustrative": true,
+      "lowPrice": 3500,
+      "currency": "MAD"
+    },
+    {
+      "id": "comptoir-darna-nye-2027",
+      "venue": "comptoir",
+      "title": [
+        "Réveillon 2027 : dîner et spectacle",
+        "New Year’s Eve Dinner and Show",
+        "عشاء وعروض ليلة رأس السنة 2027",
+        "Cena y espectáculo de Nochevieja 2027"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dinner and celebration",
+        "عشاء وسهرة",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.comptoirmarrakech.com/events",
+      "description": [
+        "Le 31 décembre, dîner-spectacle avec musiciens, danseuses et DJ. Menu à 3 500 MAD par personne, boissons en supplément. Accès à partir de 14 ans.",
+        "December 31 dinner and show with traditional musicians, dancers, and DJs. Set menu: MAD 3,500 per person, excluding drinks. Ages 14 and up.",
+        "عشاء وعروض يوم 31 دجنبر بمشاركة موسيقيين وراقصات ودي جي. القائمة بـ3500 درهم للشخص دون المشروبات. الدخول ابتداء من 14 سنة.",
+        "Cena y espectáculo el 31 de diciembre con músicos tradicionales, bailarinas y DJ. Menú de 3.500 MAD por persona, bebidas aparte. A partir de 14 años."
+      ],
+      "image": "https://www.comptoirmarrakech.com/storage/blogs/October2026/VnFmEFX6z6wr7ZnnVBWh.jpg",
+      "imageAlt": [
+        "Visuel officiel du réveillon Comptoir Darna",
+        "Official New Year’s Eve promotional image from Comptoir Darna",
+        "صورة الإعلان الرسمي لرأس السنة في Comptoir Darna",
+        "Imagen oficial de Nochevieja de Comptoir Darna"
+      ],
+      "imageSource": "https://www.comptoirmarrakech.com/reveillon-nouvel-an-2027-a-marrakech-diner-spectacle-au-comptoir-darna.html",
+      "sourceUrls": [
+        "https://www.comptoirmarrakech.com/events",
+        "https://www.comptoirmarrakech.com/reveillon-nouvel-an-2027-a-marrakech-diner-spectacle-au-comptoir-darna.html"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "organizerName": "Comptoir Darna",
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner commence par du champagne et des bouchées, suivis de foie gras, de raviolis au homard de Dakhla, d’un filet de bœuf aux morilles et d’un dessert au chocolat. Les artistes se succèdent pendant le repas, puis la soirée se poursuit avec les DJ.",
+            "Ce format convient à un groupe d’amis ou à un couple souhaitant dîner et danser au même endroit. Le règlement confirme la réservation ; le restaurant n’annonce plus de remboursement après le 24 décembre. Tenue smart casual, sans vêtements de sport, shorts ou tongs."
+          ],
+          [
+            "The fixed dinner includes a champagne welcome, foie gras, Dakhla lobster dumplings, beef with morels, and a chocolate dessert. Performers are part of the dinner, followed by DJs as the celebration continues.",
+            "This suits couples or groups looking for dinner and nightlife in one venue. Payment confirms the reservation; the restaurant’s published cancellation deadline has passed. Smart casual dress is required, with no sportswear, shorts, or flip-flops."
+          ],
+          [
+            "تشمل القائمة استقبالاً بالشامبانيا ومقبلات، ثم كبد الإوز ورافيولي الكركند من الداخلة ولحم البقر بالفطر وتحلية بالشوكولاتة. ترافق العروض العشاء وتستمر السهرة مع الدي جي.",
+            "يناسب هذا البرنامج الأزواج ومجموعات الأصدقاء الراغبين في العشاء والرقص في مكان واحد. يتأكد الحجز بعد الأداء، وقد انتهت مهلة الإلغاء المعلنة يوم 24 دجنبر. يطلب المكان لباساً أنيقاً غير رسمي دون ملابس رياضية أو سراويل قصيرة أو صنادل شاطئية."
+          ],
+          [
+            "El menú reúne una bienvenida con champán, foie gras, empanadillas de bogavante de Dajla, solomillo con colmenillas y postre de chocolate. Los artistas acompañan la cena y después continúa la música con DJ.",
+            "Es una opción para parejas y grupos de amigos que quieren cenar y bailar sin cambiar de local. El pago confirma la reserva y el plazo de cancelación anunciado ya ha pasado. Se exige vestimenta elegante informal, sin ropa deportiva, pantalones cortos ni chanclas."
+          ]
+        ]
+      },
+      "reviewed": "2026-12-25",
+      "lowPrice": 3500,
+      "currency": "MAD"
+    },
+    {
+      "id": "nobu-restaurant-marrakech-nye-2027",
+      "venue": "nobu-rest",
+      "title": [
+        "Nobu Noir : réveillon 2027",
+        "Nobu Noir: New Year’s Eve",
+        "نوبو نوار: ليلة رأس السنة 2027",
+        "Nobu Noir: Nochevieja 2027"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dinner and celebration",
+        "عشاء وسهرة",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.nobuhotels.com/marrakech/new-years-eve/",
+      "description": [
+        "Le 31 décembre, menu omakase classique ou végétarien à 4 500 MAD par adulte, avec chanteurs, danseurs, percussionniste et DJ.",
+        "On December 31, choose a classic or vegetarian omakase at MAD 4,500 per adult, with live vocals, dancers, percussion, and a DJ.",
+        "يوم 31 دجنبر، عشاء أوماكاسي كلاسيكي أو نباتي بـ4500 درهم للبالغ، مع غناء ورقص وإيقاعات حية ودي جي.",
+        "El 31 de diciembre, omakase clásico o vegetariano por 4.500 MAD por adulto, con cantantes, bailarines, percusión y DJ."
+      ],
+      "image": "https://www.nobuhotels.com/marrakech/content/uploads/2026/09/Nobu-Restaurant-1.png",
+      "imageAlt": [
+        "Visuel officiel du réveillon Nobu Restaurant Marrakech",
+        "Official New Year’s Eve promotional image from Nobu Restaurant Marrakech",
+        "صورة الإعلان الرسمي لرأس السنة في Nobu Restaurant Marrakech",
+        "Imagen oficial de Nochevieja de Nobu Restaurant Marrakech"
+      ],
+      "imageSource": "https://www.nobuhotels.com/marrakech/new-years-eve/",
+      "sourceUrls": [
+        "https://www.nobuhotels.com/marrakech/new-years-eve/",
+        "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nobu-restau-2027.pdf"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "organizerName": "Nobu Restaurant Marrakech",
+      "detail": {
+        "paragraphs": [
+          [
+            "Le restaurant japonais propose notamment crabe et caviar, sashimi, nigiri, turbot et wagyu. Le menu végétarien repose sur légumes, sushi végétarien, champignons et céleri-rave à la truffe. Les deux menus adultes sont au même tarif, hors boissons.",
+            "Un menu enfant est proposé à 1 500 MAD, hors boissons, avec tacos de poisson et plat chaud au choix. L’accord de vins est affiché à 750 MAD par personne. Le spectacle évolue au fil du dîner jusqu’à la fête de minuit ; c’est le restaurant principal de Nobu, et non le rooftop."
+          ],
+          [
+            "The Japanese-style tasting menu includes crab and caviar, sashimi, nigiri, turbot, and wagyu. The vegetarian alternative focuses on vegetables, vegetarian sushi, mushrooms, and truffled celeriac. Both adult menus cost the same, excluding drinks.",
+            "A kids’ omakase costs MAD 1,500 excluding drinks, and the optional wine pairing is MAD 750 per person. Live performances build toward midnight. This is the main Nobu restaurant, separate from the rooftop celebration."
+          ],
+          [
+            "تتضمن القائمة اليابانية سلطعوناً وكافيار وساشيمي ونيغيري وتوربو ولحم واغيو. وتقدم القائمة النباتية الخضر والسوشي النباتي والفطر والكرفس بالكمأة. سعر القائمتين واحد ولا يشمل المشروبات.",
+            "توجد قائمة للأطفال بـ1500 درهم دون المشروبات، وخيار النبيذ المصاحب بـ750 درهماً للشخص. تتدرج العروض حتى احتفال منتصف الليل. هذه السهرة في المطعم الرئيسي لنوبو وليست فوق السطح."
+          ],
+          [
+            "El menú japonés incluye cangrejo con caviar, sashimi, nigiri, rodaballo y wagyu. La alternativa vegetariana combina verduras, sushi vegetal, setas y apionabo con trufa. Ambos menús de adulto cuestan lo mismo, bebidas aparte.",
+            "El menú infantil cuesta 1.500 MAD sin bebidas y el maridaje opcional de vinos, 750 MAD por persona. Las actuaciones acompañan la cena hasta medianoche. Es el restaurante principal de Nobu, distinto de la fiesta en la azotea."
+          ]
+        ]
+      },
+      "reviewed": "2026-12-25"
+    },
+    {
+      "id": "rooftop-garden-nobu-nye-2027",
+      "venue": "nobu-roof",
+      "title": [
+        "Les 1001 Nuits : réveillon 2027",
+        "1001 Nights: New Year’s Eve",
+        "ألف ليلة وليلة: رأس السنة 2027",
+        "Las mil y una noches: Nochevieja 2027"
+      ],
+      "artist": [
+        "Dîner et soirée",
+        "Dinner and celebration",
+        "عشاء وسهرة",
+        "Cena y celebración"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.nobuhotels.com/marrakech/new-years-eve/",
+      "description": [
+        "Dîner panoramique du 31 décembre, avec danse, percussions et DJ. Menu adulte classique ou végétarien à 4 500 MAD hors boissons ; tenue noire et or.",
+        "December 31 rooftop dinner with dancing, percussion, and a DJ. Standard or vegetarian adult menu: MAD 4,500 excluding drinks. Black-and-gold dress code.",
+        "عشاء بانورامي يوم 31 دجنبر مع رقص وإيقاعات ودي جي. القائمة العادية أو النباتية للبالغين بـ4500 درهم دون المشروبات، واللباس بالأسود والذهبي.",
+        "Cena en la azotea el 31 de diciembre con danza, percusión y DJ. Menú adulto clásico o vegetariano por 4.500 MAD, bebidas aparte. Vestimenta negra y dorada."
+      ],
+      "image": "https://www.nobuhotels.com/marrakech/content/uploads/2026/09/Rooftop-1.png",
+      "imageAlt": [
+        "Visuel officiel du réveillon Rooftop Garden Nobu",
+        "Official New Year’s Eve promotional image from Rooftop Garden Nobu",
+        "صورة الإعلان الرسمي لرأس السنة في Rooftop Garden Nobu",
+        "Imagen oficial de Nochevieja de Rooftop Garden Nobu"
+      ],
+      "imageSource": "https://www.nobuhotels.com/marrakech/new-years-eve/",
+      "sourceUrls": [
+        "https://www.nobuhotels.com/marrakech/new-years-eve/",
+        "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nye-rooftop-2027.pdf"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "organizerName": "Rooftop Garden Nobu",
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu gastronomique comprend langoustine, Saint-Jacques, bar du Chili, bœuf Angus et dessert au chocolat. L’option végétarienne mise sur champignons, tofu, aubergine et asperges. La brochure affiche aussi un menu de tapas à 1 900 MAD et un menu enfant à 800 MAD hors boissons.",
+            "Le spectacle annoncé associe danse, darbuka, percussions, DJ et performance de feu. Le cadre est celui du rooftop de l’hôtel, avec vue sur Marrakech, à distinguer du restaurant Nobu en bas. Demandez les conditions des différentes formules et confirmez votre table."
+          ],
+          [
+            "The festive menu includes langoustine, scallops, Chilean sea bass, Angus beef, and chocolate dessert. The vegetarian menu features mushrooms, tofu, eggplant, and asparagus. The brochure also lists a MAD 1,900 tapas menu and a MAD 800 kids’ menu excluding drinks.",
+            "The program combines dance, darbuka, percussion, DJ music, and a fire performance. The setting is the hotel’s rooftop with city views, separate from the downstairs Nobu restaurant. Confirm the conditions for the different menus and reserve your table."
+          ],
+          [
+            "تشمل القائمة القشريات والمحار وسمك البار التشيلي ولحم أنغوس وتحلية بالشوكولاتة. وتضم القائمة النباتية الفطر والتوفو والباذنجان والهليون. يعلن البرنامج أيضاً عن قائمة تاباس بـ1900 درهم وقائمة أطفال بـ800 درهم دون المشروبات.",
+            "تجمع العروض بين الرقص والدربوكة والإيقاعات والدي جي وعرض النار. السهرة على سطح الفندق المطل على مراكش، وليست في مطعم نوبو بالطابق الأرضي. تحقق من شروط كل قائمة قبل حجز الطاولة."
+          ],
+          [
+            "El menú reúne cigala, vieiras, lubina chilena, carne Angus y postre de chocolate. La alternativa vegetariana incluye setas, tofu, berenjena y espárragos. El programa también anuncia tapas por 1.900 MAD y menú infantil por 800 MAD sin bebidas.",
+            "El espectáculo incluye danza, darbuka, percusión, DJ y una actuación con fuego. Se celebra en la azotea del hotel, con vistas a Marrakech, no en el restaurante Nobu de la planta baja. Consulta las condiciones de cada menú antes de reservar."
+          ]
+        ]
+      },
+      "reviewed": "2026-12-25"
     }
   ],
   "sources": [
@@ -2006,6 +2322,12 @@
     "https://www.decoactuelle.ma/abdelmalek-berhiss-linfiniment-petit-pour-peindre-linfini/",
     "https://ma.linkedin.com/in/yassine-soussi-temli-7740147",
     "https://shoplalla.com/",
-    "https://www.instagram.com/p/Dg5UEu4kc_g/"
+    "https://www.instagram.com/p/Dg5UEu4kc_g/",
+    "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+    "https://www.comptoirmarrakech.com/events",
+    "https://www.comptoirmarrakech.com/reveillon-nouvel-an-2027-a-marrakech-diner-spectacle-au-comptoir-darna.html",
+    "https://www.nobuhotels.com/marrakech/new-years-eve/",
+    "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nobu-restau-2027.pdf",
+    "https://www.nobuhotels.com/marrakech/content/uploads/2026/10/brochure-nye-rooftop-2027.pdf"
   ]
 }
