@@ -3947,6 +3947,103 @@
       "gaps": [
         "No unconditional public opening hours, capacities or venue hire prices assumed; shared hotel reservations contact, event-specific ticket links in calendar. Building point from public official named plus code."
       ]
+    },
+    {
+      "name": "Pestana CR7 Marrakech",
+      "slug": "pestana-cr7-marrakech",
+      "sourceUrls": [
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+        "https://m-avenue.ma/en/experience-m-avenue-/pestana-cr7-marrakech/",
+        "https://www.pestana.com/en/morocco/marrakech",
+        "https://www.pestana.com/en/help-center/hotel-contacts",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech",
+        "https://m-avenue.ma/en/plan/",
+        "https://www.pestanagroup.com/wp-content/uploads/2019/09/Consolidated-Annual-Report-2022.pdf#page=76",
+        "https://arihmarrakechsafi.com/hotel/cr7-pestana/",
+        "https://www.booking.com/hotel/ma/pestana-cr7-marrakech.fr.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "Owner group report calls this a four-star hotel; current booking provider corroborates. No government certificate independently checked. No room rates or public pool access assumed. Official site's JSON-LD coordinates conflict with named M Avenue location; property reference pin only."
+      ]
+    },
+    {
+      "name": "Inverse by CR7 Marrakech",
+      "slug": "inverse-by-cr7-marrakech",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/cafes-et-restaurants/inverse-by-cr7/",
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech",
+        "https://m-avenue.ma/en/plan/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No guaranteed broadcast of a particular fixture, current cover charge or table availability. Not a nightclub."
+      ]
+    },
+    {
+      "name": "MESA – Brasserie Portugaise",
+      "slug": "mesa-brasserie-portugaise",
+      "sourceUrls": [
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+        "https://m-avenue.ma/en/experience-m-avenue-/pestana-cr7-marrakech/",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No fixed menu pricing or non-guest access policy confirmed."
+      ]
+    },
+    {
+      "name": "M’Art Studio Marrakech",
+      "slug": "mart-studio-marrakech",
+      "sourceUrls": [
+        "https://m-artstudio.ma/",
+        "https://m-artstudio.ma/contact/",
+        "https://m-artstudio.ma/a-propos/",
+        "https://m-artstudio.ma/pole-creatif/",
+        "https://m-artstudio.ma/pole-scene/",
+        "https://m-artstudio.ma/workshop/",
+        "https://m-avenue.ma/en/experience-m-avenue-/m-art-studio/",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No current individual class dates, pricing, availability or unattended childcare assumed."
+      ]
+    },
+    {
+      "name": "La Grande Récré M Avenue",
+      "slug": "la-grande-recre-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/shopping-lifestyle/la-grande-recre/",
+        "https://m-avenue.ma/en/plan/",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No direct branch phone, hours or inventory confirmed."
+      ]
+    },
+    {
+      "name": "Atelier 44 M Avenue",
+      "slug": "atelier-44-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/shopping-lifestyle/atelier-44/",
+        "https://m-avenue.ma/en/plan/",
+        "https://www.golfdumaroc.com/bien-%C3%AAtre/nouvelle-adresse-pour-l-atelier-44-marrakech.html",
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-25",
+      "gaps": [
+        "No verified direct branch phone, opening hours, product inventory or appointments."
+      ]
     }
   ]
 }

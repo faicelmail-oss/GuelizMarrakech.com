@@ -42,7 +42,7 @@ def traditional(d):
  return bool(re.search(r'\b(?:caftans?|takchitas?|djellabas?|jabadors?|gandouras?)\b',normalized(d.get('profileServices',[''])[0])))
 def cuisines(d):
  t=d['type'];text=normalized(d.get('profileServices',[''])[0]);out=set()
- for key,pattern in {'moroccan':r'marocain', 'french':r'francais', 'italian':r'italien','spanish':r'espagnol','lebanese':r'libanais', 'mediterranean':r'mediterrane', 'japanese':r'japonais', 'turkish':r'turqu|turc','vietnamese':r'vietnamien','australian':r'australien'}.items():
+ for key,pattern in {'moroccan':r'marocain', 'french':r'francais', 'italian':r'italien','spanish':r'espagnol','portuguese':r'portugais','lebanese':r'libanais', 'mediterranean':r'mediterrane', 'japanese':r'japonais', 'turkish':r'turqu|turc','vietnamese':r'vietnamien','australian':r'australien'}.items():
   if t==key or re.search(pattern,text):out.add(key)
  if t in {'brasserie','bistrot','french'} and 'francais' in text:out.add('french')
  return out
