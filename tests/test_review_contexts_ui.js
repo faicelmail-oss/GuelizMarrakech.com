@@ -36,13 +36,14 @@ function questions(d){return d.querySelectorAll('select').filter(x=>x.name?.star
 function question(d,id){const el=questions(d).find(x=>x.name==='quality-'+id);assert(el,'missing '+id);return el}
 (async()=>{
  let f=fixture('en');await f.review.open({slug:'al-fassia-gueliz'});assert.equal(f.requested,'/assets/review-schema.json?v=6');let d=f.dialog;
+ assert.equal(d.querySelector('h2').textContent,tax.places['al-fassia-gueliz'].name);assert(d.querySelector('.review-studio-header'));assert.equal(d.querySelector('.review-star-number').textContent,'–');
  assert.equal(d.querySelectorAll('.review-star-main').length,1);assert.equal(d.querySelector('.review-star-main').querySelectorAll('button').length,5);
  assert.equal(d.querySelectorAll('.review-star-aspect-row').length,6);
  assert(!/I recommend|Mixed experience|What was the occasion/.test(d.textContent));
  assert(d.textContent.includes('Food'));assert(d.textContent.includes('Service'));assert(d.textContent.includes('Atmosphere'));assert(d.textContent.includes('Add photos')||d.textContent.includes('Choose photos'));
  const chosen={service_speed:'slow',staff_friendliness:'friendly',music_volume:'no_music',seating:'comfortable',booking_ease:'not_applicable'};
  for(const [k,v] of Object.entries(chosen)){const e=question(d,k);assert(e.children.find(o=>o.value===v),k+' '+v);e.value=v;await e.fire('change')}
- await d.querySelector('.review-star-main').querySelectorAll('button')[4].click();
+ await d.querySelector('.review-star-main').querySelectorAll('button')[4].click();assert.equal(d.querySelector('.review-star-number').textContent,'5');assert.equal(d.querySelector('.review-star-feedback').textContent,'Excellent');
  const aspects=d.querySelectorAll('.review-star-aspect-row');
  await aspects[0].querySelectorAll('button')[3].click();await aspects[1].querySelectorAll('button')[4].click();
  const consensus=d.querySelectorAll('input').find(x=>x.type==='checkbox'&&!x.parent.hidden);consensus.checked=true;await consensus.fire('change');

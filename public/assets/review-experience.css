@@ -104,3 +104,77 @@
 .review-dialog .review-char-count{display:block;text-align:end;font-size:.76rem;color:#656c66}
 @media(max-width:430px){.review-dialog .review-star-button{min-width:28px;width:29px;height:40px;padding:2px}.review-star-buttons{gap:1px}.review-star-aspect-label{font-size:.85rem}.review-star-aspect-row{gap:5px}}
 @media(prefers-reduced-motion:reduce){.review-star-button svg{transition:none}}
+
+/* The Guéliz review studio: a distinct editorial identity, with the place in the foreground. */
+.community-dialog.review-dialog.review-studio{width:min(700px,calc(100vw - 28px));padding:0;max-height:calc(100dvh - 26px);border:0;border-radius:12px;background:#fff;color:#172321;isolation:isolate;text-align:start}
+.review-studio .review-studio-header{position:relative;background:#152523;color:#fff;padding:22px 32px 26px;overflow:hidden;text-align:start}
+.review-studio .review-studio-header:after{content:'';position:absolute;inset:auto 0 0;height:4px;background:#f04d37}
+.review-studio-mast{display:flex;align-items:center;gap:15px;margin-bottom:27px;padding-inline-end:42px}
+.review-studio .review-brand{margin:0;flex:none}
+.review-studio .review-word{color:#fff;font-size:26px;font-weight:850}
+.review-studio .review-dot{color:#f04d37;font-size:28px}
+.review-studio-eyebrow{font-size:10px;font-weight:800;letter-spacing:.13em;color:#d4dfd9;padding-inline-start:15px;border-inline-start:1px solid #6c7d73;line-height:1.45}
+.review-studio .close{color:#fff;background:transparent;border:1px solid #64746c;inset-block-start:18px;inset-inline-end:21px;width:36px;height:36px;font-size:24px;line-height:1}
+.review-studio .close:hover{background:#324740}
+.review-studio-identity{min-width:0;padding-inline-start:15px;border-inline-start:3px solid #f04d37}
+.review-studio-kicker{display:block;color:#cedad2;font-size:12px;font-weight:700;letter-spacing:.035em;margin-bottom:5px}
+.review-studio .review-studio-header h2{color:#fff;font-size:clamp(29px,5.5vw,43px);font-weight:850;line-height:1.08;letter-spacing:-.043em;margin:0 0 10px;text-wrap:balance;overflow-wrap:anywhere;outline:none}
+.review-studio-location{font-size:10px;display:block;font-weight:750;letter-spacing:.12em;color:#cad5cd}
+.review-studio .review-form{padding:26px 32px 24px;gap:24px}
+.review-studio .review-overall-rating{border-bottom:1px solid #dde1dc;text-align:start;padding:0 0 22px;margin:0;min-width:0}
+.review-studio .review-overall-rating legend{width:auto;text-align:start;font:inherit;font-weight:800;font-size:19px;letter-spacing:-.025em;color:#192725;margin:0 0 10px}
+.review-studio .review-star-main{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-items:stretch;gap:16px}
+.review-studio-scale{display:grid;gap:7px;min-width:0}
+.review-studio .review-star-main .review-star-buttons{justify-content:flex-start;gap:5px}
+.review-studio .review-star-main .review-star-button{width:clamp(35px,10vw,54px);height:48px;min-width:0;padding:2px;transition:transform .17s ease}
+.review-studio .review-star-main .review-star-button:hover{transform:translateY(-2px)}
+.review-studio .review-star-main .review-star-button:active{transform:scale(.91)}
+.review-studio .review-star-main .review-star-feedback{font-size:13px;font-weight:650;color:#5a645e;min-height:1.5em}
+.review-star-score{display:flex;align-items:baseline;gap:5px;direction:ltr;color:#55625a;align-self:start;white-space:nowrap;letter-spacing:-.045em;padding-top:1px}
+.review-star-number{font-variant-numeric:tabular-nums;font-size:51px;font-weight:850;line-height:1;color:#9da69f}
+.review-star-score.has-rating .review-star-number{color:#192725}
+.review-star-score small{font-size:16px;font-weight:700;letter-spacing:-.02em;color:#657168}
+.review-studio .review-star-button.is-filled svg{fill:#f4b52f;stroke:#bf801a}
+.review-studio .review-field textarea{border:1px solid #c9d1c9;border-radius:7px;padding:13px 15px;min-height:111px;font-size:15px;line-height:1.55}
+.review-studio-section-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;width:100%;margin-bottom:6px;color:#192725}
+.review-studio-section-head strong,.review-studio .review-section-title{font-size:18px;font-weight:800;letter-spacing:-.023em;line-height:1.3;margin:0}
+.review-studio-optional{color:#626c65;font-size:11px;font-weight:600;white-space:nowrap;letter-spacing:0}
+.review-studio .review-attachment-panel{border:0;border-top:1px solid #dfe3dd;padding:11px 0 0;border-radius:0}
+.review-studio .review-attachment-panel legend{padding:0 10px 0 0;font-size:18px;font-weight:800;letter-spacing:-.025em;margin:0;color:#192725}
+.review-studio .review-photo-picker{min-height:45px;padding:10px 16px;border:1px solid #b7c4b8;border-radius:5px;color:#1b3c33;font-size:14px}
+.review-studio .review-star-aspects{padding-top:17px;border-top:1px solid #dce1dc}
+.review-studio .review-secondary{font-size:13px;line-height:1.47;color:#626c65;margin:4px 0 10px}
+.review-studio .review-star-aspect-row{border-bottom:1px solid #e2e7e1;min-height:52px;padding:1px 0}
+.review-studio .review-star-aspect-label{font-size:15px;line-height:1.35;color:#24332b}
+.review-studio .review-extra-details{border:0;border-block:1px solid #dce1dc;padding:0;border-radius:0}
+.review-studio .review-extra-details summary{display:flex;align-items:center;gap:12px;list-style:none;padding:17px 0;color:#192725}
+.review-studio .review-extra-details summary::-webkit-details-marker{display:none}
+.review-studio .review-extra-details summary:after{content:'+';font-size:25px;line-height:1;font-weight:500;margin-inline-start:auto;color:#1f4940}
+.review-studio .review-extra-details[open] summary:after{content:'−'}
+.review-studio .review-extra-details summary strong{font-size:16px;font-weight:750;letter-spacing:-.02em}
+.review-studio .review-moderation-note{margin-top:-17px;font-size:12px}
+.review-studio .review-actions{margin-top:-10px}
+.review-studio .review-actions .review-btn.primary{width:100%;min-height:49px;color:white;background:#193c32;border:0;border-radius:6px;font-size:15px;font-weight:800;letter-spacing:.005em}
+.review-studio .review-actions .review-btn.primary:hover{background:#255246}
+.review-studio .review-feedback:empty{display:none}
+[dir=rtl] .review-studio .review-studio-header h2,[dir=rtl] .review-studio .review-studio-eyebrow,[dir=rtl] .review-studio .review-studio-kicker,[dir=rtl] .review-studio .review-studio-location{letter-spacing:0}
+@media(max-width:500px){
+ .community-dialog.review-dialog.review-studio{width:calc(100vw - 16px);max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);border-radius:11px}
+ .review-studio .review-studio-header{padding:20px 19px 24px}
+ .review-studio-mast{gap:10px;margin-bottom:22px;padding-inline-end:32px}
+ .review-studio-eyebrow{font-size:9px;padding-inline-start:10px;letter-spacing:.08em}
+ .review-studio .close{inset-inline-end:13px;inset-block-start:15px;width:32px;height:32px}
+ .review-studio .review-form{padding:21px 19px 24px;gap:20px}
+ .review-studio .review-overall-rating legend{font-size:18px;margin-bottom:6px}
+ .review-studio .review-star-main{gap:7px}
+ .review-studio .review-star-main .review-star-buttons{gap:1px}
+ .review-studio .review-star-main .review-star-button{width:clamp(30px,9vw,44px);height:43px}
+ .review-star-number{font-size:39px}
+ .review-star-score small{font-size:13px}
+ .review-studio .review-star-main .review-star-feedback{font-size:12px}
+ .review-studio .review-star-aspect-label{font-size:14px}
+ .review-studio .review-section-title,.review-studio-section-head strong{font-size:17px}
+ .review-studio .review-moderation-note{margin-top:-12px}
+}
+@media(max-width:340px){.review-studio .review-star-main .review-star-button{width:29px}.review-star-number{font-size:32px}.review-studio .review-star-aspect-row .review-star-button{width:26px;min-width:26px}.review-studio-eyebrow{letter-spacing:0}}
+@media(prefers-reduced-motion:reduce){.review-studio .review-star-main .review-star-button{transition:none}}
