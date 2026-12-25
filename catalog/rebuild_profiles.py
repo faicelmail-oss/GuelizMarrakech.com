@@ -49,7 +49,7 @@ def newprofile(d,l):
  if d.get('hoursNote'):htm=f'<p>{e(d["hoursNote"][j])}</p>'
  body=f'''<nav class="crumbs" aria-label="{u[24]}"><a href="{H[l]}">{u[23]}</a> / <a href="{route(l)}">{u[24]}</a> / <span>{e(name)}</span></nav>
  <div class="place-heading" data-place="{d['slug']}"><div><p class="place-type">{e(ty)}{nearby}</p><h1>{e(name)}</h1><p class="place-address">{e(address)}</p><div class="community-stat" id="community-stat" hidden></div></div><div class="contact-actions"><a class="action-main" href="{e(d['maps'])}" target="_blank" rel="noopener">{map_label}</a>{f'<a class="action-secondary" href="tel:{re.sub(r"[^+0-9]","",phone)}">{u[11]}</a>' if phone else ''}{f'<a class="action-secondary" href="{e(website)}" target="_blank" rel="noopener">{c[17]}</a>' if website else ''}</div></div>
- <div class="community-bar">{act('follow',c[0])}{act('like',c[1])}{act('share',c[2])}{act('review',c[3])}{act('photo',c[4])}<span class="live-status" id="community-status" role="status"></span></div>
+ <div class="community-bar">{act('like',c[1])}{act('share',c[2])}{act('review',c[3])}<span class="live-status" id="community-status" role="status"></span></div>
  <section id="photos" class="contributed-photos" hidden aria-label="{c[8]}"><h2>{c[8]}</h2><div id="community-gallery"></div></section>
  <nav class="section-nav" aria-label="{u[24]}">{''.join(f'<a href="#{i}">{e(t)}</a>' for i,t in nav)}</nav>
  <div class="info-columns"><div class="main-info">

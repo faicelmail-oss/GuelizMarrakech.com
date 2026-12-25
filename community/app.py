@@ -50,6 +50,7 @@ CREATE INDEX IF NOT EXISTS photos_place ON photos(place,status);
 CREATE INDEX IF NOT EXISTS reactions_place ON reactions(place,kind);
 CREATE TABLE IF NOT EXISTS attempt (key text NOT NULL,minute bigint NOT NULL,count int NOT NULL,PRIMARY KEY(key,minute));
 """
+from review_photos import SCHEMA as REVIEW_PHOTOS_SCHEMA, payload as attachment_payload, insert as attach_photos, AttachmentError
 from member_contributions import SCHEMA as MEMBER_CONTRIBUTION_SCHEMA, install as install_member_contributions
 from review_details import SCHEMA as REVIEW_DETAILS_SCHEMA, payload as review_payload, decode as decode_review, moderation_summary as review_summary, Invalid as InvalidReview
 from provider_auth import SCHEMA as PROVIDER_SCHEMA, enabled_methods, install as install_provider_auth
@@ -63,6 +64,7 @@ with db() as c:
  c.execute(SCHEMA)
  c.execute(MEMBER_CONTRIBUTION_SCHEMA)
  c.execute(REVIEW_DETAILS_SCHEMA)
+ c.execute(REVIEW_PHOTOS_SCHEMA)
  c.execute(PROVIDER_SCHEMA)
  c.execute(OWNER_SCHEMA)
  c.execute(OWNER_WORKSPACE_SCHEMA)
@@ -268,8 +270,9 @@ def account_portal(m):
  with db() as c:
   reactions=c.execute("SELECT place,kind FROM reactions WHERE member_id=%s UNION ALL SELECT place,'save' kind FROM saved_places WHERE member_id=%s ORDER BY place,kind",(m['id'],m['id'])).fetchall()
   reviews=c.execute("SELECT place,recommend,body,status,details,to_char(created,'YYYY-MM-DD') date FROM reviews WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
-  photos=c.execute("SELECT id,place,status,to_char(created,'YYYY-MM-DD') date FROM photos WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
+  photos=c.execute("SELECT id,place,status,review_attached,to_char(created,'YYYY-MM-DD') date FROM photos WHERE member_id=%s ORDER BY created DESC LIMIT 100",(m['id'],)).fetchall()
   providers=c.execute("SELECT provider FROM member_identity WHERE member_id=%s ORDER BY provider",(m['id'],)).fetchall()
+ for review in reviews:review['photos']=[{'id':x['id'],'status':x['status']} for x in photos if x['review_attached'] and x['place']==review['place']]
  places={}
  for r in reactions:
   if r['place'] in PLACES:
@@ -297,8 +300,11 @@ def place(p):
   mine={r['kind']:True for r in c.execute('SELECT kind FROM reactions WHERE place=%s AND member_id=%s',(p,m['id']))} if m else {}
   if m:mine['save']=bool(c.execute('SELECT 1 FROM saved_places WHERE place=%s AND member_id=%s',(p,m['id'])).fetchone())
   totals=c.execute("SELECT count(*) n,count(*) FILTER(WHERE recommend) positive FROM reviews WHERE place=%s AND status='approved'",(p,)).fetchone()
-  reviews=c.execute("SELECT m.name,r.recommend,r.body text,r.details, to_char(r.created,'YYYY-MM-DD') date FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.place=%s AND r.status='approved' ORDER BY r.created DESC LIMIT 50",(p,)).fetchall()
-  photos=c.execute("SELECT id FROM photos WHERE place=%s AND status='approved' ORDER BY created DESC LIMIT 40",(p,)).fetchall()
+  reviews=c.execute("SELECT r.member_id,m.name,r.recommend,r.body text,r.details, to_char(r.created,'YYYY-MM-DD') date FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.place=%s AND r.status='approved' ORDER BY r.created DESC LIMIT 50",(p,)).fetchall()
+  attached=c.execute("SELECT ph.id,ph.member_id FROM photos ph JOIN reviews r ON r.member_id=ph.member_id AND r.place=ph.place WHERE ph.place=%s AND ph.review_attached=true AND ph.status='approved' AND r.status='approved' ORDER BY ph.created",(p,)).fetchall()
+  for review in reviews:
+   mid=review.pop('member_id');review['photos']=[{'id':x['id']} for x in attached if x['member_id']==mid]
+  photos=c.execute("SELECT id FROM photos ph WHERE place=%s AND status='approved' AND (review_attached=false OR EXISTS(SELECT 1 FROM reviews r WHERE r.member_id=ph.member_id AND r.place=ph.place AND r.status='approved')) ORDER BY created DESC LIMIT 40",(p,)).fetchall()
  return jsonify(likes=counts.get('like',0),follows=counts.get('follow',0),mine=mine,reviewCount=totals['n'],percent=round(100*totals['positive']/totals['n']) if totals['n'] else None,reviews=[decode_review(r,p) for r in reviews],photos=photos)
 @app.post('/api/places/<p>/<kind>')
 @protected
@@ -316,9 +322,14 @@ def contribution(m,p,kind):
    removed=c.execute('DELETE FROM reactions WHERE member_id=%s AND place=%s AND kind=%s RETURNING kind',(m['id'],p,kind)).fetchone()
    if not removed:c.execute('INSERT INTO reactions VALUES(%s,%s,%s)',(m['id'],p,kind))
  elif kind=='review':
-  try:body,rec,details=review_payload(request.get_json(silent=True),p)
+  try:
+   data,images=attachment_payload();body,rec,details=review_payload(data,p)
+   if images and not rate('photo:'+str(m['id']),5):return fail('rate',429)
+   with db() as c:
+    c.execute("INSERT INTO reviews(member_id,place,recommend,body,revision,details) VALUES(%s,%s,%s,%s,%s,%s) ON CONFLICT(member_id,place) DO UPDATE SET body=EXCLUDED.body,recommend=EXCLUDED.recommend,status='pending',created=now(),revision=EXCLUDED.revision,details=EXCLUDED.details",(m['id'],p,rec,body,secrets.token_urlsafe(24),details))
+    attach_photos(c,m['id'],p,images)
   except InvalidReview:return fail('invalid')
-  with db() as c:c.execute("INSERT INTO reviews(member_id,place,recommend,body,revision,details) VALUES(%s,%s,%s,%s,%s,%s) ON CONFLICT(member_id,place) DO UPDATE SET body=EXCLUDED.body,recommend=EXCLUDED.recommend,status='pending',created=now(),revision=EXCLUDED.revision,details=EXCLUDED.details",(m['id'],p,rec,body,secrets.token_urlsafe(24),details))
+  except AttachmentError as e:return fail(e.code,e.status)
  elif kind=='photo':
   if not rate('photo:'+str(m['id']),5):return fail('rate',429)
   if request.form.get('rights')!='yes':return fail('rights_required')
@@ -341,7 +352,7 @@ def contribution(m,p,kind):
  return jsonify(ok=True)
 @app.get('/api/photos/<pid>')
 def photo(pid):
- with db() as c:r=c.execute("SELECT body FROM photos WHERE id=%s AND status='approved'",(pid,)).fetchone()
+ with db() as c:r=c.execute("SELECT body FROM photos ph WHERE id=%s AND status='approved' AND (review_attached=false OR EXISTS (SELECT 1 FROM reviews r WHERE r.member_id=ph.member_id AND r.place=ph.place AND r.status='approved'))",(pid,)).fetchone()
  if not r:return fail('not_found',404)
  return send_file(io.BytesIO(r['body']),mimetype='image/webp')
 @app.get('/healthz')

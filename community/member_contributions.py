@@ -6,6 +6,7 @@ import io
 import re
 import secrets
 from flask import request, jsonify, send_file
+from review_photos import payload as attachment_payload, insert as attach_photos, AttachmentError
 from review_details import payload as review_payload, decode as decode_review, Invalid as InvalidReview
 
 # Existing reviews keep their data; all new/revised reviews receive a fresh nonce.
@@ -25,11 +26,15 @@ def install(app, db, protected, fail, rate, PLACES):
  def edit_review(m,p):
   if not valid_place(p):return fail('not_found',404)
   if not own_mutation(m):return fail('rate',429)
-  try:body,rec,details=review_payload(request.get_json(silent=True),p)
+  try:
+   data,images=attachment_payload();body,rec,details=review_payload(data,p)
+   if images and not rate('photo:'+str(m['id']),5):return fail('rate',429)
+   with db() as c:
+    row=c.execute("UPDATE reviews SET body=%s,recommend=%s,status='pending',created=now(),revision=%s,details=%s WHERE member_id=%s AND place=%s RETURNING body,recommend,status,details,to_char(created,'YYYY-MM-DD') date",(body,rec,secrets.token_urlsafe(24),details,m['id'],p)).fetchone()
+    if not row:return fail('not_found',404)
+    attach_photos(c,m['id'],p,images)
   except InvalidReview:return fail('invalid')
-  with db() as c:
-   row=c.execute("UPDATE reviews SET body=%s,recommend=%s,status='pending',created=now(),revision=%s,details=%s WHERE member_id=%s AND place=%s RETURNING body,recommend,status,details,to_char(created,'YYYY-MM-DD') date",(body,rec,secrets.token_urlsafe(24),details,m['id'],p)).fetchone()
-  if not row:return fail('not_found',404)
+  except AttachmentError as e:return fail(e.code,e.status)
   return jsonify(ok=True,review=dict(decode_review(row,p),slug=p,name=PLACES[p]))
 
  @app.post('/api/me/reviews/<p>/delete')
@@ -40,6 +45,7 @@ def install(app, db, protected, fail, rate, PLACES):
   if not own_mutation(m):return fail('rate',429)
   with db() as c:
    row=c.execute('DELETE FROM reviews WHERE member_id=%s AND place=%s RETURNING place',(m['id'],p)).fetchone()
+   if row:c.execute('DELETE FROM photos WHERE member_id=%s AND place=%s AND review_attached=true',(m['id'],p))
   if not row:return fail('not_found',404)
   return jsonify(ok=True)
 

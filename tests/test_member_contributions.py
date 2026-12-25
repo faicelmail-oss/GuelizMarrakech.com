@@ -1,5 +1,6 @@
 """Run against actual Flask app routes, local SQLite adapter only; no live writes."""
-import os,re,sys,sqlite3,tempfile,shutil,unittest
+import os,re,sys,sqlite3,tempfile,shutil,unittest,io,json
+from PIL import Image
 from pathlib import Path
 from datetime import datetime
 from unittest.mock import patch
@@ -16,12 +17,12 @@ DB=ROOT/'member.sqlite'
 ORIGIN='https://guelizmarrakech.com'
 class Conn:
  def __init__(self):
-  self.c=sqlite3.connect(DB);self.c.row_factory=lambda c,r:dict(zip([x[0] for x in c.description],r));self.c.create_function('now',0,lambda:datetime.now().isoformat());self.c.create_function('to_char',2,lambda v,_:v[:10]);self.c.execute('PRAGMA foreign_keys=ON')
+  self.c=sqlite3.connect(DB);self.c.row_factory=lambda c,r:dict(zip([x[0] for x in c.description],r));self.c.create_function('octet_length',1,lambda b:len(b));self.c.create_function('now',0,lambda:datetime.now().isoformat());self.c.create_function('to_char',2,lambda v,_:v[:10]);self.c.execute('PRAGMA foreign_keys=ON')
  def __enter__(self):return self
  def __exit__(self,typ,val,tb):
   self.c.rollback() if typ else self.c.commit();self.c.close()
  def execute(self,q,args=()):
-  if 'pg_advisory_xact_lock' in q or 'CREATE TABLE IF NOT EXISTS' in q or q.startswith('ALTER TABLE reviews ADD COLUMN'):return self.c.execute('SELECT 1')
+  if 'pg_advisory_xact_lock' in q or 'CREATE TABLE IF NOT EXISTS' in q or q.startswith(('ALTER TABLE reviews ADD COLUMN','ALTER TABLE photos ADD COLUMN')):return self.c.execute('SELECT 1')
   q=q.replace('%s','?').replace(' FOR UPDATE','')
   return self.c.execute(q,args)
 
@@ -30,7 +31,7 @@ def init():
   c.executescript('''
   CREATE TABLE member(id INTEGER PRIMARY KEY,name TEXT,email TEXT,username TEXT,password TEXT,session_version INTEGER DEFAULT 0,verified BOOLEAN);
   CREATE TABLE reviews(member_id INTEGER,place TEXT,recommend BOOLEAN,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,revision TEXT DEFAULT '',details TEXT NOT NULL DEFAULT '{}',PRIMARY KEY(member_id,place));
-  CREATE TABLE photos(id TEXT PRIMARY KEY,member_id INTEGER,place TEXT,body BLOB,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
+  CREATE TABLE photos(id TEXT PRIMARY KEY,member_id INTEGER,place TEXT,body BLOB,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,review_attached BOOLEAN NOT NULL DEFAULT false);
   CREATE TABLE saved_places(member_id INTEGER,place TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(member_id,place));
   CREATE TABLE reactions(member_id INTEGER,place TEXT,kind TEXT,PRIMARY KEY(member_id,place,kind));
   CREATE TABLE corrections(id INTEGER PRIMARY KEY,place TEXT,lang TEXT,body TEXT,status TEXT,created TEXT);
@@ -105,6 +106,40 @@ class Tests(unittest.TestCase):
   self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/delete').status_code,200)
   self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
   created=post(self.a,'/api/places/'+SLUG+'/review',{'text':BODY,'recommend':'no','details':details});self.assertEqual(created.status_code,200);self.assertEqual(get(self.a,'/api/me/portal').json['reviews'][0]['details'],details);self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
+ def test_review_attachments_are_atomic_and_approved_only(self):
+  def up(client,path,rights='yes',count=2,broken=False):
+   def photo():
+    b=io.BytesIO()
+    if broken:b.write(b'not an image')
+    else:Image.new('RGB',(16,16),(130,90,60)).save(b,'JPEG')
+    b.seek(0);return b
+   return client.post(path,base_url=ORIGIN,data={'review':json.dumps({'text':NEW,'recommend':'yes'}),'rights':rights,'photos':[(photo(),f'test-{i}.jpg') for i in range(count)]},headers={'Origin':ORIGIN,'X-CSRF-Token':csrf(client)})
+  path='/api/places/'+SLUG+'/review'
+  self.assertEqual(up(self.a,path,rights='no').status_code,400)
+  self.assertEqual(up(self.a,path,count=5).status_code,400)
+  self.assertEqual(up(self.a,path,broken=True).status_code,400)
+  self.assertEqual(rows('SELECT count(*) n FROM photos WHERE review_attached=true')[0]['n'],0)
+  self.assertEqual(up(self.a,path).status_code,200)
+  private=get(self.a,'/api/me/portal').json['reviews'][0]
+  self.assertEqual(len(private['photos']),2)
+  self.assertEqual(get(self.b,'/api/me/portal').json['photos'],[])
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['reviews'],[])
+  photo_id=private['photos'][0]['id'];self.assertEqual(get(self.guest,'/api/photos/'+photo_id).status_code,404)
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'photo','status':'approved','id':photo_id}).status_code,303)
+  self.assertEqual(get(self.guest,'/api/photos/'+photo_id).status_code,404)
+  rev=rows('SELECT revision FROM reviews')[0]['revision']
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
+  public=get(self.guest,'/api/places/'+SLUG).json['reviews'][0]
+  self.assertEqual(public['photos'],[{'id':photo_id}]);self.assertNotIn('member_id',public)
+  self.assertEqual(get(self.guest,'/api/photos/'+photo_id).status_code,200)
+  fail=up(self.a,path,count=3);self.assertEqual(fail.status_code,400)
+  self.assertEqual(rows('SELECT status,revision FROM reviews')[0],{'status':'approved','revision':rev})
+  self.assertEqual(up(self.a,'/api/me/reviews/'+SLUG+'/edit',count=1).status_code,200)
+  self.assertEqual(get(self.guest,'/api/photos/'+photo_id).status_code,404)
+  self.assertEqual(post(self.a,'/api/me/reviews/'+SLUG+'/delete').status_code,200)
+  self.assertEqual(rows('SELECT count(*) n FROM photos WHERE review_attached=true')[0]['n'],0)
+  self.assertEqual(rows('SELECT count(*) n FROM photos WHERE review_attached=false')[0]['n'],1)
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)
