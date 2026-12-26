@@ -42,7 +42,7 @@ window.GuelizDistrict=(()=>{
  const attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a>';
  // The rendered map has its linked data credits immediately adjacent in the panel header.
  if(flat){L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,maxZoom:21}).addTo(map);}
- else{const im=L.imageOverlay('/assets/district-map.webp?v=extent1',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('load',()=>{geographyReady=true;render()});im.on('error',()=>{geographyReady=false;el.setAttribute('aria-label',el.dataset.unavailable);})}
+ else{const im=L.imageOverlay('/assets/district-map.webp?v=daylight1',b,{attribution,alt:'Guéliz — carte topographique stylisée',interactive:false}).addTo(map);im.on('load',()=>{geographyReady=true;render()});im.on('error',()=>{geographyReady=false;el.setAttribute('aria-label',el.dataset.unavailable);})}
  layer=L.layerGroup().addTo(map);map.on('zoomend',render);render();
  // The hero width changes after fonts/images and the scrollbar settle. Refit the exact
  // geographic image at its overview zoom, rather than preserving a stale pixel origin.

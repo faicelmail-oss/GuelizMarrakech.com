@@ -91,19 +91,19 @@ for way in root.findall('way'):
   elif tags.get('natural') in ['wood','water']:
    layers.setdefault('water' if tags['natural']=='water' else 'landcover',[]).append(({'class':tags['natural']},poly,3))
 print({k:len(v) for k,v in layers.items()})
-im=Image.new('RGB',(W,H),'#e9d8bd');draw=ImageDraw.Draw(im)
-# Warm rose-toned city blocks with parks and genuine mapped greenery.
+im=Image.new('RGB',(W,H),'#e9eeed');draw=ImageDraw.Draw(im)
+# Bright neutral city blocks with green parks and genuine mapped greenery.
 for name in ['landuse','landcover','park','water']:
  for p,poly,t in layers.get(name,[]):
   if t!=3:continue
   cl=p.get('class','');color=None
-  if name=='park' or cl in ['grass','park','garden','pitch','recreation_ground']:color='#a7c893'
-  elif cl in ['wood','forest']:color='#92b37d'
-  elif cl in ['cemetery']:color='#b7cba0'
-  elif cl in ['residential','commercial','retail']:color='#eddac3'
-  elif cl in ['school','hospital','university']:color='#e5cdb1'
-  elif name=='water':color='#9acbc8'
-  if color:draw.polygon(poly,fill=color,outline='#c2baa4' if color=='#eddac3' else color)
+  if name=='park' or cl in ['grass','park','garden','pitch','recreation_ground']:color='#a6cfad'
+  elif cl in ['wood','forest']:color='#80b697'
+  elif cl in ['cemetery']:color='#b1ceae'
+  elif cl in ['residential','commercial','retail']:color='#e1e8e7'
+  elif cl in ['school','hospital','university']:color='#dce4e5'
+  elif name=='water':color='#8fc5d3'
+  if color:draw.polygon(poly,fill=color,outline='#c6d1d1' if color=='#e1e8e7' else color)
 # Accurate road centre-lines; stylized visual widths by class, not measured carriageway widths.
 def road_width(p):
  return {'motorway':20,'trunk':22,'primary':18,'secondary':15,'tertiary':12,'minor':8,'service':5,'track':4,'path':2.5,'rail':3,'transit':3}.get(p.get('class'),5)*S
@@ -111,12 +111,12 @@ roads=[(p,poly,t) for p,poly,t in layers.get('transportation',[]) if t==2 and p.
 roads.sort(key=lambda r:road_width(r[0]))
 for p,poly,t in roads:
  width=road_width(p)
- draw.line(poly,fill='#cbb29a',width=max(1,int(width+3)),joint='curve')
+ draw.line(poly,fill='#c4cfd2',width=max(1,int(width+3)),joint='curve')
 for p,poly,t in roads:
  width=road_width(p);cl=p.get('class')
- fill='#fff3d4' if cl in ['trunk','primary','motorway'] else '#fffbec'
- if cl in ['rail','transit']:fill='#827b71'
- elif cl=='path':fill='#f7edda'
+ fill='#ffffff' if cl in ['trunk','primary','motorway'] else '#f9fbfa'
+ if cl in ['rail','transit']:fill='#75858d'
+ elif cl=='path':fill='#f3f7f6'
  draw.line(poly,fill=fill,width=max(1,int(width)),joint='curve')
 # Roof footprints and extruded facades: only real OSM footprint rings, no imagined structures.
 buildings=[]
@@ -137,13 +137,13 @@ buildings=sorted(unique.values(),key=lambda z:max(y for x,y in z[0]))
 print('footprints',len(buildings))
 for poly,h in buildings:
  roof=[(x,y-h) for x,y in poly]
- draw.polygon([(x+h*.32,y+h*.24) for x,y in poly],fill='#c7ab90')
+ draw.polygon([(x+h*.32,y+h*.24) for x,y in poly],fill='#c0cdd0')
  for i in range(len(poly)-1):
   a,b=poly[i],poly[i+1];c,d=roof[i+1],roof[i]
   if b[0]-a[0]<0:continue
-  draw.polygon([a,b,c,d],fill='#bd856a' if b[1]-a[1]>0 else '#d79d7c')
- draw.polygon(roof,fill='#f3c6a9',outline='#cf9e80',width=1)
-# Selected principal avenue labels from OSM, with a warm readable halo.
+  draw.polygon([a,b,c,d],fill='#8fabb5' if b[1]-a[1]>0 else '#b5c8cd')
+ draw.polygon(roof,fill='#f0f5f4',outline='#aabdc1',width=1)
+# Selected principal avenue labels from OSM, with a crisp readable halo.
 fonts=['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf']
 font=ImageFont.truetype(next(p for p in fonts if Path(p).exists()),21) if any(Path(p).exists() for p in fonts) else ImageFont.load_default(size=20)
 seen=set();labels=[]
@@ -156,7 +156,7 @@ for p,poly,t in sorted(layers.get('transportation_name',[]),key=lambda d:-sum(ma
  x,y=(a[0]+b[0])/2,(a[1]+b[1])/2
  if not (120<x<W-120 and 90<y<H-90) or any(math.hypot(x-u,y-v)<160 for u,v in labels):continue
  angle=math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]));angle=angle+180 if angle<-90 else angle-180 if angle>90 else angle
- box=font.getbbox(name);lab=Image.new('RGBA',(box[2]+20,box[3]+16),(0,0,0,0));ld=ImageDraw.Draw(lab);ld.text((10,5),name,font=font,fill='#5c5446',stroke_width=3,stroke_fill='#fffae6');lab=lab.rotate(-angle,expand=True,resample=Image.Resampling.BICUBIC);im.paste(lab,(int(x-lab.width/2),int(y-lab.height/2)),lab);seen.add(name);labels.append((x,y))
+ box=font.getbbox(name);lab=Image.new('RGBA',(box[2]+20,box[3]+16),(0,0,0,0));ld=ImageDraw.Draw(lab);ld.text((10,5),name,font=font,fill='#334e56',stroke_width=3,stroke_fill='#fbfdfc');lab=lab.rotate(-angle,expand=True,resample=Image.Resampling.BICUBIC);im.paste(lab,(int(x-lab.width/2),int(y-lab.height/2)),lab);seen.add(name);labels.append((x,y))
 print('labels',seen)
 im.save(ROOT/'public/assets/district-map.webp','WEBP',quality=78,method=6)
 # Low-res preview for local visual inspection only.
