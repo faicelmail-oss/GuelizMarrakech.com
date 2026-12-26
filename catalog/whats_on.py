@@ -7,6 +7,7 @@ from live_programmes import LABELS,active,HEAD,STALE
 from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 LEAF=['evenement/','event/','hadath/','evento/']
 from seo_quality import WHAT_H1 as TITLE,WHAT_LEAD as LEAD,WHAT_TITLE,WHAT_DESC
+from gueliz_live import panel, LABELS as GL_LABELS
 FEATURE=['À découvrir','In the spotlight','في الواجهة','Destacado']
 NOW=['En ce moment et bientôt','Happening now and coming up','الآن وقريباً','Ahora y próximamente']
 NEWS=['Nouveautés','Local updates','مستجدات','Novedades']
@@ -75,11 +76,11 @@ def redesign(root,s,j,d,url):
  discovery=f'<section class="wo-discovery"><div class="wo-section-head"><h2 id="wo-list-title">{e(NOW[j])}</h2></div><div class="wo-grid" id="wo-grid">{grid(current)}</div><p id="wo-empty" role="status" hidden>{e(EMPTY[j])}</p></section>'
  archives=f'<details class="wo-archive" id="wo-archive"><summary>{e(ARCH[j])}</summary><div class="wo-grid">{grid(arch)}</div></details>'
  crumbs=re.search(r'<nav class="breadcrumb">.*?</nav>',s,re.S);assert crumbs
- body=crumbs[0]+f'<header class="wo-head"><h1>{e(TITLE[j])}</h1><p>{e(LEAD[j])}</p></header>'+section_links(j)+lead+controls+discovery+cinema+archives
+ body=crumbs[0]+f'<header class="wo-head"><h1>{e(GL_LABELS[j][0])}</h1><p>{e(GL_LABELS[j][1])}</p></header>'+section_links(j)+panel(j,articles,d,url)+lead+controls+discovery+cinema+archives
  m=re.search(r'<main id="main" class="wrap neighbourhood">.*?</main>',s,re.S);assert m
  s=s[:m.start()]+'<main id="main" class="wrap neighbourhood wo-page">'+body+'</main>'+s[m.end():]
  s=s.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('<script src="/assets/live-programmes.js?v=2" defer></script>','')
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=3" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"><link rel="stylesheet" href="/assets/gueliz-live.css?v=1"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=4" defer></script><script src="/assets/gueliz-live.js?v=1" defer></script></body>',1)
  # Match the title and description to genuinely broader coverage, not only exhibitions.
  s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(WHAT_TITLE[j])+'</title>',s,count=1)
  for attr,key,val in [('name','description',WHAT_DESC[j]),('property','og:title',WHAT_TITLE[j]),('property','og:description',WHAT_DESC[j]),('name','twitter:title',WHAT_TITLE[j]),('name','twitter:description',WHAT_DESC[j])]:

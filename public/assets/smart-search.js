@@ -44,7 +44,7 @@ function parse(q){
 }
 function km(a,b){const rad=x=>x*Math.PI/180;const dlat=rad(a[0]-b[0]),dlon=rad(a[1]-b[1]);const h=Math.sin(dlat/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(dlon/2)**2;return 6371*2*Math.asin(Math.min(1,Math.sqrt(h)))}
 function localClock(now=new Date()){
- const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(now).map(x=>[x.type,x.value]));
+ const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:+now>=Date.parse('2026-09-20T01:00:00Z')?'UTC':'Africa/Casablanca',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'}).formatToParts(now).map(x=>[x.type,x.value]));
  return {date:p.year+'-'+p.month+'-'+p.day,minute:Number(p.hour)*60+Number(p.minute),day:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday)};
 }
 function scheduledOpen(hours,clock){

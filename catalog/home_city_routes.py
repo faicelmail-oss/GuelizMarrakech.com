@@ -85,7 +85,7 @@ def build(root,read,write):
   section=f'''<section class="gx-explorer" aria-labelledby="gx-title"><div class="gx-head"><h2 id="gx-title">{e(t[0])}<span aria-hidden="true">.</span></h2><button class="gx-all" type="button" aria-expanded="false" aria-controls="gx-index">{e(t[1])}</button></div><div class="gx-modes" role="group" aria-label="{e(t[0])}">{tabs}<span class="gx-indicator" aria-hidden="true"></span></div><div class="gx-index" id="gx-index" hidden>{index}</div><div class="gx-filterbar"><span class="gx-filter-label">{e(t[28])}</span><div class="gx-intents" role="group">{''.join(f'<button type="button" aria-pressed="{str(k==0).lower()}" data-intent="{k}">{e(d["label"])}</button>' for k,d in enumerate(data[0]))}</div></div><div class="gx-results" id="gx-results" aria-live="polite"><div class="gx-results-head"><div><h3 class="gx-sample-title">{e(t[24])}</h3><span class="gx-count">{first['count']} {e(t[21])}</span></div></div><div class="gx-results-list">{initial}</div><div class="gx-more"><a class="gx-see" href="{e(first['url'])}">{e(t[20])}</a></div></div><noscript><nav class="gx-index">{index}</nav></noscript><script type="application/json" id="gx-data">{payload}</script></section>'''
   s=s.replace(m[0],section,1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/home-city-routes.css?v=7"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/home-city-routes.js?v=7"></script></body>',1)
+  s=s.replace('</body>','<script defer src="/assets/home-city-routes.js?v=8"></script></body>',1)
   s=s.replace('/assets/district-map.js?v=herozoom10','/assets/district-map.js?v=cityroutes2')
   write(u,s)
 
