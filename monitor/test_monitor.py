@@ -24,4 +24,11 @@ class WatchTests(unittest.TestCase):
   with patch.object(m,'permitted',return_value=(True,'ok')),patch.object(m,'fetch',side_effect=HTTPError(self.row['url'],304,'Not modified',Message(),None)):
    r,_=m.check(self.row,{'hash':'old','pending_review':True})
   self.assertEqual(r['hash'],'old');self.assertTrue(r['pending_review'])
+ def test_programme_priority_and_other_slots(self):
+  due=[{'url':f'https://venue{i}.com/calendar','source_id':f'p{i}','kinds':['calendar'],'hours':6} for i in range(10)]+[{'url':f'https://shop{i}.com/','source_id':f's{i}','kinds':['official_site'],'hours':168} for i in range(10)]
+  rows=m.pick_due(due,{},10)
+  self.assertEqual(len(rows),10)
+  self.assertEqual(sum('calendar' in row['kinds'] for row in rows),7)
+  self.assertEqual(sum('official_site' in row['kinds'] for row in rows),3)
+  self.assertEqual(len({m.domain(m.urlsplit(row['url']).hostname) for row in rows}),10)
 if __name__=='__main__':unittest.main()

@@ -46,7 +46,8 @@ def registry(root):
   else:manual.append({'place':key,'reason':'No eligible verified public website; manual source review'})
   if key in offers:add(key,offers[key]['url'],'menu_or_catalogue',24)
  for x in overrides:
-  add(x['place'],x['url'],x['kind'],x['hours'])
+  interval=min(x['hours'],6) if x['kind'] in PROGRAMME_KINDS else x['hours']
+  add(x['place'],x['url'],x['kind'],interval)
  return {'places':len(places),'sources':list(result.values()),'manual_only':manual}
 class Text(HTMLParser):
  def __init__(self):super().__init__(convert_charrefs=True);self.parts=[];self.hidden=0
@@ -107,20 +108,32 @@ def check(row,prior):
   if e.code==304:return {**old,**meta,'status':'unchanged','last_success':iso(t),'next_check':next_time},None
   return {**old,**meta,'status':'manual_review' if e.code in (401,403,429) else 'retry','reason':'HTTP '+str(e.code),'next_check':iso(t+datetime.timedelta(hours=24 if e.code in (401,403,429) else 6))},None
  except Exception as e:return {**old,**meta,'status':'retry','reason':type(e).__name__,'next_check':iso(t+datetime.timedelta(hours=6))},None
+# Event-discovery pages are more time-sensitive than general establishment facts.
+PROGRAMME_KINDS={'calendar','programme','cinema_programme','cinema_upcoming','cinema_programme_candidate','nightclub_calendar','nightclub_programme_candidate','restaurant_programme','events','exhibitions','museum_updates'}
+def pick_due(due,state,limit):
+ def key(s):return (s['hours'],state.get(s['source_id'],{}).get('checked',''),s['url'])
+ programmes=sorted((s for s in due if PROGRAMME_KINDS.intersection(s['kinds'])),key=key)
+ other=sorted((s for s in due if not PROGRAMME_KINDS.intersection(s['kinds'])),key=key)
+ picked=[];hosts=set()
+ def fill(rows,target):
+  for row in rows:
+   if len(picked)>=target:break
+   host=domain(urlsplit(row['url']).hostname)
+   if host in hosts:continue
+   hosts.add(host);picked.append(row)
+ # Reserve a portion of each cycle for ordinary source freshness, even when a
+ # large programme backlog is due. Fill unused slots with other due sources.
+ fill(programmes,max(1,(limit*7)//10))
+ fill(other,limit)
+ fill(programmes,limit)
+ return picked
 def run(root,state_dir,limit=20):
  state_dir.mkdir(parents=True,exist_ok=True)
  with (state_dir/'lock').open('w') as lock:
   fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
   reg=registry(root);path=state_dir/'state.json';state=json.loads(path.read_text()) if path.exists() else {}
   t=iso(now());due=[s for s in reg['sources'] if state.get(s['source_id'],{}).get('next_check','')<=t]
-  due.sort(key=lambda s:(s['hours'],state.get(s['source_id'],{}).get('checked',''),s['url']))
-  # No simultaneous requests (including robots checks) against the same host.
-  picked=[];hosts=set()
-  for s in due:
-   h=domain(urlsplit(s['url']).hostname)
-   if h in hosts:continue
-   hosts.add(h);picked.append(s)
-   if len(picked)>=limit:break
+  picked=pick_due(due,state,limit)
   records=[];snap=state_dir/'snapshots';snap.mkdir(exist_ok=True)
   def task(row):return row,check(row,state.get(row['source_id']))
   with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:

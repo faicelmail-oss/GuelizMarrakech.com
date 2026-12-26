@@ -82,7 +82,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
     explanation=''.join('<p>'+esc(q)+'</p>' for q in info[j])
    else:explanation=''
    types={'ScreeningEvent':['Projection de cinéma','Film screening','عرض فيلم','Proyección de cine'],'ExhibitionEvent':['Exposition','Art exhibition','معرض فني','Exposición de arte'],'TheaterEvent':['Pièce de théâtre','Theater performance','مسرحية','Obra de teatro'],'ComedyEvent':['Spectacle d’humour','Comedy show','عرض كوميدي','Espectáculo de comedia'],'FoodEvent':['Soirée et restauration','Dining and special evening','سهرة ومطعم','Cena y noche especial'],'MusicEvent':['Musique','Music','موسيقى','Música'],'EducationEvent':['Atelier','Workshop','ورشة','Taller'],'Event':['Rencontre ou activité','Talk or activity','لقاء أو نشاط','Encuentro o actividad']}
-   kind=types.get(x.get('type','ExhibitionEvent'),types['Event'])[j]
+   kind=x.get('typeLabel',types.get(x.get('type','ExhibitionEvent'),types['Event']))[j]
    if x.get('discoveryCategory')=='nightlife':kind=['Soirée en discothèque','Nightclub event','سهرة في نادٍ ليلي','Noche de discoteca'][j]
    if 'booklore' in x['id']:kind=['Rencontre littéraire','Literary event','لقاء أدبي','Encuentro literario'][j]
    venue_title=['Lieu','Venue','المكان','Lugar'][j];type_title=['Type','Type','النوع','Tipo'][j]
@@ -94,7 +94,11 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    title2=['Ce qui vous attend','What to expect','ماذا ينتظرك؟','Qué puedes esperar'][j]
    booking=esc(x.get('sourceLabel',[['Informations pratiques','Practical information','معلومات عملية','Información práctica'][j]]*4)[j])
    additional=f'<section class="event-expect"><h2>{esc(title2)}</h2>{explanation}</section>' if explanation else ''
-   body=header(j,title,desc)+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(v["practical"][j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
+   poster=''
+   if x.get('officialArtworkUrl') and not x.get('image'):
+    label=['Voir l’affiche officielle','View the official poster','عرض الملصق الرسمي','Ver el cartel oficial'][j]
+    poster='<nav class="nh-links event-official-poster"><a href="'+esc(x['officialArtworkUrl'])+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a></nav>'
+   body=header(j,title,desc)+poster+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(x.get("practical",v["practical"])[j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
    related_news=next((a0 for a0 in articles if a0.get('event')==x['id']),None)
    if related_news:
     a=related_news;body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')

@@ -739,6 +739,30 @@
         "المعلومات والحجز مباشرة لدى المنتجع: +212 524 359 200. أكد التوفر والتوقيت وشروط دخول غير النزلاء والدفع.",
         "Información y reservas directamente con el resort: +212 524 359 200. Confirma disponibilidad, horarios exactos, acceso de no alojados y condiciones de pago."
       ]
+    },
+    "kenzi-rose-garden": {
+      "name": "Kenzi Rose Garden",
+      "slug": "kenzi-rose-garden",
+      "address": "Avenue du Président Kennedy, Hivernage, Marrakech",
+      "officialProgramme": "https://www.kenzi-hotels.com/kenzi-rose-garden/offres-speciales/glam-shine-by-kenzi",
+      "practical": [
+        "Réservation auprès de l’hôtel : +212 524 44 74 00 ou info-rosegarden@kenzi-hotels.com.",
+        "Contact the hotel at +212 524 44 74 00 or info-rosegarden@kenzi-hotels.com for gala reservations.",
+        "للحجز اتصل بالفندق على ‎+212 524 44 74 00 أو info-rosegarden@kenzi-hotels.com.",
+        "Reservas de gala con el hotel: +212 524 44 74 00 o info-rosegarden@kenzi-hotels.com."
+      ]
+    },
+    "napa-chapter-one": {
+      "name": "Napa Chapter One",
+      "slug": "napa-chapter-one",
+      "address": "Magasin 10, 96 rue Mohammed El Beqal, Guéliz, Marrakech",
+      "officialProgramme": "https://book.eat-now.io/farmers/experience/cmwckkp1z007d07lci26jzrh8?s=cmwpcq73k000a1z9r8oo8b0rh",
+      "practical": [
+        "Réservations en ligne; choisissez un créneau disponible.",
+        "Reserve online and choose an available seating time.",
+        "الحجز عبر الإنترنت واختيار أحد المواعيد المتاحة.",
+        "Reserva en línea y elige una hora disponible."
+      ]
     }
   },
   "events": [
@@ -4801,7 +4825,8 @@
         "Nights of Joy: Oulad Bouazzaoui at Meydene, Marrakech",
         "ليالي البهجة مع أولاد البوعزاوي بميدين مراكش",
         "Noches de alegría: Oulad Bouazzaoui en Meydene, Marrakech"
-      ]
+      ],
+      "officialArtworkUrl": "https://img.mapado.net/2026/12/14/6b2016870a2c5-inchaelah-final.jpeg_thumbs/500-500.jpeg"
     },
     {
       "id": "meydene-rachid-rafik-mode-avionde-20270102",
@@ -4864,7 +4889,8 @@
         "Rachid Rafik: Mode Avionde at Meydene, Jan 2",
         "رشيد رفيق: عرض Mode Avionde بميدين 2 يناير",
         "Rachid Rafik: Mode Avionde en Meydene, 2 de enero"
-      ]
+      ],
+      "officialArtworkUrl": "https://img.mapado.net/2026/12/18/6b254d299023c-mapado-rachid-rafik.png_thumbs/500-500.png"
     },
     {
       "id": "meydene-3awedha-lrassek-20270108",
@@ -4928,7 +4954,8 @@
         "3awedha Lrassek: Darija Theater at Meydene, Jan 8",
         "عاودها لراسك بميدين – مسرح بالدارجة 8 يناير",
         "3awedha Lrassek: teatro en dariya en Meydene, 8 de enero"
-      ]
+      ],
+      "officialArtworkUrl": "https://img.mapado.net/2026/12/21/6b291dde8399d-rltm-affiche-events.png_thumbs/500-500.png"
     },
     {
       "id": "meydene-rhany-en-prive-20270122",
@@ -4991,7 +5018,8 @@
         "Rhany en privé: Live Show at Meydene, Jan 22",
         "راني قباج بميدين: عرض 22 يناير",
         "Rhany en privé: espectáculo en Meydene, 22 de enero"
-      ]
+      ],
+      "officialArtworkUrl": "https://img.mapado.net/2026/12/4/6b12e090b0537-img-0948.PNG_thumbs/500-500.PNG"
     },
     {
       "id": "four-seasons-gala-nye-2027",
@@ -5186,6 +5214,731 @@
       ],
       "reviewed": "2026-12-26",
       "organizerName": "Four Seasons Resort Marrakech"
+    },
+    {
+      "id": "kenzi-rose-garden-glam-shine-20261231",
+      "venue": "kenzi-rose-garden",
+      "title": [
+        "Glam & Shine : réveillon au Kenzi Rose Garden",
+        "Glam & Shine New Year’s Eve Gala",
+        "حفل رأس السنة Glam & Shine في كنزي روز غاردن",
+        "Glam & Shine: gala de Nochevieja"
+      ],
+      "metaTitle": [
+        "Glam & Shine : réveillon au Kenzi Rose Garden | Kenzi Rose Garden",
+        "Glam & Shine New Year’s Eve Gala | Kenzi Rose Garden",
+        "حفل رأس السنة Glam & Shine في كنزي روز غاردن | Kenzi Rose Garden",
+        "Glam & Shine: gala de Nochevieja | Kenzi Rose Garden"
+      ],
+      "artist": [
+        "Night Fusion",
+        "Night Fusion",
+        "Night Fusion",
+        "Night Fusion"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.kenzi-hotels.com/kenzi-rose-garden/offres-speciales/glam-shine-by-kenzi",
+      "description": [
+        "Le Kenzi Rose Garden propose un dîner de gala animé pour la Saint-Sylvestre, à 2 500 MAD TTC par personne. La tenue demandée est chic et glamour.",
+        "Kenzi Rose Garden hosts a New Year’s Eve gala dinner with live entertainment, priced at MAD 2,500 including tax per person. The dress code is chic and glamorous.",
+        "يحتضن فندق كنزي روز غاردن عشاءً احتفالياً مع عروض فنية ليلة رأس السنة بسعر 2500 درهم للشخص شامل الضرائب. اللباس المطلوب أنيق وراقٍ.",
+        "Kenzi Rose Garden organiza una cena de gala con animación en Nochevieja por 2.500 MAD por persona, impuestos incluidos. Se pide vestimenta elegante y glamurosa."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le programme Night Fusion réunit dîner et animation dans cet hôtel de l’Hivernage. L’horaire de début et le détail du menu ne sont pas publiés.",
+            "Contactez directement l’hôtel au +212 524 44 74 00 ou à info-rosegarden@kenzi-hotels.com pour réserver le gala et vérifier les places, les boissons incluses et les conditions."
+          ],
+          [
+            "The Night Fusion program combines dinner and entertainment at this Hivernage hotel. The organizer has not published the start time or detailed menu.",
+            "Contact the hotel directly at +212 524 44 74 00 or info-rosegarden@kenzi-hotels.com to check gala availability, drinks included, and reservation conditions."
+          ],
+          [
+            "يجمع برنامج Night Fusion العشاء والترفيه في هذا الفندق بحي الشتاء. لم ينشر المنظم وقت البداية أو تفاصيل قائمة الطعام.",
+            "للاستفسار عن الأماكن والمشروبات المشمولة وشروط الحجز، اتصل بالفندق مباشرة على ‎+212 524 44 74 00 أو info-rosegarden@kenzi-hotels.com."
+          ],
+          [
+            "El programa Night Fusion combina cena y animación en este hotel de Hivernage. El organizador no publica la hora de inicio ni el menú detallado.",
+            "Contacta directamente con el hotel en +212 524 44 74 00 o info-rosegarden@kenzi-hotels.com para confirmar plazas, bebidas incluidas y condiciones de reserva."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/offres-speciales/glam-shine-by-kenzi",
+        "https://www.visitmarrakech.com/fr/offres/reveillon-glam-shine-by-kenzi-au-kenzi-rose-garden"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Kenzi Rose Garden",
+      "lowPrice": 2500,
+      "currency": "MAD",
+      "officialArtworkUrl": "https://image-tc.galaxy.tf/wijpeg-eompmq6lfjevot1aj0363jjk/krg-nouvel-an-vignette_square.jpg?crop=39%2C0%2C468%2C468"
+    },
+    {
+      "id": "napa-chapter-one-nye-20261231",
+      "venue": "napa-chapter-one",
+      "title": [
+        "Réveillon : dîner en quatre services",
+        "New Year’s Eve Four-Course Dinner",
+        "عشاء رأس السنة من أربع مراحل",
+        "Nochevieja: cena de cuatro pases"
+      ],
+      "metaTitle": [
+        "Réveillon : dîner en quatre services | Napa Chapter One",
+        "New Year’s Eve Four-Course Dinner | Napa Chapter One",
+        "عشاء رأس السنة من أربع مراحل | Napa Chapter One",
+        "Nochevieja: cena de cuatro pases | Napa Chapter One"
+      ],
+      "artist": [
+        "Dîner de la Saint-Sylvestre",
+        "New Year’s Eve dinner",
+        "عشاء ليلة رأس السنة",
+        "Cena de Nochevieja"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://book.eat-now.io/farmers/experience/cmwckkp1z007d07lci26jzrh8?s=cmwpcq73k000a1z9r8oo8b0rh",
+      "description": [
+        "Le 31 décembre, Napa Chapter One propose un menu en quatre services et une coupe de champagne pour 1 500 MAD. Réservation et prépaiement en ligne.",
+        "On December 31, Napa Chapter One offers a four-course menu with one glass of Champagne for MAD 1,500. Online reservations and prepayment are required.",
+        "يقدم نابا تشابتر وان يوم 31 دجنبر قائمة من أربع مراحل مع كأس شامبانيا بسعر 1500 درهم. الحجز والأداء المسبق عبر الإنترنت.",
+        "El 31 de diciembre Napa Chapter One ofrece un menú de cuatro pases con una copa de champán por 1.500 MAD. Reserva y pago anticipado en línea."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner se déroule à Napa Chapter One, le bar à cocktails de la galerie au 96 rue Mohammed El Beqal. Il s’agit d’une expérience réservée séparément de la carte habituelle.",
+            "Le calendrier de réservation permet de sélectionner un créneau; vérifiez les horaires disponibles avant de payer. L’annulation gratuite est indiquée jusqu’au 29 décembre à 18 h."
+          ],
+          [
+            "Dinner takes place at Napa Chapter One, the cocktail bar in the arcade at 96 Rue Mohammed El Beqal. This is a separately booked experience rather than its regular menu.",
+            "Select an available time on the booking calendar before paying. The published free-cancellation deadline is December 29 at 6 p.m."
+          ],
+          [
+            "يقام العشاء في نابا تشابتر وان، بار الكوكتيلات بالرواق في 96 شارع محمد البقال. يتعلق الأمر ببرنامج مستقل عن القائمة العادية.",
+            "اختر الموعد المتاح في صفحة الحجز قبل الأداء. يتيح المنظم الإلغاء مجاناً إلى 29 دجنبر الساعة السادسة مساءً."
+          ],
+          [
+            "La cena se celebra en Napa Chapter One, la coctelería de la galería del 96 de la rue Mohammed El Beqal. Es una experiencia con reserva separada de la carta habitual.",
+            "Elige la hora disponible en el calendario antes de pagar. El plazo de cancelación gratuita publicado termina el 29 de diciembre a las 18:00."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://book.eat-now.io/farmers/experience/cmwckkp1z007d07lci26jzrh8?s=cmwpcq73k000a1z9r8oo8b0rh",
+        "https://www.instagram.com/napa_chapter1/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Napa Chapter One",
+      "lowPrice": 1500,
+      "currency": "MAD",
+      "officialArtworkUrl": "https://files.eat-now.io/products/farmers-1796053550239-270183-c3648d203864657d.png"
+    },
+    {
+      "id": "comptoir-darna-dj-nait-20261227",
+      "venue": "comptoir",
+      "title": [
+        "NAIT aux Darna Nights",
+        "NAIT at Darna Nights",
+        "NAIT في سهرة Darna Nights",
+        "NAIT en Darna Nights"
+      ],
+      "metaTitle": [
+        "NAIT aux Darna Nights | Comptoir Darna",
+        "NAIT at Darna Nights | Comptoir Darna",
+        "NAIT في سهرة Darna Nights | Comptoir Darna",
+        "NAIT en Darna Nights | Comptoir Darna"
+      ],
+      "artist": [
+        "NAIT",
+        "NAIT",
+        "NAIT",
+        "NAIT"
+      ],
+      "type": "MusicEvent",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "url": "https://ra.co/events/2605298",
+      "description": [
+        "Le 27 décembre, NAIT anime la nuit au Comptoir Darna avec une sélection house et électro, de 23 h 59 à 3 h le lendemain.",
+        "On December 27, NAIT plays house and electronic music at Comptoir Darna from 11:59 p.m. until 3 a.m. the following morning.",
+        "يحيي NAIT سهرة هاوس وإلكترو في كومبتوار دارنا يوم 27 دجنبر من الساعة 23:59 إلى الثالثة صباحاً من اليوم التالي.",
+        "El 27 de diciembre, NAIT actúa en Comptoir Darna con música house y electrónica desde las 23:59 hasta las 3:00 de la madrugada siguiente."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le DJ fait partie du programme nocturne du Comptoir Darna à l’Hivernage. Le créneau annoncé commence juste avant minuit et se prolonge après minuit.",
+            "L’annonce du promoteur ne donne pas de tarif ni de billetterie. Pour les conditions d’entrée et les réservations, appelez le +212 524 43 77 02."
+          ],
+          [
+            "The DJ appears on the late-night schedule at Comptoir Darna in Hivernage. The announced set begins just before midnight and continues into the following morning.",
+            "The promoter has not listed a ticket price or online ticketing. Call +212 524 43 77 02 for admission and reservations."
+          ],
+          [
+            "تندرج السهرة ضمن البرنامج الليلي لكومبتوار دارنا بحي الشتاء، وتبدأ قبيل منتصف الليل وتستمر حتى صباح اليوم التالي.",
+            "لم يحدد المنظم ثمن الدخول أو رابطاً لشراء التذاكر. للاستفسار عن شروط الدخول والحجز اتصل على ‎+212 524 43 77 02."
+          ],
+          [
+            "La sesión forma parte de la programación nocturna de Comptoir Darna en Hivernage. Empieza justo antes de medianoche y continúa hasta la madrugada siguiente.",
+            "El promotor no publica precio ni venta de entradas en línea. Para reservas y condiciones de acceso, llama al +212 524 43 77 02."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://ra.co/events/2605298",
+        "https://www.comptoirmarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Comptoir Darna",
+      "startTime": "23:59",
+      "endTime": "03:00",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "comptoir-darna-dj-nathabes-20261228",
+      "venue": "comptoir",
+      "title": [
+        "Nathabes aux Darna Nights",
+        "Nathabes at Darna Nights",
+        "Nathabes في سهرة Darna Nights",
+        "Nathabes en Darna Nights"
+      ],
+      "metaTitle": [
+        "Nathabes aux Darna Nights | Comptoir Darna",
+        "Nathabes at Darna Nights | Comptoir Darna",
+        "Nathabes في سهرة Darna Nights | Comptoir Darna",
+        "Nathabes en Darna Nights | Comptoir Darna"
+      ],
+      "artist": [
+        "Nathabes",
+        "Nathabes",
+        "Nathabes",
+        "Nathabes"
+      ],
+      "type": "MusicEvent",
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "url": "https://ra.co/events/2605301",
+      "description": [
+        "Le 28 décembre, Nathabes anime la nuit au Comptoir Darna avec une sélection house et électro, de 23 h 59 à 3 h le lendemain.",
+        "On December 28, Nathabes plays house and electronic music at Comptoir Darna from 11:59 p.m. until 3 a.m. the following morning.",
+        "يحيي Nathabes سهرة هاوس وإلكترو في كومبتوار دارنا يوم 28 دجنبر من الساعة 23:59 إلى الثالثة صباحاً من اليوم التالي.",
+        "El 28 de diciembre, Nathabes actúa en Comptoir Darna con música house y electrónica desde las 23:59 hasta las 3:00 de la madrugada siguiente."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le DJ fait partie du programme nocturne du Comptoir Darna à l’Hivernage. Le créneau annoncé commence juste avant minuit et se prolonge après minuit.",
+            "L’annonce du promoteur ne donne pas de tarif ni de billetterie. Pour les conditions d’entrée et les réservations, appelez le +212 524 43 77 02."
+          ],
+          [
+            "The DJ appears on the late-night schedule at Comptoir Darna in Hivernage. The announced set begins just before midnight and continues into the following morning.",
+            "The promoter has not listed a ticket price or online ticketing. Call +212 524 43 77 02 for admission and reservations."
+          ],
+          [
+            "تندرج السهرة ضمن البرنامج الليلي لكومبتوار دارنا بحي الشتاء، وتبدأ قبيل منتصف الليل وتستمر حتى صباح اليوم التالي.",
+            "لم يحدد المنظم ثمن الدخول أو رابطاً لشراء التذاكر. للاستفسار عن شروط الدخول والحجز اتصل على ‎+212 524 43 77 02."
+          ],
+          [
+            "La sesión forma parte de la programación nocturna de Comptoir Darna en Hivernage. Empieza justo antes de medianoche y continúa hasta la madrugada siguiente.",
+            "El promotor no publica precio ni venta de entradas en línea. Para reservas y condiciones de acceso, llama al +212 524 43 77 02."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://ra.co/events/2605301",
+        "https://www.comptoirmarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Comptoir Darna",
+      "startTime": "23:59",
+      "endTime": "03:00",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "yslm-francois-frederic-guy-20270120",
+      "venue": "yslm",
+      "title": [
+        "François-Frédéric Guy : récital Beethoven",
+        "François-Frédéric Guy: Beethoven piano recital",
+        "فرانسوا فريديريك غي: أمسية بيتهوفن على البيانو",
+        "François-Frédéric Guy: recital de piano de Beethoven"
+      ],
+      "metaTitle": [
+        "François-Frédéric Guy : récital Beethoven · Marrakech",
+        "François-Frédéric Guy: Beethoven piano recital · Marrakech",
+        "فرانسوا فريديريك غي: أمسية بيتهوفن على البيانو · Marrakech",
+        "François-Frédéric Guy: recital de piano de Beethoven · Marrakech"
+      ],
+      "description": [
+        "Trois grandes sonates de Beethoven à l’Auditorium Pierre Bergé, interprétées par François-Frédéric Guy.",
+        "François-Frédéric Guy performs three major Beethoven sonatas at the Pierre Bergé Auditorium.",
+        "يعزف فرانسوا فريديريك غي ثلاث سوناتات بارزة لبيتهوفن في قاعة بيير بيرجيه.",
+        "François-Frédéric Guy interpreta tres grandes sonatas de Beethoven en el Auditorio Pierre Bergé."
+      ],
+      "artist": [
+        "François-Frédéric Guy",
+        "François-Frédéric Guy",
+        "François-Frédéric Guy",
+        "François-Frédéric Guy"
+      ],
+      "type": "MusicEvent",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/concerts/112-concert-piano-francois-frederic-guy-.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/concerts/112-concert-piano-francois-frederic-guy-.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Au programme : la Sonate au clair de lune, la Sonate op. 110 et la Sonate Waldstein. Le récital est organisé par l’Association des Amis de la Musique de Marrakech.",
+            "Le concert commence à 19 h le 20 janvier. Les billets coûtent 300 DH et sont à retirer à l’auditorium une heure avant le concert."
+          ],
+          [
+            "The program includes the Moonlight Sonata, Sonata Op. 110 and the Waldstein Sonata. The concert is presented by the Association des Amis de la Musique de Marrakech.",
+            "The recital begins at 7 PM on January 20. Tickets cost MAD 300 and are collected at the auditorium one hour before the concert."
+          ],
+          [
+            "يتضمن البرنامج سوناتا ضوء القمر وسوناتا المصنف 110 وسوناتا فالدشتاين. تنظم الأمسية جمعية أصدقاء الموسيقى بمراكش.",
+            "يبدأ الحفل يوم 20 يناير على الساعة السابعة مساء. ثمن التذكرة 300 درهم، وتسحب من القاعة قبل الحفل بساعة."
+          ],
+          [
+            "El programa incluye Claro de luna, la Sonata op. 110 y la Sonata Waldstein. Organiza la Asociación de Amigos de la Música de Marrakech.",
+            "El recital empieza a las 19:00 del 20 de enero. Las entradas cuestan 300 MAD y se recogen en el auditorio una hora antes."
+          ]
+        ]
+      },
+      "practical": [
+        "Retrait des billets à l’Auditorium Pierre Bergé une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association ; une entrée au musée ne remplace pas ce billet.",
+        "Collect tickets at the Pierre Bergé Auditorium one hour before the start. Check availability on the association’s ticketing site; a museum admission ticket does not replace the event ticket.",
+        "تسحب تذاكر العرض من قاعة بيير بيرجيه قبل البداية بساعة واحدة. تحقق من التوفر عبر منصة الجمعية؛ تذكرة دخول المتحف ليست تذكرة العرض.",
+        "Recoge las entradas en el Auditorio Pierre Bergé una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación; la entrada al museo no sustituye la del espectáculo."
+      ],
+      "lowPrice": 300,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/img/cms/08.jpg",
+      "performerName": "François-Frédéric Guy"
+    },
+    {
+      "id": "yslm-la-fille-du-far-west-20270123",
+      "venue": "yslm",
+      "title": [
+        "La fille du Far West : retransmission du Metropolitan Opera",
+        "La fanciulla del West: Metropolitan Opera screening",
+        "فتاة الغرب: عرض أوبرا من متروبوليتان",
+        "La fanciulla del West: proyección del Metropolitan Opera"
+      ],
+      "metaTitle": [
+        "La fille du Far West : retransmission du Metropolitan Opera · Marrakech",
+        "La fanciulla del West: Metropolitan Opera screening · Marrakech",
+        "فتاة الغرب: عرض أوبرا من متروبوليتان · Marrakech",
+        "La fanciulla del West: proyección del Metropolitan Opera · Marrakech"
+      ],
+      "description": [
+        "L’opéra de Puccini, dans une mise en scène de Richard Jones, sur grand écran à Marrakech.",
+        "Puccini’s opera, staged by Richard Jones, on the big screen in Marrakech.",
+        "أوبرا بوتشيني بإخراج ريتشارد جونز على الشاشة الكبيرة بمراكش.",
+        "La ópera de Puccini, con puesta en escena de Richard Jones, en pantalla grande en Marrakech."
+      ],
+      "artist": [
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "17:55",
+      "url": "https://billetterie.aammarrakech.com/operas/97-la-fille-du-far-west.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/operas/97-la-fille-du-far-west.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Dans la Californie de la ruée vers l’or, Minnie, patronne d’un saloon, se retrouve entre le shérif Jack Rance et Dick Johnson, un homme recherché. La direction musicale est assurée par Keri-Lynn Wilson.",
+            "Il s’agit d’une retransmission du Metropolitan Opera à l’Auditorium Pierre Bergé, le 23 janvier à 17 h 55, et non d’un opéra joué sur place. Tarif : 400 DH, ou 300 DH pour les adhérents. Retrait une heure avant."
+          ],
+          [
+            "Set in Gold Rush California, saloon owner Minnie is caught between Sheriff Jack Rance and wanted man Dick Johnson. Keri-Lynn Wilson conducts.",
+            "This Metropolitan Opera screening takes place at the Pierre Bergé Auditorium on January 23 at 5:55 PM, rather than a live local production. Tickets are MAD 400, or MAD 300 for members, collected one hour beforehand."
+          ],
+          [
+            "تدور الأحداث في كاليفورنيا خلال حمى الذهب، حيث تجد ميني صاحبة الحانة نفسها بين الشريف جاك رانس والمطلوب ديك جونسون. تتولى كيري لين ويلسون القيادة الموسيقية.",
+            "يعرض تسجيل أوبرا متروبوليتان بقاعة بيير بيرجيه يوم 23 يناير على الساعة الخامسة و55 دقيقة مساء، وليس عرضاً حياً على خشبة القاعة. ثمن التذكرة 400 درهم أو 300 للأعضاء، وتسحب قبل العرض بساعة."
+          ],
+          [
+            "En la California de la fiebre del oro, Minnie, dueña de un salón, se encuentra entre el sheriff Jack Rance y el fugitivo Dick Johnson. Dirige Keri-Lynn Wilson.",
+            "La proyección del Metropolitan Opera tendrá lugar en el Auditorio Pierre Bergé el 23 de enero a las 17:55, no es una representación local en directo. Entradas: 400 MAD, 300 para socios; recogida una hora antes."
+          ]
+        ]
+      },
+      "practical": [
+        "Retrait des billets à l’Auditorium Pierre Bergé une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association ; une entrée au musée ne remplace pas ce billet.",
+        "Collect tickets at the Pierre Bergé Auditorium one hour before the start. Check availability on the association’s ticketing site; a museum admission ticket does not replace the event ticket.",
+        "تسحب تذاكر العرض من قاعة بيير بيرجيه قبل البداية بساعة واحدة. تحقق من التوفر عبر منصة الجمعية؛ تذكرة دخول المتحف ليست تذكرة العرض.",
+        "Recoge las entradas en el Auditorio Pierre Bergé una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación; la entrada al museo no sustituye la del espectáculo."
+      ],
+      "lowPrice": 400,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/233-large_default/la-fille-du-far-west.jpg",
+      "discoveryCategory": "music",
+      "typeLabel": [
+        "Retransmission d’opéra",
+        "Opera screening",
+        "عرض أوبرا",
+        "Proyección de ópera"
+      ]
+    },
+    {
+      "id": "yslm-le-parc-20270206",
+      "venue": "yslm",
+      "title": [
+        "Le Parc : ballet de l’Opéra de Paris",
+        "Le Parc: Paris Opera Ballet screening",
+        "لو بارك: عرض باليه أوبرا باريس",
+        "Le Parc: proyección del Ballet de la Ópera de París"
+      ],
+      "metaTitle": [
+        "Le Parc : ballet de l’Opéra de Paris · Marrakech",
+        "Le Parc: Paris Opera Ballet screening · Marrakech",
+        "لو بارك: عرض باليه أوبرا باريس · Marrakech",
+        "Le Parc: proyección del Ballet de la Ópera de París · Marrakech"
+      ],
+      "description": [
+        "Le ballet d’Angelin Preljocaj, créé en 1994 pour l’Opéra de Paris, en retransmission.",
+        "A screening of Angelin Preljocaj’s ballet, created for the Paris Opera in 1994.",
+        "عرض لباليه أنجلان بريليوكاج الذي صممه لأوبرا باريس سنة 1994.",
+        "Proyección del ballet de Angelin Preljocaj, creado para la Ópera de París en 1994."
+      ],
+      "artist": [
+        "Ballet de l’Opéra de Paris",
+        "Ballet de l’Opéra de Paris",
+        "Ballet de l’Opéra de Paris",
+        "Ballet de l’Opéra de Paris"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/ballets/103-33-le-parc.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/ballets/103-33-le-parc.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Dans un jardin à la française, la chorégraphie explore les jeux de séduction et l’amour. L’œuvre comporte trois actes et un épilogue.",
+            "Rendez-vous à l’Auditorium Pierre Bergé le 6 février à 19 h pour cette retransmission. Entrée à 300 DH (250 DH pour les adhérents), billets à retirer une heure avant."
+          ],
+          [
+            "Against the setting of a formal French garden, the choreography explores courtship and love across three acts and an epilogue.",
+            "The screening starts at 7 PM on February 6 at the Pierre Bergé Auditorium. Tickets are MAD 300 (MAD 250 for members), collected one hour before the screening."
+          ],
+          [
+            "في حديقة على الطراز الفرنسي، يستكشف الرقص موضوع الحب والإغواء عبر ثلاثة فصول وخاتمة.",
+            "يقام العرض بقاعة بيير بيرجيه يوم 6 فبراير على الساعة السابعة مساء. ثمن التذكرة 300 درهم (250 للأعضاء)، وتسحب قبل العرض بساعة."
+          ],
+          [
+            "En un jardín de estilo francés, la coreografía explora el amor y la seducción a lo largo de tres actos y un epílogo.",
+            "La proyección empieza a las 19:00 del 6 de febrero en el Auditorio Pierre Bergé. Entradas de 300 MAD (250 para socios), recogida una hora antes."
+          ]
+        ]
+      },
+      "practical": [
+        "Retrait des billets à l’Auditorium Pierre Bergé une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association ; une entrée au musée ne remplace pas ce billet.",
+        "Collect tickets at the Pierre Bergé Auditorium one hour before the start. Check availability on the association’s ticketing site; a museum admission ticket does not replace the event ticket.",
+        "تسحب تذاكر العرض من قاعة بيير بيرجيه قبل البداية بساعة واحدة. تحقق من التوفر عبر منصة الجمعية؛ تذكرة دخول المتحف ليست تذكرة العرض.",
+        "Recoge las entradas en el Auditorio Pierre Bergé una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación; la entrada al museo no sustituye la del espectáculo."
+      ],
+      "lowPrice": 300,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/245-large_default/le-parc.jpg",
+      "discoveryCategory": "other",
+      "typeLabel": [
+        "Retransmission de ballet",
+        "Ballet screening",
+        "عرض باليه",
+        "Proyección de ballet"
+      ]
+    },
+    {
+      "id": "yslm-marie-josephe-jude-20270217",
+      "venue": "yslm",
+      "title": [
+        "Marie-Josèphe Jude : récital Debussy",
+        "Marie-Josèphe Jude: Debussy piano recital",
+        "ماري جوزيف جود: أمسية ديبوسي على البيانو",
+        "Marie-Josèphe Jude: recital de piano de Debussy"
+      ],
+      "metaTitle": [
+        "Marie-Josèphe Jude : récital Debussy · Marrakech",
+        "Marie-Josèphe Jude: Debussy piano recital · Marrakech",
+        "ماري جوزيف جود: أمسية ديبوسي على البيانو · Marrakech",
+        "Marie-Josèphe Jude: recital de piano de Debussy · Marrakech"
+      ],
+      "description": [
+        "La pianiste Marie-Josèphe Jude interprète des préludes de Claude Debussy à Marrakech.",
+        "Pianist Marie-Josèphe Jude performs preludes by Claude Debussy in Marrakech.",
+        "تعزف ماري جوزيف جود مختارات من مقدمات كلود ديبوسي في مراكش.",
+        "La pianista Marie-Josèphe Jude interpreta preludios de Claude Debussy en Marrakech."
+      ],
+      "artist": [
+        "Marie-Josèphe Jude",
+        "Marie-Josèphe Jude",
+        "Marie-Josèphe Jude",
+        "Marie-Josèphe Jude"
+      ],
+      "type": "MusicEvent",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/concerts/113-concert-piano-marie-josephe-jude.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/concerts/113-concert-piano-marie-josephe-jude.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Au programme : Danseuses de Delphes, La Puerta del vino, Bruyères, Général Lavine – eccentric, La cathédrale engloutie et Feux d’artifice. Marie-Josèphe Jude enseigne au Conservatoire de Paris depuis 2016.",
+            "Le récital se tient le 17 février à 19 h à l’Auditorium Pierre Bergé. Billets à 300 DH, à retirer une heure avant le concert."
+          ],
+          [
+            "The program includes Danseuses de Delphes, La Puerta del vino, Bruyères, Général Lavine – eccentric, La cathédrale engloutie and Feux d’artifice. Jude has taught at the Paris Conservatory since 2016.",
+            "The recital begins at 7 PM on February 17 at the Pierre Bergé Auditorium. Tickets are MAD 300, collectible one hour beforehand."
+          ],
+          [
+            "يتضمن البرنامج ست مقدمات منها راقصات دلفي وبوابة النبيذ والكاتدرائية الغارقة والألعاب النارية. تدرس ماري جوزيف جود في المعهد الموسيقي بباريس منذ 2016.",
+            "يقام الحفل يوم 17 فبراير على الساعة السابعة مساء بقاعة بيير بيرجيه. ثمن التذكرة 300 درهم، وتسحب قبل الحفل بساعة."
+          ],
+          [
+            "El programa incluye Danseuses de Delphes, La Puerta del vino, Bruyères, Général Lavine – eccentric, La cathédrale engloutie y Feux d’artifice. Jude enseña en el Conservatorio de París desde 2016.",
+            "El recital comienza a las 19:00 del 17 de febrero en el Auditorio Pierre Bergé. Entradas de 300 MAD, recogida una hora antes."
+          ]
+        ]
+      },
+      "practical": [
+        "Retrait des billets à l’Auditorium Pierre Bergé une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association ; une entrée au musée ne remplace pas ce billet.",
+        "Collect tickets at the Pierre Bergé Auditorium one hour before the start. Check availability on the association’s ticketing site; a museum admission ticket does not replace the event ticket.",
+        "تسحب تذاكر العرض من قاعة بيير بيرجيه قبل البداية بساعة واحدة. تحقق من التوفر عبر منصة الجمعية؛ تذكرة دخول المتحف ليست تذكرة العرض.",
+        "Recoge las entradas en el Auditorio Pierre Bergé una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación; la entrada al museo no sustituye la del espectáculo."
+      ],
+      "lowPrice": 300,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/img/cms/09.jpg",
+      "performerName": "Marie-Josèphe Jude"
+    },
+    {
+      "id": "meydene-said-wadie-ztek-taw-20270130",
+      "venue": "meydene",
+      "title": [
+        "Saïd & Wadie : Ztek Taw",
+        "Saïd & Wadie: Ztek Taw",
+        "سعيد ووديع: زتك تاو",
+        "Saïd & Wadie: espectáculo de humor Ztek Taw"
+      ],
+      "metaTitle": [
+        "Saïd & Wadie : Ztek Taw · Marrakech",
+        "Saïd & Wadie: Ztek Taw · Marrakech",
+        "سعيد ووديع: زتك تاو · Marrakech",
+        "Saïd & Wadie: espectáculo de humor Ztek Taw · Marrakech"
+      ],
+      "description": [
+        "Le duo comique Saïd & Wadie présente son spectacle Ztek Taw au théâtre Meydene.",
+        "Comedy duo Saïd & Wadie brings its show Ztek Taw to Meydene Theater.",
+        "يقدم الثنائي الكوميدي سعيد ووديع عرض زتك تاو بمسرح ميدين.",
+        "El dúo cómico Saïd & Wadie presenta Ztek Taw en el teatro Meydene."
+      ],
+      "artist": [
+        "Saïd & Wadie",
+        "Saïd & Wadie",
+        "Saïd & Wadie",
+        "Saïd & Wadie"
+      ],
+      "type": "ComedyEvent",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "20:30",
+      "url": "https://guichet.com/ma-en/event/theatre-humour/said-wadie-ztek-taw-a-marrakech-6649",
+      "sourceUrls": [
+        "https://guichet.com/ma-en/event/theatre-humour/said-wadie-ztek-taw-a-marrakech-6649"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Spectacle d’humour à deux, Ztek Taw se joue au théâtre Meydene sur M Avenue le samedi 30 janvier à 20 h 30.",
+            "Les réservations passent par Guichet ; renseignements au 06 60 31 65 00. Les disponibilités sont à vérifier auprès de la billetterie."
+          ],
+          [
+            "Ztek Taw is a two-person comedy show at Meydene Theater on M Avenue on Saturday, January 30, at 8:30 PM.",
+            "Book through Guichet; event information: +212 660 316 500. Check ticket availability with the official booking platform."
+          ],
+          [
+            "زتك تاو عرض كوميدي ثنائي بمسرح ميدين في إم أفنيو يوم السبت 30 يناير على الساعة الثامنة والنصف مساء.",
+            "الحجز عبر منصة Guichet، والاستفسار على الرقم 0660316500. يرجى التحقق من توفر التذاكر لدى المنصة الرسمية."
+          ],
+          [
+            "Ztek Taw es un espectáculo de humor a dúo en el teatro Meydene de M Avenue el sábado 30 de enero a las 20:30.",
+            "Reserva a través de Guichet; información en el +212 660 316 500. Consulta la disponibilidad en la taquilla oficial."
+          ]
+        ]
+      },
+      "reviewed": "2026-12-26",
+      "organizerName": "Meydene",
+      "officialArtworkUrl": "https://cdnv2.guichet.com/public/events/covers/XbNfsKnXy8APs118OdVIdTTyAxnDH69jTTvsDMAh.jpg?v=1795621742"
+    },
+    {
+      "id": "palais-congres-daft-punkz-tribute-20270108",
+      "venue": "palais-congres",
+      "title": [
+        "Daft PunkZ : concert hommage à Daft Punk",
+        "Daft PunkZ: Daft Punk tribute concert",
+        "دافت بانكز: حفل تكريمي لدافت بانك",
+        "Daft PunkZ: concierto tributo a Daft Punk"
+      ],
+      "metaTitle": [
+        "Daft PunkZ : concert hommage à Daft Punk · Marrakech",
+        "Daft PunkZ: Daft Punk tribute concert · Marrakech",
+        "دافت بانكز: حفل تكريمي لدافت بانك · Marrakech",
+        "Daft PunkZ: concierto tributo a Daft Punk · Marrakech"
+      ],
+      "description": [
+        "Underground Productions présente un concert hommage au duo électronique français au Palais des Congrès de Marrakech.",
+        "Underground Productions presents a concert tribute to the French electronic duo at Marrakech’s convention palace.",
+        "تقدم أندرغراوند برودكشنز حفلاً تكريمياً للثنائي الفرنسي للموسيقى الإلكترونية بقصر المؤتمرات بمراكش.",
+        "Underground Productions presenta un concierto tributo al dúo francés de música electrónica en el Palacio de Congresos de Marrakech."
+      ],
+      "artist": [
+        "Daft PunkZ",
+        "Daft PunkZ",
+        "Daft PunkZ",
+        "Daft PunkZ"
+      ],
+      "type": "MusicEvent",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "startTime": "20:00",
+      "url": "https://iticket.ma/events/concerts/daft-punk-tribute-a-marrakech",
+      "sourceUrls": [
+        "https://guichet.com/ma-fr/event/concerts/daft-punk-tribute-a-marrakech-6586",
+        "https://iticket.ma/events/concerts/daft-punk-tribute-a-marrakech",
+        "https://www.ticket.ma/ticket/underground/4470/daft-punk-marrakech-2027"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Daft PunkZ rend hommage au répertoire de Daft Punk. Il s’agit du groupe tribute, et non d’une représentation de Daft Punk. Le concert se tient au Hall Royal du Palais des Festivals et des Congrès.",
+            "Le vendredi 8 janvier, ouverture des portes à 19 h 30 et concert à 20 h. La billetterie iTicket indique des places à partir de 300 DH et un âge minimum de six ans. Vérifiez la disponibilité avant de vous déplacer.",
+            "Ticket.ma affiche la vente fermée et LiveTicket indique une indisponibilité ; l’événement reste référencé sur les billetteries. Ne présumez pas que des places sont disponibles."
+          ],
+          [
+            "Daft PunkZ is a tribute act honoring the catalog of Daft Punk, not an appearance by Daft Punk themselves. The concert is scheduled for the Hall Royal at the Palais des Festivals et des Congrès.",
+            "On Friday January 8, doors open at 7:30 PM and the concert starts at 8 PM. iTicket lists tickets from MAD 300 and a minimum age of six. Check availability before traveling.",
+            "Ticket.ma shows sales closed and LiveTicket unavailable; the event remains listed on other ticketing sites. Do not assume tickets are available."
+          ],
+          [
+            "دافت بانكز فرقة تقدم حفلاً تكريمياً لأعمال دافت بانك، وليس ظهوراً للثنائي الأصلي. يقام الحفل بالقاعة الملكية لقصر المهرجانات والمؤتمرات.",
+            "تفتح الأبواب يوم الجمعة 8 يناير على الساعة السابعة والنصف مساء ويبدأ الحفل في الثامنة. تعرض منصة iTicket تذاكر ابتداء من 300 درهم ولعمر ست سنوات فما فوق. تحقق من التوفر قبل التنقل.",
+            "تعرض Ticket.ma البيع مغلقاً وتشير LiveTicket إلى عدم التوفر، مع استمرار إدراج الحفل لدى منصات أخرى. تحقق من توفر التذاكر قبل التنقل."
+          ],
+          [
+            "Daft PunkZ es una banda tributo al repertorio de Daft Punk, no una actuación del dúo original. El concierto se celebra en el Hall Royal del Palacio de Festivales y Congresos.",
+            "El viernes 8 de enero, apertura de puertas a las 19:30 y concierto a las 20:00. iTicket indica entradas desde 300 MAD y edad mínima de seis años. Comprueba la disponibilidad antes de desplazarte.",
+            "Ticket.ma muestra la venta cerrada y LiveTicket indica falta de disponibilidad; el evento sigue listado en otras plataformas. Comprueba si quedan entradas."
+          ]
+        ]
+      },
+      "reviewed": "2026-12-26",
+      "organizerName": "Underground Productions",
+      "performerName": "Daft PunkZ",
+      "lowPrice": 300,
+      "currency": "MAD",
+      "practical": [
+        "Hall Royal, ouverture des portes à 19 h 30. Consultez la billetterie du concert avant le déplacement.",
+        "Hall Royal, doors at 7:30 PM. Check concert tickets before traveling.",
+        "القاعة الملكية، فتح الأبواب 19:30. تحقق من تذاكر الحفل قبل التنقل.",
+        "Hall Royal, apertura de puertas a las 19:30. Consulta las entradas antes de desplazarte."
+      ],
+      "officialArtworkUrl": "https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794229621485-s2cxvwsq1gf.png"
     }
   ],
   "sources": [

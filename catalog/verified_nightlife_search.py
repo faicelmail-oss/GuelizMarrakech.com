@@ -75,4 +75,7 @@ def event_features(e):
     if e['id']=='four-seasons-zest-sundown-20261231':f.add('rooftop')
     if e['id'] in ('lemma-walid-rahmani-noureddine-rajraji-20261226','hajib-on-tour-20270102','hamid-el-kasri-20270122','le-choeur-du-sud-20270123','meydene-layali-al-bahja-20261226','meydene-rhany-en-prive-20270122'):f.add('live_music')
     if e['id']=='rooftop-garden-nobu-nye-2027':f.add('rooftop')
+    if e['id'].startswith('comptoir-darna-dj-'):f.update(('dj','nightclub_access'))
+    if e['id']=='kenzi-rose-garden-glam-shine-20261231':f.add('dinner_show')
+    if e['id'] in ('yslm-francois-frederic-guy-20270120','yslm-marie-josephe-jude-20270217','palais-congres-daft-punkz-tribute-20270108'):f.add('live_music')
     return sorted(f)

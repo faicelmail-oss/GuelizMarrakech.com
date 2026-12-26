@@ -42,7 +42,11 @@ def build(root,origin,read,write,data,new,graph,setgraph):
                 # Label any venue-atmosphere photograph separately from actual event artwork.
                 img=f'<img src="{esc(image)}" alt="{esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if image else ''
                 illustration=f'<span class="venue-art-caption">{esc(["Photo du lieu","Venue photo","صورة المكان","Foto del local"][j])}</span>' if x.get('imageIllustrative') and img else ''
-                items.append(f'<li data-venue-expiry="{end_at(x).isoformat()}"><a class="venue-activity-link" href="{esc(dest)}">{img}<span><span class="venue-event-date">{show_date(x)}</span><strong>{esc(title)}</strong>{illustration}<span class="venue-detail-label">{esc(ALL[j])}</span></span></a></li>')
+                poster=''
+                if not img and x.get('officialArtworkUrl'):
+                    label=['Affiche officielle','Official poster','الملصق الرسمي','Cartel oficial'][j]
+                    poster=f'<a class="venue-official-poster" href="{esc(x["officialArtworkUrl"])}" target="_blank" rel="noopener noreferrer">{esc(label)}</a>'
+                items.append(f'<li data-venue-expiry="{end_at(x).isoformat()}"><a class="venue-activity-link" href="{esc(dest)}">{img}<span><span class="venue-event-date">{show_date(x)}</span><strong>{esc(title)}</strong>{illustration}<span class="venue-detail-label">{esc(ALL[j])}</span></span></a>{poster}</li>')
                 links.append({'@id':origin+eventpaths(x)[0]+'#event'})
             block=''
             if items:
@@ -68,6 +72,6 @@ def build(root,origin,read,write,data,new,graph,setgraph):
                 for link in links:
                     if link not in existing:existing.append(link)
                 entity['subjectOf']=existing
-            s=setgraph(s,g).replace('</head>','<link rel="stylesheet" href="/assets/venue-activity.css?v=2"></head>',1).replace('</body>','<script defer src="/assets/venue-activity.js?v=1"></script></body>',1)
+            s=setgraph(s,g).replace('</head>','<link rel="stylesheet" href="/assets/venue-activity.css?v=3"></head>',1).replace('</body>','<script defer src="/assets/venue-activity.js?v=1"></script></body>',1)
             write(path,s)
     print(f'Current venue activities: {sum(map(len,by.values()))} activities on {len(by)} venue profiles in four languages')
