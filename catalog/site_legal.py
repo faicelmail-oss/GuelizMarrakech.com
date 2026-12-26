@@ -115,6 +115,14 @@ for j in range(4):
  P['privacy'][j].append(PROPERTY_PRIVACY[j])
  P['terms'][j].append(PROPERTY_TERMS[j])
 
+BUSINESS_PRIVACY=[
+ ('Présentation d’un établissement','Pour examiner une nouvelle demande de fiche, nous traitons les informations professionnelles transmises et les coordonnées du représentant avec son accord. Les coordonnées privées ne sont pas publiées, et la demande ne crée pas automatiquement une fiche ou un accès professionnel. Les demandes inactives peuvent être supprimées de la file de traitement après un an.'),
+ ('Business listing requests','To review a new business listing request, we process the business information submitted and the representative’s contact details with their consent. Private contact details are not published, and the request does not automatically create a listing or business access. Inactive requests are eligible for deletion from the review queue after one year.'),
+ ('طلبات تقديم المؤسسات','لمراجعة طلب إنشاء صفحة جديدة، نعالج المعلومات المهنية المرسلة وبيانات التواصل الخاصة بالممثل بموافقته. لا تُنشر بيانات التواصل الخاصة ولا يؤدي الطلب تلقائياً إلى إنشاء صفحة أو منح صلاحيات مهنية. تصبح الطلبات غير النشطة قابلة للحذف من قائمة المراجعة بعد سنة.'),
+ ('Solicitudes de fichas de establecimientos','Para revisar una solicitud de nueva ficha, tratamos la información profesional enviada y los datos de contacto de su representante con su consentimiento. Los datos privados no se publican y la solicitud no crea automáticamente una ficha ni un acceso profesional. Las solicitudes inactivas pueden eliminarse de la cola de revisión después de un año.')
+]
+for j in range(4):P['privacy'][j].append(BUSINESS_PRIVACY[j])
+
 def e(x):return html.escape(str(x),quote=True)
 def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
  for key,paths in ROUTES.items():
