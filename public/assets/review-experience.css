@@ -296,3 +296,23 @@
 .review-criteria-insights .review-criterion-row:last-child{border-bottom:0}
 .review-criterion-label{display:grid;gap:2px;min-width:0}.review-criterion-label strong{font-size:13px;font-weight:650}.review-criterion-label small{font-size:11px;color:#66746a}
 .review-criterion-bar{height:7px;border-radius:4px;background:#e8ebe6;overflow:hidden}.review-criterion-bar span{height:100%;display:block;background:#df9d26;border-radius:4px}.review-criterion-score{font-variant-numeric:tabular-nums;font-size:15px;text-align:end;color:#213328}
+
+/* iOS Safari: explicit visual-viewport bounds, not a centered dialog sized
+   against the larger layout viewport. On phones the footer is in normal
+   scroll flow so the last control never sits beneath browser chrome. */
+@media(max-width:720px){
+ .community-dialog.review-dialog.review-studio-v8{
+  box-sizing:border-box;position:fixed;inset:auto;top:calc(var(--review-vtop,0px) + 6px);left:calc(var(--review-vleft,0px) + 6px);
+  margin:0;width:calc(var(--review-vwidth,100vw) - 12px);max-width:calc(var(--review-vwidth,100vw) - 12px);min-width:0;
+  height:calc(var(--review-vheight,100dvh) - 12px);max-height:calc(var(--review-vheight,100dvh) - 12px);min-height:0;
+  overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;scroll-padding-block:12px 24px;
+ }
+ .review-studio-v8 .review-submit-footer{position:static;box-sizing:border-box;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px));}
+ .review-studio-v8 .review-submit-footer .review-btn.primary{box-sizing:border-box;min-height:48px;white-space:normal;}
+ .review-studio-v8 .review-field textarea,.review-studio-v8 .review-quality-row input,.review-studio-v8 .review-quality-row select{font-size:16px;}
+ .review-studio-v8 .review-photo-thumbnail{width:100%;min-width:0}
+ .review-studio-v8 .review-star-main .review-star-buttons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}
+ .review-studio-v8 .review-star-main .review-star-button{width:100%;max-width:48px}
+}
+.review-studio-v8 .review-rating-required{font-size:13px;font-weight:650;color:#9e3b2b;margin:8px 0 0;line-height:1.4}
+.review-studio-v8 .review-rating-required:empty{display:none}

@@ -86,7 +86,16 @@ function renderInsights(rows,criterionRatings={}){
 function showSummary(d){let wrap=el('div','','review-own-details');if(d.headline)wrap.append(el('strong',d.headline));if(isRated(d.rating))wrap.append(starsDisplay(d.rating));for(const [k,v] of Object.entries(d.ratings||{}))if(isRated(v))wrap.append(el('span',starLabel(k)+' · '+v+'/5','review-detail-pill'));let pills=detailPills(d);if(pills.children.length)wrap.append(pills);let ratings=answerSummary(d);if(ratings.children.length)wrap.append(ratings);for(const [k,v] of Object.entries(d.aspects||{}))if(scores.includes(v))wrap.append(el('span',label(k)+': '+copy[v],'review-detail-pill'));return wrap}
 async function open({slug=c.place,name,review,onDone}={}){
  if(!slug)return; if(!c.user){c.signIn(()=>open({slug,name,review,onDone}));return}
- let dlg=c.show(copy.title);dlg.classList.add('review-dialog','review-studio','review-studio-v8');let msg=el('p',copy.loading,'review-feedback');dlg.append(msg);
+ let dlg=c.show(copy.title);dlg.classList.add('review-dialog','review-studio','review-studio-v8');
+ // Safari's address bar and keyboard change the visual viewport independently
+ // of the CSS layout viewport. Keep the dialog inside the actual usable area.
+ const viewport=window.visualViewport;
+ if(viewport&&typeof dlg.style.setProperty==='function'){
+  const syncViewport=()=>{dlg.style.setProperty('--review-vheight',Math.floor(viewport.height)+'px');dlg.style.setProperty('--review-vwidth',Math.floor(viewport.width)+'px');dlg.style.setProperty('--review-vtop',Math.floor(viewport.offsetTop)+'px');dlg.style.setProperty('--review-vleft',Math.floor(viewport.offsetLeft)+'px')};
+  syncViewport();viewport.addEventListener('resize',syncViewport);viewport.addEventListener('scroll',syncViewport);
+  dlg.addEventListener('close',()=>{viewport.removeEventListener('resize',syncViewport);viewport.removeEventListener('scroll',syncViewport)},{once:true});
+ }
+ let msg=el('p',copy.loading,'review-feedback');dlg.append(msg);
  await ready;if(!dlg.open)return;if(!taxonomy){msg.textContent=copy.error;return}
  const place=taxonomy.places[slug]||{},group=taxonomy.groups[place.group]||taxonomy.groups.general,placeName=name||place.name||slug;
  const layout=place.ratingLayout||{primary:[],secondary:[],legacy:[],hiddenQuestions:[],sections:taxonomy.question_sets.general};
@@ -111,7 +120,7 @@ async function open({slug=c.place,name,review,onDone}={}){
   let submitting=false,submitButton;
   const count=el('span','','review-rated-count');
   function rateCount(){let n=Object.values(draft.ratings).filter(isRated).length;count.textContent=n?n+' '+elegant.count:elegant.optional}
-  function valid(){if(!isRated(draft.rating)){err();return false}return true}
+  function valid(){if(!isRated(draft.rating)){err();ratingRequired.textContent=elegant.empty;overall.scrollIntoView({block:'start',behavior:'auto'});overall.querySelector('button')?.focus({preventScroll:true});return false}return true}
   async function submit(){
    if(submitting)return;if(preparing){err(photoCopy[5]);return}if(!valid())return;
    submitting=true;const all=[...form.querySelectorAll('button,input,textarea,select')];all.forEach(b=>b.disabled=true);
@@ -123,13 +132,13 @@ async function open({slug=c.place,name,review,onDone}={}){
     // attestation. Clicking Post is affirmative; no separate checkbox gate.
     if(images.length){const fd=new FormData();fd.append('review',JSON.stringify(data));fd.append('rights','yes');for(let i=0;i<images.length;i++)fd.append('photos',images[i],'visit-'+(i+1)+'.jpg');data=fd}
     await c.api(review?'me/reviews/'+encodeURIComponent(slug)+'/edit':'places/'+encodeURIComponent(slug)+'/review','POST',data);await c.refresh();success();
-   }catch(e){err(e.message==='photo_limit'?photoCopy[6]:e.message==='rights_required'?photoCopy[7]:copy.error);submitting=false;all.forEach(b=>b.disabled=false);submitButton.disabled=!isRated(draft.rating)}
+   }catch(e){err(e.message==='photo_limit'?photoCopy[6]:e.message==='rights_required'?photoCopy[7]:copy.error);submitting=false;all.forEach(b=>b.disabled=false);submitButton.disabled=false}
   }
   form.addEventListener('submit',e=>{e.preventDefault();submit()});
   const sectionHeading=(txt,optional=false)=>{let head=el('div','','review-studio-section-head');head.append(el('h3',txt,'review-section-title'));if(optional)head.append(el('span',elegant.optional,'review-studio-optional'));return head};
   function ratingRows(keys){const box=el('div','','review-rating-list');for(const key of keys){let row=el('div','','review-star-aspect-row');row.setAttribute('data-rating-key',key);row.append(el('span',starLabel(key),'review-star-aspect-label'),starControl(draft.ratings[key],n=>{if(n){draft.ratings[key]=n;delete draft.answers[key]}else delete draft.ratings[key];rateCount()},starLabel(key)));box.append(row)}return box}
-  const overall=el('section','','review-overall-panel');overall.append(sectionHeading(elegant.overall),el('p',elegant.hint,'review-secondary'));
-  let f=el('fieldset','','review-fieldset review-overall-rating');f.append(starControl(draft.rating,n=>{draft.rating=n;feedback.textContent='';if(submitButton)submitButton.disabled=!isRated(n)},starCopy[16],true));overall.append(f);
+  const overall=el('section','','review-overall-panel'),ratingRequired=el('p','','review-rating-required');ratingRequired.setAttribute('role','alert');overall.append(sectionHeading(elegant.overall),el('p',elegant.hint,'review-secondary'));
+  let f=el('fieldset','','review-fieldset review-overall-rating');f.append(starControl(draft.rating,n=>{draft.rating=n;feedback.textContent='';ratingRequired.textContent=''},starCopy[16],true));overall.append(f,ratingRequired);
   const ratings=el('section','','review-core-panel'),rHead=el('div','','review-studio-section-head');rHead.append(el('h3',elegant.ratings,'review-section-title'),count);ratings.append(rHead,el('p',elegant.rateHint,'review-secondary'),ratingRows(primary));rateCount();
   if(secondary.length){let more=el('details','','review-extra-ratings'),sum=el('summary');sum.append(el('span',elegant.more),el('span',String(secondary.length),'review-more-count'));more.append(sum,ratingRows(secondary));ratings.append(more)}
   const writing=el('section','','review-writing-panel'),l=el('label','','review-field');l.append(sectionHeading(elegant.writing,true));let t=el('textarea');t.rows=4;t.maxLength=2000;t.value=draft.body;t.placeholder=elegant.writeHint;t.setAttribute('aria-label',elegant.writing);
@@ -169,7 +178,7 @@ async function open({slug=c.place,name,review,onDone}={}){
    const visit=el('label','','review-quality-row');visit.append(el('span',elegant.month,'review-quality-question'));let date=el('input');date.type='month';date.max=new Date().toISOString().slice(0,7);date.value=draft.visit_month;date.addEventListener('change',()=>draft.visit_month=date.value);visit.append(date);inner.append(visit);panel.append(inner);return panel
   }
   const footer=el('footer','','review-submit-footer'),notice=el('div','','review-submit-notice');notice.append(el('p',elegant.rights),el('small',elegant.public));
-  submitButton=btn(elegant.post,submit,'review-btn primary');submitButton.disabled=!isRated(draft.rating);
+  submitButton=btn(elegant.post,submit,'review-btn primary');submitButton.disabled=false;
   footer.append(feedback,notice,submitButton);
   form.append(overall,ratings,writing,photoPanel(),qualityPanel(),footer);
   dlg.scrollTop=0;title.tabIndex=-1;title.focus({preventScroll:true});

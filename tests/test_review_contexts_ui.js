@@ -10,7 +10,7 @@ const layouts=JSON.parse(execFileSync('python',['-c',"import json,sys;sys.path.i
 tax.places=Object.fromEntries(records.map(x=>[slug(x.name),{name:x.name,group:types[x.type]||'general',type:x.type,categoryLabel:[x.type,x.type,x.type,x.type],ratingLayout:layouts[slug(x.name)]}]));
 
 class Element{
- constructor(tag){this.tagName=tag.toLowerCase();this.children=[];this.attrs={};this.handlers={};this._text='';this.className='';this.style={};this.disabled=false;this.checked=false;this.value='';this.open=true;this.classList={add:(...x)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),...x])].join(' ')},contains:x=>this.className.split(/\s+/).includes(x),toggle:(x,on)=>{let a=this.className.split(/\s+/).filter(Boolean);if(on&&!a.includes(x))a.push(x);if(!on)a=a.filter(y=>y!==x);this.className=a.join(' ');return !!on}}}
+ constructor(tag){this.tagName=tag.toLowerCase();this.children=[];this.attrs={};this.handlers={};this._text='';this.className='';this.style={setProperty:(key,val)=>{this.style[key]=val}};this.disabled=false;this.checked=false;this.value='';this.open=true;this.classList={add:(...x)=>{this.className=[...new Set([...this.className.split(/\s+/).filter(Boolean),...x])].join(' ')},contains:x=>this.className.split(/\s+/).includes(x),toggle:(x,on)=>{let a=this.className.split(/\s+/).filter(Boolean);if(on&&!a.includes(x))a.push(x);if(!on)a=a.filter(y=>y!==x);this.className=a.join(' ');return !!on}}}
  set textContent(v){this._text=String(v);this.children=[]}get textContent(){return this._text+this.children.map(x=>typeof x==='string'?x:x.textContent).join('')}
  append(...items){for(const x of items){if(typeof x==='object'){if(x.parent){let i=x.parent.children.indexOf(x);if(i>=0)x.parent.children.splice(i,1)}x.parent=this}this.children.push(x)}}
  replaceChildren(...items){for(const x of this.children)if(typeof x==='object')x.parent=null;this.children=[];this._text='';this.append(...items)}
@@ -31,21 +31,22 @@ function fixture(lang){
  let dialog=null,last=null,requested='';
  const document={createElement:t=>{let e=new Element(t);if(t==='canvas'){e.getContext=()=>({fillRect(){},drawImage(){}});e.toBlob=fn=>fn(new Blob(['prepared'],{type:'image/jpeg'}))}return e},createElementNS:(_,t)=>new Element(t)};
  const c={lang,place:null,user:{name:'Private test'},ready:Promise.resolve(),routes:{contributions:'/test-only'},show(title){dialog=new Element('dialog');let h=new Element('h2');h.textContent=title;let b=new Element('button');b.className='close';dialog.append(b,h);return dialog},async api(route,method,data){last={route,method,data};return{ok:true}},async refresh(){}};
- const box={window:{GuelizCommunity:c},document,fetch:async u=>{requested=u;return{ok:true,json:async()=>tax}},Intl,Date,Set,FormData,URL,Blob,createImageBitmap:async()=>({width:960,height:720,close(){}}),console};
- vm.runInNewContext(fs.readFileSync(path.join(ROOT,'public/assets/review-experience.js'),'utf8'),box);return{review:box.window.GuelizReview,get dialog(){return dialog},get last(){return last},get requested(){return requested}};
+ const viewport={height:635,width:390,offsetTop:0,offsetLeft:0,listeners:{},addEventListener(key,fn){this.listeners[key]=fn},removeEventListener(key,fn){if(this.listeners[key]===fn)delete this.listeners[key]}};
+ const box={window:{GuelizCommunity:c,visualViewport:viewport},document,fetch:async u=>{requested=u;return{ok:true,json:async()=>tax}},Intl,Date,Set,FormData,URL,Blob,createImageBitmap:async()=>({width:960,height:720,close(){}}),console};
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,'public/assets/review-experience.js'),'utf8'),box);return{review:box.window.GuelizReview,get dialog(){return dialog},get last(){return last},get requested(){return requested},viewport};
 }
 function button(d,label){const b=d.querySelectorAll('button').find(x=>x.textContent===label);assert.ok(b,'missing '+label);return b}
 function questions(d){return d.querySelectorAll('select').filter(x=>x.name?.startsWith('quality-'))}
 function question(d,id){const el=questions(d).find(x=>x.name==='quality-'+id);assert(el,'missing '+id);return el}
 (async()=>{
  let f=fixture('en');await f.review.open({slug:'al-fassia-gueliz'});assert.equal(f.requested,'/assets/review-schema.json?v=8');let d=f.dialog;
- assert.equal(d.querySelector('h2').textContent,tax.places['al-fassia-gueliz'].name);assert(d.querySelector('.review-studio-header'));assert.equal(d.querySelector('.review-star-number').textContent,'–');
+ assert.equal(d.style['--review-vheight'],'635px');assert.equal(d.style['--review-vwidth'],'390px');f.viewport.height=345;f.viewport.offsetTop=23;f.viewport.listeners.resize();assert.equal(d.style['--review-vheight'],'345px');assert.equal(d.style['--review-vtop'],'23px');assert.equal(d.querySelector('h2').textContent,tax.places['al-fassia-gueliz'].name);assert(d.querySelector('.review-studio-header'));assert.equal(d.querySelector('.review-star-number').textContent,'–');
  assert.equal(d.querySelectorAll('.review-star-main').length,1);assert.equal(d.querySelector('.review-star-main').querySelectorAll('button').length,5);
  assert.equal(d.querySelector('.review-core-panel').querySelectorAll('.review-star-aspect-row').filter(x=>x.parent.parent.classList.contains('review-core-panel')).length,6);
  assert(!/I recommend|Mixed experience|What was the occasion/.test(d.textContent));
  assert(d.textContent.includes('Food'));assert(d.textContent.includes('Service'));assert(d.textContent.includes('Atmosphere'));assert(d.textContent.includes('Add photos'));assert(d.textContent.includes('necessary rights'));
  assert.equal(d.querySelectorAll('input').filter(x=>x.type==='checkbox').length,0);
- const submit=button(d,'Post review');assert(submit.disabled);
+ const submit=button(d,'Post review');assert(!submit.disabled);await submit.click();assert.equal(f.last,null);assert(d.querySelector('.review-rating-required').textContent.includes('overall rating'));
  const chosen={service_speed:'slow',music_volume:'no_music',booking_ease:'not_applicable'};
  for(const [k,v] of Object.entries(chosen)){const e=question(d,k);assert(e.children.find(o=>o.value===v),k+' '+v);e.value=v;await e.fire('change')}
  await d.querySelector('.review-star-main').querySelectorAll('button')[4].click();assert.equal(d.querySelector('.review-star-number').textContent,'5');assert.equal(d.querySelector('.review-star-feedback').textContent,'Excellent');assert(!submit.disabled);
