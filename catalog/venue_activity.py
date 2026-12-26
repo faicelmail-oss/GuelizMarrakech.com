@@ -28,7 +28,7 @@ def build(root,origin,read,write,data,new,graph,setgraph):
     for x in nh['events']:
         slug=nh['venues'][x['venue']]['slug']
         if slug not in places:raise ValueError(f'Unresolved venue {slug}')
-        if end_at(x)>now:by[slug].append(x)
+        if not x.get('discoveryHold') and end_at(x)>now:by[slug].append(x)
     for x in news:
         slug=x.get('venueSlug')
         if not slug and x.get('event') in by_event:

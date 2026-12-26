@@ -33,7 +33,7 @@ def date_text(x,j):
 def build(root,read,write,data,new,hub,indexed):
  nh=json.loads((root/'catalog/neighbourhood.json').read_text());news=json.loads((root/'catalog/local-news.json').read_text());film=json.loads((root/'catalog/cinema-programme.json').read_text());places={d['slug']:d for d in data}
  now=datetime.now(ZoneInfo('Africa/Casablanca'))
- current=sorted([x for x in nh['events'] if x.get('image') and end_at(x)>now],key=lambda x:(x['start']<now.date().isoformat(),x['start'],x.get('startTime','')))
+ current=sorted([x for x in nh['events'] if not x.get('discoveryHold') and x.get('image') and end_at(x)>now],key=lambda x:(x['start']<now.date().isoformat(),x['start'],x.get('startTime','')))
  # Diversify by activity instead of publishing a grid dominated by a single venue.
  featured=[]
  for group in ('other','nightlife','exhibition','food','comedy','music'):

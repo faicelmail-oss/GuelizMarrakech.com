@@ -39,6 +39,7 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
  events=[]
  places_by_slug={x['slug']:x for x in rows}
  for ev in calendar['events']:
+  if ev.get('discoveryHold'):continue
   v=calendar['venues'][ev['venue']]
   place=places_by_slug.get(v['slug'])
   if not place:continue

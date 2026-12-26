@@ -44,12 +44,12 @@ def event_card(x,v,j,h):
  pic=(f'<a class="wo-art" href="{e(url)}" aria-label="{e(title)}"><img src="{e(x["image"])}" alt="{e(pick(x.get("imageAlt",title),j))}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>' if x.get('image') else '')
  if x.get('imageIllustrative'):
   pic+='<p class="wo-image-context">'+e(pick(x['imageAlt'],j))+'</p>'
- attrs=''.join(' data-'+k.replace('Time','-time')+'="'+e(x[k])+'"' for k in ['startTime','endTime'] if x.get(k))
- return f'<article class="wo-card{" wo-no-art" if not pic else ""}" id="{e(x["id"])}" data-wo-item data-cat="{c}" data-cats="{e(category_values)}" data-start="{e(x["start"])}" data-end="{e(x["end"])}"{attrs}>{pic}<div class="wo-card-info"><p class="wo-meta"><span>{e(LABELS[c][j])}</span><span>{times(x,j)}</span></p><h3><a href="{e(url)}">{e(title)}</a></h3><p class="wo-venue">{e(v["name"])}</p><p class="wo-excerpt">{e(x["description"][j])}</p></div></article>'
+ attrs=(' data-wo-hold="true"' if x.get('discoveryHold') else '')+''.join(' data-'+k.replace('Time','-time')+'="'+e(x[k])+'"' for k in ['startTime','endTime'] if x.get(k))
+ return f'<article class="wo-card{" wo-no-art" if not pic else ""}" id="{e(x["id"])}" data-wo-item data-cat="{c}" data-cats="{e(category_values)}" data-start="{e(x["start"])}" data-end="{e(x["end"])}"{attrs}>{pic}<div class="wo-card-info"><p class="wo-meta"><span>{e(LABELS[c][j])}</span><span>{times(x,j)}</span></p><h3><a href="{e(url)}">{e(title)}</a></h3><p class="wo-venue">{e(pick(x.get("venueLabel",v["name"]),j))}</p><p class="wo-excerpt">{e(x["description"][j])}</p></div></article>'
 def redesign(root,s,j,d,url):
  data=json.loads((root/'catalog/neighbourhood.json').read_text());articles=json.loads((root/'catalog/local-news.json').read_text());h=HUBS[j]
  now=datetime.now(ZoneInfo('Africa/Casablanca'));today=now.date().isoformat()
- def group(x):return 'archive' if x['end']<today or (x['end']==today and x.get('endTime') and now.strftime('%H:%M')>=x['endTime']) else 'current' if x['start']<=today else 'upcoming'
+ def group(x):return 'archive' if x.get('discoveryHold') or x['end']<today or (x['end']==today and x.get('endTime') and now.strftime('%H:%M')>=x['endTime']) else 'current' if x['start']<=today else 'upcoming'
  current=[x for x in data['events'] if group(x)!='archive'];arch=[x for x in data['events'] if group(x)=='archive']
  current.sort(key=lambda x:(group(x)!='current',x['end'] if group(x)=='current' else x['start']))
  arch.sort(key=lambda x:x['end'],reverse=True)
@@ -80,7 +80,7 @@ def redesign(root,s,j,d,url):
  m=re.search(r'<main id="main" class="wrap neighbourhood">.*?</main>',s,re.S);assert m
  s=s[:m.start()]+'<main id="main" class="wrap neighbourhood wo-page">'+body+'</main>'+s[m.end():]
  s=s.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('<script src="/assets/live-programmes.js?v=2" defer></script>','')
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"><link rel="stylesheet" href="/assets/gueliz-today.css?v=1"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=5" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"><link rel="stylesheet" href="/assets/gueliz-today.css?v=1"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=6" defer></script></body>',1)
  # Match the title and description to genuinely broader coverage, not only exhibitions.
  s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(WHAT_TITLE[j])+'</title>',s,count=1)
  for attr,key,val in [('name','description',WHAT_DESC[j]),('property','og:title',WHAT_TITLE[j]),('property','og:description',WHAT_DESC[j]),('name','twitter:title',WHAT_TITLE[j]),('name','twitter:description',WHAT_DESC[j])]:

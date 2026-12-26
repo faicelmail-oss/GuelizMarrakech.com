@@ -62,11 +62,12 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
   collection=next(n for n in hubgraph['@graph'] if n['@type']=='CollectionPage')
   entities=[]
   for x in data['events']:
-   v=data['venues'][x['venue']]; paths=eventpaths(x); u=paths[j];title=pick(x['title'],j)+' · '+v['name']; desc=x['description'][j]
+   v=data['venues'][x['venue']]; paths=eventpaths(x); u=paths[j];venue_name=pick(x.get('venueLabel',v['name']),j);title=pick(x['title'],j)+' · '+venue_name; desc=x['description'][j]
    match=re.search(r'<article class="nh-event" id="'+re.escape(x['id'])+r'"[^>]*>.*?</article>',template,re.S)
    # Current cards are generated directly from verified event data in whats_on.py.
    card=match[0] if match else ''
-   entity={'@type':x.get('type','ExhibitionEvent'),'@id':origin+paths[0]+'#event','url':origin+u,'name':title,'description':desc,'startDate':iso(x['start'],x.get('startTime')),'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'Place','@id':origin+venue_url(0,v)+'#place','name':v['name'],'url':origin+venue_url(j,v),'address':{'@type':'PostalAddress','streetAddress':v['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}}}
+   entity={'@type':x.get('type','ExhibitionEvent'),'@id':origin+paths[0]+'#event','url':origin+u,'name':title,'description':desc,'startDate':iso(x['start'],x.get('startTime')),'eventStatus':'https://schema.org/'+x.get('eventStatus','EventScheduled'),'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'Place','@id':origin+venue_url(0,v)+'#place','name':v['name'],'url':origin+venue_url(j,v),'address':{'@type':'PostalAddress','streetAddress':v['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}}}
+   if x.get('venueUnconfirmed'):entity['location']={'@type':'Place','name':'Marrakech','address':{'@type':'PostalAddress','addressLocality':'Marrakech','addressCountry':'MA'}}
    if x['start']!=x['end'] or x.get('endTime') or not x.get('startTime'):entity['endDate']=iso(x['end'],x.get('endTime'))
    if x.get('type')=='ScreeningEvent' and x.get('film'):
     film=x['film'];work={'@type':'Movie','name':film['title'],'url':x['url'],'duration':'PT'+str(film['durationMinutes'])+'M'}
@@ -86,9 +87,13 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if x.get('discoveryCategory')=='nightlife':kind=['Soirée en discothèque','Nightclub event','سهرة في نادٍ ليلي','Noche de discoteca'][j]
    if 'booklore' in x['id']:kind=['Rencontre littéraire','Literary event','لقاء أدبي','Encuentro literario'][j]
    venue_title=['Lieu','Venue','المكان','Lugar'][j];type_title=['Type','Type','النوع','Tipo'][j]
-   practical=[(type_title,kind),(venue_title,v['name']),(['Adresse','Address','العنوان','Dirección'][j],v['address'])]
+   practical=[(type_title,kind),(venue_title,venue_name)]
+   if not x.get('venueUnconfirmed'):practical.append((['Adresse','Address','العنوان','Dirección'][j],v['address']))
    date_text=x['start']+(' – '+x['end'] if x['start']!=x['end'] else '')+(' · '+x['startTime'] if x.get('startTime') else '')+('–'+x['endTime'] if x.get('endTime') else '')
-   practical.insert(1,(WHEN[j],date_text))
+   if x.get('eventStatus')=='EventPostponed':
+    practical.insert(1,(['Statut','Status','الحالة','Estado'][j],['Reporté — nouvelle date à confirmer','Postponed — new date unconfirmed','مؤجل — الموعد الجديد غير مؤكد','Aplazado — nueva fecha por confirmar'][j]))
+    practical.insert(2,(['Date initialement prévue','Originally scheduled date','الموعد الأصلي','Fecha prevista inicialmente'][j],date_text))
+   else:practical.insert(1,(WHEN[j],date_text))
    if x.get('lowPrice') is not None:practical.append((['À partir de','From','ابتداء من','Desde'][j],str(x['lowPrice'])+' '+x['currency']))
    facts=''.join(f'<div><dt>{esc(k)}</dt><dd>{esc(val)}</dd></div>' for k,val in practical)
    title2=['Ce qui vous attend','What to expect','ماذا ينتظرك؟','Qué puedes esperar'][j]
@@ -103,7 +108,8 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if x.get('officialArtworkUrl') and not x.get('image'):
     label=artwork_link_label(x,j,True)
     poster='<nav class="nh-links event-official-poster"><a href="'+esc(x['officialArtworkUrl'])+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a></nav>'
-   body=header(j,title,desc)+poster+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(x.get("practical",v["practical"])[j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
+   venue_nav='' if x.get('venueUnconfirmed') else f'<a href="{venue_url(j,v)}">{esc(VISIT[j])}</a>'
+   body=header(j,title,desc)+poster+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(x.get("practical",v["practical"])[j])}</p><nav class="nh-links">{venue_nav}<a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
    related_news=next((a0 for a0 in articles if a0.get('event')==x['id']),None)
    if related_news:
     a=related_news;body=body.replace('<nav class="nh-bottom">',f'<section class="nh-story"><h2>{esc(NEWS[j])}</h2><a href="{storypaths(a)[j]}">{esc(a["title"][j])}</a></section><nav class="nh-bottom">')

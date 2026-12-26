@@ -57,7 +57,7 @@ def intro(j,kind,title,lead):
 def local_value(value,j):return value[j] if isinstance(value,list) else value
 def event_group(x,today):
  nowtime=local_now.strftime('%H:%M') if local_now.date().isoformat()==today else '00:00'
- if x['end']<today or (x['end']==today and x.get('endTime') and nowtime>=x['endTime']):return 'archive'
+ if x.get('discoveryHold') or x['end']<today or (x['end']==today and x.get('endTime') and nowtime>=x['endTime']):return 'archive'
  if x['start']>today or (x['start']==today and x.get('startTime') and nowtime<x['startTime']):return 'upcoming'
  return 'current'
 local_now=datetime.datetime.now(ZoneInfo('Africa/Casablanca'));today=local_now.date().isoformat()
@@ -86,9 +86,10 @@ for j in range(4):
   events.sort(key=lambda x:x['end'] if g=='current' else x['start'],reverse=g=='archive')
   body+=f'<section class="nh-events" data-event-group="{g}"><h2>{e(label)}</h2><div class="nh-event-list">{"".join(event_card(j,x) for x in events)}</div><p class="nh-empty"{" hidden" if events else ""}>{e(l[13])}</p></section>'
  body+=f'<nav class="nh-bottom"><a href="{street[j]}">{e(d["title"][j])}</a></nav>'
- eventschema=[{'@type':x.get('type','ExhibitionEvent'),'name':local_value(x['title'],j)+' – '+local_value(x['artist'],j),'startDate':x['start']+('T'+x['startTime']+':00+00:00' if x.get('startTime') else ''),'endDate':x['end']+('T'+x['endTime']+':00+00:00' if x.get('endTime') else ''),'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','eventStatus':'https://schema.org/EventScheduled','description':x['description'][j],'url':x['url'],'location':{'@type':'Place','name':data['venues'][x['venue']]['name'],'address':{'@type':'PostalAddress','streetAddress':data['venues'][x['venue']]['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}},'organizer':{'@type':'Organization','name':data['venues'][x['venue']]['name'],'url':HOST+purl(j,data['venues'][x['venue']]['slug'])}} for x in data['events']]
+ eventschema=[{'@type':x.get('type','ExhibitionEvent'),'name':local_value(x['title'],j)+' – '+local_value(x['artist'],j),'startDate':x['start']+('T'+x['startTime']+':00+00:00' if x.get('startTime') else ''),'endDate':x['end']+('T'+x['endTime']+':00+00:00' if x.get('endTime') else ''),'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','eventStatus':'https://schema.org/'+x.get('eventStatus','EventScheduled'),'description':x['description'][j],'url':x['url'],'location':{'@type':'Place','name':data['venues'][x['venue']]['name'],'address':{'@type':'PostalAddress','streetAddress':data['venues'][x['venue']]['address'].split(', Guéliz')[0],'addressLocality':'Marrakech','addressCountry':'MA'}},'organizer':{'@type':'Organization','name':data['venues'][x['venue']]['name'],'url':HOST+purl(j,data['venues'][x['venue']]['slug'])}} for x in data['events']]
  # For single-day timed events, do not imply midnight end when the end time is not published.
  for ev,source in zip(eventschema,data['events']):
+  if source.get('venueUnconfirmed'):ev['location']={'@type':'Place','name':'Marrakech','address':{'@type':'PostalAddress','addressLocality':'Marrakech','addressCountry':'MA'}}
   if source.get('startTime') and source['start']==source['end'] and not source.get('endTime'):ev.pop('endDate',None)
   if source.get('organizerName'):ev['organizer']={'@type':'Organization','name':source['organizerName']}
   if source.get('performerName'):ev['performer']={'@type':'Person','name':source['performerName']}
