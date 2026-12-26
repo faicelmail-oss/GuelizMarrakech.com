@@ -143,3 +143,5 @@ T['tennisclub']=('wellness','SportsActivityLocation','Club de tennis|Tennis club
 T['conferencecenter']=('culture','EventVenue','Palais des congrès|Convention center|قصر المؤتمرات|Palacio de congresos','Congrès • expositions • concerts • galas|Conferences • exhibitions • concerts • galas|مؤتمرات ومعارض وحفلات|Congresos • exposiciones • conciertos • galas')
 
 T['portuguese']=('food','Restaurant','Restaurant portugais|Portuguese restaurant|مطعم برتغالي|Restaurante portugués','Cuisine portugaise|Portuguese cuisine|المطبخ البرتغالي|Cocina portuguesa')
+
+T['luggage_storage']=('services','LocalBusiness','Consigne à bagages|Luggage storage|حفظ الأمتعة|Consigna de equipaje','Garde de bagages • modalités de dépôt|Luggage storage • drop-off arrangements|حفظ الأمتعة • شروط الإيداع|Consigna • condiciones de depósito')

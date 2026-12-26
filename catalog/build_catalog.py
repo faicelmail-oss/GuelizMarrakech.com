@@ -54,6 +54,7 @@ DAYS=[('Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche'),('Mond
 IC={'food':'◉','night':'☾','hotel':'◆','culture':'✦','shop':'▦','health':'✚','wellness':'✳','property':'▥','services':'▣','walk':'✿'}
 COL={'food':'#f9dd54','night':'#e5e9ff','hotel':'#f6c6af','culture':'#d5ecae','shop':'#f9dd54','health':'#d5ecae','wellness':'#e5e9ff','property':'#f6c6af','services':'#e5e9ff','walk':'#d5ecae'}
 def info(d,j):
+ if d.get('profileDescriptions'):return d['profileDescriptions'][j]
  if d['name'] in N:return N[d['name']][j]
  a=d['address'].split(', Marrakech')[0].split(', Marrakesh')[0].rstrip(' ,')
  return [f'{d["name"]} est une adresse de type {d["types"][0].lower()} située à {a}. Son activité publiée concerne les services suivants : {d["services"][0].lower()}.',f'{d["name"]} is a {d["types"][1].lower()} in Guéliz, at {a}. Its listed activity is {d["services"][1].lower()}.',f'{d["name"]}، {d["types"][2]} في كيليز. العنوان المنشور: {a}. النشاط: {d["services"][2]}.',f'{d["name"]} es un establecimiento de tipo {d["types"][3].lower()} en Guéliz, en {a}. Su actividad publicada: {d["services"][3].lower()}.'][j]

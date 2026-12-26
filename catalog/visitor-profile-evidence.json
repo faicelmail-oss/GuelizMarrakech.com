@@ -1,0 +1,231 @@
+{
+  "new_slugs": [
+    "cabinet-dentaire-dr-hafca-moqadem",
+    "dr-solution-clinic",
+    "urgence-dentaire-marrakech",
+    "clinique-plaza-marrakech",
+    "clinique-averroes-marrakech",
+    "pharmacie-sheraton",
+    "globalcash-gueliz",
+    "safe-bag-box-gueliz",
+    "mc-consigne-gueliz",
+    "orange-marrakech-oncf"
+  ],
+  "existing_slugs": [
+    "palacio-pharmacy-marrakech",
+    "pharmacie-du-gueliz",
+    "pharmacie-liberte",
+    "pharmacie-centrale-gueliz",
+    "pharmacie-el-filali",
+    "clinique-gueliz",
+    "clinique-ibn-tofail",
+    "polyclinique-les-narcisses",
+    "davinci-dental-clinic",
+    "marrakech-dental-clinic"
+  ],
+  "evidence": {
+    "palacio-pharmacy-marrakech": {
+      "sources": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-palacio",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "pharmacie-du-gueliz": {
+      "sources": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-du-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "pharmacie-liberte": {
+      "sources": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-liberte",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "pharmacie-centrale-gueliz": {
+      "sources": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-centrale",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "pharmacie-el-filali": {
+      "sources": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-el-filali",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "clinique-gueliz": {
+      "sources": [
+        "https://clinique-gueliz.ma/",
+        "https://clinique-gueliz.ma/contacts/"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "clinique-ibn-tofail": {
+      "sources": [
+        "https://www.cliniqueibntofail.com/specialite/clinique-urgences-marrakech-gueliz",
+        "https://www.cliniqueibntofail.com/contactez-nous",
+        "https://www.cliniqueibntofail.com/la-clinique/prsentation-de-la-clinique"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "polyclinique-les-narcisses": {
+      "sources": [
+        "https://www.polycliniquelesnarcisses.com/urgences-marrakech/",
+        "https://www.polycliniquelesnarcisses.com/contact/"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "davinci-dental-clinic": {
+      "sources": [
+        "https://davincidental.ma/en/"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "marrakech-dental-clinic": {
+      "sources": [
+        "https://www.marrakechdentalclinic.com/fr/",
+        "https://www.marrakechdentalclinic.com/fr/contact/53"
+      ],
+      "reviewed": "2026-12-26",
+      "updated": true
+    },
+    "cabinet-dentaire-dr-hafca-moqadem": {
+      "sources": [
+        "https://esthetiquedentairemarrakech.com/contact.php/",
+        "https://esthetiquedentairemarrakech.com/en/soins/urgences-dentaires/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.633391,
+        -8.0166118
+      ],
+      "geo": "https://esthetiquedentairemarrakech.com/contact.php/ explicit provider link to named Moqadem dental clinic, coordinates 31.633391,-8.0166118"
+    },
+    "dr-solution-clinic": {
+      "sources": [
+        "https://drsolutionclinic.com/fr/",
+        "https://drsolutionclinic.com/contact/",
+        "https://drsolutionclinic.com/legal-notice/",
+        "https://mapcarta.com/N14323933411"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.63904,
+        -8.00555
+      ],
+      "geo": "https://mapcarta.com/N14323933411 (OpenStreetMap node 14323933411, name, same phone and email, matching road and operator)."
+    },
+    "urgence-dentaire-marrakech": {
+      "sources": [
+        "https://sosdentairemarrakech.com/fr/",
+        "https://www.sosdentairemarrakech.com/en/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": null,
+      "geo": null
+    },
+    "clinique-plaza-marrakech": {
+      "sources": [
+        "https://www.clinique-plaza-marrakech.com/soins/urgence-marrakech/",
+        "https://www.clinique-plaza-marrakech.com/consultation-en-ligne/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": null,
+      "geo": null
+    },
+    "clinique-averroes-marrakech": {
+      "sources": [
+        "https://cliniqueaverroes.com/urgences-marrakech/",
+        "https://cliniqueaverroes.com/contact/",
+        "https://cliniqueaverroes.com/notre-histoire/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": null,
+      "geo": null
+    },
+    "pharmacie-sheraton": {
+      "sources": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-sheraton",
+        "https://www.gardepharma.ma/pharmacie/2885",
+        "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-sheraton-s236742.html",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.619831,
+        -8.01045
+      ],
+      "geo": "Syndicat pharmacy page directions link: https://www.google.com/maps/dir/?api=1&destination=31.619831%2C-8.01045. Named pharmacy and address, phone matching multiple directories."
+    },
+    "globalcash-gueliz": {
+      "sources": [
+        "https://www.globalcash.ma/",
+        "https://globalcash.fr/fr/content/28-nos-agences-a-marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": null,
+      "geo": null
+    },
+    "safe-bag-box-gueliz": {
+      "sources": [
+        "https://safebagbox.com/fr/consigne-bagages-marrakech-gueliz/",
+        "https://safebagbox.com/contact/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": null,
+      "geo": null
+    },
+    "mc-consigne-gueliz": {
+      "sources": [
+        "https://www.mcconsigne.com/marrakech/gueliz",
+        "https://www.mcconsigne.com/marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6334422,
+        -8.0102583
+      ],
+      "geo": "Building-level location, not the fourth-floor office: official same-building M.I.A Clinic at 223 avenue Mohammed V, Résidence Nacarat, its linked pin 31.6334422,-8.0102583 https://miaclinicmarrakech.com/contact/; corroborating same-building practitioner direction 31.6333831,-8.0101546 https://osteolib.eu/Ost%C3%A9opathes/Marrakech/BENNIS_Hafssa/20317 (~12m)."
+    },
+    "orange-marrakech-oncf": {
+      "sources": [
+        "https://www.orange.ma/Agences-Orange/Agence-Orange-Marrakech-ONCF",
+        "https://www.orange.ma/Offres-services/Orange-Care/Transfert-des-donnees",
+        "https://www.orange.ma/Recharges/Acheter-une-ligne-recharge"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.63043,
+        -8.01767
+      ],
+      "geo": "Existing verified station building marker from Starbucks Gare de Marrakech, shared position for railway station gallery; not individual unit https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech."
+    }
+  }
+}

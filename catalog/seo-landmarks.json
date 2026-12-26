@@ -1916,6 +1916,41 @@
         -8.002278
       ],
       "source": "Official Accor hotel GPS shared property point for named on-site restaurant; not a separate entrance coordinate."
+    },
+    "Cabinet dentaire Dr Hafça Moqadem": {
+      "coordinates": [
+        31.633391,
+        -8.0166118
+      ],
+      "source": "https://esthetiquedentairemarrakech.com/contact.php/ explicit provider link to named Moqadem dental clinic, coordinates 31.633391,-8.0166118"
+    },
+    "Dr Solution Clinic": {
+      "coordinates": [
+        31.63904,
+        -8.00555
+      ],
+      "source": "https://mapcarta.com/N14323933411 (OpenStreetMap node 14323933411, name, same phone and email, matching road and operator)."
+    },
+    "Pharmacie Sheraton": {
+      "coordinates": [
+        31.619831,
+        -8.01045
+      ],
+      "source": "Syndicat pharmacy page directions link: https://www.google.com/maps/dir/?api=1&destination=31.619831%2C-8.01045. Named pharmacy and address, phone matching multiple directories."
+    },
+    "MC Consigne Guéliz": {
+      "coordinates": [
+        31.6334422,
+        -8.0102583
+      ],
+      "source": "Building-level location, not the fourth-floor office: official same-building M.I.A Clinic at 223 avenue Mohammed V, Résidence Nacarat, its linked pin 31.6334422,-8.0102583 https://miaclinicmarrakech.com/contact/; corroborating same-building practitioner direction 31.6333831,-8.0101546 https://osteolib.eu/Ost%C3%A9opathes/Marrakech/BENNIS_Hafssa/20317 (~12m)."
+    },
+    "Orange Marrakech ONCF": {
+      "coordinates": [
+        31.63043,
+        -8.01767
+      ],
+      "source": "Existing verified station building marker from Starbucks Gare de Marrakech, shared position for railway station gallery; not individual unit https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech."
     }
   },
   "landmarks": [

@@ -1831,7 +1831,8 @@
         "tailor",
         "tourismboard",
         "postoffice",
-        "carrental"
+        "carrental",
+        "luggage_storage"
       ],
       "aspects": [
         "welcome",
@@ -5999,6 +6000,33 @@
           "booking_ease"
         ]
       }
+    ],
+    "luggage_storage": [
+      {
+        "key": "professional",
+        "questions": [
+          "reliability",
+          "information_accuracy",
+          "communication"
+        ]
+      },
+      {
+        "key": "service",
+        "questions": [
+          "staff_friendliness",
+          "waiting_time",
+          "professionalism"
+        ]
+      },
+      {
+        "key": "practical",
+        "questions": [
+          "price_clarity",
+          "value",
+          "access_ease",
+          "cleanliness"
+        ]
+      }
     ]
   },
   "rating_preferences": {
@@ -7151,6 +7179,14 @@
       "service_quality",
       "atmosphere",
       "location",
+      "value"
+    ],
+    "luggage_storage": [
+      "reliability",
+      "information_accuracy",
+      "access_ease",
+      "staff_friendliness",
+      "cleanliness",
       "value"
     ]
   },

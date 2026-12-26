@@ -40,6 +40,18 @@ def newprofile(d,l):
  practical=''
  if d.get('decisionFacts'):
   practical=f'<section class="information-section" id="practical"><h2>{u[9]}</h2><ul class="practical-facts">'+''.join(f'<li>{e(fact)}</li>' for fact in d['decisionFacts'][j])+'</ul></section>'
+ if d['type']=='pharmacy':
+  # Authoritative current duty rosters, not predicted overnight availability.
+  day='https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz'
+  night='https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz'
+  city='https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit'
+  title=['Pharmacie de garde','On-duty pharmacy','صيدلية الحراسة','Farmacia de guardia'][j]
+  explanation=['Les gardes changent. Vérifiez le calendrier daté et appelez avant de vous déplacer.','Duty rotations change. Check the dated roster and call before going.','تتغير مواعيد الحراسة؛ تحقق من الجدول المؤرخ واتصل قبل التنقل.','Las guardias cambian. Consulta el calendario fechado y llama antes de desplazarte.'][j]
+  labels=[['Gardes de jour à Guéliz','Gardes de nuit à Guéliz','Gardes de nuit à Marrakech'],['Day-duty pharmacies in Guéliz','Night-duty pharmacies in Guéliz','Night-duty pharmacies in Marrakech'],['صيدليات حراسة النهار بجليز','صيدليات حراسة الليل بجليز','صيدليات حراسة الليل بمراكش'],['Guardias diurnas de Guéliz','Guardias nocturnas de Guéliz','Guardias nocturnas de Marrakech']][j]
+  practical+='<section class="information-section" id="pharmacy-duty"><h2>'+e(title)+'</h2><p>'+e(explanation)+'</p><ul class="practical-facts">'+''.join('<li>'+ext(url,label)+'</li>' for url,label in zip((day,night,city),labels))+'</ul></section>'
+ if d.get('visitorLinks'):
+  title=['Contacts et informations utiles','Useful contacts and information','اتصالات ومعلومات مفيدة','Contactos e información útil'][j]
+  practical+='<section class="information-section" id="visitor-contacts"><h2>'+e(title)+'</h2><ul class="practical-facts">'+''.join('<li>'+ext(item['url'],item['labels'][j])+'</li>' for item in d['visitorLinks'])+'</ul></section>'
  if d.get('newsLink'):
   link=['/actualites/','/en/whats-new/','/ar/akhbar/','/es/actualidad/'][j]; label=['Expositions et rendez-vous à Guéliz','Exhibitions and events in Guéliz','المعارض والفعاليات في كيليز','Exposiciones y eventos de Guéliz'][j]
   practical+=f'<p><a href="{link}">{e(label)}</a></p>'

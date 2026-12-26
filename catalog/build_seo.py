@@ -15,6 +15,8 @@ DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','ال�
 from locales import T
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
+from visitor_profiles import build as build_visitor_profiles
+build_visitor_profiles()
 data=json.loads((ROOT/'catalog/establishments.json').read_text())
 hotelinfo=json.loads((ROOT/'catalog/hotel-info.json').read_text())
 def slug(x):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',x).encode('ascii','ignore').decode().lower()).strip('-')
