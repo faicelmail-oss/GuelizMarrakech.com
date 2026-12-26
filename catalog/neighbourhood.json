@@ -846,6 +846,30 @@
         "للحجز: ‎+212 524 43 37 31. تحقق من توفر الأطباق لدى المطعم.",
         "Reservas: +212 524 43 37 31. Confirma disponibilidad de los platos con el restaurante."
       ]
+    },
+    "sofitel": {
+      "name": "Sofitel Marrakech Palais Impérial & Spa",
+      "slug": "sofitel-marrakech-palais-imperial-spa",
+      "address": "Rue Harroun Errachid, Hivernage, Marrakech",
+      "officialProgramme": "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+      "practical": [
+        "Réservation auprès du Sofitel au +212 660 12 34 24 ou +212 524 42 56 00. Le prix est indiqué par personne. L’heure de début exacte, les boissons incluses et les conditions pour les enfants sont à confirmer auprès de l’hôtel.",
+        "Reservations through Sofitel at +212 660 12 34 24 or +212 524 42 56 00. Price is per person. Confirm the exact start time, included beverages and children’s terms directly with the hotel.",
+        "الحجز لدى سوفيتيل على ‎+212 660 12 34 24 أو ‎+212 524 42 56 00. السعر للشخص الواحد. يرجى التأكد من وقت البداية الدقيق والمشروبات المشمولة وشروط الأطفال لدى الفندق.",
+        "Reservas con Sofitel en +212 660 12 34 24 o +212 524 42 56 00. Precio por persona. Confirma la hora de inicio exacta, las bebidas incluidas y las condiciones para menores con el hotel."
+      ]
+    },
+    "so-lounge": {
+      "name": "So Lounge Marrakech",
+      "slug": "so-lounge-marrakech",
+      "address": "Sofitel Marrakech, rue Harroun Errachid, Hivernage, Marrakech",
+      "officialProgramme": "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+      "practical": [
+        "Réservation auprès du Sofitel au +212 660 12 34 24 ou +212 524 42 56 00. Le prix est indiqué par personne. L’heure de début exacte, les boissons incluses et les conditions pour les enfants sont à confirmer auprès de l’hôtel.",
+        "Reservations through Sofitel at +212 660 12 34 24 or +212 524 42 56 00. Price is per person. Confirm the exact start time, included beverages and children’s terms directly with the hotel.",
+        "الحجز لدى سوفيتيل على ‎+212 660 12 34 24 أو ‎+212 524 42 56 00. السعر للشخص الواحد. يرجى التأكد من وقت البداية الدقيق والمشروبات المشمولة وشروط الأطفال لدى الفندق.",
+        "Reservas con Sofitel en +212 660 12 34 24 o +212 524 42 56 00. Precio por persona. Confirma la hora de inicio exacta, las bebidas incluidas y las condiciones para menores con el hotel."
+      ]
     }
   },
   "events": [
@@ -4853,22 +4877,27 @@
       "detail": {
         "paragraphs": [
           [
-            "Il s’agit d’une formule sur réservation au Mövenpick. Vérifiez la composition du brunch, les boissons et les conditions pour les enfants ; l’accès à la baignade n’est pas garanti par l’offre publiée."
+            "Il s’agit d’une formule sur réservation au Mövenpick. Vérifiez la composition du brunch, les boissons et les conditions pour les enfants ; l’accès à la baignade n’est pas garanti par l’offre publiée.",
+            "La photo officielle montre la piscine principale et les jardins du Mövenpick, sur la page du bar Manso ; elle ne représente pas le brunch à venir."
           ],
           [
-            "This is a reservation-only package at the Mövenpick. Confirm menu details, drinks and children’s terms; swimming access is not guaranteed by the published offer."
+            "This is a reservation-only package at the Mövenpick. Confirm menu details, drinks and children’s terms; swimming access is not guaranteed by the published offer.",
+            "The official photograph shows the Mövenpick’s main pool and gardens, as shown on the Manso Bar page; it is not a photograph of the upcoming brunch."
           ],
           [
-            "العرض بالحجز لدى موفنبيك. تأكد من محتوى البرانش والمشروبات وشروط الأطفال؛ العرض المنشور لا يضمن حق السباحة."
+            "العرض بالحجز لدى موفنبيك. تأكد من محتوى البرانش والمشروبات وشروط الأطفال؛ العرض المنشور لا يضمن حق السباحة.",
+            "تظهر الصورة الرسمية المسبح الرئيسي وحدائق موفنبيك كما في صفحة بار مانسو، وليس وجبة البرانش المقبلة."
           ],
           [
-            "Es un paquete con reserva en el Mövenpick. Confirma menú, bebidas y condiciones infantiles; la oferta publicada no garantiza acceso al baño en la piscina."
+            "Es un paquete con reserva en el Mövenpick. Confirma menú, bebidas y condiciones infantiles; la oferta publicada no garantiza acceso al baño en la piscina.",
+            "La fotografía oficial muestra la piscina principal y los jardines del Mövenpick, en la página de Manso Bar; no corresponde al futuro brunch."
           ]
         ]
       },
       "sourceUrls": [
         "https://www.visitmarrakech.com/fr/offres/offres-festives-au-movenpick-mansour-eddahbi",
-        "https://www.visitmarrakech.com/fr/evenements/fetes-de-fin-dannee-au-movenpick-mansour-eddahbi"
+        "https://www.visitmarrakech.com/fr/evenements/fetes-de-fin-dannee-au-movenpick-mansour-eddahbi",
+        "https://movenpick.accor.com/de/africa/morocco/marrakech/marrakech/restaurants/manso-bar.html"
       ],
       "sourceLabel": [
         "Programme et réservations",
@@ -4876,7 +4905,7 @@
         "البرنامج والحجز",
         "Programa y reservas"
       ],
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-26",
       "lowPrice": 550,
       "currency": "MAD",
       "metaTitle": [
@@ -4884,7 +4913,8 @@
         "New Year’s Day Brunch at Manso, Marrakech – Jan 1, 2027",
         "برانش أول يناير 2027 في مانسو مراكش",
         "Brunch de Año Nuevo en Manso, Marrakech – 1 ene. 2027"
-      ]
+      ],
+      "officialArtworkUrl": "https://m.ahstatic.com/is/image/accorhotels/Marrakech_xxxxxxxx_i122996"
     },
     {
       "id": "hajib-on-tour-20270102",
@@ -5387,26 +5417,31 @@
         "paragraphs": [
           [
             "Le menu officiel propose une succession de poissons, fruits de mer, bœuf à la truffe et dessert chocolaté ; options végétariennes annoncées. Consultez le menu intégral sur le site du resort.",
-            "Le programme festif confirme la musique et la célébration après minuit. L’heure de début exacte et les autres boissons ne sont pas précisées dans le menu tarifé ; demandez les modalités directement."
+            "Le programme festif confirme la musique et la célébration après minuit. L’heure de début exacte et les autres boissons ne sont pas précisées dans le menu tarifé ; demandez les modalités directement.",
+            "Le visuel officiel présente la salle du restaurant Quattro au Four Seasons Marrakech, l’un des deux restaurants du gala ; il ne montre pas le réveillon à venir."
           ],
           [
             "The published menu features several seafood courses, truffled beef and a chocolate dessert; vegetarian options are available. Consult the complete menu on the resort’s site.",
-            "The seasonal program confirms live music and celebrations past midnight. The priced menu does not specify the exact start or other beverage inclusions; confirm with the resort."
+            "The seasonal program confirms live music and celebrations past midnight. The priced menu does not specify the exact start or other beverage inclusions; confirm with the resort.",
+            "The official image shows the dining room of Quattro at Four Seasons Marrakech, one of the two gala restaurants; it is not a photo of the upcoming gala."
           ],
           [
             "تتضمن القائمة الرسمية أطباقاً من السمك والمأكولات البحرية ولحم البقر بالكمأة وتحلية الشوكولاتة، مع خيارات نباتية. راجع القائمة الكاملة على موقع المنتجع.",
-            "يؤكد البرنامج الموسيقى والاحتفال بعد منتصف الليل. لا تحدد القائمة المسعرة وقت البداية بالضبط ولا المشروبات الأخرى المشمولة؛ أكد ذلك مباشرة."
+            "يؤكد البرنامج الموسيقى والاحتفال بعد منتصف الليل. لا تحدد القائمة المسعرة وقت البداية بالضبط ولا المشروبات الأخرى المشمولة؛ أكد ذلك مباشرة.",
+            "تظهر الصورة الرسمية قاعة مطعم كواترو بفور سيزونز مراكش، أحد مطعمي حفل رأس السنة، وليست صورة للحفل المقبل."
           ],
           [
             "El menú publicado incluye platos de pescado y marisco, ternera con trufa y postre de chocolate; hay opciones vegetarianas. Consulta el menú completo en la web del resort.",
-            "El programa confirma música y celebración pasada la medianoche. El menú con precio no precisa hora exacta de inicio ni otras bebidas incluidas; confirmar directamente."
+            "El programa confirma música y celebración pasada la medianoche. El menú con precio no precisa hora exacta de inicio ni otras bebidas incluidas; confirmar directamente.",
+            "La imagen oficial muestra el comedor de Quattro del Four Seasons Marrakech, uno de los dos restaurantes de la gala; no es una foto de la futura celebración."
           ]
         ]
       },
       "sourceUrls": [
         "https://www.fourseasons.com/marrakech/dining/menus/new-years-eve-gala-dinner/",
         "https://www.fourseasons.com/marrakech/seasonal/new-year/",
-        "https://press.fourseasons.com/marrakech/hotel-news/2026/festive-season/"
+        "https://press.fourseasons.com/marrakech/hotel-news/2026/festive-season/",
+        "https://www.fourseasons.com/marrakech/dining/lounges/inara_lounge/"
       ],
       "sourceLabel": [
         "Programme officiel et réservation",
@@ -5417,7 +5452,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Four Seasons Resort Marrakech",
       "lowPrice": 4200,
-      "currency": "MAD"
+      "currency": "MAD",
+      "officialArtworkUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.0,0000-252,4295-3000,0000-1687,5000/publish/content/dam/fourseasons/images/web/MRK/MRK_1013_original.jpg"
     },
     {
       "id": "four-seasons-kids-nye-2027",
@@ -8455,6 +8491,222 @@
       "lowPrice": 200,
       "currency": "MAD",
       "discoveryCategory": "comedy"
+    },
+    {
+      "id": "sofitel-imperial-lobby-nye-2027",
+      "venue": "sofitel",
+      "title": [
+        "Réveillon 2027 au Palais Impérial du Sofitel",
+        "2027 New Year’s Eve at Sofitel’s Imperial Lobby",
+        "ليلة رأس السنة 2027 في بهو القصر الإمبراطوري بسوفيتيل",
+        "Nochevieja 2027 en el Palacio Imperial del Sofitel"
+      ],
+      "metaTitle": [
+        "Réveillon 2027 au Palais Impérial du Sofitel · Marrakech",
+        "2027 New Year’s Eve at Sofitel’s Imperial Lobby · Marrakech",
+        "ليلة رأس السنة 2027 في بهو القصر الإمبراطوري بسوفيتيل · Marrakech",
+        "Nochevieja 2027 en el Palacio Imperial del Sofitel · Marrakech"
+      ],
+      "artist": [
+        "Dîner de gala, ambiance occidentale",
+        "Gala dinner, Western theme",
+        "عشاء احتفالي بأجواء غربية",
+        "Cena de gala, ambiente occidental"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+      "description": [
+        "Le 31 décembre 2026, dîner de la Saint-Sylvestre dans le hall du Palais Impérial au Sofitel Marrakech à 3 500 MAD par personne.",
+        "On December 31, 2026, the Imperial Lobby at Sofitel Marrakech hosts a New Year’s Eve gala dinner, priced at MAD 3,500 per person.",
+        "يستقبل بهو القصر الإمبراطوري بفندق سوفيتيل مراكش ليلة 31 دجنبر 2026 بعشاء احتفالي بسعر 3500 درهم للشخص.",
+        "El 31 de diciembre de 2026, el vestíbulo del Palacio Imperial del Sofitel Marrakech acoge una cena de Nochevieja por 3.500 MAD por persona."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner se déroule dans le hall du Palais Impérial, avec un menu de fête et une ambiance occidentale. Il s’agit d’une des trois formules de la soirée, distincte du dîner de L’Orangerie (2 900 MAD) et de la soirée orientale au So Lounge (3 200 MAD). Le menu est accessible via le programme du Sofitel.",
+            "Réservation auprès du Sofitel au +212 660 12 34 24 ou +212 524 42 56 00. Le prix est indiqué par personne. L’heure de début exacte, les boissons incluses et les conditions pour les enfants sont à confirmer auprès de l’hôtel.",
+            "Le visuel est celui associé à cette offre dans le programme officiel du Sofitel, à titre d’illustration."
+          ],
+          [
+            "The dinner takes place in the Imperial Lobby with a festive menu and a Western theme. This is one of three separate dining options, distinct from L’Orangerie (MAD 2,900) and the oriental-themed So Lounge dinner (MAD 3,200). The menu is linked from Sofitel’s program.",
+            "Reservations through Sofitel at +212 660 12 34 24 or +212 524 42 56 00. Price is per person. Confirm the exact start time, included beverages and children’s terms directly with the hotel.",
+            "The image is the illustration accompanying this offer in Sofitel’s official festive program."
+          ],
+          [
+            "يقام العشاء في بهو القصر الإمبراطوري بقائمة احتفالية وأجواء غربية. وهو أحد ثلاثة عروض منفصلة عن عشاء لورانجري (2900 درهم) وسهرة سو لاونج الشرقية (3200 درهم). تتوفر القائمة عبر برنامج سوفيتيل.",
+            "الحجز لدى سوفيتيل على ‎+212 660 12 34 24 أو ‎+212 524 42 56 00. السعر للشخص الواحد. يرجى التأكد من وقت البداية الدقيق والمشروبات المشمولة وشروط الأطفال لدى الفندق.",
+            "الصورة هي المرفقة بهذا العرض في البرنامج الاحتفالي الرسمي لسوفيتيل، لأغراض التوضيح."
+          ],
+          [
+            "La cena se celebra en el vestíbulo imperial con menú festivo y ambiente occidental. Es una de tres propuestas distintas: L’Orangerie (2.900 MAD) y la velada oriental de So Lounge (3.200 MAD) son las otras opciones. El programa de Sofitel enlaza al menú.",
+            "Reservas con Sofitel en +212 660 12 34 24 o +212 524 42 56 00. Precio por persona. Confirma la hora de inicio exacta, las bebidas incluidas y las condiciones para menores con el hotel.",
+            "La imagen es la ilustración que acompaña esta oferta en el programa festivo oficial del Sofitel."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+        "https://www.menumodo.com/app.php/viewer/outlet/14058/74007/only?lang=en&tags=h",
+        "https://sofitel.accor.com/fr/hotels/3569.html"
+      ],
+      "sourceLabel": [
+        "Programme, menu et réservations",
+        "Program, menu and reservations",
+        "البرنامج والقائمة والحجز",
+        "Programa, menú y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Sofitel Marrakech Palais Impérial & Spa",
+      "officialArtworkUrl": "https://m.ahstatic.com/is/image/accorhotels/2512_acf_509%3A3by2?dpr=on%2C1.5&fmt=jpg&icc=sRGB&iccEmbed=true&op_usm=1.75%2C0.3%2C2%2C0&qlt=80&resMode=sharp2&wid=335",
+      "lowPrice": 3500,
+      "currency": "MAD"
+    },
+    {
+      "id": "sofitel-orangerie-nye-2027",
+      "venue": "sofitel",
+      "title": [
+        "Réveillon 2027 à L’Orangerie du Sofitel",
+        "New Year’s Eve 2027 at Sofitel’s L’Orangerie",
+        "ليلة رأس السنة 2027 في مطعم لورانجري بسوفيتيل",
+        "Nochevieja 2027 en L’Orangerie del Sofitel"
+      ],
+      "metaTitle": [
+        "Réveillon 2027 à L’Orangerie du Sofitel · Marrakech",
+        "New Year’s Eve 2027 at Sofitel’s L’Orangerie · Marrakech",
+        "ليلة رأس السنة 2027 في مطعم لورانجري بسوفيتيل · Marrakech",
+        "Nochevieja 2027 en L’Orangerie del Sofitel · Marrakech"
+      ],
+      "artist": [
+        "Dîner et musique live",
+        "Dinner and live music",
+        "عشاء وموسيقى حية",
+        "Cena y música en directo"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+      "description": [
+        "Le restaurant L’Orangerie propose un dîner de fête le 31 décembre 2026, créé par le chef Ahmed Ed Defaa, avec musique live. Tarif : 2 900 MAD par personne.",
+        "L’Orangerie’s December 31, 2026 dinner features a festive menu by Chef Ahmed Ed Defaa and live music. Price: MAD 2,900 per person.",
+        "يقدم مطعم لورانجري مساء 31 دجنبر 2026 عشاءً احتفالياً من إعداد الشيف أحمد الدفا مع موسيقى حية. السعر 2900 درهم للشخص.",
+        "L’Orangerie ofrece el 31 de diciembre de 2026 una cena festiva del chef Ahmed Ed Defaa con música en directo. Precio: 2.900 MAD por persona."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "L’Orangerie réunit habituellement gastronomie française et saveurs marocaines, avec une terrasse face à l’Atlas. La formule du réveillon met l’accent sur une ambiance plus intime que les deux autres soirées du Sofitel. Le programme renvoie à un menu dédié.",
+            "Réservation auprès du Sofitel au +212 660 12 34 24 ou +212 524 42 56 00. Le prix est indiqué par personne. L’heure de début exacte, les boissons incluses et les conditions pour les enfants sont à confirmer auprès de l’hôtel.",
+            "Le visuel est celui associé à cette offre dans le programme officiel du Sofitel, à titre d’illustration."
+          ],
+          [
+            "L’Orangerie normally combines French and Moroccan cuisine and has a terrace facing the Atlas Mountains. For New Year’s Eve, the hotel describes this option as the more intimate dining experience. Its program links to a dedicated menu.",
+            "Reservations through Sofitel at +212 660 12 34 24 or +212 524 42 56 00. Price is per person. Confirm the exact start time, included beverages and children’s terms directly with the hotel.",
+            "The image is the illustration accompanying this offer in Sofitel’s official festive program."
+          ],
+          [
+            "يجمع المطعم عادة بين المطبخ الفرنسي والنكهات المغربية وله تراس يطل على الأطلس. يقدم الفندق هذا الخيار لليلة رأس السنة بوصفه عشاءً بأجواء أكثر حميمية مقارنة بالسهرات الأخرى. يتضمن البرنامج رابط القائمة الخاصة.",
+            "الحجز لدى سوفيتيل على ‎+212 660 12 34 24 أو ‎+212 524 42 56 00. السعر للشخص الواحد. يرجى التأكد من وقت البداية الدقيق والمشروبات المشمولة وشروط الأطفال لدى الفندق.",
+            "الصورة هي المرفقة بهذا العرض في البرنامج الاحتفالي الرسمي لسوفيتيل، لأغراض التوضيح."
+          ],
+          [
+            "El restaurante combina habitualmente cocina francesa y marroquí y cuenta con terraza orientada al Atlas. Para Nochevieja, el hotel propone aquí una cena de ambiente más íntimo que las otras dos celebraciones. El programa enlaza al menú especial.",
+            "Reservas con Sofitel en +212 660 12 34 24 o +212 524 42 56 00. Precio por persona. Confirma la hora de inicio exacta, las bebidas incluidas y las condiciones para menores con el hotel.",
+            "La imagen es la ilustración que acompaña esta oferta en el programa festivo oficial del Sofitel."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+        "https://www.menumodo.com/app.php/viewer/outlet/14058/74009/only?lang=en&tags=h",
+        "https://sofitel.accor.com/fr/hotels/3569.html"
+      ],
+      "sourceLabel": [
+        "Programme, menu et réservations",
+        "Program, menu and reservations",
+        "البرنامج والقائمة والحجز",
+        "Programa, menú y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Sofitel Marrakech Palais Impérial & Spa",
+      "officialArtworkUrl": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_2240213?dpr=on%2C1.5&fmt=jpg&icc=sRGB&iccEmbed=true&op_usm=1.75%2C0.3%2C2%2C0&qlt=80&resMode=sharp2&wid=335",
+      "lowPrice": 2900,
+      "currency": "MAD"
+    },
+    {
+      "id": "so-lounge-oriental-nye-2027",
+      "venue": "so-lounge",
+      "title": [
+        "Réveillon oriental 2027 au So Lounge",
+        "2027 Oriental New Year’s Eve at So Lounge",
+        "سهرة رأس السنة الشرقية 2027 في سو لاونج",
+        "Nochevieja oriental 2027 en So Lounge"
+      ],
+      "metaTitle": [
+        "Réveillon oriental 2027 au So Lounge · Marrakech",
+        "2027 Oriental New Year’s Eve at So Lounge · Marrakech",
+        "سهرة رأس السنة الشرقية 2027 في سو لاونج · Marrakech",
+        "Nochevieja oriental 2027 en So Lounge · Marrakech"
+      ],
+      "artist": [
+        "Dîner de fête, ambiance orientale",
+        "Festive dinner, oriental theme",
+        "عشاء احتفالي بأجواء شرقية",
+        "Cena festiva, ambiente oriental"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "url": "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+      "description": [
+        "Le So Lounge célèbre le 31 décembre 2026 avec un dîner de la Saint-Sylvestre autour des traditions marocaines et influences orientales. Prix : 3 200 MAD par personne.",
+        "So Lounge celebrates December 31, 2026 with a New Year’s Eve dinner inspired by Moroccan traditions and Eastern influences. Price: MAD 3,200 per person.",
+        "يحتفل سو لاونج بليلة 31 دجنبر 2026 بعشاء مستوحى من التقاليد المغربية والتأثيرات الشرقية، بسعر 3200 درهم للشخص.",
+        "So Lounge celebra el 31 de diciembre de 2026 con una cena de Nochevieja inspirada en tradiciones marroquíes e influencias orientales. Precio: 3.200 MAD por persona."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Au quotidien, So Lounge réunit restaurant, bar, spectacles et club de nuit dans les jardins du Sofitel. Pour ce réveillon, le programme confirme un dîner à thème oriental et des animations musicales ; les artistes, horaires et éventuelles conditions d’entrée au club après le dîner ne sont pas détaillés. Le menu est lié au programme officiel.",
+            "Réservation auprès du Sofitel au +212 660 12 34 24 ou +212 524 42 56 00. Le prix est indiqué par personne. L’heure de début exacte, les boissons incluses et les conditions pour les enfants sont à confirmer auprès de l’hôtel.",
+            "Le visuel est celui associé à cette offre dans le programme officiel du Sofitel, à titre d’illustration."
+          ],
+          [
+            "So Lounge normally brings together dining, bar service, live entertainment and a nightclub in the Sofitel gardens. The NYE program describes an oriental-themed dinner and music; the specific lineup, timings and whether club access is included are not detailed. The program links to the dinner menu.",
+            "Reservations through Sofitel at +212 660 12 34 24 or +212 524 42 56 00. Price is per person. Confirm the exact start time, included beverages and children’s terms directly with the hotel.",
+            "The image is the illustration accompanying this offer in Sofitel’s official festive program."
+          ],
+          [
+            "يضم سو لاونج في حدائق سوفيتيل مطعماً وباراً وعروضاً ونادياً ليلياً. يؤكد برنامج رأس السنة عشاءً بطابع شرقي وأجواء موسيقية دون تحديد الفنانين والتوقيت أو ما إذا كان دخول النادي مشمولاً. توجد القائمة في البرنامج الرسمي.",
+            "الحجز لدى سوفيتيل على ‎+212 660 12 34 24 أو ‎+212 524 42 56 00. السعر للشخص الواحد. يرجى التأكد من وقت البداية الدقيق والمشروبات المشمولة وشروط الأطفال لدى الفندق.",
+            "الصورة هي المرفقة بهذا العرض في البرنامج الاحتفالي الرسمي لسوفيتيل، لأغراض التوضيح."
+          ],
+          [
+            "So Lounge reúne habitualmente restaurante, bar, actuaciones y discoteca en los jardines del Sofitel. El programa de Nochevieja confirma una cena de temática oriental y música; no detalla artistas, horarios ni si el acceso posterior a la discoteca está incluido. El menú está enlazado desde el programa oficial.",
+            "Reservas con Sofitel en +212 660 12 34 24 o +212 524 42 56 00. Precio por persona. Confirma la hora de inicio exacta, las bebidas incluidas y las condiciones para menores con el hotel.",
+            "La imagen es la ilustración que acompaña esta oferta en el programa festivo oficial del Sofitel."
+          ]
+        ]
+      },
+      "sourceUrls": [
+        "https://sofitel.accor.com/fr/hotels/3569/offers/festive-season-celebrations.html",
+        "https://www.menumodo.com/app.php/viewer/outlet/14058/74011/only?lang=en&tags=h",
+        "https://sofitel.accor.com/fr/hotels/3569/R007.restaurant.html"
+      ],
+      "sourceLabel": [
+        "Programme, menu et réservations",
+        "Program, menu and reservations",
+        "البرنامج والقائمة والحجز",
+        "Programa, menú y reservas"
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Sofitel Marrakech Palais Impérial & Spa",
+      "officialArtworkUrl": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_6171420?dpr=on%2C1.5&fmt=jpg&icc=sRGB&iccEmbed=true&op_usm=1.75%2C0.3%2C2%2C0&qlt=80&resMode=sharp2&wid=335",
+      "lowPrice": 3200,
+      "currency": "MAD"
     }
   ],
   "sources": [
