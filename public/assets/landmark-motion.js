@@ -373,8 +373,8 @@
   function walker(x,y,scale,phase,dir,coat,env,kind='adult') {
     ctx.save();ctx.translate(x,y);ctx.scale(scale*dir,scale);
     ctx.globalAlpha=env;ctx.fillStyle='rgba(72,52,32,.16)';ctx.beginPath();ctx.ellipse(0,1,4,1.1,0,0,Math.PI*2);ctx.fill();
-    const photo=kind==='photo',stroller=kind==='stroller',dress=kind==='dress'||stroller;
-    const step=photo?0:Math.sin(phase*8),bob=Math.abs(step)*.65;
+    const photo=kind==='photo',pose=kind==='pose',stroller=kind==='stroller',dress=kind==='dress'||pose||stroller;
+    const step=photo||pose?0:Math.sin(phase*8),bob=Math.abs(step)*.65;
     ctx.translate(0,-bob);
     // Walking legs, shaded clothes, distinct heads and accessories.
     stroke('#45392e',1.25,c=>{c.moveTo(0,-7);c.lineTo(step*2.7,-3);c.lineTo(step*3.4,0);c.moveTo(0,-7);c.lineTo(-step*2.5,-3);c.lineTo(-step*3.2,0);});
@@ -387,6 +387,9 @@
       stroke('#544231',.8,c=>{c.moveTo(1.5,-13);c.lineTo(4,-11-raising*4);c.lineTo(5.5,-12-raising*4);c.moveTo(-1.4,-12.5);c.lineTo(2.5,-12.5-raising*3);});
       ctx.fillStyle='#353b39';ctx.fillRect(4,-13.8-raising*4,3.8,2.5);
       ctx.fillStyle='#7fa4a8';ctx.fillRect(6.6,-13.4-raising*4,1.1,1.3);
+    }else if(pose){
+      // A posed portrait: grounded feet and a subtle adjustment of the free hand.
+      stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.8,-8.4);c.moveTo(1.7,-13);c.lineTo(3,-10.8+.55*Math.sin(phase*.75));c.lineTo(1.7,-8.5);});
     }else{
       stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.7-step*1.2,-8.7);c.moveTo(1.8,-13);c.lineTo(2.6+step*1.3,-9);});
     }
@@ -431,8 +434,11 @@
     ['cafeFront',[[799,428,2.02],[1034,428,2.02]],12.1,2.1,'#9b7955','hat'],
     ['cafeFront',[[1035,432,2.17],[798,432,2.17]],13.4,6.3,'#486e66','dress'],
     ['cafeFront',[[799,430,1.89],[1034,430,1.89]],13.7,9.5,'#8e5b45','backpack'],
-    // One visitor walks behind the garden greenery.
-    ['garden',[[109,383,.77],[226,381,.77]],10.7,3.7,'#477277','hat']
+    // The café's left terrace is a separate visible sidewalk between the garden
+    // foliage and the big palm. Walkers emerge from behind the leafy planter
+    // and leave behind the palm trunk, not across the fountain or dome.
+    ['cafeLeft',[[482,409,1.52],[509,428,1.80],[554,433,1.88],[596,433,1.90],[637,415,1.65]],12.8,1.5,'#526e72','adult'],
+    ['cafeLeft',[[638,415,1.66],[596,426,1.75],[554,427,1.80],[512,426,1.75],[481,408,1.51]],13.6,6.2,'#aa7854','dress'],
   ];
   // Geometry is in the approved sketch's 1000x750 coordinate system.
   // Behind-the-building clipping is based on actual visual jambs, the café's
@@ -442,6 +448,13 @@
     if(scene==='cinema'){ctx.rect(109,645,308,76);ctx.clip();return;}
     if(scene==='theatre'){ctx.rect(650,642,177,76);ctx.clip();return;}
     if(scene==='cafeFront'){ctx.rect(832,377,168,58);ctx.clip();return;}
+    if(scene==='cafeLeft'){
+      // Trace the foreground garden's foliage/planter edge and the left edge
+      // of the café palm. Lower edge follows the pavement above the cinema.
+      ctx.moveTo(506,375);ctx.lineTo(498,401);ctx.lineTo(505,418);
+      ctx.lineTo(507,437);ctx.lineTo(615,437);ctx.lineTo(616,420);
+      ctx.lineTo(625,385);ctx.lineTo(629,375);ctx.closePath();ctx.clip();return;
+    }
     if(scene==='garden'){ctx.rect(138,342,66,50);ctx.clip();return;}
     if(scene==='cafeDoor'){
       ctx.rect(778,325,222,110);ctx.clip();ctx.beginPath();ctx.rect(0,0,W,H);
@@ -464,7 +477,11 @@
       const p=((t*.60+offset)%period)/period;
       return {...positionOnRoute(points,p),scene,phase:t*.68+i*.51,color,kind,alpha:env};
     });
-    people.push({x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
+    // The pair is on the narrow, paved left foreground of the garden pool,
+    // not in the water, at the same foreground scale as nearby café walkers.
+    people.push({x:129,y:435,scale:2.00,phase:t+1.2,dir:1,color:'#425d86',kind:'photo',alpha:env,scene:'street'},
+      {x:158,y:434,scale:2.02,phase:t,dir:-1,color:'#b85b39',kind:'pose',alpha:env,scene:'street'},
+      {x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
       {x:425+Math.sin(t*.18)*2,y:710,scale:1.23,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
       {x:477,y:412,scale:.64,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env,scene:'street'});
     people.sort((a,b)=>a.y-b.y).forEach(p=>{ctx.save();clipScene(p.scene);walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind);ctx.restore();});
