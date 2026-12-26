@@ -27,12 +27,16 @@ ar:['صور من زيارتك','أضف ما يصل إلى 4 صور من تجرب
 es:['Fotos de tu visita','Añade hasta 4 fotos de tu propia experiencia. Opcional.','Elegir fotos','Tengo los derechos de estas fotos y autorizo su publicación.','Quitar','Preparando fotos…','Elige hasta 4 imágenes JPG, PNG o WebP.','Confirma que tienes los derechos de tus fotos.','Fotos ya adjuntas','No se ha podido preparar esta imagen.']
 }[lang];
 async function preparePhoto(file){
- if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>25*1024*1024)throw Error('photo');
- const image=await createImageBitmap(file),r=Math.min(1,1500/Math.max(image.width,image.height)),canvas=document.createElement('canvas');
- canvas.width=Math.max(1,Math.round(image.width*r));canvas.height=Math.max(1,Math.round(image.height*r));
- const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);image.close();
+ const supported=/^image\/(?:jpeg|png|webp|heic|heif|avif)$/i.test(file.type||'')||(!file.type&&/\.(?:jpe?g|png|webp|heic|heif|avif)$/i.test(file.name||''));
+ if(!supported||file.size>25*1024*1024)throw Error('photo');
+ let image,sourceURL;
+ try{if(typeof createImageBitmap==='function')image=await createImageBitmap(file)}catch{}
+ if(!image){sourceURL=URL.createObjectURL(file);try{image=await new Promise((resolve,reject)=>{let i=new Image();i.onload=()=>resolve(i);i.onerror=reject;i.src=sourceURL})}catch(e){URL.revokeObjectURL(sourceURL);throw e}}
+ try{const w=image.naturalWidth||image.width,h=image.naturalHeight||image.height,r=Math.min(1,1500/Math.max(w,h)),canvas=document.createElement('canvas');
+ canvas.width=Math.max(1,Math.round(w*r));canvas.height=Math.max(1,Math.round(h*r));const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);
  let result=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.84));if(!result||result.size>1600000)result=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.65));
  if(!result||result.size>1600000)throw Error('photo');return result;
+ }finally{if(sourceURL)URL.revokeObjectURL(sourceURL);if(typeof image.close==='function')image.close()}
 }
 
 const el=(tag,txt='',cls='')=>{let e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e};
@@ -45,7 +49,7 @@ ar:['قيّم تجربتك','أجب فقط عن الأسئلة التي تنطب
 es:['Valora tu experiencia','Responde solo a las preguntas que correspondan a tu visita. Todas son opcionales.','Elegir respuesta','Ir a la reseña escrita','Tus valoraciones','Qué destacan los visitantes','respuestas','Las respuestas no aplicables quedan fuera de los resúmenes.']
 }[lang];
 let taxonomy=null;
-const ready=fetch('/assets/review-schema.json?v=6',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('schema');return r.json()}).then(v=>taxonomy=v).catch(()=>null);
+const ready=fetch('/assets/review-schema.json?v=8',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('schema');return r.json()}).then(v=>taxonomy=v).catch(()=>null);
 const label=k=>taxonomy?.labels?.[k]?.[li]||k;
 const starLabel=k=>taxonomy?.rating_labels?.[k]?.[li]||qLabel(k);
 const isRated=n=>Number.isInteger(n)&&n>=1&&n<=5;
@@ -66,40 +70,114 @@ function renderCard(r,slug){let d=r.details||{},a=el('article','','review-entry 
 const businessReplyLabel={fr:'Réponse de l’établissement vérifié',en:'Response from the verified business',ar:'ردّ المؤسسة المتحقق منها',es:'Respuesta del establecimiento verificado'}[lang];
 const insightCopy={fr:['Ce que disent les avis récents','réponses','Synthèse des avis publiés les plus récents. Seuls les critères évalués au moins cinq fois sont affichés.'],en:['What recent reviewers highlight','responses','Based on the most recent published reviews. Only criteria with at least five responses are shown.'],ar:['ما يبرزه أصحاب التقييمات الأخيرة','ردود','استناداً إلى أحدث التقييمات المنشورة. لا تظهر إلا المعايير التي حصلت على خمسة ردود على الأقل.'],es:['Lo que destacan las reseñas recientes','respuestas','Basado en las reseñas publicadas más recientes. Solo se muestran criterios con al menos cinco respuestas.']}[lang];
 function renderLegacyInsights(rows){if(!taxonomy||rows.length<5)return null;let counts={};for(const r of rows)for(const [k,v] of Object.entries(r.details?.aspects||{}))if(scores.includes(v)){let x=counts[k]||(counts[k]={excellent:0,good:0,needs_work:0});x[v]++}let entries=Object.entries(counts).filter(([k,v])=>Object.values(v).reduce((a,b)=>a+b,0)>=5);if(!entries.length)return null;let box=el('section','','review-insights');box.append(el('h3',insightCopy[0]),el('p',insightCopy[2],'review-secondary'));for(const [k,v] of entries){let n=Object.values(v).reduce((a,b)=>a+b,0),r=el('div','','review-insight-row'),title=el('div','','review-insight-label');title.append(el('strong',label(k)),el('small',n+' '+insightCopy[1]));let bar=el('div','','review-insight-bar');bar.setAttribute('role','img');bar.setAttribute('aria-label',scores.map(s=>copy[s]+': '+v[s]).join(', '));for(let s of scores){let segment=el('span','','insight-'+s);segment.style.flex=String(v[s]);segment.title=copy[s]+': '+v[s];bar.append(segment)}r.append(title,bar);box.append(r)}let key=el('div','','review-insight-key');for(let s of scores){let span=el('span','','insight-key-item'),dot=el('i','','insight-'+s);span.append(dot,el('small',copy[s]));key.append(span)}box.append(key);return box}
-function renderInsights(rows){if(!taxonomy||rows.length<5)return null;const counts={};for(const r of rows)for(const [k,v] of Object.entries(r.details?.answers||{})){if(v==='not_applicable'||!taxonomy.questions[k]||!taxonomy.answer_choices[v])continue;const options=taxonomy.answer_scales[taxonomy.questions[k].scale];if(!options.includes(v))continue;const x=counts[k]||(counts[k]={});x[v]=(x[v]||0)+1}let entries=Object.entries(counts).filter(([k,v])=>Object.values(v).reduce((a,b)=>a+b,0)>=5);if(!entries.length)return renderLegacyInsights(rows);let box=el('section','','review-insights review-quality-insights');box.append(el('h3',qualityCopy[5]),el('p',qualityCopy[7],'review-secondary'));for(const [k,v] of entries){let n=Object.values(v).reduce((a,b)=>a+b,0),row=el('div','','review-quality-insight');row.append(el('strong',qLabel(k)),el('small',n+' '+qualityCopy[6]));const labels=el('div','','review-quality-insight-options');for(const option of taxonomy.answer_scales[taxonomy.questions[k].scale])if(v[option]){let item=el('span',aLabel(option)+' · '+v[option],'review-detail-pill');labels.append(item)}row.append(labels);box.append(row)}return box}
+function renderPracticalInsights(rows){if(!taxonomy||rows.length<5)return null;const counts={};for(const r of rows)for(const [k,v] of Object.entries(r.details?.answers||{})){if(v==='not_applicable'||!taxonomy.questions[k]||!taxonomy.answer_choices[v])continue;const options=taxonomy.answer_scales[taxonomy.questions[k].scale];if(!options.includes(v))continue;const x=counts[k]||(counts[k]={});x[v]=(x[v]||0)+1}let entries=Object.entries(counts).filter(([k,v])=>Object.values(v).reduce((a,b)=>a+b,0)>=5);if(!entries.length)return renderLegacyInsights(rows);let box=el('section','','review-insights review-quality-insights');box.append(el('h3',qualityCopy[5]),el('p',qualityCopy[7],'review-secondary'));for(const [k,v] of entries){let n=Object.values(v).reduce((a,b)=>a+b,0),row=el('div','','review-quality-insight');row.append(el('strong',qLabel(k)),el('small',n+' '+qualityCopy[6]));const labels=el('div','','review-quality-insight-options');for(const option of taxonomy.answer_scales[taxonomy.questions[k].scale])if(v[option]){let item=el('span',aLabel(option)+' · '+v[option],'review-detail-pill');labels.append(item)}row.append(labels);box.append(row)}return box}
+function renderInsights(rows,criterionRatings={}){
+ const entries=Object.entries(criterionRatings).filter(([k,v])=>taxonomy?.rating_labels?.[k]&&Number.isFinite(v?.average)&&v.average>=1&&v.average<=5&&Number.isInteger(v.count)&&v.count>=5);
+ const practical=renderPracticalInsights(rows);
+ if(!entries.length)return practical;
+ const group=el('div','','review-insight-combined'),box=el('section','','review-insights review-criteria-insights');
+ const C={fr:['Notes par critère','Moyennes des avis publiés, à partir de cinq notes par critère.','notes'],en:['Ratings by category','Based on published reviews, with at least five ratings per category.','ratings'],ar:['التقييمات حسب المعيار','متوسط التقييمات المنشورة لكل معيار حصل على خمس تقييمات على الأقل.','تقييمات'],es:['Valoraciones por criterio','Medias de reseñas publicadas, con al menos cinco valoraciones por criterio.','valoraciones']}[lang];
+ box.append(el('h3',C[0]),el('p',C[1],'review-secondary'));
+ for(const [key,v] of entries.sort((a,b)=>b[1].count-a[1].count)){
+  const row=el('div','','review-criterion-row'),lab=el('div','','review-criterion-label');lab.append(el('strong',starLabel(key)),el('small',v.count+' '+C[2]));const bar=el('div','','review-criterion-bar'),fill=el('span');fill.style.width=(v.average*20)+'%';bar.append(fill);bar.setAttribute('role','img');bar.setAttribute('aria-label',v.average+' / 5');row.append(lab,bar,el('strong',new Intl.NumberFormat(lang,{minimumFractionDigits:1,maximumFractionDigits:1}).format(v.average),'review-criterion-score'));box.append(row)
+ }
+ group.append(box);if(practical)group.append(practical);return group;
+}
 function showSummary(d){let wrap=el('div','','review-own-details');if(d.headline)wrap.append(el('strong',d.headline));if(isRated(d.rating))wrap.append(starsDisplay(d.rating));for(const [k,v] of Object.entries(d.ratings||{}))if(isRated(v))wrap.append(el('span',starLabel(k)+' · '+v+'/5','review-detail-pill'));let pills=detailPills(d);if(pills.children.length)wrap.append(pills);let ratings=answerSummary(d);if(ratings.children.length)wrap.append(ratings);for(const [k,v] of Object.entries(d.aspects||{}))if(scores.includes(v))wrap.append(el('span',label(k)+': '+copy[v],'review-detail-pill'));return wrap}
 async function open({slug=c.place,name,review,onDone}={}){
  if(!slug)return; if(!c.user){c.signIn(()=>open({slug,name,review,onDone}));return}
- let dlg=c.show(copy.title);dlg.classList.add('review-dialog','review-studio');let msg=el('p',copy.loading,'review-feedback');dlg.append(msg);
+ let dlg=c.show(copy.title);dlg.classList.add('review-dialog','review-studio','review-studio-v8');let msg=el('p',copy.loading,'review-feedback');dlg.append(msg);
  await ready;if(!dlg.open)return;if(!taxonomy){msg.textContent=copy.error;return}
- const group=taxonomy.groups[taxonomy.places[slug]?.group]||taxonomy.groups.general,placeName=name||taxonomy.places[slug]?.name||slug;
- const sections=taxonomy.question_type_sets?.[taxonomy.places[slug]?.type]||taxonomy.question_sets?.[taxonomy.places[slug]?.group||'general']||taxonomy.question_sets.general;
- const questionKeys=new Set(sections.flatMap(s=>s.questions)),ratingKeys=(taxonomy.rating_preferences?.[taxonomy.places[slug]?.group||'general']||[]).filter(k=>questionKeys.has(k)).slice(0,6);
- let old=review?.details||{},draft={rating:old.rating||0,ratings:{...(old.ratings||{})},headline:old.headline||'',body:review?.body||'',visit_month:old.visit_month||'',aspects:{...(old.aspects||{})},answers:{...(old.answers||{})},consent:!!review};
- let images=[],rights=false,preparing=false;const existing=review?.photos?.length||0;dlg.addEventListener('close',()=>{images=[]},{once:true});
- function render(){let title=dlg.querySelector('h2'),close=dlg.querySelector('.close');dlg.replaceChildren();
-  const header=el('header','','review-studio-header'),mast=el('div','','review-studio-mast'),brand=el('div','','review-brand');brand.append(el('span','guéliz','review-word'),el('span','.','review-dot'));mast.append(brand,el('span',studioCopy.section,'review-studio-eyebrow'));header.append(mast,close);
-  const identity=el('div','','review-studio-identity');identity.append(el('span',review?copy.edit:studioCopy.heading,'review-studio-kicker'));title.textContent=placeName;identity.append(title,el('span',studioCopy.location,'review-studio-location'));header.append(identity);dlg.append(header);
-  const form=el('form','','review-form');form.addEventListener('submit',e=>e.preventDefault());dlg.append(form);let feedback=el('p','','review-feedback');feedback.setAttribute('role','status');
-  const err=(txt=starCopy[12])=>{feedback.textContent=txt;feedback.classList.add('is-error')};
+ const place=taxonomy.places[slug]||{},group=taxonomy.groups[place.group]||taxonomy.groups.general,placeName=name||place.name||slug;
+ const layout=place.ratingLayout||{primary:[],secondary:[],legacy:[],hiddenQuestions:[],sections:taxonomy.question_sets.general};
+ const sections=layout.sections,primary=layout.primary,old=review?.details||{},secondary=[...new Set([...layout.secondary,...Object.keys(old.ratings||{}).filter(k=>!primary.includes(k))])];
+ const ratingKeys=new Set([...primary,...secondary]),hiddenQuestions=new Set(layout.hiddenQuestions||[]);
+ let draft={rating:old.rating||0,ratings:{...(old.ratings||{})},headline:old.headline||'',body:review?.body||'',visit_month:old.visit_month||'',aspects:{...(old.aspects||{})},answers:{...(old.answers||{})}};
+ let images=[],preparing=false;const existing=review?.photos?.length||0;dlg.addEventListener('close',()=>{images=[]},{once:true});
+ const elegant={
+ fr:{heading:'Rédiger un avis',editing:'Modifier votre avis',overall:'Votre note globale',hint:'Choisissez une note. Le reste est facultatif.',ratings:'Dans le détail',rateHint:'Notez uniquement ce que vous avez essayé.',more:'Autres critères',practical:'Informations pratiques',writing:'Votre expérience',writeHint:'Ce que vous avez apprécié, ou ce qui pourrait être amélioré.',photo:'Photos',photoHint:'Jusqu’à 4 photos de votre visite.',add:'Ajouter des photos',remove:'Retirer la photo',rights:'En publiant, vous confirmez que cet avis reflète votre propre expérience et que vous avez les droits nécessaires sur les photos jointes.',public:'Les avis sont vérifiés avant publication.',post:'Publier mon avis',count:'critères notés',month:'Mois de votre visite',optional:'Facultatif',empty:'Ajoutez une note pour publier.',partial:'Seules les images compatibles restantes ont été ajoutées.',photoError:'Une photo n’a pas pu être ouverte. Essayez au format JPG, PNG ou WebP.',attached:'Photos déjà jointes',notRated:'Non noté'},
+ en:{heading:'Write a review',editing:'Edit your review',overall:'Overall rating',hint:'Choose a rating. Everything else is optional.',ratings:'Rate the details',rateHint:'Rate only what you personally experienced.',more:'More ratings',practical:'Practical details',writing:'Your experience',writeHint:'What did you enjoy? What could have been better?',photo:'Photos',photoHint:'Up to 4 photos from your visit.',add:'Add photos',remove:'Remove photo',rights:'By posting, you confirm that this review reflects your own experience and that you have the necessary rights to any attached photos.',public:'Reviews are checked before publication.',post:'Post review',count:'details rated',month:'Month of your visit',optional:'Optional',empty:'Choose an overall rating to post.',partial:'Only the compatible photos that fit were added.',photoError:'A photo could not be opened. Try a JPG, PNG, or WebP image.',attached:'Previously attached photos',notRated:'Not rated'},
+ ar:{heading:'اكتب تقييماً',editing:'عدّل تقييمك',overall:'التقييم العام',hint:'اختر تقييماً بالنجوم. باقي التفاصيل اختيارية.',ratings:'قيّم التفاصيل',rateHint:'قيّم فقط ما جرّبته بنفسك.',more:'معايير إضافية',practical:'تفاصيل عملية',writing:'تجربتك',writeHint:'ما الذي أعجبك؟ وما الذي يمكن تحسينه؟',photo:'صور',photoHint:'أضف ما يصل إلى أربع صور من زيارتك.',add:'أضف صوراً',remove:'حذف الصورة',rights:'بنشر هذا التقييم، تؤكد أنه يعكس تجربتك الشخصية وأن لديك الحقوق اللازمة لنشر الصور المرفقة.',public:'تُراجع التقييمات قبل نشرها.',post:'انشر تقييمي',count:'معايير تم تقييمها',month:'شهر الزيارة',optional:'اختياري',empty:'اختر التقييم العام للنشر.',partial:'تمت إضافة الصور المتوافقة ضمن العدد المتبقي فقط.',photoError:'تعذر فتح إحدى الصور. جرّب صورة JPG أو PNG أو WebP.',attached:'صور مرفقة سابقاً',notRated:'بلا تقييم'},
+ es:{heading:'Escribe una reseña',editing:'Edita tu reseña',overall:'Valoración general',hint:'Elige una puntuación. El resto es opcional.',ratings:'Valora los detalles',rateHint:'Valora solo lo que hayas experimentado personalmente.',more:'Más valoraciones',practical:'Detalles prácticos',writing:'Tu experiencia',writeHint:'¿Qué te gustó? ¿Qué podría mejorar?',photo:'Fotos',photoHint:'Hasta 4 fotos de tu visita.',add:'Añadir fotos',remove:'Quitar foto',rights:'Al publicar, confirmas que esta reseña refleja tu experiencia personal y que tienes los derechos necesarios para publicar las fotos adjuntas.',public:'Las reseñas se revisan antes de publicarse.',post:'Publicar reseña',count:'aspectos valorados',month:'Mes de la visita',optional:'Opcional',empty:'Elige una valoración general para publicar.',partial:'Solo se añadieron las fotos compatibles que cabían.',photoError:'No se pudo abrir una foto. Prueba con JPG, PNG o WebP.',attached:'Fotos adjuntas previamente',notRated:'Sin valorar'}
+ }[lang];
+ function render(){
+  const title=dlg.querySelector('h2'),close=dlg.querySelector('.close');dlg.replaceChildren();
+  const header=el('header','','review-studio-header'),mast=el('div','','review-studio-mast'),brand=el('div','','review-brand');
+  brand.append(el('span','guéliz','review-word'),el('span','.','review-dot'));mast.append(brand,el('span',review?elegant.editing:elegant.heading,'review-studio-eyebrow'));header.append(mast,close);
+  const identity=el('div','','review-studio-identity');title.textContent=placeName;
+  identity.append(title,el('span',[place.categoryLabel?.[li],lang==='ar'?'مراكش · جليز':'Guéliz · Marrakech'].filter(Boolean).join(' · '),'review-studio-location'));header.append(identity);dlg.append(header);
+  const form=el('form','','review-form');dlg.append(form);let feedback=el('p','','review-feedback');feedback.setAttribute('role','status');
+  const err=(txt=elegant.empty)=>{feedback.textContent=txt;feedback.classList.add('is-error')};
+  let submitting=false,submitButton;
+  const count=el('span','','review-rated-count');
+  function rateCount(){let n=Object.values(draft.ratings).filter(isRated).length;count.textContent=n?n+' '+elegant.count:elegant.optional}
   function valid(){if(!isRated(draft.rating)){err();return false}return true}
-  async function submit(){if(preparing){err(photoCopy[5]);return}if(!valid())return;if(!draft.consent){err(copy.consent);return}if(images.length&&!rights){err(photoCopy[7]);return}let all=[...form.querySelectorAll('button,input,textarea,select')];all.forEach(b=>b.disabled=true);try{const details={rating:draft.rating,ratings:draft.ratings,headline:draft.headline,visit_month:draft.visit_month,aspects:draft.aspects,answers:draft.answers,lang};if(review&&old.context)details.context=old.context;if(review&&old.contexts?.length)details.contexts=old.contexts;let data={text:draft.body,details};if(images.length){let fd=new FormData();fd.append('review',JSON.stringify(data));fd.append('rights','yes');for(let i=0;i<images.length;i++)fd.append('photos',images[i],'visit-'+(i+1)+'.jpg');data=fd}await c.api(review?'me/reviews/'+encodeURIComponent(slug)+'/edit':'places/'+encodeURIComponent(slug)+'/review','POST',data);await c.refresh();success()}catch(e){err(e.message==='photo_limit'?photoCopy[6]:e.message==='rights_required'?photoCopy[7]:copy.error);all.forEach(b=>b.disabled=false)}}
-  function qualityPanel(){let panel=el('details','','review-extra-details');const summary=el('summary');summary.append(el('strong',studioCopy.detail),el('span',studioCopy.optional,'review-studio-optional'));panel.append(summary);let inner=el('div','','review-quality-panel');inner.append(el('p',qualityCopy[1],'review-secondary'));
-   for(const section of sections){const field=el('fieldset','','review-fieldset review-quality-group'),heading=taxonomy.question_section_titles[section.key][li];field.append(el('legend',heading));let n=0;for(const key of section.questions){const spec=taxonomy.questions[key];if(!spec||ratingKeys.includes(key))continue;n++;let row=el('label','','review-quality-row'),title=el('span',qLabel(key),'review-quality-question'),select=el('select');select.name='quality-'+key;const blank=el('option',qualityCopy[2]);blank.value='';select.append(blank);for(const candidate of taxonomy.answer_scales[spec.scale]){let opt=el('option',aLabel(candidate));opt.value=candidate;select.append(opt)}select.value=draft.answers[key]||'';select.addEventListener('change',()=>{if(select.value)draft.answers[key]=select.value;else delete draft.answers[key];row.classList.toggle('answered',!!select.value)});if(select.value)row.classList.add('answered');row.append(title,select);field.append(row)}if(n)inner.append(field)}panel.append(inner);return panel
+  async function submit(){
+   if(submitting)return;if(preparing){err(photoCopy[5]);return}if(!valid())return;
+   submitting=true;const all=[...form.querySelectorAll('button,input,textarea,select')];all.forEach(b=>b.disabled=true);
+   try{
+    const details={rating:draft.rating,ratings:draft.ratings,headline:draft.headline,visit_month:draft.visit_month,aspects:draft.aspects,answers:draft.answers,lang};
+    if(review&&old.context)details.context=old.context;if(review&&old.contexts?.length)details.contexts=old.contexts;
+    let data={text:draft.body,details};
+    // The visible submission notice explains photo rights and own-experience
+    // attestation. Clicking Post is affirmative; no separate checkbox gate.
+    if(images.length){const fd=new FormData();fd.append('review',JSON.stringify(data));fd.append('rights','yes');for(let i=0;i<images.length;i++)fd.append('photos',images[i],'visit-'+(i+1)+'.jpg');data=fd}
+    await c.api(review?'me/reviews/'+encodeURIComponent(slug)+'/edit':'places/'+encodeURIComponent(slug)+'/review','POST',data);await c.refresh();success();
+   }catch(e){err(e.message==='photo_limit'?photoCopy[6]:e.message==='rights_required'?photoCopy[7]:copy.error);submitting=false;all.forEach(b=>b.disabled=false);submitButton.disabled=!isRated(draft.rating)}
   }
-  function aspectPanel(){let panel=el('section','','review-star-aspects');const head=el('div','','review-studio-section-head');head.append(el('h3',studioCopy.aspect,'review-section-title'),el('span',studioCopy.optional,'review-studio-optional'));panel.append(head,el('p',copy.optionalLabel,'review-secondary'));for(const key of ratingKeys){let row=el('div','','review-star-aspect-row');row.append(el('span',starLabel(key),'review-star-aspect-label'),starControl(draft.ratings[key],n=>{if(n){draft.ratings[key]=n;delete draft.answers[key]}else delete draft.ratings[key]},starLabel(key)));panel.append(row)}return panel}
-  function consent(){let l=el('label','','review-consent'),check=el('input');check.type='checkbox';check.checked=draft.consent;check.addEventListener('change',()=>draft.consent=check.checked);l.append(check,el('span',copy.agree));return l}
-  function photoPanel(){let section=el('fieldset','','review-fieldset review-attachment-panel');section.append(el('legend',photoCopy[0]),el('p',photoCopy[1],'review-secondary'));if(existing)section.append(el('small',photoCopy[8]+': '+existing,'review-secondary'));const grid=el('div','','review-attachment-grid'),info=el('p','','review-photo-feedback'),pick=el('input');pick.type='file';pick.accept='image/jpeg,image/png,image/webp';pick.multiple=true;pick.hidden=true;let choose=btn('',()=>pick.click(),'review-photo-picker');choose.append(svg('photo'),el('span',photoCopy[2]));const rightsLabel=el('label','','review-consent'),check=el('input');check.type='checkbox';check.checked=rights;check.addEventListener('change',()=>rights=check.checked);rightsLabel.append(check,el('span',photoCopy[3]));
-   function redraw(){grid.replaceChildren();images.forEach((file,i)=>{let item=el('div','','review-photo-thumbnail'),img=el('img');let url=URL.createObjectURL(file);img.onload=img.onerror=()=>URL.revokeObjectURL(url);img.src=url;img.alt=photoCopy[0]+' '+(i+1);let remove=btn('×',()=>{images.splice(i,1);redraw()},'review-photo-remove');remove.setAttribute('aria-label',photoCopy[4]+' '+(i+1));item.append(img,remove);grid.append(item)});choose.disabled=preparing||images.length+existing>=4;rightsLabel.hidden=!images.length}
-   pick.addEventListener('change',async()=>{let files=[...pick.files];pick.value='';if(!files.length)return;if(files.length+images.length+existing>4){info.textContent=photoCopy[6];return}preparing=true;info.textContent=photoCopy[5];redraw();try{const result=await Promise.all(files.map(preparePhoto));images.push(...result);info.textContent=''}catch{info.textContent=photoCopy[9]}finally{preparing=false;redraw()}});section.append(grid,pick,choose,rightsLabel,info);redraw();return section}
-  const f=el('fieldset','','review-fieldset review-overall-rating');f.append(el('legend',studioCopy.rating),starControl(draft.rating,n=>draft.rating=n,starCopy[16],true));form.append(f);
-  const l=el('label','','review-field');const writingHead=el('span','','review-studio-section-head');writingHead.append(el('strong',studioCopy.writing),el('span',studioCopy.optional,'review-studio-optional'));l.append(writingHead);const t=el('textarea');t.rows=4;t.maxLength=2000;t.value=draft.body;t.placeholder=group.prompt?.[li]||copy.bodyHint;const count=el('span',draft.body.length+' / 2000','review-char-count');t.addEventListener('input',()=>{draft.body=t.value;count.textContent=draft.body.length+' / 2000'});l.append(t,count);form.append(l,photoPanel(),aspectPanel(),qualityPanel(),consent(),el('p',copy.pending,'review-moderation-note'));const actions=el('div','','review-actions');actions.append(btn(starCopy[11],submit,'review-btn primary'));form.append(feedback,actions)
-
-  dlg.scrollTop=0;title.tabIndex=-1;title.focus({preventScroll:true})
+  form.addEventListener('submit',e=>{e.preventDefault();submit()});
+  const sectionHeading=(txt,optional=false)=>{let head=el('div','','review-studio-section-head');head.append(el('h3',txt,'review-section-title'));if(optional)head.append(el('span',elegant.optional,'review-studio-optional'));return head};
+  function ratingRows(keys){const box=el('div','','review-rating-list');for(const key of keys){let row=el('div','','review-star-aspect-row');row.setAttribute('data-rating-key',key);row.append(el('span',starLabel(key),'review-star-aspect-label'),starControl(draft.ratings[key],n=>{if(n){draft.ratings[key]=n;delete draft.answers[key]}else delete draft.ratings[key];rateCount()},starLabel(key)));box.append(row)}return box}
+  const overall=el('section','','review-overall-panel');overall.append(sectionHeading(elegant.overall),el('p',elegant.hint,'review-secondary'));
+  let f=el('fieldset','','review-fieldset review-overall-rating');f.append(starControl(draft.rating,n=>{draft.rating=n;feedback.textContent='';if(submitButton)submitButton.disabled=!isRated(n)},starCopy[16],true));overall.append(f);
+  const ratings=el('section','','review-core-panel'),rHead=el('div','','review-studio-section-head');rHead.append(el('h3',elegant.ratings,'review-section-title'),count);ratings.append(rHead,el('p',elegant.rateHint,'review-secondary'),ratingRows(primary));rateCount();
+  if(secondary.length){let more=el('details','','review-extra-ratings'),sum=el('summary');sum.append(el('span',elegant.more),el('span',String(secondary.length),'review-more-count'));more.append(sum,ratingRows(secondary));ratings.append(more)}
+  const writing=el('section','','review-writing-panel'),l=el('label','','review-field');l.append(sectionHeading(elegant.writing,true));let t=el('textarea');t.rows=4;t.maxLength=2000;t.value=draft.body;t.placeholder=elegant.writeHint;t.setAttribute('aria-label',elegant.writing);
+  const chars=el('span',draft.body.length+' / 2000','review-char-count');t.addEventListener('input',()=>{draft.body=t.value;chars.textContent=draft.body.length+' / 2000'});l.append(t,chars);writing.append(l);
+  function photoPanel(){
+   const section=el('section','','review-attachment-panel review-photo-panel');section.append(sectionHeading(elegant.photo,true),el('p',elegant.photoHint,'review-secondary'));
+   if(existing)section.append(el('small',elegant.attached+': '+existing,'review-secondary'));
+   const grid=el('div','','review-attachment-grid'),info=el('p','','review-photo-feedback'),pick=el('input');pick.type='file';pick.accept='image/*';pick.multiple=true;pick.hidden=true;
+   const choose=btn('',()=>pick.click(),'review-photo-picker');choose.append(svg('photo'),el('span',elegant.add));
+   const photoFooter=el('div','','review-photo-footer');photoFooter.append(choose,el('small',(existing+images.length)+' / 4','review-photo-count'));
+   function redraw(){
+    grid.replaceChildren();
+    for(const [i,p] of (review?.photos||[]).entries())if(p.id){let item=el('div','','review-photo-thumbnail review-photo-existing'),img=el('img');img.src='/api/me/photos/'+encodeURIComponent(p.id);img.alt=elegant.attached+' '+(i+1);item.append(img);grid.append(item)}
+    images.forEach((file,i)=>{let item=el('div','','review-photo-thumbnail'),img=el('img');let url=URL.createObjectURL(file);img.onload=img.onerror=()=>URL.revokeObjectURL(url);img.src=url;img.alt=elegant.photo+' '+(i+1);let remove=btn('×',()=>{images.splice(i,1);redraw()},'review-photo-remove');remove.setAttribute('aria-label',elegant.remove+' '+(i+1));item.append(img,remove);grid.append(item)});
+    choose.disabled=preparing||images.length+existing>=4;photoFooter.querySelector('small').textContent=(images.length+existing)+' / 4';
+   }
+   async function addFiles(files){
+    if(preparing||!files.length)return;const remaining=4-existing-images.length;
+    if(remaining<=0){info.textContent=photoCopy[6];return}
+    const selected=files.slice(0,remaining);preparing=true;info.textContent=photoCopy[5];redraw();
+    try{const results=await Promise.allSettled(selected.map(preparePhoto));for(const r of results)if(r.status==='fulfilled')images.push(r.value);info.textContent=results.some(r=>r.status==='rejected')?elegant.photoError:files.length>remaining?elegant.partial:''}
+    finally{preparing=false;redraw()}
+   }
+   pick.addEventListener('change',()=>{const files=[...pick.files];pick.value='';return addFiles(files)});
+   choose.addEventListener('dragover',e=>e.preventDefault());choose.addEventListener('drop',e=>{e.preventDefault();return addFiles([...e.dataTransfer.files])});
+   section.append(grid,pick,photoFooter,info);redraw();return section;
+  }
+  function qualityPanel(){
+   const panel=el('details','','review-extra-details review-practical-panel'),summary=el('summary');summary.append(el('strong',elegant.practical),el('span',elegant.optional,'review-studio-optional'));panel.append(summary);
+   const inner=el('div','','review-quality-panel');inner.append(el('p',qualityCopy[1],'review-secondary'));
+   for(const section of sections){const field=el('fieldset','','review-fieldset review-quality-group'),heading=taxonomy.question_section_titles[section.key]?.[li]||elegant.practical;field.append(el('legend',heading));let n=0;
+    for(const key of section.questions){const spec=taxonomy.questions[key];if(!spec||ratingKeys.has(key)||(hiddenQuestions.has(key)&&!draft.answers[key]))continue;
+     n++;const row=el('label','','review-quality-row'),title=el('span',qLabel(key),'review-quality-question'),select=el('select');select.name='quality-'+key;
+     const blank=el('option',qualityCopy[2]);blank.value='';select.append(blank);for(const candidate of taxonomy.answer_scales[spec.scale]){let opt=el('option',aLabel(candidate));opt.value=candidate;select.append(opt)}select.value=draft.answers[key]||'';select.addEventListener('change',()=>{if(select.value)draft.answers[key]=select.value;else delete draft.answers[key];row.classList.toggle('answered',!!select.value)});if(select.value)row.classList.add('answered');row.append(title,select);field.append(row);
+    }if(n)inner.append(field)
+   }
+   const visit=el('label','','review-quality-row');visit.append(el('span',elegant.month,'review-quality-question'));let date=el('input');date.type='month';date.max=new Date().toISOString().slice(0,7);date.value=draft.visit_month;date.addEventListener('change',()=>draft.visit_month=date.value);visit.append(date);inner.append(visit);panel.append(inner);return panel
+  }
+  const footer=el('footer','','review-submit-footer'),notice=el('div','','review-submit-notice');notice.append(el('p',elegant.rights),el('small',elegant.public));
+  submitButton=btn(elegant.post,submit,'review-btn primary');submitButton.disabled=!isRated(draft.rating);
+  footer.append(feedback,notice,submitButton);
+  form.append(overall,ratings,writing,photoPanel(),qualityPanel(),footer);
+  dlg.scrollTop=0;title.tabIndex=-1;title.focus({preventScroll:true});
  }
  function success(){const d=c.show(copy.success);d.classList.add('review-dialog','review-success');let title=d.querySelector('h2'),mark=el('div','','review-success-icon');mark.append(svg('check'));d.insertBefore(mark,title);d.append(el('p',review?copy.saved:copy.successText,'review-intro'));let actions=el('div','','review-actions');actions.append(btn(copy.close,()=>d.close(),'review-btn primary'));d.append(actions);let manage=el('a',copy.manage,'review-manage-link');manage.href=c.routes.contributions;d.append(manage);if(onDone)d.addEventListener('close',()=>onDone(),{once:true})}
- render()
+ render();
 }
+
 window.GuelizReview=Object.freeze({open,renderCard,renderInsights,showSummary,ready});
 ready.then(()=>{if(c.place)c.ready.then(()=>c.refresh())});
 })();

@@ -13,13 +13,48 @@ def context_sections(place):
  group=TAX['groups'][PLACES.get(place,'general')]
  override=TAX.get('context_type_overrides',{}).get(PLACE_TYPES.get(place))
  return [override if override and sec['key']==override['key'] else sec for sec in group['context_sections']]
+HOTEL_INFO=json.loads((ROOT/'catalog/hotel-info.json').read_text())
+def legacy_sections(place):
+ group=PLACES.get(place,'general')
+ return TAX['question_type_sets'].get(PLACE_TYPES.get(place),TAX['question_sets'][group])
+def rating_layout(place):
+ """Same listing-specific definition used by API validation and the client build.
+ Every previously supported rating remains valid; no old review is reinterpreted."""
+ group=PLACES.get(place,'general');typ=PLACE_TYPES.get(place,'')
+ old_sections=legacy_sections(place)
+ old_questions={k for sec in old_sections for k in sec['questions']}
+ old=[k for k in TAX['rating_preferences'].get(group,TAX['rating_preferences']['general']) if k in old_questions][:6]
+ primary=list(dict.fromkeys(TAX.get('rating_place_primary',{}).get(place,TAX.get('rating_primary_types',{}).get(typ,TAX.get('rating_primary_groups',{}).get(group,old)))))
+ optional=[]
+ # Amenities are optional, not statements of what every visitor used.
+ # Only separately documented dining/spa/pool are added to hotel amenities.
+ allowed=set(old_questions)|set(primary)
+ if group=='hotel':
+  facts=HOTEL_INFO.get(place,{}).get('facts',{})
+  for fact,keys in {'food':['food_taste','drinks','atmosphere'],'breakfast':['breakfast_quality'],'spa':['spa_quality'],'pool':['pool_facilities'],'wifi':['wifi_reliability'],'meeting':['meeting_space']}.items():
+   if fact in facts:
+    allowed.update(keys)
+    optional.extend(keys)
+ # For a documented restaurant/nightlife hybrid, include meal details even
+ # when the overall listing is categorized as a nightclub.
+ if group=='nightlife' and 'food_taste' in primary:
+  allowed.update(('food_taste','food_quality','menu_variety','meal_type','price_per_person','order_accuracy'))
+  optional.append('menu_variety')
+ optional.extend(k for k in TAX.get('rating_extra_groups',{}).get(group,[]) if k in allowed)
+ optional.extend(old)
+ primary=[k for k in primary if k in TAX['questions']]
+ hidden=set(TAX.get('rating_hide_types',{}).get(typ,[]))
+ secondary=[k for k in dict.fromkeys(optional) if k not in primary and k not in hidden and k in TAX['questions']]
+ # Additional factual questions are valid but remain optional in the UI.
+ sections=[{'key':s['key'],'questions':list(s['questions'])} for s in old_sections]
+ missing=[k for k in dict.fromkeys(primary+secondary+sorted(allowed-old_questions)) if k not in old_questions and k in TAX['questions']]
+ if missing:sections.append({'key':'extra_experience','questions':missing})
+ return {'primary':primary,'secondary':secondary,'legacy':[k for k in old if k not in primary+secondary],'hiddenQuestions':sorted(hidden),'sections':sections}
 def quality_questions(place):
- sections=TAX['question_type_sets'].get(PLACE_TYPES.get(place),TAX['question_sets'][PLACES.get(place,'general')])
- return {key:TAX['questions'][key] for section in sections for key in section['questions']}
+ return {key:TAX['questions'][key] for section in rating_layout(place)['sections'] for key in section['questions']}
 def rating_fields(place):
- allowed=quality_questions(place)
- ordered=TAX['rating_preferences'].get(PLACES.get(place,'general'),TAX['rating_preferences']['general'])
- return [key for key in ordered if key in allowed][:6]
+ lay=rating_layout(place)
+ return lay['primary']+lay['secondary']+lay['legacy']
 def valid_rating(v):return type(v) is int and 1<=v<=5
 SCHEMA="ALTER TABLE reviews ADD COLUMN IF NOT EXISTS details text NOT NULL DEFAULT '{}';"
 VERDICTS={'recommend':'yes','mixed':'no','not_recommend':'no'}

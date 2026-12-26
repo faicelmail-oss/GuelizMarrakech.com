@@ -2528,7 +2528,7 @@
       "max": 3
     }
   },
-  "version": 6,
+  "version": 8,
   "answer_choices": {
     "excellent": [
       "Excellent",
@@ -3849,6 +3849,15 @@
         "هل كانت التجربة مناسبة لأسرتك؟",
         "¿Qué tan adecuada fue la experiencia para tu familia?"
       ]
+    },
+    "comfort": {
+      "label": [
+        "Comment avez-vous trouvé le confort ?",
+        "How comfortable was the experience?",
+        "كيف كانت الراحة أثناء تجربتك؟",
+        "¿Qué tal la comodidad?"
+      ],
+      "scale": "comfort"
     }
   },
   "question_section_titles": {
@@ -3929,6 +3938,12 @@
       "The place itself",
       "جودة المكان",
       "El lugar"
+    ],
+    "extra_experience": [
+      "Autres aspects de la visite",
+      "Other aspects of your visit",
+      "جوانب أخرى من الزيارة",
+      "Otros aspectos de la visita"
     ]
   },
   "question_sets": {
@@ -6103,7 +6118,7 @@
     "food_taste": [
       "Cuisine",
       "Food",
-      "الطعام",
+      "الأكل",
       "Comida"
     ],
     "service_quality": [
@@ -6339,6 +6354,972 @@
       "Family experience",
       "التجربة العائلية",
       "Experiencia familiar"
+    ],
+    "menu_variety": [
+      "Choix au menu",
+      "Menu variety",
+      "تنوع القائمة",
+      "Variedad del menú"
+    ],
+    "seating": [
+      "Confort des sièges",
+      "Seating comfort",
+      "راحة المقاعد",
+      "Comodidad de los asientos"
+    ],
+    "food_quality": [
+      "Qualité des produits",
+      "Food ingredients",
+      "جودة المكونات",
+      "Calidad de los ingredientes"
+    ],
+    "breakfast_quality": [
+      "Petit-déjeuner",
+      "Breakfast",
+      "الفطور",
+      "Desayuno"
+    ],
+    "check_in": [
+      "Accueil à l’arrivée",
+      "Check-in",
+      "تسجيل الوصول",
+      "Registro de entrada"
+    ],
+    "spa_quality": [
+      "Spa et bien-être",
+      "Spa and wellness",
+      "السبا والاسترخاء",
+      "Spa y bienestar"
+    ],
+    "pool_facilities": [
+      "Piscine",
+      "Pool",
+      "المسبح",
+      "Piscina"
+    ],
+    "felt_safe": [
+      "Sentiment de sécurité",
+      "Sense of safety",
+      "الشعور بالأمان",
+      "Sensación de seguridad"
+    ],
+    "display_quality": [
+      "Présentation des œuvres",
+      "Exhibition presentation",
+      "عرض الأعمال",
+      "Presentación de las obras"
+    ],
+    "information_clarity": [
+      "Clarté des informations",
+      "Information clarity",
+      "وضوح المعلومات",
+      "Claridad de la información"
+    ],
+    "ticket_process": [
+      "Billetterie",
+      "Ticketing",
+      "التذاكر",
+      "Venta de entradas"
+    ],
+    "signage": [
+      "Signalétique",
+      "Signage",
+      "اللافتات",
+      "Señalización"
+    ],
+    "organization": [
+      "Organisation",
+      "Organization",
+      "التنظيم",
+      "Organización"
+    ],
+    "aftercare": [
+      "Service après-vente",
+      "After-sales service",
+      "خدمة ما بعد البيع",
+      "Servicio posventa"
+    ],
+    "checkout": [
+      "Passage en caisse",
+      "Checkout",
+      "الدفع عند الصندوق",
+      "Paso por caja"
+    ],
+    "fitting_comfort": [
+      "Cabines d’essayage",
+      "Fitting rooms",
+      "غرف القياس",
+      "Probadores"
+    ],
+    "find_product": [
+      "Facilité à trouver les produits",
+      "Finding products",
+      "سهولة العثور على المنتجات",
+      "Facilidad para encontrar productos"
+    ],
+    "price_clarity": [
+      "Clarté des prix",
+      "Price clarity",
+      "وضوح الأسعار",
+      "Claridad de los precios"
+    ],
+    "fee_transparency": [
+      "Transparence des frais",
+      "Fee transparency",
+      "شفافية الرسوم",
+      "Transparencia de tarifas"
+    ],
+    "equipment_availability": [
+      "Disponibilité du matériel",
+      "Equipment availability",
+      "توفر المعدات",
+      "Disponibilidad del material"
+    ],
+    "appointment_ease": [
+      "Prise de rendez-vous",
+      "Appointments",
+      "سهولة أخذ موعد",
+      "Facilidad para pedir cita"
+    ],
+    "booking_ease": [
+      "Réservation",
+      "Booking",
+      "الحجز",
+      "Reserva"
+    ],
+    "punctuality": [
+      "Ponctualité",
+      "Punctuality",
+      "الالتزام بالمواعيد",
+      "Puntualidad"
+    ],
+    "waiting_time": [
+      "Temps d’attente",
+      "Wait time",
+      "مدة الانتظار",
+      "Tiempo de espera"
+    ],
+    "deadline": [
+      "Respect des délais",
+      "Timeliness",
+      "احترام الآجال",
+      "Cumplimiento de plazos"
+    ],
+    "availability": [
+      "Disponibilité",
+      "Availability",
+      "التوفر",
+      "Disponibilidad"
+    ],
+    "responsiveness": [
+      "Réactivité",
+      "Responsiveness",
+      "سرعة الاستجابة",
+      "Capacidad de respuesta"
+    ],
+    "needs_understood": [
+      "Compréhension du besoin",
+      "Understanding your needs",
+      "فهم احتياجاتك",
+      "Comprensión de tus necesidades"
+    ],
+    "administration": [
+      "Démarches administratives",
+      "Administrative process",
+      "الإجراءات الإدارية",
+      "Trámites administrativos"
+    ],
+    "power_access": [
+      "Prises électriques",
+      "Power outlets",
+      "المقابس الكهربائية",
+      "Enchufes"
+    ],
+    "meeting_space": [
+      "Salles de réunion",
+      "Meeting spaces",
+      "قاعات الاجتماعات",
+      "Salas de reuniones"
+    ],
+    "photo_opportunity": [
+      "Intérêt photographique",
+      "Photo opportunities",
+      "فرص التصوير",
+      "Oportunidades fotográficas"
+    ],
+    "ticket_info": [
+      "Informations de voyage",
+      "Travel information",
+      "معلومات السفر",
+      "Información del viaje"
+    ],
+    "tracking": [
+      "Suivi des envois",
+      "Shipment tracking",
+      "تتبع الشحنات",
+      "Seguimiento del envío"
+    ],
+    "fit_result": [
+      "Ajustement",
+      "Fit",
+      "ملاءمة القياس",
+      "Ajuste"
+    ],
+    "photo_result": [
+      "Qualité des photos",
+      "Photo quality",
+      "جودة الصور",
+      "Calidad fotográfica"
+    ],
+    "printing_result": [
+      "Qualité d’impression",
+      "Print quality",
+      "جودة الطباعة",
+      "Calidad de impresión"
+    ],
+    "technical_support": [
+      "Assistance technique",
+      "Technical support",
+      "الدعم التقني",
+      "Asistencia técnica"
+    ],
+    "hair_result": [
+      "Coupe et coiffure",
+      "Haircut and styling",
+      "قص وتصفيف الشعر",
+      "Corte y peinado"
+    ],
+    "beard_result": [
+      "Coupe et barbe",
+      "Haircut and beard",
+      "قص الشعر واللحية",
+      "Corte y barba"
+    ],
+    "comfort": [
+      "Confort",
+      "Comfort",
+      "الراحة",
+      "Comodidad"
+    ],
+    "view_quality": [
+      "Visibilité depuis votre place",
+      "View from your seat",
+      "الرؤية من المقعد",
+      "Visibilidad desde el asiento"
     ]
+  },
+  "rating_primary_groups": {
+    "restaurant": [
+      "food_taste",
+      "drinks",
+      "service_quality",
+      "atmosphere",
+      "cleanliness",
+      "value"
+    ],
+    "cafe": [
+      "food_taste",
+      "drinks",
+      "service_quality",
+      "atmosphere",
+      "cleanliness",
+      "value"
+    ],
+    "hotel": [
+      "room_quality",
+      "room_cleanliness",
+      "bed_comfort",
+      "service_quality",
+      "location",
+      "value"
+    ],
+    "nightlife": [
+      "drinks",
+      "service_quality",
+      "atmosphere",
+      "music_quality",
+      "cleanliness",
+      "value"
+    ],
+    "culture": [
+      "content_quality",
+      "program_quality",
+      "staff_friendliness",
+      "facilities",
+      "cleanliness",
+      "value"
+    ],
+    "shopping": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "staff_friendliness",
+      "organization",
+      "value"
+    ],
+    "wellness": [
+      "treatment_quality",
+      "professionalism",
+      "staff_friendliness",
+      "cleanliness",
+      "comfort",
+      "value"
+    ],
+    "health": [
+      "professionalism",
+      "explanations",
+      "staff_friendliness",
+      "privacy",
+      "cleanliness",
+      "waiting_time"
+    ],
+    "property": [
+      "professionalism",
+      "information_accuracy",
+      "communication",
+      "reliability",
+      "fee_transparency"
+    ],
+    "cowork": [
+      "workstation",
+      "wifi_reliability",
+      "facilities",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "service": [
+      "output_quality",
+      "professionalism",
+      "staff_friendliness",
+      "communication",
+      "reliability",
+      "value"
+    ],
+    "landmark": [
+      "interest",
+      "maintenance",
+      "cleanliness",
+      "access_ease",
+      "facilities"
+    ],
+    "general": [
+      "service_quality",
+      "staff_friendliness",
+      "cleanliness",
+      "information_clarity",
+      "value"
+    ]
+  },
+  "rating_primary_types": {
+    "winebar": [
+      "food_taste",
+      "drinks",
+      "service_quality",
+      "atmosphere",
+      "cleanliness",
+      "value"
+    ],
+    "cocktailbar": [
+      "food_taste",
+      "drinks",
+      "service_quality",
+      "atmosphere",
+      "cleanliness",
+      "value"
+    ],
+    "nightclub": [
+      "music_quality",
+      "sound_quality",
+      "drinks",
+      "atmosphere",
+      "service_quality",
+      "cleanliness",
+      "value"
+    ],
+    "bakery": [
+      "food_taste",
+      "product_choice",
+      "service_quality",
+      "drinks",
+      "cleanliness",
+      "value"
+    ],
+    "chocolatier": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "service_quality",
+      "cleanliness",
+      "value"
+    ],
+    "coffeeboutique": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "service_quality",
+      "cleanliness",
+      "value"
+    ],
+    "icecream": [
+      "icecream_taste",
+      "product_choice",
+      "service_quality",
+      "cleanliness",
+      "value"
+    ],
+    "floristcafe": [
+      "product_quality",
+      "drinks",
+      "food_taste",
+      "service_quality",
+      "atmosphere",
+      "value"
+    ],
+    "gallery": [
+      "content_quality",
+      "display_quality",
+      "staff_friendliness",
+      "information_clarity",
+      "facilities",
+      "cleanliness"
+    ],
+    "museum": [
+      "content_quality",
+      "display_quality",
+      "information_clarity",
+      "facilities",
+      "cleanliness",
+      "value"
+    ],
+    "cinema": [
+      "view_quality",
+      "sound_quality",
+      "seating",
+      "cleanliness",
+      "staff_friendliness",
+      "value"
+    ],
+    "theatre": [
+      "program_quality",
+      "view_quality",
+      "sound_quality",
+      "seating",
+      "cleanliness",
+      "value"
+    ],
+    "culturalinstitute": [
+      "program_quality",
+      "content_quality",
+      "staff_friendliness",
+      "information_clarity",
+      "facilities",
+      "value"
+    ],
+    "culturalcenter": [
+      "program_quality",
+      "content_quality",
+      "staff_friendliness",
+      "facilities",
+      "cleanliness",
+      "value"
+    ],
+    "familyentertainment": [
+      "activity_quality",
+      "family_suitability",
+      "facilities",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "conferencecenter": [
+      "facilities",
+      "sound_quality",
+      "organization",
+      "staff_friendliness",
+      "seating",
+      "cleanliness",
+      "value"
+    ],
+    "architecture": [
+      "output_quality",
+      "professionalism",
+      "communication",
+      "reliability",
+      "information_accuracy",
+      "value"
+    ],
+    "mall": [
+      "product_choice",
+      "facilities",
+      "organization",
+      "cleanliness",
+      "access_ease",
+      "staff_friendliness"
+    ],
+    "market": [
+      "product_choice",
+      "product_quality",
+      "cleanliness",
+      "organization",
+      "staff_friendliness",
+      "value"
+    ],
+    "supermarket": [
+      "product_quality",
+      "product_choice",
+      "cleanliness",
+      "organization",
+      "checkout",
+      "value"
+    ],
+    "finegrocery": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "cleanliness",
+      "value"
+    ],
+    "florist": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "service_quality",
+      "value"
+    ],
+    "furniture": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "aftercare",
+      "communication",
+      "value"
+    ],
+    "electronics": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "aftercare",
+      "technical_support",
+      "value"
+    ],
+    "clothingstore": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "fitting_comfort",
+      "staff_friendliness",
+      "value"
+    ],
+    "boutique": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "staff_friendliness",
+      "value"
+    ],
+    "shoestore": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "fitting_comfort",
+      "value"
+    ],
+    "moroccanfashion": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "fitting_comfort",
+      "value"
+    ],
+    "workwear": [
+      "product_quality",
+      "product_choice",
+      "staff_advice",
+      "fit_result",
+      "value"
+    ],
+    "gym": [
+      "equipment_quality",
+      "facilities",
+      "equipment_availability",
+      "cleanliness",
+      "staff_friendliness",
+      "value"
+    ],
+    "gymspa": [
+      "equipment_quality",
+      "facilities",
+      "cleanliness",
+      "professionalism",
+      "staff_friendliness",
+      "value"
+    ],
+    "tennisclub": [
+      "facilities",
+      "equipment_quality",
+      "booking_ease",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "spa": [
+      "treatment_quality",
+      "professionalism",
+      "cleanliness",
+      "atmosphere",
+      "privacy",
+      "value"
+    ],
+    "salon": [
+      "hair_result",
+      "professionalism",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "salonspa": [
+      "treatment_quality",
+      "professionalism",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "barber": [
+      "beard_result",
+      "professionalism",
+      "staff_friendliness",
+      "cleanliness",
+      "value"
+    ],
+    "pharmacy": [
+      "staff_advice",
+      "availability",
+      "professionalism",
+      "staff_friendliness",
+      "privacy",
+      "cleanliness"
+    ],
+    "optician": [
+      "staff_advice",
+      "professionalism",
+      "product_choice",
+      "aftercare",
+      "staff_friendliness",
+      "value"
+    ],
+    "dentist": [
+      "professionalism",
+      "listening",
+      "explanations",
+      "privacy",
+      "cleanliness",
+      "waiting_time"
+    ],
+    "clinic": [
+      "professionalism",
+      "listening",
+      "explanations",
+      "privacy",
+      "cleanliness",
+      "waiting_time"
+    ],
+    "medicallab": [
+      "professionalism",
+      "explanations",
+      "privacy",
+      "cleanliness",
+      "waiting_time",
+      "deadline"
+    ],
+    "bank": [
+      "professionalism",
+      "staff_friendliness",
+      "communication",
+      "waiting_time",
+      "fee_transparency",
+      "privacy"
+    ],
+    "currencyexchange": [
+      "professionalism",
+      "staff_friendliness",
+      "fee_transparency",
+      "waiting_time",
+      "communication"
+    ],
+    "parcelservice": [
+      "reliability",
+      "tracking",
+      "communication",
+      "staff_friendliness",
+      "waiting_time",
+      "value"
+    ],
+    "postoffice": [
+      "reliability",
+      "tracking",
+      "communication",
+      "staff_friendliness",
+      "waiting_time",
+      "value"
+    ],
+    "carrental": [
+      "vehicle_condition",
+      "pickup_ease",
+      "return_ease",
+      "cleanliness",
+      "fee_transparency",
+      "value"
+    ],
+    "printshop": [
+      "printing_result",
+      "deadline",
+      "communication",
+      "staff_friendliness",
+      "value"
+    ],
+    "photostudio": [
+      "photo_result",
+      "professionalism",
+      "communication",
+      "deadline",
+      "value"
+    ],
+    "tailor": [
+      "fit_result",
+      "output_quality",
+      "professionalism",
+      "communication",
+      "deadline",
+      "value"
+    ],
+    "laundry": [
+      "output_quality",
+      "reliability",
+      "deadline",
+      "staff_friendliness",
+      "value"
+    ],
+    "telecom": [
+      "technical_support",
+      "information_accuracy",
+      "communication",
+      "staff_friendliness",
+      "value"
+    ],
+    "tourismboard": [
+      "information_accuracy",
+      "staff_friendliness",
+      "communication",
+      "information_clarity",
+      "access_ease"
+    ],
+    "station": [
+      "organization",
+      "information_clarity",
+      "ticket_process",
+      "cleanliness",
+      "facilities",
+      "access_ease"
+    ],
+    "park": [
+      "maintenance",
+      "cleanliness",
+      "atmosphere",
+      "facilities",
+      "access_ease"
+    ],
+    "garden": [
+      "interest",
+      "maintenance",
+      "cleanliness",
+      "atmosphere",
+      "facilities",
+      "access_ease"
+    ],
+    "aparthotel": [
+      "room_quality",
+      "room_cleanliness",
+      "bed_comfort",
+      "facilities",
+      "location",
+      "value"
+    ],
+    "guesthouse": [
+      "room_quality",
+      "room_cleanliness",
+      "service_quality",
+      "atmosphere",
+      "location",
+      "value"
+    ]
+  },
+  "rating_extra_groups": {
+    "restaurant": [
+      "menu_variety",
+      "seating",
+      "staff_friendliness",
+      "music_quality",
+      "sound_quality",
+      "food_quality"
+    ],
+    "cafe": [
+      "menu_variety",
+      "seating",
+      "staff_friendliness",
+      "product_quality",
+      "product_choice"
+    ],
+    "hotel": [
+      "breakfast_quality",
+      "facilities",
+      "wifi_reliability",
+      "check_in",
+      "staff_friendliness",
+      "spa_quality",
+      "pool_facilities",
+      "food_taste",
+      "drinks",
+      "atmosphere"
+    ],
+    "nightlife": [
+      "food_taste",
+      "menu_variety",
+      "seating",
+      "staff_friendliness",
+      "sound_quality",
+      "music_quality",
+      "felt_safe"
+    ],
+    "culture": [
+      "view_quality",
+      "sound_quality",
+      "seating",
+      "display_quality",
+      "information_clarity",
+      "access_ease",
+      "ticket_process",
+      "program_quality"
+    ],
+    "shopping": [
+      "aftercare",
+      "checkout",
+      "fitting_comfort",
+      "access_ease",
+      "find_product",
+      "price_clarity"
+    ],
+    "wellness": [
+      "equipment_quality",
+      "equipment_availability",
+      "facilities",
+      "atmosphere",
+      "seating",
+      "appointment_ease",
+      "punctuality",
+      "listening",
+      "privacy",
+      "spa_quality",
+      "hair_result",
+      "beard_result"
+    ],
+    "health": [
+      "listening",
+      "availability",
+      "appointment_ease",
+      "punctuality",
+      "price_clarity",
+      "access_ease",
+      "aftercare",
+      "staff_advice",
+      "deadline"
+    ],
+    "property": [
+      "responsiveness",
+      "needs_understood",
+      "staff_friendliness",
+      "punctuality",
+      "appointment_ease",
+      "administration"
+    ],
+    "cowork": [
+      "equipment_quality",
+      "meeting_space",
+      "power_access",
+      "responsiveness",
+      "booking_ease",
+      "access_ease"
+    ],
+    "service": [
+      "information_accuracy",
+      "deadline",
+      "pickup_ease",
+      "return_ease",
+      "fee_transparency",
+      "tracking",
+      "waiting_time",
+      "price_clarity",
+      "privacy",
+      "access_ease",
+      "organization"
+    ],
+    "landmark": [
+      "photo_opportunity",
+      "signage",
+      "seating",
+      "information_clarity",
+      "ticket_info",
+      "ticket_process",
+      "organization",
+      "waiting_time"
+    ],
+    "general": [
+      "access_ease",
+      "price_clarity"
+    ]
+  },
+  "rating_place_primary": {
+    "montecristo-marrakech": [
+      "food_taste",
+      "drinks",
+      "service_quality",
+      "music_quality",
+      "atmosphere",
+      "cleanliness",
+      "value"
+    ]
+  },
+  "rating_hide_types": {
+    "coffeeboutique": [
+      "food_taste",
+      "food_quality",
+      "drinks",
+      "atmosphere",
+      "seating",
+      "menu_variety",
+      "music_volume",
+      "noise_level",
+      "meal_type",
+      "price_per_person"
+    ],
+    "chocolatier": [
+      "drinks",
+      "atmosphere",
+      "seating",
+      "music_volume",
+      "noise_level",
+      "meal_type",
+      "price_per_person"
+    ],
+    "mall": [
+      "product_quality",
+      "aftercare",
+      "fitting_comfort",
+      "checkout"
+    ],
+    "station": [
+      "photo_opportunity"
+    ],
+    "nightclub": []
   }
 }
