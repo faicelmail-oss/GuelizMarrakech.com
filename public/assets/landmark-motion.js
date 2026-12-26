@@ -344,7 +344,7 @@
     stroke('#554536',.7,c=>{c.moveTo(x+doorWidth,y+1);c.lineTo(x+doorWidth,y+h);});
     ctx.restore();
     // The doorman wears a dark jacket with a white shirt and reaches for the door.
-    ctx.save();ctx.globalAlpha=env;ctx.translate(773.5,382.4);ctx.scale(1.47,1.47);
+    ctx.save();ctx.globalAlpha=env;ctx.translate(773.5,382.4);ctx.scale(1.80,1.80);
     ctx.fillStyle='rgba(68,53,35,.18)';ctx.beginPath();ctx.ellipse(0,1,4,1,0,0,Math.PI*2);ctx.fill();
     stroke('#35312a',1.15,c=>{c.moveTo(-1,-7);c.lineTo(-2,0);c.moveTo(1,-7);c.lineTo(2,0);});
     ctx.fillStyle='#34423c';ctx.strokeStyle='#382e27';ctx.lineWidth=.5;
@@ -412,48 +412,49 @@
   }
   // Every route begins and ends beyond an occluding edge, doorway or image boundary.
   // This preserves opaque walkers instead of making them dissolve on the pavement.
+  // Calibrate human sizes against drawn doors, planters and local depth.
   const routes=[
     // Cinema arrivals and departures through the columned auditorium entrance.
-    ['cinema',[[82,684,1.04],[161,686,1.23],[254,694,1.48],[350,711,1.65],[452,720,1.72]],11.4,.4,'#36596b','backpack'],
-    ['cinema',[[452,720,1.62],[353,711,1.46],[262,696,1.21],[164,687,1.08],[82,685,1.0]],11.7,3.8,'#ae694d','dress'],
-    ['cinema',[[80,683,1.02],[161,685,1.12],[275,694,1.37],[350,711,1.57],[455,721,1.69]],12.1,7.1,'#665a48','hat'],
+    ['cinema',[[82,684,1.48],[161,686,1.54],[254,694,1.79],[350,711,2.32],[452,720,2.60]],11.4,.4,'#36596b','backpack'],
+    ['cinema',[[452,720,2.60],[353,711,2.32],[262,696,1.85],[164,687,1.57],[82,685,1.51]],11.7,3.8,'#ae694d','dress'],
+    ['cinema',[[80,683,1.48],[161,685,1.51],[275,694,1.79],[350,711,2.32],[455,721,2.60]],12.1,7.1,'#665a48','hat'],
     // Théâtre entrances, with the stone jambs occluding the walkers at both ends.
-    ['theatre',[[609,685,1.01],[674,688,1.17],[746,698,1.38],[801,711,1.61],[871,715,1.68]],12.5,2.1,'#78674c','hat'],
-    ['theatre',[[870,716,1.65],[802,707,1.56],[746,697,1.32],[674,685,1.12],[609,683,1.0]],12.2,6.6,'#953d34','dress'],
-    ['theatre',[[609,685,1.04],[677,691,1.23],[746,700,1.34],[809,711,1.58],[871,716,1.68]],13.2,9.3,'#4e625b','backpack'],
+    ['theatre',[[609,685,1.83],[674,688,1.91],[746,698,2.16],[801,711,2.49],[871,715,2.59]],12.5,2.1,'#78674c','hat'],
+    ['theatre',[[870,716,2.62],[802,707,2.39],[746,697,2.14],[674,685,1.83],[609,683,1.83]],12.2,6.6,'#953d34','dress'],
+    ['theatre',[[609,685,1.83],[677,691,1.98],[746,700,2.21],[809,711,2.49],[871,716,2.62]],13.2,9.3,'#4e625b','backpack'],
     // A continuous pedestrian promenade across both bottom scenes; genuine off-canvas exits.
-    ['street',[[-48,719,1.63],[1050,719,1.63]],35,8.2,'#aa795b','stroller'],
-    ['street',[[1040,724,1.72],[-45,724,1.72]],32,17,'#5b7467','adult'],
-    ['street',[[1056,724,1.02],[-29,724,1.02]],32,17,'#b67b50','child'],
-    ['street',[[-44,721,1.58],[1050,721,1.58]],37,22.0,'#805f51','dress'],
-    ['street',[[1050,716,1.55],[-45,716,1.55]],36,4.7,'#52707a','hat'],
+    ['street',[[-48,719,2.53],[1050,719,2.53]],35,8.2,'#aa795b','stroller'],
+    ['street',[[1040,724,2.67],[-45,724,2.67]],32,17,'#5b7467','adult'],
+    ['street',[[1056,724,1.55],[-29,724,1.55]],32,17,'#b67b50','child'],
+    ['street',[[-44,721,2.59],[1050,721,2.59]],37,22.0,'#805f51','dress'],
+    ['street',[[1050,716,2.45],[-45,716,2.45]],36,4.7,'#52707a','hat'],
     // Café entrance has a backplane behind the theatre dome and front planters.
     // Entrance figures are scaled to the actual 44-unit doorway; forefront figures are taller still.
-    ['cafeDoor',[[1032,429,2.03],[917,429,1.94],[843,426,1.81],[809,391,1.61],[790,382,1.49],[755,380,1.42]],14.8,1.6,'#b19163','adult'],
-    ['cafeDoor',[[753,380,1.42],[790,382,1.53],[809,392,1.67],[842,426,1.86],[918,429,1.98],[1032,429,2.05]],14.8,8.8,'#586e68','dress'],
-    ['cafeFront',[[799,428,2.02],[1034,428,2.02]],12.1,2.1,'#9b7955','hat'],
-    ['cafeFront',[[1035,432,2.17],[798,432,2.17]],13.4,6.3,'#486e66','dress'],
-    ['cafeFront',[[799,430,1.89],[1034,430,1.89]],13.7,9.5,'#8e5b45','backpack'],
+    ['cafeDoor',[[1032,429,2.88],[917,429,2.88],[843,426,2.81],[809,391,2.00],[790,382,1.79],[755,380,1.74]],14.8,1.6,'#b19163','adult'],
+    ['cafeDoor',[[753,380,1.74],[790,382,1.79],[809,392,2.02],[842,426,2.81],[918,429,2.88],[1032,429,2.88]],14.8,8.8,'#586e68','dress'],
+    ['cafeFront',[[799,428,2.88],[1034,428,2.88]],12.1,2.1,'#9b7955','hat'],
+    ['cafeFront',[[1035,432,3.08],[798,432,3.08]],13.4,6.3,'#486e66','dress'],
+    ['cafeFront',[[799,430,2.98],[1034,430,2.98]],13.7,9.5,'#8e5b45','backpack'],
     // The café's left terrace is a separate visible sidewalk between the garden
     // foliage and the big palm. Walkers emerge from behind the leafy planter
     // and leave behind the palm trunk, not across the fountain or dome.
-    ['cafeLeft',[[482,409,1.52],[509,428,1.80],[554,433,1.88],[596,433,1.90],[637,415,1.65]],12.8,1.5,'#526e72','adult'],
-    ['cafeLeft',[[638,415,1.66],[596,426,1.75],[554,427,1.80],[512,426,1.75],[481,408,1.51]],13.6,6.2,'#aa7854','dress'],
+    ['cafeLeft',[[482,409,2.18],[509,428,2.88],[554,433,3.06],[596,433,3.06],[637,415,2.40]],12.8,1.5,'#526e72','adult'],
+    ['cafeLeft',[[638,415,2.40],[596,426,2.80],[554,427,2.84],[512,426,2.80],[481,408,2.18]],13.6,6.2,'#aa7854','dress'],
   ];
   // Geometry is in the approved sketch's 1000x750 coordinate system.
   // Behind-the-building clipping is based on actual visual jambs, the café's
   // foreground dome, and the canvas edges; crossing figures stay fully opaque.
   function clipScene(scene){
     ctx.beginPath();
-    if(scene==='cinema'){ctx.rect(109,645,308,76);ctx.clip();return;}
-    if(scene==='theatre'){ctx.rect(650,642,177,76);ctx.clip();return;}
-    if(scene==='cafeFront'){ctx.rect(832,377,168,58);ctx.clip();return;}
+    if(scene==='cinema'){ctx.rect(109,631,308,91);ctx.clip();return;}
+    if(scene==='theatre'){ctx.rect(650,623,177,96);ctx.clip();return;}
+    if(scene==='cafeFront'){ctx.rect(832,355,168,81);ctx.clip();return;}
     if(scene==='cafeLeft'){
       // Trace the foreground garden's foliage/planter edge and the left edge
       // of the café palm. Lower edge follows the pavement above the cinema.
-      ctx.moveTo(506,375);ctx.lineTo(498,401);ctx.lineTo(505,418);
+      ctx.moveTo(511,350);ctx.lineTo(506,375);ctx.lineTo(498,401);ctx.lineTo(505,418);
       ctx.lineTo(507,437);ctx.lineTo(615,437);ctx.lineTo(616,420);
-      ctx.lineTo(625,385);ctx.lineTo(629,375);ctx.closePath();ctx.clip();return;
+      ctx.lineTo(625,385);ctx.lineTo(629,375);ctx.lineTo(636,350);ctx.closePath();ctx.clip();return;
     }
     if(scene==='garden'){ctx.rect(138,342,66,50);ctx.clip();return;}
     if(scene==='cafeDoor'){
@@ -478,12 +479,12 @@
       return {...positionOnRoute(points,p),scene,phase:t*.68+i*.51,color,kind,alpha:env};
     });
     // The pair is on the narrow, paved left foreground of the garden pool,
-    // not in the water, at the same foreground scale as nearby café walkers.
-    people.push({x:129,y:435,scale:2.00,phase:t+1.2,dir:1,color:'#425d86',kind:'photo',alpha:env,scene:'street'},
-      {x:158,y:434,scale:2.02,phase:t,dir:-1,color:'#b85b39',kind:'pose',alpha:env,scene:'street'},
-      {x:580+Math.sin(t*.23)*2,y:712,scale:1.4,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
-      {x:425+Math.sin(t*.18)*2,y:710,scale:1.23,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
-      {x:477,y:412,scale:.64,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env,scene:'street'});
+    // not in the water; 64–69 unit adult height against the adjacent urn and fountain. The further photographer uses the smaller scale of the rear garden path.
+    people.push({x:120,y:435,scale:3.45,phase:t+1.2,dir:1,color:'#425d86',kind:'photo',alpha:env,scene:'street'},
+      {x:160,y:434,scale:3.36,phase:t,dir:-1,color:'#b85b39',kind:'pose',alpha:env,scene:'street'},
+      {x:580+Math.sin(t*.23)*2,y:712,scale:2.55,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
+      {x:425+Math.sin(t*.18)*2,y:710,scale:2.46,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
+      {x:195,y:385,scale:1.85,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env,scene:'street'});
     people.sort((a,b)=>a.y-b.y).forEach(p=>{ctx.save();clipScene(p.scene);walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind);ctx.restore();});
   }
   function stop(){
