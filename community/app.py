@@ -62,6 +62,7 @@ from owner_workspace import SCHEMA as OWNER_WORKSPACE_SCHEMA, install as install
 from business_qa import SCHEMA as QA_SCHEMA, install as install_business_qa
 from site_contact import SCHEMA as CONTACT_SCHEMA, install as install_site_contact
 from property_intake import SCHEMA as PROPERTY_SCHEMA, install as install_property_intake
+from community_impact import SCHEMA as IMPACT_SCHEMA, install as install_community_impact, annotate_reviews, annotate_photos
 from owner_publications import SCHEMA as OWNER_PUBLICATION_SCHEMA, install as install_owner_publications
 from pharmacy_duty import SCHEMA as PHARMACY_DUTY_SCHEMA, install as install_pharmacy_duty
 with db() as c:
@@ -81,6 +82,7 @@ with db() as c:
  c.execute(PROPERTY_SCHEMA)
  c.execute(PHARMACY_DUTY_SCHEMA)
  c.execute(OWNER_PUBLICATION_SCHEMA)
+ c.execute(IMPACT_SCHEMA)
 def fail(message,code=400):return jsonify(error=message),code
 def rate(key,limit):
  minute=int(time.time()//3600)
@@ -323,12 +325,17 @@ def place(p):
      for key,value in (detail.get('ratings',{}) if isinstance(detail.get('ratings',{}),dict) else {}).items():
       if key in allowed and valid_rating(value):criteria.setdefault(key,[]).append(value)
    except (ValueError,TypeError,AttributeError):pass
-  reviews=c.execute("SELECT r.member_id,m.name,r.recommend,r.body text,r.details, to_char(r.created,'YYYY-MM-DD') date FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.place=%s AND r.status='approved' ORDER BY r.created DESC LIMIT 50",(p,)).fetchall()
+  reviews=c.execute("SELECT r.member_id,r.revision,m.name,r.recommend,r.body text,r.details, to_char(r.created,'YYYY-MM-DD') date FROM reviews r JOIN member m ON r.member_id=m.id WHERE r.place=%s AND r.status='approved' ORDER BY r.created DESC,r.member_id DESC LIMIT 50",(p,)).fetchall()
   attached=c.execute("SELECT ph.id,ph.member_id,to_char(ph.created,'YYYY-MM-DD') date FROM photos ph JOIN reviews r ON r.member_id=ph.member_id AND r.place=ph.place WHERE ph.place=%s AND ph.review_attached=true AND ph.status='approved' AND r.status='approved' ORDER BY ph.created",(p,)).fetchall()
   reply_by_member=public_replies(c,p)
+  vote_member=m['id'] if m and m.get('verified') else None
+  annotate_reviews(c,reviews,p,vote_member,SECRET)
   for review in reviews:
-   mid=review.pop('member_id');review['reply']=reply_by_member.get(mid);review['photos']=[{'id':x['id'],'date':x['date'],'source':'visitor'} for x in attached if x['member_id']==mid]
-  photos=c.execute("SELECT ph.id,to_char(ph.created,'YYYY-MM-DD') date,CASE WHEN a.photo_id IS NULL THEN 'visitor' ELSE 'business' END source FROM photos ph LEFT JOIN photo_attribution a ON a.photo_id=ph.id WHERE ph.place=%s AND ph.status='approved' AND "+PUBLIC_PHOTO_CONDITION+" ORDER BY CASE WHEN a.photo_id IS NULL THEN 1 ELSE 0 END,ph.created DESC LIMIT 100",(p,)).fetchall()
+   mid=review.pop('member_id');review['reply']=reply_by_member.get(mid);review['photos']=[{'id':x['id'],'date':x['date'],'source':'visitor','member_id':mid} for x in attached if x['member_id']==mid]
+  photos=c.execute("SELECT ph.id,ph.member_id,to_char(ph.created,'YYYY-MM-DD') date,CASE WHEN a.photo_id IS NULL THEN 'visitor' ELSE 'business' END source FROM photos ph LEFT JOIN photo_attribution a ON a.photo_id=ph.id WHERE ph.place=%s AND ph.status='approved' AND "+PUBLIC_PHOTO_CONDITION+" ORDER BY CASE WHEN a.photo_id IS NULL THEN 1 ELSE 0 END,ph.created DESC LIMIT 100",(p,)).fetchall()
+  annotate_photos(c,photos,p,vote_member,SECRET)
+  attached_rows=[item for review in reviews for item in review['photos']]
+  annotate_photos(c,attached_rows,p,vote_member,SECRET)
   known=c.execute("SELECT h.photo_id,h.angle,h.confident FROM photo_orientation_hints h JOIN photos ph ON ph.id=h.photo_id WHERE ph.place=%s AND h.model=%s AND ph.status='approved'",(p,ORIENTATION_VERSION)).fetchall()
   hints={r['photo_id']:r['angle'] if r['confident'] else 0 for r in known}
   for item in photos+[item for review in reviews for item in review['photos']]:
@@ -507,7 +514,8 @@ install_owner_workspace(app, db, PLACES,
     {slug(x['name']):x for x in json.loads((ROOT/'catalog/establishments.json').read_text())},
     csrf, rate, member, SITE, REGISTRATION)
 
-install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, SITE)
+install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, SITE, public_member=member, impact_secret=SECRET)
+install_community_impact(app, db, PLACES, protected, rate, fail, SECRET)
 install_owner_review_replies(app, db, PLACES, csrf, rate, member, is_moderator, SITE)
 install_site_contact(app, db, csrf, rate, is_moderator)
 install_property_intake(app, db, csrf, rate, is_moderator)

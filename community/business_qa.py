@@ -46,7 +46,7 @@ def valid(d, maximum):
  if not 10<=len(body)<=maximum or PRIVATE.search(body) or any(ord(x)<32 and x not in '\n\r\t' for x in body):return None
  return body,lang
 
-PUBLIC_Q="""SELECT q.id,q.place,q.lang,q.body,q.created,q.updated FROM business_questions q
+PUBLIC_Q="""SELECT q.id,q.place,q.lang,q.body,q.created,q.updated,q.member_id,q.revision FROM business_questions q
  WHERE q.place=%s AND q.status='approved' ORDER BY q.created DESC,q.id DESC LIMIT 100"""
 PUBLIC_A="""SELECT a.id,a.lang,a.body,a.updated FROM business_answers a JOIN owner_claims c ON c.id=a.claim_id
  JOIN member m ON m.id=c.member_id JOIN business_questions q ON q.id=a.question_id
@@ -62,7 +62,7 @@ MOD_HTML='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 <p>Approve only factual, relevant, respectful contributions with no private information, threats, advertisements or personal identifiers. Reject anything that should not be public.</p>
 {% for title,rows,kind in groups %}<h2>{{title}}</h2>{% for r in rows %}<article><strong>{{places.get(r.place,r.place)}}</strong> · {{r.lang}} · {{r.status}}{% if r.question_body %}<p>Question: {{r.question_body}}</p>{% endif %}<p>{{r.body}}</p><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="{{kind}}"><input type="hidden" name="id" value="{{r.id}}"><input type="hidden" name="revision" value="{{r.revision_token}}">{% if r.status=='pending' %}<button name="status" value="approved">Approve</button>{% endif %} <button name="status" value="rejected">Reject / remove</button></form></article>{% else %}<p>None.</p>{% endfor %}{% endfor %}</body></html>'''
 
-def install(app, db, places, csrf, rate, fail, protected, is_moderator, site):
+def install(app, db, places, csrf, rate, fail, protected, is_moderator, site,public_member=None,impact_secret=None):
  def revision_token(kind,row):
   subject=json.dumps([kind,row['id'],row['revision'],row['status'],row['lang'],row['body']],ensure_ascii=False,separators=(',',':')).encode('utf-8')
   key=app.secret_key.encode() if isinstance(app.secret_key,str) else app.secret_key
@@ -75,7 +75,13 @@ def install(app, db, places, csrf, rate, fail, protected, is_moderator, site):
   if place not in places:return fail('unknown_place',404)
   with db() as c:
    rows=c.execute(PUBLIC_Q,(place,)).fetchall()
-   return jsonify(questions=[public_question(c,r) for r in rows])
+   output=[public_question(c,r) for r in rows]
+   if impact_secret is not None:
+    from community_impact import annotate_questions
+    m=public_member() if public_member and request.headers.get('Origin') in {None,site,request.host_url.rstrip('/')} else None
+    votes=annotate_questions(c,rows,place,m['id'] if m and m.get('verified') else None,impact_secret)
+    for q in output:q['helpful']=votes[q['id']]
+   return jsonify(questions=output)
 
  @app.post('/api/places/<place>/questions')
  @protected

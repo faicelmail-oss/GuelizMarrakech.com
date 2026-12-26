@@ -44,6 +44,8 @@ def init():
   CREATE TABLE owner_review_replies(id TEXT PRIMARY KEY,reviewer_id INTEGER,place TEXT,claim_id INTEGER,review_revision TEXT,revision TEXT,lang TEXT,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,updated TEXT DEFAULT CURRENT_TIMESTAMP,FOREIGN KEY(reviewer_id,place) REFERENCES reviews(member_id,place) ON DELETE CASCADE,UNIQUE(reviewer_id,place,claim_id));
   CREATE TABLE business_questions(id INTEGER PRIMARY KEY,place TEXT,body TEXT,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE business_answers(id INTEGER PRIMARY KEY,question_id INTEGER,claim_id INTEGER,body TEXT,status TEXT);
+  CREATE TABLE contribution_helpful(voter_id INTEGER,kind TEXT,place TEXT,target TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(voter_id,kind,place,target));
+  CREATE TABLE contributor_preferences(member_id INTEGER PRIMARY KEY,show_review_count BOOLEAN NOT NULL DEFAULT false);
   ''')
   c.executemany('INSERT INTO member(id,name,username,password,verified) VALUES(?,?,?,?,?)',[(1,'A','a-user',generate_password_hash('local-password-1'),1),(2,'B','b-user',generate_password_hash('local-password-2'),1)])
 init()
@@ -64,7 +66,7 @@ class Tests(unittest.TestCase):
  def setUp(self):
   self.patch=patch.object(psycopg,'connect',lambda *_a,**_k:Conn());self.patch.start()
   with Conn() as c:
-   for t in ('photo_orientation_hints','photo_attribution','owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
+   for t in ('contribution_helpful','contributor_preferences','photo_orientation_hints','photo_attribution','owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
    c.execute('INSERT INTO reviews(member_id,place,recommend,body,status,revision) VALUES(?,?,?,?,?,?)',(1,SLUG,True,BODY,'approved','old-rev'))
    c.execute('INSERT INTO photos(id,member_id,place,body,status) VALUES(?,?,?,?,?)',(PID,1,SLUG,b'local-bytes','pending'))
   self.a=module.app.test_client();self.b=module.app.test_client();self.guest=module.app.test_client();self.mod=module.app.test_client()

@@ -36,10 +36,12 @@ async function render(){
  try{placeRoutes=await fetch('/assets/account-place-routes.json',{cache:'force-cache'}).then(r=>r.ok?r.json():{})}catch{placeRoutes={}}
  try{qdata=(await c.api('me/questions')).questions||[]}catch{qdata=[]}
  try{bizData=await c.api('owner/businesses?lang='+lang)}catch{bizData={businesses:[],requests:[]}}
+ let impact=null;if(window.GuelizImpact&&['home','contributions','settings'].includes(kind)){try{impact=await c.api('me/community')}catch{}}
  const profile=data.profile||{};let places=data.places||[],reviews=data.reviews||[],photos=data.photos||[],businesses=bizData.businesses||[];
  if(kind==='home'){
   const box=el('section','','member-profile');const avatar=el('span',(profile.name||c.user.name||'G').trim().slice(0,1).toUpperCase(),'member-avatar');let h=el('div');h.append(el('h2',ui.greet+' '+(profile.name||c.user.name)),meta(profile.email||('@'+(profile.username||''))),meta(ui.private));box.append(avatar,h,link(ui.settings,route.settings,'member-button'));content.append(box);
   const grid=el('div','','member-overview');grid.append(primaryNav('saved',ui.saved,places.filter(x=>x.kinds.includes('save')).length),primaryNav('contributions',ui.contrib,reviews.length+photos.length+qdata.length),primaryNav('business',ui.biz,businesses.length));content.append(grid);
+  if(impact){const summary=window.GuelizImpact.summary(impact);if(summary)content.append(summary)}
   if(places.length){content.append(sub(ui.saved));for(const p of places.slice(0,3)){let r=row();r.append(placeLink(p.slug,p.name),link(ui.view,placeURL(p.slug),'member-link'));content.append(r)}}
   content.append(link(ui.contrib,route.contributions,'member-link'));return
  }
@@ -49,6 +51,7 @@ async function render(){
   return
  }
  if(kind==='contributions'){
+  if(impact){const summary=window.GuelizImpact.summary(impact);if(summary)content.append(summary)}
   if(!reviews.length&&!photos.length&&!qdata.length){content.append(empty(ui.emptyContrib));return}
   content.append(sub(ui.reviews+' ('+reviews.length+')'));
   if(!reviews.length)content.append(empty(ui.noResults));
@@ -69,7 +72,7 @@ async function render(){
  }
  if(kind==='settings'){
   content.append(sub(ui.profile));let f=el('form','','member-inline-form');f.append(field(ui.name,'name',profile.name,false,2,60));if(profile.email)f.append(meta(ui.email+': '+profile.email));if(profile.username)f.append(meta('@'+profile.username));f.append(meta(ui.private));
-  let submit=el('button',ui.save,'member-button primary');submit.type='submit';f.append(submit);f.addEventListener('submit',e=>{e.preventDefault();run(()=>c.api('me/settings','POST',Object.fromEntries(new FormData(f))))});content.append(f,sub(ui.methods));
+  let submit=el('button',ui.save,'member-button primary');submit.type='submit';f.append(submit);f.addEventListener('submit',e=>{e.preventDefault();run(()=>c.api('me/settings','POST',Object.fromEntries(new FormData(f))))});content.append(f);if(impact){const pref=window.GuelizImpact.preferences(impact,value=>run(()=>c.api('me/community','POST',{showReviewCount:value})));if(pref)content.append(pref)}content.append(sub(ui.methods));
   content.append(meta([profile.email?ui.email:null,profile.username?ui.legacy:null,...(profile.providers||[]).map(x=>x==='google'?'Google':x)].filter(Boolean).join(' · ')));
   content.append(sub(ui.security));const actions=el('div','','member-actions');actions.append(button(ui.recover,()=>c.recover(profile.username&&!profile.email?'username':'email')),button(ui.logout,()=>c.signOut()),button(ui.deleteAccount,()=>c.deleteAccount(),'member-button danger'));content.append(actions);
  }

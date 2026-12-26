@@ -572,9 +572,10 @@ for u in indexed:
   s=s.replace('<section id="reviews"',pubhtml+qhtml+'<section id="reviews"',1)
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/community-impact.css?v=1"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/community-impact.js?v=1"></script><script defer src="/assets/business-qa.js?v=2"></script></body>',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=9"><link rel="stylesheet" href="/assets/photo-gallery.css?v=4"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/photo-gallery.js?v=fast1"></script><script defer src="/assets/review-experience.js?v=fast1"></script></body>',1)
+  s=s.replace('</body>','<script defer src="/assets/photo-gallery.js?v=impact1"></script><script defer src="/assets/review-experience.js?v=impact1"></script></body>',1)
  if 'class="today-panel"' in s:
   s=s.replace('<div class="today-confirmed">','<section class="business-publications" data-owner-publications="today" hidden></section><div class="today-confirmed">',1)
  if 'data-owner-publications=' in s:
