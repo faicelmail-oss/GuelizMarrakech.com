@@ -320,6 +320,7 @@ class Tests(unittest.TestCase):
    self.assertEqual(get(self.guest,endpoint).json,{'angle':270,'confident':True})
    self.assertEqual(get(self.guest,endpoint).json,{'angle':270,'confident':True})
    self.assertEqual(detect.call_count,1)
+  public=get(self.guest,'/api/places/'+SLUG).json['photos'][0];self.assertEqual(public['rotation'],270);self.assertTrue(public['orientationChecked'])
   self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'photo','id':PID,'status':'rejected'}).status_code,303)
   self.assertEqual(get(self.guest,endpoint).status_code,404)
  def test_photo_owner_preview_delete_and_no_public_pending(self):

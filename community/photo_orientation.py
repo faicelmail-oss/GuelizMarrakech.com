@@ -6,7 +6,7 @@ import hashlib,io,json,os,sys,subprocess,tempfile,urllib.request,fcntl
 from pathlib import Path
 from PIL import Image,ImageOps
 
-MODEL_VERSION='tinylens-small-int8-dfe36fa8-strict1'
+MODEL_VERSION='tinylens-small-int8-dfe36fa8-strict2'
 MODEL_URL='https://huggingface.co/tinylens/image-orientation-small/resolve/dfe36fa8bc66cd6242cde1fc85baba2053c60763/onnx/model_quantized.onnx'
 MODEL_SHA='df53b42101d5b9eaf9acbfb88b82aed9ea491118c2f81b981571f971ceb0ee3c'
 MODEL_BYTES=22143909
@@ -35,7 +35,7 @@ def decide(predict,image):
     if not all(math.isfinite(x) and 0<=x<=1 for x in raw) or len(raw)!=4:return {'angle':0,'confident':False}
     order=sorted(range(4),key=raw.__getitem__,reverse=True)
     k=order[0]
-    if raw[k]<.88 or raw[k]-raw[order[1]]<.65:return {'angle':0,'confident':False}
+    if raw[k]<.84 or raw[k]-raw[order[1]]<.65:return {'angle':0,'confident':False}
     if k==0:return {'angle':0,'confident':True}
     check=[float(v) for v in predict(image.rotate(k*90,expand=True))]
     if len(check)!=4 or not all(math.isfinite(x) and 0<=x<=1 for x in check) or check[0]<.90 or check[0]-max(check[1:])<.65:return {'angle':0,'confident':False}
@@ -50,7 +50,7 @@ def infer(body,model_path=None):
     session=ort.InferenceSession(str(model_path),sess_options=opt,providers=['CPUExecutionProvider'])
     with Image.open(io.BytesIO(body)) as im:
         if im.width*im.height>24_000_000:raise ValueError('image_pixels')
-        im=ImageOps.exif_transpose(im).convert('RGB');im.thumbnail((1200,1200))
+        im=ImageOps.exif_transpose(im).convert('RGB')
     def predict(image):
         image=image.copy();scale=224/max(image.size)
         image=image.resize((max(1,round(image.width*scale)),max(1,round(image.height*scale))),Image.Resampling.BICUBIC)

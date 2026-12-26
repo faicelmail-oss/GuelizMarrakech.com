@@ -325,6 +325,10 @@ def place(p):
   for review in reviews:
    mid=review.pop('member_id');review['reply']=reply_by_member.get(mid);review['photos']=[{'id':x['id'],'date':x['date'],'source':'visitor'} for x in attached if x['member_id']==mid]
   photos=c.execute("SELECT ph.id,to_char(ph.created,'YYYY-MM-DD') date,CASE WHEN a.photo_id IS NULL THEN 'visitor' ELSE 'business' END source FROM photos ph LEFT JOIN photo_attribution a ON a.photo_id=ph.id WHERE ph.place=%s AND ph.status='approved' AND "+PUBLIC_PHOTO_CONDITION+" ORDER BY CASE WHEN a.photo_id IS NULL THEN 1 ELSE 0 END,ph.created DESC LIMIT 100",(p,)).fetchall()
+  known=c.execute("SELECT h.photo_id,h.angle,h.confident FROM photo_orientation_hints h JOIN photos ph ON ph.id=h.photo_id WHERE ph.place=%s AND h.model=%s AND ph.status='approved'",(p,ORIENTATION_VERSION)).fetchall()
+  hints={r['photo_id']:r['angle'] if r['confident'] else 0 for r in known}
+  for item in photos+[item for review in reviews for item in review['photos']]:
+   if item['id'] in hints:item['rotation']=hints[item['id']];item['orientationChecked']=True
  return jsonify(likes=counts.get('like',0),follows=counts.get('follow',0),mine=mine,reviewCount=totals['n'],ratedReviewCount=len(stars),averageRating=round(sum(stars)/len(stars),1) if stars else None,criterionRatings={key:{'average':round(sum(v)/len(v),1),'count':len(v)} for key,v in criteria.items()},percent=round(100*totals['positive']/totals['n']) if totals['n'] else None,reviews=[decode_review(r,p) for r in reviews],photos=photos)
 @app.post('/api/places/<p>/<kind>')
 @protected

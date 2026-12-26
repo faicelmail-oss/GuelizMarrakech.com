@@ -68,3 +68,10 @@ dialog.gueliz-photo-viewer .gpv-header{padding:7px 9px}
 dialog.gueliz-photo-viewer .gpv-footer{padding:8px 9px calc(10px + env(safe-area-inset-bottom,0px))}
 .gpv-actions{gap:4px}.gpv-actions .gpv-control,.gpv-actions .gpv-close{width:40px;height:40px}
 dialog.gueliz-photo-viewer.gpv-focus .gpv-footer{inset-block-end:calc(6px + env(safe-area-inset-bottom,0px))}}
+
+/* Default to the full photograph; users can switch to the smaller framed view. */
+dialog.gueliz-photo-viewer.gpv-focus .gpv-header{inset-block-start:calc(10px + env(safe-area-inset-top,0px));inset-inline-end:calc(10px + env(safe-area-inset-right,0px));padding:0!important}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-footer{inset-inline-start:calc(10px + env(safe-area-inset-left,0px));inset-inline-end:calc(10px + env(safe-area-inset-right,0px));inset-block-end:calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0;background:transparent!important;pointer-events:none}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-details{display:grid;min-width:0;max-width:min(65%,320px);background:#17201fbc;border-radius:4px;padding:7px 10px;pointer-events:auto}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-nav{background:#17201fbc;border-radius:4px;padding:2px;pointer-events:auto}
+@media(max-width:720px){dialog.gueliz-photo-viewer.gpv-focus .gpv-footer{flex-wrap:nowrap;gap:6px}dialog.gueliz-photo-viewer.gpv-focus .gpv-details{max-width:60%;padding:6px 8px;line-height:1.2}.gpv-focus .gpv-source{font-size:11px}.gpv-focus .gpv-date{font-size:10px}.gpv-focus .gpv-orientation-note{font-size:10px}.gpv-focus .gpv-nav{gap:3px}.gpv-focus .gpv-counter{min-width:32px;font-size:11px}}
