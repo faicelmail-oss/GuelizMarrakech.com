@@ -49,7 +49,7 @@ ar:['قيّم تجربتك','أجب فقط عن الأسئلة التي تنطب
 es:['Valora tu experiencia','Responde solo a las preguntas que correspondan a tu visita. Todas son opcionales.','Elegir respuesta','Ir a la reseña escrita','Tus valoraciones','Qué destacan los visitantes','respuestas','Las respuestas no aplicables quedan fuera de los resúmenes.']
 }[lang];
 let taxonomy=null;
-const ready=fetch('/assets/review-schema.json?v=8',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('schema');return r.json()}).then(v=>taxonomy=v).catch(()=>null);
+const ready=fetch('/assets/review-schema.json?v=9',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('schema');return r.json()}).then(v=>taxonomy=v).catch(()=>null);
 const label=k=>taxonomy?.labels?.[k]?.[li]||k;
 const starLabel=k=>taxonomy?.rating_labels?.[k]?.[li]||qLabel(k);
 const isRated=n=>Number.isInteger(n)&&n>=1&&n<=5;
@@ -84,20 +84,38 @@ function renderInsights(rows,criterionRatings={}){
  group.append(box);if(practical)group.append(practical);return group;
 }
 function showSummary(d){let wrap=el('div','','review-own-details');if(d.headline)wrap.append(el('strong',d.headline));if(isRated(d.rating))wrap.append(starsDisplay(d.rating));for(const [k,v] of Object.entries(d.ratings||{}))if(isRated(v))wrap.append(el('span',starLabel(k)+' · '+v+'/5','review-detail-pill'));let pills=detailPills(d);if(pills.children.length)wrap.append(pills);let ratings=answerSummary(d);if(ratings.children.length)wrap.append(ratings);for(const [k,v] of Object.entries(d.aspects||{}))if(scores.includes(v))wrap.append(el('span',label(k)+': '+copy[v],'review-detail-pill'));return wrap}
-async function open({slug=c.place,name,review,onDone}={}){
- if(!slug)return; if(!c.user){c.signIn(()=>open({slug,name,review,onDone}));return}
- let dlg=c.show(copy.title);dlg.classList.add('review-dialog','review-studio','review-studio-v8');
+const reviewRoutes={fr:'/contribuer/avis/',en:'/en/contribute/review/',ar:'/ar/mosahama/taqyim/',es:'/es/contribuir/resena/'};
+const purpose={
+ fr:{kicker:'CONTRIBUER À GUÉLIZ',title:'Votre expérience compte.',body:'Aidez les habitants et les visiteurs à faire de meilleurs choix, et les établissements à mieux comprendre leurs clients.',back:'Retour à la fiche',signIn:'Se connecter pour contribuer',signed:'Votre avis sera associé à votre compte.',first:'01 — Votre expérience',second:'02 — Ce qui compte dans le détail',third:'03 — Publier votre contribution',thanks:'Merci de faire vivre la communauté de Guéliz.',exit:'Retour à l’établissement',unknown:'Choisissez un établissement pour rédiger un avis.'},
+ en:{kicker:'CONTRIBUTE TO GUÉLIZ',title:'Your experience matters.',body:'Help residents and visitors make better choices, and help local businesses understand their customers.',back:'Back to place',signIn:'Sign in to contribute',signed:'Your review will be linked to your account.',first:'01 — Your experience',second:'02 — What mattered',third:'03 — Share your contribution',thanks:'Thank you for contributing to Guéliz.',exit:'Back to the place',unknown:'Choose a place to write a review.'},
+ ar:{kicker:'ساهم في جليز',title:'تجربتك تهمنا.',body:'ساعد السكان والزوار على الاختيار الأفضل، وساعد المؤسسات المحلية على فهم احتياجات زبنائها.',back:'العودة إلى صفحة المكان',signIn:'سجّل الدخول للمساهمة',signed:'سيُربط تقييمك بحسابك.',first:'01 — تجربتك',second:'02 — تفاصيل تهم الآخرين',third:'03 — انشر مساهمتك',thanks:'شكراً لمساهمتك في مجتمع جليز.',exit:'العودة إلى المكان',unknown:'اختر مكاناً لكتابة تقييم.'},
+ es:{kicker:'CONTRIBUYE A GUÉLIZ',title:'Tu experiencia importa.',body:'Ayuda a residentes y visitantes a elegir mejor y a los negocios locales a conocer mejor a sus clientes.',back:'Volver a la ficha',signIn:'Inicia sesión para contribuir',signed:'Tu reseña estará vinculada a tu cuenta.',first:'01 — Tu experiencia',second:'02 — Los detalles que importan',third:'03 — Comparte tu contribución',thanks:'Gracias por contribuir a la comunidad de Guéliz.',exit:'Volver al establecimiento',unknown:'Elige un establecimiento para escribir una reseña.'}
+}[lang];
+function reviewURL(slug){return reviewRoutes[lang]+'?place='+encodeURIComponent(slug)}
+async function open({slug=c.place,name,review,onDone,host}={}){
+ if(!slug)return;
+ if(!host&&typeof location!=='undefined'&&(review||c.place)){location.assign(reviewURL(slug)+(review?'&edit=1':''));return}
+ if(!host&&!c.user){c.signIn(()=>open({slug,name,review,onDone}));return}
+ let dlg;
+ if(host){
+  dlg=host;dlg.replaceChildren();dlg.open=true;const close=el('a',purpose.back,'close review-return');close.href=reviewRoutes[lang];let h=el('h2',copy.title);dlg.append(close,h);
+ }else dlg=c.show(copy.title);
+ dlg.classList.add('review-dialog','review-studio','review-studio-v8');if(host)dlg.classList.add('review-page-host');
  // Safari's address bar and keyboard change the visual viewport independently
  // of the CSS layout viewport. Keep the dialog inside the actual usable area.
  const viewport=window.visualViewport;
- if(viewport&&typeof dlg.style.setProperty==='function'){
+ if(!host&&viewport&&typeof dlg.style.setProperty==='function'){
   const syncViewport=()=>{dlg.style.setProperty('--review-vheight',Math.floor(viewport.height)+'px');dlg.style.setProperty('--review-vwidth',Math.floor(viewport.width)+'px');dlg.style.setProperty('--review-vtop',Math.floor(viewport.offsetTop)+'px');dlg.style.setProperty('--review-vleft',Math.floor(viewport.offsetLeft)+'px')};
   syncViewport();viewport.addEventListener('resize',syncViewport);viewport.addEventListener('scroll',syncViewport);
   dlg.addEventListener('close',()=>{viewport.removeEventListener('resize',syncViewport);viewport.removeEventListener('scroll',syncViewport)},{once:true});
  }
  let msg=el('p',copy.loading,'review-feedback');dlg.append(msg);
  await ready;if(!dlg.open)return;if(!taxonomy){msg.textContent=copy.error;return}
- const place=taxonomy.places[slug]||{},group=taxonomy.groups[place.group]||taxonomy.groups.general,placeName=name||place.name||slug;
+ const place=taxonomy.places[slug]||{};
+ if(host&&!place.name){dlg.replaceChildren(el('p',purpose.unknown,'review-page-empty'));return}
+ const returnURL=review?c.routes.contributions:place.urls?.[li]||({fr:'/',en:'/en/',ar:'/ar/',es:'/es/'}[lang]);
+ if(host){dlg.querySelector('.close').href=returnURL;if(review)dlg.querySelector('.close').textContent=copy.manage}
+ const group=taxonomy.groups[place.group]||taxonomy.groups.general,placeName=name||place.name||slug;
  const layout=place.ratingLayout||{primary:[],secondary:[],legacy:[],hiddenQuestions:[],sections:taxonomy.question_sets.general};
  const sections=layout.sections,primary=layout.primary,old=review?.details||{},secondary=[...new Set([...layout.secondary,...Object.keys(old.ratings||{}).filter(k=>!primary.includes(k))])];
  const ratingKeys=new Set([...primary,...secondary]),hiddenQuestions=new Set(layout.hiddenQuestions||[]);
@@ -112,9 +130,12 @@ async function open({slug=c.place,name,review,onDone}={}){
  function render(){
   const title=dlg.querySelector('h2'),close=dlg.querySelector('.close');dlg.replaceChildren();
   const header=el('header','','review-studio-header'),mast=el('div','','review-studio-mast'),brand=el('div','','review-brand');
-  brand.append(el('span','guéliz','review-word'),el('span','.','review-dot'));mast.append(brand,el('span',review?elegant.editing:elegant.heading,'review-studio-eyebrow'));header.append(mast,close);
+  brand.append(el('span','guéliz','review-word'),el('span','.','review-dot'));mast.append(brand,el('span',host?purpose.kicker:(review?elegant.editing:elegant.heading),'review-studio-eyebrow'));header.append(mast,close);
   const identity=el('div','','review-studio-identity');title.textContent=placeName;
-  identity.append(title,el('span',[place.categoryLabel?.[li],lang==='ar'?'مراكش · جليز':'Guéliz · Marrakech'].filter(Boolean).join(' · '),'review-studio-location'));header.append(identity);dlg.append(header);
+  identity.append(title,el('span',[place.categoryLabel?.[li],lang==='ar'?'مراكش · جليز':'Guéliz · Marrakech'].filter(Boolean).join(' · '),'review-studio-location'));
+  if(host){const mission=el('div','','review-page-mission');mission.append(el('strong',purpose.title),el('p',purpose.body));const art=el('img');art.src='/assets/gueliz-landmark-sketches-small.webp';art.alt='';art.loading='eager';art.setAttribute('aria-hidden','true');mission.append(art);header.append(mission)}
+  header.append(identity);dlg.append(header);
+  if(host){const status=el('div','','review-member-status');const refreshStatus=()=>{status.replaceChildren();if(c.user){status.append(svg('check'),el('span',purpose.signed))}else{status.append(btn(purpose.signIn,()=>c.signIn(refreshStatus),'review-sign-in'))}};refreshStatus();dlg.append(status)}
   const form=el('form','','review-form');dlg.append(form);let feedback=el('p','','review-feedback');feedback.setAttribute('role','status');
   const err=(txt=elegant.empty)=>{feedback.textContent=txt;feedback.classList.add('is-error')};
   let submitting=false,submitButton;
@@ -122,7 +143,7 @@ async function open({slug=c.place,name,review,onDone}={}){
   function rateCount(){let n=Object.values(draft.ratings).filter(isRated).length;count.textContent=n?n+' '+elegant.count:elegant.optional}
   function valid(){if(!isRated(draft.rating)){err();ratingRequired.textContent=elegant.empty;overall.scrollIntoView({block:'start',behavior:'auto'});overall.querySelector('button')?.focus({preventScroll:true});return false}return true}
   async function submit(){
-   if(submitting)return;if(preparing){err(photoCopy[5]);return}if(!valid())return;
+   if(submitting)return;if(preparing){err(photoCopy[5]);return}if(!valid())return;if(!c.user){c.signIn(()=>{if(c.user)submit()});return}
    submitting=true;const all=[...form.querySelectorAll('button,input,textarea,select')];all.forEach(b=>b.disabled=true);
    try{
     const details={rating:draft.rating,ratings:draft.ratings,headline:draft.headline,visit_month:draft.visit_month,aspects:draft.aspects,answers:draft.answers,lang};
@@ -137,9 +158,9 @@ async function open({slug=c.place,name,review,onDone}={}){
   form.addEventListener('submit',e=>{e.preventDefault();submit()});
   const sectionHeading=(txt,optional=false)=>{let head=el('div','','review-studio-section-head');head.append(el('h3',txt,'review-section-title'));if(optional)head.append(el('span',elegant.optional,'review-studio-optional'));return head};
   function ratingRows(keys){const box=el('div','','review-rating-list');for(const key of keys){let row=el('div','','review-star-aspect-row');row.setAttribute('data-rating-key',key);row.append(el('span',starLabel(key),'review-star-aspect-label'),starControl(draft.ratings[key],n=>{if(n){draft.ratings[key]=n;delete draft.answers[key]}else delete draft.ratings[key];rateCount()},starLabel(key)));box.append(row)}return box}
-  const overall=el('section','','review-overall-panel'),ratingRequired=el('p','','review-rating-required');ratingRequired.setAttribute('role','alert');overall.append(sectionHeading(elegant.overall),el('p',elegant.hint,'review-secondary'));
+  const overall=el('section','','review-overall-panel'),ratingRequired=el('p','','review-rating-required');ratingRequired.setAttribute('role','alert');if(host)overall.append(el('p',purpose.first,'review-page-section-index'));overall.append(sectionHeading(elegant.overall),el('p',elegant.hint,'review-secondary'));
   let f=el('fieldset','','review-fieldset review-overall-rating');f.append(starControl(draft.rating,n=>{draft.rating=n;feedback.textContent='';ratingRequired.textContent=''},starCopy[16],true));overall.append(f,ratingRequired);
-  const ratings=el('section','','review-core-panel'),rHead=el('div','','review-studio-section-head');rHead.append(el('h3',elegant.ratings,'review-section-title'),count);ratings.append(rHead,el('p',elegant.rateHint,'review-secondary'),ratingRows(primary));rateCount();
+  const ratings=el('section','','review-core-panel'),rHead=el('div','','review-studio-section-head');rHead.append(el('h3',elegant.ratings,'review-section-title'),count);if(host)ratings.append(el('p',purpose.second,'review-page-section-index'));ratings.append(rHead,el('p',elegant.rateHint,'review-secondary'),ratingRows(primary));rateCount();
   if(secondary.length){let more=el('details','','review-extra-ratings'),sum=el('summary');sum.append(el('span',elegant.more),el('span',String(secondary.length),'review-more-count'));more.append(sum,ratingRows(secondary));ratings.append(more)}
   const writing=el('section','','review-writing-panel'),l=el('label','','review-field');l.append(sectionHeading(elegant.writing,true));let t=el('textarea');t.rows=4;t.maxLength=2000;t.value=draft.body;t.placeholder=elegant.writeHint;t.setAttribute('aria-label',elegant.writing);
   const chars=el('span',draft.body.length+' / 2000','review-char-count');t.addEventListener('input',()=>{draft.body=t.value;chars.textContent=draft.body.length+' / 2000'});l.append(t,chars);writing.append(l);
@@ -179,14 +200,20 @@ async function open({slug=c.place,name,review,onDone}={}){
   }
   const footer=el('footer','','review-submit-footer'),notice=el('div','','review-submit-notice');notice.append(el('p',elegant.rights),el('small',elegant.public));
   submitButton=btn(elegant.post,submit,'review-btn primary');submitButton.disabled=false;
-  footer.append(feedback,notice,submitButton);
-  form.append(overall,ratings,writing,photoPanel(),qualityPanel(),footer);
+  if(host)footer.append(el('p',purpose.third,'review-page-section-index'));footer.append(feedback,notice,submitButton);
+  if(host)form.append(overall,writing,photoPanel(),ratings,qualityPanel(),footer);else form.append(overall,ratings,writing,photoPanel(),qualityPanel(),footer);
   dlg.scrollTop=0;title.tabIndex=-1;title.focus({preventScroll:true});
  }
- function success(){const d=c.show(copy.success);d.classList.add('review-dialog','review-success');let title=d.querySelector('h2'),mark=el('div','','review-success-icon');mark.append(svg('check'));d.insertBefore(mark,title);d.append(el('p',review?copy.saved:copy.successText,'review-intro'));let actions=el('div','','review-actions');actions.append(btn(copy.close,()=>d.close(),'review-btn primary'));d.append(actions);let manage=el('a',copy.manage,'review-manage-link');manage.href=c.routes.contributions;d.append(manage);if(onDone)d.addEventListener('close',()=>onDone(),{once:true})}
+ function success(){if(host){dlg.replaceChildren();let done=el('section','','review-page-success');done.append(svg('check'),el('h2',purpose.thanks),el('p',review?copy.saved:copy.successText));const back=el('a',review?copy.manage:purpose.exit,'review-page-done');back.href=returnURL;const manage=el('a',copy.manage,'review-manage-link');manage.href=c.routes.contributions;done.append(back,manage);dlg.append(done);window.scrollTo?.(0,0);return}const d=c.show(copy.success);d.classList.add('review-dialog','review-success');let title=d.querySelector('h2'),mark=el('div','','review-success-icon');mark.append(svg('check'));d.insertBefore(mark,title);d.append(el('p',review?copy.saved:copy.successText,'review-intro'));let actions=el('div','','review-actions');actions.append(btn(copy.close,()=>d.close(),'review-btn primary'));d.append(actions);let manage=el('a',copy.manage,'review-manage-link');manage.href=c.routes.contributions;d.append(manage);if(onDone)d.addEventListener('close',()=>onDone(),{once:true})}
  render();
 }
 
 window.GuelizReview=Object.freeze({open,renderCard,renderInsights,showSummary,ready});
-ready.then(()=>{if(c.place)c.ready.then(()=>c.refresh())});
+ready.then(()=>{if(c.place)c.ready.then(()=>c.refresh());const host=document.querySelector?.('[data-review-page]');if(!host)return;const params=new URLSearchParams(location.search),slug=params.get('place'),editing=params.get('edit')==='1';if(!slug||!/^[a-z0-9-]{1,160}$/.test(slug)){host.replaceChildren(el('p',purpose.unknown,'review-page-empty'));return}
+ async function mount(){if(!editing){await open({slug,host});return}
+  if(!c.user){host.replaceChildren(el('p',purpose.signIn,'review-page-empty'),btn(purpose.signIn,()=>c.signIn(mount),'review-sign-in'));return}
+  try{const portal=await c.api('me/portal'),review=(portal.reviews||[]).find(r=>r.slug===slug);if(!review)throw Error('missing');await open({slug,review,host})}
+  catch{host.replaceChildren(el('p',copy.error,'review-page-empty'));const back=el('a',copy.manage,'review-manage-link');back.href=c.routes.contributions;host.append(back)}
+ }c.ready.then(mount);
+});
 })();
