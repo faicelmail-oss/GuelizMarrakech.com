@@ -62,6 +62,7 @@ from owner_workspace import SCHEMA as OWNER_WORKSPACE_SCHEMA, install as install
 from business_qa import SCHEMA as QA_SCHEMA, install as install_business_qa
 from site_contact import SCHEMA as CONTACT_SCHEMA, install as install_site_contact
 from property_intake import SCHEMA as PROPERTY_SCHEMA, install as install_property_intake
+from pharmacy_duty import SCHEMA as PHARMACY_DUTY_SCHEMA, install as install_pharmacy_duty
 with db() as c:
  c.execute('SELECT pg_advisory_xact_lock(903781)')
  c.execute(SCHEMA)
@@ -77,6 +78,7 @@ with db() as c:
  c.execute(QA_SCHEMA)
  c.execute(CONTACT_SCHEMA)
  c.execute(PROPERTY_SCHEMA)
+ c.execute(PHARMACY_DUTY_SCHEMA)
 def fail(message,code=400):return jsonify(error=message),code
 def rate(key,limit):
  minute=int(time.time()//3600)
@@ -507,6 +509,7 @@ install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, 
 install_owner_review_replies(app, db, PLACES, csrf, rate, member, is_moderator, SITE)
 install_site_contact(app, db, csrf, rate, is_moderator)
 install_property_intake(app, db, csrf, rate, is_moderator)
+install_pharmacy_duty(app, db)
 # The public domain already proxies /owner/* to this application. Keep the
 # moderation console on that same domain, without exposing alternate hosting.
 # Exact allowlist, original views and their authentication/CSRF checks; no new

@@ -19,7 +19,7 @@ def storypaths(x):return [h+x['id']+'/' for h in NEWS]
 def legacy_eventpaths(x):return [h+l+x['id']+'/' for h,l in zip(SOURCE_HUBS,EVENT_LEAF)]
 def legacy_storypaths(x):return [h+x['id']+'/' for h in SOURCE_HUBS]
 def lang_index(u):return next((i for i in [1,2,3] if u.startswith('/'+LANG[i]+'/')),0)
-LIVE_LABEL=["Guéliz en direct","Guéliz Live","جليز الآن","Guéliz en directo"]
+LIVE_LABEL=["Aujourd’hui à Guéliz","Today in Guéliz","اليوم في جليز","Hoy en Guéliz"]
 def section_links(j):return f'<nav class="section-destinations" aria-label="{e(["Explorer Guéliz","Explore Guéliz","استكشف جليز","Descubrir Guéliz"][j])}"><a href="{AGENDA[j]}">{e(LIVE_LABEL[j])}</a><a href="{NEWS[j]}">{e(NEWS_LABEL[j])}</a></nav>'
 def prepare(indexed,read,write,origin):
  # Incoming links were to the old mixed hub. Direct them to the genuine calendar
@@ -63,7 +63,7 @@ def finish(root,origin,read,write,indexed,lastmod,all_redirects,events,articles)
   def nav(m):
    content=m[2]
    # Keep the existing agenda destination and position; use the compact live label.
-   nav_label=['En direct','Live','الآن','En directo'][j]
+   nav_label=['Aujourd’hui','Today','اليوم','Hoy'][j]
    content=re.sub(r'(<a href="'+re.escape(AGENDA[j])+r'"[^>]*>).*?(</a>)',lambda a:a[1]+e(nav_label)+a[2],content,flags=re.S)
    route_links=''.join(f'<a href="{dest}"'+(' aria-current="page"' if u==dest else '')+f'>{e(label)}</a>' for dest,label in [(AGENDA[j],nav_label),(NEWS[j],NEWS_LABEL[j])] if f'href="{dest}"' not in content)
    return m[1]+content+route_links+m[3]

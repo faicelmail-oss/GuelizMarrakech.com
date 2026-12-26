@@ -70,5 +70,5 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
   page=re.sub(r'(<a class="searchbtn" href=")[^"]+(")',lambda m:m[1]+PATHS[j]+m[2],page,count=1)
   if path in HOMES:
    page=page.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop').addEventListener('click',()=>location.assign('"+PATHS[j]+"'))")
-  page=re.sub(r'smart-search\.js\?v=\d+', 'smart-search.js?v=14', page)
+  page=re.sub(r'smart-search\.js\?v=\d+', 'smart-search.js?v=15', page)
   write(path,page)
