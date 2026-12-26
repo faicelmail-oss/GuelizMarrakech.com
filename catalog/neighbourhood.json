@@ -906,6 +906,30 @@
         "الحجز عبر +212 663 45 46 57؛ لباس أنيق.",
         "Reservas +212 663 45 46 57; vestimenta elegante."
       ]
+    },
+    "folk": {
+      "name": "Folk Marrakech",
+      "slug": "folk-marrakech",
+      "address": "Rue El Imam Chafii, Guéliz, Marrakech 40000, Maroc",
+      "officialProgramme": "https://widget.openflow.pro/65d8c5f1c4a271e2f5169b79?event=1f7c1cc9-6c4c-44b2-b301-df952dedb5c8",
+      "practical": [
+        "Réservation au +212 662 49 41 00 ; choisissez votre menu et confirmez la disponibilité.",
+        "Contact +212 662 49 41 00 to confirm menu choice and availability.",
+        "الحجز عبر +212 662 49 41 00؛ حدد القائمة وتأكد من التوفر.",
+        "Reservas +212 662 49 41 00; confirma menú y disponibilidad."
+      ]
+    },
+    "douar": {
+      "name": "Le Douar M Avenue",
+      "slug": "le-douar-m-avenue",
+      "address": "Rooftop Meydene, M Avenue, L32, Hivernage, Marrakech 40000, Maroc",
+      "officialProgramme": "https://book.eat-now.io/le-douar-m-avenue/experience/cmwwanso4009s07l51vy4taza?s=cmrns1pje00000bkqfuhbc00c",
+      "practical": [
+        "Réservations : +212 636 62 16 16. Le lieu du dîner du 31 décembre est la zone 3 du centre Meydene.",
+        "Reservations: +212 636 62 16 16. The December 31 dinner is in Meydene Zone 3.",
+        "الحجز عبر +212 636 62 16 16. عشاء 31 دجنبر في المنطقة الثالثة من ميدين.",
+        "Reservas: +212 636 62 16 16. La cena del 31 de diciembre se celebra en la zona 3 de Meydene."
+      ]
     }
   },
   "events": [
@@ -10117,6 +10141,231 @@
           ]
         }
       ]
+    },
+    {
+      "id": "folk-nye-2027",
+      "venue": "folk",
+      "title": [
+        "Réveillon 2027 chez Folk",
+        "New Year’s Eve 2027 at Folk",
+        "رأس السنة 2027 في فولك",
+        "Nochevieja 2027 en Folk"
+      ],
+      "artist": [
+        "Dîner-spectacle, Gnawa et DJ",
+        "Dinner show, Gnawa and DJ",
+        "عشاء وعروض وكناوة ودي جي",
+        "Cena con espectáculo, gnawa y DJ"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://widget.openflow.pro/65d8c5f1c4a271e2f5169b79?event=1f7c1cc9-6c4c-44b2-b301-df952dedb5c8",
+      "description": [
+        "Menu viande ou poisson à 2 000 MAD, végétarien à 1 800 MAD. Musique live, danse et DJ jusqu’à 4 h.",
+        "Meat or fish menu MAD 2,000, vegetarian MAD 1,800. Live music, dance and DJ until 4 am.",
+        "قائمة اللحوم أو السمك 2000 درهم، والقائمة النباتية 1800 درهم. موسيقى حية ورقص ودي جي حتى الرابعة صباحاً.",
+        "Menú de carne o pescado 2.000 MAD, vegetariano 1.800 MAD. Música en directo, danza y DJ hasta las 4:00."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner comprend des amuse-bouches au foie gras, au homard et au topinambour truffé, puis une bisque de homard ; en plat, jarret d’agneau au couscous ou saumon et crevettes façon tajine. La panna cotta à l’amlou clôt le menu. L’alternative végétarienne propose notamment briouates, velouté de courge et risotto au safran et aux girolles.",
+            "Le cocktail ou mocktail d’accueil et la coupe de champagne à minuit sont inclus ; autres boissons en supplément. Le programme réunit musique live, danse orientale, Gnawa et DJ jusqu’à 4 h.",
+            "Le paiement intégral confirme la réservation selon les conditions des partenaires de réservation. Vérifiez le choix de chaque convive, l’heure d’arrivée et les adaptations alimentaires auprès de Folk. Le livret du menu du réveillon est directement lié sur le site officiel."
+          ],
+          [
+            "The meat and fish menus feature foie gras and lobster bites, truffled Jerusalem artichoke, lobster bisque, and a choice of lamb shank with couscous or salmon and prawns in tagine style. Amlou panna cotta finishes the dinner. The vegetarian option includes briouates, pumpkin soup and saffron risotto with chanterelles.",
+            "A welcome cocktail or mocktail and midnight champagne are included; other drinks cost extra. Live music, oriental dance, Gnawa and DJs continue until 4 am.",
+            "Booking partners state full payment is needed to confirm. Check each guest’s menu choice, arrival time and dietary requirements directly with Folk. The official site links the New Year menu booklet."
+          ],
+          [
+            "تشمل قائمة اللحم والسمك لقيمات كبد الأوز والكركند والخرشوف بالكمأة، ثم حساء الكركند، واختيار ساق الغنم مع الكسكس أو السلمون والقمرون على طريقة الطاجين. وتختتم بحلوى البانا كوتا بالأملو. وتشمل القائمة النباتية البريوات وحساء القرع وريزوتو الزعفران والفطر.",
+            "يشمل السعر كوكتيل أو مشروب استقبال دون كحول وكأس شامبانيا عند منتصف الليل؛ المشروبات الأخرى بمقابل. تستمر الموسيقى الحية والرقص الشرقي وكناوة والدي جي حتى الرابعة صباحاً.",
+            "يشترط شركاء الحجز الدفع الكامل لتأكيد الطاولة. تحقق من اختيار كل ضيف ووقت الوصول والاحتياجات الغذائية مباشرة مع فولك. يمكن فتح كتيب قائمة رأس السنة من الموقع الرسمي."
+          ],
+          [
+            "Los menús de carne y pescado incluyen bocados de foie gras, bogavante y tupinambo trufado, bisque de bogavante, y a elegir jarrete de cordero con cuscús o salmón y gambas al estilo tajín. Termina con panna cotta de amlou. La versión vegetariana incluye briouates, crema de calabaza y risotto de azafrán con rebozuelos.",
+            "Incluye cóctel o mocktail de bienvenida y copa de champán a medianoche; el resto de bebidas se cobra aparte. Música, danza oriental, gnawa y DJ hasta las 4:00.",
+            "Los colaboradores de reservas indican que se confirma con el pago íntegro. Confirma la elección de cada comensal, hora de llegada y requisitos alimentarios con Folk. El folleto del menú está enlazado desde la web oficial."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.folkmarrakech.com/",
+        "https://online.flippingbook.com/view/78098674/",
+        "https://widget.openflow.pro/65d8c5f1c4a271e2f5169b79?event=1f7c1cc9-6c4c-44b2-b301-df952dedb5c8",
+        "https://vivre-marrakech.com/cuisine-marocaine-marrakech/specialite-recettes-marocaine/reveillon-the-folk-marrakech/",
+        "https://marrakechbestplace.com/en/new-years-eve"
+      ],
+      "officialArtworkUrl": "https://online.flippingbook.com/view/78098674/",
+      "organizerName": "Folk Marrakech",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "food",
+      "lowPrice": 1800,
+      "currency": "MAD",
+      "endTime": "04:00",
+      "detailLinks": [
+        {
+          "url": "https://online.flippingbook.com/view/78098674/",
+          "label": [
+            "Menu officiel du réveillon",
+            "Official New Year menu",
+            "قائمة رأس السنة الرسمية",
+            "Menú oficial de Nochevieja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "le-douar-nye-2027",
+      "venue": "douar",
+      "title": [
+        "Réveillon immersif 2027 au Douar",
+        "Immersive New Year’s Eve 2027 at Le Douar",
+        "رأس السنة 2027 في الدوار بميدين",
+        "Nochevieja inmersiva 2027 en Le Douar"
+      ],
+      "artist": [
+        "Chef Mliss et musique marocaine",
+        "Chef Mliss and Moroccan music",
+        "الشيف مليس وموسيقى مغربية",
+        "Chef Mliss y música marroquí"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://book.eat-now.io/le-douar-m-avenue/experience/cmwwanso4009s07l51vy4taza?s=cmrns1pje00000bkqfuhbc00c",
+      "description": [
+        "Menu du chef Youssef Mliss et musique marocaine dans la zone 3 du parcours immersif de Meydene, à M Avenue.",
+        "Chef Youssef Mliss’s dinner and Moroccan music in Zone 3 of Meydene’s immersive experience at M Avenue.",
+        "عشاء الشيف يوسف مليس وموسيقى مغربية في المنطقة الثالثة من المسار الغامر لميدين في إم أفنيو.",
+        "Cena del chef Youssef Mliss y música marroquí en la zona 3 del recorrido inmersivo de Meydene, M Avenue."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "La soirée quitte le toit habituel du restaurant pour le parcours immersif de Meydene. La carte officielle propose un gaspacho de carottes aux agrumes, des salades traditionnelles, puis le choix entre tangia, kadra de daurade à l’argan et au safran de Taliouine, ou souris d’agneau aux herbes. Deux desserts s’inspirent du patrimoine marocain : macaron mangue et ras el-hanout, et crème glacée sur crumble de fekkas.",
+            "Le programme met en avant qanun, chant marocain et Gnawa. La presse locale indique 1 200 MAD par personne, menu et performances compris ; confirmez l’inclusion des boissons et le prix au moment de réserver.",
+            "La plateforme du restaurant propose des créneaux à sélectionner à partir de 20 h dans la consultation du 26 décembre, avec prépaiement non remboursable. Confirmez votre heure et la disponibilité ; le menu officiel est accessible ci-dessous."
+          ],
+          [
+            "The dinner moves from the regular rooftop to Meydene’s immersive venue. The official menu includes citrus-carrot gazpacho and traditional salads, then a choice of slow-cooked tangia, sea-bream kadra with argan oil and Taliouine saffron, or herb-scented lamb shank. Desserts include a mango and ras el hanout macaron and an ice cream creation with fekkas crumble.",
+            "The program features qanun, Moroccan singing and Gnawa. Local press reported MAD 1,200 per guest including dinner and performances; confirm current price and whether drinks are included before booking.",
+            "The restaurant booking page displays seating slots starting at 8 pm as checked December 26. Nonrefundable prepayment is required. Choose and confirm the arrival time and availability; the official menu is linked below."
+          ],
+          [
+            "ينتقل العشاء من سطح المطعم المعتاد إلى المسار الغامر لميدين. تتضمن القائمة الرسمية حساء جزر بارد بالحمضيات وسلطات تقليدية، ثم اختيار الطنجية أو قدرة سمك الدنيس بزيت الأركان وزعفران تالوين أو ساق الغنم بالأعشاب. وتختتم بماكارون المانجو ورأس الحانوت وحلوى مثلجة مع فتات الفقاص.",
+            "يضم البرنامج عزف القانون والغناء المغربي وكناوة. ذكرت الصحافة المحلية أن السعر 1200 درهم للشخص، شاملاً القائمة والعروض؛ تحقق من السعر والمشروبات قبل الحجز.",
+            "تعرض منصة المطعم مواعيد ابتداءً من الثامنة مساءً في معاينة 26 دجنبر، مع دفع مسبق غير قابل للاسترداد. أكد وقت الوصول والتوفر؛ رابط القائمة الرسمية أدناه."
+          ],
+          [
+            "La cena se traslada desde la azotea habitual al espacio inmersivo de Meydene. El menú oficial incluye gazpacho de zanahoria y cítricos, ensaladas tradicionales y a elegir tangia, kadra de dorada con aceite de argán y azafrán de Taliouine o jarrete de cordero con hierbas. Los postres incluyen macaron de mango y ras el hanout y una creación helada con crumble de fekkas.",
+            "La programación reúne qanun, canto marroquí y gnawa. La prensa local publicó 1.200 MAD por persona con menú y actuaciones; confirma precio y bebidas al reservar.",
+            "La plataforma mostraba turnos a partir de las 20:00 al comprobarla el 26 de diciembre, con prepago no reembolsable. Confirma tu hora y disponibilidad; consulta el menú oficial en el enlace."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://book.eat-now.io/le-douar-m-avenue/experience/cmwwanso4009s07l51vy4taza?s=cmrns1pje00000bkqfuhbc00c",
+        "https://book.eat-now.io/api/public/pdf-proxy?url=https%3A%2F%2Ffiles.eat-now.io%2Fproducts%2Fle-douar-m-avenue-1795621452968-3f10a074271710bb.pdf",
+        "https://files.eat-now.io/products/le-douar-m-avenue-1795621445549-700063-a5c0607e1fc2234e.jpg",
+        "https://www.lebrief.ma/100177400-le-douar-organise-un-reveillon/",
+        "https://www.lesinfos.ma/article/149643642-Marrakech%20%3A%20Le%20Douar%20c%C3%A9l%C3%A8bre%20le%20Nouvel%20An%20au%20rythme%20du%20patrimoine%20marocain"
+      ],
+      "officialArtworkUrl": "https://files.eat-now.io/products/le-douar-m-avenue-1795621445549-700063-a5c0607e1fc2234e.jpg",
+      "organizerName": "Le Douar M Avenue",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "food",
+      "detailLinks": [
+        {
+          "url": "https://book.eat-now.io/api/public/pdf-proxy?url=https%3A%2F%2Ffiles.eat-now.io%2Fproducts%2Fle-douar-m-avenue-1795621452968-3f10a074271710bb.pdf",
+          "label": [
+            "Menu officiel du chef Mliss",
+            "Official Chef Mliss menu",
+            "القائمة الرسمية للشيف مليس",
+            "Menú oficial del chef Mliss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palais-jad-mahal-festive-menus-2026",
+      "venue": "jad",
+      "title": [
+        "Menus de fêtes au Palais Jad Mahal",
+        "Holiday menus at Palais Jad Mahal",
+        "قوائم الأعياد في قصر جاد محل",
+        "Menús festivos en Palais Jad Mahal"
+      ],
+      "artist": [
+        "Menus marocain, thaï et français",
+        "Moroccan, Thai and French menus",
+        "قوائم مغربية وتايلاندية وفرنسية",
+        "Menús marroquí, tailandés y francés"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "url": "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+      "description": [
+        "Trois menus festifs distincts : marocain et thaï à 850 MAD, français à 950 MAD. La formule du 31 décembre est différente.",
+        "Three holiday set menus: Moroccan and Thai at MAD 850, French at MAD 950. December 31 is a separate dinner.",
+        "ثلاث قوائم للأعياد: المغربية والتايلاندية بسعر 850 درهماً، والفرنسية بسعر 950 درهماً. عشاء 31 دجنبر منفصل.",
+        "Tres menús festivos: marroquí y tailandés a 850 MAD, francés a 950 MAD. La cena del 31 de diciembre es distinta."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Chaque formule comprend une entrée, un plat et un dessert au choix. Le menu marocain propose notamment salades ou briouates, tangia marrakchia ou couscous royal, puis oranges à la cannelle, pastilla ou pâtisseries.",
+            "Le menu thaï offre des nems ou tartare de thon, puis bœuf aux saveurs thaïes ou daurade, et un dessert tropical. La formule française comprend entre autres crabe ou saumon fumé, bar aux asperges, bœuf aux morilles ou gnocchi à la truffe et dessert.",
+            "Le restaurant sert ces formules à partir du 25 décembre, avant le réveillon distinct du 31. Les horaires habituels du palais sont de 19 h 30 à 2 h. Réservation au +212 524 43 69 84 ; confirmez le choix et les conditions du spectacle. La photographie officielle illustre la cuisine de la maison."
+          ],
+          [
+            "Each set includes a choice of starter, main and dessert. Moroccan dishes include salads or briouates, Marrakchi tangia or royal couscous, then cinnamon oranges, pastilla or Moroccan pastries.",
+            "The Thai menu offers spring rolls or tuna tartare, Thai beef or sea bream and tropical desserts. The French menu includes options such as crab or smoked salmon, sea bass with asparagus, beef with morels or truffle gnocchi and dessert.",
+            "These menus are served from December 25 before the separate New Year’s Eve dinner. Regular hours are 7:30 pm–2 am. Contact +212 524 43 69 84 to confirm choices and entertainment conditions. The official image illustrates the venue’s food."
+          ],
+          [
+            "تشمل كل قائمة اختيار مقبل وطبق رئيسي وحلوى. في القائمة المغربية سلطات أو بريوات، وطنيجة مراكشية أو كسكس ملكي، ثم برتقال بالقرفة أو بسطيلة أو حلويات مغربية.",
+            "تقدم القائمة التايلاندية لفائف أو تارتار التونة، ثم لحم البقر أو سمك الدنيس بنكهات تايلاندية وحلوى استوائية. أما الفرنسية فتشمل السلطعون أو السلمون المدخن والقاروص بالهليون أو اللحم بصلصة الفطر أو النيوكي بالكمأة وحلوى.",
+            "تقدم القوائم ابتداءً من 25 دجنبر قبل عشاء 31 دجنبر المنفصل. المواعيد المعتادة من 19:30 إلى 02:00. اتصل على +212 524 43 69 84 لتأكيد الخيارات وشروط العرض. الصورة الرسمية توضح مأكولات المطعم."
+          ],
+          [
+            "Cada menú incluye entrante, principal y postre a elegir. El marroquí incluye ensaladas o briouates, tangia o cuscús real, y naranja con canela, pastilla o dulces marroquíes.",
+            "El tailandés incluye rollitos o tartar de atún, ternera de sabores tailandeses o dorada y postres tropicales. El francés ofrece cangrejo o salmón ahumado, lubina con espárragos, ternera con colmenillas o ñoquis con trufa y postre.",
+            "Se sirven desde el 25 de diciembre antes de la cena independiente de Nochevieja. Horario habitual: 19:30–2:00. Contacta con +212 524 43 69 84 para confirmar opciones y condiciones del espectáculo. La imagen oficial ilustra la cocina del lugar."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.palaisjadmahal.com/fr/menus-fetes-marrakech",
+        "https://www.palaisjadmahal.com/images/couscous.png"
+      ],
+      "officialArtworkUrl": "https://www.palaisjadmahal.com/images/couscous.png",
+      "organizerName": "Palais Jad Mahal",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "food",
+      "lowPrice": 850,
+      "currency": "MAD"
     }
   ],
   "sources": [
