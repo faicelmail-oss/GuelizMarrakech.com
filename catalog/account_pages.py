@@ -37,7 +37,7 @@ def build(OUT,ORIGIN,read,write,indexed):
             for other,paths in routes.items():
                 contact=CONTACT[other]
                 s=s.replace(f'href="{contact}" hreflang="{other}"',f'href="{paths[k]}" hreflang="{other}"')
-            s=s.replace('</body>','<script src="/assets/review-experience.js?v=9" defer></script><script src="/assets/account-portal.js?v=5" defer></script></body>',1)
+            s=s.replace('</body>','<script src="/assets/review-experience.js?v=9.1" defer></script><script src="/assets/account-portal.js?v=5" defer></script></body>',1)
             write(route,s)
             assert 'noindex,nofollow,noarchive' in s and 'data-account-page' in s
     print('Generated 20 private account pages, excluded from the public sitemap.')

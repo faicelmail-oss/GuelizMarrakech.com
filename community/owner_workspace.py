@@ -6,6 +6,7 @@ import json,re,secrets,ipaddress
 from datetime import date
 from urllib.parse import urlsplit,urlencode
 from flask import abort,request,jsonify,render_template_string
+from photo_storage import optimize,store_business,PhotoError
 
 SCHEMA="""
 CREATE TABLE IF NOT EXISTS owner_structured_proposals (
@@ -148,6 +149,11 @@ COPY={
 'es':dict(title='Espacio profesional',lead='Gestiona las fichas de tus establecimientos verificados.',businesses='Mis establecimientos',requests='Solicitudes de gestión',no_business='Esta cuenta no tiene establecimientos verificados.',sign_in='Inicia sesión para acceder a tu espacio profesional.',account='Mi cuenta',browse='Explorar establecimientos',view='Ver ficha pública',manage='Consultar solicitud',current='Información publicada actualmente',none='No hay información disponible.',proposal='Proponer un cambio',review='Revisamos los cambios antes de publicarlos. Nunca se publican automáticamente.',privacy='Indica únicamente información profesional destinada al público. No envíes contraseñas, documentos de identidad ni datos privados.',kind='Tipo de cambio',field='Campo',value='Nueva información',day='Día',mode='Estado',slots='Franja horaria (hora de Marrakech)',open='Apertura',close='Cierre',lang='Idioma del contenido',desc='Nueva descripción',items='Un servicio por línea (máximo 12)',url='Enlace HTTPS público',post_title='Título',post_body='Texto del anuncio',event_date='Fecha (opcional)',event_url='Enlace oficial (opcional)',send='Enviar para revisión',history='Mis propuestas',no_proposals='Aún no tienes propuestas.',saved='Tu propuesta se ha guardado y está pendiente de revisión.',invalid='Revisa la información introducida.',error='No se pudo guardar la propuesta.',rate='Demasiados intentos. Prueba más tarde.',forbidden='Ya no tienes acceso.',quota='Has alcanzado el límite de propuestas pendientes.',duplicate='Ya has propuesto este cambio.',closed='Las nuevas propuestas están temporalmente desactivadas.',status=['Pendiente','Verificada','Rechazada','Retirada','Revocada','Aceptada para publicación','Publicada'],kinds=['Datos de contacto','Horario','Descripción','Servicios','Enlaces oficiales','Anuncio o novedad'],days=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'],modes=['Abierto','Cerrado','Horario por confirmar','Abierto 24 horas'],contact=['Dirección','Teléfono','Correo electrónico'],links=['Web','Carta','Instagram','WhatsApp','Reservas'],back='Volver al sitio')
 }
 
+PHOTO_COPY={
+'fr':['Photos de votre établissement','Ajoutez jusqu’à quatre images dont vous détenez les droits. Chaque photo sera vérifiée avant publication.','Je confirme disposer des droits de publication.','Envoyer les photos','Photos de l’établissement','Photo envoyée pour vérification.','Impossible d’envoyer les photos. Réessayez.'],
+'en':['Photos of your business','Add up to four images that you have the right to publish. Each photo is moderated individually.','I confirm I have the rights to publish these photos.','Submit photos','Business photos','Photos submitted for review.','Unable to upload the photos. Try again.'],
+'ar':['صور مؤسستك','أضف ما يصل إلى أربع صور تملك حقوق نشرها. تُراجع كل صورة على حدة.','أؤكد أنني أملك حقوق نشر هذه الصور.','أرسل الصور','صور المؤسسة','أُرسلت الصور للمراجعة.','تعذّر إرسال الصور. حاول مرة أخرى.'],
+'es':['Fotos de tu establecimiento','Añade hasta cuatro fotos que tienes derecho a publicar. Revisamos cada foto de forma individual.','Confirmo que tengo los derechos de publicación.','Enviar fotos','Fotos del establecimiento','Fotos enviadas para revisión.','No se pudieron enviar las fotos. Inténtalo de nuevo.']}
 ENGAGEMENT={'fr':['Avis des clients','Questions des visiteurs','Répondre aux avis publiés','Répondre aux questions de la communauté'],'en':['Customer reviews','Visitor questions','Respond to published reviews','Answer questions from the community'],'ar':['تقييمات الزبائن','أسئلة الزوار','الرد على التقييمات المنشورة','الإجابة عن أسئلة الزوار'],'es':['Reseñas de clientes','Preguntas de visitantes','Responder a las reseñas publicadas','Responder a las preguntas de la comunidad']}
 def install(app, db, places, records, csrf, rate, member, site, enabled):
     def locale():
@@ -185,7 +191,8 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
             try:p['payload']=json.loads(r['payload']) if r['payload'] else None
             except (TypeError,ValueError):p['payload']=None
             proposals.append(p)
-        return {'business':dict(business(slug,lang),current=safe_public_record(records.get(slug,{}),lang)),'proposals':proposals,'csrf':csrf()}
+        photos=c.execute("SELECT ph.id,ph.status,to_char(ph.created,'YYYY-MM-DD') date FROM photos ph JOIN photo_attribution a ON a.photo_id=ph.id WHERE a.claim_id=%s AND ph.place=%s ORDER BY ph.created DESC LIMIT 40",(claim['id'],slug)).fetchall()
+        return {'business':dict(business(slug,lang),current=safe_public_record(records.get(slug,{}),lang)),'proposals':proposals,'photos':photos,'csrf':csrf()}
 
     @app.get('/api/places/<slug>/ownership')
     def public_business_ownership(slug):
@@ -241,6 +248,28 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
             c.execute("INSERT INTO owner_structured_proposals(proposal_id,kind,payload) VALUES(%s,%s,%s)",(row['id'],kind,raw))
         return private_json({'proposal':{'id':row['id'],'kind':kind,'status':'pending'},'csrf':csrf()},201)
 
+    @app.post('/api/owner/businesses/<slug>/photos')
+    def owner_submit_photos(slug):
+        m=current_member()
+        if not m:return fail('sign_in',401)
+        if not enabled:return fail('closed',503)
+        if slug not in places:return fail('not_found',404)
+        if request.headers.get('Origin') not in {BACKEND,site} or not secrets.compare_digest(request.headers.get('X-CSRF-Token',''),csrf()):return fail('forbidden',403)
+        if not rate('owner-photo:'+str(m['id']),12):return fail('rate',429)
+        with db() as c:
+            if not approved_owner(c,m['id'],slug):return fail('forbidden',403)
+        files=request.files.getlist('photos')
+        if request.form.get('rights')!='yes' or not 1<=len(files)<=4:return fail('invalid',400)
+        try:
+            images=[optimize(f.stream) for f in files]
+            with db() as c:
+                c.execute('SELECT pg_advisory_xact_lock(903783)')
+                claim=approved_owner(c,m['id'],slug,lock=True)
+                if not claim:return fail('forbidden',403)
+                store_business(c,slug,images,member=m['id'],claim=claim['id'])
+        except PhotoError as e:return fail(e.code,e.status)
+        return private_json({'ok':True,'status':'pending','count':len(images)},201)
+
     @app.get('/owner/workspace')
     def owner_workspace_page():
         lang=locale();t=COPY[lang];m=current_member()
@@ -260,7 +289,7 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         links=dict(zip(('website','menu','instagram','whatsapp','booking'),t['links']))
         labels=dict(zip(KINDS,t['kinds']))
         fields={**contact,**links,'hours':labels['hours'],'services':labels['services']}
-        page=render_template_string(HTML,lang=lang,t=t,engagement=ENGAGEMENT[lang],public=public,home=HOME[lang],account=ACCOUNT[lang],business_account=BUSINESS_ACCOUNT[lang],csrf=csrf(),m=m,own=own,claims=claims,selected=selected,detail=detail,fields=fields,kind_labels=labels,status_labels=dict(zip(STATUS,t['status'])),contact=contact,links=links,kinds=KINDS,days=DAYS,lang_options=zip(LANGS,('Français','English','العربية','Español')),day_labels=dict(zip(DAYS,t['days'])),modes=dict(zip(('open','closed','unknown','24h'),t['modes'])),enabled=enabled)
+        page=render_template_string(HTML,lang=lang,t=t,engagement=ENGAGEMENT[lang],photocopy=PHOTO_COPY[lang],public=public,home=HOME[lang],account=ACCOUNT[lang],business_account=BUSINESS_ACCOUNT[lang],csrf=csrf(),m=m,own=own,claims=claims,selected=selected,detail=detail,fields=fields,kind_labels=labels,status_labels=dict(zip(STATUS,t['status'])),contact=contact,links=links,kinds=KINDS,days=DAYS,lang_options=zip(LANGS,('Français','English','العربية','Español')),day_labels=dict(zip(DAYS,t['days'])),modes=dict(zip(('open','closed','unknown','24h'),t['modes'])),enabled=enabled)
         return page,200,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'no-referrer'}
 
 HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head>
@@ -307,6 +336,9 @@ html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-famil
 <p class="ow-note"><a class="ow-textlink" href="{{public}}{{business_account}}">{{t.businesses}}</a></p></aside>
 <div class="ow-content">{% if detail %}<header><h2>{{detail.business.name}}</h2><a class="ow-textlink" href="{{detail.business.profile_url}}">{{t.view}}</a></header>
 <nav class="ow-engagement" aria-label="{{engagement[0]}} / {{engagement[1]}}"><a href="/owner/engagement?lang={{lang}}&amp;place={{selected}}&amp;tab=reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16v12H9l-5 4V5ZM8 9h8M8 13h5"/></svg><span><strong>{{engagement[0]}}</strong><small>{{engagement[2]}}</small></span></a><a href="/owner/engagement?lang={{lang}}&amp;place={{selected}}&amp;tab=questions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.8c-1 .4-1 1-1 2.2M12 17v.1"/></svg><span><strong>{{engagement[1]}}</strong><small>{{engagement[3]}}</small></span></a></nav>
+<section class="ow-block"><h2>{{photocopy[0]}}</h2><p class="ow-note">{{photocopy[1]}}</p>
+{% if enabled %}<form id="ow-photos" class="ow-form" data-photo-upload data-token="{{csrf}}" data-success="{{photocopy[5]}}" data-error="{{photocopy[6]}}" action="/api/owner/businesses/{{selected}}/photos" method="post" enctype="multipart/form-data"><label>{{photocopy[0]}}<input type="file" name="photos" accept="image/*" multiple required></label><label><input type="checkbox" name="rights" value="yes" required>{{photocopy[2]}}</label><button class="ow-button" type="submit">{{photocopy[3]}}</button><p class="photo-upload-message" role="status"></p></form>{% endif %}
+{% if detail.photos %}<div class="ow-photo-list" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px">{% for p in detail.photos %}<figure style="margin:0"><img style="width:100%;height:100px;object-fit:cover" loading="lazy" src="/api/me/photos/{{p.id}}" alt="{{photocopy[4]}}"><figcaption>{{status_labels[p.status]}} · {{p.date}}</figcaption></figure>{% endfor %}</div>{% endif %}</section>
 <section class="ow-block"><h2>{{t.current}}</h2>{% if detail.business.current %}<dl class="ow-data">{% for k,v in detail.business.current.items() %}<div><dt>{{fields.get(k,k)}}</dt><dd>{{v}}</dd></div>{% endfor %}</dl>{% else %}<p class="ow-note">{{t.none}}</p>{% endif %}</section>
 <section class="ow-block"><h2>{{t.proposal}}</h2><p class="ow-note">{{t.review}}</p><p class="ow-note">{{t.privacy}}</p>{% if enabled %}
 <form id="ow-form" class="ow-form">
@@ -334,4 +366,4 @@ function render(p){document.getElementById('ow-no-proposals')?.remove();const a=
 f.addEventListener('submit',async e=>{e.preventDefault();const button=f.querySelector('button');button.disabled=true;show('');try{const r=await fetch('/api/owner/businesses/'+encodeURIComponent(slug)+'/proposals?lang='+encodeURIComponent(lang),{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':token},body:JSON.stringify({kind:kind.value,data:data()})});const j=await r.json();if(!r.ok){const err=j.error||'error';show(copy[err]||copy.error,true);return}show(copy.saved);f.reset();sync();try{const fresh=await fetch('/api/owner/businesses/'+encodeURIComponent(slug)+'?lang='+encodeURIComponent(lang),{credentials:'same-origin',cache:'no-store'});if(fresh.ok){const latest=await fresh.json();for(const element of history.querySelectorAll('.ow-proposal'))element.remove();for(const p of latest.proposals)history.append(render(p))}}catch{}}catch{show(copy.error,true)}finally{button.disabled=false}});
 })();
 </script>{% endif %}
-</body></html>"""
+<script defer src="/assets/photo-upload.js?v=1"></script></body></html>"""

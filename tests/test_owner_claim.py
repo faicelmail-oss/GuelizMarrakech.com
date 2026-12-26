@@ -19,6 +19,7 @@ def init():
         c.executescript("""
         CREATE TABLE member(id INTEGER PRIMARY KEY, name TEXT, email TEXT, username TEXT, password TEXT, session_version INTEGER DEFAULT 0, verified boolean);
         CREATE TABLE moderation_audit(target TEXT,kind TEXT,status TEXT);
+        CREATE TABLE photos(id TEXT PRIMARY KEY,member_id INTEGER,place TEXT,body BLOB,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP);
         CREATE TABLE attempt(key TEXT,minute INTEGER,count INTEGER,PRIMARY KEY(key,minute));
         """)
         c.executemany("INSERT INTO member(id,name,username,password,verified) VALUES(?,?,?,?,?)",[(1,'A','claimant',generate_password_hash('local-password-1'),1),(2,'B','other',generate_password_hash('local-password-2'),1),(3,'C','unverified',generate_password_hash('local-password-3'),0)])
@@ -26,7 +27,7 @@ init()
 
 class Conn:
     def __init__(self):
-        self.conn=sqlite3.connect(dbfile,timeout=5);self.conn.row_factory=lambda _,r:dict(zip([c[0] for c in _.description],r));self.conn.execute('PRAGMA foreign_keys=ON')
+        self.conn=sqlite3.connect(dbfile,timeout=5);self.conn.row_factory=lambda _,r:dict(zip([c[0] for c in _.description],r));self.conn.execute('PRAGMA foreign_keys=ON');self.conn.create_function('to_char',2,lambda v,_:v[:10]);self.conn.create_function('octet_length',1,lambda v:len(v))
     def __enter__(self):return self
     def __exit__(self,typ,val,tb):
         if typ:self.conn.rollback()

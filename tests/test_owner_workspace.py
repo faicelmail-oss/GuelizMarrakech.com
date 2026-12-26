@@ -12,7 +12,7 @@ tmp=tempfile.TemporaryDirectory()
 dbfile=Path(tmp.name)/'test.sqlite'
 class Conn:
     def __init__(self):
-        self.conn=sqlite3.connect(dbfile,timeout=5);self.conn.row_factory=lambda c,r:dict(zip([x[0] for x in c.description],r));self.conn.execute('PRAGMA foreign_keys=ON')
+        self.conn=sqlite3.connect(dbfile,timeout=5);self.conn.row_factory=lambda c,r:dict(zip([x[0] for x in c.description],r));self.conn.execute('PRAGMA foreign_keys=ON');self.conn.create_function('to_char',2,lambda v,_:v[:10]);self.conn.create_function('octet_length',1,lambda v:len(v))
     def __enter__(self):return self
     def __exit__(self,typ,val,tb):
         if typ:self.conn.rollback()
@@ -32,6 +32,8 @@ CREATE TABLE moderation_audit(target TEXT,kind TEXT,status TEXT);
 INSERT INTO member VALUES(1,1),(2,1),(3,0);
 """)
     d.execute(CLAIM_SCHEMA);d.execute(SCHEMA)
+    from photo_storage import SCHEMA as PHOTO_SCHEMA
+    d.execute("CREATE TABLE photos(id TEXT PRIMARY KEY,member_id INTEGER,place TEXT,body BLOB,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP);");d.execute(PHOTO_SCHEMA)
 APP=Flask(__name__);APP.config.update(SECRET_KEY='fixture-only-S'*8,TESTING=True,SESSION_COOKIE_SECURE=True)
 PLACES={'alpha':'Business Alpha','beta':'Business Beta','gamma':'Business Gamma'}
 RECORDS={'alpha':{'address':'123 Alpha Avenue','phone':'+212524123456','profileServices':['Service FR','Service EN','خدمة','Servicio'],'reference':'PRIVATE RESEARCH','note':'PRIVATE NOTE'},'beta':{'phone':'+212123456789','address':'Beta Road'}}

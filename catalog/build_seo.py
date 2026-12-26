@@ -543,8 +543,8 @@ for u in indexed:
  s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=3"><link rel="stylesheet" href="/assets/account-menu.css?v=6"></head>',1)
  if 'id="community-copy"' not in s:s=s.replace('</body>',ACCOUNT_COPY[lang]+'</body>',1)
  if not re.search(r'<script[^>]+src="/assets/community\.js(?:\?[^"]*)?"',s):
-  s=s.replace('</body>','<script defer src="/assets/community.js?v=review9"></script></body>',1)
- else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=review9"',s)
+  s=s.replace('</body>','<script defer src="/assets/community.js?v=gallery1"></script></body>',1)
+ else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=gallery1"',s)
  if u in mapping.values() and 'data-action="save"' not in s:
   save_label={'fr':'Enregistrer','en':'Save','ar':'حفظ','es':'Guardar'}[lang]
   save_button='<button type="button" class="community-action account-save-place" data-action="save" aria-pressed="false" aria-label="'+save_label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>'+save_label+'</span></button>'
@@ -558,8 +558,8 @@ for u in indexed:
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=9"></head>',1)
-  s=s.replace('</body>','<script defer src="/assets/review-experience.js?v=9"></script></body>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=9"><link rel="stylesheet" href="/assets/photo-gallery.css?v=1"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/photo-gallery.js?v=1"></script><script defer src="/assets/review-experience.js?v=9.1"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
   b='<button type="button" class="accountbtn" data-action="account" aria-label="'+label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>'+label+'</span></button>'
@@ -570,7 +570,7 @@ build_account_pages(OUT,ORIGIN,read,write,indexed)
 # Full-page contribution composer; it is not a public review or indexed duplicate.
 review_routes={'fr':('/contribuer/avis/','Contribuer à Guéliz'),'en':('/en/contribute/review/','Contribute to Guéliz'),'ar':('/ar/mosahama/taqyim/','ساهم في جليز'),'es':('/es/contribuir/resena/','Contribuye a Guéliz')}
 for lng,(route,title) in review_routes.items():
- shell=f'''<!doctype html><html lang="{lng}" dir="{'rtl' if lng=='ar' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>{title} | Guéliz Marrakech</title><link rel="icon" href="/assets/gueliz-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/editorial.css"><link rel="stylesheet" href="/assets/catalog.css?v=street3"><link rel="stylesheet" href="/assets/account-menu.css?v=6"><link rel="stylesheet" href="/assets/review-experience.css?v=9"></head><body class="review-contribution-page"><main id="review-page" data-review-page aria-live="polite"></main>{ACCOUNT_COPY[lng]}<script defer src="/assets/community.js?v=review9"></script><script defer src="/assets/review-experience.js?v=9"></script></body></html>'''
+ shell=f'''<!doctype html><html lang="{lng}" dir="{'rtl' if lng=='ar' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>{title} | Guéliz Marrakech</title><link rel="icon" href="/assets/gueliz-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/editorial.css"><link rel="stylesheet" href="/assets/catalog.css?v=street3"><link rel="stylesheet" href="/assets/account-menu.css?v=6"><link rel="stylesheet" href="/assets/review-experience.css?v=9"></head><body class="review-contribution-page"><main id="review-page" data-review-page aria-live="polite"></main>{ACCOUNT_COPY[lng]}<script defer src="/assets/community.js?v=gallery1"></script><script defer src="/assets/review-experience.js?v=9.1"></script></body></html>'''
  write(route,shell)
 
 # Seasonal decoration is a passive, self-expiring browser layer, not a content or layout change.

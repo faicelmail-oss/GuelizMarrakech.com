@@ -39,6 +39,7 @@ def init():
   CREATE TABLE attempt(key TEXT,minute INTEGER,count INTEGER,PRIMARY KEY(key,minute));
   CREATE TABLE member_identity(provider TEXT,member_id INTEGER);
   CREATE TABLE owner_claims(id INTEGER PRIMARY KEY,member_id INTEGER,place TEXT,status TEXT);
+  CREATE TABLE photo_attribution(photo_id TEXT PRIMARY KEY REFERENCES photos(id) ON DELETE CASCADE,claim_id INTEGER REFERENCES owner_claims(id) ON DELETE CASCADE,source_note TEXT NOT NULL DEFAULT '');
   CREATE TABLE owner_review_replies(id TEXT PRIMARY KEY,reviewer_id INTEGER,place TEXT,claim_id INTEGER,review_revision TEXT,revision TEXT,lang TEXT,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,updated TEXT DEFAULT CURRENT_TIMESTAMP,FOREIGN KEY(reviewer_id,place) REFERENCES reviews(member_id,place) ON DELETE CASCADE,UNIQUE(reviewer_id,place,claim_id));
   CREATE TABLE business_questions(id INTEGER PRIMARY KEY,place TEXT,body TEXT,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE business_answers(id INTEGER PRIMARY KEY,question_id INTEGER,claim_id INTEGER,body TEXT,status TEXT);
@@ -62,7 +63,7 @@ class Tests(unittest.TestCase):
  def setUp(self):
   self.patch=patch.object(psycopg,'connect',lambda *_a,**_k:Conn());self.patch.start()
   with Conn() as c:
-   for t in ('owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
+   for t in ('photo_attribution','owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
    c.execute('INSERT INTO reviews(member_id,place,recommend,body,status,revision) VALUES(?,?,?,?,?,?)',(1,SLUG,True,BODY,'approved','old-rev'))
    c.execute('INSERT INTO photos(id,member_id,place,body,status) VALUES(?,?,?,?,?)',(PID,1,SLUG,b'local-bytes','pending'))
   self.a=module.app.test_client();self.b=module.app.test_client();self.guest=module.app.test_client();self.mod=module.app.test_client()
@@ -135,7 +136,7 @@ class Tests(unittest.TestCase):
   rev=rows('SELECT revision FROM reviews')[0]['revision']
   self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'review','status':'approved','member':'1','place':SLUG,'review_revision':rev,'review_status':'pending'}).status_code,303)
   public=get(self.guest,'/api/places/'+SLUG).json['reviews'][0]
-  self.assertEqual(public['photos'],[{'id':photo_id}]);self.assertNotIn('member_id',public)
+  self.assertEqual([x['id'] for x in public['photos']],[photo_id]);self.assertEqual(public['photos'][0]['source'],'visitor');self.assertRegex(public['photos'][0]['date'],r'^\d{4}-\d{2}-\d{2}$');self.assertNotIn('member_id',public)
   self.assertEqual(get(self.guest,'/api/photos/'+photo_id).status_code,200)
   fail=up(self.a,path,count=3);self.assertEqual(fail.status_code,400)
   self.assertEqual(rows('SELECT status,revision FROM reviews')[0],{'status':'approved','revision':rev})
@@ -279,6 +280,36 @@ class Tests(unittest.TestCase):
   public=get(self.guest,'/api/places/'+SLUG).json
   self.assertEqual(public['ratedReviewCount'],1);self.assertEqual(public['averageRating'],5);self.assertEqual(public['reviews'][0]['details']['rating'],5)
   self.assertEqual(public['criterionRatings'],{'food_taste':{'average':4,'count':1},'service_quality':{'average':5,'count':1}})
+ def test_photo_gallery_business_source_permissions_and_budget(self):
+  from photo_storage import optimize,MAX_IMAGE_BYTES
+  import random
+  rng=random.Random(44);im=Image.frombytes('RGB',(1400,1400),rng.randbytes(1400*1400*3));raw=io.BytesIO();im.save(raw,format='PNG');raw.seek(0)
+  optimized=optimize(raw);self.assertLessEqual(len(optimized),MAX_IMAGE_BYTES);self.assertEqual(Image.open(io.BytesIO(optimized)).format,'WEBP')
+  def photo_file():
+   b=io.BytesIO();Image.new('RGB',(600,400),'red').save(b,format='PNG');b.seek(0);return b,'a.png'
+  url='/api/owner/businesses/'+SLUG+'/photos'
+  def owner_upload(client):return client.post(url,base_url=ORIGIN,data={'rights':'yes','photos':photo_file()},headers={'Origin':ORIGIN,'X-CSRF-Token':csrf(client)})
+  self.assertEqual(owner_upload(self.guest).status_code,401);self.assertEqual(owner_upload(self.b).status_code,403)
+  with Conn() as c:c.execute("INSERT INTO owner_claims(id,member_id,place,status) VALUES(1,1,%s,'approved')",(SLUG,))
+  self.assertEqual(owner_upload(self.a).status_code,201)
+  owner_id=rows('SELECT photo_id FROM photo_attribution WHERE claim_id=1')[0]['photo_id']
+  self.assertEqual(get(self.guest,'/api/photos/'+owner_id).status_code,404)
+  self.assertEqual(get(self.guest,'/api/places/'+SLUG).json['photos'],[])
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  admin_upload=self.mod.post('/owner/moderation/business-photos',base_url=ORIGIN,data={'csrf':csrf(self.mod),'place':SLUG,'rights':'yes','note':'Fixture-only approved source record','photos':photo_file()},headers={'Origin':ORIGIN})
+  self.assertEqual(admin_upload.status_code,303)
+  admin_id=rows('SELECT photo_id FROM photo_attribution WHERE claim_id IS NULL')[0]['photo_id']
+  self.assertEqual(modpost(self.mod,'/owner/moderation/decision',{'kind':'photo','id':owner_id,'status':'approved'}).status_code,303)
+  j=get(self.guest,'/api/places/'+SLUG).json;self.assertEqual(len(j['photos']),1);self.assertEqual(j['photos'][0]['source'],'business');self.assertRegex(j['photos'][0]['date'],r'^\d{4}-\d{2}-\d{2}$');self.assertNotIn('source_note',j['photos'][0])
+  self.assertEqual(get(self.guest,'/api/photos/'+admin_id).status_code,404)
+  self.assertEqual(modpost(self.mod,'/owner/moderation/decision',{'kind':'photo','id':admin_id,'status':'approved'}).status_code,303)
+  self.assertEqual(modpost(self.mod,'/owner/moderation/decision',{'kind':'photo','id':PID,'status':'approved'}).status_code,303)
+  js=get(self.guest,'/api/places/'+SLUG).json['photos'];self.assertEqual([x['source'] for x in js],['business','business','visitor'])
+  with Conn() as c:c.execute("UPDATE owner_claims SET status='revoked' WHERE id=1")
+  self.assertEqual(get(self.guest,'/api/photos/'+owner_id).status_code,404)
+  self.assertEqual(owner_upload(self.a).status_code,403)
+  self.assertEqual([x['id'] for x in get(self.guest,'/api/places/'+SLUG).json['photos']],[admin_id,PID])
+  self.assertEqual(get(self.guest,'/api/photos/'+admin_id).status_code,200)
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)
