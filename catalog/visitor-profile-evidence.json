@@ -11,7 +11,9 @@
     "mc-consigne-gueliz",
     "orange-marrakech-oncf",
     "ofrenchy-marrakech",
-    "le-luxor-marrakech"
+    "le-luxor-marrakech",
+    "leone-discoteca-marrakech",
+    "noto-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -259,6 +261,35 @@
       ],
       "geo": "Same published JXMP+JF9 address as O’Frenchy, independently named Luxor at Rue de la Liberté, official sister-venue association and separate map. Shared building, not surveyed entrance. https://fr.restaurantguru.com/le-luxor-marrakech-Marrakesh ; https://leluxor-marrakech.com/contact-le-luxor-marrakech/",
       "note": "Official current contact page publishes same phone/email as O’Frenchy; older menu and about page have a different phone and separate opening information. No exact full hours claimed."
+    },
+    "leone-discoteca-marrakech": {
+      "sources": [
+        "https://www.leone-discoteca.com/",
+        "https://www.leone-discoteca.com/en/about-leone-discoteca/",
+        "https://www.leone-discoteca.com/nouvel-an/",
+        "https://linktr.ee/leonediscoteca"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6259689,
+        -8.0045516
+      ],
+      "geo": "Exact official Leone homepage direction hyperlink contains named marker 31.6259689,-8.0045516; independent same named address and point https://www.myguidemarrakech.com/nightlife/leone-discoteca-marrakech. Shared Villa Yvette building; not surveyed entrance."
+    },
+    "noto-marrakech": {
+      "sources": [
+        "https://www.noto-marrakech.com/a-propos/",
+        "https://www.noto-marrakech.com/",
+        "https://www.noto-marrakech.com/menu/",
+        "https://www.noto-marrakech.com/nouvel-an-marrakech/",
+        "https://visitmarrakech.com/fr/restaurants/noto-marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6259689,
+        -8.0045516
+      ],
+      "geo": "Shared Villa Yvette building point from official Leone direction link, Noto and Leone officially confirm same building. Tourism board Noto map point and Marocindex Noto directions within 35m; building-level not entrance."
     }
   }
 }
