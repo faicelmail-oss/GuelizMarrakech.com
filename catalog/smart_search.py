@@ -54,13 +54,13 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
   body=f'<main id="main" class="wrap smart-search"><header><h1>{esc(title)}</h1><p>{esc(desc)}</p></header><form id="smart-form"><label for="smart-query">{esc(u[0])}</label><div class="smart-input"><input type="search" id="smart-query" maxlength="240" placeholder="{esc(u[1])}" autocomplete="off" required><button type="submit">{esc(u[2])}</button></div></form><div class="smart-origin"><button type="button" id="smart-near">{esc(u[3])}</button><label for="smart-start">{esc(u[4])}</label><input id="smart-start" list="smart-origins" placeholder="{esc(u[19])}" autocomplete="off"><datalist id="smart-origins"></datalist><button type="button" id="smart-clear" hidden>{esc(u[5])}</button></div><p class="smart-note">{esc(u[21])}</p><p id="smart-location-status" role="status"></p><p id="smart-status" role="status"></p><div id="smart-results"></div><p class="smart-note">{esc(u[17])}</p><section class="smart-categories"><h2>{esc(u[20])}</h2><nav>'+''.join(f'<a href="/{["","en/","ar/","es/"][j]+v[0][j]}/">{esc(v[2][j])}</a>' for k,v in C.items())+'</nav></section></main>'
   s=re.sub(r'<main id="main" class="wrap neighbourhood">.*?</main>',lambda _:body,s,count=1,flags=re.S)
   s=re.sub(r'<script src="/assets/neighbourhood-events.js" defer></script>','',s)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/smart-search.css?v=2"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/smart-search.css?v=3"></head>',1)
   s=s.replace('</body>','<script type="application/json" id="smart-ui">'+json.dumps(u,ensure_ascii=False).replace('</','<\\/')+'</script><script src="/assets/smart-search.js?v=1" defer></script></body>',1)
   s=setgraph(s,{'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech'},{'@type':'WebPage','@id':origin+path+'#webpage','url':origin+path,'name':title,'description':desc,'inLanguage':index['lang'][j],'isPartOf':{'@id':origin+'/#website'}}]})
   write(path,s);indexed.append(path);lastmod[path]='2026-12-24'
   hp=read(HOMES[j]);link=f'<section class="wrap smart-home"><h2>{esc(title)}</h2><p>{esc(desc)}</p><form action="{path}" method="get" class="smart-home-form"><label class="sr-only" for="smart-home-query">{esc(u[0])}</label><input id="smart-home-query" name="q" type="search" maxlength="240" placeholder="{esc(u[1])}" required><button type="submit">{esc(u[2])}</button></form></section>'
   marker='<section class="directory" id="adresses">';assert marker in hp
-  hp=hp.replace(marker,link+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/smart-search.css?v=2"></head>',1);write(HOMES[j],hp)
+  hp=hp.replace(marker,link+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/smart-search.css?v=3"></head>',1);write(HOMES[j],hp)
  indexed.sort()
  # The existing global search control opens the new dedicated result experience.
  for path in indexed:
@@ -69,5 +69,5 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
   page=re.sub(r'(<a class="searchbtn" href=")[^"]+(")',lambda m:m[1]+PATHS[j]+m[2],page,count=1)
   if path in HOMES:
    page=page.replace("$('#searchTop').addEventListener('click',()=>{filter('all');setTimeout(()=>$('#query').focus({preventScroll:true}),350)})","$('#searchTop').addEventListener('click',()=>location.assign('"+PATHS[j]+"'))")
-  page=re.sub(r'smart-search\.js\?v=\d+', 'smart-search.js?v=13', page)
+  page=re.sub(r'smart-search\.js\?v=\d+', 'smart-search.js?v=14', page)
   write(path,page)
