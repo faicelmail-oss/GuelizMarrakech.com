@@ -26,7 +26,7 @@
   let requestedSource='';
   artSource.decoding='async';
   let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches,compact=false;
-  let tonedReady=false,tonedURL='';
+  let tonedReady=false,tonedURL='',toneKey='',toneRevision=0,light={warm:0,night:0};
   const patches = [
     // Café and theater fronds use the same wind profile; their trunks remain fixed.
     [57,77,108,74,3.3,.15], [12,122,89,87,2.8,1.9],
@@ -37,33 +37,96 @@
     return {p,buffer,c:buffer.getContext('2d')};
   });
   const smooth=x=>Math.min(1,Math.max(0,x));
+  // Solar altitude at Marrakech, derived from the UTC instant and local longitude.
+  // Absolute time makes this independent of the visitor's time zone, DST and Ramadan.
+  // The NOAA approximation is sufficient for a soft illustrative transition, not a timetable.
+  function solarLight(now=new Date()) {
+    const rad=Math.PI/180,year=now.getUTCFullYear();
+    const day=(now-Date.UTC(year,0,1))/86400000+1;
+    const gamma=2*Math.PI/365*(day-.5);
+    const eq=229.18*(.000075+.001868*Math.cos(gamma)-.032077*Math.sin(gamma)-.014615*Math.cos(2*gamma)-.040849*Math.sin(2*gamma));
+    const dec=.006918-.399912*Math.cos(gamma)+.070257*Math.sin(gamma)-.006758*Math.cos(2*gamma)+.000907*Math.sin(2*gamma)-.002697*Math.cos(3*gamma)+.00148*Math.sin(3*gamma);
+    const minutes=now.getUTCHours()*60+now.getUTCMinutes()+now.getUTCSeconds()/60;
+    const angle=((minutes+eq+4*(-8.009)+1440)%1440/4-180)*rad,lat=31.635*rad;
+    const altitude=Math.asin(Math.sin(lat)*Math.sin(dec)+Math.cos(lat)*Math.cos(dec)*Math.cos(angle))/rad;
+    const ease=x=>{x=smooth(x);return x*x*(3-2*x);};
+    const night=ease((1-altitude)/9),warm=ease((15-altitude)/12)*(1-night);
+    return {warm:Math.round(warm*24)/24,night:Math.round(night*24)/24};
+  }
+  // Precisely aligned panes, entry doors, sign and existing hanging-lamp illumination.
+  // These are illustrative lighting accents, not a claim that a venue is open.
+  const panes=[
+    [306,150,405,198,.68], // Majorelle's golden window
+    [679,207,713,244,.8],[770,203,804,242,.85],[871,202,903,241,.82],
+    [705,340,725,382,.72],[749,340,767,381,.8],[778,338,793,382,.9],
+    [810,340,829,381,.7],[186,653,245,688,.65],[286,654,350,687,.66],
+    [680,577,709,624,.85],[735,577,760,624,.85],[785,577,810,624,.85],
+    [680,648,709,695,.9],[735,648,760,694,.9],[785,648,810,694,.9],
+    [589,588,604,625,.65],[589,651,604,684,.65],[937,585,951,623,.65]
+  ];
+  function paneGlow(x,y){
+    let glow=0;
+    for(const [x0,y0,x1,y1,v] of panes){if(x<x0-2||x>x1+2||y<y0-2||y>y1+2)continue;
+      glow=Math.max(glow,v*smooth((x-x0+2)/4)*smooth((x1-x+2)/4)*smooth((y-y0+2)/4)*smooth((y1-y+2)/4));}
+    return glow;
+  }
   function tone(url) {
-    if(!dc||tonedURL===url)return;
-    tonedURL=url;tonedReady=false;daylight.style.opacity='0';
+    light=solarLight();
+    const key=url+'|'+light.warm+'|'+light.night;
+    if(!dc||toneKey===key&&tonedReady)return false;
+    toneKey=key;tonedURL=url;tonedReady=false;
     daylight.width=artSource.naturalWidth;daylight.height=artSource.naturalHeight;
     try{
       dc.drawImage(artSource,0,0);
       const dw=daylight.width,dh=daylight.height,data=dc.getImageData(0,0,dw,dh),d=data.data;
-      // Preserve every ink line and detail while lifting the dense shadows.
-      // Tint only near-white sky pixels around the upper silhouettes.
+      const warm=light.warm,night=light.night,lit=night+.34*warm;
+      const grade=warm>0||night>0;
       for(let y=0;y<dh;y++){
         const ly=y/dh*H;
         const v=smooth(ly/13)*smooth((203-ly)/73);
         const theatreSky=smooth((ly-425)/27)*smooth((591-ly)/75);
+        const paperY=smooth(ly/25)*smooth((H-ly)/34);
+        // A warm band near the horizon is more natural than an orange filter.
+        const horizon=smooth(ly/190);
         for(let x=0;x<dw;x++){
           const lx=x/dw*W,idx=(y*dw+x)*4;
           const r=d[idx],g=d[idx+1],b=d[idx+2],lo=Math.min(r,g,b),hi=Math.max(r,g,b);
           const edge=smooth(lx/95)*smooth((1000-lx)/95);
           const theatreEdge=smooth((lx-465)/98)*smooth((1000-lx)/85);
-          const sky=.74*Math.max(v*edge,theatreSky*theatreEdge)*smooth((lo-230)/22)*smooth((22-(hi-lo))/15);
+          const mask=Math.max(v*edge,theatreSky*theatreEdge)*smooth((lo-230)/22)*smooth((22-(hi-lo))/15);
+          const sky=.74*mask;
           const lift=c=>c+(255-c)*.065;
-          d[idx]=lift(r)*(1-sky)+177*sky;
-          d[idx+1]=lift(g)*(1-sky)+221*sky;
-          d[idx+2]=lift(b)*(1-sky)+245*sky;
+          let R=lift(r)*(1-sky)+177*sky,G=lift(g)*(1-sky)+221*sky,B=lift(b)*(1-sky)+245*sky;
+          if(grade){
+            // Fade to the original paper margins; nothing outside the artwork changes.
+            const paper=smooth(lx/27)*smooth((W-lx)/27)*paperY;
+            const white=smooth((lo-216)/30)*smooth((24-(hi-lo))/16);
+            const scene=paper*(1-white*.94),ink=smooth((hi-16)/65);
+            const lum=(r+g+b)/3;
+            const w=warm*.18*scene,n=night*.56*scene;
+            R=R*(1-w)+Math.min(255,R*1.04+19*ink)*w;
+            G=G*(1-w)+(G*.93+10*ink)*w;
+            B=B*(1-w)+(B*.77+6*ink)*w;
+            R=R*(1-n)+(R*.45+lum*.10+12*ink)*n;
+            G=G*(1-n)+(G*.55+lum*.08+17*ink)*n;
+            B=B*(1-n)+(B*.75+lum*.12+27*ink)*n;
+            const sw=warm*.87*mask,sn=night*.94*mask;
+            R=R*(1-sw)+(247+7*horizon)*sw;G=G*(1-sw)+(181+42*horizon)*sw;B=B*(1-sw)+(141+48*horizon)*sw;
+            R=R*(1-sn)+(34+32*horizon)*sn;G=G*(1-sn)+(62+30*horizon)*sn;B=B*(1-sn)+(108+32*horizon)*sn;
+            // Keep the architecture and mullions visible: only midtones receive light.
+            const window=paneGlow(lx,ly)*lit*smooth((hi-24)/60);
+            const lamp=lit*.24*Math.max(0,1-Math.hypot((lx-214)/28,(ly-552)/48),1-Math.hypot((lx-303)/28,(ly-552)/48),1-Math.hypot((lx-786)/73,(ly-367)/45))*ink*(1-white);
+            const blueSign=lx>131&&lx<402&&ly>443&&ly<483&&b>r*1.3&&b>g*1.12?smooth((b-75)/90)*lit*.78:0;
+            const gold=Math.min(.92,window+lamp);
+            R=R*(1-gold)+247*gold;G=G*(1-gold)+177*gold;B=B*(1-gold)+89*gold;
+            R=R*(1-blueSign)+118*blueSign;G=G*(1-blueSign)+208*blueSign;B=B*(1-blueSign)+255*blueSign;
+          }
+          d[idx]=R;d[idx+1]=G;d[idx+2]=B;
         }
       }
-      dc.putImageData(data,0,0);tonedReady=true;daylight.style.opacity='1';
+      dc.putImageData(data,0,0);tonedReady=true;toneRevision++;daylight.style.opacity='1';
     }catch(e){daylight.style.opacity='0';tonedReady=false;}
+    return tonedReady;
   }
   function fit() {
     if (!img.complete || !img.naturalWidth) return;
@@ -95,7 +158,7 @@
     const px=Math.round(x*sx),py=Math.round(y*sy);
     const bw=Math.min(artSource.naturalWidth-px,Math.round(w*sx));
     const bh=Math.min(artSource.naturalHeight-py,Math.round(h*sy));
-    if(patch.field?.url===requestedSource&&patch.field?.bw===bw&&patch.field?.bh===bh)return;
+    if(patch.field?.url===requestedSource&&patch.field?.toneRevision===toneRevision&&patch.field?.bw===bw&&patch.field?.bh===bh)return;
     const c=patch.c;
     try{
       patch.buffer.width=bw;patch.buffer.height=bh;
@@ -128,7 +191,7 @@
           active.push(k);
         }
       }
-      patch.field={url:requestedSource,bw,bh,px,py,original,out,coefficients,active};
+      patch.field={url:requestedSource,toneRevision,bw,bh,px,py,original,out,coefficients,active};
     }catch(e){patch.field=null;}
   }
   function swayCrown(patch,t,env){
@@ -430,7 +493,9 @@
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)initial();else stop();},{threshold:.08}).observe(figure);
   artSource.addEventListener('load',initial);
   img.addEventListener('load',initial);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else play();});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else {initial();play();}});
+  // A tab can remain open through dusk; update only when its quantized light changes.
+  setInterval(()=>{if(!document.hidden&&visible&&ready&&tone(requestedSource)){for(const p of patches)if(p.p[0]===503||p.p[0]===817)prepareCrown(p);}},60000);
   reduce.addEventListener?.('change',()=>{paused=reduce.matches;if(paused)stop();else initial();});
   initial();
 })();
