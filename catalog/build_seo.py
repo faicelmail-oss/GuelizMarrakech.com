@@ -568,12 +568,18 @@ for u in indexed:
   s=re.sub(r'(<div class="community-bar">.*?)(<button\b[^>]*data-action="photo"[^>]*>.*?</button>)(.*?</div>)',r'\1\3',s,count=1,flags=re.S)
   question_title={'fr':'Questions et réponses','en':'Questions and answers','ar':'الأسئلة والأجوبة','es':'Preguntas y respuestas'}[lang]
   qhtml='<section id="business-questions" class="information-section"><div class="section-head"><h2>'+question_title+'</h2></div><div id="business-qa-content" aria-live="polite"></div></section>'
-  s=s.replace('<section id="reviews"',qhtml+'<section id="reviews"',1)
+  pubhtml='<section class="business-publications information-section" data-owner-publications="'+place_id+'" hidden></section>'
+  s=s.replace('<section id="reviews"',pubhtml+qhtml+'<section id="reviews"',1)
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=9"><link rel="stylesheet" href="/assets/photo-gallery.css?v=4"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/photo-gallery.js?v=fast1"></script><script defer src="/assets/review-experience.js?v=fast1"></script></body>',1)
+ if 'class="today-panel"' in s:
+  s=s.replace('<div class="today-confirmed">','<section class="business-publications" data-owner-publications="today" hidden></section><div class="today-confirmed">',1)
+ if 'data-owner-publications=' in s:
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/business-publications.css?v=1"></head>',1)
+  s=s.replace('</body>','<script defer src="/assets/business-publications.js?v=1"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
   b='<button type="button" class="accountbtn" data-action="account" aria-label="'+label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>'+label+'</span></button>'
