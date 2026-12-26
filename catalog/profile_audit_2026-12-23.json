@@ -4191,6 +4191,71 @@
       "gaps": [
         "Official Accor restaurant listing confirms international menus and hours. Shared hotel property map point, no prices or menu specifics inferred. No mixing with separate lounge bar."
       ]
+    },
+    {
+      "name": "MAURES Eyewear Majorelle",
+      "slug": "maures-eyewear-majorelle",
+      "sourceUrls": [
+        "https://maureseyewear.com/points-de-vente/",
+        "https://maureseyewear.com/opticien-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact map point not confirmed"
+      ]
+    },
+    {
+      "name": "ALCOTT Carré Eden",
+      "slug": "alcott-carre-eden",
+      "sourceUrls": [
+        "https://www.alcott.eu/en_CA/storelocator?l=en_CA&locale=en_CA&storepath=morocco%2Fmarrakech",
+        "https://www.info-marrakech.com/lifestyle/cette-enseigne-vient-de-choisir-marrakech-pour-sa-premiere-adresse-hors-casablanca/",
+        "https://lnt.ma/alcott-ouvre-son-premier-magasin-a-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "Safe Bag Box Amani",
+      "slug": "safe-bag-box-amani",
+      "sourceUrls": [
+        "https://safebagbox.com/fr/consigne-bagages-marrakech-amani/",
+        "https://safebagbox.com/contact/",
+        "https://hotel-amani.com/",
+        "https://www.myguidemarrakech.com/fr/hebergement/amani-hotel",
+        "https://mapcarta.com/N4269289489"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "Amani Hotel Suites & Spa",
+      "slug": "amani-hotel-suites-spa",
+      "sourceUrls": [
+        "https://hotel-amani.com/",
+        "https://hotel-amani.com/fr/accueil/",
+        "https://hotel-amani.com/asian-restaurant/",
+        "https://www.myguidemarrakech.com/fr/hebergement/amani-hotel",
+        "https://mapcarta.com/N4269289489"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "Marcelona",
+      "slug": "marcelona",
+      "sourceUrls": [
+        "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R005.html",
+        "https://www.movenpickmarrakech.com/restauration/marcelona/",
+        "https://latribunedemarrakech.com/marcelona-restaurant-espagnol-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
     }
   ]
 }

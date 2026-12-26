@@ -29,7 +29,12 @@
     "la-casa-restaurant-lounge-marrakech",
     "cantobar-marrakech",
     "leopard-marrakech",
-    "malak-emeraude"
+    "malak-emeraude",
+    "maures-eyewear-majorelle",
+    "alcott-carre-eden",
+    "safe-bag-box-amani",
+    "amani-hotel-suites-spa",
+    "marcelona"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -565,6 +570,71 @@
         -8.0101
       ],
       "geo": "Shared building-level marker, not separate entrance: operator explicitly above W Club and next to Grand Savoy. Named OSM W Club node 10012218474 at 31.61783,-8.0101; named Malak location in MyGuide 31.617477,-8.010215 about 40m away in same complex. Far-away directory coordinate rejected."
+    },
+    "maures-eyewear-majorelle": {
+      "sources": [
+        "https://maureseyewear.com/points-de-vente/",
+        "https://maureseyewear.com/opticien-marrakech/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": null
+    },
+    "alcott-carre-eden": {
+      "sources": [
+        "https://www.alcott.eu/en_CA/storelocator?l=en_CA&locale=en_CA&storepath=morocco%2Fmarrakech",
+        "https://www.info-marrakech.com/lifestyle/cette-enseigne-vient-de-choisir-marrakech-pour-sa-premiere-adresse-hors-casablanca/",
+        "https://lnt.ma/alcott-ouvre-son-premier-magasin-a-marrakech/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official ALCOTT locator and dated opening report at Carré Eden; shared verified shopping center point, not indoor unit."
+    },
+    "safe-bag-box-amani": {
+      "sources": [
+        "https://safebagbox.com/fr/consigne-bagages-marrakech-amani/",
+        "https://safebagbox.com/contact/",
+        "https://hotel-amani.com/",
+        "https://www.myguidemarrakech.com/fr/hebergement/amani-hotel",
+        "https://mapcarta.com/N4269289489"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.627031,
+        -8.015373
+      ],
+      "geo": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates."
+    },
+    "amani-hotel-suites-spa": {
+      "sources": [
+        "https://hotel-amani.com/",
+        "https://hotel-amani.com/fr/accueil/",
+        "https://hotel-amani.com/asian-restaurant/",
+        "https://www.myguidemarrakech.com/fr/hebergement/amani-hotel",
+        "https://mapcarta.com/N4269289489"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.627031,
+        -8.015373
+      ],
+      "geo": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates."
+    },
+    "marcelona": {
+      "sources": [
+        "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R005.html",
+        "https://www.movenpickmarrakech.com/restauration/marcelona/",
+        "https://latribunedemarrakech.com/marcelona-restaurant-espagnol-marrakech/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6244222,
+        -8.0157307
+      ],
+      "geo": "Accor official hotel property coordinates, shared with restaurant property; not precise restaurant entrance."
     }
   }
 }

@@ -1483,5 +1483,37 @@
     ],
     "source": "Shared building-level marker, not separate entrance: operator explicitly above W Club and next to Grand Savoy. Named OSM W Club node 10012218474 at 31.61783,-8.0101; named Malak location in MyGuide 31.617477,-8.010215 about 40m away in same complex. Far-away directory coordinate rejected.",
     "verifiedDate": "2026-12-26"
+  },
+  "ALCOTT Carré Eden": {
+    "coordinates": [
+      31.63497,
+      -8.01142
+    ],
+    "source": "Official ALCOTT locator and dated opening report at Carré Eden; shared verified shopping center point, not indoor unit.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Safe Bag Box Amani": {
+    "coordinates": [
+      31.627031,
+      -8.015373
+    ],
+    "source": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Amani Hotel Suites & Spa": {
+    "coordinates": [
+      31.627031,
+      -8.015373
+    ],
+    "source": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Marcelona": {
+    "coordinates": [
+      31.6244222,
+      -8.0157307
+    ],
+    "source": "Accor official hotel property coordinates, shared with restaurant property; not precise restaurant entrance.",
+    "verifiedDate": "2026-12-27"
   }
 }
