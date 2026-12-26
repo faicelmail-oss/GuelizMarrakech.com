@@ -96,7 +96,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    additional=f'<section class="event-expect"><h2>{esc(title2)}</h2>{explanation}</section>' if explanation else ''
    poster=''
    if x.get('officialArtworkUrl') and not x.get('image'):
-    label=['Voir l’affiche officielle','View the official poster','عرض الملصق الرسمي','Ver el cartel oficial'][j]
+    label=['Voir le visuel officiel','View the official artwork','عرض الصورة الرسمية','Ver la imagen oficial'][j]
     poster='<nav class="nh-links event-official-poster"><a href="'+esc(x['officialArtworkUrl'])+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a></nav>'
    body=header(j,title,desc)+poster+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(x.get("practical",v["practical"])[j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
    related_news=next((a0 for a0 in articles if a0.get('event')==x['id']),None)
