@@ -2,7 +2,7 @@
 html.gueliz-holiday-2026 .holiday-wordmark{position:relative}
 .gueliz-holiday-sprig{position:absolute;inset-block-start:-6px;inset-inline-end:-11px;width:25px;height:20px;pointer-events:none;z-index:1;overflow:visible}
 .gueliz-holiday-sprig svg{display:block;width:100%;height:100%;overflow:visible}
-.gueliz-holiday-snow{position:fixed;inset:0 auto auto 0;width:100vw;height:min(75vh,560px);z-index:24;pointer-events:none!important;touch-action:none;user-select:none;display:block;mask-image:linear-gradient(to bottom,#000 0%,#000 38%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 38%,transparent 100%);contain:strict}
-@media(max-width:600px){.gueliz-holiday-sprig{width:19px;height:15px;inset-block-start:-5px;inset-inline-end:-7px}.gueliz-holiday-snow{height:min(65vh,420px)}}
-@media(prefers-reduced-motion:reduce){.gueliz-holiday-snow{display:none!important}}
-@media print{.gueliz-holiday-snow,.gueliz-holiday-sprig{display:none!important}}
+@media(max-width:600px){.gueliz-holiday-sprig{width:19px;height:15px;inset-block-start:-5px;inset-inline-end:-7px}}
+@media print{.gueliz-holiday-sprig{display:none!important}}
+/* Defensive cleanup of any old overlay during cache transitions. */
+.gueliz-holiday-snow{display:none!important}

@@ -12,9 +12,11 @@ function test(date,motion=false,hidden=false,mobile=false){
  vm.runInNewContext(code,{document,window,Date:FixedDate,Math});
  return {body,brand,root,document,window,choices,listener,get frames(){return frames},get cancels(){return cancels},get draws(){return draws},expire:()=>timer?.()};
 }
-let r=test('2026-12-25T18:00:00Z');assert(r.root.classList.contains('gueliz-holiday-2026'));assert.equal(r.brand.children.length,1);assert.equal(r.body.children.length,1);assert.equal(r.body.children[0].attrs['aria-hidden'],'true');assert.equal(r.body.children[0].attrs.inert,'');assert.equal(r.body.children[0].width,2160);
-r.window.next(100);assert(r.draws>0);r.document.hidden=true;r.listener.visibilitychange();assert(r.cancels>0);r.expire();assert.equal(r.body.children.length,0);assert.equal(r.brand.children.length,0);assert(!r.root.classList.contains('gueliz-holiday-2026'));
-let reduced=test('2026-12-25T18:00:00Z',true);assert.equal(reduced.body.children.length,0);assert.equal(reduced.brand.children.length,1);assert.equal(reduced.frames,0);let q=reduced.choices['(prefers-reduced-motion: reduce)'];q.matches=false;q.handler();assert.equal(reduced.body.children.length,1);q.matches=true;q.handler();assert.equal(reduced.body.children.length,0);
-let small=test('2026-12-25T18:00:00Z',false,false,true);assert.equal(small.body.children[0].width,585);
-for(const day of ['2026-12-24T18:00:00Z','2027-01-01T23:00:00Z','2027-01-03T00:00:00Z']){let x=test(day);assert.equal(x.brand.children.length,0);assert.equal(x.body.children.length,0)}
-console.log('Holiday window, decorative only, motion preference, mobile pixel ratio, tab visibility, and expiry tests passed.');
+for(const motion of [false,true])for(const mobile of [false,true])for(const hidden of [false,true]){
+ let r=test('2026-12-25T18:00:00Z',motion,hidden,mobile);
+ assert(r.root.classList.contains('gueliz-holiday-2026'));assert.equal(r.brand.children.length,1);
+ assert.equal(r.body.children.length,0);assert.equal(r.frames,0);assert.equal(r.draws,0);
+ r.expire();assert.equal(r.brand.children.length,0);assert(!r.root.classList.contains('gueliz-holiday-2026'));
+}
+for(const day of ['2026-12-24T18:00:00Z','2027-01-01T23:00:00Z','2027-01-03T00:00:00Z']){let x=test(day);assert.equal(x.brand.children.length,0);assert.equal(x.body.children.length,0);assert.equal(x.frames,0)}
+console.log('No snowfall, canvas or animation on any device; static sprig expires correctly.');

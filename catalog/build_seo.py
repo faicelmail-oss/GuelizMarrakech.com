@@ -589,8 +589,8 @@ for holiday_path in OUT.rglob('*.html'):
  holiday_html=holiday_path.read_text(encoding='utf-8')
  if '</head>' not in holiday_html or '</body>' not in holiday_html or re.search(r'<meta[^>]+http-equiv=["\']?refresh',holiday_html,re.I):continue
  if '/assets/holiday-2026.js' in holiday_html:continue
- holiday_html=holiday_html.replace('</head>','<link rel="stylesheet" href="/assets/holiday-2026.css?v=1"></head>',1)
- holiday_html=holiday_html.replace('</body>','<script defer src="/assets/holiday-2026.js?v=1"></script></body>',1)
+ holiday_html=holiday_html.replace('</head>','<link rel="stylesheet" href="/assets/holiday-2026.css?v=2"></head>',1)
+ holiday_html=holiday_html.replace('</body>','<script defer src="/assets/holiday-2026.js?v=2"></script></body>',1)
  holiday_path.write_text(holiday_html,encoding='utf-8');holiday_count+=1
 print(f'Holiday decoration attached to {holiday_count} viewable pages.')
 # Legacy HTML and generated assets cannot expose infrastructure host names either.
