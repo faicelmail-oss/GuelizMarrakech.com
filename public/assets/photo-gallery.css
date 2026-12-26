@@ -41,3 +41,10 @@
  .gpv-stage{padding:4px}
 }
 @media(prefers-reduced-motion:reduce){.gueliz-photo-thumb img{transition:none}}
+/* The listing stylesheet has global header/image declarations. Scope the
+   viewer's own sizing explicitly so portrait photographs are never cropped. */
+dialog.gueliz-photo-viewer .gpv-header{position:static!important;background:#17201f!important;color:#fff!important;box-shadow:none!important;border:0!important}
+dialog.gueliz-photo-viewer .gpv-stage{position:relative;overflow:hidden}
+dialog.gueliz-photo-viewer .gpv-figure{position:absolute;inset:8px;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;margin:0!important;overflow:hidden}
+dialog.gueliz-photo-viewer .gpv-image{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;border:0!important;margin:0!important}
+@media(max-width:720px){dialog.gueliz-photo-viewer .gpv-figure{inset:4px}}

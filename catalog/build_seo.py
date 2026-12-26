@@ -558,7 +558,7 @@ for u in indexed:
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/business-qa.js?v=1"></script></body>',1)
-  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=9"><link rel="stylesheet" href="/assets/photo-gallery.css?v=1"></head>',1)
+  s=s.replace('</head>','<link rel="stylesheet" href="/assets/review-experience.css?v=9"><link rel="stylesheet" href="/assets/photo-gallery.css?v=2"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/photo-gallery.js?v=1"></script><script defer src="/assets/review-experience.js?v=9.1"></script></body>',1)
  if 'data-action="account"' not in s and '<div class="tools">' in s:
   label={'fr':'Compte','en':'Account','ar':'حسابي','es':'Cuenta'}[lang]
