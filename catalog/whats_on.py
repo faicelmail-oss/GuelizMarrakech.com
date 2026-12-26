@@ -80,7 +80,7 @@ def redesign(root,s,j,d,url):
  m=re.search(r'<main id="main" class="wrap neighbourhood">.*?</main>',s,re.S);assert m
  s=s[:m.start()]+'<main id="main" class="wrap neighbourhood wo-page">'+body+'</main>'+s[m.end():]
  s=s.replace('<script src="/assets/neighbourhood-events.js" defer></script>','').replace('<script src="/assets/live-programmes.js?v=2" defer></script>','')
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"><link rel="stylesheet" href="/assets/gueliz-live.css?v=1"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=4" defer></script><script src="/assets/gueliz-live.js?v=1" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/whats-on.css?v=2"><link rel="stylesheet" href="/assets/gueliz-live.css?v=1"></head>',1).replace('</body>','<script src="/assets/whats-on.js?v=4" defer></script><script src="/assets/gueliz-live.js?v=2" defer></script></body>',1)
  # Match the title and description to genuinely broader coverage, not only exhibitions.
  s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+e(WHAT_TITLE[j])+'</title>',s,count=1)
  for attr,key,val in [('name','description',WHAT_DESC[j]),('property','og:title',WHAT_TITLE[j]),('property','og:description',WHAT_DESC[j]),('name','twitter:title',WHAT_TITLE[j]),('name','twitter:description',WHAT_DESC[j])]:

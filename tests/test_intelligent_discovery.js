@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),s=require('../public/assets/smart-search.js'),idx=require('../public/assets/gueliz-search-index.json');
+const queries=['a romantic dinner with live jazz for under 600 MAD per person tonight','dîner romantique avec jazz en direct à moins de 600 MAD par personne ce soir','cena romantica con jazz en vivo por menos de 600 MAD por persona esta noche','عشاء رومانسي مع جاز حي باقل من ٦٠٠ درهم للشخص الليلة'];
+const clock=s.localClock(new Date('2026-12-26T12:00:00Z'));
+for(const q of queries){const p=s.parse(q);assert.deepEqual(p.budget,{amount:600,currency:'MAD',scope:'person',strict:true});assert.equal(p.when,'tonight');assert(p.feature.includes('romantic')&&p.feature.includes('jazz')&&p.feature.includes('dinner'));assert.equal(p.terms.length,0);const r=s.search(idx,q,null,clock);assert.equal(r.exact.length,0);assert(r.other.some(x=>x.slug==='grand-cafe-de-la-poste'));assert(r.other.some(x=>x.slug==='montecristo-marrakech'));const e=s.eventAdvanced(idx,q,p,null,clock);assert.equal(e.exact.length,0);assert(e.other.every(x=>x.missing.includes('romantic')&&x.missing.includes('jazz')))}
+const p=s.parse('dinner under 600 MAD for 2');assert.equal(p.budget.scope,'total');assert(!s.budgetFits({amount:100,currency:'MAD'},p.budget));assert(!s.budgetFits({amount:600,currency:'MAD'},s.parse('under 600 MAD').budget));
+const r=s.search(idx,'restaurant dinner under 600 MAD',null,clock);assert(r.exact.some(x=>x.slug==='pensee-cafe-restaurant'));assert(r.exact.every(x=>x.mealPrice&&x.mealPrice.amount<600));
+const e=s.eventAdvanced(idx,'nightlife under 600 MAD tonight',s.parse('nightlife under 600 MAD tonight'),null,clock);assert(e.exact.every(x=>x.price&&x.price.amount<600));
+const acc=s.search(idx,'restaurant wheelchair accessible',null,clock);assert(acc.exact.some(x=>x.slug==='pensee-cafe-restaurant'));assert(acc.exact.some(x=>x.slug==='le-tire-bouchon'));
+assert.equal(s.parse('hotel 4 stars').budget,null);assert.equal(s.parse('hotel 4 stars').star,4);
+console.log('Four-language budget/jazz/ambiance, menu sample, total budget, and wheelchair evidence tests passed');
