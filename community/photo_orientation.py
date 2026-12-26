@@ -10,6 +10,18 @@ MODEL_VERSION='tinylens-small-int8-dfe36fa8-strict2'
 MODEL_URL='https://huggingface.co/tinylens/image-orientation-small/resolve/dfe36fa8bc66cd6242cde1fc85baba2053c60763/onnx/model_quantized.onnx'
 MODEL_SHA='df53b42101d5b9eaf9acbfb88b82aed9ea491118c2f81b981571f971ceb0ee3c'
 MODEL_BYTES=22143909
+# Operator-confirmed display orientation for an ambiguous overhead image.
+# The unique public photo ID is immutable. Bind the correction to the original
+# image's SHA-256, never change the stored image or infer provenance.
+CONFIRMED={
+ 'PLFgAKDpUfZ0vZnTqPJRw9Tb':{'place':'le-68-bar-a-vin','sha256':'849468d811db6760edd99f2629aabd2c844bf9b0fa129c3412e0184f4d1f496d','angle':270}
+}
+def confirmed_angle(pid,place,body=None):
+    item=CONFIRMED.get(pid)
+    if not item or item['place']!=place:return None
+    if body is not None and hashlib.sha256(body).hexdigest()!=item['sha256']:return None
+    return item['angle']
+
 SCHEMA="""CREATE TABLE IF NOT EXISTS photo_orientation_hints (
  photo_id text PRIMARY KEY REFERENCES photos(id) ON DELETE CASCADE,
  model text NOT NULL,

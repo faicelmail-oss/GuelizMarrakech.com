@@ -57,7 +57,7 @@ from provider_auth import SCHEMA as PROVIDER_SCHEMA, enabled_methods, install as
 from owner_review_replies import SCHEMA as OWNER_REVIEW_REPLY_SCHEMA, install as install_owner_review_replies, public_replies, member_replies
 from owner_claim import SCHEMA as OWNER_SCHEMA, install as install_owner_claims
 from photo_storage import SCHEMA as PHOTO_ATTRIBUTION_SCHEMA, optimize as optimize_photo, ensure_budget as photo_budget, store_business, PhotoError, PUBLIC_PHOTO_CONDITION
-from photo_orientation import SCHEMA as PHOTO_ORIENTATION_SCHEMA, MODEL_VERSION as ORIENTATION_VERSION, isolated_hint
+from photo_orientation import SCHEMA as PHOTO_ORIENTATION_SCHEMA, MODEL_VERSION as ORIENTATION_VERSION, isolated_hint, confirmed_angle
 from owner_workspace import SCHEMA as OWNER_WORKSPACE_SCHEMA, install as install_owner_workspace
 from business_qa import SCHEMA as QA_SCHEMA, install as install_business_qa
 from site_contact import SCHEMA as CONTACT_SCHEMA, install as install_site_contact
@@ -328,7 +328,9 @@ def place(p):
   known=c.execute("SELECT h.photo_id,h.angle,h.confident FROM photo_orientation_hints h JOIN photos ph ON ph.id=h.photo_id WHERE ph.place=%s AND h.model=%s AND ph.status='approved'",(p,ORIENTATION_VERSION)).fetchall()
   hints={r['photo_id']:r['angle'] if r['confident'] else 0 for r in known}
   for item in photos+[item for review in reviews for item in review['photos']]:
-   if item['id'] in hints:item['rotation']=hints[item['id']];item['orientationChecked']=True
+   override=confirmed_angle(item['id'],p)
+   if override is not None:item['rotation']=override;item['orientationChecked']=True
+   elif item['id'] in hints:item['rotation']=hints[item['id']];item['orientationChecked']=True
  return jsonify(likes=counts.get('like',0),follows=counts.get('follow',0),mine=mine,reviewCount=totals['n'],ratedReviewCount=len(stars),averageRating=round(sum(stars)/len(stars),1) if stars else None,criterionRatings={key:{'average':round(sum(v)/len(v),1),'count':len(v)} for key,v in criteria.items()},percent=round(100*totals['positive']/totals['n']) if totals['n'] else None,reviews=[decode_review(r,p) for r in reviews],photos=photos)
 @app.post('/api/places/<p>/<kind>')
 @protected
@@ -382,8 +384,10 @@ def photo(pid):
 def photo_orientation(pid):
  if not re.fullmatch(r'[A-Za-z0-9_-]{1,80}',pid):return fail('not_found',404)
  with db() as c:
-  r=c.execute("SELECT ph.body,h.model,h.angle,h.confident FROM photos ph LEFT JOIN photo_attribution a ON a.photo_id=ph.id LEFT JOIN photo_orientation_hints h ON h.photo_id=ph.id WHERE ph.id=%s AND ph.status='approved' AND "+PUBLIC_PHOTO_CONDITION,(pid,)).fetchone()
+  r=c.execute("SELECT ph.body,ph.place,h.model,h.angle,h.confident FROM photos ph LEFT JOIN photo_attribution a ON a.photo_id=ph.id LEFT JOIN photo_orientation_hints h ON h.photo_id=ph.id WHERE ph.id=%s AND ph.status='approved' AND "+PUBLIC_PHOTO_CONDITION,(pid,)).fetchone()
  if not r:return fail('not_found',404)
+ override=confirmed_angle(pid,r['place'],bytes(r['body']))
+ if override is not None:return jsonify(angle=override,confident=True)
  if r['model']==ORIENTATION_VERSION:return jsonify(angle=r['angle'],confident=r['confident'])
  # Analysis is optional and cached per approved photo. The viewer already
  # displays the original immediately; no model ever receives an external photo.
