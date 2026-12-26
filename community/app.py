@@ -66,6 +66,7 @@ from property_intake import SCHEMA as PROPERTY_SCHEMA, install as install_proper
 from community_impact import SCHEMA as IMPACT_SCHEMA, install as install_community_impact, annotate_reviews, annotate_photos
 from owner_publications import SCHEMA as OWNER_PUBLICATION_SCHEMA, install as install_owner_publications
 from pharmacy_duty import SCHEMA as PHARMACY_DUTY_SCHEMA, install as install_pharmacy_duty
+from landmark_weather import SCHEMA as LANDMARK_WEATHER_SCHEMA, install as install_landmark_weather
 with db() as c:
  c.execute('SELECT pg_advisory_xact_lock(903781)')
  c.execute(SCHEMA)
@@ -83,6 +84,7 @@ with db() as c:
  c.execute(BUSINESS_SUBMISSION_SCHEMA)
  c.execute(PROPERTY_SCHEMA)
  c.execute(PHARMACY_DUTY_SCHEMA)
+ c.execute(LANDMARK_WEATHER_SCHEMA)
  c.execute(OWNER_PUBLICATION_SCHEMA)
  c.execute(IMPACT_SCHEMA)
 def fail(message,code=400):return jsonify(error=message),code
@@ -523,6 +525,7 @@ install_site_contact(app, db, csrf, rate, is_moderator)
 install_business_submission(app, db, PLACES, csrf, rate, is_moderator, SITE)
 install_property_intake(app, db, csrf, rate, is_moderator)
 install_pharmacy_duty(app, db)
+install_landmark_weather(app, db)
 install_owner_publications(app, db, PLACES, csrf, rate, member, is_moderator, SITE, REGISTRATION)
 # The public domain already proxies /owner/* to this application. Keep the
 # moderation console on that same domain, without exposing alternate hosting.

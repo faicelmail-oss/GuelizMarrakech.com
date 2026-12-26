@@ -27,6 +27,10 @@
   artSource.decoding='async';
   let sx=1,sy=1,visible=false,raf=0,last=0,elapsed=0,ready=false,paused=reduce.matches,compact=false;
   let tonedReady=false,tonedURL='',toneKey='',toneRevision=0,light={warm:0,night:0};
+  const sky=window.GuelizSky;let sceneSky=sky?.model();
+  const skyMask=document.createElement('canvas'),skyPaint=document.createElement('canvas');
+  const mc=skyMask.getContext('2d'),pc=skyPaint.getContext('2d');
+  const caption=figure.querySelector('.landmark-sky-caption');
   const patches = [
     // Café and theater fronds use the same wind profile; their trunks remain fixed.
     [57,77,108,74,3.3,.15], [12,122,89,87,2.8,1.9],
@@ -48,7 +52,7 @@
     const dec=.006918-.399912*Math.cos(gamma)+.070257*Math.sin(gamma)-.006758*Math.cos(2*gamma)+.000907*Math.sin(2*gamma)-.002697*Math.cos(3*gamma)+.00148*Math.sin(3*gamma);
     const minutes=now.getUTCHours()*60+now.getUTCMinutes()+now.getUTCSeconds()/60;
     const angle=((minutes+eq+4*(-8.009)+1440)%1440/4-180)*rad,lat=31.635*rad;
-    const altitude=Math.asin(Math.sin(lat)*Math.sin(dec)+Math.cos(lat)*Math.cos(dec)*Math.cos(angle))/rad;
+    const altitude=sceneSky?.altitude ?? Math.asin(Math.sin(lat)*Math.sin(dec)+Math.cos(lat)*Math.cos(dec)*Math.cos(angle))/rad;
     const ease=x=>{x=smooth(x);return x*x*(3-2*x);};
     const night=ease((1-altitude)/9),warm=ease((15-altitude)/12)*(1-night);
     return {warm:Math.round(warm*24)/24,night:Math.round(night*24)/24};
@@ -71,8 +75,10 @@
     return glow;
   }
   function tone(url) {
-    light=solarLight();
-    const key=url+'|'+light.warm+'|'+light.night;
+    sceneSky=sky?.model();light=solarLight();
+    sky?.caption(caption,sceneSky);
+    const skyKey=sceneSky?JSON.stringify([sceneSky.w?.observedAt,sceneSky.w?.cloud,sceneSky.w?.rain,sceneSky.w?.obscured,sceneSky.seasonal,sceneSky.dark,sceneSky.stars,Math.round((sceneSky.sun?.azimuth||0)*35),Math.round((sceneSky.sun?.altitude||0)*35),Math.round((sceneSky.moon?.azimuth||0)*35),Math.round((sceneSky.moon?.altitude||0)*35),Math.round((sceneSky.phase?.fraction||0)*100),Math.round((sceneSky.phase?.angle||0)*22)]):'';
+    const key=url+'|'+light.warm+'|'+light.night+'|'+skyKey;
     if(!dc||toneKey===key&&tonedReady)return false;
     toneKey=key;tonedURL=url;tonedReady=false;
     daylight.width=artSource.naturalWidth;daylight.height=artSource.naturalHeight;
@@ -80,6 +86,9 @@
       dc.drawImage(artSource,0,0);
       const dw=daylight.width,dh=daylight.height,data=dc.getImageData(0,0,dw,dh),d=data.data;
       const warm=light.warm,night=light.night,lit=night+.34*warm;
+      skyMask.width=skyPaint.width=dw;skyMask.height=skyPaint.height=dh;
+      const maskData=mc.createImageData(dw,dh),md=maskData.data;
+      const overcast=Math.max(0,(sceneSky?.w?.cloud||0)-.35)*.8,wet=sceneSky?.w?.rain||0;
       const grade=warm>0||night>0;
       for(let y=0;y<dh;y++){
         const ly=y/dh*H;
@@ -95,8 +104,12 @@
           const theatreEdge=smooth((lx-465)/98)*smooth((1000-lx)/85);
           const mask=Math.max(v*edge,theatreSky*theatreEdge)*smooth((lo-230)/22)*smooth((22-(hi-lo))/15);
           const sky=.74*mask;
+          md[idx+3]=Math.round(255*mask);
           const lift=c=>c+(255-c)*.065;
           let R=lift(r)*(1-sky)+177*sky,G=lift(g)*(1-sky)+221*sky,B=lift(b)*(1-sky)+245*sky;
+          // Overcast daylight reduces blue saturation; buildings stay readable.
+          const cool=(overcast+.18*wet)*(1-night)*mask;
+          R=R*(1-cool)+172*cool;G=G*(1-cool)+187*cool;B=B*(1-cool)+195*cool;
           if(grade){
             // Fade to the original paper margins; nothing outside the artwork changes.
             const paper=smooth(lx/27)*smooth((W-lx)/27)*paperY;
@@ -124,7 +137,13 @@
           d[idx]=R;d[idx+1]=G;d[idx+2]=B;
         }
       }
-      dc.putImageData(data,0,0);tonedReady=true;toneRevision++;daylight.style.opacity='1';
+      dc.putImageData(data,0,0);
+      if(sky&&sceneSky){
+        mc.putImageData(maskData,0,0);pc.setTransform(dw/W,0,0,dh/H,0,0);pc.clearRect(0,0,W,H);
+        sky.paintSky(pc,sceneSky,W,H);pc.setTransform(1,0,0,1,0,0);pc.globalCompositeOperation='destination-in';pc.drawImage(skyMask,0,0);pc.globalCompositeOperation='source-over';dc.drawImage(skyPaint,0,0);
+        dc.save();dc.setTransform(dw/W,0,0,dh/H,0,0);sky.lights(dc,sceneSky);dc.restore();
+      }
+      tonedReady=true;toneRevision++;daylight.style.opacity='1';
     }catch(e){daylight.style.opacity='0';tonedReady=false;}
     return tonedReady;
   }
@@ -519,11 +538,13 @@
   }
   function life(t,env){
     const people=routes.map(([scene,points,period,offset,color,kind],i)=>{
+      if(sceneSky?.late&&![6,7,8,16].includes(i))return null;
+      if(!sceneSky?.late&&sceneSky?.quiet&&![0,3,6,7,8,11,12,16,17].includes(i))return null;
       const p=((t*.60+offset)%period)/period;
       return {...positionOnRoute(points,p),scene,phase:t*.68+i*.51,color,kind,alpha:env};
-    });
+    }).filter(Boolean);
     const g=gardenStory(t);
-    people.push({x:g.P[0],y:g.P[1],scale:g.photoScale,phase:t*.68+1.2,dir:g.photoDir,color:'#425d86',kind:'photo',alpha:env,scene:'street',performance:{walking:g.walking,camera:g.camera,click:g.click}},
+    if(!sceneSky?.quiet)people.push({x:g.P[0],y:g.P[1],scale:g.photoScale,phase:t*.68+1.2,dir:g.photoDir,color:'#425d86',kind:'photo',alpha:env,scene:'street',performance:{walking:g.walking,camera:g.camera,click:g.click}},
       {x:g.S[0],y:g.S[1],scale:g.subjectScale,phase:t*.68,dir:g.subjectDir,color:'#b85b39',kind:'pose',alpha:env,scene:'street',performance:{walking:g.walking,guide:g.guide}},
       {x:580+Math.sin(t*.23)*2,y:712,scale:2.55,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
       {x:425+Math.sin(t*.18)*2,y:710,scale:2.46,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
@@ -541,7 +562,7 @@
       last=now;ctx.setTransform(sx,0,0,sy,0,0);ctx.clearRect(0,0,W,H);
       // A continuous clock: no reset, still phase or blackout between cycles.
       const env=smooth(elapsed/420),t=elapsed/1000;canvas.style.opacity='1';
-      patches.forEach(p=>warp(p,t,env));water(t,env);gardenBirds(t,env);cafeDoor(t*.60,env);moroccanFlag(t,env);posters(t,env);life(t,env);
+      patches.forEach(p=>warp(p,t,env));water(t,env);if(!sceneSky?.dark)gardenBirds(t,env);if(!sceneSky?.late)cafeDoor(t*.60,env);moroccanFlag(t,env);posters(t,env);life(t,env);sky?.rain(ctx,sceneSky,t,compact);
     }
     raf=requestAnimationFrame(frame);
   }
@@ -550,13 +571,15 @@
     last=0;raf=requestAnimationFrame(frame);
   }
   function initial(){fit();if(visible&&ready)play();}
+  async function refreshSky(){if(!sky||document.hidden||!visible)return;await sky.refresh();if(!document.hidden&&visible&&ready&&tone(requestedSource)){for(const p of patches)if(p.p[0]===503||p.p[0]===817)prepareCrown(p);}}
   new ResizeObserver(initial).observe(img);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)initial();else stop();},{threshold:.08}).observe(figure);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible){initial();refreshSky();}else stop();},{threshold:.08}).observe(figure);
   artSource.addEventListener('load',initial);
   img.addEventListener('load',initial);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else {initial();play();}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else {initial();play();refreshSky();}});
   // A tab can remain open through dusk; update only when its quantized light changes.
   setInterval(()=>{if(!document.hidden&&visible&&ready&&tone(requestedSource)){for(const p of patches)if(p.p[0]===503||p.p[0]===817)prepareCrown(p);}},60000);
+  setInterval(refreshSky,300000);
   reduce.addEventListener?.('change',()=>{paused=reduce.matches;if(paused)stop();else initial();});
   initial();
 })();
