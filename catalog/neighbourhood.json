@@ -798,6 +798,54 @@
         "يطلب المطعم الحجز هاتفياً والأداء الكامل لقائمة العشاء. راجع البرنامج الرسمي قبل الحجز.",
         "El restaurante pide reservar por teléfono y pagar el importe completo del menú. Consulta el programa oficial antes de reservar."
       ]
+    },
+    "secret-room-marrakech": {
+      "name": "Secret Room Marrakech",
+      "slug": "secret-room-marrakech",
+      "address": "Avenue Echouhada, Hivernage, Marrakech",
+      "officialProgramme": "https://secretroommarrakech.com/newyear/",
+      "practical": [
+        "Réservation auprès du club : +212 637 205 138. Confirmez disponibilités, tenue et conditions d’accès.",
+        "Book with the club at +212 637 205 138. Check availability, dress requirements, and admission terms.",
+        "للحجز اتصل بالنادي على ‎+212 637 205 138، وتحقق من التوفر وشروط اللباس والدخول.",
+        "Reserva con el club en +212 637 205 138. Confirma la disponibilidad, vestimenta y condiciones de acceso."
+      ]
+    },
+    "le-meridien-nfis-marrakech": {
+      "name": "Le Méridien N’Fis Marrakech",
+      "slug": "le-meridien-nfis-marrakech",
+      "address": "Avenue Mohammed VI, Hivernage, Marrakech",
+      "officialProgramme": "https://www.visitmarrakech.com/en/offers/new-years-eve-and-brunch-at-the-meridien-nfis",
+      "practical": [
+        "Réservation auprès de l’hôtel : +212 524 33 94 00. La formule duo avec nuit et brunch est sur demande.",
+        "Reserve directly with the hotel: +212 524 33 94 00. The package for two with overnight stay and brunch is priced on request.",
+        "الحجز لدى الفندق على ‎+212 524 33 94 00. عرض لشخصين يشمل المبيت والبرانش متاح بسعر عند الطلب.",
+        "Reserva directamente con el hotel: +212 524 33 94 00. El paquete para dos con alojamiento y brunch tiene precio bajo consulta."
+      ]
+    },
+    "savoy-le-grand-hotel-marrakech": {
+      "name": "Savoy Le Grand Hotel Marrakech",
+      "slug": "savoy-le-grand-hotel-marrakech",
+      "address": "Avenue Prince Moulay Rachid, Hivernage, Marrakech",
+      "officialProgramme": "https://www.visitmarrakech.com/fr/offres/reveillon-du-nouvel-an-2027-au-savoy-le-grand-hotel-marrakech",
+      "practical": [
+        "Contact hôtel : +212 524 35 10 00. Confirmez le tarif et les disponibilités du 31 décembre.",
+        "Hotel contact: +212 524 35 10 00. Confirm price and December 31 availability.",
+        "للتواصل مع الفندق: ‎+212 524 35 10 00. تحقق من السعر والتوفر يوم 31 دجنبر.",
+        "Contacto del hotel: +212 524 35 10 00. Confirma precio y disponibilidad del 31 de diciembre."
+      ]
+    },
+    "catanzaro": {
+      "name": "Catanzaro",
+      "slug": "catanzaro",
+      "address": "Rue Tariq Ibn Ziad, Guéliz, Marrakech",
+      "officialProgramme": "https://visitmarrakech.com/fr/offres/suggestions-festives-chez-catanzaro",
+      "practical": [
+        "Réservation : +212 524 43 37 31. Carte et disponibilité à confirmer sur place.",
+        "Reservations: +212 524 43 37 31. Confirm menu availability with the restaurant.",
+        "للحجز: ‎+212 524 43 37 31. تحقق من توفر الأطباق لدى المطعم.",
+        "Reservas: +212 524 43 37 31. Confirma disponibilidad de los platos con el restaurante."
+      ]
     }
   },
   "events": [
@@ -7124,6 +7172,372 @@
       ],
       "startTime": "20:00",
       "endTime": "00:30"
+    },
+    {
+      "id": "secret-room-masquerade-nye-2027",
+      "venue": "secret-room-marrakech",
+      "title": [
+        "Masquerade Ball : le bal masqué du Nouvel An",
+        "Masquerade Ball: New Year’s Eve",
+        "حفل الأقنعة ليلة رأس السنة",
+        "Masquerade Ball: baile de máscaras de Nochevieja"
+      ],
+      "metaTitle": [
+        "Masquerade Ball : le bal masqué du Nouvel An · Marrakech",
+        "Masquerade Ball: New Year’s Eve · Marrakech",
+        "حفل الأقنعة ليلة رأس السنة · Marrakech",
+        "Masquerade Ball: baile de máscaras de Nochevieja · Marrakech"
+      ],
+      "artist": [
+        "DJ Esphar · DJ Aski",
+        "DJ Esphar · DJ Aski",
+        "DJ Esphar · DJ Aski",
+        "DJ Esphar · DJ Aski"
+      ],
+      "type": "Event",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://secretroommarrakech.com/newyear/",
+      "description": [
+        "Le club ouvre à 23 h le 31 décembre pour une nuit masquée avec DJ Esphar et DJ Aski. Entrée à 800 MAD avant minuit, 1 000 MAD après.",
+        "The December 31 masked ball begins at 11 pm with DJ Esphar and DJ Aski. Entry costs MAD 800 before midnight or MAD 1,000 afterward.",
+        "سهرة الأقنعة يوم 31 دجنبر ابتداءً من الحادية عشرة ليلاً مع DJ Esphar وDJ Aski. الدخول بـ800 درهم قبل منتصف الليل أو 1000 بعده.",
+        "El baile de máscaras del 31 de diciembre abre a las 23:00 con DJ Esphar y DJ Aski. Entrada de 800 MAD antes de medianoche o 1.000 después."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Masques noirs et dorés à l’entrée, espace photo et décor festif accompagnent la soirée. À minuit, un verre de champagne est prévu durant le compte à rebours, suivi du spectacle et des deux DJ.",
+            "L’entrée comprend une consommation. La table standard coûte 5 000 MAD pour trois personnes avec une bouteille ; la table VIP, 10 000 MAD pour six avec un magnum. Le paiement en ligne valide la réservation."
+          ],
+          [
+            "Masks and themed accessories are provided at the entrance. The program includes a photo area, midnight champagne toast, entertainment, and both DJs.",
+            "Individual entry includes one drink. A standard table costs MAD 5,000 for three guests with one bottle; VIP costs MAD 10,000 for six with a magnum. Online payment confirms the reservation."
+          ],
+          [
+            "توزع الأقنعة والإكسسوارات عند المدخل، مع ركن للصور وديكور احتفالي. يتضمن البرنامج نخب منتصف الليل وعروضاً فنية ومشاركة منسقي الموسيقى.",
+            "تشمل تذكرة الدخول مشروباً واحداً. الطاولة العادية بـ5000 درهم لثلاثة أشخاص مع قنينة، وطاولة VIP بـ10000 درهم لستة مع قنينة ماغنوم. يتأكد الحجز بعد الأداء الإلكتروني."
+          ],
+          [
+            "Se entregan máscaras y accesorios en la entrada. El programa incluye un espacio para fotos, brindis de medianoche, actuaciones y ambos DJ.",
+            "La entrada individual incluye una consumición. La mesa estándar cuesta 5.000 MAD para tres personas con una botella; la VIP, 10.000 MAD para seis con un magnum. El pago en línea confirma la reserva."
+          ]
+        ]
+      },
+      "practical": [
+        "Réservation auprès du club : +212 637 205 138. Confirmez disponibilités, tenue et conditions d’accès.",
+        "Book with the club at +212 637 205 138. Check availability, dress requirements, and admission terms.",
+        "للحجز اتصل بالنادي على ‎+212 637 205 138، وتحقق من التوفر وشروط اللباس والدخول.",
+        "Reserva con el club en +212 637 205 138. Confirma la disponibilidad, vestimenta y condiciones de acceso."
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Secret Room Marrakech",
+      "officialArtworkUrl": "https://secretroommarrakech.com/newyear/assets/img/hero-2027.jpg?v=20261122",
+      "sourceUrls": [
+        "https://secretroommarrakech.com/newyear/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "lowPrice": 800,
+      "currency": "MAD",
+      "startTime": "23:00",
+      "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "meridien-nfis-nye-2027",
+      "venue": "le-meridien-nfis-marrakech",
+      "title": [
+        "Réveillon dans les jardins du Méridien N’Fis",
+        "New Year’s Eve dinner in the N’Fis gardens",
+        "عشاء رأس السنة في حدائق لو ميريديان النفيس",
+        "Cena de Nochevieja en los jardines del Méridien N’Fis"
+      ],
+      "metaTitle": [
+        "Réveillon dans les jardins du Méridien N’Fis · Marrakech",
+        "New Year’s Eve dinner in the N’Fis gardens · Marrakech",
+        "عشاء رأس السنة في حدائق لو ميريديان النفيس · Marrakech",
+        "Cena de Nochevieja en los jardines del Méridien N’Fis · Marrakech"
+      ],
+      "artist": [
+        "Le Méridien N’Fis Marrakech",
+        "Le Méridien N’Fis Marrakech",
+        "Le Méridien N’Fis Marrakech",
+        "Le Méridien N’Fis Marrakech"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.visitmarrakech.com/en/offers/new-years-eve-and-brunch-at-the-meridien-nfis",
+      "description": [
+        "Dîner en quatre services avec groupe de musique internationale le 31 décembre : 1 800 MAD par adulte, 550 MAD pour le menu enfant.",
+        "Four-course dinner with live international music on December 31: MAD 1,800 per adult, MAD 550 for the children’s menu.",
+        "عشاء من أربعة أطباق مع فرقة موسيقية دولية يوم 31 دجنبر: 1800 درهم للبالغ و550 درهماً لقائمة الأطفال.",
+        "Cena de cuatro pases con música internacional en directo el 31 de diciembre: 1.800 MAD por adulto y 550 MAD por menú infantil."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner des adultes associe œuf de caille, Saint-Jacques avec caviar, filet de bœuf Rossini et dessert au chocolat. Une coupe de champagne est incluse ; les autres boissons se règlent en supplément.",
+            "Pour les enfants, le menu propose salade, bœuf avec frites ou poisson pané, puis glace ou chocolats. Le dîner et la musique se déroulent dans les jardins ; l’heure de début n’est pas précisée."
+          ],
+          [
+            "The adult dinner features quail egg, scallops with caviar, Rossini-style beef and chocolate dessert. A champagne toast is included; other drinks are extra.",
+            "The children’s menu offers salad followed by beef with fries or battered fish, and ice cream or chocolate. Dinner and music take place in the gardens; the start time has not been specified."
+          ],
+          [
+            "تضم قائمة الكبار بيض السمان ومحار الإسكالوب مع الكافيار وفيليه البقر على طريقة روسيني وتحلية بالشوكولاتة. يشمل السعر كأس شامبانيا، وتدفع باقي المشروبات على حدة.",
+            "للأطفال قائمة تضم سلطة ثم لحم البقر مع البطاطس أو السمك المقلي، وتحلية من المثلجات أو الشوكولاتة. يقام العشاء والموسيقى في الحدائق؛ لم تحدد ساعة البداية."
+          ],
+          [
+            "El menú de adultos reúne huevo de codorniz, vieiras con caviar, solomillo Rossini y postre de chocolate. Incluye una copa de champán; el resto de bebidas se cobra aparte.",
+            "El menú infantil incluye ensalada, carne con patatas o pescado rebozado, y helado o chocolate. La cena y la música se celebran en los jardines; no se ha indicado la hora de inicio."
+          ]
+        ]
+      },
+      "practical": [
+        "Réservation auprès de l’hôtel : +212 524 33 94 00. La formule duo avec nuit et brunch est sur demande.",
+        "Reserve directly with the hotel: +212 524 33 94 00. The package for two with overnight stay and brunch is priced on request.",
+        "الحجز لدى الفندق على ‎+212 524 33 94 00. عرض لشخصين يشمل المبيت والبرانش متاح بسعر عند الطلب.",
+        "Reserva directamente con el hotel: +212 524 33 94 00. El paquete para dos con alojamiento y brunch tiene precio bajo consulta."
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Le Méridien N’Fis Marrakech",
+      "officialArtworkUrl": "https://media.visitmarrakech.com/2026/12/reveillon-le-meridien-nfis-03-galerie-illustration-diner-hd-960.webp",
+      "sourceUrls": [
+        "https://www.visitmarrakech.com/en/offers/new-years-eve-and-brunch-at-the-meridien-nfis",
+        "https://vivre-marrakech.com/cuisine-marcaine-marrakech/specialite-recettes-marocaine/fetes-fin-annee-reveillon-nfis-marrakech/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "lowPrice": 1800,
+      "currency": "MAD"
+    },
+    {
+      "id": "meridien-nfis-new-year-brunch-20270101",
+      "venue": "le-meridien-nfis-marrakech",
+      "title": [
+        "Brunch du Nouvel An au Grand Restaurant",
+        "New Year’s Day brunch at the Grand Restaurant",
+        "برانش أول أيام السنة في المطعم الكبير",
+        "Brunch de Año Nuevo en el Grand Restaurant"
+      ],
+      "metaTitle": [
+        "Brunch du Nouvel An au Grand Restaurant · Marrakech",
+        "New Year’s Day brunch at the Grand Restaurant · Marrakech",
+        "برانش أول أيام السنة في المطعم الكبير · Marrakech",
+        "Brunch de Año Nuevo en el Grand Restaurant · Marrakech"
+      ],
+      "artist": [
+        "Le Méridien N’Fis Marrakech",
+        "Le Méridien N’Fis Marrakech",
+        "Le Méridien N’Fis Marrakech",
+        "Le Méridien N’Fis Marrakech"
+      ],
+      "type": "FoodEvent",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "url": "https://www.visitmarrakech.com/en/offers/new-years-eve-and-brunch-at-the-meridien-nfis",
+      "description": [
+        "Buffet du vendredi 1er janvier 2027, de 7 h à 14 h, au Grand Restaurant du Méridien N’Fis. 600 MAD par personne.",
+        "Friday, January 1, 2027 buffet brunch, 7 am to 2 pm at the Méridien N’Fis Grand Restaurant. MAD 600 per person.",
+        "برانش على شكل بوفيه يوم الجمعة 1 يناير 2027 من السابعة صباحاً إلى الثانية بعد الزوال في المطعم الكبير بالفندق. 600 درهم للشخص.",
+        "Brunch bufé del viernes 1 de enero de 2027, de 7:00 a 14:00 en el Grand Restaurant del Méridien N’Fis. 600 MAD por persona."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le brunch du premier jour de l’année est proposé comme un rendez-vous distinct du dîner de la veille. Le service prolongé permet de venir le matin ou à l’heure du déjeuner ; confirmez les modalités d’arrivée lors de la réservation.",
+            "Une offre pour deux associe aussi dîner, nuit en chambre double et brunch ; son prix est communiqué par l’hôtel. Le détail du buffet et les éventuels tarifs enfants ne sont pas publiés."
+          ],
+          [
+            "The first brunch of the year is a separate booking from the previous evening’s dinner. The extended service window covers morning and lunchtime; confirm seating times when reserving.",
+            "A package for two also combines dinner, a double-room stay, and brunch, with a price quoted by the hotel. The detailed buffet menu and any children’s rates have not been published."
+          ],
+          [
+            "البرانش موعد مستقل عن عشاء الليلة السابقة. وتتيح ساعات الخدمة الممتدة الحضور صباحاً أو وقت الغداء؛ تحقق من أوقات الجلوس عند الحجز.",
+            "يتوفر عرض لشخصين يجمع العشاء والمبيت في غرفة مزدوجة والبرانش، بسعر يحدده الفندق. لم تنشر قائمة البوفيه المفصلة أو تعرفة الأطفال المحتملة."
+          ],
+          [
+            "El brunch es una reserva independiente de la cena anterior. El horario amplio permite acudir por la mañana o a mediodía; confirma la hora de llegada al reservar.",
+            "También hay un paquete para dos con cena, alojamiento en habitación doble y brunch, cuyo precio facilita el hotel. No se han publicado el menú detallado del bufé ni las posibles tarifas infantiles."
+          ]
+        ]
+      },
+      "practical": [
+        "Réservation auprès de l’hôtel : +212 524 33 94 00. La formule duo avec nuit et brunch est sur demande.",
+        "Reserve directly with the hotel: +212 524 33 94 00. The package for two with overnight stay and brunch is priced on request.",
+        "الحجز لدى الفندق على ‎+212 524 33 94 00. عرض لشخصين يشمل المبيت والبرانش متاح بسعر عند الطلب.",
+        "Reserva directamente con el hotel: +212 524 33 94 00. El paquete para dos con alojamiento y brunch tiene precio bajo consulta."
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Le Méridien N’Fis Marrakech",
+      "officialArtworkUrl": "https://media.visitmarrakech.com/2026/12/reveillon-le-meridien-nfis-04-galerie-illustration-brunch-hd-960.webp",
+      "sourceUrls": [
+        "https://www.visitmarrakech.com/en/offers/new-years-eve-and-brunch-at-the-meridien-nfis",
+        "https://vivre-marrakech.com/cuisine-marcaine-marrakech/specialite-recettes-marocaine/fetes-fin-annee-reveillon-nfis-marrakech/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ],
+      "lowPrice": 600,
+      "currency": "MAD",
+      "startTime": "07:00",
+      "endTime": "14:00"
+    },
+    {
+      "id": "savoy-grand-hotel-nye-2027",
+      "venue": "savoy-le-grand-hotel-marrakech",
+      "title": [
+        "Réveillon 2027 : buffet et musique live",
+        "New Year’s Eve 2027: buffet and live music",
+        "رأس السنة 2027: بوفيه وموسيقى حية",
+        "Nochevieja 2027: bufé y música en directo"
+      ],
+      "metaTitle": [
+        "Réveillon 2027 : buffet et musique live · Marrakech",
+        "New Year’s Eve 2027: buffet and live music · Marrakech",
+        "رأس السنة 2027: بوفيه وموسيقى حية · Marrakech",
+        "Nochevieja 2027: bufé y música en directo · Marrakech"
+      ],
+      "artist": [
+        "Savoy Le Grand Hotel Marrakech",
+        "Savoy Le Grand Hotel Marrakech",
+        "Savoy Le Grand Hotel Marrakech",
+        "Savoy Le Grand Hotel Marrakech"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.visitmarrakech.com/fr/offres/reveillon-du-nouvel-an-2027-au-savoy-le-grand-hotel-marrakech",
+      "description": [
+        "Buffet festif, groupe live et DJ au Savoy le jeudi 31 décembre. Tarif et réservation auprès de l’hôtel.",
+        "Festive buffet, live music and DJ at the Savoy on Thursday, December 31. Price and bookings directly with the hotel.",
+        "بوفيه احتفالي وموسيقى حية ودي جي بفندق سافوي يوم الخميس 31 دجنبر. السعر والحجز لدى الفندق.",
+        "Bufé festivo, música en directo y DJ en el Savoy el jueves 31 de diciembre. Precio y reservas directamente con el hotel."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le buffet et les animations musicales forment le programme de la soirée du passage à 2027. Le lieu se trouve avenue Prince Moulay Rachid, près du Ménara Mall.",
+            "Le tarif, le menu détaillé et l’heure de début n’ont pas été publiés. La réservation et le règlement se font directement auprès du Savoy ; demandez les conditions pour les enfants et les boissons."
+          ],
+          [
+            "The evening combines a buffet dinner with musical entertainment for the transition into 2027. The hotel is on Avenue Prince Moulay Rachid near Menara Mall.",
+            "The price, detailed menu, and start time have not been published. Book and pay directly with Savoy; check drink inclusions and children’s terms."
+          ],
+          [
+            "تجمع سهرة استقبال 2027 بين بوفيه العشاء والأنشطة الموسيقية. يقع الفندق بشارع الأمير مولاي رشيد قرب مركز المنارة مول.",
+            "لم ينشر السعر أو تفاصيل القائمة أو ساعة البداية. الحجز والأداء مباشرة لدى سافوي؛ استفسر عن المشروبات وشروط الأطفال."
+          ],
+          [
+            "La noche combina una cena bufé y animación musical para recibir 2027. El hotel está en la avenida Prince Moulay Rachid, cerca de Menara Mall.",
+            "No se han publicado el precio, el menú ni la hora de inicio. Reserva y paga directamente con el Savoy; consulta las bebidas incluidas y condiciones infantiles."
+          ]
+        ]
+      },
+      "practical": [
+        "Contact hôtel : +212 524 35 10 00. Confirmez le tarif et les disponibilités du 31 décembre.",
+        "Hotel contact: +212 524 35 10 00. Confirm price and December 31 availability.",
+        "للتواصل مع الفندق: ‎+212 524 35 10 00. تحقق من السعر والتوفر يوم 31 دجنبر.",
+        "Contacto del hotel: +212 524 35 10 00. Confirma precio y disponibilidad del 31 de diciembre."
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Savoy Le Grand Hotel Marrakech",
+      "officialArtworkUrl": "https://media.visitmarrakech.com/2026/12/reveillon-savoy-le-grand-hotel-01-couverture-hd-960.webp",
+      "sourceUrls": [
+        "https://www.visitmarrakech.com/fr/offres/reveillon-du-nouvel-an-2027-au-savoy-le-grand-hotel-marrakech",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ]
+    },
+    {
+      "id": "catanzaro-holiday-menu-2026",
+      "venue": "catanzaro",
+      "title": [
+        "Suggestions gourmandes des fêtes chez Catanzaro",
+        "Catanzaro holiday à la carte specials",
+        "أطباق خاصة بمناسبة أعياد نهاية السنة في كاتانزارو",
+        "Especialidades festivas a la carta de Catanzaro"
+      ],
+      "metaTitle": [
+        "Suggestions gourmandes des fêtes chez Catanzaro · Marrakech",
+        "Catanzaro holiday à la carte specials · Marrakech",
+        "أطباق خاصة بمناسبة أعياد نهاية السنة في كاتانزارو · Marrakech",
+        "Especialidades festivas a la carta de Catanzaro · Marrakech"
+      ],
+      "artist": [
+        "Catanzaro",
+        "Catanzaro",
+        "Catanzaro",
+        "Catanzaro"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-24",
+      "end": "2027-01-05",
+      "url": "https://visitmarrakech.com/fr/offres/suggestions-festives-chez-catanzaro",
+      "description": [
+        "Du 24 décembre au 5 janvier, une carte festive en complément du menu italien habituel : plats de 95 à 195 MAD et desserts à 65 MAD.",
+        "December 24 through January 5, seasonal specials alongside the usual Italian menu: main dishes MAD 95–195, desserts MAD 65.",
+        "من 24 دجنبر إلى 5 يناير، أطباق احتفالية إلى جانب القائمة الإيطالية المعتادة: الأطباق بين 95 و195 درهماً والحلويات بـ65 درهماً.",
+        "Del 24 de diciembre al 5 de enero, platos especiales junto al menú italiano habitual: platos entre 95 y 195 MAD y postres a 65 MAD."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Les propositions comprennent six huîtres gratinées de Dakhla (120 MAD), un vol-au-vent de crevettes (95 MAD), des raviolis aux gambas (105 MAD), une pizza à la truffe (150 MAD) et du magret à l’orange (195 MAD). Flan et tarte au citron sont à 65 MAD.",
+            "Pas de menu imposé : les plats sont disponibles à la carte en complément du choix habituel. Le dimanche est normalement fermé ; vérifiez les horaires des jours fériés directement auprès du restaurant."
+          ],
+          [
+            "Specials include six baked Dakhla oysters (MAD 120), shrimp pastry (MAD 95), prawn ravioli (MAD 105), truffle pizza (MAD 150), and duck breast with orange (MAD 195). Flan and lemon tart cost MAD 65.",
+            "There is no mandatory set menu: order the specials individually alongside the regular selection. The restaurant usually closes on Sundays; confirm holiday hours directly."
+          ],
+          [
+            "تشمل الأطباق ست محارات من الداخلة في الفرن (120 درهماً)، وفطيرة بالروبيان (95)، ورافيولي بالقريدس (105)، وبيتزا بالكمأة (150)، وصدر البط بالبرتقال (195). الفلان وتارت الليمون بـ65 درهماً.",
+            "لا توجد قائمة إجبارية؛ يمكن اختيار أطباق الأعياد منفردة إلى جانب القائمة المعتادة. يغلق المطعم عادة يوم الأحد، ويستحسن التحقق من مواعيد العطل لديه."
+          ],
+          [
+            "Las especialidades incluyen seis ostras de Dajla gratinadas (120 MAD), volován de gambas (95), raviolis de langostinos (105), pizza de trufa (150) y magret de pato a la naranja (195). Flan y tarta de limón cuestan 65 MAD.",
+            "No hay menú obligatorio: se pueden pedir los platos por separado, además de la carta habitual. El restaurante suele cerrar los domingos; confirma los horarios festivos directamente."
+          ]
+        ]
+      },
+      "practical": [
+        "Réservation : +212 524 43 37 31. Carte et disponibilité à confirmer sur place.",
+        "Reservations: +212 524 43 37 31. Confirm menu availability with the restaurant.",
+        "للحجز: ‎+212 524 43 37 31. تحقق من توفر الأطباق لدى المطعم.",
+        "Reservas: +212 524 43 37 31. Confirma disponibilidad de los platos con el restaurante."
+      ],
+      "reviewed": "2026-12-26",
+      "organizerName": "Catanzaro",
+      "officialArtworkUrl": "https://media.visitmarrakech.com/2026/12/catanzaro-fetes-2026-06-couverture-pizza-burrata-960.webp",
+      "sourceUrls": [
+        "https://visitmarrakech.com/fr/offres/suggestions-festives-chez-catanzaro",
+        "https://www.catanzaro.ma/"
+      ],
+      "sourceLabel": [
+        "Programme et réservation",
+        "Program and reservations",
+        "البرنامج والحجز",
+        "Programa y reservas"
+      ]
     }
   ],
   "sources": [
