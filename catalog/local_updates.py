@@ -93,6 +93,11 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    facts=''.join(f'<div><dt>{esc(k)}</dt><dd>{esc(val)}</dd></div>' for k,val in practical)
    title2=['Ce qui vous attend','What to expect','ماذا ينتظرك؟','Qué puedes esperar'][j]
    booking=esc(x.get('sourceLabel',[['Informations pratiques','Practical information','معلومات عملية','Información práctica'][j]]*4)[j])
+   detail_links=[]
+   for link in x.get('detailLinks',[]):
+    if not link['url'].startswith('https://') or len(link['label'])!=4:raise ValueError('Invalid event detail link')
+    detail_links.append(f'<a href="{esc(link["url"])}" target="_blank" rel="noopener noreferrer">{esc(link["label"][j])}</a>')
+   if detail_links:explanation+='<nav class="nh-links">'+''.join(detail_links)+'</nav>'
    additional=f'<section class="event-expect"><h2>{esc(title2)}</h2>{explanation}</section>' if explanation else ''
    poster=''
    if x.get('officialArtworkUrl') and not x.get('image'):
