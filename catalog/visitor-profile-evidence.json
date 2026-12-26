@@ -17,7 +17,8 @@
     "folk-marrakech",
     "le-douar-m-avenue",
     "the-mix-marrakech",
-    "ikoya-marrakech"
+    "ikoya-marrakech",
+    "lenvers-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -359,6 +360,23 @@
         -8.0032455
       ],
       "geo": "Official named KÔYA map link includes 31.624104,-8.0032455, corroborated rounded 31.6241,-8.0032 with matching official website and Avenue Echouhada address on https://www.moroccobars.com/marrakech/restaurants/koya-restaurant-lounge-chijoye6. Building-level location not surveyed entrance."
+    },
+    "lenvers-marrakech": {
+      "sources": [
+        "https://ra.co/events/2615929",
+        "https://ra.co/events/2607072",
+        "https://ra.co/events/2378411",
+        "https://ra.co/clubs/149982",
+        "https://www.myguidemarrakech.com/nightlife/lenvers",
+        "https://lumentables.com/restaurants/marrakech/lenvers?lang=fr",
+        "https://marocindex.com/marrakech/restaurant/l-envers-electro-bar-marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6383037,
+        -8.0157032
+      ],
+      "geo": "Marocindex named Waze directions https://waze.com/ul?ll=31.6383037%2C-8.0157032&navigate=yes matches MyGuide named 31.638304,-8.015703 and LumenTables named 31.638311,-8.015701. Mapstr named 31.638329,-8.015514 is 18m away. Venue organizer RA exact 29 Rue Ibn Aïcha, corroborated telephone."
     }
   }
 }
