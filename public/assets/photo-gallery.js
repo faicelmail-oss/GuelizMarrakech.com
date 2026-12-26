@@ -36,16 +36,16 @@ function viewer(photos,index,placeName='',origin){
  img.addEventListener('load',layout);dialog.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
  const thisDialog=dialog;dialog.addEventListener('close',()=>{observer?.disconnect();thisDialog.remove();if(dialog===thisDialog){dialog=null;origin?.focus?.()}},{once:true});document.body.append(dialog);paint();if(typeof dialog.showModal==='function'){dialog.showModal();if(typeof ResizeObserver==='function'){observer=new ResizeObserver(layout);observer.observe(figure)}layout();close.focus()}else{dialog.remove();dialog=null;window.location.assign(url(items[i]))}
 }
-function thumbnail(p,items,i,placeName){const a=el('a','gueliz-photo-thumb');a.href=url(p);a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',words.view+' '+(i+1));const img=el('img');img.src=url(p);img.alt=words.photo+' '+(i+1);img.loading='lazy';a.append(img);a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button>0)return;e.preventDefault();viewer(items,i,placeName,a)});return a}
+function thumbnail(p,items,i,placeName,eager=false){const a=el('a','gueliz-photo-thumb');a.href=url(p);a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',words.view+' '+(i+1));const img=el('img');img.loading=eager?'eager':'lazy';img.decoding='async';if(eager)img.fetchPriority='high';img.src=url(p);img.alt=words.photo+' '+(i+1);a.append(img);a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button>0)return;e.preventDefault();viewer(items,i,placeName,a)});return a}
 function reviewPhotos(photos,placeName){const items=list(photos),wrap=el('div','review-published-photos gueliz-review-photo-grid');items.forEach((p,i)=>wrap.append(thumbnail(p,items,i,placeName)));return wrap}
 function render(container,photos,placeName){
  const items=list(photos);container.replaceChildren();if(!items.length)return;
  const owners=items.filter(p=>p.source==='business'),visitors=items.filter(p=>p.source==='visitor'),both=owners.length&&visitors.length;
  let groups=el('div','gueliz-photo-groups'),tabs=el('nav','gueliz-photo-tabs'),selected='all';
- function paint(key){selected=key;groups.replaceChildren();
+ function paint(key){selected=key;groups.replaceChildren();let warm=0;
  const sets=(key==='all'?(owners.length&&visitors.length?[['business',owners],['visitor',visitors]]:owners.length?[['business',owners]]:[['visitor',visitors]]):[[key,key==='business'?owners:visitors]]);
  for(const [kind,ps] of sets){if(!ps.length)continue;const section=el('section','gueliz-photo-group');if(both||kind==='business'){section.append(el('h3','gueliz-photo-group-heading',words[kind]+' · '+ps.length))}
- const grid=el('div','gueliz-photo-grid');ps.forEach((p,i)=>grid.append(thumbnail(p,ps,i,placeName)));section.append(grid);groups.append(section)}
+ const grid=el('div','gueliz-photo-grid');ps.forEach((p,i)=>grid.append(thumbnail(p,ps,i,placeName,warm++<4)));section.append(grid);groups.append(section)}
  for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.dataset.category===selected))}
  if(both){for(const [key,name,n] of [['all',words.all,items.length],['business',words.business,owners.length],['visitor',words.visitor,visitors.length]]){const b=button(name+' · '+n,'gueliz-photo-tab',()=>paint(key));b.dataset.category=key;tabs.append(b)}container.append(tabs)}
  container.append(groups);paint('all');
