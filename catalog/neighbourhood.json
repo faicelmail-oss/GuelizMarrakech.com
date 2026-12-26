@@ -978,6 +978,66 @@
         "الحجز عبر +212 662 55 24 78؛ تحقق من شروط الدخول.",
         "Reservas +212 662 55 24 78; confirma condiciones de entrada."
       ]
+    },
+    "vita-nova": {
+      "name": "Vita Nova Marrakech",
+      "slug": "vita-nova-marrakech",
+      "address": "36 Rue Ibn Aïcha, Guéliz, Marrakech 40000, Maroc",
+      "officialProgramme": "https://www.vita-nova.ma/#menu-31",
+      "practical": [
+        "Réservation : +212 524 42 39 39.",
+        "Reservations: +212 524 42 39 39.",
+        "الحجز عبر +212 524 42 39 39.",
+        "Reservas: +212 524 42 39 39."
+      ]
+    },
+    "table-du-marche": {
+      "name": "La Table du Marché Hivernage",
+      "slug": "la-table-du-marche-hivernage",
+      "address": "Angle avenue Echouhada et rue des Temples, Hivernage, Marrakech 40000, Maroc",
+      "officialProgramme": "https://www.madein.city/marrakech/fr/stories/reveillon-du-nouvel-an-soiree-moulin-rouge-a-la-table-du-marche-lrkutyzo1mjwdjfvnilays79/",
+      "practical": [
+        "Restaurant : +212 524 42 41 09.",
+        "Restaurant: +212 524 42 41 09.",
+        "المطعم: +212 524 42 41 09.",
+        "Restaurante: +212 524 42 41 09."
+      ]
+    },
+    "kechmara": {
+      "name": "MY Kechmara",
+      "slug": "my-kechmara",
+      "address": "3 rue de la Liberté, Guéliz, Marrakech, Maroc",
+      "officialProgramme": "https://www.marrakechbynight.com/en/new-years-eve-2027-marrakech?soiree=nye27-kechmara",
+      "practical": [
+        "Réservation : +212 663 25 97 10.",
+        "Reservations: +212 663 25 97 10.",
+        "الحجز عبر +212 663 25 97 10.",
+        "Reservas: +212 663 25 97 10."
+      ]
+    },
+    "mizaan": {
+      "name": "Mizaan",
+      "slug": "mizaan",
+      "address": "255 avenue Mohammed V, Guéliz–Hivernage, Marrakech",
+      "officialProgramme": "https://www.mizaan-marrakech.com/nye2027",
+      "practical": [
+        "Réservation : +212 524 43 95 60.",
+        "Reservations: +212 524 43 95 60.",
+        "الحجز عبر +212 524 43 95 60.",
+        "Reservas: +212 524 43 95 60."
+      ]
+    },
+    "buddha-bar": {
+      "name": "Buddha-Bar Marrakech",
+      "slug": "buddha-bar-marrakech",
+      "address": "Avenue Prince Moulay Rachid, vers la Ménara, Hivernage, Marrakech 40000, Maroc",
+      "officialProgramme": "https://www.marrakechbynight.com/en/new-years-eve-2027-marrakech?soiree=nye27-buddha-bar-marrakech-circus",
+      "practical": [
+        "Réservation : +212 524 45 93 00.",
+        "Reservations: +212 524 45 93 00.",
+        "الحجز عبر +212 524 45 93 00.",
+        "Reservas: +212 524 45 93 00."
+      ]
     }
   },
   "events": [
@@ -4816,7 +4876,8 @@
         "السعر المعتاد للتذكرة 50 درهماً، أو 20 درهماً لمن هم دون 26 سنة وللمنخرطين. يمكن الشراء من شباك التذاكر؛ تحقق من التعرفة الخاصة بالعرض إن وجدت. قد لا يسمح بالدخول بعد بداية الفيلم.",
         "Entrada habitual: 50 MAD, o 20 MAD para menores de 26 años y socios. Compra en taquilla y comprueba si la sesión tiene una tarifa especial. No se garantiza el acceso una vez iniciada la película."
       ],
-      "officialArtworkUrl": "https://distrib.pyramidefilms.com/images/films/1058/_thumb1/vcfvignette.jpg"
+      "officialArtworkUrl": "https://distrib.pyramidefilms.com/images/films/1058/_thumb1/vcfvignette.jpg",
+      "artworkKind": "still"
     },
     {
       "id": "leila-alaoui-la-cour-des-grands-20270331",
@@ -4965,7 +5026,8 @@
       "reviewed": "2026-12-26",
       "lowPrice": 2500,
       "currency": "MAD",
-      "officialArtworkUrl": "https://loulousmarrakech.com/wp-content/uploads/2026/10/brochure-2.png"
+      "officialArtworkUrl": "https://loulousmarrakech.com/wp-content/uploads/2026/10/brochure-2.png",
+      "artworkKind": "floor_plan"
     },
     {
       "id": "lemma-walid-rahmani-noureddine-rajraji-20261226",
@@ -5169,7 +5231,8 @@
         "سلطان نويل: احتفال الأطفال برأس السنة في موفنبيك مراكش",
         "Sultanoël: Nochevieja infantil en Mövenpick Marrakech"
       ],
-      "officialArtworkUrl": "https://media.visitmarrakech.com/2026/12/movenpick-fetes-evenement-05-galerie-sultanoel-enfants-640.webp"
+      "officialArtworkUrl": "https://media.visitmarrakech.com/2026/12/movenpick-fetes-evenement-05-galerie-sultanoel-enfants-640.webp",
+      "artworkKind": "illustration"
     },
     {
       "id": "movenpick-new-year-brunch-20270101",
@@ -5237,7 +5300,8 @@
         "برانش أول يناير 2027 في مانسو مراكش",
         "Brunch de Año Nuevo en Manso, Marrakech – 1 ene. 2027"
       ],
-      "officialArtworkUrl": "https://m.ahstatic.com/is/image/accorhotels/Marrakech_xxxxxxxx_i122996"
+      "officialArtworkUrl": "https://m.ahstatic.com/is/image/accorhotels/Marrakech_xxxxxxxx_i122996",
+      "artworkKind": "illustration"
     },
     {
       "id": "hajib-on-tour-20270102",
@@ -5843,7 +5907,8 @@
       "organizerName": "Four Seasons Resort Marrakech",
       "lowPrice": 750,
       "currency": "MAD",
-      "officialArtworkUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.949%2C0000-0%2C0000-2051%2C0000-2051%2C0000/publish/content/dam/fourseasons/images/web/MRK/MRK_182_original.jpg"
+      "officialArtworkUrl": "https://www.fourseasons.com/alt/img-opt/~70.1530.949%2C0000-0%2C0000-2051%2C0000-2051%2C0000/publish/content/dam/fourseasons/images/web/MRK/MRK_182_original.jpg",
+      "artworkKind": "illustration"
     },
     {
       "id": "four-seasons-zest-sundown-20261231",
@@ -6120,7 +6185,8 @@
       "startTime": "23:59",
       "endTime": "03:00",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "comptoir-darna-dj-nathabes-20261228",
@@ -6197,7 +6263,8 @@
       "startTime": "23:59",
       "endTime": "03:00",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "yslm-francois-frederic-guy-20270120",
@@ -8105,7 +8172,8 @@
       ],
       "reviewed": "2026-12-26",
       "organizerName": "Four Seasons Resort Marrakech",
-      "officialArtworkUrl": "https://www.fourseasons.com/alt/img-opt/~75.701.166%2C6667-0%2C0000-2666%2C6667-2000%2C0000/publish/content/dam/fourseasons/images/web/MRK/MRK_1794_original.jpg"
+      "officialArtworkUrl": "https://www.fourseasons.com/alt/img-opt/~75.701.166%2C6667-0%2C0000-2666%2C6667-2000%2C0000/publish/content/dam/fourseasons/images/web/MRK/MRK_1794_original.jpg",
+      "artworkKind": "illustration"
     },
     {
       "id": "comptoir-darna-dj-amine-k-20261226",
@@ -8179,7 +8247,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Comptoir Darna",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "comptoir-darna-dj-wahm-20261229",
@@ -8253,7 +8322,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Comptoir Darna",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "comptoir-darna-dj-chicks-luv-us-20261230",
@@ -8327,7 +8397,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Comptoir Darna",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "comptoir-darna-dj-ii-faces-20270101",
@@ -8401,7 +8472,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Comptoir Darna",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "comptoir-darna-dj-jaden-thompson-20270102",
@@ -8475,7 +8547,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Comptoir Darna",
       "discoveryCategory": "nightlife",
-      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png"
+      "officialArtworkUrl": "https://www.comptoirmarrakech.com/storage/sliders/September2026/wf0ZAnxx38LtLRtXCyHj.png",
+      "artworkKind": "illustration"
     },
     {
       "id": "meydene-tchubi-a-gun-show-20270128",
@@ -9105,7 +9178,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/02/Confetti-celebration-packed-nightclub-dance-floor-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "theatro-hangover-20270103",
@@ -9181,7 +9255,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/02/Confetti-celebration-packed-nightclub-dance-floor-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "theatro-i-hate-mondays-20270104",
@@ -9257,7 +9332,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/02/Confetti-celebration-packed-nightclub-dance-floor-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "theatro-ladies-night-20270105",
@@ -9333,7 +9409,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/01/nightclub_performer_colorful_costume_led_screens-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "theatro-dont-believe-the-hype-20270106",
@@ -9409,7 +9486,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/02/Confetti-celebration-packed-nightclub-dance-floor-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "theatro-smashed-20270107",
@@ -9485,7 +9563,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/02/Confetti-celebration-packed-nightclub-dance-floor-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "theatro-scandalicious-20270109",
@@ -9561,7 +9640,8 @@
       "reviewed": "2026-12-26",
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/01/nightclub_performer_colorful_costume_led_screens-scaled.jpg",
-      "discoveryCategory": "nightlife"
+      "discoveryCategory": "nightlife",
+      "artworkKind": "illustration"
     },
     {
       "id": "ofrenchy-nye-2027",
@@ -10188,7 +10268,8 @@
             "Menú de Nochevieja"
           ]
         }
-      ]
+      ],
+      "artworkKind": "illustration"
     },
     {
       "id": "folk-nye-2027",
@@ -10413,7 +10494,8 @@
       "reviewed": "2026-12-26",
       "discoveryCategory": "food",
       "lowPrice": 850,
-      "currency": "MAD"
+      "currency": "MAD",
+      "artworkKind": "illustration"
     },
     {
       "id": "the-mix-nye-2027",
@@ -10478,7 +10560,8 @@
       "officialArtworkUrl": "https://www.mixmarrakech.com/wp-content/uploads/2025/10/NYE2025_Restaurant-The-Mix-Marrakech-Girls--232x300.webp",
       "organizerName": "The Mix Marrakech",
       "reviewed": "2026-12-26",
-      "discoveryCategory": "food"
+      "discoveryCategory": "food",
+      "artworkKind": "illustration"
     },
     {
       "id": "ikoya-nye-2027",
@@ -10891,6 +10974,394 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kechmara-nye-2027",
+      "venue": "kechmara",
+      "title": [
+        "Réveillon 2027 sur le rooftop de Kechmara",
+        "New Year’s Eve 2027 on Kechmara’s rooftop",
+        "رأس السنة 2027 على سطح كيشمارا",
+        "Nochevieja 2027 en la azotea de Kechmara"
+      ],
+      "artist": [
+        "Dîner de fête et DJ",
+        "Festive dinner and DJ",
+        "عشاء احتفالي ودي جي",
+        "Cena festiva y DJ"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [
+        "rooftop",
+        "dj"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://mykechmara-rooftop.com/book/",
+      "description": [
+        "Menu de fête à 950 MAD, coupe de champagne incluse et DJ du dîner jusque tard dans la nuit. Acompte de 475 MAD.",
+        "MAD 950 festive menu with a welcome glass of champagne and DJ through the evening. MAD 475 deposit.",
+        "قائمة احتفالية بـ950 درهماً مع كأس شامبانيا ودي جي طوال السهرة. عربون 475 درهماً.",
+        "Menú festivo a 950 MAD con copa de champán de bienvenida y DJ durante la velada. Depósito de 475 MAD."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu enchaîne amuse-bouches, saumon gravlax ou foie gras, puis Saint-Jacques grillées ou vol-au-vent de canard, et sorbet citron-vodka. Au choix : filet de bœuf Rossini, magret à l’orange, demi-homard ou pizza à la truffe. Deux bûches maison sont proposées, pistache ou praliné.",
+            "Le flyer du restaurant indique 950 MAD TTC par personne, avec coupe de champagne ; autres boissons en supplément. Un DJ anime le rooftop du dîner jusqu’à la fin de la soirée.",
+            "L’acompte de réservation est de 50 %, soit 475 MAD par personne. Le flyer ne précise pas l’heure d’arrivée ; contactez le restaurant au +212 663 25 97 10."
+          ],
+          [
+            "The menu starts with small bites, gravlax or foie gras, then grilled scallops or duck vol-au-vent and lemon-vodka sorbet. Choose Rossini beef, orange duck, half lobster or truffle pizza. Housemade pistachio or praline yule logs finish the menu.",
+            "The restaurant flyer lists MAD 950 per person including tax and a welcome glass of champagne; other drinks are extra. A DJ accompanies the rooftop dinner into the night.",
+            "The booking deposit is 50%, or MAD 475 per person. The flyer does not give an exact arrival time; contact +212 663 25 97 10."
+          ],
+          [
+            "تبدأ القائمة بمقبلات صغيرة ثم سلمون gravlax أو كبد الأوز، وبعدها محار سان جاك مشوي أو فولوڤان البط وسوربيه الليمون والفودكا. الأطباق الرئيسية تشمل فيليه روسيني أو بط بالبرتقال أو نصف كركند أو بيتزا بالكمأة. التحلية بوش بالفستق أو البراليني.",
+            "يحدد ملصق المطعم السعر بـ950 درهماً شاملاً الضريبة وكأس شامبانيا، وتدفع باقي المشروبات على حدة. يرافق الدي جي عشاء السطح حتى وقت متأخر.",
+            "عربون 50% أي 475 درهماً للشخص. لم يحدد الملصق ساعة الوصول؛ تواصل مع +212 663 25 97 10."
+          ],
+          [
+            "El menú comienza con aperitivos, gravlax o foie gras, vieiras a la parrilla o volován de pato y sorbete de limón y vodka. A elegir: solomillo Rossini, pato a la naranja, media langosta o pizza de trufa. Tronco casero de pistacho o praliné de postre.",
+            "El cartel del restaurante indica 950 MAD por persona, impuestos y copa de champán incluidos; otras bebidas aparte. Un DJ acompaña la cena en la azotea hasta entrada la noche.",
+            "Se requiere depósito del 50%, 475 MAD por persona. El cartel no indica hora exacta de llegada; llama al +212 663 25 97 10."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.marrakechbynight.com/en/new-years-eve-2027-marrakech?soiree=nye27-kechmara",
+        "https://mykechmara-rooftop.com/",
+        "https://www.marrakechbynight.com/assets/home/reveillon27/dec15-kechmara-1-983bed3a8156.jpg"
+      ],
+      "officialArtworkUrl": "https://www.marrakechbynight.com/assets/home/reveillon27/dec15-kechmara-1-983bed3a8156.jpg",
+      "organizerName": "MY Kechmara",
+      "reviewed": "2026-12-26",
+      "lowPrice": 950,
+      "currency": "MAD"
+    },
+    {
+      "id": "mizaan-nye-2027",
+      "venue": "mizaan",
+      "title": [
+        "Réveillon 2027 en quatre actes chez Mizaan",
+        "Mizaan New Year’s Eve 2027: four-act dinner",
+        "رأس السنة 2027 في ميزان: عشاء بأربع مراحل",
+        "Nochevieja 2027 en Mizaan: cena en cuatro actos"
+      ],
+      "artist": [
+        "Joel Holmes, live band et DJ",
+        "Joel Holmes, live band and DJ",
+        "Joel Holmes وفرقة موسيقية ودي جي",
+        "Joel Holmes, música en directo y DJ"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [
+        "dinner_show",
+        "live_music",
+        "dj"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://book.eat-now.io/fr/mizaan/experience/cmwfdldvx000507l1v1kb2ju0",
+      "description": [
+        "Le chef Abdel Alaoui signe un menu à 2 300 MAD ; service unique à 20 h, groupe de Joel Holmes et DJ. Dès 18 ans, deux convives minimum.",
+        "Chef Abdel Alaoui’s MAD 2,300 menu, one seating at 8 pm, Joel Holmes and his band plus DJ. Ages 18+, minimum two guests.",
+        "قائمة الشيف عبد العليوي بـ2300 درهم؛ موعد موحد في 20:00، فرقة Joel Holmes ودي جي. للبالغين 18 سنة فما فوق، شخصان على الأقل.",
+        "Menú del chef Abdel Alaoui a 2.300 MAD, servicio único a las 20:00, Joel Holmes con su banda y DJ. Mayores de 18, mínimo dos personas."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu présente œuf beldi et raviole à la truffe, puis tartare de thon rouge, homard et foie gras, rfissa de caille croustillante et filet de bœuf au kadaïf. Agrumes pochés et dessert au chocolat terminent le dîner ; une option végétarienne est annoncée sur demande par la presse locale.",
+            "Le site officiel annonce le groupe de Joel Holmes, un DJ et une soirée de 20 h à 3 h le lendemain. Une coupe de champagne à minuit est indiquée dans le programme détaillé publié par My Little Kech.",
+            "Réservation obligatoire via EatNow, deux personnes minimum, 18 ans et plus. Paiement intégral de 2 300 MAD par personne, non remboursable. Confirmez les boissons et le menu végétarien au moment de réserver."
+          ],
+          [
+            "The menu features a beldi egg and truffle ravioli, red tuna tartare, lobster and foie gras, crisp quail rfissa and beef fillet in kadaif. Poached citrus and chocolate finish the meal; local press lists a vegetarian option on request.",
+            "The official site lists Joel Holmes and his band plus a DJ, from 8 pm to 3 am the following morning. My Little Kech’s detailed program lists a glass of champagne at midnight.",
+            "Book through EatNow, minimum two guests, ages 18+. Full MAD 2,300 payment per person is nonrefundable. Confirm drink inclusions and vegetarian options when booking."
+          ],
+          [
+            "تشمل القائمة بيضة بلدية ورافيولي بالكمأة ثم تارتار التونة الحمراء والكركند وكبد الأوز ورفيسة السمان المقرمشة وفيليه البقر بالكنافة. تختتم بالحمضيات المطهية والشوكولاتة؛ تشير الصحافة المحلية إلى إمكانية طلب قائمة نباتية.",
+            "يعلن الموقع الرسمي فرقة Joel Holmes ودي جي من الثامنة مساء إلى الثالثة صباحاً. يذكر برنامج My Little Kech كأس شامبانيا عند منتصف الليل.",
+            "الحجز عبر EatNow لشخصين على الأقل وللبالغين من 18 سنة. يدفع المبلغ كاملاً 2300 درهم للشخص دون استرداد. أكد المشروبات والقائمة النباتية عند الحجز."
+          ],
+          [
+            "La carta incluye huevo beldi y ravioli de trufa, tartar de atún rojo, langosta y foie gras, rfissa crujiente de codorniz y solomillo de ternera con kadaif. Termina con cítricos pochados y chocolate; la prensa local anuncia opción vegetariana bajo petición.",
+            "La web oficial anuncia a Joel Holmes con su banda y DJ, de 20:00 a 3:00. El programa detallado de My Little Kech indica una copa de champán a medianoche.",
+            "Reserva en EatNow, mínimo dos personas y mayores de 18. El pago completo de 2.300 MAD por persona no es reembolsable. Confirma bebidas y opción vegetariana al reservar."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.mizaan-marrakech.com/nye2027",
+        "https://book.eat-now.io/fr/mizaan/experience/cmwfdldvx000507l1v1kb2ju0",
+        "https://mylittlekech.com/reveillon-nouvel-an-mizaan-marrakech/",
+        "https://files.eat-now.io/products/mizaan-1796225416947-603036-1212c114f64a6672.jpg"
+      ],
+      "officialArtworkUrl": "https://files.eat-now.io/products/mizaan-1796225416947-603036-1212c114f64a6672.jpg",
+      "organizerName": "Mizaan",
+      "reviewed": "2026-12-26",
+      "startTime": "20:00",
+      "endTime": "03:00",
+      "lowPrice": 2300,
+      "currency": "MAD",
+      "detailLinks": [
+        {
+          "url": "https://www.mizaan-marrakech.com/nye2027",
+          "label": [
+            "Menu officiel en quatre actes",
+            "Official four-act menu",
+            "القائمة الرسمية بأربع مراحل",
+            "Menú oficial en cuatro actos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buddha-bar-midnight-circus-2027",
+      "venue": "buddha-bar",
+      "title": [
+        "Midnight Circus : réveillon 2027 au Buddha-Bar",
+        "Midnight Circus: New Year’s Eve 2027 at Buddha-Bar",
+        "Midnight Circus: رأس السنة 2027 في بودا بار",
+        "Midnight Circus: Nochevieja 2027 en Buddha-Bar"
+      ],
+      "artist": [
+        "Dîner-spectacle sur le thème du cirque",
+        "Circus-themed dinner show",
+        "عشاء وعروض بطابع السيرك",
+        "Cena con espectáculo de circo"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [
+        "dinner_show"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.buddhabar.com/en/restaurants/buddha-bar-marrakech/",
+      "description": [
+        "Le 31 décembre, Buddha-Bar Marrakech propose un dîner-spectacle inspiré du cirque avec acrobaties et performances costumées.",
+        "On December 31, Buddha-Bar Marrakech hosts a circus-themed dinner show with acrobatic and costumed performances.",
+        "ليلة 31 دجنبر يقدم بودا بار مراكش عشاءً وعروضاً مستوحاة من السيرك مع ألعاب بهلوانية وأزياء استعراضية.",
+        "El 31 de diciembre Buddha-Bar Marrakech ofrece cena inspirada en el circo con acrobacias y actuaciones en vestuario."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le dîner Midnight Circus se tient au Buddha-Bar de l’Hivernage, avenue Prince Moulay Rachid. Le restaurant associe habituellement cuisine fusion asiatique, bar à cocktails et spectacles. La soirée spéciale a pour thème les arts du cirque et le cabaret.",
+            "L’affiche promotionnelle nomme la soirée du 31 décembre et deux numéros pour réserver : +212 666 77 39 32 et +212 666 29 95 65. Elle ne publie ni prix ni menu complet ni heure d’entrée.",
+            "Consultez le restaurant avant de réserver pour connaître les formules, l’heure d’arrivée et le prix. Ne confondez pas ce programme de Marrakech avec celui des autres Buddha-Bar."
+          ],
+          [
+            "Midnight Circus takes place at Buddha-Bar in Hivernage on Avenue Prince Moulay Rachid. The restaurant usually combines Asian fusion cuisine, cocktails and shows. The special program is themed around circus arts and cabaret.",
+            "The promotional flyer dates the event to December 31 and lists two reservation numbers: +212 666 77 39 32 and +212 666 29 95 65. It does not publish an admission price, full menu or arrival time.",
+            "Contact the restaurant for packages, timing and price before booking. This is the Marrakech program, not another Buddha-Bar location’s menu."
+          ],
+          [
+            "يقام Midnight Circus في بودا بار بالحي الشتوي، شارع الأمير مولاي رشيد. يقدم المطعم عادة مطبخاً آسيوياً مدمجاً وكوكتيلات وعروضاً، وتتميز السهرة بطابع السيرك والكاباريه.",
+            "يحدد الملصق تاريخ 31 دجنبر مع رقمين للحجز: +212 666 77 39 32 و+212 666 29 95 65. لا يذكر السعر أو القائمة الكاملة أو وقت الدخول.",
+            "تواصل مع المطعم لمعرفة العروض المتاحة والتوقيت والسعر قبل الحجز. هذا هو برنامج مراكش وليس قائمة فرع آخر."
+          ],
+          [
+            "Midnight Circus se celebra en Buddha-Bar, en avenida Prince Moulay Rachid, Hivernage. Su oferta habitual reúne cocina fusión asiática, cócteles y espectáculos. La velada especial se inspira en el circo y el cabaret.",
+            "El cartel promocional fecha el evento el 31 de diciembre e indica dos teléfonos: +212 666 77 39 32 y +212 666 29 95 65. No publica precio de entrada, menú completo ni hora de llegada.",
+            "Consulta al restaurante los paquetes, horario y precio antes de reservar. Este es el programa de Marrakech, no el menú de otro Buddha-Bar."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.marrakechbynight.com/en/new-years-eve-2027-marrakech?soiree=nye27-buddha-bar-marrakech-circus",
+        "https://www.buddhabar.com/en/restaurants/buddha-bar-marrakech/",
+        "https://www.findglocal.com/MA/Marrakesh/1597849690476242/Buddha-Bar-Marrakech",
+        "https://www.marrakechbynight.com/assets/home/reveillon27/nye-15-buddha-bar-marrakech-circus-1-58a62c81f23e.jpg"
+      ],
+      "officialArtworkUrl": "https://www.marrakechbynight.com/assets/home/reveillon27/nye-15-buddha-bar-marrakech-circus-1-58a62c81f23e.jpg",
+      "organizerName": "Buddha-Bar Marrakech",
+      "reviewed": "2026-12-26"
+    },
+    {
+      "id": "vita-nova-nye-2027",
+      "venue": "vita-nova",
+      "title": [
+        "Réveillon italien 2027 chez Vita Nova",
+        "Italian New Year’s Eve 2027 at Vita Nova",
+        "رأس السنة 2027 على الطريقة الإيطالية في فيتا نوفا",
+        "Nochevieja italiana 2027 en Vita Nova"
+      ],
+      "artist": [
+        "Dîner à la carte ou menu complet",
+        "À la carte dinner or full menu",
+        "عشاء حسب الطلب أو قائمة كاملة",
+        "Cena a la carta o menú completo"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.vita-nova.ma/#menu-31",
+      "description": [
+        "Le 31 décembre, choisissez à la carte ou la formule entrée-plat-dessert à 700 MAD avec animation musicale et cotillons.",
+        "On December 31, choose à la carte or a MAD 700 starter, main and dessert menu with music and party favors.",
+        "ليلة 31 دجنبر اختر حسب الطلب أو قائمة مقبل وطبق وتحلية بـ700 درهم مع أجواء موسيقية.",
+        "El 31 de diciembre elige a la carta o menú de entrante, principal y postre a 700 MAD con música y cotillón."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "La carte de fête propose antipasti, carpaccio de bœuf truffé, tartare de saumon ou pizza ; puis tagliolini à la truffe noire, linguine aux crevettes, lotte, saint-pierre, canard ou filet de bœuf. En dessert, tiramisu royal, babà au rhum ou panettone au sabayon.",
+            "Au choix : menu entrée-plat-dessert à 700 MAD ou plats à la carte, entrées 200–300 MAD, plats 400–450 MAD et desserts 200 MAD selon le menu diffusé par le restaurant. Animation musicale et cotillons.",
+            "Réservez au +212 524 42 39 39 ou +212 648 41 38 02. Le site du restaurant propose également sa carte habituelle et un lien de réservation. Confirmez l’heure et les boissons."
+          ],
+          [
+            "The festive menu includes antipasti, truffled beef carpaccio, salmon tartare or pizza, then black truffle tagliolini, prawn linguine, monkfish, John Dory, duck or beef fillet. Dessert choices are tiramisu, rum baba or panettone with zabaglione.",
+            "Choose the MAD 700 starter-main-dessert package or à la carte dishes: starters MAD 200–300, main courses MAD 400–450, desserts MAD 200, according to the restaurant’s published menu. Music and party favors are listed.",
+            "Reserve at +212 524 42 39 39 or +212 648 41 38 02. The official site links its regular menu and booking. Confirm arrival time and drinks."
+          ],
+          [
+            "تشمل القائمة المقبلات الإيطالية وكارباتشيو البقر بالكمأة وتارتار السلمون أو البيتزا، ثم تاليوليني بالكمأة السوداء أو لينغويني بالقمرون وأسماك أو بط أو فيليه البقر. التحلية تيراميسو أو بابا بالروم أو بانيتوني بالسابايون.",
+            "يمكن اختيار القائمة الكاملة بـ700 درهم أو حسب الطلب: المقبلات 200–300، الأطباق الرئيسية 400–450 والتحلية 200 درهم حسب الملصق. وتشمل السهرة أجواء موسيقية وزينة احتفالية.",
+            "الحجز عبر +212 524 42 39 39 أو +212 648 41 38 02. يوفر الموقع الرسمي القائمة العادية ورابط الحجز. أكد التوقيت والمشروبات."
+          ],
+          [
+            "La carta festiva incluye antipasti, carpaccio de ternera con trufa, tartar de salmón o pizza; luego tagliolini con trufa negra, linguine de gambas, rape, gallo de San Pedro, pato o solomillo. De postre, tiramisú, babá al ron o panettone con sabayón.",
+            "Menú de entrante, principal y postre a 700 MAD o a la carta: entrantes 200–300 MAD, principales 400–450 y postres 200 MAD según el cartel del restaurante. Música y cotillón.",
+            "Reserva por +212 524 42 39 39 o +212 648 41 38 02. La web oficial enlaza la carta habitual y reservas. Confirma horario y bebidas."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.foodyas.com/MA/Gueliz/1503540983259265/VITA-NOVA",
+        "https://www.vita-nova.ma/",
+        "https://vivre-marrakech.com/cuisine-marocaine-marrakech/specialite-recettes-marocaine/fetes-de-fin-d-annee-vita-nova-marrakech/",
+        "https://img5.foodyas.com/200/528/1568249342005283.jpg"
+      ],
+      "officialArtworkUrl": "https://img5.foodyas.com/200/528/1568249342005283.jpg",
+      "organizerName": "Vita Nova Marrakech",
+      "reviewed": "2026-12-26",
+      "detailLinks": [
+        {
+          "url": "https://img5.foodyas.com/200/528/1568249342005283.jpg",
+          "label": [
+            "Carte spéciale du 31 décembre",
+            "December 31 special menu",
+            "قائمة 31 دجنبر",
+            "Carta especial del 31 de diciembre"
+          ]
+        }
+      ],
+      "artworkKind": "menu"
+    },
+    {
+      "id": "table-du-marche-moulin-rouge-2027",
+      "venue": "table-du-marche",
+      "title": [
+        "Réveillon Moulin Rouge 2027 à La Table du Marché",
+        "Moulin Rouge New Year’s Eve at La Table du Marché",
+        "رأس السنة 2027 بطابع مولان روج في لا تابل دو مارشي",
+        "Nochevieja Moulin Rouge en La Table du Marché"
+      ],
+      "artist": [
+        "Dîner de gala, cabaret, live et DJ",
+        "Gala dinner, cabaret, live music and DJ",
+        "عشاء احتفالي وكاباريه وموسيقى حية ودي جي",
+        "Cena de gala, cabaré, música en directo y DJ"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [
+        "dinner_show",
+        "live_music",
+        "dj"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
+      "description": [
+        "Dîner en six services, French Cancan, saxophone, revue de cabaret et DJ. La presse locale indique 3 500 MAD par personne hors boissons.",
+        "Six-course dinner, French Cancan, saxophone, cabaret revue and DJ. Local press lists MAD 3,500 per person excluding drinks.",
+        "عشاء بست مراحل وكانكان فرنسي وساكسفون وعروض كاباريه ودي جي. السعر المنشور في الصحافة 3500 درهم للشخص دون المشروبات.",
+        "Cena de seis pasos, cancán francés, saxofón, revista de cabaré y DJ. La prensa local indica 3.500 MAD por persona sin bebidas."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "La carte publiée propose Saint-Jacques au parmesan, raviole de crevette royale, turbot rôti, sorbet citron vert, bœuf Wellington au foie gras et dessert chocolat-vanille. Une formule enfant est annoncée avec vol-au-vent, burger et dessert ; prix enfant non confirmé.",
+            "Les médias locaux décrivent une soirée de 20 h à 2 h, autour du cabaret parisien, avec saxophone, groupe, danse et DJ. Tarif annoncé 3 500 MAD hors boissons. La photo liée illustre le thème du cabaret dans la presse, ce n’est pas une affiche datée du lieu.",
+            "Réservation auprès du restaurant au +212 524 42 41 09 ou au numéro de la soirée +212 676 82 24 19. Confirmez horaires, prix et disponibilité directement."
+          ],
+          [
+            "The published menu features Parmesan scallops, open king-prawn ravioli, roasted turbot, lime sorbet, beef Wellington with foie gras and chocolate-vanilla dessert. A children’s menu is described with vol-au-vent, burger and dessert; its price is unconfirmed.",
+            "Local media describe a Paris cabaret-themed evening from 8 pm to 2 am, with saxophone, live band, dance and DJ. Reported price is MAD 3,500 excluding drinks. The linked photograph illustrates the cabaret theme in the press; it is not a dated venue flyer.",
+            "Contact +212 524 42 41 09 or the event number +212 676 82 24 19. Confirm timing, price and availability directly."
+          ],
+          [
+            "تشمل القائمة المنشورة محار سان جاك بالبارميزان ورافيولي القمرون الملكي وسمك التربوت المشوي وسوربيه الليمون الأخضر وبيف ويلينغتون بكبد الأوز وتحلية الشوكولاتة والفانيليا. تذكر قائمة للأطفال مع فولوڤان وبرغر وتحلية دون تأكيد السعر.",
+            "تصف الصحافة سهرة بطابع الكاباريه الباريسي من 20:00 إلى 02:00 مع ساكسفون وفرقة ورقص ودي جي، بسعر 3500 درهم دون المشروبات. الصورة المرتبطة توضيحية من الصحافة وليست ملصقاً مؤرخاً للمطعم.",
+            "الحجز عبر +212 524 42 41 09 أو رقم السهرة +212 676 82 24 19. تحقق مباشرة من الوقت والسعر والتوفر."
+          ],
+          [
+            "La carta publicada reúne vieiras con parmesano, ravioli abierto de langostino, rodaballo asado, sorbete de lima, ternera Wellington con foie gras y postre de chocolate y vainilla. Se anuncia un menú infantil de volován, hamburguesa y postre, sin precio confirmado.",
+            "Los medios locales describen una velada de cabaré parisino de 20:00 a 2:00, con saxofón, banda, baile y DJ. Precio anunciado 3.500 MAD sin bebidas. La imagen enlazada ilustra el tema en la prensa, no es un cartel fechado del local.",
+            "Reserva por +212 524 42 41 09 o el número del evento +212 676 82 24 19. Confirma horario, precio y disponibilidad directamente."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.madein.city/marrakech/fr/stories/reveillon-du-nouvel-an-soiree-moulin-rouge-a-la-table-du-marche-lrkutyzo1mjwdjfvnilays79/",
+        "https://mylittlekech.com/reveillon-nouvel-an-la-table-du-marche-marrakech/",
+        "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
+        "https://mylittlekech.com/wp-content/uploads/2022/12/Reveillon-La-Table-du-Marche-Marrakech.png"
+      ],
+      "officialArtworkUrl": "https://mylittlekech.com/wp-content/uploads/2022/12/Reveillon-La-Table-du-Marche-Marrakech.png",
+      "organizerName": "La Table du Marché Hivernage",
+      "reviewed": "2026-12-26",
+      "detailLinks": [
+        {
+          "url": "https://www.madein.city/marrakech/fr/stories/reveillon-du-nouvel-an-soiree-moulin-rouge-a-la-table-du-marche-lrkutyzo1mjwdjfvnilays79/",
+          "label": [
+            "Menu publié et programme",
+            "Published menu and program",
+            "القائمة والبرنامج المنشوران",
+            "Menú y programa publicados"
+          ]
+        }
+      ],
+      "artworkKind": "illustration"
     }
   ],
   "sources": [

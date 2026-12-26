@@ -270,7 +270,7 @@ UI=[['Voir la fiche','Itinéraire','Partager','Carte','Adresses','Sur la carte',
 ['Ver ficha','Cómo llegar','Compartir','Mapa','Direcciones','En el mapa','Lugares de Marrakech','Las direcciones sin posición verificada figuran abajo.','Elegir un lugar','Mapa de establecimientos','Buscar nombre o calle','Enlace copiado','Ficha','Todas las categorías','Categoría sin confirmar']]
 # Facets only use the published category or positively stated, reviewed services.
 CUISINES={'australian':['Australienne','Australian','أسترالية','Australiana'],'moroccan':['Marocaine','Moroccan','مغربية','Marroquí'],'french':['Française','French','فرنسية','Francesa'],'italian':['Italienne','Italian','إيطالية','Italiana'],'fusion':['Fusion & internationale','Fusion & international','عالمية ودمج المطابخ','Fusión e internacional'],'mediterranean':['Méditerranéenne','Mediterranean','متوسطية','Mediterránea']}
-CUISINES.update({'portuguese':['Portugaise','Portuguese','برتغالية','Portuguesa'],'lebanese':['Libanaise','Lebanese','لبنانية','Libanesa'],'spanish':['Espagnole','Spanish','إسبانية','Española'],'japanese':['Japonaise','Japanese','يابانية','Japonesa'],'turkish':['Turque','Turkish','تركية','Turca'],'vietnamese':['Vietnamienne','Vietnamese','فيتنامية','Vietnamita']})
+CUISINES.update({'asian':['Asiatique','Asian','آسيوية','Asiática'],'thai':['Thaïlandaise','Thai','تايلاندية','Tailandesa'],'portuguese':['Portugaise','Portuguese','برتغالية','Portuguesa'],'lebanese':['Libanaise','Lebanese','لبنانية','Libanesa'],'spanish':['Espagnole','Spanish','إسبانية','Española'],'japanese':['Japonaise','Japanese','يابانية','Japonesa'],'turkish':['Turque','Turkish','تركية','Turca'],'vietnamese':['Vietnamienne','Vietnamese','فيتنامية','Vietnamita']})
 FEATURES={
  'terrace':['Terrasse','Terrace','تراس','Terraza'],
  'vegetarian':['Options végétariennes','Vegetarian options','خيارات نباتية','Opciones vegetarianas'],
@@ -311,7 +311,7 @@ def row_facets(d):
  features.extend(DECISIONS['verifiedFeatures'].get(d['slug'],[]))
  # Existing hotel parking text distinguishes street, nearby and private: only confirmed on-site matches.
  if d['category']=='hotel' and d['slug'] not in {'radisson-blu-marrakech-carre-eden','ayasuites','hotel-et-appart-hotel-les-ambassadeurs-marrakech'}:features=[x for x in features if x!='parking']
- return list(dict.fromkeys(cuisines)),list(dict.fromkeys(features))
+ return list(dict.fromkeys('fusion' if x=='international' else x for x in cuisines)),list(dict.fromkeys(features))
 def category_data(j,items):
  rows=[]
  for d in items:

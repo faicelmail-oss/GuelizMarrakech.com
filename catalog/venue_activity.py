@@ -4,6 +4,7 @@ from collections import defaultdict
 from datetime import datetime,date,time,timedelta
 from zoneinfo import ZoneInfo
 from section_routes import eventpaths,storypaths
+from local_updates import artwork_link_label
 ZONE=ZoneInfo('Africa/Casablanca')
 HEAD=['Au programme','What’s on here','البرنامج الحالي','Próximamente']
 NEWS=['Actualité du lieu','Venue news','أخبار المكان','Novedades del lugar']
@@ -45,7 +46,7 @@ def build(root,origin,read,write,data,new,graph,setgraph):
                 illustration=f'<span class="venue-art-caption">{esc(["Photo du lieu","Venue photo","صورة المكان","Foto del local"][j])}</span>' if x.get('imageIllustrative') and img else ''
                 poster=''
                 if not img and x.get('officialArtworkUrl'):
-                    label=['Visuel officiel','Official artwork','الصورة الرسمية','Imagen oficial'][j]
+                    label=artwork_link_label(x,j)
                     poster=f'<a class="venue-official-poster" href="{esc(x["officialArtworkUrl"])}" target="_blank" rel="noopener noreferrer">{esc(label)}</a>'
                 items.append(f'<li data-venue-expiry="{end_at(x).isoformat()}"><a class="venue-activity-link" href="{esc(dest)}">{img}<span><span class="venue-event-date">{show_date(x)}</span><strong>{esc(title)}</strong>{illustration}<span class="venue-detail-label">{esc(ALL[j])}</span></span></a>{poster}</li>')
                 links.append({'@id':origin+eventpaths(x)[0]+'#event'})

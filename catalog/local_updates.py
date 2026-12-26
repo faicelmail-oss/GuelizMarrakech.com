@@ -101,7 +101,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    additional=f'<section class="event-expect"><h2>{esc(title2)}</h2>{explanation}</section>' if explanation else ''
    poster=''
    if x.get('officialArtworkUrl') and not x.get('image'):
-    label=['Voir le visuel officiel','View the official artwork','عرض الصورة الرسمية','Ver la imagen oficial'][j]
+    label=artwork_link_label(x,j,True)
     poster='<nav class="nh-links event-official-poster"><a href="'+esc(x['officialArtworkUrl'])+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a></nav>'
    body=header(j,title,desc)+poster+artwork(x.get("image"),pick(x.get("imageAlt",title),j),feature=True)+(f'<p class="nh-note">{esc(pick(x["imageAlt"],j))}</p>' if x.get("imageIllustrative") else "")+additional+f'<section class="nh-story event-plan"><h2>{esc(["Préparer votre visite","Plan your visit","خطط لزيارتك","Planifica tu visita"][j])}</h2><dl class="event-facts">{facts}</dl><p>{esc(x.get("practical",v["practical"])[j])}</p><nav class="nh-links"><a href="{venue_url(j,v)}">{esc(VISIT[j])}</a><a href="{esc(x["url"])}" rel="noopener noreferrer">{booking}</a></nav></section><nav class="nh-bottom"><a href="{h}">{esc(ALL[j])}</a></nav>' 
    related_news=next((a0 for a0 in articles if a0.get('event')==x['id']),None)
@@ -185,3 +185,16 @@ def news_sitemap(root,origin,entries):
  ET.ElementTree(node).write(root/'public/news-sitemap.xml',encoding='utf-8',xml_declaration=True)
  # Empty news feeds are valid once the recent publication window has passed; regular sitemap retains articles.
  with (root/'public/robots.txt').open('a') as f:f.write('Sitemap: '+origin+'/news-sitemap.xml\n')
+
+def artwork_link_label(x,j,detail=False):
+    labels={
+        'illustration':['Visuel d’illustration','Illustrative visual','صورة توضيحية','Imagen ilustrativa'],
+        'still':['Image du film','Film still','لقطة من الفيلم','Fotograma'],
+        'floor_plan':['Plan de salle','Seating plan','مخطط القاعة','Plano de sala'],
+        'menu':['Menu publié','Published menu','القائمة المنشورة','Menú publicado'],
+        'poster':['Visuel officiel','Official artwork','الصورة الرسمية','Imagen oficial']
+    }
+    kind=x.get('artworkKind','poster')
+    if kind not in labels:raise ValueError(f'Invalid artwork kind: {kind}')
+    if detail and kind=='poster':return ['Voir le visuel officiel','View the official artwork','عرض الصورة الرسمية','Ver la imagen oficial'][j]
+    return labels[kind][j]

@@ -18,7 +18,9 @@
     "le-douar-m-avenue",
     "the-mix-marrakech",
     "ikoya-marrakech",
-    "lenvers-marrakech"
+    "lenvers-marrakech",
+    "vita-nova-marrakech",
+    "la-table-du-marche-hivernage"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -377,6 +379,36 @@
         -8.0157032
       ],
       "geo": "Marocindex named Waze directions https://waze.com/ul?ll=31.6383037%2C-8.0157032&navigate=yes matches MyGuide named 31.638304,-8.015703 and LumenTables named 31.638311,-8.015701. Mapstr named 31.638329,-8.015514 is 18m away. Venue organizer RA exact 29 Rue Ibn Aïcha, corroborated telephone."
+    },
+    "vita-nova-marrakech": {
+      "sources": [
+        "https://www.vita-nova.ma/",
+        "https://www.foodyas.com/MA/Gueliz/1503540983259265/VITA-NOVA",
+        "https://vivre-marrakech.com/cuisine-marocaine-marrakech/specialite-recettes-marocaine/fetes-de-fin-d-annee-vita-nova-marrakech/",
+        "https://marocindex.com/marrakech/restaurant/vita-nova",
+        "https://lumentables.com/restaurants/marrakech/vita-nova?lang=fr"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6380826,
+        -8.0134884
+      ],
+      "geo": "Named Marocindex Waze directions https://waze.com/ul?ll=31.6380826%2C-8.0134884&navigate=yes matches LumenTables named point 31.638083,-8.013488, both 36 Rue Ibn Aïcha and official phone."
+    },
+    "la-table-du-marche-hivernage": {
+      "sources": [
+        "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
+        "https://www.madein.city/marrakech/fr/stories/reveillon-du-nouvel-an-soiree-moulin-rouge-a-la-table-du-marche-lrkutyzo1mjwdjfvnilays79/",
+        "https://mylittlekech.com/reveillon-nouvel-an-la-table-du-marche-marrakech/",
+        "https://mapstr.com/place/Jir0GjCPbjg/la-table-du-marche-marrakech-restaurant-brunch-hotel-cafe-bonne_ambiance",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/table-du-marche?to=place.ChIJl9Muyljurw0RMu_BecCrr7k"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6222128,
+        -8.0014807
+      ],
+      "geo": "Actual named reservation article direction 31.6222128,-8.0014807 and named Mapstr Apple link 31.6221968,-8.00146 match within 3m. Official site confirms hotel intersection and phone. Restaurant entrance differs from existing hotel marker."
     }
   }
 }
