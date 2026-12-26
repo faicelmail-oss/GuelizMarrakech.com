@@ -774,6 +774,30 @@
         "الحجز عبر الإنترنت واختيار أحد المواعيد المتاحة.",
         "Reserva en línea y elige una hora disponible."
       ]
+    },
+    "little-italy-marrakech": {
+      "name": "Little Italy Marrakech",
+      "slug": "little-italy-marrakech",
+      "address": "48 rue Mohamed el Beqal, Villa Biaritz, Guéliz, Marrakech",
+      "officialProgramme": "https://littleitalymarrakech.com/reveillon-nouvel-an/",
+      "practical": [
+        "Réservation auprès du restaurant : +212 808 545 291 ou +212 728 275 441. Confirmez l’heure d’arrivée et la disponibilité.",
+        "Contact the restaurant at +212 808 545 291 or +212 728 275 441 to reserve. Confirm availability and arrival time.",
+        "للحجز اتصل بالمطعم على ‎+212 808 545 291 أو ‎+212 728 275 441 وتحقق من التوفر وساعة الوصول.",
+        "Reserva con el restaurante en +212 808 545 291 o +212 728 275 441. Confirma la disponibilidad y la hora de llegada."
+      ]
+    },
+    "l-o-a-la-bouche": {
+      "name": "L’Ô à la Bouche",
+      "slug": "l-o-a-la-bouche",
+      "address": "4 rue Badr, Guéliz, Marrakech",
+      "officialProgramme": "https://loalabouche.ma/evenements",
+      "practical": [
+        "Le restaurant demande une réservation téléphonique et le règlement intégral du menu. Consultez le programme officiel avant de réserver.",
+        "The restaurant requests phone reservations and full menu payment. Consult the official event program before booking.",
+        "يطلب المطعم الحجز هاتفياً والأداء الكامل لقائمة العشاء. راجع البرنامج الرسمي قبل الحجز.",
+        "El restaurante pide reservar por teléfono y pagar el importe completo del menú. Consulta el programa oficial antes de reservar."
+      ]
     }
   },
   "events": [
@@ -6745,6 +6769,152 @@
       "reviewed": "2026-12-26",
       "organizerName": "Association des Amis de la Musique de Marrakech",
       "officialArtworkUrl": "https://billetterie.aammarrakech.com/253-large_default/le-cid.jpg"
+    },
+    {
+      "id": "little-italy-nye-2027",
+      "venue": "little-italy-marrakech",
+      "title": [
+        "Réveillon 2027 : le nouvel an à l’italienne",
+        "New Year’s Eve 2027: an Italian celebration",
+        "رأس السنة 2027 على الطريقة الإيطالية",
+        "Nochevieja 2027 al estilo italiano"
+      ],
+      "metaTitle": [
+        "Réveillon 2027 : le nouvel an à l’italienne · Marrakech",
+        "New Year’s Eve 2027: an Italian celebration · Marrakech",
+        "رأس السنة 2027 على الطريقة الإيطالية · Marrakech",
+        "Nochevieja 2027 al estilo italiano · Marrakech"
+      ],
+      "artist": [
+        "Little Italy Marrakech",
+        "Little Italy Marrakech",
+        "Little Italy Marrakech",
+        "Little Italy Marrakech"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://littleitalymarrakech.com/reveillon-nouvel-an/",
+      "description": [
+        "Dîner italien en six temps avec spectacle et tradition des lentilles à minuit. 1 000 MAD par personne, hors boissons.",
+        "Six-course Italian dinner with entertainment and traditional midnight lentils. MAD 1,000 per person, drinks extra.",
+        "عشاء إيطالي من ست مراحل مع عرض فني وحساء العدس التقليدي عند منتصف الليل. 1000 درهم للشخص دون المشروبات.",
+        "Cena italiana de seis pases con espectáculo y lentejas tradicionales a medianoche. 1.000 MAD por persona, bebidas aparte."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Après un verre de bienvenue, choisissez entre huîtres ou foie gras, une entrée de veau ou de poisson, puis des pâtes farcies. Le plat principal propose du bœuf ou un saint-pierre aux pistaches. Les struffoli napolitains et un dessert maison terminent le repas.",
+            "Le spectacle est compris dans le forfait. À minuit, le restaurant sert un potage de lentilles, symbole de prospérité dans la tradition italienne. Le choix de boisson à l’accueil comprend une option sans alcool ; les boissons supplémentaires sont payantes."
+          ],
+          [
+            "After a welcome drink, choose oysters or foie gras, a veal or fish starter, and filled pasta. The main course is beef or pistachio-crusted John Dory, followed by Neapolitan sweets and a house dessert.",
+            "Entertainment is included. At midnight, lentil soup marks the Italian tradition of welcoming prosperity in the new year. A nonalcoholic welcome drink is available; additional drinks are charged separately."
+          ],
+          [
+            "بعد مشروب الترحيب، تشمل الاختيارات المحار أو كبد الإوز، ومقبلاً من لحم العجل أو السمك، ثم المعكرونة المحشوة. الطبق الرئيسي لحم البقر أو سمك سان بيير بالفستق، وتختتم الوجبة بحلويات نابولي وتحلية من إعداد المطعم.",
+            "يشمل السعر العرض الفني. وعند منتصف الليل يقدم المطعم حساء العدس رمزاً للرخاء في التقاليد الإيطالية. يتوفر مشروب ترحيبي دون كحول، وتدفع المشروبات الإضافية على حدة."
+          ],
+          [
+            "Tras la bebida de bienvenida, hay ostras o foie gras, un entrante de ternera o pescado y pasta rellena. El plato principal es solomillo de ternera o pez de San Pedro con pistacho, seguido de dulces napolitanos y un postre de la casa.",
+            "El espectáculo está incluido. A medianoche se sirve sopa de lentejas, símbolo italiano de prosperidad. Hay bebida de bienvenida sin alcohol; las bebidas adicionales se pagan aparte."
+          ]
+        ]
+      },
+      "practical": [
+        "Réservation auprès du restaurant : +212 808 545 291 ou +212 728 275 441. Confirmez l’heure d’arrivée et la disponibilité.",
+        "Contact the restaurant at +212 808 545 291 or +212 728 275 441 to reserve. Confirm availability and arrival time.",
+        "للحجز اتصل بالمطعم على ‎+212 808 545 291 أو ‎+212 728 275 441 وتحقق من التوفر وساعة الوصول.",
+        "Reserva con el restaurante en +212 808 545 291 o +212 728 275 441. Confirma la disponibilidad y la hora de llegada."
+      ],
+      "lowPrice": 1000,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "Little Italy Marrakech",
+      "officialArtworkUrl": "https://littleitalymarrakech.com/wp-content/uploads/2026/12/little-italy-marrakech-menu-reveillon-2027.jpg",
+      "sourceUrls": [
+        "https://littleitalymarrakech.com/reveillon-nouvel-an/"
+      ],
+      "sourceLabel": [
+        "Menu et réservation",
+        "Menu and reservations",
+        "القائمة والحجز",
+        "Menú y reservas"
+      ]
+    },
+    {
+      "id": "lo-a-la-bouche-nye-2027",
+      "venue": "l-o-a-la-bouche",
+      "title": [
+        "Dîner gastronomique de la Saint-Sylvestre",
+        "New Year’s Eve five-course dinner",
+        "عشاء ليلة رأس السنة من خمسة أطباق",
+        "Cena gastronómica de Nochevieja"
+      ],
+      "metaTitle": [
+        "Dîner gastronomique de la Saint-Sylvestre · Marrakech",
+        "New Year’s Eve five-course dinner · Marrakech",
+        "عشاء ليلة رأس السنة من خمسة أطباق · Marrakech",
+        "Cena gastronómica de Nochevieja · Marrakech"
+      ],
+      "artist": [
+        "L’Ô à la Bouche",
+        "L’Ô à la Bouche",
+        "L’Ô à la Bouche",
+        "L’Ô à la Bouche"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://loalabouche.ma/evenements",
+      "description": [
+        "Menu bistronomique en cinq temps le 31 décembre de 20 h à 00 h 30, à 1 890 MAD par personne.",
+        "Five-course bistro-style dinner on December 31, 8 pm to 12:30 am, MAD 1,890 per person.",
+        "عشاء من خمسة أطباق يوم 31 دجنبر من الثامنة مساء إلى الثانية عشرة والنصف ليلاً، بسعر 1890 درهماً للشخص.",
+        "Cena de cinco pases el 31 de diciembre de 20:00 a 00:30, por 1.890 MAD por persona."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le chef Hervé Paulus propose un dîner autour des produits de la mer et d’une cuisine française raffinée : Saint-Jacques en bouchée, foie gras, langoustines avec caviar, puis turbot accompagné de poireaux et d’une sauce à la truffe. Un dessert de la maison clôt le menu.",
+            "La soirée se déroule à la table de la rue Badr. Le paiement intégral du menu est exigé à la réservation. Les boissons incluses et les adaptations alimentaires sont à confirmer auprès du restaurant."
+          ],
+          [
+            "Chef Hervé Paulus’s French menu centers on seafood: scallop bites, foie gras, langoustine with caviar, and turbot with leeks and truffle sauce. A house dessert completes the dinner.",
+            "The dinner takes place at the Rue Badr restaurant. Full payment for the menu is required at reservation. Check drink inclusions and dietary adaptations directly with the restaurant."
+          ],
+          [
+            "يقدم الشيف إرفيه بولوس عشاءً بطابع فرنسي يرتكز على المنتجات البحرية: مقبلات من الإسكالوب، وكبد البط، وجراد البحر مع الكافيار، ثم سمك التوربو مع الكراث وصلصة الكمأة. ويختتم العشاء بتحلية من إعداد المطعم.",
+            "يقام العشاء في مطعم شارع بدر. يشترط أداء ثمن القائمة كاملاً عند الحجز. استفسر من المطعم عن المشروبات المشمولة وإمكانية تكييف الأطباق مع نظامك الغذائي."
+          ],
+          [
+            "El menú francés del chef Hervé Paulus incluye vieiras, foie gras, cigalas con caviar y rodaballo con puerros y salsa de trufa, además de un postre de la casa.",
+            "La cena se celebra en el restaurante de la calle Badr. Se exige el pago completo del menú al reservar. Consulta directamente las bebidas incluidas y las posibles adaptaciones alimentarias."
+          ]
+        ]
+      },
+      "practical": [
+        "Le restaurant demande une réservation téléphonique et le règlement intégral du menu. Consultez le programme officiel avant de réserver.",
+        "The restaurant requests phone reservations and full menu payment. Consult the official event program before booking.",
+        "يطلب المطعم الحجز هاتفياً والأداء الكامل لقائمة العشاء. راجع البرنامج الرسمي قبل الحجز.",
+        "El restaurante pide reservar por teléfono y pagar el importe completo del menú. Consulta el programa oficial antes de reservar."
+      ],
+      "lowPrice": 1890,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "L’Ô à la Bouche",
+      "officialArtworkUrl": "https://loalabouche.ma/.netlify/images?url=https%3A%2F%2Fapi.openflow.pro%2Fmedia%2Fimages%2F179190013961421cxqdmv6r2sm7.jpg&w=1200&fm=webp&q=75",
+      "sourceUrls": [
+        "https://loalabouche.ma/evenements"
+      ],
+      "sourceLabel": [
+        "Menu et réservation",
+        "Menu and reservations",
+        "القائمة والحجز",
+        "Menú y reservas"
+      ],
+      "startTime": "20:00",
+      "endTime": "00:30"
     }
   ],
   "sources": [
