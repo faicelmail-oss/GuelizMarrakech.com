@@ -23,7 +23,10 @@
     "la-table-du-marche-hivernage",
     "nama-rooftop-marrakech",
     "zama-zama-marrakech",
-    "nosh-marrakech"
+    "nosh-marrakech",
+    "ritzi-marrakech",
+    "la-palette-restaurant-marrakech",
+    "la-casa-restaurant-lounge-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -459,6 +462,53 @@
         -8.0142247
       ],
       "geo": "Named Noma Google/Waze venue pin 31.6240341,-8.0142247 corroborated within 12m by LumenTables named point 31.62403,-8.014351; MadeIn event directions 31.6244269,-8.0142462 approx 44m away on same property. Venue is above main pool per official Accor. Approximate venue-building map position, not hotel entrance."
+    },
+    "ritzi-marrakech": {
+      "sources": [
+        "https://www.ritzi-marrakech.com/",
+        "https://www.ritzi-marrakech.com/ritzi-restaurant",
+        "https://book.eat-now.io/ritzi/experience/cmvsal9qs000l08l9a3zjynyj?s=cmvsajc9q000p08jows7m98ou",
+        "https://majourneys.com/en/marrakech/restaurants/ritzi-marrakech",
+        "https://www.myguidemarrakech.com/restaurants/ritzi-restaurant-marrakech",
+        "https://longueviehotels.com/fr/restauration-boissons"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6291417,
+        -8.0178521
+      ],
+      "geo": "Operator linked exact named map destination coordinates match MyGuide published coordinates 31.629142,-8.017852."
+    },
+    "la-palette-restaurant-marrakech": {
+      "sources": [
+        "https://www.lapalette-restaurant.com/",
+        "https://www.lapalette-restaurant.com/menu",
+        "https://www.lapalette-restaurant.com/reservations",
+        "https://www.lapalette-restaurant.com/la-galerie",
+        "https://marocindex.com/en/marrakech/restaurant/la-palette-restaurant-marrakech",
+        "https://noma.ma/food/la-palette"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6375989,
+        -8.0135259
+      ],
+      "geo": "Exact named Waze directions from Marocindex and Noma agree; official address and phone match."
+    },
+    "la-casa-restaurant-lounge-marrakech": {
+      "sources": [
+        "https://www.lacasarestaurantmarrakech.com/",
+        "https://www.lacasarestaurantmarrakech.com/le-restaurant/",
+        "https://www.lacasarestaurantmarrakech.com/contact-2/",
+        "https://www.lacasarestaurantmarrakech.com/saint-sylvestre-2027/",
+        "https://book.eat-now.io/fr/la-casa-restaurant-lounge/experience/cmxiydrtp00034565wezdhzq6?s=cmxi4mdui001008jnthiy3x2j"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6205769,
+        -8.0071487
+      ],
+      "geo": "Official event poster and restaurant contact place La Casa inside Hotel El Andalous; shared verified hotel building location, not separate entrance."
     }
   }
 }

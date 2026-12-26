@@ -1086,6 +1086,42 @@
         "الحجز عبر +212 524 35 95 70.",
         "Reservas: +212 524 35 95 70."
       ]
+    },
+    "ritzi": {
+      "name": "Ritzi Marrakech",
+      "slug": "ritzi-marrakech",
+      "address": "Résidence Amalfi, rue Zoubeir, avenue Hassan II, Guéliz, Marrakech 40000, Maroc",
+      "officialProgramme": "https://book.eat-now.io/ritzi/experience/cmvsal9qs000l08l9a3zjynyj?s=cmvsajc9q000p08jows7m98ou",
+      "practical": [
+        "Réservation : +212 663 23 04 84.",
+        "Reservations: +212 663 23 04 84.",
+        "الحجز عبر +212 663 23 04 84.",
+        "Reservas: +212 663 23 04 84."
+      ]
+    },
+    "palette": {
+      "name": "La Palette Restaurant Marrakech",
+      "slug": "la-palette-restaurant-marrakech",
+      "address": "24 rue Moulay Ali, Guéliz, Marrakech 40000, Maroc",
+      "officialProgramme": "https://www.lapalette-restaurant.com/menu",
+      "practical": [
+        "Réservation : +212 622 51 33 11.",
+        "Reservations: +212 622 51 33 11.",
+        "الحجز عبر +212 622 51 33 11.",
+        "Reservas: +212 622 51 33 11."
+      ]
+    },
+    "casa": {
+      "name": "La Casa Restaurant Lounge Marrakech",
+      "slug": "la-casa-restaurant-lounge-marrakech",
+      "address": "Hôtel El Andalous, avenue du Président Kennedy, Hivernage, Marrakech 40020, Maroc",
+      "officialProgramme": "https://www.lacasarestaurantmarrakech.com/saint-sylvestre-2027/",
+      "practical": [
+        "Réservation : +212 661 59 88 53.",
+        "Reservations: +212 661 59 88 53.",
+        "الحجز عبر +212 661 59 88 53.",
+        "Reservas: +212 661 59 88 53."
+      ]
     }
   },
   "events": [
@@ -11708,6 +11744,241 @@
       "organizerName": "Patrón de la Mer Marrakech",
       "reviewed": "2026-12-26",
       "artworkKind": "illustration"
+    },
+    {
+      "id": "ritzi-casino-royale-2027",
+      "venue": "ritzi",
+      "title": [
+        "Casino Royale : réveillon 2027 au Ritzi",
+        "Casino Royale: New Year’s Eve 2027 at Ritzi",
+        "كازينو رويال: رأس السنة 2027 في ريتزي",
+        "Casino Royale: Nochevieja 2027 en Ritzi"
+      ],
+      "artist": [
+        "Dîner de gala et musique live",
+        "Gala dinner and live music",
+        "عشاء فاخر وموسيقى حية",
+        "Cena de gala y música en directo"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [
+        "dinner_show",
+        "live_music",
+        "dj"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://book.eat-now.io/ritzi/experience/cmvsal9qs000l08l9a3zjynyj?s=cmvsajc9q000p08jows7m98ou",
+      "description": [
+        "Gala en cinq services et musique live dès 20 h. L’affiche officielle annonce à partir de 2 200 MAD ; d’autres zones sont indiquées par un partenaire.",
+        "Five-course gala and live music from 8 pm. The official flyer lists prices from MAD 2,200; a booking partner reports additional seating options.",
+        "عشاء من خمسة أطباق وموسيقى حية من 20:00. الملصق الرسمي يذكر سعراً يبدأ من 2200 درهم، ويذكر شريك الحجز خيارات جلوس أخرى.",
+        "Gala de cinco platos y música en directo desde las 20:00. El cartel oficial indica desde 2.200 MAD; un socio de reservas publica otras zonas."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le thème Casino Royale accompagne un dîner de gala, une coupe de bienvenue et de la musique live. MaJourneys décrit chanteurs, saxophone, violon, gnawa, danse, magie et DJ, ainsi qu’un menu végétarien.",
+            "L’affiche officielle indique 2 200 MAD minimum ; le partenaire annonce 2 900 MAD VIP, 2 200 le long des murs, 1 600 près du bar et 900 au comptoir (formule limitée, pas le dîner de gala). Les indications diffèrent : confirmez la zone et le prix auprès du Ritzi.",
+            "Réservation directe à partir de 20 h, prépaiement non remboursable selon EatNow. Contact +212 663 23 04 84."
+          ],
+          [
+            "The Casino Royale theme accompanies a gala meal, welcome drink and live music. MaJourneys describes singers, saxophone, violin, Gnawa, dancers, a magician and DJ, plus a vegetarian menu.",
+            "The official flyer lists MAD 2,200 minimum; the partner lists MAD 2,900 VIP, 2,200 along the walls, 1,600 near the bar and 900 at the counter (limited package, not the gala meal). The offers differ: confirm the seating and price directly.",
+            "Direct booking from 8 pm, with non-refundable prepayment per EatNow. Contact +212 663 23 04 84."
+          ],
+          [
+            "تتضمن السهرة عشاء فاخراً ومشروب ترحيب وموسيقى حية. يذكر MaJourneys مغنين وساكسفون وكمان وكناوة ورقصاً وساحراً ودي جي وقائمة نباتية.",
+            "الملصق الرسمي يذكر سعراً يبدأ من 2200 درهم، بينما يذكر الشريك 2900 للـVIP و2200 قرب الجدران و1600 قرب البار و900 عند البار (عرض محدود وليس عشاء الحفل). أكد الفئة والسعر مباشرة.",
+            "الحجز المباشر من 20:00، مع دفع مسبق غير قابل للاسترداد حسب EatNow. التواصل +212 663 23 04 84."
+          ],
+          [
+            "La temática Casino Royale acompaña una cena de gala, bebida de bienvenida y música en directo. MaJourneys describe cantantes, saxofón, violín, gnawa, danza, mago y DJ, además de menú vegetariano.",
+            "El cartel oficial indica desde 2.200 MAD; el socio indica 2.900 VIP, 2.200 junto a las paredes, 1.600 cerca del bar y 900 en barra (paquete limitado, no cena de gala). Confirma zona y precio directamente.",
+            "Reserva directa desde las 20:00, con prepago no reembolsable según EatNow. Contacto +212 663 23 04 84."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://book.eat-now.io/ritzi/experience/cmvsal9qs000l08l9a3zjynyj?s=cmvsajc9q000p08jows7m98ou",
+        "https://files.eat-now.io/products/ritzi-1793882820226-328919.png",
+        "https://majourneys.com/en/marrakech/restaurants/ritzi-marrakech",
+        "https://www.ritzi-marrakech.com/"
+      ],
+      "officialArtworkUrl": "https://files.eat-now.io/products/ritzi-1793882820226-328919.png",
+      "organizerName": "Ritzi Marrakech",
+      "reviewed": "2026-12-26",
+      "startTime": "20:00"
+    },
+    {
+      "id": "la-palette-nye-2027",
+      "venue": "palette",
+      "title": [
+        "Dîner du réveillon 2027 à La Palette",
+        "New Year’s Eve 2027 dinner at La Palette",
+        "عشاء رأس السنة 2027 في لا باليت",
+        "Cena de Nochevieja 2027 en La Palette"
+      ],
+      "artist": [
+        "Menu de la Saint-Sylvestre",
+        "New Year’s Eve menu",
+        "قائمة رأس السنة",
+        "Menú de Nochevieja"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.lapalette-restaurant.com/reservations",
+      "description": [
+        "Menu à 1 900 MAD par personne, boissons en supplément. Homard ou canard Rossini, réservation et acompte de 50 %.",
+        "MAD 1,900 per person, drinks extra. Lobster or duck Rossini, reservation and 50% deposit.",
+        "قائمة بـ1900 درهم للشخص دون المشروبات. كركند أو بط روسيني، الحجز وتسبيق 50%.",
+        "Menú de 1.900 MAD por persona, bebidas aparte. Bogavante o pato Rossini, reserva y depósito del 50 %."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Une tartelette de crabe ouvre le dîner, suivie de foie gras et brioche et de Saint-Jacques. Plat au choix : demi-homard rôti avec poireaux et estragon ou canard Rossini au jus truffé. Desserts chocolat-praliné et pavlova exotique.",
+            "Le menu officiel est affiché à 1 900 MAD par personne, hors boissons. La publication du restaurant précise 50 % d’acompte au plus tard 48 heures avant la soirée. Aucun horaire spécial ni spectacle n’est confirmé.",
+            "L’affiche du menu est visible dans les actualités Instagram intégrées au site officiel ; lien vers ce site et la carte détaillée. Réservation au +212 622 51 33 11 ou en ligne."
+          ],
+          [
+            "A crab tartlet opens dinner, followed by foie gras with brioche and scallops. Choose roasted half lobster with leeks and tarragon or duck Rossini with truffle jus. Desserts include chocolate praline and tropical pavlova.",
+            "The official menu costs MAD 1,900 per guest, drinks extra. The restaurant’s announcement requires a 50% deposit at least 48 hours before the evening. No specific seating time or show is confirmed.",
+            "The actual menu poster appears in the Instagram feed on the official website; links lead to the site and detailed menu. Reserve on +212 622 51 33 11 or online."
+          ],
+          [
+            "تبدأ الوجبة بتارت صغيرة بالسلطعون ثم كبد البط مع بريوش ومحار سان جاك. الطبق الرئيسي نصف كركند مشوي مع الكراث والطرخون أو بط روسيني بصلصة الكمأة. تحليات الشوكولاتة والبراليني وبافلوفا استوائية.",
+            "السعر الرسمي 1900 درهم للشخص دون المشروبات. يطلب إعلان المطعم تسبيق 50% قبل السهرة بـ48 ساعة على الأقل. لم يؤكد توقيت خاص أو عرض فني.",
+            "ملصق القائمة ظاهر ضمن منشورات إنستغرام في الموقع الرسمي، مع رابط القائمة التفصيلية. الحجز عبر +212 622 51 33 11 أو الإنترنت."
+          ],
+          [
+            "Una tartaleta de cangrejo abre la cena, seguida de foie gras con brioche y vieiras. Principal a elegir: medio bogavante asado con puerros y estragón o pato Rossini con jugo de trufa. Postres de chocolate y praliné y pavlova tropical.",
+            "El menú oficial cuesta 1.900 MAD por persona, bebidas aparte. El anuncio del local exige depósito del 50 % con al menos 48 horas de antelación. No hay horario específico ni espectáculo confirmado.",
+            "El cartel real del menú aparece en el feed de Instagram integrado en la web oficial; enlaces a la web y la carta detallada. Reserva por +212 622 51 33 11 o en línea."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.lapalette-restaurant.com/menu",
+        "https://www.lapalette-restaurant.com/",
+        "https://www.lapalette-restaurant.com/reservations"
+      ],
+      "officialArtworkUrl": "https://www.lapalette-restaurant.com/",
+      "organizerName": "La Palette Restaurant Marrakech",
+      "reviewed": "2026-12-26",
+      "artworkKind": "menu",
+      "detailLinks": [
+        {
+          "url": "https://www.lapalette-restaurant.com/menu",
+          "label": [
+            "Menu complet du 31 décembre",
+            "Full December 31 menu",
+            "قائمة 31 دجنبر الكاملة",
+            "Menú completo del 31 de diciembre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-casa-nye-2027",
+      "venue": "casa",
+      "title": [
+        "Saint-Sylvestre 2027 : Susan, Joudar et Hicham Telmoudi à La Casa",
+        "New Year’s Eve 2027: Susan, Joudar and Hicham Telmoudi at La Casa",
+        "رأس السنة 2027: سوزان وجودار وهشام التلمودي في لا كازا",
+        "Nochevieja 2027: Susan, Joudar e Hicham Telmoudi en La Casa"
+      ],
+      "artist": [
+        "Dîner-spectacle et DJ",
+        "Dinner show and DJ",
+        "عشاء وعروض موسيقية ودي جي",
+        "Cena espectáculo y DJ"
+      ],
+      "type": "FoodEvent",
+      "discoveryCategory": "food",
+      "eventFeatures": [
+        "dinner_show",
+        "live_music",
+        "dj",
+        "family"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://book.eat-now.io/fr/la-casa-restaurant-lounge/experience/cmxiydrtp00034565wezdhzq6?s=cmxi4mdui001008jnthiy3x2j",
+      "description": [
+        "De 20 h à 3 h 30, dîner de fête, chanteuse Susan, violoniste Hicham Telmoudi, DJ Joudar et danseurs. Adultes 1 400 MAD, couple 2 500 MAD.",
+        "8 pm–3:30 am: festive dinner, singer Susan, violinist Hicham Telmoudi, DJ Joudar and dancers. Adults MAD 1,400, couples MAD 2,500.",
+        "من 20:00 إلى 03:30، عشاء احتفالي مع سوزان وعازف الكمان هشام التلمودي ودي جي جودار وراقصين. 1400 درهم للبالغ و2500 للزوجين.",
+        "De 20:00 a 3:30, cena festiva, cantante Susan, violinista Hicham Telmoudi, DJ Joudar y bailarines. Adultos 1.400 MAD, pareja 2.500 MAD."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu inclut Saint-Jacques au sésame et caviar, tartare de saumon et avocat, saint-pierre au safran avec risotto noir, sorbet vanille, bœuf Rossini, gâteau du chef et café gourmand. Coupe de bienvenue, eau et musique live incluses.",
+            "Tarifs adultes 1 400 MAD, couple 2 500, enfant 700 (gratuit moins de 3 ans selon la réservation), groupes de 7 à 10 à 1 250/personne, plus de 10 à 1 200/personne. Confirmez l’âge limite du tarif enfant.",
+            "Acompte de 50 % non remboursable avant le 28 décembre pour garantir la table selon la réservation officielle. Contact +212 661 59 88 53. Affiche du programme et menu originaux disponibles via les liens."
+          ],
+          [
+            "The menu includes sesame scallops with caviar, salmon and avocado tartare, John Dory with saffron and black risotto, vanilla sorbet, beef Rossini, chef’s cake and coffee with desserts. Welcome drink, water and live music included.",
+            "Adults MAD 1,400, couples 2,500, children 700 (free under age 3 per booking), groups of 7–10 at 1,250 each, over 10 at 1,200 each. Confirm the child-rate age limit.",
+            "A 50% non-refundable deposit is required by December 28 to secure the table according to direct booking. Contact +212 661 59 88 53. Original program poster and menu are linked."
+          ],
+          [
+            "تتضمن القائمة محار سان جاك بالسمسم والكافيار وتارتار السلمون والأفوكادو وسمك سان بيير بالزعفران وريزوتو أسود وسوربيه الفانيليا ولحم بقر روسيني وكعكة الشيف وقهوة مع حلويات. يشمل السعر مشروب ترحيب وماء وموسيقى حية.",
+            "1400 درهم للبالغ و2500 للزوجين و700 للطفل (مجاني لمن دون 3 سنوات حسب الحجز)، المجموعات من 7 إلى 10 بـ1250 للفرد وأكثر من 10 بـ1200 للفرد. أكد الحد العمري لسعر الأطفال.",
+            "تسبيق 50% غير قابل للاسترداد قبل 28 دجنبر لضمان الطاولة حسب الحجز الرسمي. التواصل +212 661 59 88 53. روابط الملصق والقائمة الأصليين متاحة."
+          ],
+          [
+            "El menú incluye vieiras con sésamo y caviar, tartar de salmón y aguacate, pez de San Pedro al azafrán con risotto negro, sorbete de vainilla, ternera Rossini, tarta del chef y café con postres. Bebida de bienvenida, agua y música en directo incluidas.",
+            "Adultos 1.400 MAD, pareja 2.500, niños 700 (gratis menores de 3 años según reservas), grupos de 7 a 10 a 1.250 por persona, más de 10 a 1.200 por persona. Confirma la edad máxima de tarifa infantil.",
+            "Depósito no reembolsable del 50 % antes del 28 de diciembre para garantizar la mesa según la reserva directa. Contacto +212 661 59 88 53. Enlaces al cartel y menú originales."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.lacasarestaurantmarrakech.com/saint-sylvestre-2027/",
+        "https://book.eat-now.io/fr/la-casa-restaurant-lounge/experience/cmxiydrtp00034565wezdhzq6?s=cmxi4mdui001008jnthiy3x2j",
+        "https://www.lacasarestaurantmarrakech.com/wp-content/uploads/2026/12/Programme-Saint-sylvestre-LA-CASA-2027.png",
+        "https://www.lacasarestaurantmarrakech.com/wp-content/uploads/2026/12/Menu-Saint-sylvestre-LA-CASA-2027.png"
+      ],
+      "officialArtworkUrl": "https://www.lacasarestaurantmarrakech.com/wp-content/uploads/2026/12/Programme-Saint-sylvestre-LA-CASA-2027.png",
+      "organizerName": "La Casa Restaurant Lounge Marrakech",
+      "reviewed": "2026-12-26",
+      "detailLinks": [
+        {
+          "url": "https://www.lacasarestaurantmarrakech.com/wp-content/uploads/2026/12/Menu-Saint-sylvestre-LA-CASA-2027.png",
+          "label": [
+            "Menu et tarifs officiels",
+            "Official menu and prices",
+            "القائمة والأسعار الرسمية",
+            "Menú y precios oficiales"
+          ]
+        }
+      ],
+      "startTime": "20:00",
+      "endTime": "03:30"
     }
   ],
   "sources": [
