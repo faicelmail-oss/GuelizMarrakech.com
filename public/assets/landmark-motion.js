@@ -370,26 +370,35 @@
       ctx.restore();
     }
   }
-  function walker(x,y,scale,phase,dir,coat,env,kind='adult') {
+  function walker(x,y,scale,phase,dir,coat,env,kind='adult',performance=null) {
     ctx.save();ctx.translate(x,y);ctx.scale(scale*dir,scale);
     ctx.globalAlpha=env;ctx.fillStyle='rgba(72,52,32,.16)';ctx.beginPath();ctx.ellipse(0,1,4,1.1,0,0,Math.PI*2);ctx.fill();
     const photo=kind==='photo',pose=kind==='pose',stroller=kind==='stroller',dress=kind==='dress'||pose||stroller;
-    const step=photo||pose?0:Math.sin(phase*8),bob=Math.abs(step)*.65;
+    const step=(photo||pose)&&!performance?.walking?0:Math.sin(phase*8),bob=Math.abs(step)*.65;
     ctx.translate(0,-bob);
     // Walking legs, shaded clothes, distinct heads and accessories.
-    stroke('#45392e',1.25,c=>{c.moveTo(0,-7);c.lineTo(step*2.7,-3);c.lineTo(step*3.4,0);c.moveTo(0,-7);c.lineTo(-step*2.5,-3);c.lineTo(-step*3.2,0);});
+    const stance=performance&&!performance.walking?1.05:0;
+    stroke('#45392e',1.25,c=>{c.moveTo(0,-7);c.lineTo(step*2.7+stance,-3);c.lineTo(step*3.4+stance,0);c.moveTo(0,-7);c.lineTo(-step*2.5-stance,-3);c.lineTo(-step*3.2-stance,0);});
     ctx.fillStyle=coat;ctx.strokeStyle='#4d4034';ctx.lineWidth=.55;
     ctx.beginPath();ctx.moveTo(-2.2,-14);ctx.quadraticCurveTo(0,-15,2.1,-13.6);ctx.lineTo(dress?3.2:1.7,dress?-4.5:-6.5);ctx.lineTo(dress?-3.2:-1.6,dress?-4.5:-6.5);ctx.closePath();ctx.fill();ctx.stroke();
     if(stroller){
       stroke('#544231',.8,c=>{c.moveTo(1.3,-13);c.lineTo(3,-10);c.lineTo(6,-10);c.moveTo(-1.7,-13);c.lineTo(-2.1,-9);});
     }else if(photo){
-      const raising=.5+.5*Math.sin(phase*.9);
-      stroke('#544231',.8,c=>{c.moveTo(1.5,-13);c.lineTo(4,-11-raising*4);c.lineTo(5.5,-12-raising*4);c.moveTo(-1.4,-12.5);c.lineTo(2.5,-12.5-raising*3);});
-      ctx.fillStyle='#353b39';ctx.fillRect(4,-13.8-raising*4,3.8,2.5);
-      ctx.fillStyle='#7fa4a8';ctx.fillRect(6.6,-13.4-raising*4,1.1,1.3);
+      const raising=performance?performance.camera:.5+.5*Math.sin(phase*.9);
+      if(performance){
+        const hand=-9.2-raising*6;
+        stroke('#544231',.8,c=>{c.moveTo(1.5,-13);c.lineTo(3.9,hand+1);c.lineTo(5.5,hand);c.moveTo(-1.4,-12.5);c.lineTo(2.6,hand+.8);});
+        ctx.fillStyle='#353b39';ctx.fillRect(4,hand-1.6,3.8,2.5);
+        ctx.fillStyle=performance.click?'#f8e6bf':'#7fa4a8';ctx.fillRect(6.6,hand-1.2,1.1,1.3);
+      }else{
+        stroke('#544231',.8,c=>{c.moveTo(1.5,-13);c.lineTo(4,-11-raising*4);c.lineTo(5.5,-12-raising*4);c.moveTo(-1.4,-12.5);c.lineTo(2.5,-12.5-raising*3);});
+        ctx.fillStyle='#353b39';ctx.fillRect(4,-13.8-raising*4,3.8,2.5);
+        ctx.fillStyle='#7fa4a8';ctx.fillRect(6.6,-13.4-raising*4,1.1,1.3);
+      }
     }else if(pose){
       // A posed portrait: grounded feet and a subtle adjustment of the free hand.
-      stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.8,-8.4);c.moveTo(1.7,-13);c.lineTo(3,-10.8+.55*Math.sin(phase*.75));c.lineTo(1.7,-8.5);});
+      const pointing=performance?.guide||0;
+      stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.8-step*1.1,-8.4);c.moveTo(1.7,-13);c.lineTo(3+2*pointing+step*1.2,-10.8-2.6*pointing);c.lineTo(1.7+5*pointing,-8.5-4.8*pointing);});
     }else{
       stroke('#544231',.8,c=>{c.moveTo(-1.7,-13);c.lineTo(-2.7-step*1.2,-8.7);c.moveTo(1.8,-13);c.lineTo(2.6+step*1.3,-9);});
     }
@@ -473,19 +482,53 @@
     const a=points[i],b=points[i+1],q=Math.min(1,distance/Math.max(1,lens[i]));
     return {x:a[0]+(b[0]-a[0])*q,y:a[1]+(b[1]-a[1])*q,scale:a[2]+(b[2]-a[2])*q,dir:b[0]>=a[0]?1:-1};
   }
+  // Five photo compositions on the compact, dry paved left forecourt of the
+  // illustrated garden pool, following the dry diagonal lane beside its rim.
+  // The couple proceeds from the front forecourt toward the rear urn and
+  // returns along the very same path; separate parallel lanes avoid collisions.
+  const gardenStops=[
+    {photographer:[120,437],subject:[158,434]},
+    {photographer:[133,427],subject:[173,423]},
+    {photographer:[149,415],subject:[190,413]},
+    {photographer:[165,403],subject:[209,401]},
+    {photographer:[180,394],subject:[219,397]}
+  ];
+  const gardenHold=6.8,gardenWalk=3.4,gardenReturn=8.0;
+  const gardenLength=gardenStops.length*gardenHold+(gardenStops.length-1)*gardenWalk+gardenReturn;
+  const ease=x=>{x=smooth(x);return x*x*(3-2*x);};
+  const facing=(from,to,fallback=1)=>Math.abs(to[0]-from[0])<.01?fallback:Math.sign(to[0]-from[0]);
+  function gardenStory(t){
+    const time=((t%gardenLength)+gardenLength)%gardenLength,span=gardenHold+gardenWalk;
+    const index=Math.min(gardenStops.length-1,Math.floor(time/span)),local=time-index*span;
+    const from=gardenStops[index],to=gardenStops[(index+1)%gardenStops.length];
+    const walking=local>=gardenHold,walkDuration=index===gardenStops.length-1?gardenReturn:gardenWalk,
+      q=walking?ease((local-gardenHold)/walkDuration):0;
+    const interpolation=(a,b)=>a.map((v,i)=>v+(b[i]-v)*q);
+    const P=interpolation(from.photographer,to.photographer),S=interpolation(from.subject,to.subject);
+    // Camera lowered at arrival, raised, deliberately held for the photograph,
+    // then lowered before the subject gestures toward the next composition.
+    const camera=walking?0:ease((local-.8)/.95)*(1-ease((local-3.6)/.9));
+    const click=!walking&&local>=2.7&&local<2.88;
+    const guide=walking?0:ease((local-4.9)/.45)*(1-ease((local-6.25)/.45));
+    const photoDir=walking?facing(from.photographer,to.photographer,facing(P,S)):facing(P,S);
+    const subjectDir=walking||guide>.15?facing(from.subject,to.subject,facing(S,P)):facing(S,P);
+    // The pair is calibrated to the nearby ceramic urn and fountain. The
+    // few units deeper in the forecourt reduce size gently, not abruptly.
+    const scale=y=>2.30+1.15*smooth((y-394)/43);
+    return {index,local,walking,P,S,camera,click,guide,photoDir,subjectDir,photoScale:scale(P[1]),subjectScale:scale(S[1])*.98};
+  }
   function life(t,env){
     const people=routes.map(([scene,points,period,offset,color,kind],i)=>{
       const p=((t*.60+offset)%period)/period;
       return {...positionOnRoute(points,p),scene,phase:t*.68+i*.51,color,kind,alpha:env};
     });
-    // The pair is on the narrow, paved left foreground of the garden pool,
-    // not in the water; 64–69 unit adult height against the adjacent urn and fountain. The further photographer uses the smaller scale of the rear garden path.
-    people.push({x:120,y:435,scale:3.45,phase:t+1.2,dir:1,color:'#425d86',kind:'photo',alpha:env,scene:'street'},
-      {x:160,y:434,scale:3.36,phase:t,dir:-1,color:'#b85b39',kind:'pose',alpha:env,scene:'street'},
+    const g=gardenStory(t);
+    people.push({x:g.P[0],y:g.P[1],scale:g.photoScale,phase:t*.68+1.2,dir:g.photoDir,color:'#425d86',kind:'photo',alpha:env,scene:'street',performance:{walking:g.walking,camera:g.camera,click:g.click}},
+      {x:g.S[0],y:g.S[1],scale:g.subjectScale,phase:t*.68,dir:g.subjectDir,color:'#b85b39',kind:'pose',alpha:env,scene:'street',performance:{walking:g.walking,guide:g.guide}},
       {x:580+Math.sin(t*.23)*2,y:712,scale:2.55,phase:t,dir:1,color:'#556e77',kind:'photo',alpha:env,scene:'street'},
       {x:425+Math.sin(t*.18)*2,y:710,scale:2.46,phase:t+1.3,dir:-1,color:'#9b694c',kind:'photo',alpha:env,scene:'street'},
       {x:195,y:385,scale:1.85,phase:t+3.1,dir:-1,color:'#b7a16b',kind:'photo',alpha:env,scene:'street'});
-    people.sort((a,b)=>a.y-b.y).forEach(p=>{ctx.save();clipScene(p.scene);walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind);ctx.restore();});
+    people.sort((a,b)=>a.y-b.y).forEach(p=>{ctx.save();clipScene(p.scene);walker(p.x,p.y,p.scale,p.phase,p.dir,p.color,p.alpha,p.kind,p.performance);ctx.restore();});
   }
   function stop(){
     if(raf)cancelAnimationFrame(raf);raf=0;last=0;canvas.style.opacity='0';
