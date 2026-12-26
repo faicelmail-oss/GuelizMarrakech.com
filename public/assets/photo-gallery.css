@@ -48,3 +48,23 @@ dialog.gueliz-photo-viewer .gpv-stage{position:relative;overflow:hidden}
 dialog.gueliz-photo-viewer .gpv-figure{position:absolute;inset:8px;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;margin:0!important;overflow:hidden}
 dialog.gueliz-photo-viewer .gpv-image{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;border:0!important;margin:0!important}
 @media(max-width:720px){dialog.gueliz-photo-viewer .gpv-figure{inset:4px}}
+
+/* Near-fullscreen viewer and exact aspect-aware rotation. The source remains untouched. */
+dialog.gueliz-photo-viewer[open]{width:min(1500px,98vw);max-width:98vw;height:98dvh;max-height:98dvh}
+dialog.gueliz-photo-viewer .gpv-header,dialog.gueliz-photo-viewer .gpv-footer{padding:9px 13px}
+.gpv-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.gpv-control{display:grid;place-items:center;width:42px;height:42px;padding:8px;color:#fff;background:#2c3834;border:1px solid #45544e;border-radius:6px;cursor:pointer}
+.gpv-control svg{width:24px;height:24px}
+.gpv-orientation-note{font:500 11px/1.35 system-ui;color:#b9c9bf}
+.gpv-orientation-note:empty{display:none}
+dialog.gueliz-photo-viewer .gpv-image{inset:auto!important;left:50%!important;top:50%!important;max-width:none!important;max-height:none!important;transform:translate(-50%,-50%);transform-origin:center}
+dialog.gueliz-photo-viewer.gpv-focus{position:fixed;inset:0;margin:0;width:100%;max-width:100%;height:100dvh;max-height:100dvh;grid-template-rows:minmax(0,1fr);border-radius:0}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-stage{grid-row:1;grid-column:1}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-header{position:absolute!important;inset-block-start:5px;inset-inline-end:5px;z-index:5;background:transparent!important;padding:4px}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-title,dialog.gueliz-photo-viewer.gpv-focus .gpv-details{display:none}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-footer{position:absolute;inset-block-end:5px;inset-inline-end:5px;z-index:5;padding:4px;background:#17201fba;border:0;border-radius:6px}
+@media(max-width:720px){dialog.gueliz-photo-viewer[open]{width:100%;max-width:100%;height:100dvh;max-height:100dvh}
+dialog.gueliz-photo-viewer .gpv-header{padding:7px 9px}
+dialog.gueliz-photo-viewer .gpv-footer{padding:8px 9px calc(10px + env(safe-area-inset-bottom,0px))}
+.gpv-actions{gap:4px}.gpv-actions .gpv-control,.gpv-actions .gpv-close{width:40px;height:40px}
+dialog.gueliz-photo-viewer.gpv-focus .gpv-footer{inset-block-end:calc(6px + env(safe-area-inset-bottom,0px))}}

@@ -40,6 +40,7 @@ def init():
   CREATE TABLE member_identity(provider TEXT,member_id INTEGER);
   CREATE TABLE owner_claims(id INTEGER PRIMARY KEY,member_id INTEGER,place TEXT,status TEXT);
   CREATE TABLE photo_attribution(photo_id TEXT PRIMARY KEY REFERENCES photos(id) ON DELETE CASCADE,claim_id INTEGER REFERENCES owner_claims(id) ON DELETE CASCADE,source_note TEXT NOT NULL DEFAULT '');
+  CREATE TABLE photo_orientation_hints(photo_id TEXT PRIMARY KEY REFERENCES photos(id) ON DELETE CASCADE,model TEXT NOT NULL,angle INTEGER NOT NULL,confident BOOLEAN NOT NULL);
   CREATE TABLE owner_review_replies(id TEXT PRIMARY KEY,reviewer_id INTEGER,place TEXT,claim_id INTEGER,review_revision TEXT,revision TEXT,lang TEXT,body TEXT,status TEXT DEFAULT 'pending',created TEXT DEFAULT CURRENT_TIMESTAMP,updated TEXT DEFAULT CURRENT_TIMESTAMP,FOREIGN KEY(reviewer_id,place) REFERENCES reviews(member_id,place) ON DELETE CASCADE,UNIQUE(reviewer_id,place,claim_id));
   CREATE TABLE business_questions(id INTEGER PRIMARY KEY,place TEXT,body TEXT,status TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE business_answers(id INTEGER PRIMARY KEY,question_id INTEGER,claim_id INTEGER,body TEXT,status TEXT);
@@ -63,7 +64,7 @@ class Tests(unittest.TestCase):
  def setUp(self):
   self.patch=patch.object(psycopg,'connect',lambda *_a,**_k:Conn());self.patch.start()
   with Conn() as c:
-   for t in ('photo_attribution','owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
+   for t in ('photo_orientation_hints','photo_attribution','owner_review_replies','owner_claims','business_answers','business_questions','reviews','photos','saved_places','reactions','attempt','moderation_audit'):c.execute('DELETE FROM '+t)
    c.execute('INSERT INTO reviews(member_id,place,recommend,body,status,revision) VALUES(?,?,?,?,?,?)',(1,SLUG,True,BODY,'approved','old-rev'))
    c.execute('INSERT INTO photos(id,member_id,place,body,status) VALUES(?,?,?,?,?)',(PID,1,SLUG,b'local-bytes','pending'))
   self.a=module.app.test_client();self.b=module.app.test_client();self.guest=module.app.test_client();self.mod=module.app.test_client()
@@ -310,6 +311,17 @@ class Tests(unittest.TestCase):
   self.assertEqual(owner_upload(self.a).status_code,403)
   self.assertEqual([x['id'] for x in get(self.guest,'/api/places/'+SLUG).json['photos']],[admin_id,PID])
   self.assertEqual(get(self.guest,'/api/photos/'+admin_id).status_code,200)
+ def test_orientation_only_for_public_approved_photos_and_cached(self):
+  endpoint='/api/photos/'+PID+'/orientation'
+  self.assertEqual(get(self.guest,endpoint).status_code,404)
+  self.assertEqual(modpost(self.mod,'/moderation/login',{'key':'M'*32}).status_code,303)
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'photo','id':PID,'status':'approved'}).status_code,303)
+  with patch.object(module,'isolated_hint',return_value={'angle':270,'confident':True}) as detect:
+   self.assertEqual(get(self.guest,endpoint).json,{'angle':270,'confident':True})
+   self.assertEqual(get(self.guest,endpoint).json,{'angle':270,'confident':True})
+   self.assertEqual(detect.call_count,1)
+  self.assertEqual(modpost(self.mod,'/moderation/decision',{'kind':'photo','id':PID,'status':'rejected'}).status_code,303)
+  self.assertEqual(get(self.guest,endpoint).status_code,404)
  def test_photo_owner_preview_delete_and_no_public_pending(self):
   p='/api/me/photos/'+PID
   self.assertEqual(get(self.guest,p).status_code,401);self.assertEqual(get(self.b,p).status_code,404);self.assertEqual(get(self.guest,'/api/photos/'+PID).status_code,404)

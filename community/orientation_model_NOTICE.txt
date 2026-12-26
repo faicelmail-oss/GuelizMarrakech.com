@@ -1,0 +1,8 @@
+Orientation inference uses the published tinylens/image-orientation-small int8 ONNX model.
+Source: https://huggingface.co/tinylens/image-orientation-small
+Revision: dfe36fa8bc66cd6242cde1fc85baba2053c60763
+Weights and code: Apache License 2.0. No modifications to model weights.
+Model SHA-256: df53b42101d5b9eaf9acbfb88b82aed9ea491118c2f81b981571f971ceb0ee3c
+The model is retrieved once from the publisher and verified locally. Guéliz uses conservative
+confidence and post-rotation checks and applies only reversible display rotations.
+See the source model card for training-data attribution and limitations.

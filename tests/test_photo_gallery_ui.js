@@ -2,7 +2,7 @@
 'use strict';
 const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
 class E{
- constructor(tag){this.tagName=tag;this.children=[];this.handlers={};this.attrs={};this.dataset={};this.className='';this._text='';this.disabled=false;this.open=false}
+ constructor(tag){this.tagName=tag;this.children=[];this.handlers={};this.attrs={};this.dataset={};this.className='';this.classList={toggle:(c,on)=>{let l=this.className.split(' ').filter(Boolean).filter(x=>x!==c);if(on)l.push(c);this.className=l.join(' ');return !!on}};this._text='';this.disabled=false;this.open=false}
  get textContent(){return this._text+this.children.map(x=>x.textContent).join('')}set textContent(v){this._text=v;this.children=[]}
  append(...nodes){for(const x of nodes){x.parent=this;this.children.push(x)}}
  replaceChildren(...nodes){this.children=[];this._text='';this.append(...nodes)}
@@ -20,7 +20,7 @@ for(const lang of ['fr','en','ar','es']){
  const body=new E('body'),document={documentElement:{lang,dir:lang==='ar'?'rtl':'ltr'},body,createElement:t=>new E(t),createElementNS:(_,t)=>new E(t)},box={document,window:{},Intl,Date};
  vm.runInNewContext(fs.readFileSync(require('path').join(__dirname,'../public/assets/photo-gallery.js'),'utf8'),box);
  const g=box.window.GuelizPhotoGallery,root=new E('div');g.render(root,visitors,'Test venue');assert.equal(root.all('gueliz-photo-tab').length,0);assert.equal(root.all('gueliz-photo-thumb').length,2);
- root.all('gueliz-photo-thumb')[0].click();let dlg=body.find('gueliz-photo-viewer');assert(dlg.open);assert.equal(dlg.find('gpv-image').src,'/api/photos/one');assert(dlg.find('gpv-date').textContent.includes('2026')||lang==='ar');dlg.all('gpv-arrow')[1].click();assert.equal(dlg.find('gpv-image').src,'/api/photos/two');dlg.find('gpv-close').click();assert(!body.find('gueliz-photo-viewer'));
+ root.all('gueliz-photo-thumb')[0].click();let dlg=body.find('gueliz-photo-viewer');assert(dlg.open);assert.equal(dlg.find('gpv-image').src,'/api/photos/one');assert.equal(dlg.find('gpv-image').attrs['data-rotation'],'0');dlg.find('gpv-rotate').click();assert.equal(dlg.find('gpv-image').attrs['data-rotation'],'90');dlg.find('gpv-expand').click();assert(dlg.className.includes('gpv-focus'));dlg.find('gpv-expand').click();assert(!dlg.className.includes('gpv-focus'));assert(dlg.find('gpv-date').textContent.includes('2026')||lang==='ar');dlg.all('gpv-arrow')[1].click();assert.equal(dlg.find('gpv-image').src,'/api/photos/two');assert.equal(dlg.find('gpv-image').attrs['data-rotation'],'0');dlg.all('gpv-arrow')[0].click();assert.equal(dlg.find('gpv-image').attrs['data-rotation'],'90');dlg.find('gpv-close').click();assert(!body.find('gueliz-photo-viewer'));
  g.render(root,[...visitors,...owners],'Test venue');assert.equal(root.all('gueliz-photo-tab').length,3);assert.equal(root.all('gueliz-photo-thumb')[0].href,'/api/photos/three');root.all('gueliz-photo-tab')[2].click();assert.equal(root.all('gueliz-photo-thumb').length,2);
  const review=g.reviewPhotos(visitors,'Test venue');review.all('gueliz-photo-thumb')[1].click();dlg=body.find('gueliz-photo-viewer');assert.equal(dlg.find('gpv-image').src,'/api/photos/two');dlg.find('gpv-close').click();
 }

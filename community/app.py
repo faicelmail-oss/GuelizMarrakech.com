@@ -57,6 +57,7 @@ from provider_auth import SCHEMA as PROVIDER_SCHEMA, enabled_methods, install as
 from owner_review_replies import SCHEMA as OWNER_REVIEW_REPLY_SCHEMA, install as install_owner_review_replies, public_replies, member_replies
 from owner_claim import SCHEMA as OWNER_SCHEMA, install as install_owner_claims
 from photo_storage import SCHEMA as PHOTO_ATTRIBUTION_SCHEMA, optimize as optimize_photo, ensure_budget as photo_budget, store_business, PhotoError, PUBLIC_PHOTO_CONDITION
+from photo_orientation import SCHEMA as PHOTO_ORIENTATION_SCHEMA, MODEL_VERSION as ORIENTATION_VERSION, isolated_hint
 from owner_workspace import SCHEMA as OWNER_WORKSPACE_SCHEMA, install as install_owner_workspace
 from business_qa import SCHEMA as QA_SCHEMA, install as install_business_qa
 from site_contact import SCHEMA as CONTACT_SCHEMA, install as install_site_contact
@@ -70,6 +71,7 @@ with db() as c:
  c.execute(PROVIDER_SCHEMA)
  c.execute(OWNER_SCHEMA)
  c.execute(PHOTO_ATTRIBUTION_SCHEMA)
+ c.execute(PHOTO_ORIENTATION_SCHEMA)
  c.execute(OWNER_REVIEW_REPLY_SCHEMA)
  c.execute(OWNER_WORKSPACE_SCHEMA)
  c.execute(QA_SCHEMA)
@@ -372,6 +374,21 @@ def photo(pid):
  response=send_file(io.BytesIO(body),mimetype='image/webp')
  response.headers['Cache-Control']='public, max-age=300'
  return response
+@app.get('/api/photos/<pid>/orientation')
+def photo_orientation(pid):
+ if not re.fullmatch(r'[A-Za-z0-9_-]{1,80}',pid):return fail('not_found',404)
+ with db() as c:
+  r=c.execute("SELECT ph.body,h.model,h.angle,h.confident FROM photos ph LEFT JOIN photo_attribution a ON a.photo_id=ph.id LEFT JOIN photo_orientation_hints h ON h.photo_id=ph.id WHERE ph.id=%s AND ph.status='approved' AND "+PUBLIC_PHOTO_CONDITION,(pid,)).fetchone()
+ if not r:return fail('not_found',404)
+ if r['model']==ORIENTATION_VERSION:return jsonify(angle=r['angle'],confident=r['confident'])
+ # Analysis is optional and cached per approved photo. The viewer already
+ # displays the original immediately; no model ever receives an external photo.
+ if not rate('photo-orientation:'+request.remote_addr,120):return jsonify(angle=0,confident=False,pending=True)
+ hint=isolated_hint(bytes(r['body']))
+ if hint is None:return jsonify(angle=0,confident=False,pending=True)
+ with db() as c:
+  c.execute("INSERT INTO photo_orientation_hints(photo_id,model,angle,confident) SELECT id,%s,%s,%s FROM photos WHERE id=%s AND status='approved' ON CONFLICT(photo_id) DO UPDATE SET model=EXCLUDED.model,angle=EXCLUDED.angle,confident=EXCLUDED.confident",(ORIENTATION_VERSION,hint['angle'],hint['confident'],pid))
+ return jsonify(hint)
 @app.get('/healthz')
 def health():
  with db() as c:c.execute('SELECT 1 FROM member LIMIT 1')
