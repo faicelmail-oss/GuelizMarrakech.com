@@ -930,6 +930,42 @@
         "الحجز عبر +212 636 62 16 16. عشاء 31 دجنبر في المنطقة الثالثة من ميدين.",
         "Reservas: +212 636 62 16 16. La cena del 31 de diciembre se celebra en la zona 3 de Meydene."
       ]
+    },
+    "mix": {
+      "name": "The Mix Marrakech",
+      "slug": "the-mix-marrakech",
+      "address": "18 Rue de la Liberté, Guéliz, Marrakech 40000, Maroc",
+      "officialProgramme": "https://www.mixmarrakech.com/",
+      "practical": [
+        "Réservations : +212 655 10 20 02. Confirmez le programme et la formule de la soirée.",
+        "Reservations: +212 655 10 20 02. Confirm the specific evening program and menu.",
+        "الحجز عبر +212 655 10 20 02؛ تحقق من برنامج وقائمة السهرة.",
+        "Reservas +212 655 10 20 02; confirma el programa y menú de la noche."
+      ]
+    },
+    "ikoya": {
+      "name": "iKôya Marrakech",
+      "slug": "ikoya-marrakech",
+      "address": "Avenue Echouhada, Hivernage, Marrakech 40000, Maroc",
+      "officialProgramme": "https://ikoyamarrakech.com/",
+      "practical": [
+        "Réservation au +212 662 62 24 52 ; confirmez la disponibilité, les horaires et le prix du dîner.",
+        "Reservations at +212 662 62 24 52; confirm current price, time and availability.",
+        "الحجز عبر +212 662 62 24 52؛ تأكد من السعر والوقت والتوفر.",
+        "Reservas +212 662 62 24 52; confirma precio, horario y disponibilidad."
+      ]
+    },
+    "rtcma": {
+      "name": "Royal Tennis Club de Marrakech",
+      "slug": "royal-tennis-club-de-marrakech",
+      "address": "1, Rue Oued Al Makhazine, Guéliz, Marrakech 40000, Maroc",
+      "officialProgramme": "https://www.world.tennis/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/",
+      "practical": [
+        "Horaires des matches et accès spectateurs à confirmer auprès du club : +212 524 43 19 02.",
+        "Confirm daily match times and spectator access with the club: +212 524 43 19 02.",
+        "تحقق من مواعيد المباريات وولوج الجمهور مع النادي: +212 524 43 19 02.",
+        "Confirma horarios de partidos y acceso de espectadores con el club: +212 524 43 19 02."
+      ]
     }
   },
   "events": [
@@ -10366,6 +10402,240 @@
       "discoveryCategory": "food",
       "lowPrice": 850,
       "currency": "MAD"
+    },
+    {
+      "id": "the-mix-nye-2027",
+      "venue": "mix",
+      "title": [
+        "Réveillon 2027 au Mix",
+        "New Year’s Eve 2027 at The Mix",
+        "رأس السنة 2027 في ذا ميكس",
+        "Nochevieja 2027 en The Mix"
+      ],
+      "artist": [
+        "Dîner et Gnawa",
+        "Dinner and Gnawa",
+        "عشاء وكناوة",
+        "Cena y gnawa"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://www.mixmarrakech.com/",
+      "description": [
+        "Menu de fête à 1 200 MAD, avec option végétarienne, Gnawa, danse et percussions. Tarif publié par un partenaire de réservation.",
+        "Holiday set menu listed at MAD 1,200 with a vegetarian option, Gnawa, dance and percussion. Price published by a booking partner.",
+        "قائمة أعياد بسعر 1200 درهم حسب شريك الحجز، مع خيار نباتي وكناوة ورقص وإيقاعات.",
+        "Menú festivo a 1.200 MAD según un colaborador de reservas, con opción vegetariana, gnawa, danza y percusión."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu publié par le partenaire commence par une croquette à la truffe, puis un carpaccio de maigre et une préparation de fruits de mer, suivis du carré d’agneau aux herbes et d’un dessert au café. La version végétarienne associe croquettes, fricassée de champignons, sorbet citron et risotto aux champignons avec truffe et parmesan.",
+            "Gnawa, danseuses et percussions sont au programme à partir de 20 h selon le partenaire. Le tarif annoncé est de 1 200 MAD par personne pour les deux menus ; la date limite d’acompte initiale du 24 décembre étant passée, contactez directement le restaurant pour une éventuelle réservation tardive.",
+            "La photographie liée est un visuel du restaurant provenant d’une précédente soirée, pas une affiche du réveillon 2027. Le programme hebdomadaire habituel est également détaillé sur la fiche du lieu."
+          ],
+          [
+            "The booking partner’s menu starts with a truffle croquette, then meagre carpaccio and a seafood course, herb-crusted lamb rack and a coffee dessert. The vegetarian set includes croquettes, mushroom fricassee, lemon sorbet and mushroom-truffle risotto with Parmesan.",
+            "Gnawa musicians, dancers and percussion are listed from 8 pm. The announced menu price is MAD 1,200 for either option; the original December 24 deposit deadline has passed, so contact the restaurant directly to check late booking.",
+            "The linked image is an official restaurant photo from a previous evening, not the 2027 event poster. See the venue profile for its regular weekly schedule."
+          ],
+          [
+            "تبدأ القائمة المنشورة لدى شريك الحجز بكروكيت الكمأة ثم كارباتشيو السمك وطبق من ثمار البحر، يليه ضلع الغنم بالأعشاب وحلوى القهوة. وتشمل القائمة النباتية الكروكيت والفطر وسوربيه الليمون وريزوتو الفطر والكمأة والبارميزان.",
+            "يتضمن البرنامج كناوة وراقصات وإيقاعات ابتداء من الثامنة مساءً وفق شريك الحجز. السعر المنشور 1200 درهم للقائمتين. وبما أن الموعد الأول لدفع العربون في 24 دجنبر قد مضى، تواصل مع المطعم للتحقق من إمكانية الحجز المتأخر.",
+            "الصورة المرتبطة من سهرة سابقة للمطعم وليست ملصق رأس السنة 2027. البرنامج الأسبوعي المعتاد متاح في صفحة المكان."
+          ],
+          [
+            "El menú del colaborador empieza con croqueta de trufa, después carpaccio de corvina y plato de marisco, seguido de costillar de cordero con hierbas y postre de café. La opción vegetariana incluye croquetas, fricasé de setas, sorbete de limón y risotto de setas, trufa y parmesano.",
+            "Gnawa, bailarinas y percusión aparecen desde las 20:00. El precio anunciado es 1.200 MAD para ambos menús; el plazo inicial del depósito del 24 de diciembre ha pasado, así que consulta directamente si aceptan reservas tardías.",
+            "La imagen enlazada es una fotografía oficial de una noche anterior, no el cartel de Nochevieja 2027. La ficha del local detalla su programa semanal."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://marrakechbestplace.com/en/new-years-eve",
+        "https://www.mixmarrakech.com/",
+        "https://www.mixmarrakech.com/wp-content/uploads/2025/10/NYE2025_Restaurant-The-Mix-Marrakech-Girls--232x300.webp"
+      ],
+      "officialArtworkUrl": "https://www.mixmarrakech.com/wp-content/uploads/2025/10/NYE2025_Restaurant-The-Mix-Marrakech-Girls--232x300.webp",
+      "organizerName": "The Mix Marrakech",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "food"
+    },
+    {
+      "id": "ikoya-nye-2027",
+      "venue": "ikoya",
+      "title": [
+        "Réveillon 2027 chez iKôya",
+        "New Year’s Eve 2027 at iKôya",
+        "رأس السنة 2027 في إيكويا",
+        "Nochevieja 2027 en iKôya"
+      ],
+      "artist": [
+        "Dîner et performances dansées",
+        "Dinner and dance performances",
+        "عشاء وعروض رقص",
+        "Cena y actuaciones de danza"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://ikoyamarrakech.com/",
+      "description": [
+        "Menu spécial du 31 décembre, coupe de champagne et performances dansées. Tenue élégante avec une touche scintillante.",
+        "December 31 set dinner, champagne and dance performances. Elegant dress with a touch of sparkle.",
+        "عشاء خاص ليلة 31 دجنبر مع كأس شامبانيا وعروض رقص. لباس أنيق بلمسة لامعة.",
+        "Menú especial del 31 de diciembre, champán y actuaciones de danza. Vestimenta elegante con un toque brillante."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu bilingue de l’établissement présente une coupe de champagne, nigiri au saumon avec foie gras et caviar, crevette royale croustillante, bar farci à la mousseline de gambas et velouté de homard, puis agneau confit aux cinq épices et dessert au chocolat avec glace banane.",
+            "Le visuel de l’établissement prévoit des performances de danse et une tenue élégante avec une touche scintillante. Un partenaire affiche 3 500 MAD par personne avec une échéance de paiement au 25 décembre ; le prix ne figure pas sur le menu et l’échéance est passée.",
+            "Pour les réservations tardives, confirmez directement auprès d’iKôya au +212 662 62 24 52, ainsi que l’heure d’arrivée et les conditions. Le flyer et le menu bilingue de cette soirée sont liés ci-dessous."
+          ],
+          [
+            "The bilingual venue menu begins with champagne and salmon nigiri with foie gras and caviar, followed by crispy king prawn, sea bass stuffed with prawn mousse and lobster velouté, five-spice lamb confit, and chocolate dessert with banana ice cream.",
+            "The venue flyer specifies dance performances and elegant dress with a touch of sparkle. A booking partner advertises MAD 3,500 per person with payment due December 25; the venue menu does not show a price, and that deadline has passed.",
+            "For late reservations, contact iKôya directly at +212 662 62 24 52 and confirm time, price and admission terms. The event flyer and bilingual menu are linked below."
+          ],
+          [
+            "تبدأ القائمة الثنائية اللغة بكأس شامبانيا ونيغيري السلمون مع كبد الأوز والكافيار، ثم قمرون مقرمش وقاروص محشو بموس القمرون وصلصة الكركند، ولحم الغنم بخمس بهارات وتحلية الشوكولاتة مع مثلجات الموز.",
+            "يذكر ملصق المطعم عروض رقص ولباساً أنيقاً بلمسة لامعة. يعرض أحد شركاء الحجز سعراً قدره 3500 درهم للشخص مع موعد دفع في 25 دجنبر؛ لا يظهر الثمن على القائمة الرسمية وقد انقضى الموعد.",
+            "للحجز المتأخر اتصل بإيكويا مباشرة على +212 662 62 24 52 لتأكيد الوقت والسعر والشروط. رابط الملصق والقائمة الثنائية اللغة أدناه."
+          ],
+          [
+            "El menú bilingüe del local comienza con champán y nigiri de salmón con foie gras y caviar, seguido de langostino crujiente, lubina rellena de mousse de gambas con velouté de bogavante, cordero confitado a cinco especias y postre de chocolate con helado de plátano.",
+            "El cartel del establecimiento anuncia danza y vestimenta elegante con un toque brillante. Un colaborador indica 3.500 MAD por persona con pago antes del 25 de diciembre; el menú oficial no muestra precio y el plazo ya pasó.",
+            "Para reservas tardías contacta directamente con iKôya en +212 662 62 24 52. Confirma horario, precio y condiciones. El cartel y el menú bilingüe están enlazados."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://www.marrakechbynight.com/en/new-years-eve-2027-marrakech?soiree=nye27-ikoya",
+        "https://www.marrakechbynight.com/assets/home/reveillon27/nye-15-ikoya-2-9c2f13bc286b.jpg",
+        "https://www.marrakechbynight.com/assets/home/reveillon27/nye-15-ikoya-1-71382b90c9ff.jpg",
+        "https://ikoyamarrakech.com/",
+        "https://marrakechbestplace.com/en/place/koya"
+      ],
+      "officialArtworkUrl": "https://www.marrakechbynight.com/assets/home/reveillon27/nye-15-ikoya-1-71382b90c9ff.jpg",
+      "organizerName": "iKôya Marrakech",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "food",
+      "detailLinks": [
+        {
+          "url": "https://www.marrakechbynight.com/assets/home/reveillon27/nye-15-ikoya-2-9c2f13bc286b.jpg",
+          "label": [
+            "Menu bilingue du réveillon",
+            "Bilingual New Year’s Eve menu",
+            "قائمة رأس السنة الثنائية اللغة",
+            "Menú bilingüe de Nochevieja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rtcma-m25-marrakech-20261228",
+      "venue": "rtcma",
+      "title": [
+        "Tournoi M25 Marrakech – Morocco Tennis Tour",
+        "M25 Marrakech – Morocco Tennis Tour",
+        "بطولة مراكش M25 للتنس",
+        "Torneo M25 Marrakech – Morocco Tennis Tour"
+      ],
+      "artist": [
+        "Tennis masculin sur terre battue",
+        "Men’s clay-court tennis",
+        "تنس الرجال على الملاعب الترابية",
+        "Tenis masculino en tierra batida"
+      ],
+      "type": "SportsEvent",
+      "start": "2026-12-27",
+      "end": "2027-01-03",
+      "url": "https://www.world.tennis/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/",
+      "description": [
+        "Tournoi international masculin M25 au Royal Tennis Club. Qualifications le 27 décembre, semaine officielle du 28 décembre au 3 janvier, tableau principal dès le 29.",
+        "Men’s M25 international tournament at Royal Tennis Club. Qualifying December 27, official tournament week December 28–January 3, singles main draw from December 29.",
+        "بطولة دولية للرجال M25 بالنادي الملكي للتنس. التصفيات 27 دجنبر، والأسبوع الرسمي من 28 دجنبر إلى 3 يناير، والجدول الرئيسي للفردي من 29 دجنبر.",
+        "Torneo masculino internacional M25 en Royal Tennis Club. Clasificación el 27 de diciembre, semana oficial del 28 de diciembre al 3 de enero y cuadro individual desde el 29."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le tournoi figure au calendrier World Tennis Tour et se joue sur terre battue en extérieur. La fiche officielle prévoit 64 joueurs dans les qualifications du simple, 32 au tableau principal et 16 équipes en double, pour une dotation totale de 30 000 USD.",
+            "Le visuel de la compétition publié le 23 décembre inclut le 27 décembre, premier jour des qualifications ; les dates de la semaine officielle sont du 28 décembre au 3 janvier. Le tableau principal du simple commence le 29 décembre.",
+            "Les horaires détaillés, l’accès des spectateurs et les éventuels tarifs ne sont pas publiés. Consultez les tableaux et résultats officiels, ou contactez le club au +212 524 43 19 02 avant de vous déplacer."
+          ],
+          [
+            "The tournament is listed on the official World Tennis Tour calendar and is played on outdoor clay. The fact sheet lists a 64-player singles qualifying draw, 32 singles main-draw players and 16 doubles teams, with a total prize fund of USD 30,000.",
+            "The competition poster published December 23 includes December 27, the first qualifying day. The official tournament week is December 28–January 3, and the singles main draw starts December 29.",
+            "Daily match times, spectator admission and ticket prices are not published. See the official draws and results or contact the club at +212 524 43 19 02 before visiting."
+          ],
+          [
+            "البطولة مدرجة في التقويم الرسمي لجولة World Tennis وتقام في ملاعب ترابية مكشوفة. يحدد الملف الرسمي 64 لاعباً في تصفيات الفردي و32 لاعباً في الجدول الرئيسي و16 فريقاً في الزوجي، بجوائز إجمالية 30 ألف دولار.",
+            "يتضمن ملصق البطولة المنشور في 23 دجنبر يوم 27 دجنبر، أول أيام التصفيات. يمتد الأسبوع الرسمي من 28 دجنبر إلى 3 يناير، ويبدأ الجدول الرئيسي للفردي في 29 دجنبر.",
+            "لم تنشر مواعيد المباريات اليومية ولا شروط دخول الجمهور أو أسعار التذاكر. راجع الجدول والنتائج الرسمية أو اتصل بالنادي عبر +212 524 43 19 02 قبل التنقل."
+          ],
+          [
+            "El torneo figura en el calendario oficial del World Tennis Tour y se juega en tierra batida al aire libre. La ficha oficial contempla 64 jugadores en la clasificación individual, 32 en el cuadro principal y 16 parejas en dobles, con una dotación total de 30.000 USD.",
+            "El cartel publicado el 23 de diciembre incluye el 27, primer día de clasificación. La semana oficial es del 28 de diciembre al 3 de enero; el cuadro individual principal comienza el 29.",
+            "No se han publicado horarios diarios, acceso del público ni precios de entradas. Consulta cuadros y resultados oficiales o llama al club al +212 524 43 19 02 antes de acudir."
+          ]
+        ]
+      },
+      "sourceLabel": [
+        "Fiche officielle et résultats",
+        "Official fact sheet and results",
+        "الملف الرسمي والنتائج",
+        "Ficha oficial y resultados"
+      ],
+      "sourceUrls": [
+        "https://www.world.tennis/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/",
+        "https://www.world.tennis/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/fact-sheet/",
+        "https://www.world.tennis/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/draws-and-results/",
+        "https://www.frmt.ma/",
+        "https://fr.le7tv.ma/2026/12/23/marrakech-accueille-le-tournoi-international-de-tennis-m25-world-tennis-tour-du-27-decembre-au-3-janvier/",
+        "https://fr.le7tv.ma/wp-content/uploads/2026/12/Capture-decran-2026-12-23-161338.webp"
+      ],
+      "officialArtworkUrl": "https://fr.le7tv.ma/wp-content/uploads/2026/12/Capture-decran-2026-12-23-161338.webp",
+      "organizerName": "World Tennis Tour / FRMT",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "sports",
+      "typeLabel": [
+        "Tournoi de tennis",
+        "Tennis tournament",
+        "بطولة تنس",
+        "Torneo de tenis"
+      ],
+      "detailLinks": [
+        {
+          "url": "https://www.world.tennis/en/tournament/m25-marrakech/mar/2026/m-itf-mar-2026-007/draws-and-results/",
+          "label": [
+            "Tableaux et résultats",
+            "Draws and results",
+            "الجداول والنتائج",
+            "Cuadros y resultados"
+          ]
+        }
+      ],
+      "metaTitle": [
+        "Tournoi M25 Marrakech : tennis au RTCMA",
+        "M25 Marrakech ITF tennis tournament at RTCMA",
+        "بطولة مراكش M25 للتنس في النادي الملكي",
+        "Torneo de tenis M25 Marrakech en el RTCMA"
+      ]
     }
   ],
   "sources": [

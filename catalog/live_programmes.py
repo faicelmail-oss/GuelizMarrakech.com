@@ -13,7 +13,7 @@ BOOK=['Réserver','Book','احجز','Reservar']
 FILM=['Film et affiche officielle','Film and official poster','الفيلم والملصق الرسمي','Película y cartel oficial']
 CAT=['Filtrer les événements','Filter events','تصفية الفعاليات','Filtrar eventos']
 ALL=['Tous','All','الكل','Todos']
-LABELS={'nightlife':['Vie nocturne','Nightlife','السهر','Vida nocturna'],'cinema':['Cinéma','Cinema','سينما','Cine'],'exhibition':['Expositions','Exhibitions','معارض','Exposiciones'],'food':['Restaurants et soirées','Dining and special evenings','مطاعم وسهرات','Restaurantes y cenas'],'music':['Musique et concerts','Music and concerts','موسيقى وحفلات','Música y conciertos'],'comedy':['Humour et spectacles','Comedy and shows','كوميديا وعروض','Comedia y espectáculos'],'other':['Rencontres et événements','Talks and events','لقاءات وفعاليات','Encuentros y eventos']}
+LABELS={'nightlife':['Vie nocturne','Nightlife','السهر','Vida nocturna'],'cinema':['Cinéma','Cinema','سينما','Cine'],'exhibition':['Expositions','Exhibitions','معارض','Exposiciones'],'food':['Restaurants et soirées','Dining and special evenings','مطاعم وسهرات','Restaurantes y cenas'],'music':['Musique et concerts','Music and concerts','موسيقى وحفلات','Música y conciertos'],'comedy':['Humour et spectacles','Comedy and shows','كوميديا وعروض','Comedia y espectáculos'],'sports':['Sport','Sports','رياضة','Deportes'],'other':['Rencontres et événements','Talks and events','لقاءات وفعاليات','Encuentros y eventos']}
 from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 def e(s):return html.escape(str(s),quote=True)
 def active(d):

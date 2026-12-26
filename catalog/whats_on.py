@@ -60,7 +60,7 @@ def redesign(root,s,j,d,url):
   lead=f'<article class="wo-feature" data-wo-feature data-cat="{cat(featured)}" data-start="{e(featured["start"])}" data-end="{e(featured["end"])}">{picture}<div class="wo-feature-copy"><p class="wo-eyebrow">{e(FEATURE[j])} · {times(featured,j)}</p><h2><a href="{e(u)}">{e(title)}</a></h2><p>{e(featured["description"][j])}</p><a class="wo-feature-link" href="{e(u)}">{e(DETAIL[j])}</a></div></article>'
  cats={c for x in data['events'] for c in cats_for(x)}|{'cinema'}
  catnames={'all':ALL[j],**{k:LABELS[k][j] for k in LABELS}}
- catbuttons=''.join(f'<button type="button" data-wo-cat="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(catnames[k])}</button>' for k in ['all','cinema','exhibition','food','music','nightlife','comedy','other'] if k=='all' or k in cats)
+ catbuttons=''.join(f'<button type="button" data-wo-cat="{k}" aria-pressed="{"true" if k=="all" else "false"}">{e(catnames[k])}</button>' for k in ['all','cinema','exhibition','food','music','nightlife','comedy','sports','other'] if k=='all' or k in cats)
  opts=''.join(f'<option value="{k}">{e(v)}</option>' for k,v in zip(['all','today','week','archive'],PERIOD[j]))
  controls=f'<div class="wo-controls"><div class="wo-categories" aria-label="{e(CAT[j])}">{catbuttons}</div><div class="wo-tools"><label><span>{e(DATE[j])}</span><select id="wo-period">{opts}</select></label><label class="wo-search"><span class="wo-sr">{e(SEARCH[j])}</span><input type="search" id="wo-search" placeholder="{e(SEARCH[j])}"></label></div></div>'
  films=defaultdict(list)

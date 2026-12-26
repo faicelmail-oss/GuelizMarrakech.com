@@ -15,7 +15,9 @@
     "leone-discoteca-marrakech",
     "noto-marrakech",
     "folk-marrakech",
-    "le-douar-m-avenue"
+    "le-douar-m-avenue",
+    "the-mix-marrakech",
+    "ikoya-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -325,6 +327,38 @@
         -8.0175005
       ],
       "geo": "Official restaurant address is rooftop of named Meydene cultural building, M Avenue L32, https://ledouar.com/nous-trouver/. Shared verified Meydene building point (named OSM node updated Nov 2025, same official website/address); not an individually surveyed entrance."
+    },
+    "the-mix-marrakech": {
+      "sources": [
+        "https://www.mixmarrakech.com/",
+        "https://www.mixmarrakech.com/menu/",
+        "https://www.mixmarrakech.com/contact-us/",
+        "https://marrakechbestplace.com/en/new-years-eve",
+        "https://lumentables.com/restaurants/marrakech/mix-marrakech?lang=fr",
+        "https://marocindex.com/marrakech/restaurant/the-mix-marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6347846,
+        -8.0133829
+      ],
+      "geo": "Named Marocindex Waze directions https://waze.com/ul?ll=31.6347846%2C-8.0133829&navigate=yes corroborated independently by LumenTables named directions 31.634785,-8.013383 and matching official 18 Rue Liberté, telephone. Building-level marker."
+    },
+    "ikoya-marrakech": {
+      "sources": [
+        "https://ikoyamarrakech.com/",
+        "https://ikoyamarrakech.com/ikoya-marrakech-menu/",
+        "https://ikoyamarrakech.com/our-story/",
+        "https://www.marrakechbynight.com/en/new-years-eve-2027-marrakech?soiree=nye27-ikoya",
+        "https://marrakechbestplace.com/en/place/koya",
+        "https://www.moroccobars.com/marrakech/restaurants/koya-restaurant-lounge-chijoye6"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.624104,
+        -8.0032455
+      ],
+      "geo": "Official named KÔYA map link includes 31.624104,-8.0032455, corroborated rounded 31.6241,-8.0032 with matching official website and Avenue Echouhada address on https://www.moroccobars.com/marrakech/restaurants/koya-restaurant-lounge-chijoye6. Building-level location not surveyed entrance."
     }
   }
 }
