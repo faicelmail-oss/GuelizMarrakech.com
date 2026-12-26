@@ -22,6 +22,7 @@ def build(root,origin,read,write,data,new,graph,setgraph):
     news=json.loads((root/'catalog/local-news.json').read_text())
     places={d['slug']:d for d in data};by=defaultdict(list);by_news=defaultdict(list)
     programme_by={v['slug']:v['officialProgramme'] for v in nh['venues'].values() if v.get('officialProgramme')}
+    extra_programmes={v['slug']:v.get('additionalProgrammes',[]) for v in nh['venues'].values()}
     now=datetime.now(ZONE);by_event={x['id']:x for x in nh['events']}
     for x in nh['events']:
         slug=nh['venues'][x['venue']]['slug']
@@ -52,6 +53,8 @@ def build(root,origin,read,write,data,new,graph,setgraph):
             if items:
                 programme=programme_by.get(slug)
                 programme_link=f'<p><a href="{esc(programme)}" rel="noopener noreferrer">{esc(["Programme complet","Full program","البرنامج الكامل","Programa completo"][j])}</a></p>' if programme else ''
+                for extra in extra_programmes.get(slug,[]):
+                    programme_link+=f'<p><a href="{esc(extra["url"])}" rel="noopener noreferrer">{esc(extra["label"][j])}</a></p>'
                 block=f'<section class="information-section venue-activity" id="venue-activity"><h2>{esc(HEAD[j])}</h2><ul>{"".join(items)}</ul>{programme_link}</section>'
             if by_news[slug]:
                 stories=[]

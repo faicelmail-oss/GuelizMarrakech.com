@@ -558,6 +558,17 @@
         "Open 10 AM–6 PM except Wednesday; last admission 5:30 PM. Use the official ticket portal and check the sites included.",
         "يفتح من 10:00 إلى 18:00 باستثناء الأربعاء وآخر دخول 17:30. تحقق من الأماكن التي تشملها تذكرتك الرسمية.",
         "Abierto de 10:00 a 18:00 salvo miércoles, último acceso a las 17:30. Comprueba los espacios incluidos en la entrada oficial."
+      ],
+      "additionalProgrammes": [
+        {
+          "url": "https://www.aammarrakech.com/",
+          "label": [
+            "Programme musical de l’AAMM",
+            "AAMM music program",
+            "البرنامج الموسيقي لجمعية أصدقاء الموسيقى",
+            "Programa musical de la AAMM"
+          ]
+        }
       ]
     },
     "es-saadi-palace": {
@@ -5939,6 +5950,801 @@
         "Hall Royal, apertura de puertas a las 19:30. Consulta las entradas antes de desplazarte."
       ],
       "officialArtworkUrl": "https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794229621485-s2cxvwsq1gf.png"
+    },
+    {
+      "id": "yslm-la-fille-mal-gardee-20270313",
+      "venue": "yslm",
+      "title": [
+        "La Fille mal gardée : ballet de l’Opéra de Paris",
+        "La Fille mal gardée: Paris Opera Ballet screening",
+        "لا فيي مال غارديه: عرض باليه أوبرا باريس",
+        "La Fille mal gardée: proyección del Ballet de la Ópera de París"
+      ],
+      "metaTitle": [
+        "La Fille mal gardée : ballet de l’Opéra de Paris · Marrakech",
+        "La Fille mal gardée: Paris Opera Ballet screening · Marrakech",
+        "لا فيي مال غارديه: عرض باليه أوبرا باريس · Marrakech",
+        "La Fille mal gardée: proyección del Ballet de la Ópera de París · Marrakech"
+      ],
+      "description": [
+        "Une projection gratuite du ballet comique de Frederick Ashton à l’Auditorium Pierre Bergé.",
+        "A free screening of Frederick Ashton’s comic ballet at the Pierre Bergé Auditorium.",
+        "عرض مجاني لباليه فريدريك أشتون الكوميدي في قاعة بيير بيرجيه.",
+        "Proyección gratuita del ballet cómico de Frederick Ashton en el Auditorio Pierre Bergé."
+      ],
+      "artist": [
+        "Ballet de l’Opéra de Paris",
+        "Paris Opera Ballet",
+        "باليه أوبرا باريس",
+        "Ballet de la Ópera de París"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/ballets/104-la-fille-mal-gardee.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/ballets/104-la-fille-mal-gardee.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Lise souhaite épouser Colas, mais sa mère a choisi un autre prétendant. Cette version de Frederick Ashton, entrée au répertoire de l’Opéra de Paris en 2007, associe danse classique, scènes de village et comédie. Léonore Baulac et Guillaume Diop dansent les rôles principaux.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Projection sur invitation gratuite. Réservez les places adultes et enfants dans la billetterie officielle. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Lise wants to marry Colas, but her mother has another suitor in mind. Ashton’s version, added to the Paris Opera repertoire in 2007, blends classical dance and rural comedy. Léonore Baulac and Guillaume Diop perform the leading roles.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Free screening with advance reservation. Reserve adult and child places through the official ticketing site. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "ترغب ليز في الزواج من كولاس، لكن أمها اختارت عريساً آخر. تمزج نسخة فريدريك أشتون، المدرجة ضمن عروض أوبرا باريس منذ 2007، بين الرقص الكلاسيكي والكوميديا الريفية. يؤدي ليونور بولك وغيوم ديوب الدورين الرئيسيين.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. عرض مجاني بالدعوة؛ احجز مقاعد البالغين والأطفال عبر منصة التذاكر الرسمية. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "Lise quiere casarse con Colas, pero su madre ha elegido a otro pretendiente. La versión de Ashton, incorporada al repertorio de la Ópera de París en 2007, combina danza clásica y comedia rural. Léonore Baulac y Guillaume Diop interpretan los papeles principales.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Proyección gratuita con reserva previa. Reserva las entradas de adultos y niños en la taquilla oficial. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 0,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "typeLabel": [
+        "Retransmission de ballet",
+        "Ballet screening",
+        "عرض باليه",
+        "Proyección de ballet"
+      ],
+      "discoveryCategory": "other",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/279-large_default/la-fille-mal-gardee.jpg"
+    },
+    {
+      "id": "yslm-florian-noack-20270317",
+      "venue": "yslm",
+      "title": [
+        "Florian Noack : récital de piano",
+        "Florian Noack: piano recital",
+        "فلوريان نواك: أمسية بيانو",
+        "Florian Noack: recital de piano"
+      ],
+      "metaTitle": [
+        "Florian Noack : récital de piano · Marrakech",
+        "Florian Noack: piano recital · Marrakech",
+        "فلوريان نواك: أمسية بيانو · Marrakech",
+        "Florian Noack: recital de piano · Marrakech"
+      ],
+      "description": [
+        "Un concert réunissant Schubert, Bach, Liszt et Tchaïkovski.",
+        "A recital featuring Schubert, Bach, Liszt, and Tchaikovsky.",
+        "أمسية تضم أعمال شوبرت وباخ وليست وتشايكوفسكي.",
+        "Un recital con obras de Schubert, Bach, Liszt y Chaikovski."
+      ],
+      "artist": [
+        "Florian Noack",
+        "Florian Noack",
+        "Florian Noack",
+        "Florian Noack"
+      ],
+      "type": "MusicEvent",
+      "start": "2027-03-17",
+      "end": "2027-03-17",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/concerts/114-concert-piano-florian-noack.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/concerts/114-concert-piano-florian-noack.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Florian Noack, professeur au Conservatoire royal de Liège, mêle la Sonate D.566 de Schubert à des transcriptions et pièces virtuoses. Il joue notamment des études de Liszt ainsi que sa transcription de Roméo et Juliette de Tchaïkovski.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Entrée : 300 MAD. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Florian Noack, a piano professor at the Royal Conservatory of Liège, pairs Schubert’s D.566 sonata with transcriptions and virtuoso pieces, including Liszt études and his arrangement of Tchaikovsky’s Romeo and Juliet.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Admission: MAD 300. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "يجمع فلوريان نواك، أستاذ البيانو بالمعهد الملكي للموسيقى في لييج، بين سوناتا شوبرت D.566 ومقطوعات واقتباسات للبيانو، منها دراسات ليست ومعالجته لعمل روميو وجولييت لتشايكوفسكي.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. ثمن التذكرة: 300 درهماً. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "Florian Noack, profesor del Conservatorio Real de Lieja, combina la sonata D.566 de Schubert con transcripciones y piezas virtuosas, entre ellas estudios de Liszt y su arreglo de Romeo y Julieta de Chaikovski.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entrada: 300 MAD. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 300,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "performerName": "Florian Noack",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/img/cms/10.jpg"
+    },
+    {
+      "id": "yslm-silent-night-20270320",
+      "venue": "yslm",
+      "title": [
+        "Silent Night : retransmission du Metropolitan Opera",
+        "Silent Night: Metropolitan Opera screening",
+        "ليلة صامتة: عرض أوبرا متروبوليتان",
+        "Silent Night: proyección del Metropolitan Opera"
+      ],
+      "metaTitle": [
+        "Silent Night : retransmission du Metropolitan Opera · Marrakech",
+        "Silent Night: Metropolitan Opera screening · Marrakech",
+        "ليلة صامتة: عرض أوبرا متروبوليتان · Marrakech",
+        "Silent Night: proyección del Metropolitan Opera · Marrakech"
+      ],
+      "description": [
+        "Un opéra contemporain inspiré de la trêve de Noël 1914, sur grand écran à Marrakech.",
+        "A contemporary opera inspired by the 1914 Christmas truce, on the big screen in Marrakech.",
+        "أوبرا معاصرة مستوحاة من هدنة عيد الميلاد سنة 1914 على الشاشة الكبيرة بمراكش.",
+        "Una ópera contemporánea inspirada en la tregua navideña de 1914, en pantalla grande en Marrakech."
+      ],
+      "artist": [
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "startTime": "17:55",
+      "url": "https://billetterie.aammarrakech.com/operas/98-silent-night.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/operas/98-silent-night.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "L’œuvre suit des combattants de camps opposés qui interrompent les hostilités durant une nuit de Noël. La production de James Robinson, dirigée par Dalia Stasevska, réunit Elza van den Heever, Ben Bliss et Rolando Villazón. Le spectacle est chanté en anglais, français et allemand.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Tarifs : 400 MAD pour le public, 300 MAD pour les adhérents. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Set during the First World War, the Pulitzer-winning opera follows soldiers on opposing sides who put aside hostilities during Christmas. James Robinson’s production is conducted by Dalia Stasevska and features Elza van den Heever, Ben Bliss, and Rolando Villazón. Sung in English, French, and German.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Tickets: MAD 400 for the general public; MAD 300 for members. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "تتناول الأوبرا الحائزة جائزة بوليتزر لحظة توقف القتال بين جنود من أطراف متعارضة في الحرب العالمية الأولى ليلة عيد الميلاد. الإخراج لجيمس روبنسون والقيادة لداليا ستاسيفسكا، بمشاركة إلزا فان دن هيفر وبن بليس ورولاندو فيلازون. الغناء بالإنجليزية والفرنسية والألمانية.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. التذاكر: 400 درهماً للعموم و300 للأعضاء. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "La ópera, ganadora del Pulitzer, sigue a soldados de bandos contrarios durante una tregua navideña de la Primera Guerra Mundial. La producción de James Robinson, dirigida por Dalia Stasevska, reúne a Elza van den Heever, Ben Bliss y Rolando Villazón. Cantada en inglés, francés y alemán.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entradas: 400 MAD para público general, 300 para socios. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 400,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "typeLabel": [
+        "Retransmission d’opéra",
+        "Opera screening",
+        "عرض أوبرا",
+        "Proyección de ópera"
+      ],
+      "discoveryCategory": "music",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/235-large_default/silent-night.jpg"
+    },
+    {
+      "id": "yslm-manon-20270403",
+      "venue": "yslm",
+      "title": [
+        "Manon : retransmission du Metropolitan Opera",
+        "Manon: Metropolitan Opera screening",
+        "مانون: عرض أوبرا متروبوليتان",
+        "Manon: proyección del Metropolitan Opera"
+      ],
+      "metaTitle": [
+        "Manon : retransmission du Metropolitan Opera · Marrakech",
+        "Manon: Metropolitan Opera screening · Marrakech",
+        "مانون: عرض أوبرا متروبوليتان · Marrakech",
+        "Manon: proyección del Metropolitan Opera · Marrakech"
+      ],
+      "description": [
+        "L’opéra de Jules Massenet dans une production de Laurent Pelly.",
+        "Jules Massenet’s opera in a production by Laurent Pelly.",
+        "أوبرا جول ماسنيه بإخراج لوران بيلي.",
+        "La ópera de Jules Massenet en una producción de Laurent Pelly."
+      ],
+      "artist": [
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "startTime": "16:55",
+      "url": "https://billetterie.aammarrakech.com/operas/99-manon.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/operas/99-manon.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Manon tombe amoureuse du chevalier des Grieux, mais son attirance pour le luxe met leur relation à l’épreuve. Nadine Sierra et Matthew Polenzani incarnent les deux protagonistes sous la direction musicale d’Yves Abel. Il s’agit d’une retransmission, pas d’une représentation locale.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Tarifs : 400 MAD pour le public, 300 MAD pour les adhérents. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Manon falls for the Chevalier des Grieux, but her attraction to luxury strains their relationship. Nadine Sierra and Matthew Polenzani take the leading roles, conducted by Yves Abel. This is a screening, not an on-site opera performance.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Tickets: MAD 400 for the general public; MAD 300 for members. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "تقع مانون في حب الفارس دي غريو، لكن انجذابها إلى حياة الترف يضع علاقتهما على المحك. تؤدي نادين سييرا وماثيو بولينزاني الدورين الرئيسيين بقيادة إيف أبيل. يتعلق الأمر بعرض على الشاشة لا بأوبرا حية في القاعة.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. التذاكر: 400 درهماً للعموم و300 للأعضاء. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "Manon se enamora del caballero des Grieux, pero su deseo de lujo pone en peligro la relación. Nadine Sierra y Matthew Polenzani protagonizan la producción, dirigida musicalmente por Yves Abel. Es una proyección, no una representación local.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entradas: 400 MAD para público general, 300 para socios. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 400,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "typeLabel": [
+        "Retransmission d’opéra",
+        "Opera screening",
+        "عرض أوبرا",
+        "Proyección de ópera"
+      ],
+      "discoveryCategory": "music",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/237-large_default/manon.jpg"
+    },
+    {
+      "id": "yslm-nour-ayadi-20270414",
+      "venue": "yslm",
+      "title": [
+        "Nour Ayadi : récital de piano",
+        "Nour Ayadi: piano recital",
+        "نور عيادي: أمسية بيانو",
+        "Nour Ayadi: recital de piano"
+      ],
+      "metaTitle": [
+        "Nour Ayadi : récital de piano · Marrakech",
+        "Nour Ayadi: piano recital · Marrakech",
+        "نور عيادي: أمسية بيانو · Marrakech",
+        "Nour Ayadi: recital de piano · Marrakech"
+      ],
+      "description": [
+        "La pianiste marocaine Nour Ayadi en récital à l’Auditorium Pierre Bergé.",
+        "Moroccan pianist Nour Ayadi in recital at the Pierre Bergé Auditorium.",
+        "عازفة البيانو المغربية نور عيادي في أمسية بقاعة بيير بيرجيه.",
+        "La pianista marroquí Nour Ayadi ofrece un recital en el Auditorio Pierre Bergé."
+      ],
+      "artist": [
+        "Nour Ayadi",
+        "Nour Ayadi",
+        "Nour Ayadi",
+        "Nour Ayadi"
+      ],
+      "type": "MusicEvent",
+      "start": "2027-04-14",
+      "end": "2027-04-14",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/concerts/115-concert-piano-nour-ayadi-.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/concerts/115-concert-piano-nour-ayadi-.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Nour Ayadi a commencé sa formation au Maroc, puis poursuivi ses études en France et à Genève. Lauréate du concours Lalla Meryem et du Prix Cortot, elle a notamment joué à Verbier et à La Roque d’Anthéron. Le détail des œuvres sera communiqué ultérieurement par l’organisateur.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Entrée : 300 MAD. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Nour Ayadi began her musical education in Morocco and continued in France and Geneva. A winner of the Lalla Meryem competition and Cortot Prize, she has performed at Verbier and La Roque d’Anthéron. The exact works have not yet been published.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Admission: MAD 300. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "بدأت نور عيادي تكوينها الموسيقي بالمغرب ثم تابعت دراستها بفرنسا وجنيف. فازت بجائزة مسابقة للا مريم وجائزة كورتو، وقدمت عروضاً في فيربييه ولا روك دانتيرون. لم تُحدد بعد الأعمال التي ستعزفها في هذه الأمسية.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. ثمن التذكرة: 300 درهماً. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "Nour Ayadi comenzó su formación musical en Marruecos y continuó sus estudios en Francia y Ginebra. Ganadora del concurso Lalla Meryem y del Premio Cortot, ha actuado en Verbier y La Roque d’Anthéron. Aún no se ha publicado el repertorio exacto.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entrada: 300 MAD. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 300,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "performerName": "Nour Ayadi",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/img/cms/11.jpg"
+    },
+    {
+      "id": "yslm-otello-20270424",
+      "venue": "yslm",
+      "title": [
+        "Otello : retransmission du Metropolitan Opera",
+        "Otello: Metropolitan Opera screening",
+        "عطيل: عرض أوبرا متروبوليتان",
+        "Otello: proyección del Metropolitan Opera"
+      ],
+      "metaTitle": [
+        "Otello : retransmission du Metropolitan Opera · Marrakech",
+        "Otello: Metropolitan Opera screening · Marrakech",
+        "عطيل: عرض أوبرا متروبوليتان · Marrakech",
+        "Otello: proyección del Metropolitan Opera · Marrakech"
+      ],
+      "description": [
+        "Verdi et Shakespeare réunis dans une production de Bartlett Sher.",
+        "Verdi and Shakespeare meet in Bartlett Sher’s staging of Otello.",
+        "فيردي وشكسبير في عرض عطيل بإخراج بارتليت شير.",
+        "Verdi y Shakespeare en Otello, con puesta en escena de Bartlett Sher."
+      ],
+      "artist": [
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "startTime": "16:55",
+      "url": "https://billetterie.aammarrakech.com/operas/100-otello.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/operas/100-otello.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Iago manipule Otello et fait naître des soupçons contre Desdemona. Dans cette production du Met, Brian Jagde chante Otello, Ailyn Pérez Desdemona et Artur Ruciński Iago, avec Michele Mariotti à la direction musicale.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Tarifs : 400 MAD pour le public, 300 MAD pour les adhérents. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Iago manipulates Otello into suspecting Desdemona. In this Metropolitan Opera staging, Brian Jagde sings Otello, Ailyn Pérez sings Desdemona, and Artur Ruciński sings Iago; Michele Mariotti conducts.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Tickets: MAD 400 for the general public; MAD 300 for members. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "يدفع ياغو عطيل إلى الشك في ديدمونة عبر الخداع. في إنتاج متروبوليتان هذا، يؤدي براين جاغد دور عطيل وآيلين بيريز دور ديدمونة وآرتور روشينسكي دور ياغو، بقيادة ميكيلي ماريوتي.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. التذاكر: 400 درهماً للعموم و300 للأعضاء. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "Yago manipula a Otello y le hace desconfiar de Desdémona. En esta producción del Metropolitan Opera cantan Brian Jagde, Ailyn Pérez y Artur Ruciński, con dirección musical de Michele Mariotti.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entradas: 400 MAD para público general, 300 para socios. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 400,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "typeLabel": [
+        "Retransmission d’opéra",
+        "Opera screening",
+        "عرض أوبرا",
+        "Proyección de ópera"
+      ],
+      "discoveryCategory": "music",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/239-large_default/otello.jpg"
+    },
+    {
+      "id": "yslm-notre-dame-de-paris-20270508",
+      "venue": "yslm",
+      "title": [
+        "Notre-Dame de Paris : ballet signé Roland Petit",
+        "Notre-Dame de Paris: Roland Petit ballet screening",
+        "نوتردام باريس: عرض باليه لرولان بوتي",
+        "Notre-Dame de Paris: proyección del ballet de Roland Petit"
+      ],
+      "metaTitle": [
+        "Notre-Dame de Paris : ballet signé Roland Petit · Marrakech",
+        "Notre-Dame de Paris: Roland Petit ballet screening · Marrakech",
+        "نوتردام باريس: عرض باليه لرولان بوتي · Marrakech",
+        "Notre-Dame de Paris: proyección del ballet de Roland Petit · Marrakech"
+      ],
+      "description": [
+        "Le ballet de Roland Petit, avec les costumes d’Yves Saint Laurent, à découvrir sur grand écran.",
+        "Roland Petit’s ballet, featuring costumes by Yves Saint Laurent, on the big screen.",
+        "عرض باليه رولان بوتي بأزياء إيف سان لوران على الشاشة الكبيرة.",
+        "El ballet de Roland Petit, con vestuario de Yves Saint Laurent, en pantalla grande."
+      ],
+      "artist": [
+        "Ballet de l’Opéra de Paris",
+        "Paris Opera Ballet",
+        "باليه أوبرا باريس",
+        "Ballet de la Ópera de París"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/ballets/105-37-notre-dame-de-paris.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/ballets/105-37-notre-dame-de-paris.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Adapté du roman de Victor Hugo, le ballet retrace les destins d’Esmeralda, Quasimodo, Frollo et Phoebus. La chorégraphie de Roland Petit figure dans le répertoire de l’Opéra de Paris, avec des costumes conçus par Yves Saint Laurent — un lien singulier avec le lieu de projection.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Tarifs : 300 MAD pour le public, 250 MAD pour les adhérents. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association.",
+            "Le tarif indiqué concerne les adultes ; le prix enfant reste à confirmer."
+          ],
+          [
+            "Adapted from Victor Hugo’s novel, the ballet follows Esmeralda, Quasimodo, Frollo, and Phoebus. Roland Petit’s choreography is part of the Paris Opera repertoire, with costumes designed by Yves Saint Laurent — a particular connection to the screening venue.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Tickets: MAD 300 for the general public; MAD 250 for members. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website.",
+            "The listed price is for adults; check the child ticket price."
+          ],
+          [
+            "يستند الباليه إلى رواية فيكتور هوغو ويتتبع مصائر إسميرالدا وكوازيمودو وفرولو وفويبوس. يجمع بين تصميم حركات رولان بوتي وأزياء إيف سان لوران، وهو رابط خاص بمكان العرض.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. التذاكر: 300 درهماً للعموم و250 للأعضاء. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية.",
+            "السعر المذكور للبالغين؛ تحقق من ثمن تذكرة الأطفال."
+          ],
+          [
+            "Adaptado de la novela de Victor Hugo, el ballet sigue a Esmeralda, Quasimodo, Frollo y Phoebus. La coreografía de Roland Petit, con vestuario de Yves Saint Laurent, establece un vínculo especial con el lugar de proyección.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entradas: 300 MAD para público general, 250 para socios. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación.",
+            "El precio indicado es para adultos; confirma el precio infantil."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 300,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "typeLabel": [
+        "Retransmission de ballet",
+        "Ballet screening",
+        "عرض باليه",
+        "Proyección de ballet"
+      ],
+      "discoveryCategory": "other",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/249-large_default/notre-dame-de-paris.jpg"
+    },
+    {
+      "id": "yslm-roger-muraro-20270526",
+      "venue": "yslm",
+      "title": [
+        "Roger Muraro : récital Chopin, Liszt et Debussy",
+        "Roger Muraro: Chopin, Liszt and Debussy recital",
+        "روجيه مورارو: أمسية شوبان وليست وديبوسي",
+        "Roger Muraro: recital de Chopin, Liszt y Debussy"
+      ],
+      "metaTitle": [
+        "Roger Muraro : récital Chopin, Liszt et Debussy · Marrakech",
+        "Roger Muraro: Chopin, Liszt and Debussy recital · Marrakech",
+        "روجيه مورارو: أمسية شوبان وليست وديبوسي · Marrakech",
+        "Roger Muraro: recital de Chopin, Liszt y Debussy · Marrakech"
+      ],
+      "description": [
+        "Une soirée consacrée à trois compositeurs du répertoire pianistique.",
+        "An evening dedicated to three composers of the piano repertoire.",
+        "أمسية مخصصة لثلاثة من مؤلفي موسيقى البيانو.",
+        "Una velada dedicada a tres compositores del repertorio pianístico."
+      ],
+      "artist": [
+        "Roger Muraro",
+        "Roger Muraro",
+        "Roger Muraro",
+        "Roger Muraro"
+      ],
+      "type": "MusicEvent",
+      "start": "2027-05-26",
+      "end": "2027-05-26",
+      "startTime": "19:00",
+      "url": "https://billetterie.aammarrakech.com/concerts/116-concert-piano-roger-muraro.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/concerts/116-concert-piano-roger-muraro.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Roger Muraro, connu notamment pour son travail sur l’œuvre pour piano d’Olivier Messiaen, se consacre également au répertoire romantique. Le récital réunit Chopin, Liszt et Debussy ; le détail des pièces sera précisé ultérieurement.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Entrée : 300 MAD. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "Roger Muraro, particularly known for his work on Olivier Messiaen’s piano music, also performs the Romantic repertoire. The recital features Chopin, Liszt, and Debussy; individual works are to be confirmed.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Admission: MAD 300. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "يشتهر روجيه مورارو بتفسير أعمال أوليفييه ميسيان للبيانو ويهتم كذلك بالموسيقى الرومانسية. تشمل الأمسية مؤلفات شوبان وليست وديبوسي، وستحدد المقطوعات لاحقاً.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. ثمن التذكرة: 300 درهماً. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "Roger Muraro, conocido especialmente por su trabajo sobre la música para piano de Olivier Messiaen, también interpreta repertorio romántico. El recital reúne a Chopin, Liszt y Debussy; las piezas concretas se confirmarán más adelante.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entrada: 300 MAD. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 300,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "performerName": "Roger Muraro",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/img/cms/12.jpg"
+    },
+    {
+      "id": "yslm-parsifal-20270605",
+      "venue": "yslm",
+      "title": [
+        "Parsifal : retransmission du Metropolitan Opera",
+        "Parsifal: Metropolitan Opera screening",
+        "بارسيفال: عرض أوبرا متروبوليتان",
+        "Parsifal: proyección del Metropolitan Opera"
+      ],
+      "metaTitle": [
+        "Parsifal : retransmission du Metropolitan Opera · Marrakech",
+        "Parsifal: Metropolitan Opera screening · Marrakech",
+        "بارسيفال: عرض أوبرا متروبوليتان · Marrakech",
+        "Parsifal: proyección del Metropolitan Opera · Marrakech"
+      ],
+      "description": [
+        "Le dernier opéra de Wagner, dans la mise en scène de François Girard.",
+        "Wagner’s final opera, staged by François Girard.",
+        "أوبرا فاغنر الأخيرة بإخراج فرانسوا جيرار.",
+        "La última ópera de Wagner, con puesta en escena de François Girard."
+      ],
+      "artist": [
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera",
+        "Metropolitan Opera"
+      ],
+      "type": "ScreeningEvent",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "startTime": "15:55",
+      "url": "https://billetterie.aammarrakech.com/operas/101-parsifal.html",
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/operas/101-parsifal.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le jeune Parsifal entreprend une quête pour guérir le roi Amfortas et restaurer l’ordre du Graal. Piotr Beczała, Elīna Garanča et Peter Mattei tiennent les rôles principaux, sous la direction de Yannick Nézet-Séguin.",
+            "Auditorium Pierre Bergé, Musée Yves Saint Laurent. Tarifs : 400 MAD pour le public, 300 MAD pour les adhérents. Retrait des billets à l’auditorium une heure avant le début. Vérifiez la disponibilité sur la billetterie de l’association."
+          ],
+          [
+            "The young Parsifal sets out to heal King Amfortas and restore the order of the Grail. Piotr Beczała, Elīna Garanča, and Peter Mattei lead the cast, with Yannick Nézet-Séguin conducting.",
+            "Pierre Bergé Auditorium, Yves Saint Laurent Museum. Tickets: MAD 400 for the general public; MAD 300 for members. Collect tickets at the auditorium one hour before the start. Check availability through the association’s ticketing website."
+          ],
+          [
+            "ينطلق الشاب بارسيفال في مهمة لشِفاء الملك أمفورتاس واستعادة نظام الكأس المقدسة. يؤدي بيوتر بيتشالا وإيلينا غارانشا وبيتر ماتيي الأدوار الرئيسية بقيادة يانيك نيزيت سيغوين.",
+            "قاعة بيير بيرجيه، متحف إيف سان لوران. التذاكر: 400 درهماً للعموم و300 للأعضاء. تسحب التذاكر من القاعة قبل البداية بساعة واحدة؛ تحقق من التوفر عبر منصة الجمعية."
+          ],
+          [
+            "El joven Parsifal emprende una búsqueda para sanar al rey Amfortas y restaurar la orden del Grial. Piotr Beczała, Elīna Garanča y Peter Mattei encabezan el reparto, bajo la dirección de Yannick Nézet-Séguin.",
+            "Auditorio Pierre Bergé, Museo Yves Saint Laurent. Entradas: 400 MAD para público general, 300 para socios. Recoge las entradas en el auditorio una hora antes del inicio. Comprueba disponibilidad en la taquilla de la asociación."
+          ]
+        ]
+      },
+      "practical": [
+        "Les billets de l’événement sont distincts des billets d’entrée au musée.",
+        "Event tickets are separate from museum admission.",
+        "تذكرة الفعالية مستقلة عن تذكرة دخول المتحف.",
+        "Las entradas del evento son independientes de la entrada al museo."
+      ],
+      "currency": "MAD",
+      "lowPrice": 400,
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "typeLabel": [
+        "Retransmission d’opéra",
+        "Opera screening",
+        "عرض أوبرا",
+        "Proyección de ópera"
+      ],
+      "discoveryCategory": "music",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/241-large_default/parsifal.jpg"
+    },
+    {
+      "id": "yslm-le-cid-20270227",
+      "venue": "yslm",
+      "title": [
+        "Le Cid : la Comédie-Française sur grand écran",
+        "Le Cid: Comédie-Française theater screening",
+        "السيد: عرض مسرحي للكوميدي فرانسيز",
+        "Le Cid: proyección teatral de la Comédie-Française"
+      ],
+      "metaTitle": [
+        "Le Cid : la Comédie-Française sur grand écran · Marrakech",
+        "Le Cid: Comédie-Française theater screening · Marrakech",
+        "السيد: عرض مسرحي للكوميدي فرانسيز · Marrakech",
+        "Le Cid: proyección teatral de la Comédie-Française · Marrakech"
+      ],
+      "artist": [
+        "Comédie-Française",
+        "Comédie-Française",
+        "Comédie-Française",
+        "Comédie-Française"
+      ],
+      "type": "ScreeningEvent",
+      "typeLabel": [
+        "Retransmission de théâtre",
+        "Theater screening",
+        "عرض مسرحي على الشاشة",
+        "Proyección teatral"
+      ],
+      "discoveryCategory": "other",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "url": "https://billetterie.aammarrakech.com/theatre/107-41-le-cid.html",
+      "description": [
+        "La pièce de Pierre Corneille, mise en scène par Denis Podalydès, à l’Auditorium Pierre Bergé.",
+        "Pierre Corneille’s play, directed by Denis Podalydès, screened at the Pierre Bergé Auditorium.",
+        "مسرحية بيير كورناي من إخراج دوني بوداليديس، على شاشة قاعة بيير بيرجيه.",
+        "La obra de Pierre Corneille, dirigida por Denis Podalydès, en el Auditorio Pierre Bergé."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Chimène et Rodrigue s’aiment, mais une querelle entre leurs familles les oblige à choisir entre leur amour et l’honneur. Cette production de la troupe de la Comédie-Française est projetée à Marrakech, et non jouée sur place.",
+            "Tarif adulte : 300 MAD, 250 MAD pour les adhérents. Un billet enfant est proposé mais son tarif n’est pas précisé. La billetterie ne précise pas encore l’heure de début."
+          ],
+          [
+            "Chimène and Rodrigue are in love, but a conflict between their families forces them to choose between affection and honor. The Comédie-Française production is screened in Marrakech rather than performed live at the venue.",
+            "Adult ticket: MAD 300, or MAD 250 for members. The child ticket price and showtime have not yet been published."
+          ],
+          [
+            "يحب شيمين ورودريغ بعضهما، لكن خلافاً بين عائلتيهما يضع الحب في مواجهة الشرف. يعرض إنتاج فرقة الكوميدي فرانسيز على الشاشة في مراكش ولا يقدم حياً على خشبة القاعة.",
+            "تذكرة البالغ 300 درهم و250 درهماً للعضو. لم يحدد ثمن تذكرة الطفل أو ساعة بدء العرض بعد."
+          ],
+          [
+            "Chimène y Rodrigue se aman, pero una disputa entre ambas familias les obliga a elegir entre amor y honor. La producción de la Comédie-Française se proyecta en Marrakech, no se representa en directo.",
+            "Entrada de adulto: 300 MAD, 250 MAD para socios. Aún no se ha publicado el precio infantil ni la hora de inicio."
+          ]
+        ]
+      },
+      "practical": [
+        "Confirmez l’heure avec la billetterie avant votre visite. Les billets de l’événement se retirent à l’auditorium une heure avant le début.",
+        "Confirm the start time with the ticketing service before visiting. Collect event tickets at the auditorium one hour before the show.",
+        "تحقق من ساعة البداية عبر منصة التذاكر قبل الزيارة. تسحب التذاكر من القاعة قبل العرض بساعة واحدة.",
+        "Confirma la hora con la taquilla antes de acudir. Recoge las entradas en el auditorio una hora antes."
+      ],
+      "sourceUrls": [
+        "https://billetterie.aammarrakech.com/theatre/107-41-le-cid.html",
+        "https://www.aammarrakech.com/"
+      ],
+      "sourceLabel": [
+        "Billetterie officielle",
+        "Official tickets",
+        "التذاكر الرسمية",
+        "Entradas oficiales"
+      ],
+      "lowPrice": 300,
+      "currency": "MAD",
+      "reviewed": "2026-12-26",
+      "organizerName": "Association des Amis de la Musique de Marrakech",
+      "officialArtworkUrl": "https://billetterie.aammarrakech.com/253-large_default/le-cid.jpg"
     }
   ],
   "sources": [
