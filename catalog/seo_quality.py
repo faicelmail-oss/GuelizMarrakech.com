@@ -7,10 +7,10 @@ WHAT_DESC=['Agenda des sorties à Guéliz et à l’Hivernage, Marrakech : conce
 WHAT_LEAD=['Quelque chose à faire aujourd’hui ou ce week-end à Guéliz ? Retrouvez les séances de cinéma, les expos, les spectacles, les rencontres et les soirées à venir.','Looking for something to do today or this weekend? Browse movie showtimes, exhibitions, comedy shows, book talks, and upcoming special dinners in Guéliz.','تعرّف على برنامج اليوم والأيام المقبلة في جليز بمراكش، من عروض السينما والمعارض الفنية إلى اللقاءات الثقافية والسهرات والمناسبات الخاصة.','Consulta los planes de hoy y de los próximos días en Guéliz: sesiones de cine, exposiciones, espectáculos, encuentros culturales y cenas especiales.']
 # Explicit, locale-native metadata for major navigation pages with vague older titles.
 HOME=[
- ('Guéliz Marrakech : restaurants, hôtels, commerces et sorties','Restaurants, hôtels, boutiques, sorties, culture, immobilier et services à Guéliz, Marrakech. Trouvez des adresses, horaires et informations utiles.'),
- ('Guéliz, Marrakech | Restaurants, Shopping & Things to Do','Explore Guéliz, Marrakech: restaurants, hotels, shopping, art, nightlife, real estate, and local businesses. Find addresses, hours, and events.'),
- ('جليز مراكش | مطاعم وفنادق وتسوق وأنشطة','تعرّف على حي جليز بمراكش: المطاعم والمقاهي والفنادق والتسوق والفعاليات والفن والثقافة والعقار والخدمات المحلية، مع العناوين ومواعيد العمل.'),
- ('Guéliz, Marrakech | Restaurantes, tiendas y qué hacer','Descubre Guéliz, Marrakech: restaurantes, hoteles, tiendas, ocio, arte, inmobiliarias y negocios locales. Consulta direcciones, horarios y eventos.')]
+ ('Guéliz Marrakech','Tout Guéliz à Marrakech : restaurants, hôtels, vie nocturne, culture, shopping, événements, immobilier et services. Par des Marrakchis, pour tous.'),
+ ('Guéliz Marrakech','All of Guéliz, Marrakech: restaurants, hotels, nightlife, shopping, culture, events, real estate and local services. By Marrakchis, for everyone.'),
+ ('جليز مراكش','جليز مراكش: مطاعم وفنادق وسهر وتسوق وثقافة وفعاليات وعقارات وخدمات محلية. من أهل مراكش للجميع.'),
+ ('Guéliz Marrakech','Todo Guéliz en Marrakech: restaurantes, hoteles, ocio nocturno, compras, cultura, eventos, inmobiliaria y servicios. De los marrakechíes para todos.')]
 DIRECTORY=[
  ('Adresses à Guéliz, Marrakech : commerces et services','Retrouvez les restaurants, cafés, hôtels, commerces, galeries et professionnels de Guéliz, avec leurs adresses, coordonnées et horaires.'),
  ('Guéliz, Marrakech Business & Places Directory','Find restaurants, hotels, stores, galleries, healthcare providers, and local services in Guéliz, Marrakech. Browse addresses, contacts, and hours.'),

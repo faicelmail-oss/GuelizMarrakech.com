@@ -659,7 +659,10 @@ for u in indexed:
  assert a.canonical==[ORIGIN+u] and a.h1==1 and a.title.strip() and len(a.desc)==1 and a.desc[0].strip(),('SEO metadata',u)
  assert set(a.alts)==set(LANG+['x-default']),('Invalid hreflang',u)
  assert 'noindex' not in ' '.join(a.robots).lower(),('Noindex canonical page',u)
- assert a.title not in seen_titles and a.desc[0] not in seen_descriptions,('Duplicate SEO metadata',u)
+ # The three Latin-script homepage translations deliberately share the exact brand name.
+ brand_home=u in ('/','/en/','/es/') and a.title=='Guéliz Marrakech'
+ assert (a.title not in seen_titles or brand_home) and a.desc[0] not in seen_descriptions,('Duplicate SEO metadata',u)
+ assert a.title!='Guéliz Marrakech' or brand_home,('Brand title reserved to homepages',u)
  seen_titles.add(a.title);seen_descriptions.add(a.desc[0])
  assert a.ld and all(isinstance(g,dict) and g.get('@graph') for g in a.ld),('JSON-LD missing or invalid',u)
  for x in a.anchors:
