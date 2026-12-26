@@ -20,7 +20,10 @@
     "ikoya-marrakech",
     "lenvers-marrakech",
     "vita-nova-marrakech",
-    "la-table-du-marche-hivernage"
+    "la-table-du-marche-hivernage",
+    "nama-rooftop-marrakech",
+    "zama-zama-marrakech",
+    "nosh-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -409,6 +412,53 @@
         -8.0014807
       ],
       "geo": "Actual named reservation article direction 31.6222128,-8.0014807 and named Mapstr Apple link 31.6221968,-8.00146 match within 3m. Official site confirms hotel intersection and phone. Restaurant entrance differs from existing hotel marker."
+    },
+    "nama-rooftop-marrakech": {
+      "sources": [
+        "https://www.namarooftopmarrakech.com/",
+        "https://www.namarooftopmarrakech.com/contact-reservation",
+        "https://book.eat-now.io/nama-rooftop-marrakech/experience/cmxn1gnl5000908jksm6gphz1?s=cmxn18maf001n08jqqvt4j36o",
+        "https://www.myguidemarrakech.com/fr/restaurants/nama-rooftop-marrakech",
+        "https://noma.ma/food/nama",
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6228016,
+        -8.0166469
+      ],
+      "geo": "Current MyGuide named restaurant coordinates 31.622802,-8.016647 match Noma Waze position 31.62280160,-8.01664690 (former Akira Back name on mapping link, current official restaurant confirms same Pestana CR7 rooftop). Roof building position, not street entrance."
+    },
+    "zama-zama-marrakech": {
+      "sources": [
+        "https://www.zamazamazama.com/",
+        "https://book.eat-now.io/zama-zama",
+        "https://mylittlekech.com/reveillon-nouvel-an-zama-zama/",
+        "https://www.myguidemarrakech.com/restaurants/zama-zama-marrakech",
+        "https://marocindex.com/en/marrakech/restaurant/zama-marrakech"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.621924,
+        -8.018151
+      ],
+      "geo": "MyGuide named venue coordinates and Marocindex exact Waze direction https://waze.com/ul?ll=31.621924%2C-8.018151&navigate=yes identical, official M Avenue location and phone match."
+    },
+    "nosh-marrakech": {
+      "sources": [
+        "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R007.html",
+        "https://www.madein.city/marrakech/fr/places/nosh-marrakech-af4ppv5vbpaj1cyt9ahtjvo0/",
+        "https://www.visitmarrakech.com/en/events/festive-season-at-movenpick-mansour-eddahbi",
+        "https://www.nighty.ma/nosh-marrakech-opening/",
+        "https://lumentables.com/restaurants/marrakech/nosh",
+        "https://noma.ma/food/nosh"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6240341,
+        -8.0142247
+      ],
+      "geo": "Named Noma Google/Waze venue pin 31.6240341,-8.0142247 corroborated within 12m by LumenTables named point 31.62403,-8.014351; MadeIn event directions 31.6244269,-8.0142462 approx 44m away on same property. Venue is above main pool per official Accor. Approximate venue-building map position, not hotel entrance."
     }
   }
 }

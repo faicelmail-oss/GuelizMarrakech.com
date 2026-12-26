@@ -1411,5 +1411,29 @@
     ],
     "source": "Actual named reservation article direction 31.6222128,-8.0014807 and named Mapstr Apple link 31.6221968,-8.00146 match within 3m. Official site confirms hotel intersection and phone. Restaurant entrance differs from existing hotel marker.",
     "verifiedDate": "2026-12-26"
+  },
+  "Nāma Rooftop Marrakech": {
+    "coordinates": [
+      31.6228016,
+      -8.0166469
+    ],
+    "source": "Current MyGuide named restaurant coordinates 31.622802,-8.016647 match Noma Waze position 31.62280160,-8.01664690 (former Akira Back name on mapping link, current official restaurant confirms same Pestana CR7 rooftop). Roof building position, not street entrance.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Zama Zama Marrakech": {
+    "coordinates": [
+      31.621924,
+      -8.018151
+    ],
+    "source": "MyGuide named venue coordinates and Marocindex exact Waze direction https://waze.com/ul?ll=31.621924%2C-8.018151&navigate=yes identical, official M Avenue location and phone match.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Nosh Marrakech": {
+    "coordinates": [
+      31.6240341,
+      -8.0142247
+    ],
+    "source": "Named Noma Google/Waze venue pin 31.6240341,-8.0142247 corroborated within 12m by LumenTables named point 31.62403,-8.014351; MadeIn event directions 31.6244269,-8.0142462 approx 44m away on same property. Venue is above main pool per official Accor. Approximate venue-building map position, not hotel entrance.",
+    "verifiedDate": "2026-12-26"
   }
 }
