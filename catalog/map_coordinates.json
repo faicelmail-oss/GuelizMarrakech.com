@@ -1323,5 +1323,21 @@
     ],
     "source": "Existing verified station building marker from Starbucks Gare de Marrakech, shared position for railway station gallery; not individual unit https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech.",
     "verifiedDate": "2026-12-26"
+  },
+  "O’Frenchy Marrakech": {
+    "coordinates": [
+      31.634038,
+      -8.013766
+    ],
+    "source": "Owner-managed Tripadvisor address JXMP+JF9 (decoded center), corroborated by public Marocindex Waze direction 31.6339974,-8.0137741 4.5m away and official Rue de la Liberté. Building-level marker. https://www.tripadvisor.fr/Restaurant_Review-g293734-d28826123-Reviews-O_Frenchy_Marrakech_Restaurant_Lounge-Marrakech_Marrakech_Safi.html ; https://marocindex.com/en/marrakech/restaurant/o-frenchy",
+    "verifiedDate": "2026-12-26"
+  },
+  "Le Luxor Marrakech": {
+    "coordinates": [
+      31.634038,
+      -8.013766
+    ],
+    "source": "Same published JXMP+JF9 address as O’Frenchy, independently named Luxor at Rue de la Liberté, official sister-venue association and separate map. Shared building, not surveyed entrance. https://fr.restaurantguru.com/le-luxor-marrakech-Marrakesh ; https://leluxor-marrakech.com/contact-le-luxor-marrakech/",
+    "verifiedDate": "2026-12-26"
   }
 }

@@ -9,7 +9,9 @@
     "globalcash-gueliz",
     "safe-bag-box-gueliz",
     "mc-consigne-gueliz",
-    "orange-marrakech-oncf"
+    "orange-marrakech-oncf",
+    "ofrenchy-marrakech",
+    "le-luxor-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -226,6 +228,37 @@
         -8.01767
       ],
       "geo": "Existing verified station building marker from Starbucks Gare de Marrakech, shared position for railway station gallery; not individual unit https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech."
+    },
+    "ofrenchy-marrakech": {
+      "sources": [
+        "https://ofrenchy-marrakech.com/",
+        "https://ofrenchy-marrakech.com/contact/",
+        "https://ofrenchy-marrakech.com/menus/",
+        "https://ofrenchy-marrakech.com/wp-content/uploads/2026/04/Notre-cartes.pdf",
+        "https://ofrenchy-marrakech.com/reservation/",
+        "https://ofrenchy-marrakech.com/reveillon-du-nouvel-an-2027-a-marrakech-celebrez-le-passage-a-la-nouvelle-annee-chez-ofrenchy/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.634038,
+        -8.013766
+      ],
+      "geo": "Owner-managed Tripadvisor address JXMP+JF9 (decoded center), corroborated by public Marocindex Waze direction 31.6339974,-8.0137741 4.5m away and official Rue de la Liberté. Building-level marker. https://www.tripadvisor.fr/Restaurant_Review-g293734-d28826123-Reviews-O_Frenchy_Marrakech_Restaurant_Lounge-Marrakech_Marrakech_Safi.html ; https://marocindex.com/en/marrakech/restaurant/o-frenchy"
+    },
+    "le-luxor-marrakech": {
+      "sources": [
+        "https://leluxor-marrakech.com/",
+        "https://leluxor-marrakech.com/contact-le-luxor-marrakech/",
+        "https://leluxor-marrakech.com/nos-cartes-le-luxor-marrakech/",
+        "https://leluxor-marrakech.com/a-propos-le-luxor-marrakech/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.634038,
+        -8.013766
+      ],
+      "geo": "Same published JXMP+JF9 address as O’Frenchy, independently named Luxor at Rue de la Liberté, official sister-venue association and separate map. Shared building, not surveyed entrance. https://fr.restaurantguru.com/le-luxor-marrakech-Marrakesh ; https://leluxor-marrakech.com/contact-le-luxor-marrakech/",
+      "note": "Official current contact page publishes same phone/email as O’Frenchy; older menu and about page have a different phone and separate opening information. No exact full hours claimed."
     }
   }
 }

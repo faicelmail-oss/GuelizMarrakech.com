@@ -870,6 +870,18 @@
         "الحجز لدى سوفيتيل على ‎+212 660 12 34 24 أو ‎+212 524 42 56 00. السعر للشخص الواحد. يرجى التأكد من وقت البداية الدقيق والمشروبات المشمولة وشروط الأطفال لدى الفندق.",
         "Reservas con Sofitel en +212 660 12 34 24 o +212 524 42 56 00. Precio por persona. Confirma la hora de inicio exacta, las bebidas incluidas y las condiciones para menores con el hotel."
       ]
+    },
+    "ofrenchy": {
+      "name": "O’Frenchy Marrakech",
+      "slug": "ofrenchy-marrakech",
+      "address": "Rue de la Liberté, Guéliz, Marrakech",
+      "officialProgramme": "https://ofrenchy-marrakech.com/reveillon-du-nouvel-an-2027-a-marrakech-celebrez-le-passage-a-la-nouvelle-annee-chez-ofrenchy/",
+      "practical": [
+        "Réservation au +212 666 64 62 91 ; confirmez l’heure de votre table, les boissons et la disponibilité.",
+        "Book at +212 666 64 62 91; confirm arrival time, drinks and availability.",
+        "الحجز عبر +212 666 64 62 91؛ تأكد من موعد الطاولة والمشروبات والتوفر.",
+        "Reserva en el +212 666 64 62 91; confirma la llegada, bebidas y disponibilidad."
+      ]
     }
   },
   "events": [
@@ -9454,6 +9466,72 @@
       "organizerName": "Theatro Marrakech",
       "officialArtworkUrl": "https://www.theatromarrakech.com/wp-content/uploads/2026/01/nightclub_performer_colorful_costume_led_screens-scaled.jpg",
       "discoveryCategory": "nightlife"
+    },
+    {
+      "id": "ofrenchy-nye-2027",
+      "venue": "ofrenchy",
+      "artist": [
+        "Dîner et spectacle",
+        "Dinner and entertainment",
+        "عشاء وعروض",
+        "Cena y espectáculo"
+      ],
+      "title": [
+        "Réveillon 2027 chez O’Frenchy",
+        "New Year’s Eve 2027 at O’Frenchy",
+        "سهرة رأس السنة 2027 في أو فرينشي",
+        "Nochevieja 2027 en O’Frenchy"
+      ],
+      "type": "FoodEvent",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "url": "https://ofrenchy-marrakech.com/reveillon-du-nouvel-an-2027-a-marrakech-celebrez-le-passage-a-la-nouvelle-annee-chez-ofrenchy/",
+      "description": [
+        "Menu de réveillon à 720 MAD par personne, avec choix de trois entrées et deux plats. DJ, danse orientale, Gnawa et violoniste.",
+        "New Year’s Eve set dinner for MAD 720, with a choice of three starters and two mains. DJ, oriental dance, Gnawa music and violinist.",
+        "عشاء رأس السنة بسعر 720 درهماً مع ثلاثة اختيارات للمقبلات وطبقين رئيسيين. دي جي ورقص شرقي وكناوة وعازف كمان.",
+        "Menú de Nochevieja por 720 MAD, con tres entrantes y dos principales a elegir. DJ, danza oriental, gnawa y violinista."
+      ],
+      "detail": {
+        "paragraphs": [
+          [
+            "Le menu commence par un amuse-bouche, puis choix entre huîtres de Dakhla, foie gras maison avec chutney de poires épicé ou saumon gravlax accompagné de blinis et crème citronnée. En plat, filet de bœuf façon Rossini avec gratin ou sole à la dieppoise avec trois purées. Une bûche au café clôt le repas.",
+            "Le restaurant prévoit un DJ, des danseuses orientales, des musiciens Gnawa et un violoniste. Le prix de la formule est de 720 MAD ; le menu ne précise pas les boissons incluses ni l’heure du spectacle.",
+            "Réservation directement auprès d’O’Frenchy au +212 666 64 62 91. Confirmez l’heure d’arrivée, les conditions de paiement et les éventuelles adaptations alimentaires. Le flyer officiel présente le menu et l’animation."
+          ],
+          [
+            "After a small appetizer, choose Dakhla oysters, house-made foie gras with spiced pear chutney, or salmon gravlax with blinis and lemon cream. The mains are Rossini-style beef fillet with potato gratin or sole Dieppoise with three purées. A coffee yule log finishes the meal.",
+            "The program features a DJ, oriental dancers, Gnawa musicians and a violinist. The set menu is MAD 720; included drinks and performance times are not specified on the menu.",
+            "Reserve directly with O’Frenchy at +212 666 64 62 91. Confirm arrival time, payment terms and any dietary adaptations. The official flyer shows the menu and entertainment."
+          ],
+          [
+            "تبدأ القائمة بمقبلات صغيرة، ثم الاختيار بين محار الداخلة أو كبد الأوز المعد في المطعم مع صلصة الإجاص بالتوابل أو السلمون المتبل مع البليني وكريمة الليمون. الطبق الرئيسي إما فيليه البقر بطريقة روسيني مع غراتان البطاطس أو سمك موسى بطريقة دييبواز مع ثلاث هريسات. تختتم الوجبة بحلوى القهوة.",
+            "يتضمن البرنامج دي جي وراقصات شرقيات وموسيقى كناوة وعازف كمان. سعر القائمة 720 درهماً؛ لم تحدد القائمة المشروبات المشمولة ولا توقيت العروض.",
+            "الحجز مباشرة على الرقم +212 666 64 62 91. تحقق من وقت الوصول وشروط الدفع وإمكانية تعديل القائمة حسب احتياجاتك الغذائية. يعرض الملصق الرسمي القائمة والبرنامج."
+          ],
+          [
+            "Tras un aperitivo, elige entre ostras de Dajla, foie gras de la casa con chutney de pera especiado o salmón gravlax con blinis y crema de limón. Principales: solomillo Rossini con gratén de patata o lenguado a la dieppesa con tres purés. El postre es un tronco de café.",
+            "El programa incluye DJ, bailarinas orientales, músicos gnawa y violinista. El menú cuesta 720 MAD; no se especifican las bebidas incluidas ni el horario del espectáculo.",
+            "Reserva directamente en O’Frenchy en el +212 666 64 62 91. Confirma la llegada, condiciones de pago y posibles adaptaciones alimentarias. El cartel oficial presenta el menú y la animación."
+          ]
+        ]
+      },
+      "lowPrice": 720,
+      "currency": "MAD",
+      "sourceLabel": [
+        "Informations et réservation",
+        "Details and reservations",
+        "المعلومات والحجز",
+        "Información y reservas"
+      ],
+      "sourceUrls": [
+        "https://ofrenchy-marrakech.com/reveillon-du-nouvel-an-2027-a-marrakech-celebrez-le-passage-a-la-nouvelle-annee-chez-ofrenchy/",
+        "https://ofrenchy-marrakech.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-01.09.55.jpeg"
+      ],
+      "officialArtworkUrl": "https://ofrenchy-marrakech.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-01.09.55.jpeg",
+      "organizerName": "O’Frenchy Marrakech",
+      "reviewed": "2026-12-26",
+      "discoveryCategory": "food"
     }
   ],
   "sources": [
