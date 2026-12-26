@@ -26,7 +26,10 @@
     "nosh-marrakech",
     "ritzi-marrakech",
     "la-palette-restaurant-marrakech",
-    "la-casa-restaurant-lounge-marrakech"
+    "la-casa-restaurant-lounge-marrakech",
+    "cantobar-marrakech",
+    "leopard-marrakech",
+    "malak-emeraude"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -509,6 +512,59 @@
         -8.0071487
       ],
       "geo": "Official event poster and restaurant contact place La Casa inside Hotel El Andalous; shared verified hotel building location, not separate entrance."
+    },
+    "cantobar-marrakech": {
+      "sources": [
+        "https://cantobar-marrakech.com/",
+        "https://cantobar-marrakech.com/cantobar/",
+        "https://cantobar-marrakech.com/back-to-the-80s/",
+        "https://cantobar-marrakech.com/menu/",
+        "https://book.eat-now.io/cantobar-and-back-to-the-80s",
+        "https://book.eat-now.io/back-to-80s",
+        "https://www.visitmarrakech.com/fr/restaurants/cantobar",
+        "https://www.myguidemarrakech.com/nightlife/cantobar",
+        "https://cantobar-marrakech.com/contact/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.627167,
+        -8.0080623
+      ],
+      "geo": "Operator contact map identifies Cantobar at 31.627167,-8.0080623; independently named My Guide coordinates exactly match. Tourism board location is about 40m away; operator and exact named concordance preferred."
+    },
+    "leopard-marrakech": {
+      "sources": [
+        "https://leopardmarrakech.com/",
+        "https://leopardmarrakech.com/contact/",
+        "https://leopardmarrakech.com/menu/",
+        "https://leopardmarrakech.com/celebrate-new-years/",
+        "https://booking.leopardmarrakech.com/new-years-eve/",
+        "https://booking.leopardmarrakech.com/"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.6201569,
+        -8.0098732
+      ],
+      "geo": "Operator exact named directions from the official booking and contact pages identify Restaurant Leopard, next to Mandaloun, at 31.6201569,-8.0098732. Within verified Hivernage scope."
+    },
+    "malak-emeraude": {
+      "sources": [
+        "https://www.malakemeraude.com/",
+        "https://www.malakemeraude.com/contact/",
+        "https://www.malakemeraude.com/reservation/",
+        "https://www.malakemeraude.com/la-cuisine/",
+        "https://www.malakemeraude.com/bar/",
+        "https://www.malakemeraude.com/restaurant/",
+        "https://www.myguidemarrakech.com/restaurants/malak-emeraude",
+        "https://mapcarta.com/N10012218474"
+      ],
+      "reviewed": "2026-12-26",
+      "coords": [
+        31.61783,
+        -8.0101
+      ],
+      "geo": "Shared building-level marker, not separate entrance: operator explicitly above W Club and next to Grand Savoy. Named OSM W Club node 10012218474 at 31.61783,-8.0101; named Malak location in MyGuide 31.617477,-8.010215 about 40m away in same complex. Far-away directory coordinate rejected."
     }
   }
 }

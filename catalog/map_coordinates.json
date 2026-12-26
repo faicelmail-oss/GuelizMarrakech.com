@@ -1459,5 +1459,29 @@
     ],
     "source": "Official event poster and restaurant contact place La Casa inside Hotel El Andalous; shared verified hotel building location, not separate entrance.",
     "verifiedDate": "2026-12-26"
+  },
+  "Cantobar Marrakech": {
+    "coordinates": [
+      31.627167,
+      -8.0080623
+    ],
+    "source": "Operator contact map identifies Cantobar at 31.627167,-8.0080623; independently named My Guide coordinates exactly match. Tourism board location is about 40m away; operator and exact named concordance preferred.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Leopard Marrakech": {
+    "coordinates": [
+      31.6201569,
+      -8.0098732
+    ],
+    "source": "Operator exact named directions from the official booking and contact pages identify Restaurant Leopard, next to Mandaloun, at 31.6201569,-8.0098732. Within verified Hivernage scope.",
+    "verifiedDate": "2026-12-26"
+  },
+  "Malak Émeraude": {
+    "coordinates": [
+      31.61783,
+      -8.0101
+    ],
+    "source": "Shared building-level marker, not separate entrance: operator explicitly above W Club and next to Grand Savoy. Named OSM W Club node 10012218474 at 31.61783,-8.0101; named Malak location in MyGuide 31.617477,-8.010215 about 40m away in same complex. Far-away directory coordinate rejected.",
+    "verifiedDate": "2026-12-26"
   }
 }
