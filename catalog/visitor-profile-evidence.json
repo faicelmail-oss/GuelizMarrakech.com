@@ -162,7 +162,10 @@
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Only pharmacy directory address confirmed; no stable service or hours evidence. Do not invent duty status.",
+      "qualityEvidenceLimited": true
     },
     "pharmacie-liberte": {
       "sources": [
@@ -3929,6 +3932,163 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No direct source confirming current menu, hours or wine; existing practical description adequate.",
       "qualityEvidenceLimited": true
+    },
+    "gainz-express": {
+      "sources": [
+        "https://www.gainzexpress.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Day passes, current rates and class timetable not confirmed."
+    },
+    "barnes-marrakech": {
+      "sources": [
+        "https://www.barnes-marrakech.com/fr/barnes/barnes-marrakech/438-997-266/",
+        "https://www.barnes-marrakech.com/fr/vente/secteur-gueliz.html",
+        "https://www.barnes-marrakech.com/fr/location/appartement-marrakech.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No live inventory or prices reproduced."
+    },
+    "bks-immobilier": {
+      "sources": [
+        "https://bks-immobilier.com/",
+        "https://bks-immobilier.com/qui-sommes-nous-agence-immobiliere-a-marrakech/",
+        "https://bks-immobilier.com/contact-us-3/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, inventory or financing approval claims."
+    },
+    "spa-gueliz": {
+      "sources": [
+        "https://spagueliz.com/",
+        "https://spagueliz.com/hammam-marrakech/",
+        "https://spagueliz.com/nos-services/",
+        "https://spagueliz.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No therapeutic claims, rates, or guaranteed availability."
+    },
+    "jardin-el-harti": {
+      "sources": [
+        "https://www.ville-marrakech.ma/blog/jardin-el-harti-un-bol-d-rsquo-air-a-gueliz/1820/",
+        "https://www.visitmarrakech.com/fr/lieux/parc-el-harti"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Current opening hours and exact gate/access facilities not independently confirmed."
+    },
+    "theatre-royal": {
+      "sources": [
+        "https://www.ville-marrakech.ma/blog/projet-de-rehabilitation-du-theatre-royal-et-de-construction-d-un-opera/1699/",
+        "https://www.ville-marrakech.ma/blog/grandes-infrastructures/1830/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Municipal redevelopment documented but present public access and program not confirmed.",
+      "qualityEvidenceLimited": true
+    },
+    "gare-de-marrakech": {
+      "sources": [
+        "https://www.oncf.ma/fr/content/download/37222/851080/version/4/file/guide%2520al%2520atlas%2520VF.pdf#page=4",
+        "https://www.oncf-voyages.ma/",
+        "https://mice.visitmarrakech.com/fr/informations-pratiques"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No static departure times, schedules, ticket prices or unverified station services."
+    },
+    "jardin-majorelle": {
+      "sources": [
+        "https://www.jardinmajorelle.com/",
+        "https://www.jardinmajorelle.com/lejardin/",
+        "https://www.jardinmajorelle.com/en/thegarden/",
+        "https://www.jardinmajorelle.com/musee-pierre-berge-des-arts-berberes/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Use latest official homepage for garden hours; subpages conflict on museum hours so omit museum times."
+    },
+    "kitea-classique-gueliz": {
+      "sources": [
+        "https://www.kitea.com/maplist/detail/index/?id=K07",
+        "https://www.kitea.com/kcma.html/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No price, stock or delivery guarantees."
+    },
+    "sook-paris": {
+      "sources": [
+        "https://sook-paris.com/shops/",
+        "https://sook-paris.com/about/",
+        "https://sook-paris.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not claim stock, sizing or delivery policies."
+    },
+    "marie-bastide": {
+      "sources": [
+        "https://www.mariebastidemarrakech.com/pages/nos-boutiques-a-marrakech",
+        "https://www.mariebastidemarrakech.com/pages/qui-sommes-nous"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No current stock or prices."
+    },
+    "le-kilim": {
+      "sources": [
+        "https://lekilim.com/a-propos/",
+        "https://lekilim.com/menu/",
+        "https://lekilim.com/reservation/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No item prices, artist schedule or confirmed booking guarantees."
+    },
+    "radisson-blu-marrakech-carre-eden": {
+      "sources": [
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden",
+        "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden/services",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden/meeting-events"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Avoid fluctuating capacity counts, rates and room inventory."
+    },
+    "la-galerie-38": {
+      "sources": [
+        "https://www.lagalerie38.com/la-galerie-38/",
+        "https://www.lagalerie38.com/contact/",
+        "https://www.lagalerie38.com/expositions/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No assumption of current exhibitions or admission price."
+    },
+    "david-bloch-gallery": {
+      "sources": [
+        "https://www.davidblochgallery.com/a-propos/",
+        "https://www.davidblochgallery.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Exact showroom street number and current opening hours not published; appointment only."
+    },
+    "lalla": {
+      "sources": [
+        "https://shoplalla.com/fr/pages/our-story",
+        "https://shoplalla.com/fr/pages/stockists"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not reproduce current inventory, price or policies."
+    },
+    "tz-colab": {
+      "sources": [
+        "https://tzcolab.com/",
+        "https://tzcolab.com/faqs/",
+        "https://tzcolab.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not guarantee plan access or list prices."
+    },
+    "atelierkel": {
+      "sources": [
+        "https://atelierkel.com/",
+        "https://atelierkel.com/kel-projects/",
+        "https://atelierkel.com/contact-us/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No claims of project availability or licensing beyond own published portfolio."
     }
   }
 }

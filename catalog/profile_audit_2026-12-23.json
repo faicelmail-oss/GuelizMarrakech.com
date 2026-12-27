@@ -159,12 +159,16 @@
       "slug": "radisson-blu-marrakech-carre-eden",
       "sourceUrls": [
         "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden",
-        "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden/contact"
+        "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden/contact",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden",
+        "https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-marrakech-carre-eden/services",
+        "https://www.radissonhotels.com/en-us/hotels/radisson-blu-marrakech-carre-eden/meeting-events"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No generic hotel opening schedule; use check-in/out, not 24h unless verified. Official site gives inconsistent meeting room counts (9/11); omit count, published 360 m² ballroom consistent. No verified non-resident access rules for pool/spa."
+        "No generic hotel opening schedule; use check-in/out, not 24h unless verified. Official site gives inconsistent meeting room counts (9/11); omit count, published 360 m² ballroom consistent. No verified non-resident access rules for pool/spa.",
+        "Avoid fluctuating capacity counts, rates and room inventory."
       ]
     },
     {
@@ -172,12 +176,14 @@
       "slug": "kitea-classique-gueliz",
       "sourceUrls": [
         "https://www.kitea.com/maplist/detail/index/?id=K07",
-        "https://www.kitea.com/kcma.html"
+        "https://www.kitea.com/kcma.html",
+        "https://www.kitea.com/kcma.html/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Specific store-hours table is 09–21 Mon–Sat, 10–21 Sun, prose below says 09–22 daily; use table but indicate conflicting published hours and advise confirmation of late visits. Phone is group/store contact as shown; do not claim independent branch direct line. No unverified financing terms."
+        "Specific store-hours table is 09–21 Mon–Sat, 10–21 Sun, prose below says 09–22 daily; use table but indicate conflicting published hours and advise confirmation of late visits. Phone is group/store contact as shown; do not claim independent branch direct line. No unverified financing terms.",
+        "No price, stock or delivery guarantees."
       ]
     },
     {
@@ -370,10 +376,11 @@
         "https://mapcarta.com/N5054466170"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
         "Original rue des Vieux Marrakchis gallery closed summer 2022. Official site confirms appointment-only showroom on rue de Yougoslavie without street number, contact form only; do not infer coordinates, hours, phone or email from old listings; remove unverified pin if present.",
-        "Petit Futé gives 17 rue Yougoslavie but the official site does not publish number; existing OSM node 5054466170 is not verified for new showroom and may be the closed gallery. Remove precise pin and link to street only; confirm actual address by appointment."
+        "Petit Futé gives 17 rue Yougoslavie but the official site does not publish number; existing OSM node 5054466170 is not verified for new showroom and may be the closed gallery. Remove precise pin and link to street only; confirm actual address by appointment.",
+        "Exact showroom street number and current opening hours not published; appointment only."
       ]
     },
     {
@@ -449,9 +456,10 @@
         "https://tzcolab.com/services/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official home advertises 24/7 generally but FAQ restricts 24/7 to private offices; avoid claiming same access for drop-ins. Monthly shared-desk price conflicts 800 DH homepage vs from 1,000 DH/month services page; no quote. 250 DH/day published but unclear whether meeting room included; don't promise. Exact unit number absent."
+        "Official home advertises 24/7 generally but FAQ restricts 24/7 to private offices; avoid claiming same access for drop-ins. Monthly shared-desk price conflicts 800 DH homepage vs from 1,000 DH/month services page; no quote. 250 DH/day published but unclear whether meeting room included; don't promise. Exact unit number absent.",
+        "Do not guarantee plan access or list prices."
       ]
     },
     {
@@ -731,9 +739,10 @@
         "https://sook-paris.com/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official contact and shops schedules conflict. Existing phone not independently confirmed. Do not mix with Sook Marrakech (unrelated) or Marrakech Mon Amour (medina)."
+        "Official contact and shops schedules conflict. Existing phone not independently confirmed. Do not mix with Sook Marrakech (unrelated) or Marrakech Mon Amour (medina).",
+        "Do not claim stock, sizing or delivery policies."
       ]
     },
     {
@@ -746,9 +755,10 @@
         "https://www.origamimi.com/2025/09/26/la-nouvelle-boutique-du-mois-maison-marie-bastide-marrakech/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Current official store page does not specify retail hours; existing mapped hours indicative only. Phone not independently confirmed; email is official customer-service address."
+        "Current official store page does not specify retail hours; existing mapped hours indicative only. Phone not independently confirmed; email is official customer-service address.",
+        "No current stock or prices."
       ]
     },
     {
@@ -833,12 +843,14 @@
         "https://gainzexpress.ma/",
         "https://gainzexpress.ma/index.html",
         "https://fitness.ma/salle/marrakech/gainz-express",
-        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/gainz-express?to=place.ChIJv5TcUMfvrw0RPVNJt5ytdYE"
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/gainz-express?to=place.ChIJv5TcUMfvrw0RPVNJt5ytdYE",
+        "https://www.gainzexpress.ma/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official site specific Guéliz hours used; other listings disagree. Hotel pool, free gym access and hotel subscriptions are Mövenpick, not Guéliz. Do not repeat unsupported EMS efficacy claims."
+        "Official site specific Guéliz hours used; other listings disagree. Hotel pool, free gym access and hotel subscriptions are Mövenpick, not Guéliz. Do not repeat unsupported EMS efficacy claims.",
+        "Day passes, current rates and class timetable not confirmed."
       ]
     },
     {
@@ -886,9 +898,10 @@
         "https://www.openstreetmap.org/node/10109080917"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official homepage gives 8–23 daily, booking page 7–midnight; display homepage hours with note and no schema. Landline corroborated by press and Petit Futé, OSM mobile not published. Regular live events not dated, no promised performance."
+        "Official homepage gives 8–23 daily, booking page 7–midnight; display homepage hours with note and no schema. Landline corroborated by press and Petit Futé, OSM mobile not published. Regular live events not dated, no promised performance.",
+        "No item prices, artist schedule or confirmed booking guarantees."
       ]
     },
     {
@@ -902,9 +915,10 @@
         "https://www.lagalerie38.com/publications/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No current Marrakech exhibition confirmed at 24 December: official listings still show ended Factory of Hope. Do not copy Casablanca or Geneva programme. No admission fee or accessibility promise."
+        "No current Marrakech exhibition confirmed at 24 December: official listings still show ended Factory of Hope. Do not copy Casablanca or Geneva programme. No admission fee or accessibility promise.",
+        "No assumption of current exhibitions or admission price."
       ]
     },
     {
@@ -918,9 +932,10 @@
         "https://media.visitmarrakech.com/2026/11/marrakech-jardins-et-arsats.pdf#page=13"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No current authoritative daily opening times, current access restrictions, admission price, playground availability or accessible route verified. Municipal site describes public garden; retain landmark coordinates only if already verified."
+        "No current authoritative daily opening times, current access restrictions, admission price, playground availability or accessible route verified. Municipal site describes public garden; retain landmark coordinates only if already verified.",
+        "Current opening hours and exact gate/access facilities not independently confirmed."
       ]
     },
     {
@@ -931,12 +946,14 @@
         "https://www.ville-marrakech.ma/images/blog/brochure/presentation_-_achevement_travaux_theatre_royal_0806231.pdf#page=1",
         "https://www.visitmarrakech.com/fr/lieux/gueliz",
         "https://culturama.ma/institutions/theatre-royal-marrakech",
-        "https://marrakechauthority.com/fr/attractions/theatre-royal-de-marrakech"
+        "https://marrakechauthority.com/fr/attractions/theatre-royal-de-marrakech",
+        "https://www.ville-marrakech.ma/blog/projet-de-rehabilitation-du-theatre-royal-et-de-construction-d-un-opera/1699/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Municipality describes rehabilitation complete, but 2026 cultural sources report no confirmed opening of interior auditorium. No reliable current public visiting hours, ticket calendar, box office or announced indoor season; do not imply access."
+        "Municipality describes rehabilitation complete, but 2026 cultural sources report no confirmed opening of interior auditorium. No reliable current public visiting hours, ticket calendar, box office or announced indoor season; do not imply access.",
+        "Municipal redevelopment documented but present public access and program not confirmed."
       ]
     },
     {
@@ -947,12 +964,15 @@
         "https://www.visitmarrakech.com/en/how-and-when-to-visit",
         "https://mice.visitmarrakech.com/fr/la-destination",
         "https://www.oncf.ma/fr/content/download/37222/851080/version/4/file/guide%2520al%2520atlas%2520VF.pdf#page=18",
-        "https://www.oncf-voyages.ma/"
+        "https://www.oncf-voyages.ma/",
+        "https://www.oncf.ma/fr/content/download/37222/851080/version/4/file/guide%2520al%2520atlas%2520VF.pdf#page=4",
+        "https://mice.visitmarrakech.com/fr/informations-pratiques"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No station-specific opening times, facility inventory, baggage storage, parking tariff or exact train schedule verified. ONCF assistance is network service, not proof of every station facility."
+        "No station-specific opening times, facility inventory, baggage storage, parking tariff or exact train schedule verified. ONCF assistance is network service, not proof of every station facility.",
+        "No static departure times, schedules, ticket prices or unverified station services."
       ]
     },
     {
@@ -965,12 +985,14 @@
         "https://www.jardinmajorelle.com/en/the-musee-pierre-berge-des-arts-berberes/",
         "https://www.jardinmajorelle.com/laboutique/",
         "https://tickets.jardinmajorelle.com/",
-        "https://www.lbsca.ma/tickets/CGU/index.html"
+        "https://www.lbsca.ma/tickets/CGU/index.html",
+        "https://www.jardinmajorelle.com/musee-pierre-berge-des-arts-berberes/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Homepage gives 08:00–17:30, last entry 17:00; detailed garden page gives 08:00–18:30, last entry 18:00. Avoid fixed schema hours; direct users to live ticket slot. Published tariffs not guaranteed and may change. Landmark in neighbouring Majorelle, not Guéliz proper."
+        "Homepage gives 08:00–17:30, last entry 17:00; detailed garden page gives 08:00–18:30, last entry 18:00. Avoid fixed schema hours; direct users to live ticket slot. Published tariffs not guaranteed and may change. Landmark in neighbouring Majorelle, not Guéliz proper.",
+        "Use latest official homepage for garden hours; subpages conflict on museum hours so omit museum times."
       ]
     },
     {
@@ -984,9 +1006,10 @@
         "https://annoncelegale.flasheconomie.com/la-societe-lalla-marrakech-s-a-r-l/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No in-store inventory, exact repair price or repair turnaround, appointment-free production visit or precise coordinate verified. Separate Guéliz retail address and Sidi Ghanem office; e-shop WhatsApp not a branch-specific number. No blanket claims that curated external brands are manufactured locally."
+        "No in-store inventory, exact repair price or repair turnaround, appointment-free production visit or precise coordinate verified. Separate Guéliz retail address and Sidi Ghanem office; e-shop WhatsApp not a branch-specific number. No blanket claims that curated external brands are manufactured locally.",
+        "Do not reproduce current inventory, price or policies."
       ]
     },
     {
@@ -1000,9 +1023,10 @@
         "https://www.darchitecte.com/architectes/marrakech/atelierkel"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Office hours, fee schedule, team size, remote service, specific project roles and exact coordinate not verified. Do not claim company is sole architect of entire complex simply because portfolio lists the project."
+        "Office hours, fee schedule, team size, remote service, specific project roles and exact coordinate not verified. Do not claim company is sole architect of entire complex simply because portfolio lists the project.",
+        "No claims of project availability or licensing beyond own published portfolio."
       ]
     },
     {
@@ -1011,12 +1035,16 @@
       "sourceUrls": [
         "https://www.barnes-marrakech.com/fr/contact/",
         "https://www.barnes-marrakech.com/",
-        "https://www.barnes-international.com/fr/contact/maroc/barnes-marrakech.html"
+        "https://www.barnes-international.com/fr/contact/maroc/barnes-marrakech.html",
+        "https://www.barnes-marrakech.com/fr/barnes/barnes-marrakech/438-997-266/",
+        "https://www.barnes-marrakech.com/fr/vente/secteur-gueliz.html",
+        "https://www.barnes-marrakech.com/fr/location/appartement-marrakech.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No claim on current availability or transaction price, fee rate or forecast return. The local contact page is more specific than the global directory’s conflicting address; no precise point added."
+        "No claim on current availability or transaction price, fee rate or forecast return. The local contact page is more specific than the global directory’s conflicting address; no precise point added.",
+        "No live inventory or prices reproduced."
       ]
     },
     {
@@ -1025,12 +1053,14 @@
       "sourceUrls": [
         "https://bks-immobilier.com/contactez-nous/",
         "https://bks-immobilier.com/",
-        "https://bks-immobilier.com/qui-sommes-nous-agence-immobiliere-a-marrakech/"
+        "https://bks-immobilier.com/qui-sommes-nous-agence-immobiliere-a-marrakech/",
+        "https://bks-immobilier.com/contact-us-3/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No official opening hours or published standard fees verified. No active listing stock guaranteed."
+        "No official opening hours or published standard fees verified. No active listing stock guaranteed.",
+        "No prices, inventory or financing approval claims."
       ]
     },
     {
@@ -1283,12 +1313,14 @@
       "sourceUrls": [
         "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech/pharmacie/pharmacie-du-gueliz",
         "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech/grand-gueliz",
-        "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech"
+        "https://www.syndicat-pharmaciens-marrakech.com/index.php/pharmacies-de-garde-marrakech",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-du-gueliz"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Association shows current day-duty 19–25 Dec 2026 09–22; transient schedule deliberately omitted from static profile, not regular hours. No independent pharmacy website, stock or additional services verified."
+        "Association shows current day-duty 19–25 Dec 2026 09–22; transient schedule deliberately omitted from static profile, not regular hours. No independent pharmacy website, stock or additional services verified.",
+        "Only pharmacy directory address confirmed; no stable service or hours evidence. Do not invent duty status."
       ]
     },
     {
@@ -1382,12 +1414,14 @@
       "sourceUrls": [
         "https://spagueliz.com/contact/",
         "https://spagueliz.com/nos-services/",
-        "https://spagueliz.com/hammam-marrakech/"
+        "https://spagueliz.com/hammam-marrakech/",
+        "https://spagueliz.com/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "This exact address/phone matches existing listing source. Other similarly named domains have different contact and hours; do not combine. Booking duo page also lists another WhatsApp, use main official contact. No claim independent verification, medical benefits or access."
+        "This exact address/phone matches existing listing source. Other similarly named domains have different contact and hours; do not combine. Booking duo page also lists another WhatsApp, use main official contact. No claim independent verification, medical benefits or access.",
+        "No therapeutic claims, rates, or guaranteed availability."
       ]
     },
     {
