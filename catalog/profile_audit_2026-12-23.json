@@ -5033,6 +5033,82 @@
       "gaps": [
         "No verified exact coordinates; address and operator directions only."
       ]
+    },
+    {
+      "name": "The Quick Laundry Marrakech",
+      "slug": "the-quick-laundry-marrakech",
+      "sourceUrls": [
+        "https://www.quicklaundry.ma/contact/",
+        "https://www.quicklaundry.ma/nos-services/",
+        "https://www.quicklaundry.ma/soins/",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/the-quick-laundry-pressing-and-blanchisserie?to=place.ChIJRavgOBrvrw0RmRmZhlr3QUw",
+        "https://yandex.com/maps/org/the_quick_laundry_marrakech/67874681347/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Hours not confirmed. No commercial conditions or delivery promises."
+      ]
+    },
+    {
+      "name": "Pressing Palacio Marrakech",
+      "slug": "pressing-palacio-marrakech",
+      "sourceUrls": [
+        "https://latribunedemarrakech.com/pressing-palacio-le-soin-textile-de-haute-precision-a-gueliz/",
+        "https://www.telecontact.ma/annonceur/palacio/3217801/marrakech.php",
+        "https://yandex.com/maps/org/pressing_palacio_marrakech/21669509649/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No confirmed website or hours; official Instagram linked from 2026 local article."
+      ]
+    },
+    {
+      "name": "GSI Informatique Marrakech",
+      "slug": "gsi-informatique-marrakech",
+      "sourceUrls": [
+        "https://www.gsi-info.com/contact/",
+        "https://www.gsi-info.com/reparation-ordinateur-marrakech/",
+        "https://www.gsi-info.com/services/",
+        "https://lebulletinofficiel.com/wp-content/uploads/2024/08/BOAL_5832.pdf#page=255"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No exact street number or precise coordinates; operator's customer-facing address is distinct from registered office. No assumed founding date."
+      ]
+    },
+    {
+      "name": "Le Bistrot d’Amaia",
+      "slug": "le-bistrot-d-amaia",
+      "sourceUrls": [
+        "https://bistrot-amaia-restaurant-marrakech.com/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/contact/",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/2197824-le-bistrot-d-amaia.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Conflicting opening times; no exact hours or map pin."
+      ]
+    },
+    {
+      "name": "La Collégiale Marrakech",
+      "slug": "la-collegiale-marrakech",
+      "sourceUrls": [
+        "https://lacollegialemarrakech.com/",
+        "https://lacollegialemarrakech.com/contact/",
+        "https://lacollegialemarrakech.com/le-restaurant/",
+        "https://www.kerix.net/fr/annuaire-entreprise/restaurant-la-collegiale",
+        "https://sam.ma/en/restaurant/la-collegiale-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No verified exact opening hours or coordinate; no menu pricing claims."
+      ]
     }
   ]
 }

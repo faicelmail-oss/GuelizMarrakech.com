@@ -89,7 +89,12 @@
     "walida-kitchen",
     "flou-by-shadia-gueliz",
     "atelier-44-gueliz",
-    "m-pat-coiffure-gueliz"
+    "m-pat-coiffure-gueliz",
+    "the-quick-laundry-marrakech",
+    "pressing-palacio-marrakech",
+    "gsi-informatique-marrakech",
+    "le-bistrot-d-amaia",
+    "la-collegiale-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1386,6 +1391,68 @@
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "Operator and listing corroborate Rue Errouda, landmark and schedule."
+    },
+    "the-quick-laundry-marrakech": {
+      "sources": [
+        "https://www.quicklaundry.ma/contact/",
+        "https://www.quicklaundry.ma/nos-services/",
+        "https://www.quicklaundry.ma/soins/",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/the-quick-laundry-pressing-and-blanchisserie?to=place.ChIJRavgOBrvrw0RmRmZhlr3QUw",
+        "https://yandex.com/maps/org/the_quick_laundry_marrakech/67874681347/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.636812,
+        -8.019499
+      ],
+      "geo": "Operator current site, named Waze and Yandex listing; do not duplicate historic 5asec address."
+    },
+    "pressing-palacio-marrakech": {
+      "sources": [
+        "https://latribunedemarrakech.com/pressing-palacio-le-soin-textile-de-haute-precision-a-gueliz/",
+        "https://www.telecontact.ma/annonceur/palacio/3217801/marrakech.php",
+        "https://yandex.com/maps/org/pressing_palacio_marrakech/21669509649/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.633564,
+        -8.014824
+      ],
+      "geo": "2026 local reporting plus professional directory, same named phone on Yandex."
+    },
+    "gsi-informatique-marrakech": {
+      "sources": [
+        "https://www.gsi-info.com/contact/",
+        "https://www.gsi-info.com/reparation-ordinateur-marrakech/",
+        "https://www.gsi-info.com/services/",
+        "https://lebulletinofficiel.com/wp-content/uploads/2024/08/BOAL_5832.pdf#page=255"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official operator lists Rue Ibn Toumart and linked named business map; registry corroborates GSI business identity but registered office elsewhere."
+    },
+    "le-bistrot-d-amaia": {
+      "sources": [
+        "https://bistrot-amaia-restaurant-marrakech.com/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/contact/",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/2197824-le-bistrot-d-amaia.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Operator, Petit Futé and Tripadvisor confirm address and name; third-party map pin geographically inconsistent."
+    },
+    "la-collegiale-marrakech": {
+      "sources": [
+        "https://lacollegialemarrakech.com/",
+        "https://lacollegialemarrakech.com/contact/",
+        "https://lacollegialemarrakech.com/le-restaurant/",
+        "https://www.kerix.net/fr/annuaire-entreprise/restaurant-la-collegiale",
+        "https://sam.ma/en/restaurant/la-collegiale-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official address and professional directory corroborate 78 Hassan II, current menu confirmed on operator site."
     }
   }
 }
