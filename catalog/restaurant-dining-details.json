@@ -1198,5 +1198,658 @@
       }
     ],
     "replacePractical": true
+  },
+  "azar": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://www.azarmarrakech.com/en/carte-restaurant",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Warak enab",
+          "Warak enab",
+          "ورق عنب",
+          "Warak enab"
+        ],
+        "description": [
+          "Feuilles de vigne garnies de risotto aux shiitakés.",
+          "Vine leaf rolls filled with shiitake mushroom risotto.",
+          "لفائف ورق العنب محشوة بريزوتو الفطر شيتاكي.",
+          "Hojas de parra rellenas de risotto de setas shiitake."
+        ],
+        "diet": [
+          "VegetarianDiet"
+        ]
+      },
+      {
+        "name": [
+          "Tajine de poulet",
+          "Chicken tagine",
+          "طاجين الدجاج",
+          "Tajín de pollo"
+        ],
+        "description": [
+          "Poulet mijoté, citron confit, deux variétés d'olives et coriandre.",
+          "Slow-cooked chicken with preserved lemon, two varieties of olives and coriander.",
+          "دجاج مطهو ببطء مع الحامض المصير ونوعين من الزيتون والقزبر.",
+          "Pollo guisado con limón confitado, dos variedades de aceitunas y cilantro."
+        ]
+      },
+      {
+        "name": [
+          "Chawarma d'agneau",
+          "Lamb shawarma",
+          "شاورما الغنم",
+          "Shawarma de cordero"
+        ],
+        "description": [
+          "Agneau rôti à la broche dans un pain pita, avec pickles, tahini et crème d'ail.",
+          "Spit-roasted lamb in pita with pickled vegetables, tahini and garlic cream.",
+          "لحم غنم مشوي على السيخ داخل خبز البيتا مع المخللات والطحينة وكريمة الثوم.",
+          "Cordero asado al espetón en pan pita, con encurtidos, tahini y crema de ajo."
+        ]
+      },
+      {
+        "name": [
+          "Knafeh",
+          "Knafeh",
+          "كنافة",
+          "Knafeh"
+        ],
+        "description": [
+          "Pâtisserie de kadaïf au fromage akawi, sirop floral et glace à la pistache.",
+          "Crisp shredded pastry with akawi cheese, rose and orange blossom syrup and pistachio ice cream.",
+          "كنافة بجبن عكاوي وقطر بماء الورد والزهر ومثلجات الفستق.",
+          "Pastel de masa kadaif y queso akawi, con almíbar floral y helado de pistacho."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Régimes alimentaires",
+          "Dietary choices",
+          "الخيارات الغذائية",
+          "Opciones dietéticas"
+        ],
+        "text": [
+          "Plats végétariens et sans gluten signalés à la carte.",
+          "Vegetarian and gluten-free dishes marked on the menu.",
+          "أطباق نباتية وخالية من الغلوتين مميزة في القائمة.",
+          "Platos vegetarianos y sin gluten señalados en la carta."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Allergènes",
+          "Allergens",
+          "مسببات الحساسية",
+          "Alérgenos"
+        ],
+        "text": [
+          "Fruits à coque signalés sur certains plats ; préciser toute allergie.",
+          "Some dishes are marked as containing nuts; flag any allergy.",
+          "بعض الأطباق مميزة باحتوائها على المكسرات؛ يرجى الإبلاغ عن أي حساسية.",
+          "Algunos platos están marcados por contener frutos secos; avisa de cualquier alergia."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Dîner-spectacle",
+          "Dinner and show",
+          "عشاء وعروض",
+          "Cena y espectáculo"
+        ],
+        "text": [
+          "Danse orientale chaque soir et DJ ; programme musical selon la date.",
+          "Nightly oriental dance and DJ; live music varies by date.",
+          "رقص شرقي ودي جي كل ليلة؛ تختلف العروض الموسيقية حسب التاريخ.",
+          "Danza oriental y DJ cada noche; la música en directo depende de la fecha."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Enfants",
+          "Children",
+          "الأطفال",
+          "Niños"
+        ],
+        "text": [
+          "À partir de 5 ans en service régulier ; conditions spéciales lors d'événements.",
+          "Age 5+ during regular service; special events may have different rules.",
+          "ابتداءً من 5 سنوات في الخدمة العادية؛ قد تختلف شروط المناسبات الخاصة.",
+          "A partir de 5 años en servicio habitual; condiciones especiales en eventos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Tenue",
+          "Dress code",
+          "اللباس",
+          "Vestimenta"
+        ],
+        "text": [
+          "Tenue soignée ; vêtements de sport, casquettes et sandales de plage non admis.",
+          "Smart attire; sportswear, caps and beach sandals not permitted.",
+          "لباس أنيق؛ لا يُسمح بالملابس الرياضية أو القبعات الرياضية أو صنادل الشاطئ.",
+          "Vestimenta arreglada; no se admiten ropa deportiva, gorras ni chanclas de playa."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Groupes",
+          "Groups",
+          "المجموعات",
+          "Grupos"
+        ],
+        "text": [
+          "Garantie remboursable à partir de 9 personnes le week-end ; plus de 12 sur confirmation.",
+          "Refundable booking guarantee for groups of 9+ on weekends; over 12 subject to confirmation.",
+          "ضمان قابل للاسترداد للمجموعات من 9 أشخاص في نهاية الأسبوع؛ أكثر من 12 بالحجز المؤكد.",
+          "Garantía reembolsable para grupos de 9 o más los fines de semana; más de 12 previa confirmación."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://www.azarmarrakech.com/en/carte-restaurant"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://www.azarmarrakech.com/en/reservation"
+      },
+      {
+        "label": [
+          "Programme",
+          "Show program",
+          "برنامج العروض",
+          "Programa de espectáculos"
+        ],
+        "url": "https://www.azarmarrakech.com/en/le-live-and-show"
+      }
+    ],
+    "sources": [
+      "https://www.azarmarrakech.com/en/carte-restaurant",
+      "https://www.azarmarrakech.com/en/reservation",
+      "https://www.azarmarrakech.com/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d1605469-Reviews-Azar-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Recurring comments on energetic dinner-show and music corroborated by operator. Valet listing not enough to assert. Regular booking age 5+, special NYE has separate age rule."
+  },
+  "amal-centre-gueliz": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://www.amalnonprofit.org/site/gueliz-menu.pdf",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Tajine végétarien",
+          "Vegetarian tagine",
+          "طاجين نباتي",
+          "Tajín vegetariano"
+        ],
+        "description": [
+          "Légumes du terroir cuits lentement aux épices marocaines.",
+          "Local vegetables cooked slowly with Moroccan spices.",
+          "خضار محلية مطهوة ببطء بالتوابل المغربية.",
+          "Verduras locales cocinadas lentamente con especias marroquíes."
+        ],
+        "diet": [
+          "VegetarianDiet"
+        ]
+      },
+      {
+        "name": [
+          "Tanjia marrakchia",
+          "Marrakech tanjia",
+          "طنجية مراكشية",
+          "Tanjia de Marrakech"
+        ],
+        "description": [
+          "Épaule d'agneau longuement mijotée, ail et citron confit.",
+          "Slow-cooked lamb shoulder with garlic and preserved lemon.",
+          "كتف غنم مطهو ببطء مع الثوم والحامض المصير.",
+          "Paletilla de cordero cocinada lentamente con ajo y limón confitado."
+        ]
+      },
+      {
+        "name": [
+          "Arancini aux sardines",
+          "Sardine arancini",
+          "أرانشيني بالسردين",
+          "Arancini de sardina"
+        ],
+        "description": [
+          "Croquettes de riz au safran farcies de boulettes de sardine.",
+          "Saffron rice croquettes with a sardine-ball filling.",
+          "كروكيت الأرز بالزعفران محشو بكويرات السردين.",
+          "Croquetas de arroz con azafrán rellenas de albóndigas de sardina."
+        ]
+      },
+      {
+        "name": [
+          "Jawhara aux amandes",
+          "Almond jawhara",
+          "جوهرة باللوز",
+          "Jawhara de almendras"
+        ],
+        "description": [
+          "Dessert marocain de feuilles croustillantes et crème d'amande.",
+          "Moroccan dessert with crisp pastry layers and almond cream.",
+          "حلوى مغربية من رقائق مقرمشة وكريمة اللوز.",
+          "Postre marroquí de capas crujientes con crema de almendras."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Service",
+          "Service",
+          "الخدمة",
+          "Servicio"
+        ],
+        "text": [
+          "Déjeuner uniquement, du lundi au samedi.",
+          "Lunch only, Monday through Saturday.",
+          "وجبة الغداء فقط من الاثنين إلى السبت.",
+          "Solo almuerzo, de lunes a sábado."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Mardi",
+          "Tuesday",
+          "الثلاثاء",
+          "Martes"
+        ],
+        "text": [
+          "Rfissa : poulet, lentilles et fines lanières de pain.",
+          "Rfissa: chicken, lentils and shredded flatbread.",
+          "رفيسة بالدجاج والعدس وشرائح المسمن.",
+          "Rfissa: pollo, lentejas y pan laminado en tiras."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Vendredi",
+          "Friday",
+          "الجمعة",
+          "Viernes"
+        ],
+        "text": [
+          "Couscous aux sept légumes, poulet ou bœuf ; réservation conseillée.",
+          "Seven-vegetable couscous with chicken or beef; booking advised.",
+          "كسكس بسبع خضر مع الدجاج أو اللحم البقري؛ الحجز مستحسن.",
+          "Cuscús de siete verduras con pollo o ternera; se recomienda reserva."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Allergies",
+          "Allergies",
+          "الحساسية",
+          "Alergias"
+        ],
+        "text": [
+          "Signaler toute allergie ou intolérance lors de la commande.",
+          "Disclose allergies or intolerances when ordering.",
+          "يُرجى الإبلاغ عن الحساسية أو عدم التحمل عند الطلب.",
+          "Indica alergias o intolerancias al pedir."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Cadre",
+          "Setting",
+          "الفضاء",
+          "Espacio"
+        ],
+        "text": [
+          "Restaurant de formation avec cour extérieure.",
+          "Training restaurant with outdoor courtyard.",
+          "مطعم للتكوين مع فناء خارجي.",
+          "Restaurante de formación con patio exterior."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Autre centre",
+          "Other location",
+          "المركز الآخر",
+          "Otro centro"
+        ],
+        "text": [
+          "Le centre de Targa, distinct de Guéliz, propose ateliers de cuisine et brunch.",
+          "The separate Targa center offers cooking workshops and brunch.",
+          "مركز تاركة المنفصل عن جليز يقدم ورشات الطبخ والبرانش.",
+          "El centro independiente de Targa ofrece talleres de cocina y brunch."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte de Guéliz",
+          "Guéliz menu",
+          "قائمة جليز",
+          "Carta de Guéliz"
+        ],
+        "url": "https://www.amalnonprofit.org/site/gueliz-menu.pdf"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://www.amalnonprofit.org/gueliz.html"
+      }
+    ],
+    "sources": [
+      "https://www.amalnonprofit.org/site/gueliz-menu.pdf",
+      "https://www.amalnonprofit.org/gueliz.html",
+      "https://www.amalnonprofit.org/fr/gueliz.html",
+      "https://amalnonprofit.org/experience.html",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d4209997-Reviews-Amal-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Repeated courtyard and lunch observations corroborated by operator branch-specific page. Do not mix Targa buffet or classes. No reliable wheelchair access or reserved parking claim."
+  },
+  "al-fassia-gueliz": {
+    "checked": "2026-12-27",
+    "sourceKind": "reported",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Assortiment de salades marocaines",
+          "Moroccan salad assortment",
+          "تشكيلة سلطات مغربية",
+          "Surtido de ensaladas marroquíes"
+        ],
+        "description": [
+          "Plusieurs petites préparations de légumes, servies ensemble en entrée.",
+          "Several small vegetable preparations served together as starters.",
+          "تشكيلة من أطباق الخضار الصغيرة تقدم كمقبلات.",
+          "Varias preparaciones pequeñas de verduras servidas juntas como entrante."
+        ]
+      },
+      {
+        "name": [
+          "Pastilla au pigeon",
+          "Pigeon pastilla",
+          "بسطيلة بالحمام",
+          "Pastela de pichón"
+        ],
+        "description": [
+          "Feuilleté marocain sucré-salé, traditionnellement parfumé à la cannelle et aux amandes.",
+          "Moroccan sweet-savory pastry, traditionally flavored with cinnamon and almonds.",
+          "بسطيلة مغربية تجمع بين الحلو والمالح، وتُنكّه تقليديًا بالقرفة واللوز.",
+          "Pastel marroquí agridulce, tradicionalmente aromatizado con canela y almendras."
+        ]
+      },
+      {
+        "name": [
+          "Épaule d'agneau dorée",
+          "Roasted lamb shoulder",
+          "كتف الغنم المحمر",
+          "Paletilla de cordero asada"
+        ],
+        "description": [
+          "Épaule d'agneau rôtie, spécialité de la maison.",
+          "Roasted lamb shoulder, a house specialty.",
+          "كتف الغنم المحمر، من اختصاصات المطعم.",
+          "Paletilla de cordero asada, especialidad de la casa."
+        ]
+      },
+      {
+        "name": [
+          "Couscous aux légumes",
+          "Vegetable couscous",
+          "كسكس بالخضر",
+          "Cuscús de verduras"
+        ],
+        "description": [
+          "Semoule cuite à la vapeur accompagnée de légumes.",
+          "Steamed semolina topped with vegetables.",
+          "سميد مطهو على البخار مع الخضار.",
+          "Sémola cocida al vapor acompañada de verduras."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Choix végétariens",
+          "Vegetarian choices",
+          "خيارات نباتية",
+          "Opciones vegetarianas"
+        ],
+        "text": [
+          "Salades marocaines, tajines et couscous de légumes selon la carte.",
+          "Moroccan salads, vegetable tagines and couscous depending on the menu.",
+          "سلطات مغربية وطواجن وكسكس بالخضر حسب القائمة.",
+          "Ensaladas marroquíes, tajines y cuscús de verduras según la carta."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Cadre",
+          "Setting",
+          "الفضاء",
+          "Espacio"
+        ],
+        "text": [
+          "Salle de restaurant dans le Guéliz historique ; établissement distinct d'Al Fassia Aguedal.",
+          "Dining room in historic Guéliz, separate from Al Fassia Aguedal.",
+          "قاعة مطعم في جليز التاريخي، منفصلة عن الفاسية أكدال.",
+          "Comedor en el Guéliz histórico, distinto de Al Fassia Aguedal."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Demande de table en ligne ; confirmation nécessaire.",
+          "Online table requests; confirmation required.",
+          "طلب حجز طاولة عبر الإنترنت؛ تأكيد المطعم ضروري.",
+          "Solicitud de mesa en línea; requiere confirmación."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Service",
+          "Service",
+          "الخدمة",
+          "Servicio"
+        ],
+        "text": [
+          "Déjeuner vendredi et samedi ; dîner les jours d'ouverture.",
+          "Lunch Friday and Saturday; dinner on opening days.",
+          "الغداء الجمعة والسبت؛ العشاء في أيام العمل.",
+          "Almuerzo viernes y sábado; cena los días de apertura."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://alfassia.com/fr/al-fassia-gueliz/"
+      }
+    ],
+    "sources": [
+      "https://alfassia.com/fr/al-fassia-gueliz/",
+      "https://alfassia.com/wp-content/uploads/2022/08/menu%20al%20fassia%20tagine.pdf",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d16693818-Reviews-Al_Fassia_Gueliz_Restaurant-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d16693818-Reviews-Al_Fassia_Gueliz_Restaurant-Marrakech_Marrakech_Safi.html",
+      "https://marrakech.me/al-fassia/"
+    ],
+    "reviewNotes": "Operator page has food images but no readable dated current menu. Operator's current third-party profile describes house shoulder, salads, pastilla and tagines; multiple recent accounts corroborate. Display past dishes, not live menu schema; no imported ratings."
+  },
+  "sahbi-sahbi": {
+    "checked": "2026-12-27",
+    "sourceKind": "reported",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Pastilla au pigeon",
+          "Pigeon pastilla",
+          "بسطيلة بالحمام",
+          "Pastela de pichón"
+        ],
+        "description": [
+          "Feuilleté marocain garni de pigeon, à la fois sucré et salé.",
+          "Sweet-savory Moroccan pastry filled with pigeon.",
+          "بسطيلة مغربية بحشوة الحمام تجمع بين الحلو والمالح.",
+          "Pastel marroquí de pichón con notas dulces y saladas."
+        ]
+      },
+      {
+        "name": [
+          "Tajine d'agneau aux poires",
+          "Lamb and pear tagine",
+          "طاجين الغنم بالإجاص",
+          "Tajín de cordero con pera"
+        ],
+        "description": [
+          "Agneau mijoté dans un tajine avec des poires, association sucrée-salée.",
+          "Slow-cooked lamb with pears in a traditional Moroccan tagine.",
+          "لحم الغنم مطهو ببطء مع الإجاص في طاجين مغربي.",
+          "Cordero cocinado lentamente con pera en un tajín tradicional."
+        ]
+      },
+      {
+        "name": [
+          "Tajine de crevettes",
+          "Shrimp tagine",
+          "طاجين القمرون",
+          "Tajín de gambas"
+        ],
+        "description": [
+          "Crevettes en sauce à la marocaine, traditionnellement préparées en plat de terre cuite.",
+          "Moroccan shrimp stew, traditionally cooked in a clay dish.",
+          "طبق روبيان بصلصة على الطريقة المغربية، يُطهى تقليديًا في إناء فخاري.",
+          "Guiso marroquí de gambas, preparado tradicionalmente en una cazuela de barro."
+        ]
+      },
+      {
+        "name": [
+          "Salades marocaines",
+          "Moroccan salads",
+          "سلطات مغربية",
+          "Ensaladas marroquíes"
+        ],
+        "description": [
+          "Petites préparations de légumes, traditionnellement à partager.",
+          "Small vegetable dishes traditionally shared at the table.",
+          "أطباق خضار صغيرة تُقدم عادةً للمشاركة.",
+          "Pequeñas preparaciones de verduras que se suelen compartir."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Cuisine ouverte",
+          "Open kitchen",
+          "مطبخ مفتوح",
+          "Cocina abierta"
+        ],
+        "text": [
+          "Cuisine centrale visible depuis les tables et le comptoir.",
+          "Central kitchen visible from tables and counter seats.",
+          "مطبخ مركزي ظاهر من الطاولات والمقاعد المحاذية له.",
+          "Cocina central visible desde las mesas y la barra."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Service",
+          "Service",
+          "الخدمة",
+          "Servicio"
+        ],
+        "text": [
+          "Dîner uniquement, du mardi au dimanche.",
+          "Dinner only, Tuesday through Sunday.",
+          "العشاء فقط من الثلاثاء إلى الأحد.",
+          "Solo cenas, de martes a domingo."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Places au comptoir",
+          "Counter seats",
+          "مقاعد عند المطبخ",
+          "Asientos en la barra"
+        ],
+        "text": [
+          "Possibilité de demander une place face à la cuisine.",
+          "Counter seating facing the kitchen can be requested.",
+          "يمكن طلب مقعد مقابل المطبخ.",
+          "Se puede solicitar asiento en la barra frente a la cocina."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://www.sahbisahbi.com/en/"
+      }
+    ],
+    "sources": [
+      "https://www.sahbisahbi.com/en/",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d25230257-Reviews-Sahbi_Sahbi-Marrakech_Marrakech_Safi.html",
+      "https://wanderlog.com/place/details/5015506/sahbi-sahbi",
+      "https://www.timeout.com/marrakech/restaurants/sahbi-sahbi",
+      "https://www.ask-morocco.com/restaurants/sahbi-sahbi"
+    ],
+    "reviewNotes": "Pigeon pastilla, lamb-and-pear, prawn tagine and salads independently corroborated by previous diners and editorial source. Dates/menu can change; not an operator-confirmed current menu. Do not copy anecdotes, ratings, or mark these dishes as current Restaurant MenuItem schema."
   }
 }
