@@ -1,0 +1,318 @@
+{
+  "en": {
+    "title": "Guéliz Private Services",
+    "label": "Personal and business services",
+    "intro": "Need to find a particular product, arrange a local appointment or prepare a business or private occasion in Marrakech? Tell us what you need, and we will review what assistance we can provide.",
+    "cta": "Request assistance",
+    "heading": "Services",
+    "sub": "Tell us what you need. We assess each request individually.",
+    "groups": [
+      [
+        "Personal services",
+        [
+          [
+            "Local appointments",
+            "Find a suitable local service and clarify appointment requirements. No medical or emergency requests."
+          ],
+          [
+            "Shopping and gifts",
+            "Research a specific item, local boutiques or a gift for a particular occasion."
+          ],
+          [
+            "Everyday needs",
+            "Find local providers for repairs, alterations, laundry and similar practical needs."
+          ]
+        ]
+      ],
+      [
+        "Private occasions and business",
+        [
+          [
+            "Dining and private occasions",
+            "Identify restaurants, private venues and local suppliers for your requirements. Reservations are made directly with the provider."
+          ],
+          [
+            "Workspaces and meetings",
+            "Research workspaces, meeting rooms and related practical requirements."
+          ],
+          [
+            "Local suppliers",
+            "Identify local vendors and professional services and help prepare an inquiry."
+          ]
+        ]
+      ]
+    ],
+    "choose": "Select",
+    "request": "Describe your request",
+    "requestdesc": "Include the location, timing and any specific requirements. We’ll review your request before proposing a service.",
+    "private": "Do not include identity documents, payment details, passwords or medical information.",
+    "category": "Type of service",
+    "select": "Choose a service",
+    "details": "What do you need?",
+    "placeholder": "For example: a meeting space for six people near Avenue Mohammed V.",
+    "next": "Prepare email",
+    "preview": "Your request opens in your email app. No message is sent or saved by this page.",
+    "travelheading": "Travel reservations",
+    "travelcopy": "This service does not arrange hotel bookings, transport, guided visits or other travel services.",
+    "home": "Home",
+    "all": "Private Services",
+    "draft": "Private Services request",
+    "missing": "Choose a service and describe your request.",
+    "photocredit": "Guéliz, 2015. Photo: Mustaphabelkasse · CC BY-SA 3.0 · WebP conversion",
+    "photoalt": "Jacaranda trees lining a street in Guéliz, Marrakech",
+    "meta": "Personal and business assistance in Marrakech: shopping, gifts, local practical services, dining venues, meeting spaces and supplier research.",
+    "email": "Email us directly",
+    "privacy": "Privacy policy",
+    "process": "How requests are handled",
+    "steps": [
+      "We review your request and tell you whether we can assist.",
+      "We confirm the scope and fee before you decide.",
+      "You pay independent providers directly for their own goods and services."
+    ],
+    "email_status": "Email draft prepared. Send it from your email app when ready.",
+    "subject": "Guéliz Private Services — ",
+    "detail_label": "Request",
+    "location": "Area or location (optional)",
+    "location_placeholder": "Guéliz, Hivernage, or another area",
+    "timeline": "Preferred date or timing (optional)",
+    "timeline_placeholder": "e.g. January 12, afternoon",
+    "contact_note": "No online payment or confirmed reservation is made here."
+  },
+  "fr": {
+    "title": "Services privés Guéliz",
+    "label": "Services aux particuliers et aux professionnels",
+    "intro": "Vous recherchez un produit précis, un rendez-vous local ou un lieu pour une réception ou une réunion à Marrakech ? Présentez votre besoin pour que nous puissions examiner l’assistance possible.",
+    "cta": "Présenter une demande",
+    "heading": "Nos services",
+    "sub": "Chaque demande est examinée en fonction de vos besoins.",
+    "groups": [
+      [
+        "Services aux particuliers",
+        [
+          [
+            "Rendez-vous de proximité",
+            "Recherche d’un prestataire et clarification des modalités de rendez-vous, hors demandes médicales ou urgentes."
+          ],
+          [
+            "Achats et cadeaux",
+            "Recherche d’un article précis, de boutiques locales ou d’un cadeau pour une occasion particulière."
+          ],
+          [
+            "Services du quotidien",
+            "Recherche de prestataires locaux pour les réparations, les retouches, le pressing et les besoins similaires."
+          ]
+        ]
+      ],
+      [
+        "Réceptions et professionnels",
+        [
+          [
+            "Restaurants et réceptions privées",
+            "Recherche de restaurants, de lieux de réception et de prestataires adaptés. Les réservations se font directement auprès des établissements."
+          ],
+          [
+            "Espaces de travail et réunions",
+            "Recherche d’espaces de travail, de salles de réunion et de prestations associées."
+          ],
+          [
+            "Fournisseurs locaux",
+            "Identification de fournisseurs et de prestataires professionnels et aide à la préparation d’une demande commerciale."
+          ]
+        ]
+      ]
+    ],
+    "choose": "Choisir",
+    "request": "Présentez votre besoin",
+    "requestdesc": "Précisez le lieu, la période souhaitée et les éventuelles exigences. Nous étudierons votre demande avant de proposer une prestation.",
+    "private": "Ne transmettez ni document d’identité, ni coordonnées bancaires, ni mot de passe, ni information médicale.",
+    "category": "Type de service",
+    "select": "Choisir un service",
+    "details": "Quel est votre besoin ?",
+    "placeholder": "Par exemple : un espace de réunion pour six personnes près de l’avenue Mohammed V.",
+    "next": "Préparer un e-mail",
+    "preview": "Votre demande s’ouvre dans votre messagerie. Aucun message n’est envoyé ni enregistré sur cette page.",
+    "travelheading": "Réservations de voyage",
+    "travelcopy": "Ce service n’organise pas de réservations d’hôtels, de transports, de visites guidées ni d’autres prestations de voyage.",
+    "home": "Accueil",
+    "all": "Services privés",
+    "draft": "Demande de services privés",
+    "missing": "Choisissez un service et précisez votre besoin.",
+    "photocredit": "Guéliz, 2015. Photo : Mustaphabelkasse · CC BY-SA 3.0 · conversion WebP",
+    "photoalt": "Rue de Guéliz à Marrakech bordée de jacarandas",
+    "meta": "Services aux particuliers et aux professionnels à Marrakech : achats, cadeaux, services du quotidien, restaurants, espaces de réunion et fournisseurs.",
+    "email": "Nous écrire directement",
+    "privacy": "Politique de confidentialité",
+    "process": "Traitement des demandes",
+    "steps": [
+      "Nous examinons votre demande et vous indiquons si nous pouvons intervenir.",
+      "Nous confirmons le périmètre et les frais avant votre décision.",
+      "Vous réglez directement les produits et prestations des fournisseurs indépendants."
+    ],
+    "email_status": "Le brouillon est prêt. Envoyez-le depuis votre messagerie.",
+    "subject": "Services privés Guéliz — ",
+    "detail_label": "Demande",
+    "location": "Quartier ou lieu (facultatif)",
+    "location_placeholder": "Guéliz, Hivernage ou un autre quartier",
+    "timeline": "Date ou période souhaitée (facultatif)",
+    "timeline_placeholder": "Par exemple : le 12 janvier, l’après-midi",
+    "contact_note": "Aucun paiement ni réservation confirmée en ligne."
+  },
+  "ar": {
+    "title": "خدمات جليز الخاصة",
+    "label": "خدمات للأفراد والمهنيين",
+    "intro": "تبحث عن منتج معين أو موعد مع مقدم خدمة محلي أو مكان لمناسبة خاصة أو اجتماع في مراكش؟ أخبرنا بما تحتاج إليه لندرس إمكانية مساعدتك.",
+    "cta": "تقديم طلب",
+    "heading": "خدماتنا",
+    "sub": "ندرس كل طلب على حدة حسب احتياجاتك.",
+    "groups": [
+      [
+        "خدمات للأفراد",
+        [
+          [
+            "المواعيد المحلية",
+            "البحث عن مقدم خدمة محلي وتوضيح شروط الموعد، باستثناء الطلبات الطبية والمستعجلة."
+          ],
+          [
+            "التسوق والهدايا",
+            "البحث عن منتج محدد أو متاجر محلية أو هدية لمناسبة خاصة."
+          ],
+          [
+            "خدمات الحياة اليومية",
+            "البحث عن مقدمي خدمات الإصلاح وتعديل الملابس والتنظيف وغيرها من الخدمات اليومية."
+          ]
+        ]
+      ],
+      [
+        "المناسبات والأعمال",
+        [
+          [
+            "المطاعم والمناسبات الخاصة",
+            "البحث عن مطاعم وأماكن للمناسبات ومقدمي الخدمات المناسبين. يتم الحجز مباشرةً لدى المنشأة."
+          ],
+          [
+            "فضاءات العمل والاجتماعات",
+            "البحث عن فضاءات للعمل وقاعات للاجتماعات والخدمات المرتبطة بها."
+          ],
+          [
+            "الموردون المحليون",
+            "تحديد الموردين والمهنيين المحليين والمساعدة في إعداد طلب تجاري."
+          ]
+        ]
+      ]
+    ],
+    "choose": "اختيار",
+    "request": "حدد احتياجك",
+    "requestdesc": "اذكر المكان والوقت المطلوب وأي شروط خاصة. ندرس طلبك قبل اقتراح خدمة.",
+    "private": "لا ترسل وثائق الهوية أو بيانات الدفع أو كلمات المرور أو معلومات طبية.",
+    "category": "نوع الخدمة",
+    "select": "اختر خدمة",
+    "details": "ماذا تحتاج؟",
+    "placeholder": "مثلاً: قاعة اجتماع لستة أشخاص قرب شارع محمد الخامس.",
+    "next": "إعداد رسالة بريد إلكتروني",
+    "preview": "يفتح طلبك في تطبيق البريد الإلكتروني. لا تُرسل هذه الصفحة أي رسالة ولا تخزن الطلب.",
+    "home": "الرئيسية",
+    "all": "الخدمات الخاصة",
+    "missing": "اختر خدمة واشرح احتياجك.",
+    "draft": "طلب الخدمات الخاصة",
+    "travelheading": "حجوزات السفر",
+    "travelcopy": "لا تتولى هذه الخدمة حجز الفنادق أو النقل أو الزيارات المصحوبة بمرشد أو غيرها من خدمات السفر.",
+    "photocredit": "جليز، 2015. تصوير: Mustaphabelkasse · CC BY-SA 3.0 · تحويل إلى WebP",
+    "photoalt": "شارع في جليز مراكش تصطف فيه أشجار الجاكرندا",
+    "meta": "خدمات للأفراد والمهنيين في مراكش: التسوق والهدايا والخدمات اليومية والمطاعم وقاعات الاجتماعات والبحث عن الموردين.",
+    "email": "راسلنا مباشرة",
+    "privacy": "سياسة الخصوصية",
+    "process": "كيفية معالجة الطلبات",
+    "steps": [
+      "ندرس طلبك ونخبرك بإمكانية مساعدتك.",
+      "نحدد نطاق المساعدة ورسومها قبل أن تقرر.",
+      "تدفع ثمن منتجات وخدمات الموردين المستقلين مباشرةً إليهم."
+    ],
+    "email_status": "مسودة الرسالة جاهزة. أرسلها من تطبيق البريد الإلكتروني.",
+    "subject": "خدمات جليز الخاصة — ",
+    "detail_label": "الطلب",
+    "location": "الحي أو المكان (اختياري)",
+    "location_placeholder": "جليز أو الحي الشتوي أو حي آخر",
+    "timeline": "الموعد أو الفترة المطلوبة (اختياري)",
+    "timeline_placeholder": "مثلاً: 12 يناير بعد الظهر",
+    "contact_note": "لا يتم الدفع أو تأكيد الحجز عبر هذه الصفحة."
+  },
+  "es": {
+    "title": "Servicios privados Guéliz",
+    "label": "Servicios personales y profesionales",
+    "intro": "¿Buscas un producto concreto, una cita con un proveedor local o un espacio para una celebración o reunión en Marrakech? Cuéntanos qué necesitas para evaluar cómo podemos ayudarte.",
+    "cta": "Presentar solicitud",
+    "heading": "Nuestros servicios",
+    "sub": "Evaluamos cada solicitud según tus necesidades.",
+    "groups": [
+      [
+        "Servicios personales",
+        [
+          [
+            "Citas locales",
+            "Búsqueda de proveedores y consulta de requisitos para pedir cita, salvo solicitudes médicas o urgentes."
+          ],
+          [
+            "Compras y regalos",
+            "Búsqueda de artículos concretos, comercios locales o regalos para una ocasión."
+          ],
+          [
+            "Servicios cotidianos",
+            "Búsqueda de proveedores locales para reparaciones, arreglos de ropa, tintorería y otras necesidades similares."
+          ]
+        ]
+      ],
+      [
+        "Celebraciones y negocios",
+        [
+          [
+            "Restaurantes y celebraciones privadas",
+            "Búsqueda de restaurantes, espacios para celebraciones y proveedores adecuados. Las reservas se realizan directamente con cada establecimiento."
+          ],
+          [
+            "Espacios de trabajo y reuniones",
+            "Búsqueda de espacios de trabajo, salas de reuniones y servicios relacionados."
+          ],
+          [
+            "Proveedores locales",
+            "Identificación de proveedores y profesionales locales y ayuda para preparar una consulta comercial."
+          ]
+        ]
+      ]
+    ],
+    "choose": "Elegir",
+    "request": "Describe tu solicitud",
+    "requestdesc": "Indica la ubicación, el plazo y cualquier requisito específico. Evaluaremos tu solicitud antes de proponer un servicio.",
+    "private": "No incluyas documentos de identidad, datos de pago, contraseñas ni información médica.",
+    "category": "Tipo de servicio",
+    "select": "Elegir un servicio",
+    "details": "¿Qué necesitas?",
+    "placeholder": "Por ejemplo: una sala de reuniones para seis personas cerca de la avenida Mohammed V.",
+    "next": "Preparar correo",
+    "preview": "La solicitud se abre en tu aplicación de correo. Esta página no envía ni guarda mensajes.",
+    "home": "Inicio",
+    "all": "Servicios privados",
+    "missing": "Elige un servicio y explica qué necesitas.",
+    "draft": "Solicitud de servicios privados",
+    "travelheading": "Reservas de viajes",
+    "travelcopy": "Este servicio no gestiona reservas de hoteles, transportes, visitas guiadas ni otros servicios de viaje.",
+    "photocredit": "Guéliz, 2015. Foto: Mustaphabelkasse · CC BY-SA 3.0 · conversión a WebP",
+    "photoalt": "Calle de Guéliz, Marrakech, bordeada de jacarandas",
+    "meta": "Servicios personales y profesionales en Marrakech: compras, regalos, servicios cotidianos, restaurantes, salas de reuniones y búsqueda de proveedores.",
+    "email": "Escríbenos directamente",
+    "privacy": "Política de privacidad",
+    "process": "Cómo gestionamos las solicitudes",
+    "steps": [
+      "Evaluamos tu solicitud y te indicamos si podemos ayudarte.",
+      "Confirmamos el alcance y los honorarios antes de que decidas.",
+      "Pagas directamente a los proveedores independientes por sus productos y servicios."
+    ],
+    "email_status": "Borrador preparado. Envíalo desde tu aplicación de correo.",
+    "subject": "Servicios privados Guéliz — ",
+    "detail_label": "Solicitud",
+    "location": "Barrio o ubicación (opcional)",
+    "location_placeholder": "Guéliz, Hivernage u otro barrio",
+    "timeline": "Fecha o momento preferido (opcional)",
+    "timeline_placeholder": "Por ejemplo: el 12 de enero por la tarde",
+    "contact_note": "No se realiza ningún pago ni se confirma una reserva en línea."
+  }
+}

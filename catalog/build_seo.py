@@ -543,6 +543,8 @@ from remove_archive_photos import build as remove_archive_photos
 remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 from worship import build as build_worship
 build_worship(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
+from private_services import build as build_private_services
+build_private_services(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
 # Keep account and all public community form routes on the canonical origin.
 ACCOUNT_ROUTES={slug(d['name']):{LANG[j]:new(j,d) for j in range(4)} for d in data}
 (OUT/'assets/account-place-routes.json').write_text(json.dumps(ACCOUNT_ROUTES,ensure_ascii=False,separators=(',',':')))
