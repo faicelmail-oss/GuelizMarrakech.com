@@ -30,7 +30,7 @@ def install(app, db):
   if related() or request.path.startswith('/owner/demo-'):
    r.headers['X-Robots-Tag']='noindex,nofollow,noarchive'
    r.headers['Cache-Control']='no-store, private'
-   r.headers['Referrer-Policy']='no-referrer'
+   r.headers['Referrer-Policy']='no-referrer' if request.path.startswith('/owner/demo-entry/') else 'same-origin'
   return r
  @app.get('/owner/demo-entry/<token>')
  def demo_entry(token):

@@ -174,7 +174,7 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         m=member()
         return m if m and m.get('verified') else None
     def private_json(obj,code=200):
-        return jsonify(obj),code,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'no-referrer'}
+        return jsonify(obj),code,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'same-origin'}
     def fail(code,status):
         return private_json({'error':code},status)
     def list_for(m,lang):
@@ -292,10 +292,10 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         labels=dict(zip(KINDS,t['kinds']))
         fields={**contact,**links,'hours':labels['hours'],'services':labels['services']}
         page=render_template_string(HTML,lang=lang,t=t,engagement=ENGAGEMENT[lang],pub_label=PUB_LABEL[lang],photocopy=PHOTO_COPY[lang],public=public,home=HOME[lang],account=ACCOUNT[lang],business_account=BUSINESS_ACCOUNT[lang],csrf=csrf(),m=m,own=own,claims=claims,selected=selected,detail=detail,fields=fields,kind_labels=labels,status_labels=dict(zip(STATUS,t['status'])),contact=contact,links=links,kinds=KINDS,days=DAYS,lang_options=zip(LANGS,('Français','English','العربية','Español')),day_labels=dict(zip(DAYS,t['days'])),modes=dict(zip(('open','closed','unknown','24h'),t['modes'])),enabled=enabled)
-        return page,200,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'no-referrer'}
+        return page,200,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'same-origin'}
 
 HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="same-origin">
 <title>{{t.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css">
 <style>
 @font-face{font-family:OwnerCairo;src:url('/assets/cairo-display.ttf') format('truetype');font-display:swap}

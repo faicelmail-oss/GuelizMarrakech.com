@@ -158,7 +158,7 @@ fieldset.claim-section{border:0;border-bottom:1px solid var(--line);margin:0;pad
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media(max-width:600px){.claim-mast{padding-top:16px;padding-bottom:16px}.claim-brand strong{font-size:28px}.claim-brand img{width:31px;height:31px}.claim-main{padding-top:22px}.claim-back{margin-bottom:20px}.claim-grid,.claim-data{grid-template-columns:1fr;row-gap:14px}.claim-section{padding:18px 0}.claim-primary{width:100%}.claim-secondary{width:100%}}
 """
-HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>{{f.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css"><style>{{style|safe}}</style></head>
+HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="same-origin"><title>{{f.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css"><style>{{style|safe}}</style></head>
 <body><header class="claim-mast claim-shell"><a class="claim-brand" href="{{public}}{{home}}" aria-label="Guéliz Marrakech"><img src="/assets/gueliz-icon.svg" alt=""><span><strong>guéliz</strong><small>Marrakech</small></span></a><a class="claim-account" href="{{account_path}}">{{workspace_label}}</a></header>
 <main class="claim-main" id="main"><a class="claim-back" href="{{back}}">{{f.back}}</a>
 <div class="claim-intro"><h1>{{f.title}}</h1><p class="claim-name">{{name}}</p><p class="claim-lead">{{f.lead}}</p></div>
@@ -206,7 +206,7 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
             abort(403)
 
     def private(html, code=200):
-        return html,code,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'no-referrer'}
+        return html,code,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'same-origin'}
 
     def own_id():
         v=request.form.get('claim_id','')

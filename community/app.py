@@ -117,7 +117,7 @@ def guard():
 def headers(r):
  r.headers['X-Content-Type-Options']='nosniff'
  r.headers['X-Frame-Options']='DENY'
- r.headers['Referrer-Policy']='strict-origin-when-cross-origin'
+ r.headers['Referrer-Policy']=('no-referrer' if request.path.startswith('/owner/demo-entry/') else 'same-origin') if request.path.startswith('/owner/') else 'strict-origin-when-cross-origin'
  if STAGING:r.headers['X-Robots-Tag']='noindex, nofollow'
  if request.method=='GET' and request.path.startswith('/api/places/') and request.headers.get('Origin') in PUBLIC_ORIGINS:
   r.headers['Access-Control-Allow-Origin']=request.headers['Origin']
