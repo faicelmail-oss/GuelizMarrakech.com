@@ -172,7 +172,10 @@
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Association confirms address but no routine hours; existing duty rotation guidance sufficient.",
+      "qualityEvidenceLimited": true
     },
     "pharmacie-centrale-gueliz": {
       "sources": [
@@ -3608,6 +3611,78 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No dine-in menu item claims based on inaccessible linked PDFs; takeaway examples and seasonal variation only. No event promise."
+    },
+    "blue-ribbon-marrakech": {
+      "sources": [
+        "https://www.blueribbonmarrakech.com/locations",
+        "https://www.blueribbonmarrakech.com/sustainable-menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Selected menu examples only, no prices, allergy or stock guarantees."
+    },
+    "farmers-marrakech": {
+      "sources": [
+        "https://www.farmersmarrakech.com/",
+        "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Farmers.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Seasonal dishes not fixed, no organic/pesticide-free guarantees beyond stated farm relationship."
+    },
+    "mawli-spa": {
+      "sources": [
+        "https://mawlispa.com/",
+        "https://mawlispa.com/hammam-marrakech-en"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Treatment names and durations, no medical efficacy or price claims. Request requires confirmation."
+    },
+    "la-rosa-marrakech": {
+      "sources": [
+        "https://larosamarrakech.com/",
+        "https://larosamarrakech.com/en/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Hours conflict between sources; confirm kitchen and event schedule, no smoke-free assumption."
+    },
+    "barid-cash-marrakech-principal": {
+      "sources": [
+        "https://www.baridcash.ma/agences-de-change/",
+        "https://www.baridcash.ma/agences-service-narsa/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific exchange location and general guidance adequate; no current rates, hours or service eligibility verified.",
+      "qualityEvidenceLimited": true
+    },
+    "moroccan-house-marrakech": {
+      "sources": [
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
+        "https://www.moroccanhousehotelmarrakech.com/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Room categories and property structure verified, avoid cancellation, fees, arrival-time and room-stock guarantees."
+    },
+    "maison-lissac-marrakech": {
+      "sources": [
+        "https://opticien.lissac.fr/marrakech-safi/marrakech/marrakech/c03232-lissac-l-opticien-marrakech-lunettes-de-vue-de-soleil-lentilles-195"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers services and branch practical details. France-specific insurance or product claims not applicable automatically.",
+      "qualityEvidenceLimited": true
+    },
+    "khallati-optique": {
+      "sources": [
+        "https://www.khallatioptique.ma/magasin",
+        "https://www.khallatioptique.ma/page/a-propos-de-khallati-optique"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No medical guidance, delivery or product availability claims."
+    },
+    "galerie-siniya28": {
+      "sources": [
+        "https://galeriesiniya28.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No outdated dated exhibitions, availability or prices."
     }
   }
 }
