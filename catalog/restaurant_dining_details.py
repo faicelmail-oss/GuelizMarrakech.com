@@ -15,12 +15,17 @@ def localized(v):
  return isinstance(v,list) and len(v)==4 and all(isinstance(x,str) and x.strip() for x in v)
 def https(v):
  u=urlsplit(v);return u.scheme=='https' and u.hostname and not u.username
+def sections(r):
+ return r.get('groups') or [{'name':TITLES,'dishes':r['dishes']}]
 def validate(r):
  date.fromisoformat(r['checked'])
  if r.get('menuDate'):date.fromisoformat(r['menuDate'])
  if r.get('menuUrl'):assert https(r['menuUrl'])
  if r.get('menuYear'):assert 1900<=r['menuYear']<=date.fromisoformat(r['checked']).year
- items=r.get('dishes',[]);assert 0<len(items)<=8
+ groups=sections(r);assert 1<=len(groups)<=12
+ assert all(localized(g['name']) and 1<=len(g['dishes'])<=8 for g in groups)
+ items=[x for g in groups for x in g['dishes']];assert 0<len(items)<=48
+ assert len({x['name'][1] for x in items})==len(items)
  for x in items:
   assert localized(x['name']) and localized(x['description'])
   assert all(t in DIETS for t in x.get('diet',[]))
@@ -45,12 +50,15 @@ def apply_schema(node,d,j):
  if not r:return
  validate(r)
  if r.get('sourceKind')!='reported':
-  items=[]
-  for x in r['dishes']:
-   item={'@type':'MenuItem','name':x['name'][j],'description':x['description'][j]}
-   if x.get('diet'):item['suitableForDiet']=['https://schema.org/'+t for t in x['diet']]
-   items.append(item)
-  menu={'@type':'Menu','name':TITLES[j],'description':note(r,j),'inLanguage':['fr','en','ar','es'][j],'hasMenuSection':{'@type':'MenuSection','name':TITLES[j],'hasMenuItem':items}}
+  menu_sections=[]
+  for group in sections(r):
+   items=[]
+   for x in group['dishes']:
+    item={'@type':'MenuItem','name':x['name'][j],'description':x['description'][j]}
+    if x.get('diet'):item['suitableForDiet']=['https://schema.org/'+t for t in x['diet']]
+    items.append(item)
+   menu_sections.append({'@type':'MenuSection','name':group['name'][j],'hasMenuItem':items})
+  menu={'@type':'Menu','name':TITLES[j],'description':note(r,j),'inLanguage':['fr','en','ar','es'][j],'hasMenuSection':menu_sections if r.get('groups') else menu_sections[0]}
   if r.get('menuUrl'):menu['url']=r['menuUrl']
   node['hasMenu']=menu
   if r.get('menuUrl'):node['menu']=r['menuUrl']
@@ -81,12 +89,17 @@ def render(s,d,j):
   s=remove_id(s,'products-menu')
   # Remove detached menu-specific question blocks only when explicitly superseded.
   if r.get('replacePractical'):s=remove_id(s,'visit-questions')
- dishes=[]
- for x in r['dishes']:
-  diets=''.join(f'<span class="dining-diet">{escape(DIETS[t][j])}</span>' for t in x.get('diet',[]))
-  dishes.append(f'<li class="dining-dish"><div class="dining-dish-name">{escape(x["name"][j])}</div><p>{escape(x["description"][j])}</p>{diets}</li>')
+ def dish_list(group):
+  dishes=[]
+  for x in group['dishes']:
+   diets=''.join(f'<span class="dining-diet">{escape(DIETS[t][j])}</span>' for t in x.get('diet',[]))
+   dishes.append(f'<li class="dining-dish"><div class="dining-dish-name">{escape(x["name"][j])}</div><p>{escape(x["description"][j])}</p>{diets}</li>')
+  return f'<ul class="dining-dishes">{"".join(dishes)}</ul>'
  links=''.join(f'<a href="{escape(x["url"],quote=True)}" target="_blank" rel="noopener noreferrer">{escape(x["label"][j])}</a>' for x in r.get('links',[]))
- body=f'<section class="information-section restaurant-dining dining-menu" id="selected-dishes" data-dining-layout="2"><div class="dining-heading"><h2>{escape(title)}</h2><span class="dining-date">{escape(note(r,j))}</span></div><ul class="dining-dishes">{"".join(dishes)}</ul>'
+ menu_html=dish_list(sections(r)[0])
+ if r.get('groups'):
+  menu_html='<div class="dining-groups">'+''.join(f'<div class="dining-group"><h3>{escape(g["name"][j])}</h3>{dish_list(g)}</div>' for g in sections(r))+'</div>'
+ body=f'<section class="information-section restaurant-dining dining-menu" id="selected-dishes" data-dining-layout="2"><div class="dining-heading"><h2>{escape(title)}</h2><span class="dining-date">{escape(note(r,j))}</span></div>{menu_html}'
  if links:body+=f'<div class="dining-links">{links}</div>'
  body+='</section>'
  facts=''.join(f'<div class="dining-fact"><dt>{escape(x["label"][j])}</dt><dd>{escape(x["text"][j])}</dd></div>' for x in r.get('visit',[]))
@@ -100,6 +113,6 @@ def render(s,d,j):
   if not a:return t
   return t[:a.end()]+f'<a href="#selected-dishes">{escape(title)}</a><a href="#practical">{VISIT[j]}</a>'+t[a.end():]
  s=re.sub(r'<nav class="section-nav"[^>]*>.*?</nav>',nav,s,count=1,flags=re.S)
- css='<link rel="stylesheet" href="/assets/restaurant-dining-details.css?v=2">'
+ css='<link rel="stylesheet" href="/assets/restaurant-dining-details.css?v=3">'
  if 'restaurant-dining-details.css' not in s:s=s.replace('</head>',css+'</head>',1)
  return s

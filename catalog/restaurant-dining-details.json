@@ -1956,70 +1956,6 @@
     "checked": "2026-12-27",
     "menuUrl": "https://www.catanzaro.ma/la-carte",
     "replacePractical": true,
-    "dishes": [
-      {
-        "name": [
-          "Burrata et caponata",
-          "Burrata and caponata",
-          "بورّاتا وكابوناتا",
-          "Burrata y caponata"
-        ],
-        "description": [
-          "Fromage crémeux accompagné de légumes siciliens mijotés, olives et câpres.",
-          "Creamy burrata with Sicilian eggplant, tomato, onions, olives and capers.",
-          "جبن بورّاتا كريمي مع باذنجان وطماطم وبصل وزيتون وكبار على الطريقة الصقلية.",
-          "Burrata cremosa con berenjena, tomate, cebolla, aceitunas y alcaparras al estilo siciliano."
-        ],
-        "diet": [
-          "VegetarianDiet"
-        ]
-      },
-      {
-        "name": [
-          "Pizza piccante",
-          "Spicy piccante pizza",
-          "بيتزا بيكانتي الحارة",
-          "Pizza piccante"
-        ],
-        "description": [
-          "Pizza au feu de bois, sauce tomate pimentée, mozzarella, viande hachée et merguez.",
-          "Wood-fired pizza with spicy tomato sauce, mozzarella, ground meat and merguez.",
-          "بيتزا بفرن الحطب مع صلصة طماطم حارة وموزاريلا ولحم مفروم ومرقاز.",
-          "Pizza al horno de leña con tomate picante, mozzarella, carne picada y merguez."
-        ]
-      },
-      {
-        "name": [
-          "Spaghetti alla norma",
-          "Spaghetti alla norma",
-          "سباغيتي ألا نورما",
-          "Espaguetis alla norma"
-        ],
-        "description": [
-          "Pâtes siciliennes à l'aubergine, tomate, oignon et ail.",
-          "Sicilian-style pasta with eggplant, tomato, onion and garlic.",
-          "معكرونة على الطريقة الصقلية مع الباذنجان والطماطم والبصل والثوم.",
-          "Pasta al estilo siciliano con berenjena, tomate, cebolla y ajo."
-        ],
-        "diet": [
-          "VegetarianDiet"
-        ]
-      },
-      {
-        "name": [
-          "Saltimbocca alla romana",
-          "Saltimbocca alla romana",
-          "سالتيمبوكا على الطريقة الرومانية",
-          "Saltimbocca alla romana"
-        ],
-        "description": [
-          "Escalope de veau à la sauge et au jambon cru.",
-          "Veal escalope with sage and dry-cured ham.",
-          "شريحة لحم عجل مع المريمية وشرائح لحم مجفف.",
-          "Escalope de ternera con salvia y jamón curado."
-        ]
-      }
-    ],
     "visit": [
       {
         "label": [
@@ -2035,6 +1971,21 @@
           "Pizzas, pasta y gratinados vegetarianos señalados en la carta."
         ],
         "basis": "operator"
+      },
+      {
+        "label": [
+          "Bar et boissons",
+          "Bar and drinks",
+          "البار والمشروبات",
+          "Bar y bebidas"
+        ],
+        "text": [
+          "Vins, cocktails et boissons sans alcool.",
+          "Wine, cocktails and nonalcoholic drinks.",
+          "نبيذ وكوكتيلات ومشروبات غير كحولية.",
+          "Vinos, cócteles y bebidas sin alcohol."
+        ],
+        "basis": "recurring"
       },
       {
         "label": [
@@ -2084,9 +2035,449 @@
       "https://www.catanzaro.ma/",
       "https://restaurantguru.com/Catanzaro-Marrakesh",
       "https://marocindex.com/en/marrakech/restaurant/le-catanzaro",
-      "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1413046-catanzaro.html"
+      "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1413046-catanzaro.html",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d1097805-Reviews-Catanzaro-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d1097805-Reviews-or105-Catanzaro-Marrakech_Marrakech_Safi.html",
+      "https://jaiteste.com/en/la-catanzaro"
     ],
-    "reviewNotes": "Menu and operator location page verify parking, marked vegetarian dishes and choice of ham, delivery/takeout. Conflicting accessibility claims across third-party sources so no positive or negative guarantee. Verify saltimbocca ham type menu says jambon cru, other pork ham explicit; avoid if uncertain."
+    "reviewNotes": "Official menu confirms all seven food categories and selected dishes; independent recent visitor reports corroborate steaks, pizza, gratin and wine, operator response references cocktails and bartender, additional local listing confirms bar. Parking, takeout and vegetarian menu directly supported. No religious classification or unsupported access/amenity claims.",
+    "groups": [
+      {
+        "name": [
+          "Entrées et salades",
+          "Starters and salads",
+          "المقبلات والسلطات",
+          "Entrantes y ensaladas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Burrata et caponata",
+              "Burrata with caponata",
+              "بورّاتا مع كابوناتا",
+              "Burrata con caponata"
+            ],
+            "description": [
+              "Burrata crémeuse et légumes siciliens aux olives et câpres.",
+              "Creamy burrata with Sicilian eggplant, olives and capers.",
+              "جبن بورّاتا كريمي مع باذنجان وزيتون وكبار على الطريقة الصقلية.",
+              "Burrata cremosa con berenjena, aceitunas y alcaparras al estilo siciliano."
+            ],
+            "diet": [
+              "VegetarianDiet"
+            ]
+          },
+          {
+            "name": [
+              "Salade Caprice",
+              "Caprice salad",
+              "سلطة كابريس",
+              "Ensalada Caprice"
+            ],
+            "description": [
+              "Crevettes, poulet, avocat, ananas et cœur de palmier.",
+              "Shrimp, chicken, avocado, pineapple and hearts of palm.",
+              "قمرون ودجاج وأفوكادو وأناناس وقلوب النخيل.",
+              "Gambas, pollo, aguacate, piña y palmito."
+            ]
+          },
+          {
+            "name": [
+              "Arancini",
+              "Arancini",
+              "أرانشيني",
+              "Arancini"
+            ],
+            "description": [
+              "Croquettes de riz garnies de mozzarella et de sauce bolognaise.",
+              "Rice croquettes filled with mozzarella and Bolognese sauce.",
+              "كرات أرز محشوة بالموزاريلا وصلصة البولونيز.",
+              "Croquetas de arroz rellenas de mozzarella y salsa boloñesa."
+            ]
+          },
+          {
+            "name": [
+              "Salade de la mer",
+              "Seafood salad",
+              "سلطة فواكه البحر",
+              "Ensalada de marisco"
+            ],
+            "description": [
+              "Salade verte, saumon fumé, crevettes et calamars.",
+              "Leafy greens with smoked salmon, shrimp and calamari.",
+              "سلطة خضراء مع سمك السلمون المدخن والقمرون والكلمار.",
+              "Lechuga con salmón ahumado, gambas y calamares."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pizzas au feu de bois",
+          "Wood-fired pizzas",
+          "بيتزا في فرن الحطب",
+          "Pizzas al horno de leña"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Pizza Piccante",
+              "Piccante pizza",
+              "بيتزا بيكانتي",
+              "Pizza Piccante"
+            ],
+            "description": [
+              "Tomate relevée, mozzarella, viande hachée et merguez.",
+              "Spicy tomato, mozzarella, ground meat and merguez.",
+              "طماطم حارة وموزاريلا ولحم مفروم ومرقاز.",
+              "Tomate picante, mozzarella, carne picada y merguez."
+            ]
+          },
+          {
+            "name": [
+              "Pizza Burrata",
+              "Burrata pizza",
+              "بيتزا بورّاتا",
+              "Pizza Burrata"
+            ],
+            "description": [
+              "Burrata, tomate, parmesan et roquette.",
+              "Burrata, tomato, Parmesan and arugula.",
+              "بورّاتا وطماطم وبارميزان وجرجير.",
+              "Burrata, tomate, parmesano y rúcula."
+            ]
+          },
+          {
+            "name": [
+              "Pizza Pescatora",
+              "Pescatora pizza",
+              "بيتزا بيسكاتورا",
+              "Pizza Pescatora"
+            ],
+            "description": [
+              "Poisson, crevettes et calamars sur une base tomate-mozzarella.",
+              "Fish, shrimp and calamari over tomato and mozzarella.",
+              "سمك وقمرون وكلمار مع الطماطم والموزاريلا.",
+              "Pescado, gambas y calamares sobre tomate y mozzarella."
+            ]
+          },
+          {
+            "name": [
+              "Pizza végétarienne",
+              "Vegetable pizza",
+              "بيتزا بالخضروات",
+              "Pizza vegetariana"
+            ],
+            "description": [
+              "Aubergines, courgettes, poivrons, champignons et oignons avec mozzarella.",
+              "Eggplant, zucchini, peppers, mushrooms and onions with mozzarella.",
+              "باذنجان وكوسة وفلفل وفطر وبصل مع موزاريلا.",
+              "Berenjena, calabacín, pimientos, champiñones y cebolla con mozzarella."
+            ],
+            "diet": [
+              "VegetarianDiet"
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pâtes",
+          "Pasta",
+          "المعكرونة",
+          "Pasta"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Spaghetti alla Norma",
+              "Spaghetti alla Norma",
+              "سباغيتي ألا نورما",
+              "Espaguetis alla Norma"
+            ],
+            "description": [
+              "Recette à l’aubergine, tomate, oignon et ail.",
+              "Sicilian-style eggplant, tomato, onion and garlic.",
+              "مع الباذنجان والطماطم والبصل والثوم على الطريقة الصقلية.",
+              "Receta siciliana con berenjena, tomate, cebolla y ajo."
+            ],
+            "diet": [
+              "VegetarianDiet"
+            ]
+          },
+          {
+            "name": [
+              "Spaghetti allo scoglio",
+              "Spaghetti allo scoglio",
+              "سباغيتي بفواكه البحر",
+              "Espaguetis allo scoglio"
+            ],
+            "description": [
+              "Pâtes aux crevettes, moules, palourdes et tomates cerises.",
+              "Seafood pasta with shrimp, mussels, clams and cherry tomatoes.",
+              "معكرونة بالقمرون وبلح البحر والمحار وطماطم كرزية.",
+              "Pasta con gambas, mejillones, almejas y tomates cherry."
+            ]
+          },
+          {
+            "name": [
+              "Raviolis aux quatre fromages",
+              "Four-cheese ravioli",
+              "رافيولي بأربعة أجبان",
+              "Raviolis cuatro quesos"
+            ],
+            "description": [
+              "Pâtes farcies accompagnées de quatre fromages.",
+              "Filled pasta with a four-cheese preparation.",
+              "معكرونة محشوة مع أربعة أنواع من الجبن.",
+              "Pasta rellena con una preparación de cuatro quesos."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Gratins et plats au four",
+          "Gratins and baked dishes",
+          "أطباق الغراتان والفرن",
+          "Gratinados y platos al horno"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Aubergines à la parmesane",
+              "Eggplant Parmesan",
+              "باذنجان بالبارميزان",
+              "Berenjenas a la parmesana"
+            ],
+            "description": [
+              "Aubergines gratinées, un classique italien.",
+              "Italian-style baked eggplant gratin.",
+              "باذنجان محمر في الفرن على الطريقة الإيطالية.",
+              "Berenjenas gratinadas al estilo italiano."
+            ],
+            "diet": [
+              "VegetarianDiet"
+            ]
+          },
+          {
+            "name": [
+              "Lasagnes à la bolognaise",
+              "Bolognese lasagna",
+              "لازانيا بولونيز",
+              "Lasaña boloñesa"
+            ],
+            "description": [
+              "Feuilles de pâtes superposées avec sauce bolognaise, gratinées au four.",
+              "Layers of pasta and Bolognese sauce, baked au gratin.",
+              "طبقات من المعكرونة وصلصة البولونيز محمرة في الفرن.",
+              "Capas de pasta con salsa boloñesa gratinadas al horno."
+            ]
+          },
+          {
+            "name": [
+              "Gratin de poisson",
+              "Fish gratin",
+              "غراتان السمك",
+              "Gratinado de pescado"
+            ],
+            "description": [
+              "Poisson préparé en gratin au four.",
+              "Oven-baked fish gratin.",
+              "سمك محمر في الفرن على طريقة الغراتان.",
+              "Pescado preparado al horno y gratinado."
+            ]
+          },
+          {
+            "name": [
+              "Gnocchi alla sorrentina",
+              "Gnocchi alla sorrentina",
+              "نيوكي سورينتينا",
+              "Ñoquis alla sorrentina"
+            ],
+            "description": [
+              "Petites bouchées de pâte nappées de tomate et de mozzarella.",
+              "Small dumplings baked with tomato sauce and mozzarella.",
+              "قطع نيوكي صغيرة مع صلصة الطماطم والموزاريلا.",
+              "Ñoquis horneados con salsa de tomate y mozzarella."
+            ],
+            "diet": [
+              "VegetarianDiet"
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Poissons et fruits de mer",
+          "Fish and seafood",
+          "السمك وفواكه البحر",
+          "Pescado y marisco"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Pavé de saumon grillé",
+              "Grilled salmon",
+              "سلمون مشوي",
+              "Salmón a la parrilla"
+            ],
+            "description": [
+              "Une portion épaisse de saumon cuite sur le gril.",
+              "A thick portion of salmon cooked on the grill.",
+              "قطعة سميكة من السلمون مطهوة على الشواية.",
+              "Una porción gruesa de salmón a la parrilla."
+            ]
+          },
+          {
+            "name": [
+              "Brochette de lotte",
+              "Monkfish skewer",
+              "سيخ سمك اللوت",
+              "Brocheta de rape"
+            ],
+            "description": [
+              "Morceaux de lotte servis en brochette.",
+              "Pieces of monkfish served on a skewer.",
+              "قطع من سمك اللوت تقدم على سيخ.",
+              "Trozos de rape servidos en brocheta."
+            ]
+          },
+          {
+            "name": [
+              "Calamars et crevettes frits",
+              "Fried calamari and shrimp",
+              "كلمار وقمرون مقليان",
+              "Calamares y gambas fritos"
+            ],
+            "description": [
+              "Duo de fruits de mer frits.",
+              "A combination of fried squid and shrimp.",
+              "طبق يجمع الكلمار والقمرون المقليين.",
+              "Combinación de calamares y gambas fritos."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Viandes et volailles",
+          "Meat and poultry",
+          "اللحوم والدواجن",
+          "Carnes y aves"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Filet au poivre vert",
+              "Fillet steak with green peppercorn sauce",
+              "فيليه بصلصة الفلفل الأخضر",
+              "Solomillo con salsa de pimienta verde"
+            ],
+            "description": [
+              "Filet servi avec une sauce relevée au poivre vert.",
+              "Fillet steak served with green peppercorn sauce.",
+              "شريحة فيليه مع صلصة الفلفل الأخضر.",
+              "Solomillo servido con salsa de pimienta verde."
+            ]
+          },
+          {
+            "name": [
+              "Osso buco à la milanaise",
+              "Milanese osso buco",
+              "أوسو بوكو على طريقة ميلانو",
+              "Ossobuco a la milanesa"
+            ],
+            "description": [
+              "Jarret de veau mijoté, spécialité lombarde.",
+              "Classic Lombard dish of braised veal shank.",
+              "ساق العجل المطهوة على نار هادئة، من مطبخ لومبارديا.",
+              "Jarrete de ternera guisado al estilo lombardo."
+            ]
+          },
+          {
+            "name": [
+              "Souris d’agneau confite",
+              "Slow-cooked lamb shank",
+              "ساق خروف مطهوة ببطء",
+              "Jarrete de cordero confitado"
+            ],
+            "description": [
+              "Morceau d’agneau cuit lentement.",
+              "A slow-cooked cut of lamb.",
+              "قطعة من لحم الخروف مطهوة ببطء.",
+              "Pieza de cordero cocinada lentamente."
+            ]
+          },
+          {
+            "name": [
+              "Escalope de volaille au citron et câpres",
+              "Chicken escalope with lemon and capers",
+              "شرائح دجاج بالليمون والكبار",
+              "Escalope de pollo con limón y alcaparras"
+            ],
+            "description": [
+              "Escalope de volaille, citron et câpres.",
+              "Chicken escalope with lemon and capers.",
+              "شرائح دجاج مع الليمون والكبار.",
+              "Escalope de pollo con limón y alcaparras."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts",
+          "Desserts",
+          "الحلويات",
+          "Postres"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tiramisu",
+              "Tiramisu",
+              "تيراميسو",
+              "Tiramisú"
+            ],
+            "description": [
+              "Dessert italien associant biscuits, café et crème au mascarpone.",
+              "Traditional Italian dessert of coffee, biscuits and mascarpone cream.",
+              "حلوى إيطالية تقليدية من القهوة والبسكويت وكريمة الماسكاربوني.",
+              "Postre italiano tradicional con café, bizcochos y crema de mascarpone."
+            ]
+          },
+          {
+            "name": [
+              "Panna cotta aux fruits rouges",
+              "Panna cotta with berry coulis",
+              "بانا كوتا بالفواكه الحمراء",
+              "Panna cotta con frutos rojos"
+            ],
+            "description": [
+              "Crème prise à l’italienne, accompagnée d’un coulis de fruits rouges.",
+              "Italian set cream with a berry sauce.",
+              "كريمة إيطالية متماسكة مع صلصة الفواكه الحمراء.",
+              "Crema cuajada italiana con salsa de frutos rojos."
+            ]
+          },
+          {
+            "name": [
+              "Moelleux au chocolat",
+              "Chocolate fondant",
+              "مولّو بالشوكولاتة",
+              "Pastel fundente de chocolate"
+            ],
+            "description": [
+              "Gâteau fondant accompagné d’une boule de glace vanille.",
+              "Soft-centered chocolate cake with vanilla ice cream.",
+              "كعكة شوكولاتة بقلب طري مع آيس كريم الفانيلا.",
+              "Pastel de chocolate fundente con helado de vainilla."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "plus61-marrakech": {
     "checked": "2026-12-27",

@@ -36,3 +36,15 @@ html[dir=rtl] main.wrap.conventional .dining-dish p,html[dir=rtl] main.wrap.conv
  main.wrap.conventional .dining-fact:nth-last-child(2){border-bottom:1px solid #e2e6e5}
  main.wrap.conventional .dining-links a{font-size:12px;padding-inline:10px}
 }
+/* Grouped illustrated-free dining selection; editorial columns, mobile-first readability. */
+main.wrap.conventional .dining-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:22px;align-items:start}
+main.wrap.conventional .dining-group{min-width:0;border-top:2px solid #334447;padding-top:10px}
+main.wrap.conventional .dining-group h3{font-size:16px;line-height:1.35;color:#20292b;font-weight:750;margin:0 0 7px;letter-spacing:0}
+main.wrap.conventional .dining-group .dining-dishes{display:block;border-top:0}
+main.wrap.conventional .dining-group .dining-dish{padding:9px 0 10px}
+main.wrap.conventional .dining-group .dining-dish:last-child{border-bottom:0}
+main.wrap.conventional .dining-group .dining-dish p{max-width:none}
+@media(max-width:680px){
+ main.wrap.conventional .dining-groups{grid-template-columns:minmax(0,1fr);row-gap:17px}
+ main.wrap.conventional .dining-group h3{font-size:16px}
+}
