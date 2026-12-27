@@ -3279,6 +3279,90 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Existing exact branch ID, drop-off and pickup guidance covers practical visit; no current operator confirmation of service cutoffs or detailed hours.",
       "qualityEvidenceLimited": true
+    },
+    "1010-lab": {
+      "sources": [
+        "https://noma.ma/food/1010-lab"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers distinctive design and drinks. Direct operator menu not accessible; no additional claims.",
+      "qualityEvidenceLimited": true
+    },
+    "nola-by-ari": {
+      "sources": [
+        "https://nolabyari.com/",
+        "https://nolabyari.com/carte/",
+        "https://nolabyari.com/brunch/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No volatile prices or full menu copied; no booking guarantees."
+    },
+    "credit-du-maroc-hassan-ii": {
+      "sources": [
+        "https://www.creditdumaroc.ma/agences/marrakech-hassan-ii"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile matches branch hours, address and distinctions. No specialist services inferred from generic bank navigation.",
+      "qualityEvidenceLimited": true
+    },
+    "credit-du-maroc-gueliz": {
+      "sources": [
+        "https://www.creditdumaroc.ma/agences/marrakech-gueliz"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch address, adviser phone and hours reconfirmed, and existing profile already distinguishes it; no terms or product recommendations.",
+      "qualityEvidenceLimited": true
+    },
+    "aramex-gueliz": {
+      "sources": [
+        "https://www.aramex.com/ma/fr/find-aramex-office",
+        "https://www.aramex.com/ma/en/find-aramex-office"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch code, pickup and drop-off reconfirmed. No new service, accepted goods, fee or delivery guarantee.",
+      "qualityEvidenceLimited": true
+    },
+    "bouillon-gueliz": {
+      "sources": [
+        "https://consonews.ma/lancements/bouillon-gueliz-installe-lesprit-des-bistrots-parisiens-a-marrakech",
+        "https://aujourdhui.ma/lifestyle/le-bouillon-gueliz-la-cuisine-francaise-traditionnelle-a-prix-accessibles-a-marrakech",
+        "https://latribunedemarrakech.com/bouillon-gueliz-restaurant-francais-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Launch reports corroborate location and concept, no official current menu. Removed opening-period prices and avoid exact daily specials or closing time."
+    },
+    "lauberge-espagnole": {
+      "sources": [
+        "https://www.lauberge-espagnole-marrakech.com/",
+        "https://www.lauberge-espagnole-marrakech.com/menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Removed dated New Year's offer from evergreen profile; separate agenda should track special events. No prices or guaranteed match broadcast."
+    },
+    "lao-marrakech": {
+      "sources": [
+        "https://www.laomarrakech.com/",
+        "https://www.laomarrakech.com/menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Evergreen menu and regular schedule; no special event prices. Operator homepage now states Dec 31 dinner sold out; separate event updater should confirm its event page and avoid claiming availability."
+    },
+    "matisse-art-gallery": {
+      "sources": [
+        "https://museemacma.com/portrait-nabil-el-mallouki-createur-macma-marrakech/",
+        "https://www.jardinmajorelle.com/wp-content/uploads/2023/06/Brochure-2e%CC%80me-e%CC%81dition-de-la-NMEC-2023.pdf",
+        "https://www.telecontact.ma/annonceur/matisse-art-gallery/3044943/marrakech.php"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Founder interview and museum festival brochure support history and exhibition practice. No volatile exhibition availability/hours."
+    },
+    "bmci-victor-hugo": {
+      "sources": [
+        "https://www.bmci.ma/nos-agences/marrech-victor-hugo/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch confirms services and weekday hours, Saturday opening label but no exact times. Existing profile adequate, no guarantee of safe deposit availability.",
+      "qualityEvidenceLimited": true
     }
   }
 }
