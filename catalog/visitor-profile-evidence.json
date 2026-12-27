@@ -3111,6 +3111,89 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Existing branch profile covers mall floor, pickup and inconsistent hours. Franchise-wide menu is not inventory or opening-time evidence.",
       "qualityEvidenceLimited": true
+    },
+    "othello": {
+      "sources": [
+        "https://www.essaadi.com/restaurants-marrakech/tables-du-palace/othello/",
+        "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Menu currently linked by operator, examples only and no prices; avoid unverified claim about Shakespeare inspiration."
+    },
+    "la-cour-des-lions": {
+      "sources": [
+        "https://www.essaadi.com/restaurants-marrakech/tables-palace/cour-lions/",
+        "https://www.essaadi.com/wp-content/uploads/CDL-15-2-2025-FR.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Currently linked menu examples, no exact prices or dining guarantees."
+    },
+    "lepicurien": {
+      "sources": [
+        "https://epicurienmarrakech.com/",
+        "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator confirms late dining and group menus; current specific food menu not readable, do not invent dishes."
+    },
+    "hotel-es-saadi-marrakech": {
+      "sources": [
+        "https://www.essaadi.com/hebergement-marrakech/hotel/",
+        "https://www.essaadi.com/en/access-contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Room sizes confirmed; do not imply access to Palace facilities or guarantee quoted rates."
+    },
+    "musee-yves-saint-laurent-marrakech": {
+      "sources": [
+        "https://www.museeyslmarrakech.com/fr/",
+        "https://www.museeyslmarrakech.com/fr/votre-visite/infos-pratiques/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No ticket prices or day-specific exhibitions without separately verifying dates."
+    },
+    "palace-es-saadi-marrakech": {
+      "sources": [
+        "https://www.essaadi.com/hebergement-marrakech/palace/",
+        "https://www.essaadi.com/acces-contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Suite sizes and venue distinctions confirmed; no pricing, guarantee, or implied villa/ksar access."
+    },
+    "theatro-marrakech": {
+      "sources": [
+        "https://www.theatromarrakech.com/",
+        "https://www.essaadi.com/theatro-night-club"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Current profile already covers history, show types, hours and booking. Operator ranking/marketing claims not independently verified; no further stable details.",
+      "qualityEvidenceLimited": true
+    },
+    "laboratoire-biocentre": {
+      "sources": [
+        "https://www.laboratoire-marrakech.com/",
+        "https://www.laboratoire-marrakech.com/analyses.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No medical guidance or guaranteed turnaround; opening hours subject to duty shifts. No claim of emergency medical treatment."
+    },
+    "lynx-optique-marrakech-plaza": {
+      "sources": [
+        "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech/nadine-malca",
+        "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch address and hours confirmed. France-specific insurance text not applicable; local services already summarized.",
+      "qualityEvidenceLimited": true
+    },
+    "multioptical-carre-eden": {
+      "sources": [
+        "https://www.multioptical.com/",
+        "https://www.multioptical.com/?page_id=226"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator page could not be opened; existing verified shop location and services kept. No stock, lens promises or invented opening time.",
+      "qualityEvidenceLimited": true
     }
   }
 }

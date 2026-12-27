@@ -9666,14 +9666,83 @@
         "Teléfono adicional publicado: +212 662 19 80 55."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le laboratoire Biocentre réalise des analyses de biologie médicale rue Ibn Aïcha. Il dispose d’un accueil sans rendez-vous et propose notamment des examens…",
-      "Biocentre is a medical testing laboratory on Rue Ibn Aïcha. It advertises walk-in sample collection and a range of tests covering biochemistry, haematology,…",
-      "يقع مختبر بيوسنتر للتحاليل الطبية في زنقة ابن عائشة. يستقبل المراجعين دون موعد وفق موقعه، ويجري تحاليل الكيمياء الحيوية وأمراض الدم والمناعة والبكتيريا…",
-      "Biocentre es un laboratorio de análisis clínicos en la calle Ibn Aïcha. Anuncia atención sin cita y pruebas de bioquímica, hematología, inmunología,…"
+      "Biocentre est un laboratoire d’analyses médicales situé au 34, résidence Al Hadiqa Al Koubra, rue Ibn Aïcha à Guéliz. Il réalise des prélèvements et des…",
+      "Biocentre is a medical testing laboratory at 34 Résidence Al Hadiqa Al Koubra on Rue Ibn Aicha in Guéliz. It collects samples and carries out medical…",
+      "بيوسنتر مختبر للتحاليل الطبية في 34 إقامة الحديقة الكبرى بزنقة ابن عائشة في جليز. يستقبل المرضى لتسجيل ملفاتهم وإجراء أخذ العينات والتحاليل البيولوجية الطبية.",
+      "Biocentre es un laboratorio de análisis médicos en 34 résidence Al Hadiqa Al Koubra, rue Ibn Aïcha, Guéliz. Realiza recogida de muestras y análisis de…"
     ],
-    "reference": "https://www.laboratoire-marrakech.com/analyses.html"
+    "reference": "https://www.laboratoire-marrakech.com/analyses.html",
+    "editorialProfile": {
+      "about": [
+        "Biocentre est un laboratoire d’analyses médicales situé au 34, résidence Al Hadiqa Al Koubra, rue Ibn Aïcha à Guéliz. Il réalise des prélèvements et des examens de biologie médicale, avec un accueil destiné à constituer le dossier de chaque patient.",
+        "Biocentre is a medical testing laboratory at 34 Résidence Al Hadiqa Al Koubra on Rue Ibn Aicha in Guéliz. It collects samples and carries out medical laboratory analyses, with reception for registering each patient's case.",
+        "بيوسنتر مختبر للتحاليل الطبية في 34 إقامة الحديقة الكبرى بزنقة ابن عائشة في جليز. يستقبل المرضى لتسجيل ملفاتهم وإجراء أخذ العينات والتحاليل البيولوجية الطبية.",
+        "Biocentre es un laboratorio de análisis médicos en 34 résidence Al Hadiqa Al Koubra, rue Ibn Aïcha, Guéliz. Realiza recogida de muestras y análisis de laboratorio, con recepción para registrar el expediente de cada paciente."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Analyses et accueil",
+            "Tests and reception",
+            "التحاليل والاستقبال",
+            "Análisis y recepción"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Domaines d’analyses",
+                "Testing disciplines",
+                "مجالات التحاليل",
+                "Áreas de análisis"
+              ],
+              "text": [
+                "Le laboratoire indique des examens de biochimie, hématologie, immunologie, bactériologie, parasitologie et virologie. Il présente également des analyses d’allergologie, sérologie et hormonologie. La disponibilité d’un examen précis est à confirmer auprès du laboratoire.",
+                "The laboratory lists biochemistry, hematology, immunology, bacteriology, parasitology and virology testing. It also lists allergy, serology and hormone analyses. Confirm whether a particular requested test is available.",
+                "يذكر المختبر تحاليل الكيمياء الحيوية والدم والمناعة والجراثيم والطفيليات والفيروسات، إلى جانب تحاليل الحساسية والمصليات والهرمونات. تحقق من توفر التحليل المحدد لدى المختبر.",
+                "El laboratorio indica análisis de bioquímica, hematología, inmunología, bacteriología, parasitología y virología, además de alergología, serología y hormonas. Confirme con el laboratorio la disponibilidad de la prueba concreta."
+              ]
+            },
+            {
+              "title": [
+                "Documents et résultats",
+                "Documents and results",
+                "الوثائق والنتائج",
+                "Documentos y resultados"
+              ],
+              "text": [
+                "L’ordonnance et les documents de mutuelle ou de prise en charge applicables sont demandés pour préparer le dossier. Le laboratoire indique remettre les résultats sur présentation du justificatif donné au prélèvement ; les délais diffèrent selon l’examen.",
+                "A prescription and applicable insurance or coverage documents are requested to open the file. The laboratory states that results are issued upon presentation of the receipt supplied at collection; turnaround varies by test.",
+                "يُطلب إحضار وصفة الطبيب ووثائق التأمين أو التكفل عند الاقتضاء لإعداد الملف. يذكر المختبر تسليم النتائج عند تقديم الوصل المعطى وقت أخذ العينة؛ وتختلف الآجال حسب التحليل.",
+                "Se solicita la prescripción y los documentos de seguro o cobertura aplicables para abrir el expediente. El laboratorio indica que entrega los resultados al presentar el justificante facilitado al tomar la muestra; los plazos varían según la prueba."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et contact",
+                "Hours and contact",
+                "التوقيت والتواصل",
+                "Horario y contacto"
+              ],
+              "text": [
+                "La page d’accès indique 7 h 30–20 h du lundi au vendredi et 7 h 30–17 h le samedi, modifiables selon les semaines de garde. Confirmez les horaires, le délai et les modalités de prélèvement directement au +212 524 45 80 81 ou +212 662 19 80 55.",
+                "The access page lists 7:30 AM–8 PM Monday–Friday and 7:30 AM–5 PM Saturday, subject to duty schedules. Confirm hours, turnaround and sample-collection arrangements directly at +212 524 45 80 81 or +212 662 19 80 55.",
+                "تذكر صفحة الولوج توقيت 07:30–20:00 من الاثنين إلى الجمعة و07:30–17:00 السبت، قابلًا للتغيير حسب أسابيع الحراسة. تحقق من التوقيت والآجال وترتيبات أخذ العينات عبر +212 524 45 80 81 أو +212 662 19 80 55.",
+                "La página de acceso indica 07:30–20:00 de lunes a viernes y 07:30–17:00 el sábado, sujetos a turnos de guardia. Confirme horario, plazo y condiciones de toma de muestras directamente en +212 524 45 80 81 o +212 662 19 80 55."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Biocentre est un laboratoire d’analyses médicales situé au 34, résidence Al Hadiqa Al Koubra, rue Ibn Aïcha à Guéliz. Il réalise des prélèvements et des examens de biologie médicale, avec un accueil destiné à constituer le dossier de chaque patient.",
+      "Biocentre is a medical testing laboratory at 34 Résidence Al Hadiqa Al Koubra on Rue Ibn Aicha in Guéliz. It collects samples and carries out medical laboratory analyses, with reception for registering each patient's case.",
+      "بيوسنتر مختبر للتحاليل الطبية في 34 إقامة الحديقة الكبرى بزنقة ابن عائشة في جليز. يستقبل المرضى لتسجيل ملفاتهم وإجراء أخذ العينات والتحاليل البيولوجية الطبية.",
+      "Biocentre es un laboratorio de análisis médicos en 34 résidence Al Hadiqa Al Koubra, rue Ibn Aïcha, Guéliz. Realiza recogida de muestras y análisis de laboratorio, con recepción para registrar el expediente de cada paciente."
+    ]
   },
   {
     "name": "Theatro Marrakech",
@@ -9764,14 +9833,83 @@
         "El Palace es un alojamiento distinto del hotel histórico Es Saadi. Confirma el edificio y la suite al reservar."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Palace Es Saadi est l’hébergement cinq étoiles composé de suites du complexe Es Saadi Marrakech, à l’Hivernage. Il se distingue de l’Hôtel historique du…",
-      "Palace Es Saadi is the all-suite five-star accommodation within Es Saadi Marrakech Resort in Hivernage, distinct from the original Es Saadi Hotel. Its…",
-      "قصر السعدي فندق خمس نجوم يضم أجنحة داخل منتجع السعدي بالحي الشتوي في مراكش، ويختلف عن الفندق التاريخي للمنتجع. تتراوح مساحة الأجنحة بين 70 و130 متراً…",
-      "El Palace Es Saadi es el alojamiento de cinco estrellas de suites del complejo Es Saadi Marrakech, en Hivernage, distinto del hotel histórico. Sus suites de…"
+      "Le Palace Es Saadi est le bâtiment de suites cinq étoiles du resort de l’Hivernage, distinct de l’hôtel historique. Installé dans un parc de huit…",
+      "Palace Es Saadi is the five-star all-suite property in the Hivernage resort, separate from the historic hotel. Set within an eight-hectare park, it…",
+      "قصر السعدي مبنى الأجنحة من فئة خمس نجوم بمنتجع الحي الشتوي، مستقل عن الفندق التاريخي. يقع داخل حديقة مساحتها ثمانية هكتارات، ويجمع تأثيرات هندسية مغربية…",
+      "Palace Es Saadi es el alojamiento de cinco estrellas compuesto por suites del resort de Hivernage, distinto del hotel histórico. Está situado en un parque…"
     ],
-    "reference": "https://www.essaadi.com/acces-contact/"
+    "reference": "https://www.essaadi.com/acces-contact/",
+    "editorialProfile": {
+      "about": [
+        "Le Palace Es Saadi est le bâtiment de suites cinq étoiles du resort de l’Hivernage, distinct de l’hôtel historique. Installé dans un parc de huit hectares, il associe des espaces inspirés de styles architecturaux marocains et orientaux, plusieurs restaurants et une offre de spa.",
+        "Palace Es Saadi is the five-star all-suite property in the Hivernage resort, separate from the historic hotel. Set within an eight-hectare park, it combines Moroccan and Eastern architectural influences with several restaurants and spa facilities.",
+        "قصر السعدي مبنى الأجنحة من فئة خمس نجوم بمنتجع الحي الشتوي، مستقل عن الفندق التاريخي. يقع داخل حديقة مساحتها ثمانية هكتارات، ويجمع تأثيرات هندسية مغربية وشرقية مع مطاعم ومرافق سبا.",
+        "Palace Es Saadi es el alojamiento de cinco estrellas compuesto por suites del resort de Hivernage, distinto del hotel histórico. Está situado en un parque de ocho hectáreas y combina influencias arquitectónicas marroquíes y orientales, restaurantes y spa."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Suites et équipements",
+            "Suites and facilities",
+            "الأجنحة والمرافق",
+            "Suites e instalaciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Quatre catégories de suites",
+                "Four suite categories",
+                "أربع فئات للأجنحة",
+                "Cuatro categorías de suites"
+              ],
+              "text": [
+                "La suite Junior mesure 70 m², l’Executive 80 m², la Supérieure d’Angle 100 m² et la Deluxe 130 m² selon le Palace. Le choix dépend notamment de la surface et de la configuration de la suite.",
+                "The Palace lists Junior suites at 70 m², Executive suites at 80 m², Superior Corner suites at 100 m² and Deluxe suites at 130 m². Choose the category according to the suite's layout and size.",
+                "تبلغ مساحة جناح جونيور 70 مترًا مربعًا وإكزكيوتيف 80 وسوبيريور الزاوية 100 وديلوكس 130 حسب القصر. يعتمد الاختيار على المساحة وترتيب الجناح.",
+                "El Palace indica 70 m² para la Junior, 80 para la Executive, 100 para la Superior de esquina y 130 para la Deluxe. La elección depende de la distribución y la superficie de la suite."
+              ]
+            },
+            {
+              "title": [
+                "Restaurants du Palace",
+                "Palace restaurants",
+                "مطاعم القصر",
+                "Restaurantes del Palace"
+              ],
+              "text": [
+                "La Cour des Lions propose une cuisine marocaine au dernier étage et Othello une cuisine italienne vénitienne. Lagon & Jardin est situé près de la piscine. Chaque restaurant dispose de son propre service et de conditions de réservation.",
+                "La Cour des Lions serves Moroccan cuisine on the top floor, while Othello focuses on Venetian Italian food. Lagon & Jardin is beside the pool. Each dining venue has separate service and reservation arrangements.",
+                "يقدم لا كور دي ليون المطبخ المغربي في الطابق العلوي وأوتيلو المطبخ الإيطالي على طريقة البندقية. ويقع لاغون وجاردان قرب المسبح. لكل مطعم خدمته وترتيبات حجزه.",
+                "La Cour des Lions sirve cocina marroquí en la última planta y Othello se centra en la cocina veneciana. Lagon & Jardin se sitúa junto a la piscina. Cada restaurante tiene su servicio y condiciones de reserva propios."
+              ]
+            },
+            {
+              "title": [
+                "Piscines et bien-être",
+                "Pools and wellness",
+                "المسابح والعناية",
+                "Piscinas y bienestar"
+              ],
+              "text": [
+                "Le domaine comprend un grand bassin lagon et le Spa du Palace, avec hammam, piscine intérieure et parcours Oriental Thermae. Les villas et ksars voisins constituent des hébergements séparés. Vérifiez les accès et soins compris dans la catégorie de séjour réservée.",
+                "The grounds include a large lagoon pool and Palace Spa, with a hammam, indoor pool and Oriental Thermae circuit. The neighboring villas and ksars are separate accommodation options. Check facility and treatment access for the booked category.",
+                "يضم المنتجع مسبحًا كبيرًا على شكل بحيرة وسبا القصر مع حمام ومسبح داخلي ومسار أورينتال تيرماي. الفيلات والقصور المجاورة أماكن إقامة منفصلة. تحقق من المرافق وجلسات العناية المشمولة في فئة الحجز.",
+                "El complejo incluye una gran piscina tipo laguna y el Spa del Palace, con hammam, piscina interior y circuito Oriental Thermae. Las villas y ksars vecinos son alojamientos separados. Consulte los accesos y tratamientos incluidos en la categoría reservada."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Palace Es Saadi est le bâtiment de suites cinq étoiles du resort de l’Hivernage, distinct de l’hôtel historique. Installé dans un parc de huit hectares, il associe des espaces inspirés de styles architecturaux marocains et orientaux, plusieurs restaurants et une offre de spa.",
+      "Palace Es Saadi is the five-star all-suite property in the Hivernage resort, separate from the historic hotel. Set within an eight-hectare park, it combines Moroccan and Eastern architectural influences with several restaurants and spa facilities.",
+      "قصر السعدي مبنى الأجنحة من فئة خمس نجوم بمنتجع الحي الشتوي، مستقل عن الفندق التاريخي. يقع داخل حديقة مساحتها ثمانية هكتارات، ويجمع تأثيرات هندسية مغربية وشرقية مع مطاعم ومرافق سبا.",
+      "Palace Es Saadi es el alojamiento de cinco estrellas compuesto por suites del resort de Hivernage, distinto del hotel histórico. Está situado en un parque de ocho hectáreas y combina influencias arquitectónicas marroquíes y orientales, restaurantes y spa."
+    ]
   },
   {
     "name": "Musée Yves Saint Laurent Marrakech",
@@ -9817,14 +9955,83 @@
         "La cafetería Le Studio tiene 75 plazas. Según el museo, la cafetería y la librería solo aceptan tarjeta. Reservas del café: +212 662 62 70 43."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Musée Yves Saint Laurent Marrakech, inauguré en 2017 rue Yves Saint Laurent près du Jardin Majorelle, est consacré au patrimoine du couturier et à la…",
-      "The Yves Saint Laurent Museum Marrakech opened in 2017 on Rue Yves Saint Laurent beside Jardin Majorelle. Designed by Studio KO, it combines exhibitions of…",
-      "افتتح متحف إيف سان لوران مراكش سنة 2017 في شارع إيف سان لوران بجوار حديقة ماجوريل. يضم المبنى الذي صممه Studio KO قاعات لعرض الأزياء والفنون، وقاعة عروض…",
-      "El Museo Yves Saint Laurent de Marrakech abrió en 2017 junto al Jardín Majorelle, en la calle Yves Saint Laurent. Diseñado por Studio KO, reúne salas de…"
+      "Inauguré en 2017 rue Yves Saint Laurent, à côté du Jardin Majorelle, le musée retrace l’œuvre du couturier à travers la mode, les arts et les liens qu’il…",
+      "Opened in 2017 on Rue Yves Saint Laurent next to Jardin Majorelle, the museum explores the designer's work through fashion, art and his connection to…",
+      "افتتح متحف إيف سان لوران سنة 2017 في زنقة إيف سان لوران بجوار حديقة ماجوريل. يستعرض أعمال المصمم وعلاقته بالمغرب عبر الأزياء والفنون. صمم المبنى استوديو…",
+      "Inaugurado en 2017 en rue Yves Saint Laurent, junto al Jardin Majorelle, el museo explora la obra del diseñador a través de la moda, el arte y sus…"
     ],
-    "reference": "https://www.museeyslmarrakech.com/fr/votre-visite/infos-pratiques/"
+    "reference": "https://www.museeyslmarrakech.com/fr/votre-visite/infos-pratiques/",
+    "editorialProfile": {
+      "about": [
+        "Inauguré en 2017 rue Yves Saint Laurent, à côté du Jardin Majorelle, le musée retrace l’œuvre du couturier à travers la mode, les arts et les liens qu’il entretenait avec le Maroc. Le bâtiment de Studio KO abrite des salles d’exposition, un auditorium et une bibliothèque.",
+        "Opened in 2017 on Rue Yves Saint Laurent next to Jardin Majorelle, the museum explores the designer's work through fashion, art and his connection to Morocco. The Studio KO building houses galleries, an auditorium and a library.",
+        "افتتح متحف إيف سان لوران سنة 2017 في زنقة إيف سان لوران بجوار حديقة ماجوريل. يستعرض أعمال المصمم وعلاقته بالمغرب عبر الأزياء والفنون. صمم المبنى استوديو KO ويضم قاعات عرض وقاعة محاضرات ومكتبة.",
+        "Inaugurado en 2017 en rue Yves Saint Laurent, junto al Jardin Majorelle, el museo explora la obra del diseñador a través de la moda, el arte y sus vínculos con Marruecos. El edificio de Studio KO alberga salas de exposición, auditorio y biblioteca."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Expositions et espaces",
+            "Exhibitions and spaces",
+            "المعارض والفضاءات",
+            "Exposiciones y espacios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Mode et arts",
+                "Fashion and art",
+                "الأزياء والفنون",
+                "Moda y arte"
+              ],
+              "text": [
+                "Une salle est consacrée à Yves Saint Laurent, complétée par des expositions temporaires. L’auditorium accueille des projections, conférences et autres événements selon la programmation. La bibliothèque est un espace documentaire avec ses propres conditions d’accès.",
+                "A gallery devoted to Yves Saint Laurent is complemented by temporary exhibitions. The auditorium hosts screenings, talks and other scheduled events. The library is a research space with its own access arrangements.",
+                "تخصص قاعة لإيف سان لوران وتكملها معارض مؤقتة. تستضيف قاعة المحاضرات عروض أفلام وندوات وفعاليات أخرى حسب البرمجة. وللمكتبة شروط ولوج خاصة بها باعتبارها فضاءً وثائقيًا.",
+                "Una sala dedicada a Yves Saint Laurent se complementa con exposiciones temporales. El auditorio acoge proyecciones, conferencias y otros eventos programados. La biblioteca es un espacio documental con sus propias condiciones de acceso."
+              ]
+            },
+            {
+              "title": [
+                "Librairie et café",
+                "Bookshop and café",
+                "المكتبة التجارية والمقهى",
+                "Librería y café"
+              ],
+              "text": [
+                "La librairie reprend des codes de la boutique Saint Laurent Rive Gauche et propose livres de mode, ouvrages sur le Maroc, affiches et objets liés au couturier. Le café Le Studio dispose de 75 places selon le musée. Ces deux espaces acceptent uniquement le paiement par carte bancaire.",
+                "The bookshop draws on the design of the Saint Laurent Rive Gauche boutique and offers fashion and Morocco-related books, posters and items associated with the designer. Le Studio café has 75 seats according to the museum. Both accept card payments only.",
+                "يستحضر متجر الكتب تصميم متجر سان لوران ريف غوش ويعرض كتب الأزياء والمغرب والملصقات وأغراضًا مرتبطة بالمصمم. يضم مقهى لو ستوديو 75 مقعدًا حسب المتحف. يُقبل الدفع بالبطاقة البنكية فقط فيهما.",
+                "La librería retoma elementos de la boutique Saint Laurent Rive Gauche y ofrece libros de moda y Marruecos, carteles y objetos asociados al diseñador. El café Le Studio dispone de 75 plazas según el museo. Ambos aceptan únicamente pago con tarjeta bancaria."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et billets",
+                "Hours and tickets",
+                "التوقيت والتذاكر",
+                "Horario y entradas"
+              ],
+              "text": [
+                "Ouvert de 10 h à 18 h, sauf le mercredi ; dernier accès à 17 h 30. Le musée et le Jardin Majorelle sont deux visites distinctes. Vérifiez le contenu et l’heure de votre billet sur la billetterie officielle avant de vous déplacer.",
+                "Open 10 AM–6 PM except Wednesday; last admission at 5:30 PM. The museum and Jardin Majorelle are distinct visits. Check the contents and time of your ticket on the official ticket portal before your visit.",
+                "يفتح من 10:00 إلى 18:00 ما عدا الأربعاء، وآخر دخول عند 17:30. المتحف وحديقة ماجوريل زيارتان منفصلتان. تحقق من محتوى التذكرة وتوقيتها عبر منصة التذاكر الرسمية قبل الزيارة.",
+                "Abierto de 10:00 a 18:00 excepto miércoles; último acceso a las 17:30. El museo y Jardin Majorelle son visitas distintas. Consulte el contenido y la hora de su entrada en la taquilla oficial antes de acudir."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Inauguré en 2017 rue Yves Saint Laurent, à côté du Jardin Majorelle, le musée retrace l’œuvre du couturier à travers la mode, les arts et les liens qu’il entretenait avec le Maroc. Le bâtiment de Studio KO abrite des salles d’exposition, un auditorium et une bibliothèque.",
+      "Opened in 2017 on Rue Yves Saint Laurent next to Jardin Majorelle, the museum explores the designer's work through fashion, art and his connection to Morocco. The Studio KO building houses galleries, an auditorium and a library.",
+      "افتتح متحف إيف سان لوران سنة 2017 في زنقة إيف سان لوران بجوار حديقة ماجوريل. يستعرض أعمال المصمم وعلاقته بالمغرب عبر الأزياء والفنون. صمم المبنى استوديو KO ويضم قاعات عرض وقاعة محاضرات ومكتبة.",
+      "Inaugurado en 2017 en rue Yves Saint Laurent, junto al Jardin Majorelle, el museo explora la obra del diseñador a través de la moda, el arte y sus vínculos con Marruecos. El edificio de Studio KO alberga salas de exposición, auditorio y biblioteca."
+    ]
   },
   {
     "name": "Hôtel Es Saadi Marrakech",
@@ -9865,14 +10072,108 @@
         "Al reservar, selecciona el hotel histórico si buscas este alojamiento, no el Palace."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "L’Hôtel Es Saadi, ouvert en 1966 dans le quartier de l’Hivernage, occupe l’entrée du resort. Il propose des chambres et suites, une piscine qui lui est…",
-      "The five-star Es Saadi Hotel opened in 1966 in Hivernage and stands at the entrance to the resort. Guests have access to its own swimming pool, Oriental…",
-      "افتتح فندق السعدي من فئة خمس نجوم سنة 1966 بحي الشتاء عند مدخل المنتجع. يضم غرفاً وأجنحة ومسبحاً خاصاً به وسبا شرقياً ومطاعم. أعلن الفندق سنة 2026 عن تجديد…",
-      "El hotel Es Saadi, de cinco estrellas, abrió en 1966 en Hivernage y ocupa la entrada del complejo. Dispone de habitaciones y suites, piscina propia, spa…"
+      "L’Hôtel Es Saadi, ouvert en 1966, est l’établissement cinq étoiles historique à l’entrée du resort de l’Hivernage. Son architecture et son mobilier…",
+      "Opened in 1966, Es Saadi Hotel is the historic five-star property at the entrance to the Hivernage resort. Its architecture and furnishings reflect…",
+      "افتتح فندق السعدي التاريخي بفئة خمس نجوم سنة 1966 عند مدخل المنتجع بالحي الشتوي. تستحضر هندسته وأثاثه طابع الخمسينيات. يضم مسبحًا ومطاعم خاصة به ويختلف عن…",
+      "Inaugurado en 1966, el Es Saadi Hotel es el histórico alojamiento de cinco estrellas en la entrada del complejo de Hivernage. Su arquitectura y mobiliario…"
     ],
-    "reference": "https://www.essaadi.com/en/access-contact/"
+    "reference": "https://www.essaadi.com/en/access-contact/",
+    "editorialProfile": {
+      "about": [
+        "L’Hôtel Es Saadi, ouvert en 1966, est l’établissement cinq étoiles historique à l’entrée du resort de l’Hivernage. Son architecture et son mobilier évoquent les années 1950. Il possède sa propre piscine et ses restaurants, et se distingue du Palace, des ksars et des villas du même domaine.",
+        "Opened in 1966, Es Saadi Hotel is the historic five-star property at the entrance to the Hivernage resort. Its architecture and furnishings reflect mid-century design. It has its own pool and dining venues, separate from the Palace, ksars and villas on the same grounds.",
+        "افتتح فندق السعدي التاريخي بفئة خمس نجوم سنة 1966 عند مدخل المنتجع بالحي الشتوي. تستحضر هندسته وأثاثه طابع الخمسينيات. يضم مسبحًا ومطاعم خاصة به ويختلف عن القصر والقصور والفيلات داخل المنتجع نفسه.",
+        "Inaugurado en 1966, el Es Saadi Hotel es el histórico alojamiento de cinco estrellas en la entrada del complejo de Hivernage. Su arquitectura y mobiliario evocan el diseño de mediados de siglo. Dispone de piscina y restaurantes propios, distintos del Palace, los ksars y las villas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Hébergement",
+            "Accommodation",
+            "الإقامة",
+            "Alojamiento"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chambres et bungalows",
+                "Rooms and bungalows",
+                "الغرف والبنغالو",
+                "Habitaciones y bungalows"
+              ],
+              "text": [
+                "Les chambres standard, supérieures avec vue Atlas et triples sont annoncées à 35 m². Les bungalows proches de la piscine offrent 50 m² et une autre configuration de séjour.",
+                "Standard rooms, Atlas-view Superior rooms and Triple rooms are listed at 35 m². Poolside bungalows are 50 m² and offer a distinct accommodation layout.",
+                "تبلغ مساحة الغرف العادية والسوبيريور المطلة على الأطلس والثلاثية 35 مترًا مربعًا حسب الفندق. تبلغ مساحة البنغالو قرب المسبح 50 مترًا مربعًا وتوفر ترتيب إقامة مختلفًا.",
+                "Las habitaciones estándar, superiores con vistas al Atlas y triples se anuncian con 35 m². Los bungalows junto a la piscina cuentan con 50 m² y una configuración distinta."
+              ]
+            },
+            {
+              "title": [
+                "Suites",
+                "Suites",
+                "الأجنحة",
+                "Suites"
+              ],
+              "text": [
+                "Le site de l’hôtel présente des suites Senior de 75 m² et des Junior de coin piscine de 85 m². Le type de vue, la literie et l’occupation doivent correspondre à la catégorie réservée.",
+                "The hotel lists Senior suites at 75 m² and Pool Corner Junior suites at 85 m². Views, bedding and occupancy depend on the booked category.",
+                "يعرض الفندق أجنحة سينيور بمساحة 75 مترًا مربعًا وأجنحة جونيور بزاوية المسبح بمساحة 85 مترًا مربعًا. الإطلالة والأسرّة والسعة تعتمد على الفئة المحجوزة.",
+                "El hotel presenta suites Senior de 75 m² y Junior de esquina junto a la piscina de 85 m². Las vistas, camas y ocupación dependen de la categoría reservada."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et équipements",
+            "Dining and facilities",
+            "المطاعم والمرافق",
+            "Restauración e instalaciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Restaurants de l’hôtel",
+                "Hotel dining",
+                "مطاعم الفندق",
+                "Restaurantes del hotel"
+              ],
+              "text": [
+                "Le Jardin d’Hiver sert le petit-déjeuner, Le Saadi propose une cuisine française et le restaurant de piscine s’inspire de la Méditerranée. L’Épicurien et Theatro, également dans le resort, sont des espaces nocturnes séparés.",
+                "Jardin d’Hiver serves breakfast, Le Saadi offers French cuisine and the poolside restaurant takes its inspiration from the Mediterranean. L’Épicurien and Theatro are separate nightlife venues within the resort.",
+                "يقدم جاردان ديفير الإفطار ولو السعدي المطبخ الفرنسي، ويستلهم مطعم المسبح أطباق المتوسط. ويعد ليبيكوريان وتياترو فضاءين مستقلين للسهر داخل المنتجع.",
+                "Jardin d’Hiver sirve el desayuno, Le Saadi ofrece cocina francesa y el restaurante de piscina se inspira en el Mediterráneo. L’Épicurien y Theatro son espacios nocturnos independientes dentro del complejo."
+              ]
+            },
+            {
+              "title": [
+                "Piscine et spa",
+                "Pool and spa",
+                "المسبح والسبا",
+                "Piscina y spa"
+              ],
+              "text": [
+                "L’hôtel dispose d’une piscine qui lui est propre et d’un Oriental Spa. Les installations du Palace constituent une offre distincte ; vérifiez les accès compris dans votre séjour avant de réserver un soin ou d’utiliser les équipements d’un autre bâtiment.",
+                "The hotel has a dedicated pool and Oriental Spa. Palace facilities are separate; check which access is included in your stay before booking a treatment or using facilities in another building.",
+                "للفندق مسبح خاص وسبا أورينتال. مرافق القصر منفصلة؛ تحقق من الولوج المشمول في إقامتك قبل حجز جلسة عناية أو استعمال مرافق مبنى آخر.",
+                "El hotel dispone de piscina propia y Oriental Spa. Las instalaciones del Palace son independientes; confirme qué acceso incluye su estancia antes de reservar un tratamiento o utilizar instalaciones de otro edificio."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Hôtel Es Saadi, ouvert en 1966, est l’établissement cinq étoiles historique à l’entrée du resort de l’Hivernage. Son architecture et son mobilier évoquent les années 1950. Il possède sa propre piscine et ses restaurants, et se distingue du Palace, des ksars et des villas du même domaine.",
+      "Opened in 1966, Es Saadi Hotel is the historic five-star property at the entrance to the Hivernage resort. Its architecture and furnishings reflect mid-century design. It has its own pool and dining venues, separate from the Palace, ksars and villas on the same grounds.",
+      "افتتح فندق السعدي التاريخي بفئة خمس نجوم سنة 1966 عند مدخل المنتجع بالحي الشتوي. تستحضر هندسته وأثاثه طابع الخمسينيات. يضم مسبحًا ومطاعم خاصة به ويختلف عن القصر والقصور والفيلات داخل المنتجع نفسه.",
+      "Inaugurado en 1966, el Es Saadi Hotel es el histórico alojamiento de cinco estrellas en la entrada del complejo de Hivernage. Su arquitectura y mobiliario evocan el diseño de mediados de siglo. Dispone de piscina y restaurantes propios, distintos del Palace, los ksars y las villas."
+    ]
   },
   {
     "name": "L’Épicurien",
@@ -9913,14 +10214,83 @@
         "Se encuentra dentro del complejo Es Saadi, pero no es la discoteca Theatro."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "L’Épicurien est un restaurant-lounge du complexe Es Saadi, à l’Hivernage. Le dîner associe une cuisine de saison d’inspiration française et méditerranéenne,…",
-      "L’Épicurien is a dinner and nightlife restaurant at Es Saadi in Hivernage. Its seasonal international menu draws on French and Mediterranean cooking;…",
-      "مطعم ولاونج L’Épicurien داخل منتجع السعدي بحي الشتاء يقدم العشاء في أجواء احتفالية مع موسيقى حية وكوكتيلات. تتغير القائمة حسب الموسم وتجمع تأثيرات فرنسية…",
-      "L’Épicurien es un restaurante y lounge del complejo Es Saadi, en Hivernage. Combina cena de cocina internacional con influencias francesas y mediterráneas,…"
+      "L’Épicurien, au sein du resort Es Saadi, est un restaurant nocturne qui mêle dîner, musique live et DJ. Sa particularité est de prolonger la restauration…",
+      "L’Épicurien at Es Saadi Resort is a late-night restaurant combining dinner, live music and DJs. It continues serving food well beyond conventional dinner…",
+      "ليبيكوريان في منتجع السعدي مطعم ليلي يجمع بين العشاء والموسيقى الحية والدي جي. يستمر تقديم الأكل إلى ساعات متأخرة في فضاء مستقل عن النادي الليلي تياترو.",
+      "L’Épicurien, en Es Saadi Resort, es un restaurante nocturno que combina cena, música en directo y DJs. Prolonga el servicio de restauración más allá del…"
     ],
-    "reference": "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/"
+    "reference": "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/",
+    "editorialProfile": {
+      "about": [
+        "L’Épicurien, au sein du resort Es Saadi, est un restaurant nocturne qui mêle dîner, musique live et DJ. Sa particularité est de prolonger la restauration bien au-delà des horaires habituels du dîner, dans un espace distinct de la discothèque Theatro.",
+        "L’Épicurien at Es Saadi Resort is a late-night restaurant combining dinner, live music and DJs. It continues serving food well beyond conventional dinner hours in a venue separate from the Theatro nightclub.",
+        "ليبيكوريان في منتجع السعدي مطعم ليلي يجمع بين العشاء والموسيقى الحية والدي جي. يستمر تقديم الأكل إلى ساعات متأخرة في فضاء مستقل عن النادي الليلي تياترو.",
+        "L’Épicurien, en Es Saadi Resort, es un restaurante nocturno que combina cena, música en directo y DJs. Prolonga el servicio de restauración más allá del horario habitual, en un espacio distinto de la discoteca Theatro."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Dîner tardif et soirée",
+            "Late dining and entertainment",
+            "العشاء المتأخر والسهر",
+            "Cena tardía y ocio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Restauration nocturne",
+                "Late-night dining",
+                "الأكل ليلًا",
+                "Restauración nocturna"
+              ],
+              "text": [
+                "L’établissement annonce une carte internationale et une ouverture quotidienne dès 20 h. Il met en avant une cuisine servie jusqu’à 4 h du matin, tandis que la soirée se prolonge jusqu’à 5 h. Les plats évoluent avec la carte.",
+                "The venue advertises an international menu and opens nightly from 8 PM. Its late-night food service runs until 4 AM, while the venue continues until 5 AM. Dishes change with the menu.",
+                "يعلن المكان عن مطبخ عالمي وفتح يومي من 20:00. تمتد خدمة الأكل إلى 04:00 صباحًا، فيما تستمر السهرة إلى 05:00. تتغير الأطباق بحسب القائمة.",
+                "El local anuncia carta internacional y apertura todas las noches desde las 20:00. Destaca su servicio de comida hasta las 04:00, mientras la velada continúa hasta las 05:00. Los platos cambian con la carta."
+              ]
+            },
+            {
+              "title": [
+                "Concerts et DJ",
+                "Live music and DJs",
+                "الموسيقى الحية والدي جي",
+                "Conciertos y DJs"
+              ],
+              "text": [
+                "Les concerts et DJ alternent dans le même restaurant après le dîner. Le programme des artistes et l’ambiance varient selon les soirs ; le club Theatro, situé dans le même resort, possède sa propre programmation.",
+                "Live performances and DJs share the same restaurant space after dinner. The artist lineup and atmosphere vary by night; Theatro, in the same resort, has a separate program.",
+                "تتناوب العروض الحية والدي جي داخل المطعم بعد العشاء. تختلف البرمجة والأجواء حسب الليلة، ولتياترو داخل المنتجع نفسه برنامج مستقل.",
+                "Los conciertos y DJs se alternan en el mismo restaurante tras la cena. Los artistas y el ambiente varían según la noche; Theatro, dentro del mismo resort, tiene programación propia."
+              ]
+            },
+            {
+              "title": [
+                "Groupes",
+                "Groups",
+                "المجموعات",
+                "Grupos"
+              ],
+              "text": [
+                "L’équipe propose des menus de groupe pour les anniversaires et autres célébrations. Pour une soirée à plusieurs, indiquez la date, le nombre de convives et l’occasion lors de la demande de réservation.",
+                "The team offers group menus for birthdays and other celebrations. When requesting a group reservation, include the date, party size and occasion.",
+                "يقترح الفريق قوائم للمجموعات لأعياد الميلاد وغيرها من المناسبات. عند طلب حجز جماعي، حدد التاريخ وعدد الأشخاص والمناسبة.",
+                "El equipo ofrece menús de grupo para cumpleaños y otras celebraciones. Al solicitar una reserva de grupo, indique la fecha, el número de comensales y la ocasión."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Épicurien, au sein du resort Es Saadi, est un restaurant nocturne qui mêle dîner, musique live et DJ. Sa particularité est de prolonger la restauration bien au-delà des horaires habituels du dîner, dans un espace distinct de la discothèque Theatro.",
+      "L’Épicurien at Es Saadi Resort is a late-night restaurant combining dinner, live music and DJs. It continues serving food well beyond conventional dinner hours in a venue separate from the Theatro nightclub.",
+      "ليبيكوريان في منتجع السعدي مطعم ليلي يجمع بين العشاء والموسيقى الحية والدي جي. يستمر تقديم الأكل إلى ساعات متأخرة في فضاء مستقل عن النادي الليلي تياترو.",
+      "L’Épicurien, en Es Saadi Resort, es un restaurante nocturno que combina cena, música en directo y DJs. Prolonga el servicio de restauración más allá del horario habitual, en un espacio distinto de la discoteca Theatro."
+    ]
   },
   {
     "name": "La Cour des Lions",
@@ -9967,14 +10337,83 @@
         "Reserva en línea; se recomienda llamar para grupos de más de diez personas."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "La Cour des Lions est le restaurant marocain du dernier étage du Palace Es Saadi, à l’Hivernage. Les salles ornées de plâtre sculpté s’ouvrent sur le jardin…",
-      "La Cour des Lions is a Moroccan fine-dining restaurant on the top floor of Palace Es Saadi in Hivernage. Carved plaster interiors and two terraces overlook…",
-      "مطعم La Cour des Lions في الطابق الأخير من قصر السعدي بحي الشتاء متخصص في المطبخ المغربي. تطل القاعات المزينة بالنقش على الجبس والشرفتان على حدائق المنتجع…",
-      "La Cour des Lions es un restaurante gastronómico marroquí situado en la última planta del Palace Es Saadi, en Hivernage. Sus salas de yesería tallada y dos…"
+      "Au dernier étage du Palace Es Saadi, La Cour des Lions présente une cuisine marocaine tournée vers les recettes régionales et traditionnelles. Le décor de…",
+      "On the top floor of Palace Es Saadi, La Cour des Lions specializes in regional and traditional Moroccan recipes. Carved stone and plaster interiors frame…",
+      "في الطابق العلوي من قصر السعدي، يقدم لا كور دي ليون مطبخًا مغربيًا يستحضر وصفات تقليدية وجهوية. يتميز الديكور بالحجر والجص المنحوت مع إطلالة على المسبح…",
+      "En la última planta del Palace Es Saadi, La Cour des Lions ofrece recetas regionales y tradicionales marroquíes. La piedra y el yeso tallados enmarcan…"
     ],
-    "reference": "https://www.essaadi.com/wp-content/uploads/CDL-15-2-2025-FR.pdf"
+    "reference": "https://www.essaadi.com/wp-content/uploads/CDL-15-2-2025-FR.pdf",
+    "editorialProfile": {
+      "about": [
+        "Au dernier étage du Palace Es Saadi, La Cour des Lions présente une cuisine marocaine tournée vers les recettes régionales et traditionnelles. Le décor de pierre et de plâtre sculptés accompagne une vue sur la piscine et les jardins ; un salon et deux terrasses complètent la salle.",
+        "On the top floor of Palace Es Saadi, La Cour des Lions specializes in regional and traditional Moroccan recipes. Carved stone and plaster interiors frame views of the pool and gardens, with a lounge and two terraces.",
+        "في الطابق العلوي من قصر السعدي، يقدم لا كور دي ليون مطبخًا مغربيًا يستحضر وصفات تقليدية وجهوية. يتميز الديكور بالحجر والجص المنحوت مع إطلالة على المسبح والحدائق، وصالون وتراسين.",
+        "En la última planta del Palace Es Saadi, La Cour des Lions ofrece recetas regionales y tradicionales marroquíes. La piedra y el yeso tallados enmarcan vistas a la piscina y los jardines, con salón y dos terrazas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine marocaine et dîner",
+            "Moroccan cuisine and dinner",
+            "المطبخ المغربي والعشاء",
+            "Cocina marroquí y cena"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Spécialités",
+                "Specialties",
+                "الأطباق الخاصة",
+                "Especialidades"
+              ],
+              "text": [
+                "La carte publiée propose notamment harira, salades marocaines, pastilla au pigeon et différentes déclinaisons de couscous. Le berkoukech, de petites pâtes marocaines roulées, y figure aussi sous des formes au fromage ou aux légumes.",
+                "The menu includes harira, Moroccan salads, pigeon pastilla and several couscous preparations. Berkoukech, small traditional Moroccan pasta pearls, also appears in cheese and vegetable versions.",
+                "تشمل القائمة الحريرة والسلطات المغربية وبسطيلة الحمام وأنواعًا من الكسكس. وتضم كذلك البركوكس، وهو حبيبات معكرونة مغربية تقليدية، بالجبن أو الخضر.",
+                "La carta incluye harira, ensaladas marroquíes, pastela de pichón y distintas preparaciones de cuscús. También figura el berkoukech, pequeñas perlas de pasta marroquí tradicional, con queso o verduras."
+              ]
+            },
+            {
+              "title": [
+                "Choix végétariens et emplacement",
+                "Vegetarian choices and seating",
+                "خيارات نباتية والجلوس",
+                "Opciones vegetarianas y ubicación"
+              ],
+              "text": [
+                "La carte distingue certaines variantes végétariennes de couscous et plusieurs entrées à base de légumes. La réservation peut préciser une préférence pour l’une des deux terrasses ou la salle intérieure, sans garantie d’emplacement.",
+                "The menu distinguishes some vegetarian couscous variations and several vegetable-based starters. A reservation can request either terrace or indoor seating, subject to availability.",
+                "تميز القائمة بعض أنواع الكسكس النباتي وعدة مقبلات بالخضر. يمكن تحديد التراس أو القاعة الداخلية كخيار مفضل عند الحجز، حسب المتوفر.",
+                "La carta distingue algunas variantes vegetarianas de cuscús y entrantes de verduras. Al reservar puede indicarse preferencia por una de las terrazas o el comedor interior, sujeto a disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et groupes",
+                "Hours and groups",
+                "التوقيت والمجموعات",
+                "Horario y grupos"
+              ],
+              "text": [
+                "Le service du dîner est annoncé chaque jour de 19 h à 23 h. Pour les groupes de plus de dix personnes, le Palace recommande de réserver par téléphone. L’adresse se situe dans le Palace, distinct de l’hôtel Es Saadi historique.",
+                "Dinner is listed daily from 7 to 11 PM. The Palace recommends telephone reservations for groups larger than ten. The venue is in the Palace, distinct from the original Es Saadi Hotel.",
+                "يعلن المطعم خدمة العشاء يوميًا من 19:00 إلى 23:00. يوصي القصر بالحجز بالهاتف للمجموعات التي تتجاوز عشرة أشخاص. يوجد المطعم بالقصر وليس بفندق السعدي التاريخي.",
+                "La cena se anuncia todos los días de 19:00 a 23:00. Para grupos de más de diez, el Palace recomienda reservar por teléfono. El restaurante está en el Palace, distinto del hotel Es Saadi histórico."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Au dernier étage du Palace Es Saadi, La Cour des Lions présente une cuisine marocaine tournée vers les recettes régionales et traditionnelles. Le décor de pierre et de plâtre sculptés accompagne une vue sur la piscine et les jardins ; un salon et deux terrasses complètent la salle.",
+      "On the top floor of Palace Es Saadi, La Cour des Lions specializes in regional and traditional Moroccan recipes. Carved stone and plaster interiors frame views of the pool and gardens, with a lounge and two terraces.",
+      "في الطابق العلوي من قصر السعدي، يقدم لا كور دي ليون مطبخًا مغربيًا يستحضر وصفات تقليدية وجهوية. يتميز الديكور بالحجر والجص المنحوت مع إطلالة على المسبح والحدائق، وصالون وتراسين.",
+      "En la última planta del Palace Es Saadi, La Cour des Lions ofrece recetas regionales y tradicionales marroquíes. La piedra y el yeso tallados enmarcan vistas a la piscina y los jardines, con salón y dos terrazas."
+    ]
   },
   {
     "name": "Othello",
@@ -10018,14 +10457,83 @@
         "Reserva en línea o por teléfono con el Palace."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Othello propose une cuisine d’inspiration vénitienne au Palace Es Saadi, à l’Hivernage. La salle donne sur un jardin éclairé le soir ; le menu associe…",
-      "Othello serves Venetian-inspired Italian cooking at Palace Es Saadi in Hivernage. The dining room overlooks a garden illuminated at night, and the menu…",
-      "يقدم Othello المطبخ الإيطالي المستوحى من البندقية داخل قصر السعدي بحي الشتاء. تطل القاعة على حديقة مضاءة مساءً وتضم القائمة الأسماك والمأكولات البحرية…",
-      "Othello ofrece cocina italiana de inspiración veneciana dentro del Palace Es Saadi, en Hivernage. La sala mira a un jardín iluminado por la noche y la carta…"
+      "Othello est le restaurant italien du Palace Es Saadi dans l’Hivernage, tourné vers la cuisine vénitienne. La salle donne sur un jardin éclairé le soir ;…",
+      "Othello is the Venetian-inspired Italian restaurant at Palace Es Saadi in Hivernage. The dining room overlooks a garden lit at night, and the kitchen…",
+      "أوتيلو المطعم الإيطالي بقصر السعدي في الحي الشتوي، مستوحى من مطبخ البندقية. تطل القاعة على حديقة مضاءة مساءً، وتركز القائمة على الأسماك والمأكولات البحرية…",
+      "Othello es el restaurante italiano de inspiración veneciana del Palace Es Saadi, en Hivernage. El comedor da a un jardín iluminado por la noche y la…"
     ],
-    "reference": "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf"
+    "reference": "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf",
+    "editorialProfile": {
+      "about": [
+        "Othello est le restaurant italien du Palace Es Saadi dans l’Hivernage, tourné vers la cuisine vénitienne. La salle donne sur un jardin éclairé le soir ; la carte privilégie le poisson, les produits de la mer et les légumes, au rythme des arrivages et des saisons.",
+        "Othello is the Venetian-inspired Italian restaurant at Palace Es Saadi in Hivernage. The dining room overlooks a garden lit at night, and the kitchen focuses on seafood and vegetables, following seasonal produce and the day's catch.",
+        "أوتيلو المطعم الإيطالي بقصر السعدي في الحي الشتوي، مستوحى من مطبخ البندقية. تطل القاعة على حديقة مضاءة مساءً، وتركز القائمة على الأسماك والمأكولات البحرية والخضر بحسب الموسم والمتوفر.",
+        "Othello es el restaurante italiano de inspiración veneciana del Palace Es Saadi, en Hivernage. El comedor da a un jardín iluminado por la noche y la cocina se centra en el pescado, el marisco y las verduras según temporada y disponibilidad."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et service",
+            "Cuisine and service",
+            "المطبخ والخدمة",
+            "Cocina y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Entrées et pâtes",
+                "Starters and pasta",
+                "المقبلات والمعكرونة",
+                "Entrantes y pasta"
+              ],
+              "text": [
+                "Parmi les références de la carte figurent des sardines marinées vénitiennes, des antipasti de légumes, des linguine aux palourdes et des pâtes au crabe. Le risotto à l’encre de seiche illustre son orientation maritime.",
+                "Examples from the published menu include Venetian marinated sardines, vegetable antipasti, clam linguine and crab pasta. Cuttlefish-ink risotto illustrates the restaurant's seafood focus.",
+                "من أمثلة القائمة السردين المتبل على طريقة البندقية ومقبلات الخضر والمعكرونة بالمحار أو السلطعون. ويبرز ريزوتو حبر الحبار توجه المطبخ نحو أطباق البحر.",
+                "Entre los ejemplos de la carta figuran sardinas marinadas venecianas, antipasti de verduras, pasta con almejas o cangrejo y risotto con tinta de sepia."
+              ]
+            },
+            {
+              "title": [
+                "Plats et choix alimentaires",
+                "Main courses and dietary options",
+                "الأطباق والخيارات الغذائية",
+                "Platos y opciones alimentarias"
+              ],
+              "text": [
+                "Le restaurant propose des poissons grillés avec légumes, mais aussi des plats de viande. Minestrone et pâtes primavera sans gluten apparaissent sur la carte publiée ; les allergies et besoins particuliers sont à préciser à l’équipe.",
+                "The restaurant serves grilled fish with vegetables as well as meat dishes. The published menu lists minestrone and gluten-free primavera pasta; discuss allergies or special dietary needs with staff.",
+                "يقدم المطعم السمك المشوي مع الخضر وأطباق اللحم كذلك. تظهر في القائمة شوربة المينيستروني ومعكرونة بريمافيرا بدون غلوتين؛ اذكر الحساسية والاحتياجات الخاصة للفريق.",
+                "El restaurante ofrece pescado a la parrilla con verduras y platos de carne. La carta publicada incluye minestrone y pasta primavera sin gluten; consulte alergias y necesidades alimentarias con el personal."
+              ]
+            },
+            {
+              "title": [
+                "Réserver le dîner",
+                "Dinner reservations",
+                "حجز العشاء",
+                "Reservar la cena"
+              ],
+              "text": [
+                "Othello assure uniquement le service du dîner, de 19 h 30 à 23 h selon le Palace. Le restaurant est distinct de La Cour des Lions, autre table du même établissement.",
+                "Othello serves dinner only, from 7:30 to 11 PM according to the Palace. It is separate from La Cour des Lions, another restaurant in the same property.",
+                "يقدم أوتيلو العشاء فقط من 19:30 إلى 23:00 حسب القصر. وهو مطعم مستقل عن لا كور دي ليون داخل المنشأة نفسها.",
+                "Othello solo sirve cenas, de 19:30 a 23:00 según el Palace. Es distinto de La Cour des Lions, otro restaurante del mismo establecimiento."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Othello est le restaurant italien du Palace Es Saadi dans l’Hivernage, tourné vers la cuisine vénitienne. La salle donne sur un jardin éclairé le soir ; la carte privilégie le poisson, les produits de la mer et les légumes, au rythme des arrivages et des saisons.",
+      "Othello is the Venetian-inspired Italian restaurant at Palace Es Saadi in Hivernage. The dining room overlooks a garden lit at night, and the kitchen focuses on seafood and vegetables, following seasonal produce and the day's catch.",
+      "أوتيلو المطعم الإيطالي بقصر السعدي في الحي الشتوي، مستوحى من مطبخ البندقية. تطل القاعة على حديقة مضاءة مساءً، وتركز القائمة على الأسماك والمأكولات البحرية والخضر بحسب الموسم والمتوفر.",
+      "Othello es el restaurante italiano de inspiración veneciana del Palace Es Saadi, en Hivernage. El comedor da a un jardín iluminado por la noche y la cocina se centra en el pescado, el marisco y las verduras según temporada y disponibilidad."
+    ]
   },
   {
     "name": "Starbucks Carré Eden",
