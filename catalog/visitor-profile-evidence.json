@@ -3447,6 +3447,91 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Customer agency distinct from event production site; no price or delivery guarantees."
+    },
+    "hotel-almas": {
+      "sources": [
+        "https://www.hotelalmasmarrakech.com/fr/",
+        "https://www.hotelalmasmarrakech.com/fr/pages/services-generaux"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers room types, check-in, pool and amenities. Official HTML contains extensive reviews but no verified additional room specifications; do not copy reviews.",
+      "qualityEvidenceLimited": true
+    },
+    "laboratoire-victor-hugo": {
+      "sources": [
+        "https://laboratoire-victorhugo.ma/",
+        "https://laboratoire-victorhugo.ma/laboratoire-24h-24-marrakech",
+        "https://laboratoire-victorhugo.ma/prise-de-sang-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Separate lab opening and routine sample collection; no medical instructions, emergency service guarantees, turnaround or price."
+    },
+    "marwa-plaza": {
+      "sources": [
+        "https://www.marwa.com/nos-magasins",
+        "https://www.marwa.com/notre-histoire"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing exact branch and hours sufficient; no current branch-specific selection or collection guarantees.",
+      "qualityEvidenceLimited": true
+    },
+    "galerie-bertrand": {
+      "sources": [
+        "https://galerie-bertrand.com/",
+        "https://galerie-bertrand.com/contactez-nous/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No rates, detailed stock, delivery promises or exact hours."
+    },
+    "galerie-des-tanneurs": {
+      "sources": [
+        "https://www.galeriedestanneurs.com/home/nos-magasins/",
+        "https://www.galeriedestanneurs.com/home/a-propos/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No claimed 48-hour turnaround, stock/chemical/material guarantees or precise hours."
+    },
+    "maison-honore": {
+      "sources": [
+        "https://www.maisonhonoremarrakech.com/",
+        "https://www.maisonhonoremarrakech.com/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, exact meal-service hours or daily stock promises."
+    },
+    "defacto-plaza": {
+      "sources": [
+        "https://www.defacto.com/fr-ma/stores/marrakesh-gueliz-plaza-str-7843"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing shop-specific profile confirms location and hours; catalog-wide offers not store inventory.",
+      "qualityEvidenceLimited": true
+    },
+    "l-orientaliste": {
+      "sources": [
+        "https://www.touchscreentravels.com/apps/marrakeshs-best/22602/lorientaliste",
+        "https://www.petitfute.com/v48159-marrakech/c1074-beaute-bien-etre/c1339-parfumerie/357032-l-orientaliste.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Two locations already described. No current operator catalog or hours; avoid supplementing with unverifiable merchandise.",
+      "qualityEvidenceLimited": true
+    },
+    "atika-marrakech": {
+      "sources": [
+        "https://www.telecontact.ma/annonceur/atika-boutique/2127832/marrakech.php",
+        "https://www.marrakechcode.com/mode-marrakech/atika-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing loafer and shop location information sufficient. No direct operator catalog or exact hours.",
+      "qualityEvidenceLimited": true
+    },
+    "kounouz-plaza": {
+      "sources": [
+        "https://www.kounouz.ma/fr/",
+        "https://www.kounouz.ma/en/stores"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch-specific hours differ across locales, no prices or stock claims."
     }
   }
 }

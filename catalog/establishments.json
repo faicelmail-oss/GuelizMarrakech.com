@@ -7518,14 +7518,83 @@
         "La ficha de tiendas en inglés indica de 10 a 22 h todos los días, pero la versión francesa muestra otros horarios. Confirma con la tienda antes de ir por la noche o el fin de semana."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Kounouz est une maison marocaine de prêt-à-porter haut de gamme fondée en 2013. Sa boutique de Marrakech Plaza, place du 16 Novembre, présente des…",
-      "Kounouz is a Moroccan premium ready-to-wear fashion house founded in 2013. Its Marrakech Plaza boutique on Place du 16 Novembre presents modern…",
-      "كنوز دار مغربية للملابس الجاهزة الراقية تأسست عام 2013. يقدم متجرها في مراكش بلازا بساحة 16 نونبر مجموعات تعيد تقديم الأزياء المغربية التقليدية بروح معاصرة:…",
-      "Kounouz es una firma marroquí de moda prêt-à-porter de gama alta fundada en 2013. Su boutique de Marrakech Plaza, en la plaza del 16 de Noviembre, presenta…"
+      "Kounouz est une maison marocaine de prêt-à-porter qui revisite les silhouettes de la mode traditionnelle. Sa boutique de Marrakech Plaza présente des…",
+      "Kounouz is a Moroccan ready-to-wear brand drawing on traditional silhouettes. Its Marrakech Plaza boutique presents collections for women, men and…",
+      "كنوز علامة مغربية للملابس الجاهزة تستلهم القصات التقليدية. يعرض متجرها بمراكش بلازا مجموعات للنساء والرجال والأطفال، تشمل الملابس اليومية وملابس المناسبات…",
+      "Kounouz es una marca marroquí de prêt-à-porter inspirada en las siluetas tradicionales. Su boutique de Marrakech Plaza presenta colecciones para mujeres,…"
     ],
-    "reference": "https://www.kounouz.ma/en/stores"
+    "reference": "https://www.kounouz.ma/en/stores",
+    "editorialProfile": {
+      "about": [
+        "Kounouz est une maison marocaine de prêt-à-porter qui revisite les silhouettes de la mode traditionnelle. Sa boutique de Marrakech Plaza présente des collections pour femmes, hommes et enfants, avec des vêtements du quotidien ou de cérémonie et des accessoires.",
+        "Kounouz is a Moroccan ready-to-wear brand drawing on traditional silhouettes. Its Marrakech Plaza boutique presents collections for women, men and children, with everyday and occasion clothing as well as accessories.",
+        "كنوز علامة مغربية للملابس الجاهزة تستلهم القصات التقليدية. يعرض متجرها بمراكش بلازا مجموعات للنساء والرجال والأطفال، تشمل الملابس اليومية وملابس المناسبات والإكسسوارات.",
+        "Kounouz es una marca marroquí de prêt-à-porter inspirada en las siluetas tradicionales. Su boutique de Marrakech Plaza presenta colecciones para mujeres, hombres y niños, con prendas cotidianas, de ceremonia y accesorios."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Mode marocaine et boutique",
+            "Moroccan fashion and store",
+            "الأزياء المغربية والمتجر",
+            "Moda marroquí y tienda"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Femme",
+                "Women",
+                "النساء",
+                "Mujer"
+              ],
+              "text": [
+                "La collection féminine comprend djellabas, caftans, gandouras, jabadors et tuniques, avec des formes pensées pour des usages quotidiens ou des occasions. Sacs, pochettes, chaussures et foulards complètent les ensembles.",
+                "The women's collection includes djellabas, caftans, gandouras, jabadors and tunics, with styles for everyday wear and occasions. Bags, clutches, shoes and scarves complement the clothing.",
+                "تضم مجموعة النساء الجلابيب والقفاطين والقنادر والجابادورات والتونيكات بأشكال للبس اليومي والمناسبات. وتكملها الحقائب والمحافظ والأحذية والفولارات.",
+                "La colección femenina incluye chilabas, caftanes, gandouras, jabadors y túnicas, con estilos para el día a día o ceremonias. Los bolsos, carteras de mano, calzado y pañuelos completan los conjuntos."
+              ]
+            },
+            {
+              "title": [
+                "Homme et enfant",
+                "Men and children",
+                "الرجال والأطفال",
+                "Hombre y niños"
+              ],
+              "text": [
+                "Les lignes masculines proposent notamment djellabas, gandouras et jabadors. Les collections enfant distinguent des modèles pour filles et garçons. Pour des tenues coordonnées, vérifiez l’assortiment et les tailles dans la boutique de Plaza.",
+                "The men's line includes djellabas, gandouras and jabadors. Children's collections distinguish styles for girls and boys. For coordinated outfits, check the selection and sizes at the Plaza store.",
+                "تشمل مجموعة الرجال الجلابيب والقنادر والجابادورات. تميز مجموعة الأطفال نماذج للبنات والأولاد. للأزياء المتناسقة تحقق من التشكيلة والمقاسات في متجر بلازا.",
+                "La línea masculina incluye chilabas, gandouras y jabadors. Las colecciones infantiles distinguen modelos para niñas y niños. Para conjuntos coordinados, consulte surtido y tallas en la tienda de Plaza."
+              ]
+            },
+            {
+              "title": [
+                "Accès et horaires",
+                "Location and hours",
+                "الموقع والتوقيت",
+                "Ubicación y horario"
+              ],
+              "text": [
+                "La boutique se situe dans Marrakech Plaza, place du 16 Novembre, accessible sans passer par les magasins d’aéroport de la marque. Les pages de localisation en français et anglais affichent des horaires différents : confirmez l’heure de fermeture avant une visite tardive.",
+                "The boutique is at Marrakech Plaza, Place du 16 Novembre, accessible without entering the brand's airport stores. The French and English store listings differ on hours; confirm closing time before a late visit.",
+                "يقع المتجر بمراكش بلازا في ساحة 16 نونبر، ويمكن الوصول إليه دون دخول فروع المطارات التابعة للعلامة. تختلف مواقيت الصفحات الفرنسية والإنجليزية؛ تحقق من الإغلاق قبل زيارة متأخرة.",
+                "La boutique se encuentra en Marrakech Plaza, plaza del 16 de Noviembre, sin necesidad de acceder a las tiendas de aeropuerto de la marca. Las páginas francesa e inglesa muestran horarios diferentes; confirme la hora de cierre antes de una visita tardía."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Kounouz est une maison marocaine de prêt-à-porter qui revisite les silhouettes de la mode traditionnelle. Sa boutique de Marrakech Plaza présente des collections pour femmes, hommes et enfants, avec des vêtements du quotidien ou de cérémonie et des accessoires.",
+      "Kounouz is a Moroccan ready-to-wear brand drawing on traditional silhouettes. Its Marrakech Plaza boutique presents collections for women, men and children, with everyday and occasion clothing as well as accessories.",
+      "كنوز علامة مغربية للملابس الجاهزة تستلهم القصات التقليدية. يعرض متجرها بمراكش بلازا مجموعات للنساء والرجال والأطفال، تشمل الملابس اليومية وملابس المناسبات والإكسسوارات.",
+      "Kounouz es una marca marroquí de prêt-à-porter inspirada en las siluetas tradicionales. Su boutique de Marrakech Plaza presenta colecciones para mujeres, hombres y niños, con prendas cotidianas, de ceremonia y accesorios."
+    ]
   },
   {
     "name": "Atika Marrakech",
@@ -7698,14 +7767,83 @@
         "La web oficial indica apertura diaria de 7:30 a 23 h. Confirma los horarios del servicio de brunch o de almuerzo tardío."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Maison Honoré associe une boulangerie-pâtisserie à un café et à une carte de restauration sur l’avenue de la 4e D.M.M. La maison prépare pains, croissants,…",
-      "Maison Honoré combines a bakery and pastry shop with a café and dining menu on Avenue de la 4e D.M.M. Bread, croissants, pains au chocolat and other…",
-      "تجمع ميزون أونوريه بين المخبزة ومحل الحلويات والمقهى والمطعم بشارع الفرقة الجبلية الرابعة. وتعد في مختبرها الخاص الخبز والكرواسون وخبز الشوكولاتة وغيرها من…",
-      "Maison Honoré reúne una panadería-pastelería, cafetería y restaurante en la avenue de la 4e D.M.M. Elabora panes, cruasanes, napolitanas de chocolate y…"
+      "Maison Honoré est une boulangerie-pâtisserie et un café au 100 avenue de la 4e D.M.M. La boutique présente pains, viennoiseries et pâtisseries à emporter,…",
+      "Maison Honoré is a bakery, pastry shop and café at 100 Avenue de la 4e D.M.M. The shop offers bread, pastries and viennoiseries to take out as well as…",
+      "ميزون أونوري مخبزة ومحل حلويات ومقهى في 100 شارع الفرقة الرابعة الجبلية. يعرض الخبز والمعجنات والحلويات للأخذ خارجًا، مع قاعة وتراس للإفطار والبرانش والغداء.",
+      "Maison Honoré es panadería, pastelería y cafetería en 100 avenue de la 4e D.M.M. Ofrece pan, bollería y pasteles para llevar, además de salón y terraza…"
     ],
-    "reference": "https://www.maisonhonoremarrakech.com/contact"
+    "reference": "https://www.maisonhonoremarrakech.com/contact",
+    "editorialProfile": {
+      "about": [
+        "Maison Honoré est une boulangerie-pâtisserie et un café au 100 avenue de la 4e D.M.M. La boutique présente pains, viennoiseries et pâtisseries à emporter, ainsi qu’une salle et une terrasse pour le petit-déjeuner, le brunch ou un déjeuner.",
+        "Maison Honoré is a bakery, pastry shop and café at 100 Avenue de la 4e D.M.M. The shop offers bread, pastries and viennoiseries to take out as well as dining room and terrace seating for breakfast, brunch or lunch.",
+        "ميزون أونوري مخبزة ومحل حلويات ومقهى في 100 شارع الفرقة الرابعة الجبلية. يعرض الخبز والمعجنات والحلويات للأخذ خارجًا، مع قاعة وتراس للإفطار والبرانش والغداء.",
+        "Maison Honoré es panadería, pastelería y cafetería en 100 avenue de la 4e D.M.M. Ofrece pan, bollería y pasteles para llevar, además de salón y terraza para desayunar, tomar brunch o almorzar."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Boulangerie et restauration",
+            "Bakery and dining",
+            "المخبزة والمطعم",
+            "Panadería y restauración"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Pains, viennoiseries et pâtisseries",
+                "Bread, viennoiseries and pastries",
+                "الخبز والمعجنات والحلويات",
+                "Pan, bollería y pastelería"
+              ],
+              "text": [
+                "La boulangerie produit notamment des pains, croissants et pains au chocolat. Le comptoir de pâtisserie propose des créations sucrées pour accompagner un café ou pour emporter ; le choix varie selon les préparations du jour.",
+                "The bakery makes bread, croissants and pain au chocolat, among other items. The pastry counter provides sweet treats to enjoy with coffee or take out; the selection varies with the day's production.",
+                "تنتج المخبزة الخبز والكرواسون وخبز الشوكولاتة من بين أصناف أخرى. يعرض ركن الحلويات اختيارات حلوة مع القهوة أو للأخذ خارجًا، وتتغير التشكيلة حسب إنتاج اليوم.",
+                "La panadería elabora pan, cruasanes y napolitanas de chocolate, entre otros productos. El mostrador de pastelería ofrece dulces para acompañar un café o llevar, con selección variable según la producción del día."
+              ]
+            },
+            {
+              "title": [
+                "Petit-déjeuner, brunch et déjeuner",
+                "Breakfast, brunch and lunch",
+                "الإفطار والبرانش والغداء",
+                "Desayuno, brunch y almuerzo"
+              ],
+              "text": [
+                "La formule brunch publiée comprend notamment œufs, saumon fumé, avocat, fruits, pancake et pain. Les propositions salées comprennent aussi des plats de saumon ou de poulet. Les commandes se prennent sur place ou à emporter selon l’offre.",
+                "The published brunch combines items such as eggs, smoked salmon, avocado, fruit, pancake and bread. Savory dishes also include salmon or chicken options. Food can be enjoyed on site or taken out depending on the offering.",
+                "تتضمن صيغة البرانش المعلنة البيض والسلمون المدخن والأفوكادو والفواكه والبانكيك والخبز. تشمل الأطباق المالحة أيضًا خيارات السلمون أو الدجاج. يمكن الاستهلاك بالمحل أو الأخذ خارجًا حسب العرض.",
+                "El brunch publicado incluye huevos, salmón ahumado, aguacate, fruta, tortitas y pan. Entre los platos salados hay opciones de salmón o pollo. Se puede consumir en el local o llevar según la oferta."
+              ]
+            },
+            {
+              "title": [
+                "Horaires",
+                "Hours",
+                "التوقيت",
+                "Horario"
+              ],
+              "text": [
+                "La boutique annonce ouvrir tous les jours de 7 h 30 à 23 h. Les horaires propres au brunch et au déjeuner peuvent différer de l’ouverture générale ; confirmez la disponibilité d’un repas ou d’une pâtisserie précise avant de vous déplacer.",
+                "The shop lists daily hours of 7:30 AM–11 PM. Brunch and lunch service may have different hours from general opening; verify availability of a specific dish or pastry before coming.",
+                "يعلن المتجر فتحه يوميًا من 07:30 إلى 23:00. قد يختلف توقيت البرانش والغداء عن توقيت الفتح العام؛ تحقق من توفر وجبة أو حلوى بعينها قبل التنقل.",
+                "La tienda anuncia horario diario de 07:30 a 23:00. El brunch y almuerzo pueden tener horarios distintos de la apertura general; confirme la disponibilidad de un plato o pastel concreto antes de acudir."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Maison Honoré est une boulangerie-pâtisserie et un café au 100 avenue de la 4e D.M.M. La boutique présente pains, viennoiseries et pâtisseries à emporter, ainsi qu’une salle et une terrasse pour le petit-déjeuner, le brunch ou un déjeuner.",
+      "Maison Honoré is a bakery, pastry shop and café at 100 Avenue de la 4e D.M.M. The shop offers bread, pastries and viennoiseries to take out as well as dining room and terrace seating for breakfast, brunch or lunch.",
+      "ميزون أونوري مخبزة ومحل حلويات ومقهى في 100 شارع الفرقة الرابعة الجبلية. يعرض الخبز والمعجنات والحلويات للأخذ خارجًا، مع قاعة وتراس للإفطار والبرانش والغداء.",
+      "Maison Honoré es panadería, pastelería y cafetería en 100 avenue de la 4e D.M.M. Ofrece pan, bollería y pasteles para llevar, además de salón y terraza para desayunar, tomar brunch o almorzar."
+    ]
   },
   {
     "name": "Galerie des Tanneurs",
@@ -7741,14 +7879,83 @@
         "El catálogo de la firma incluye zapatos y accesorios; consulta las existencias. No hay un horario inequívoco publicado para este local."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "La Galerie des Tanneurs est une maison spécialisée dans la confection et la vente de maroquinerie et de vêtements en cuir. Son magasin de Guéliz, à l'angle…",
-      "Galerie des Tanneurs specialises in leather goods and leather clothing. Its Guéliz store, at the corner of Boulevard Moulay Rachid and Rue Mohammed El…",
-      "تتخصص غاليري دي تانور في صنع وبيع المنتجات الجلدية والملابس المصنوعة من الجلد. يعرض متجرها بكيليز، عند تقاطع شارع مولاي رشيد وشارع محمد البقال، السترات…",
-      "Galerie des Tanneurs se dedica a la confección y venta de marroquinería y ropa de piel. Su tienda de Guéliz, en la esquina del bulevar Moulay Rachid con la…"
+      "La Galerie des Tanneurs confectionne et commercialise des articles en cuir à Marrakech. Son magasin de Guéliz, au numéro 4 à l’angle du boulevard Moulay…",
+      "Galerie des Tanneurs makes and sells leather products in Marrakech. Its Guéliz branch, at number 4 on the corner of Boulevard Moulay Rachid and Rue…",
+      "غاليري دي تانور تصنع وتبيع المصنوعات الجلدية بمراكش. يقع متجر جليز في الرقم 4 عند تقاطع شارع مولاي رشيد وزنقة محمد البقال، ويعرض ملابس وإكسسوارات للرجال…",
+      "Galerie des Tanneurs confecciona y comercializa artículos de piel en Marrakech. Su tienda de Guéliz, en el número 4 de la esquina de boulevard Moulay…"
     ],
-    "reference": "https://www.galeriedestanneurs.com/home/a-propos/"
+    "reference": "https://www.galeriedestanneurs.com/home/a-propos/",
+    "editorialProfile": {
+      "about": [
+        "La Galerie des Tanneurs confectionne et commercialise des articles en cuir à Marrakech. Son magasin de Guéliz, au numéro 4 à l’angle du boulevard Moulay Rachid et de la rue Mohammed El Beqal, propose des vêtements et accessoires pour hommes et femmes, avec une activité de commandes sur mesure.",
+        "Galerie des Tanneurs makes and sells leather products in Marrakech. Its Guéliz branch, at number 4 on the corner of Boulevard Moulay Rachid and Rue Mohammed El Beqal, offers men's and women's clothing and accessories along with custom-order services.",
+        "غاليري دي تانور تصنع وتبيع المصنوعات الجلدية بمراكش. يقع متجر جليز في الرقم 4 عند تقاطع شارع مولاي رشيد وزنقة محمد البقال، ويعرض ملابس وإكسسوارات للرجال والنساء مع طلبات حسب القياس.",
+        "Galerie des Tanneurs confecciona y comercializa artículos de piel en Marrakech. Su tienda de Guéliz, en el número 4 de la esquina de boulevard Moulay Rachid y rue Mohammed El Beqal, ofrece ropa y accesorios para hombre y mujer, además de encargos a medida."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Produits en cuir",
+            "Leather products",
+            "المنتجات الجلدية",
+            "Artículos de piel"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Vêtements et accessoires",
+                "Clothing and accessories",
+                "الملابس والإكسسوارات",
+                "Ropa y accesorios"
+              ],
+              "text": [
+                "La maison présente des vestes, pantalons, ceintures, sacs à main et sacs de voyage en cuir. Elle propose également chaussures et petite maroquinerie ; la sélection disponible dépend des modèles présents en magasin.",
+                "The brand lists leather jackets, pants, belts, handbags and travel bags. It also offers footwear and small leather goods; available selections depend on the items stocked at the store.",
+                "تعرض العلامة سترات وسراويل وأحزمة وحقائب يد وحقائب سفر من الجلد. وتقدم أيضًا الأحذية والمصنوعات الجلدية الصغيرة؛ تختلف التشكيلة حسب المتوفر بالمتجر.",
+                "La marca presenta chaquetas, pantalones, cinturones, bolsos y bolsas de viaje de piel. También ofrece calzado y pequeña marroquinería; la selección depende del surtido disponible en tienda."
+              ]
+            },
+            {
+              "title": [
+                "Sur mesure",
+                "Custom work",
+                "حسب القياس",
+                "A medida"
+              ],
+              "text": [
+                "Les commandes personnalisées concernent notamment des vêtements, accessoires ou malles. Le choix du cuir, de la couleur, des dimensions et des finitions doit être précisé ; convenez d’un devis et d’un délai selon la complexité du projet.",
+                "Custom commissions include garments, accessories or trunks. Specify leather, color, dimensions and finishes; agree on a quote and timeline based on the project's complexity.",
+                "تشمل الطلبات الخاصة الملابس والإكسسوارات وصناديق السفر. حدد نوع الجلد واللون والمقاسات والتشطيب؛ واتفق على عرض السعر والأجل حسب تعقيد المشروع.",
+                "Los encargos personalizados incluyen prendas, accesorios o baúles. Indique piel, color, dimensiones y acabados; acuerde presupuesto y plazo según la complejidad del proyecto."
+              ]
+            },
+            {
+              "title": [
+                "Magasin de Guéliz",
+                "Guéliz store",
+                "متجر جليز",
+                "Tienda de Guéliz"
+              ],
+              "text": [
+                "Le magasin de Guéliz est distinct des enseignes de Majorelle et de la médina. Utilisez son numéro direct +212 524 42 34 11 pour une commande ou un rendez-vous. Les horaires précis de cette adresse restent à confirmer.",
+                "The Guéliz store is distinct from the Majorelle and Medina locations. Use its direct number, +212 524 42 34 11, for a commission or appointment. Exact hours for this branch remain unconfirmed.",
+                "متجر جليز مستقل عن فروع ماجوريل والمدينة القديمة. استخدم رقمه المباشر +212 524 42 34 11 لطلب خاص أو موعد. يبقى توقيت هذا الفرع بحاجة إلى تأكيد.",
+                "La tienda de Guéliz es distinta de las sucursales de Majorelle y la medina. Utilice su número directo, +212 524 42 34 11, para encargos o citas. El horario exacto de esta sucursal sigue sin confirmarse."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "La Galerie des Tanneurs confectionne et commercialise des articles en cuir à Marrakech. Son magasin de Guéliz, au numéro 4 à l’angle du boulevard Moulay Rachid et de la rue Mohammed El Beqal, propose des vêtements et accessoires pour hommes et femmes, avec une activité de commandes sur mesure.",
+      "Galerie des Tanneurs makes and sells leather products in Marrakech. Its Guéliz branch, at number 4 on the corner of Boulevard Moulay Rachid and Rue Mohammed El Beqal, offers men's and women's clothing and accessories along with custom-order services.",
+      "غاليري دي تانور تصنع وتبيع المصنوعات الجلدية بمراكش. يقع متجر جليز في الرقم 4 عند تقاطع شارع مولاي رشيد وزنقة محمد البقال، ويعرض ملابس وإكسسوارات للرجال والنساء مع طلبات حسب القياس.",
+      "Galerie des Tanneurs confecciona y comercializa artículos de piel en Marrakech. Su tienda de Guéliz, en el número 4 de la esquina de boulevard Moulay Rachid y rue Mohammed El Beqal, ofrece ropa y accesorios para hombre y mujer, además de encargos a medida."
+    ]
   },
   {
     "name": "Galerie Bertrand",
@@ -7786,14 +7993,83 @@
         "No es la tienda Bertrand Shoes de Menara Mall. No se ha confirmado un horario oficial actual específico del local de Mohammed V."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Galerie Bertrand est une boutique de maroquinerie et de vêtements en cuir et daim située au 75 avenue Mohammed V. La maison indique exercer à Marrakech…",
-      "Galerie Bertrand is a leather goods and leather and suede fashion shop at 75 Mohammed V Avenue. The business dates its activity in Marrakech to 1985. Its…",
-      "غاليري برتران متجر للمنتجات الجلدية والملابس المصنوعة من الجلد والشمواه في 75 شارع محمد الخامس. وتذكر الدار أنها تمارس نشاطها بمراكش منذ عام 1985. تشمل…",
-      "Galerie Bertrand es una marroquinería y tienda de moda en piel y ante en el número 75 de la avenida Mohammed V. La firma sitúa el comienzo de su actividad…"
+      "Galerie Bertrand est une boutique de vêtements, chaussures et maroquinerie au 75 avenue Mohammed V. Sa gamme associe le cuir et le daim à différentes…",
+      "Galerie Bertrand is a clothing, footwear and leather goods shop at 75 Avenue Mohammed V. Its range features leather and suede in different clothing and…",
+      "غاليري برتران متجر للملابس والأحذية والمصنوعات الجلدية في 75 شارع محمد الخامس. تشمل مجموعاته الجلد والشمواه بأشكال مختلفة من الملابس والإكسسوارات. ويختلف…",
+      "Galerie Bertrand es una tienda de ropa, calzado y marroquinería en 75 avenida Mohammed V. Ofrece piel y ante en diversos estilos de prendas y accesorios.…"
     ],
-    "reference": "https://galerie-bertrand.com/contactez-nous/"
+    "reference": "https://galerie-bertrand.com/contactez-nous/",
+    "editorialProfile": {
+      "about": [
+        "Galerie Bertrand est une boutique de vêtements, chaussures et maroquinerie au 75 avenue Mohammed V. Sa gamme associe le cuir et le daim à différentes formes de vêtements et d’accessoires. Le magasin de Guéliz se distingue du point de vente Bertrand Shoes de Menara Mall.",
+        "Galerie Bertrand is a clothing, footwear and leather goods shop at 75 Avenue Mohammed V. Its range features leather and suede in different clothing and accessory styles. The Guéliz store is distinct from the Bertrand Shoes outlet at Menara Mall.",
+        "غاليري برتران متجر للملابس والأحذية والمصنوعات الجلدية في 75 شارع محمد الخامس. تشمل مجموعاته الجلد والشمواه بأشكال مختلفة من الملابس والإكسسوارات. ويختلف متجر جليز عن برتران شوز بمينارا مول.",
+        "Galerie Bertrand es una tienda de ropa, calzado y marroquinería en 75 avenida Mohammed V. Ofrece piel y ante en diversos estilos de prendas y accesorios. La tienda de Guéliz es distinta de Bertrand Shoes en Menara Mall."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Collections et atelier",
+            "Collections and custom work",
+            "المجموعات والتفصيل",
+            "Colecciones y taller"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Vêtements et chaussures",
+                "Clothing and footwear",
+                "الملابس والأحذية",
+                "Ropa y calzado"
+              ],
+              "text": [
+                "Le catalogue distingue blousons, vestes et manteaux, ainsi que jupes ou pantalons. Côté chaussures, mocassins, derbies, ballerines et sandales figurent dans les collections, selon les modèles disponibles.",
+                "The catalog groups jackets and coats as well as skirts and trousers. Footwear collections include loafers, derbies, flats and sandals, depending on available models.",
+                "يميز الكتالوج السترات والمعاطف والتنانير والسراويل. ومن مجموعات الأحذية الموكاسان والديربي والأحذية المسطحة والصنادل حسب النماذج المتوفرة.",
+                "El catálogo distingue cazadoras, chaquetas y abrigos, así como faldas y pantalones. El calzado incluye mocasines, derbies, bailarinas y sandalias según los modelos disponibles."
+              ]
+            },
+            {
+              "title": [
+                "Maroquinerie et personnalisation",
+                "Leather goods and customization",
+                "المصنوعات الجلدية والتخصيص",
+                "Marroquinería y personalización"
+              ],
+              "text": [
+                "Sacs, pochettes et portefeuilles complètent les vêtements. Le magasin présente aussi un service de pièces personnalisées ou de retouches ; pour une commande, discutez des mesures, du cuir, du modèle et du délai avec l’équipe.",
+                "Bags, clutches and wallets complement the clothing. The shop also advertises custom pieces and alterations; discuss measurements, leather, model and lead time with the team for a commission.",
+                "تكمل الحقائب والمحافظ مجموعات الملابس. يعرض المتجر أيضًا خدمة القطع المخصصة والتعديلات؛ ناقش المقاسات والجلد والنموذج والأجل مع الفريق عند الطلب.",
+                "Bolsos, carteras de mano y portafolios complementan la ropa. La tienda anuncia prendas personalizadas y arreglos; para un encargo consulte medidas, piel, modelo y plazo con el equipo."
+              ]
+            },
+            {
+              "title": [
+                "Visite du magasin",
+                "Shop visit",
+                "زيارة المتجر",
+                "Visita a la tienda"
+              ],
+              "text": [
+                "L’adresse du magasin de Guéliz est le 75 avenue Mohammed V. Les horaires spécifiques à cette adresse ne sont pas publiés de façon claire. Contactez le magasin pour une taille, une couleur, un essayage ou une commande particulière.",
+                "The Guéliz shop is at 75 Avenue Mohammed V. Hours specific to this address are not clearly published. Contact the store in advance for a size, color, fitting or particular order.",
+                "عنوان متجر جليز هو 75 شارع محمد الخامس. لا يتوفر توقيت واضح خاص بهذا العنوان. تواصل مع المتجر بشأن مقاس أو لون أو تجربة أو طلب محدد.",
+                "La tienda de Guéliz está en 75 avenida Mohammed V. No se publica claramente un horario específico de esta dirección. Contacte para una talla, color, prueba o encargo concreto."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Galerie Bertrand est une boutique de vêtements, chaussures et maroquinerie au 75 avenue Mohammed V. Sa gamme associe le cuir et le daim à différentes formes de vêtements et d’accessoires. Le magasin de Guéliz se distingue du point de vente Bertrand Shoes de Menara Mall.",
+      "Galerie Bertrand is a clothing, footwear and leather goods shop at 75 Avenue Mohammed V. Its range features leather and suede in different clothing and accessory styles. The Guéliz store is distinct from the Bertrand Shoes outlet at Menara Mall.",
+      "غاليري برتران متجر للملابس والأحذية والمصنوعات الجلدية في 75 شارع محمد الخامس. تشمل مجموعاته الجلد والشمواه بأشكال مختلفة من الملابس والإكسسوارات. ويختلف متجر جليز عن برتران شوز بمينارا مول.",
+      "Galerie Bertrand es una tienda de ropa, calzado y marroquinería en 75 avenida Mohammed V. Ofrece piel y ante en diversos estilos de prendas y accesorios. La tienda de Guéliz es distinta de Bertrand Shoes en Menara Mall."
+    ]
   },
   {
     "name": "Marwa Plaza",
@@ -7880,14 +8156,83 @@
         "La dirección actual publicada por el laboratorio y Waze es el local 3 del centro de negocios Victor Hugo. Algunos directorios antiguos citan el edificio Stavroula; utiliza la dirección actual."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Laboratoire Victor Hugo est un laboratoire d'analyses de biologie médicale dirigé par le Dr Adil Rabi, au Centre d'affaires Victor Hugo sur l'avenue…",
-      "Laboratoire Victor Hugo is a medical testing laboratory directed by Dr Adil Rabi, at the Victor Hugo business centre on Avenue Cheikh Rabhi. Its published…",
-      "مختبر فيكتور هوغو مختبر للتحليلات الطبية يديره الدكتور عادل رابي بمركز الأعمال فيكتور هوغو بشارع الشيخ الربحي. يشمل كتالوج المختبر المعلن تحاليل الكيمياء…",
-      "Laboratoire Victor Hugo es un laboratorio de análisis clínicos dirigido por el doctor Adil Rabi, en el centro de negocios Victor Hugo de la avenue Cheikh…"
+      "Le Laboratoire Victor Hugo est un laboratoire de biologie médicale dirigé par le Dr Adil Rabi, au local 3 du centre d’affaires Victor Hugo avenue Cheikh…",
+      "Laboratoire Victor Hugo is a medical testing laboratory directed by Dr Adil Rabi at unit 3 of the Victor Hugo business center on Avenue Cheikh Rabhi. The…",
+      "مختبر فيكتور هوغو مختبر للتحاليل الطبية يديره الدكتور عادل ربيع بالمحل 3 من مركز الأعمال فيكتور هوغو بشارع الشيخ الربحي. يعلن المختبر فتحه على مدار الساعة…",
+      "Laboratoire Victor Hugo es un laboratorio de análisis médicos dirigido por el Dr. Adil Rabi en el local 3 del centro de negocios Victor Hugo, avenida…"
     ],
-    "reference": "https://laboratoire-victorhugo.ma/laboratoire-24h-24-marrakech"
+    "reference": "https://laboratoire-victorhugo.ma/laboratoire-24h-24-marrakech",
+    "editorialProfile": {
+      "about": [
+        "Le Laboratoire Victor Hugo est un laboratoire de biologie médicale dirigé par le Dr Adil Rabi, au local 3 du centre d’affaires Victor Hugo avenue Cheikh Rabhi. L’établissement annonce une ouverture permanente, avec des horaires distincts pour les prélèvements sans rendez-vous.",
+        "Laboratoire Victor Hugo is a medical testing laboratory directed by Dr Adil Rabi at unit 3 of the Victor Hugo business center on Avenue Cheikh Rabhi. The laboratory advertises round-the-clock opening, with separate hours for routine walk-in sample collection.",
+        "مختبر فيكتور هوغو مختبر للتحاليل الطبية يديره الدكتور عادل ربيع بالمحل 3 من مركز الأعمال فيكتور هوغو بشارع الشيخ الربحي. يعلن المختبر فتحه على مدار الساعة مع توقيت منفصل لأخذ العينات دون موعد.",
+        "Laboratoire Victor Hugo es un laboratorio de análisis médicos dirigido por el Dr. Adil Rabi en el local 3 del centro de negocios Victor Hugo, avenida Cheikh Rabhi. Anuncia apertura permanente, con horario diferenciado para la toma de muestras sin cita."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Analyses et visite",
+            "Tests and visits",
+            "التحاليل والزيارة",
+            "Análisis y visita"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Domaines d’examen",
+                "Testing disciplines",
+                "مجالات الفحوصات",
+                "Áreas de análisis"
+              ],
+              "text": [
+                "Le catalogue comprend notamment hématologie, biochimie, hémostase, immuno-sérologie, microbiologie et biologie spécialisée. Des bilans pour entreprises sont également présentés. La nature du prélèvement, la préparation et le délai varient selon l'examen prescrit.",
+                "The catalog includes hematology, biochemistry, coagulation, immunoserology, microbiology and specialized laboratory testing. The laboratory also lists testing programs for businesses. Sample requirements, preparation and turnaround vary by prescribed test.",
+                "يشمل الكتالوج تحاليل الدم والكيمياء الحيوية وتخثر الدم والمناعة والمصليات والأحياء الدقيقة والتحاليل المتخصصة. يعرض المختبر أيضًا فحوصات للمقاولات. تختلف نوعية العينة والتحضير والأجل بحسب التحليل الموصوف.",
+                "El catálogo incluye hematología, bioquímica, coagulación, inmunoserología, microbiología y análisis especializados. También presenta programas de análisis para empresas. La muestra, preparación y plazo varían según la prueba prescrita."
+              ]
+            },
+            {
+              "title": [
+                "Accueil et prélèvements",
+                "Reception and sample collection",
+                "الاستقبال وأخذ العينات",
+                "Recepción y toma de muestras"
+              ],
+              "text": [
+                "Le laboratoire annonce une ouverture 24 h/24 et 7 j/7 ; les prélèvements sans rendez-vous se font de 7 h 30 à 22 h chaque jour. En dehors de ce créneau, contactez le laboratoire avant de vous déplacer. Les prélèvements à domicile ou en entreprise se demandent sur rendez-vous.",
+                "The laboratory advertises opening 24/7, with walk-in sample collection from 7:30 AM to 10 PM daily. Contact the laboratory before visiting outside that window. Home or workplace sample collection requires an appointment.",
+                "يعلن المختبر فتحه على مدار الساعة وطوال الأسبوع. أخذ العينات دون موعد يوميًا من 07:30 إلى 22:00. خارج هذا التوقيت تواصل مع المختبر قبل التنقل. يؤخذ الموعد للعينات بالمنزل أو مقر العمل.",
+                "El laboratorio anuncia apertura 24/7; la toma de muestras sin cita se realiza diariamente de 07:30 a 22:00. Fuera de ese horario, contacte con el laboratorio antes de acudir. Las muestras a domicilio o en el trabajo requieren cita."
+              ]
+            },
+            {
+              "title": [
+                "Documents et résultat",
+                "Documents and results",
+                "الوثائق والنتائج",
+                "Documentos y resultados"
+              ],
+              "text": [
+                "Préparez l’ordonnance et les pièces demandées par l’établissement. Les résultats peuvent être communiqués par e-mail selon l’examen ; vérifiez le mode et le délai de remise directement. L’adresse actuelle est le centre d’affaires Victor Hugo, et non l’ancien immeuble indiqué par certains annuaires.",
+                "Prepare the prescription and documents requested by the laboratory. Results may be sent by email depending on the test; confirm the method and timing directly. The current address is the Victor Hugo business center, not the older building in some directories.",
+                "جهز الوصفة الطبية والوثائق المطلوبة. يمكن إرسال النتائج بالبريد الإلكتروني حسب التحليل؛ تحقق من طريقة وأجل التسليم مباشرة. العنوان الحالي هو مركز أعمال فيكتور هوغو وليس المبنى القديم الذي يظهر في بعض الدلائل.",
+                "Prepare la prescripción y los documentos solicitados por el laboratorio. Los resultados pueden enviarse por correo electrónico según la prueba; confirme la modalidad y el plazo. La dirección actual es el centro de negocios Victor Hugo, no el antiguo edificio de algunos directorios."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Laboratoire Victor Hugo est un laboratoire de biologie médicale dirigé par le Dr Adil Rabi, au local 3 du centre d’affaires Victor Hugo avenue Cheikh Rabhi. L’établissement annonce une ouverture permanente, avec des horaires distincts pour les prélèvements sans rendez-vous.",
+      "Laboratoire Victor Hugo is a medical testing laboratory directed by Dr Adil Rabi at unit 3 of the Victor Hugo business center on Avenue Cheikh Rabhi. The laboratory advertises round-the-clock opening, with separate hours for routine walk-in sample collection.",
+      "مختبر فيكتور هوغو مختبر للتحاليل الطبية يديره الدكتور عادل ربيع بالمحل 3 من مركز الأعمال فيكتور هوغو بشارع الشيخ الربحي. يعلن المختبر فتحه على مدار الساعة مع توقيت منفصل لأخذ العينات دون موعد.",
+      "Laboratoire Victor Hugo es un laboratorio de análisis médicos dirigido por el Dr. Adil Rabi en el local 3 del centro de negocios Victor Hugo, avenida Cheikh Rabhi. Anuncia apertura permanente, con horario diferenciado para la toma de muestras sin cita."
+    ]
   },
   {
     "name": "Hôtel Almas",
