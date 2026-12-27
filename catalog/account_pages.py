@@ -40,7 +40,7 @@ def build(OUT,ORIGIN,read,write,indexed):
                 contact=CONTACT[other]
                 s=s.replace(f'href="{contact}" hreflang="{other}"',f'href="{paths[k]}" hreflang="{other}"')
             s=s.replace('</head>','<link rel="stylesheet" href="/assets/community-impact.css?v=1"></head>',1)
-            s=s.replace('</body>','<script src="/assets/review-experience.js?v=impact1" defer></script><script src="/assets/community-impact.js?v=1" defer></script><script src="/assets/account-portal.js?v=7" defer></script></body>',1)
+            s=s.replace('</body>','<script src="/assets/review-experience.js?v=impact1" defer></script><script src="/assets/community-impact.js?v=1" defer></script><script src="/assets/account-portal.js?v=8" defer></script></body>',1)
             if k=='business':
                 s=re.sub(r'(/assets/community\.js)(?:\?[^"\']*)?',r'\1?v=business7',s)
             write(route,s)

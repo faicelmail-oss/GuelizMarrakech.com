@@ -29,7 +29,10 @@ app.config.update(SECRET_KEY=SECRET,SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_
 Image.MAX_IMAGE_PIXELS=24_000_000
 def slug(s):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
 PLACES={slug(x['name']):x['name'] for x in json.loads((ROOT/'catalog/establishments.json').read_text())}
+from private_business_demo import SLUG as DEMO_SLUG, NAME as DEMO_NAME, RECORD as DEMO_RECORD, active as demo_active, install as install_demo
+PLACES[DEMO_SLUG]=DEMO_NAME
 def db():return psycopg.connect(URL,row_factory=dict_row)
+install_demo(app,db)
 SCHEMA="""
 CREATE TABLE IF NOT EXISTS member (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,email text UNIQUE NOT NULL, name text NOT NULL,password text NOT NULL, verified boolean NOT NULL DEFAULT false,created timestamptz NOT NULL DEFAULT now());
 ALTER TABLE member ALTER COLUMN email DROP NOT NULL;
@@ -183,7 +186,9 @@ def new_recovery():
 def recovery_digest(code):
  return hmac.new(SECRET.encode(),code.encode(),hashlib.sha256).hexdigest()
 def login_member(m,code=None):
+ demo_access=session.get('private_business_demo') if demo_active() else None
  session.clear();session.permanent=True;session['uid']=m['id'];session['version']=m['session_version']
+ if demo_access:session['private_business_demo']=demo_access
  response={'user':public_user(m),'csrf':csrf()}
  if code:response['recoveryCode']=code
  return jsonify(response)
@@ -517,7 +522,7 @@ def mod_photo(pid):
 install_member_contributions(app, db, protected, fail, rate, PLACES)
 install_owner_claims(app, db, PLACES, csrf, rate, member, is_moderator, SITE, REGISTRATION, MODE)
 install_owner_workspace(app, db, PLACES,
-    {slug(x['name']):x for x in json.loads((ROOT/'catalog/establishments.json').read_text())},
+    {**{slug(x['name']):x for x in json.loads((ROOT/'catalog/establishments.json').read_text())},DEMO_SLUG:DEMO_RECORD},
     csrf, rate, member, SITE, REGISTRATION)
 
 install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, SITE, public_member=member, impact_secret=SECRET)

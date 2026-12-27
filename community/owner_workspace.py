@@ -7,6 +7,7 @@ from datetime import date
 from urllib.parse import urlsplit,urlencode
 from flask import abort,request,jsonify,render_template_string
 from photo_storage import optimize,store_business,PhotoError
+from private_business_demo import SLUG as DEMO_SLUG, PREVIEW as DEMO_PREVIEW, active as demo_active
 
 SCHEMA="""
 CREATE TABLE IF NOT EXISTS owner_structured_proposals (
@@ -162,9 +163,9 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         return lang if lang in LANGS else 'fr'
     public=PUBLIC
     def profile_url(slug,lang):
-        return public+LEGACY[lang]+slug+'/'
+        return public+DEMO_PREVIEW if slug==DEMO_SLUG else public+LEGACY[lang]+slug+'/'
     def claim_url(slug,lang):
-        return '/owner/'+slug+'?'+urlencode({'lang':lang,'return':LEGACY[lang]+slug+'/','site':public})
+        return '/owner/'+slug+'?'+urlencode({'lang':lang,'return':DEMO_PREVIEW if slug==DEMO_SLUG else LEGACY[lang]+slug+'/','site':public})
     def workspace_url(slug,lang):
         return '/owner/workspace?'+urlencode({'lang':lang,'place':slug})
     def business(slug,lang):
@@ -180,7 +181,7 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         with db() as c:
             own=c.execute("SELECT place FROM owner_claims WHERE member_id=%s AND status='approved' ORDER BY place",(m['id'],)).fetchall()
             claims=c.execute("SELECT place,status FROM owner_claims WHERE member_id=%s ORDER BY updated DESC LIMIT 50",(m['id'],)).fetchall()
-        return [business(x['place'],lang) for x in own if x['place'] in places],[{'slug':x['place'],'name':places[x['place']],'status':x['status'],'manage_url':claim_url(x['place'],lang)} for x in claims if x['place'] in places]
+        return [business(x['place'],lang) for x in own if x['place'] in places and (x['place']!=DEMO_SLUG or demo_active())],[{'slug':x['place'],'name':places[x['place']],'status':x['status'],'manage_url':claim_url(x['place'],lang),'profile_url':profile_url(x['place'],lang)} for x in claims if x['place'] in places and (x['place']!=DEMO_SLUG or demo_active())]
     def detail_for(c,claim,slug,lang):
         rows=c.execute("SELECT p.id,p.kind,p.body,p.status,p.created,p.updated,s.kind structured_kind,s.payload FROM owner_proposals p LEFT JOIN owner_structured_proposals s ON s.proposal_id=p.id WHERE p.claim_id=%s ORDER BY p.created DESC,p.id DESC LIMIT 100",(claim['id'],)).fetchall()
         proposals=[]
