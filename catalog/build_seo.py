@@ -17,6 +17,7 @@ from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filte
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
 from retail_profiles import schema as retail_schema, enrich as enrich_retail_profile
 from editorial_profile import enrich as enrich_editorial_profile
+from restaurant_dining_details import has as has_dining_details, render as render_dining_details, apply_schema as dining_schema
 from visitor_profiles import build as build_visitor_profiles
 build_visitor_profiles()
 data=json.loads((ROOT/'catalog/establishments.json').read_text())
@@ -221,8 +222,9 @@ for j in range(4):
     business.setdefault('containedInPlace',{'@id':ORIGIN+'/#gueliz'})
    structured(business,d,j)
    if d.get("editorialProfile",{}).get("about"):business["description"]=d["editorialProfile"]["about"][j]
-   offering_schema(business,d,j)
+   if not (has_dining_details(d) and OFFERINGS.get(d['slug'],{}).get('kind')=='menu'):offering_schema(business,d,j)
    retail_schema(business,d,j)
+   dining_schema(business,d,j)
   s=setgraph(s,g)
   # New sections remain within the existing established-profile content column.
   additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)+linked_venue_section(d,j,data,new)
@@ -232,7 +234,7 @@ for j in range(4):
    if m:s=s[:m.end()]+additions+s[m.end():]
    else:s=s.replace('</main>',additions+'</main>',1)
   # Original, selected product/room facts belong on the establishment profile, not the category.
-  catalogue=offering_section(d,j,data,new)
+  catalogue='' if has_dining_details(d) and OFFERINGS.get(d['slug'],{}).get('kind')=='menu' else offering_section(d,j,data,new)
   if catalogue:
    m=re.search(r'<section\b[^>]*id="about"[^>]*>.*?</section>',s,re.S)
    if m:s=s[:m.end()]+catalogue+s[m.end():]
@@ -255,6 +257,7 @@ for j in range(4):
    s=re.sub(r'<h3>([^<]+)</h3>(?=<dl class="detail-list"><div class="detail-row"><dt>\1</dt>)','',s,count=1)
   s=enrich_retail_profile(s,d,j)
   s=enrich_editorial_profile(s,d,j)
+  s=render_dining_details(s,d,j)
   s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;

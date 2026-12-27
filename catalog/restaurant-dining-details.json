@@ -1,0 +1,435 @@
+{
+  "spicy-asian-kitchen": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://www.spicyasiankitchen.com/menu.pdf",
+    "dishes": [
+      {
+        "name": [
+          "Tom yum aux fruits de mer",
+          "Seafood tom yum",
+          "شوربة توم يام بفواكه البحر",
+          "Tom yum de marisco"
+        ],
+        "description": [
+          "Soupe thaïlandaise épicée et aromatique, préparée ici avec des fruits de mer, de la citronnelle et du galanga.",
+          "A spicy, fragrant Thai soup; this version combines seafood with lemongrass and galangal.",
+          "شوربة تايلاندية حارة وعطرية، تحضَّر هنا بفواكه البحر وعشبة الليمون والخولنجان.",
+          "Sopa tailandesa picante y aromática, preparada aquí con marisco, hierba limón y galanga."
+        ]
+      },
+      {
+        "name": [
+          "Pad thaï au poulet",
+          "Chicken pad Thai",
+          "باد تاي بالدجاج",
+          "Pad thai de pollo"
+        ],
+        "description": [
+          "Nouilles de riz sautées au wok, avec du poulet, de l’œuf, des légumes, des cacahuètes et du tamarin.",
+          "Wok-fried rice noodles with chicken, egg, vegetables, peanuts and tamarind.",
+          "نودلز الأرز مقلية في الووك مع الدجاج والبيض والخضر والفول السوداني والتمر الهندي.",
+          "Fideos de arroz salteados al wok con pollo, huevo, verduras, cacahuetes y tamarindo."
+        ]
+      },
+      {
+        "name": [
+          "Curry vert au poulet",
+          "Chicken green curry",
+          "كاري أخضر بالدجاج",
+          "Curry verde de pollo"
+        ],
+        "description": [
+          "Curry thaï relevé au lait de coco, parfumé de basilic, avec des pousses de bambou.",
+          "A spicy Thai coconut curry with basil and bamboo shoots.",
+          "كاري تايلاندي حار بحليب جوز الهند والريحان وبراعم الخيزران.",
+          "Curry tailandés picante con leche de coco, albahaca y brotes de bambú."
+        ]
+      },
+      {
+        "name": [
+          "Gyoza aux légumes",
+          "Vegetable gyoza",
+          "غيوزا بالخضر",
+          "Gyozas de verduras"
+        ],
+        "description": [
+          "Petits raviolis asiatiques farcis aux légumes, proposés dans la rubrique des spécialités vapeur.",
+          "Small vegetable-filled dumplings listed among the restaurant’s steamed specialties.",
+          "فطائر آسيوية صغيرة محشوة بالخضر، مدرجة ضمن الأطباق المطهية على البخار.",
+          "Pequeñas empanadillas asiáticas rellenas de verduras, incluidas en las especialidades al vapor."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Allergies et régimes",
+          "Allergies and dietary needs",
+          "الحساسية والأنظمة الغذائية",
+          "Alergias y dietas"
+        ],
+        "text": [
+          "La carte indique notamment des cacahuètes, œufs, soja, poissons et fruits de mer. Une option végétarienne ne garantit pas l’absence d’allergènes ou de sauces d’origine animale : précisez vos besoins à l’équipe.",
+          "The menu lists peanuts, eggs, soy, fish and seafood in various dishes. A vegetarian option does not guarantee absence of allergens or animal-based sauces; discuss specific requirements with staff.",
+          "تذكر القائمة الفول السوداني والبيض والصويا والأسماك وفواكه البحر في أطباق مختلفة. وجود خيار نباتي لا يضمن خلوه من مسببات الحساسية أو الصلصات الحيوانية؛ وضّح احتياجاتك للفريق.",
+          "La carta menciona cacahuetes, huevo, soja, pescado y marisco en distintos platos. Una opción vegetariana no garantiza la ausencia de alérgenos o salsas de origen animal; coméntalo con el personal."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Stationnement à proximité",
+          "Nearby parking",
+          "موقف سيارات قريب",
+          "Aparcamiento cercano"
+        ],
+        "text": [
+          "Le parking souterrain payant du Carré Eden est une option dans le quartier. Il ne s’agit pas d’un parking réservé au restaurant.",
+          "Carré Eden’s paid underground parking is an option in the neighborhood; it is not reserved for restaurant guests.",
+          "يتوفر موقف سيارات مؤدى عنه تحت مركز كاري إيدن في الحي، وليس موقفاً خاصاً بالزبائن.",
+          "El aparcamiento subterráneo de pago de Carré Eden es una opción en el barrio; no está reservado a clientes del restaurante."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "sources": [
+      "https://www.spicyasiankitchen.com/menu.pdf",
+      "https://www.spicyasiankitchen.com/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d13820698-Reviews-SPICY_Asian_Kitchen-Marrakech_Marrakech_Safi.html",
+      "https://restaurantguru.com/SPICY-Asian-Kitchen-Marrakesh",
+      "https://carreedenshoppingcenter.ma/parking/"
+    ],
+    "reviewNotes": "Multiple visitors identify pad Thai, tom yum and curries (official menu confirms). Parking at restaurant itself not verified; local mall official parking, no rate listed. Wheelchair entrance reported in directory but not independent confirmation of access/toilets."
+  },
+  "restaurant-chez-fatima": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://restaurantchezfatima.com/menu/",
+    "dishes": [
+      {
+        "name": [
+          "Zaalouk",
+          "Zaalouk",
+          "الزعلوك",
+          "Zaalouk"
+        ],
+        "description": [
+          "Préparation marocaine d’aubergines ; chez Fatima, elles sont grillées et assaisonnées d’ail et d’huile d’olive.",
+          "A Moroccan eggplant preparation; Chez Fatima's menu describes grilled eggplant seasoned with garlic and olive oil.",
+          "الزعلوك طبق مغربي من الباذنجان؛ وتقدمه فاطمة مشوياً ومتبلًا بالثوم وزيت الزيتون.",
+          "Preparación marroquí de berenjena; la carta describe berenjena asada con ajo y aceite de oliva."
+        ]
+      },
+      {
+        "name": [
+          "Tajine de kefta aux œufs",
+          "Kefta tagine with eggs",
+          "طاجين الكفتة بالبيض",
+          "Tajín de kefta con huevos"
+        ],
+        "description": [
+          "Un tajine, plat mijoté dans un récipient en terre, ici composé de boulettes de bœuf haché et d’œufs.",
+          "A tagine is a slow-cooked Moroccan dish traditionally made in an earthenware vessel; this version features ground beef meatballs and eggs.",
+          "الطاجين طبق مغربي يُطهى على نار هادئة في إناء فخاري؛ وهذه النسخة تتكون من كرات اللحم البقري والبيض.",
+          "El tajín es un plato marroquí de cocción lenta en recipiente de barro; esta versión lleva albóndigas de ternera y huevos."
+        ]
+      },
+      {
+        "name": [
+          "Seffa medfouna au poulet",
+          "Chicken seffa medfouna",
+          "السفة المدفونة بالدجاج",
+          "Seffa medfouna con pollo"
+        ],
+        "description": [
+          "Vermicelles sucrés-salés servis avec du poulet effiloché. La carte mentionne raisins secs, amandes, abricots, cacahuètes et cannelle.",
+          "A sweet-savory Moroccan vermicelli dish with shredded chicken; the menu lists raisins, almonds, apricots, peanuts and cinnamon.",
+          "طبق مغربي يجمع الحلو والمالح، من الشعرية والدجاج المفتت، ويذكر في القائمة الزبيب واللوز والمشمش والفول السوداني والقرفة.",
+          "Plato marroquí agridulce de fideos finos con pollo desmenuzado; la carta indica pasas, almendras, albaricoques, cacahuetes y canela."
+        ]
+      },
+      {
+        "name": [
+          "Tanjia marrakchia",
+          "Marrakech-style tanjia",
+          "الطنجية المراكشية",
+          "Tanjia de Marrakech"
+        ],
+        "description": [
+          "Spécialité de Marrakech traditionnellement composée de viande mijotée longtemps dans une jarre en terre cuite. La carte la présente en version classique.",
+          "A Marrakech specialty traditionally made by slow-cooking meat in an earthenware jar; the restaurant lists its classic version.",
+          "طبق مراكشي تقليدي يُطهى فيه اللحم لساعات داخل إناء فخاري خاص، وتعرض القائمة الطنجية الكلاسيكية.",
+          "Especialidad de Marrakech que tradicionalmente consiste en carne cocida lentamente en una jarra de barro; la carta ofrece la versión clásica."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Choix végétariens",
+          "Vegetarian choices",
+          "خيارات نباتية",
+          "Opciones vegetarianas"
+        ],
+        "text": [
+          "Le tajine de légumes, la seffa végétarienne et les briouates végétariennes sont identifiés sur la carte. La seffa peut contenir des fruits à coque et des cacahuètes.",
+          "The menu identifies a vegetable tagine, vegetarian seffa and vegetarian briouats. Seffa can contain tree nuts and peanuts.",
+          "تشير القائمة إلى طاجين الخضر والسفة والبريوات النباتية. وقد تحتوي السفة على المكسرات والفول السوداني.",
+          "La carta identifica un tajín de verduras, seffa vegetariana y briouats vegetarianos. La seffa puede contener frutos de cáscara y cacahuetes."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Couscous du vendredi",
+          "Friday couscous",
+          "كسكس الجمعة",
+          "Cuscús del viernes"
+        ],
+        "text": [
+          "La carte indique le couscous traditionnel le vendredi jusqu’à 16 h, en version végétarienne ou avec poulet ou bœuf.",
+          "The published menu lists traditional couscous on Fridays until 4 PM, in vegetarian, chicken or beef versions.",
+          "تذكر القائمة تقديم الكسكس التقليدي يوم الجمعة حتى الرابعة عصراً، بخيارات نباتية أو بالدجاج أو اللحم البقري.",
+          "La carta indica cuscús tradicional los viernes hasta las 16:00, en versión vegetariana, de pollo o de ternera."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "sources": [
+      "https://restaurantchezfatima.com/menu/",
+      "https://restaurantchezfatima.com/wp-content/uploads/2026/07/Menu-Chez-Fatima-Montage-Fr-View-images-1-scaled.jpg",
+      "https://restaurantguru.com/Chez-Fatima-Marrakesh",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d26322423-Reviews-Restaurant_Chez_Fatima-Marrakech_Marrakech_Safi.html",
+      "https://wanderlog.com/place/details/9668292/restaurant-chez-fatima-gastronomie-marocaine-et-internationale-restaurant-marocain-marrakech"
+    ],
+    "reviewNotes": "Multiple public reviews mention tanjia, tagine and traditional dishes; menu image directly confirms. Parking reports vary and no operator accessibility confirmation, omitted."
+  },
+  "la-trattoria": {
+    "checked": "2026-12-27",
+    "menuDate": "2026-06-07",
+    "menuUrl": "https://www.latrattoriamarrakech.com/our-menu/",
+    "dishes": [
+      {
+        "name": [
+          "Spaghetti al limone",
+          "Spaghetti al limone",
+          "سباغيتي بالليمون",
+          "Espaguetis al limone"
+        ],
+        "description": [
+          "Pâtes au citron de la ferme du restaurant, avec safran, basilic, pecorino et poivre.",
+          "Spaghetti with lemon from the restaurant's farm, saffron, basil, pecorino cheese and pepper.",
+          "سباغيتي بليمون مزرعة المطعم والزعفران والريحان وجبن البيكورينو والفلفل.",
+          "Espaguetis con limón de la granja del restaurante, azafrán, albahaca, queso pecorino y pimienta."
+        ]
+      },
+      {
+        "name": [
+          "Raviolis ricotta-épinards",
+          "Ricotta and spinach ravioli",
+          "رافيولي بالريكوتا والسبانخ",
+          "Raviolis de ricotta y espinacas"
+        ],
+        "description": [
+          "Pâtes farcies de ricotta et d’épinards, faites maison et accompagnées de Grana Padano.",
+          "House-made filled pasta with ricotta and spinach, finished with Grana Padano cheese.",
+          "معكرونة محشوة بالريكوتا والسبانخ، مصنوعة في المطعم، مع جبن غرانا بادانو.",
+          "Pasta rellena casera de ricotta y espinacas, acompañada de queso Grana Padano."
+        ]
+      },
+      {
+        "name": [
+          "Risotto au safran et Saint-Jacques",
+          "Saffron and scallop risotto",
+          "ريزوتو بالزعفران والمحار",
+          "Risotto de azafrán y vieiras"
+        ],
+        "description": [
+          "Riz italien crémeux, préparé avec du safran de la vallée de l’Ourika, des Saint-Jacques et une émulsion tomate-parmesan.",
+          "Creamy Italian rice with saffron from the Ourika Valley, scallops and a light tomato-Parmesan foam.",
+          "أرز إيطالي كريمي بزعفران وادي أوريكا ومحار سان جاك ورغوة الطماطم والبارميزان.",
+          "Arroz italiano cremoso con azafrán del valle del Ourika, vieiras y una espuma ligera de tomate y parmesano."
+        ]
+      },
+      {
+        "name": [
+          "Tiramisù maison",
+          "House tiramisù",
+          "تيراميسو",
+          "Tiramisú de la casa"
+        ],
+        "description": [
+          "Dessert italien associant biscuits à l’espresso, mascarpone et cacao.",
+          "Italian dessert combining espresso-soaked biscuits, mascarpone and cocoa.",
+          "حلوى إيطالية تجمع البسكويت بقهوة الإسبريسو وجبن الماسكاربوني والكاكاو.",
+          "Postre italiano con bizcochos empapados en espresso, mascarpone y cacao."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Stationnement et voiturier",
+          "Parking and valet",
+          "موقف السيارات وخدمة الركن",
+          "Aparcamiento y aparcacoches"
+        ],
+        "text": [
+          "Le service voiturier à l’entrée est mentionné par plusieurs clients et confirmé dans une réponse du restaurant. Les conditions et frais éventuels peuvent varier.",
+          "Several visitors mention valet service at the entrance, and the restaurant confirmed it in a public reply. Availability and any charges may vary.",
+          "ذكر عدة زبائن خدمة ركن السيارات عند المدخل وأكدها المطعم في رد علني. قد تتغير شروط الخدمة وأي رسوم مرتبطة بها.",
+          "Varios visitantes mencionan el aparcacoches en la entrada y el restaurante lo confirmó en una respuesta pública. La disponibilidad y los posibles gastos pueden variar."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Service voiturier",
+          "Valet parking",
+          "خدمة ركن السيارات",
+          "Servicio de aparcacoches"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Régimes alimentaires",
+          "Dietary choices",
+          "الأنظمة الغذائية",
+          "Opciones alimentarias"
+        ],
+        "text": [
+          "La carte identifie certaines options végétariennes et sans gluten et mentionne les préparations contenant du porc ou de l’alcool. Pour les allergies, vérifiez directement les ingrédients et les risques de contact croisé.",
+          "The menu labels some vegetarian and gluten-free choices and identifies dishes containing pork or alcohol. For allergies, confirm ingredients and cross-contact risks directly with staff.",
+          "تحدد القائمة بعض الخيارات النباتية والخالية من الغلوتين، وتشير إلى الأطباق التي تحتوي على لحم الخنزير أو الكحول. عند وجود حساسية، تحقق مباشرة مع الفريق من المكونات واحتمال التلامس المتبادل.",
+          "La carta identifica algunas opciones vegetarianas y sin gluten e indica los platos con cerdo o alcohol. Para alergias, confirma los ingredientes y el riesgo de contacto cruzado directamente con el personal."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "sources": [
+      "https://www.latrattoriamarrakech.com/our-menu/",
+      "https://www.latrattoriamarrakech.com/fr/nos-menus/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d1097835-Reviews-La_Trattoria_Marrakechhy-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.ca/Restaurant_Review-g293734-d1097835-Reviews-or150-La_Trattoria_Marrakechhy-Marrakech_Marrakech_Safi.html",
+      "https://www.leguide-marrakech.com/en/restaurants/la-trattoria",
+      "https://www.petitfute.co.uk/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1036-cuisine-mediterraneenne/c82-restaurant-italien/1597890-la-trattoria.html"
+    ],
+    "reviewNotes": "Valet confirmed in restaurant public response; recurring mentions by two different reviewers and independent guide. No fee/free status established; wheelchair details not primary-confirmed."
+  },
+  "grand-cafe-de-la-poste": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://www.grandcafedelaposte.restaurant/menu/",
+    "dishes": [
+      {
+        "name": [
+          "Burrata maison",
+          "House-made burrata",
+          "بورّاتا محضّرة في المطعم",
+          "Burrata casera"
+        ],
+        "description": [
+          "Fromage italien frais à cœur crémeux, accompagné ici de tomates marinées et d’un pesto de pistache.",
+          "Fresh Italian cheese with a creamy center, served here with marinated tomatoes and pistachio pesto.",
+          "جبن إيطالي طازج بقلب كريمي يقدم هنا مع الطماطم المتبلة وبيستو الفستق.",
+          "Queso italiano fresco de interior cremoso, aquí acompañado de tomates marinados y pesto de pistacho."
+        ]
+      },
+      {
+        "name": [
+          "Foie gras en terrine",
+          "Foie gras terrine",
+          "تيرين الفوا غرا",
+          "Terrina de foie gras"
+        ],
+        "description": [
+          "Entrée classique de brasserie, associant foie gras, confit de figues et brioche.",
+          "A classic brasserie starter with foie gras, fig confit and brioche.",
+          "مقبلات فرنسية تقليدية من الفوا غرا مع مربى التين وخبز البريوش.",
+          "Entrante clásico de brasserie con foie gras, confitura de higos y brioche."
+        ]
+      },
+      {
+        "name": [
+          "Rosbeef et purée",
+          "Roast beef and mashed potatoes",
+          "روست بيف وبطاطا مهروسة",
+          "Rosbif con puré de patatas"
+        ],
+        "description": [
+          "Bœuf rôti tranché servi avec une purée de pommes de terre, dans l’esprit d’une brasserie française.",
+          "Sliced roast beef served with mashed potatoes, in traditional French brasserie style.",
+          "لحم بقري مشوي ومقطع يقدم مع البطاطا المهروسة على طريقة المطاعم الفرنسية التقليدية.",
+          "Ternera asada en lonchas con puré de patatas, al estilo tradicional de una brasserie francesa."
+        ]
+      },
+      {
+        "name": [
+          "Soufflé au Grand Marnier",
+          "Grand Marnier soufflé",
+          "سوفليه بغران مارنييه",
+          "Suflé al Grand Marnier"
+        ],
+        "description": [
+          "Dessert chaud et aérien, parfumé à la liqueur d’orange Grand Marnier, qui contient de l’alcool.",
+          "A warm, airy French dessert flavored with Grand Marnier orange liqueur, which contains alcohol.",
+          "حلوى فرنسية خفيفة تقدم ساخنة ومنكهة بمشروب غران مارنييه البرتقالي الذي يحتوي على الكحول.",
+          "Postre francés caliente y ligero aromatizado con licor de naranja Grand Marnier, que contiene alcohol."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Sans gluten et allergies",
+          "Gluten-free options and allergies",
+          "خيارات دون غلوتين والحساسية",
+          "Sin gluten y alergias"
+        ],
+        "text": [
+          "Le restaurant propose du pain et des pâtes sans gluten sur demande. Il précise cependant que sa cuisine manipule plusieurs allergènes et ne garantit pas l’absence de traces : signalez toute allergie au moment de réserver ou commander.",
+          "The restaurant offers gluten-free bread and pasta on request. It also states that the kitchen handles multiple allergens and cannot guarantee absence of traces; disclose allergies when reserving or ordering.",
+          "يوفر المطعم خبزاً ومعكرونة دون غلوتين عند الطلب، لكنه يوضح أن المطبخ يتعامل مع مسببات حساسية مختلفة ولا يضمن غياب آثارها. أخبر الفريق بأي حساسية عند الحجز أو الطلب.",
+          "El restaurante ofrece pan y pasta sin gluten bajo petición, pero advierte de que su cocina manipula varios alérgenos y no garantiza la ausencia de trazas. Comunica cualquier alergia al reservar o pedir."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Mobilité",
+          "Mobility",
+          "سهولة التنقل",
+          "Movilidad"
+        ],
+        "text": [
+          "Le salon se trouve à l’étage, la terrasse et la brasserie constituent d’autres espaces. L’accès sans marche et les sanitaires adaptés n’ont pas été confirmés ; précisez vos besoins pour choisir l’espace approprié.",
+          "The lounge is upstairs, with terrace and brasserie seating in other spaces. Step-free access and accessible restrooms are not confirmed; specify your needs when choosing seating.",
+          "تقع الصالة في الطابق العلوي، وتوجد جلسات أخرى في التراس والبراسري. لم يتأكد الوصول دون درجات أو توفر مرافق صحية مهيأة؛ وضّح احتياجاتك عند اختيار مكان الجلوس.",
+          "El salón está en la planta superior; hay también terraza y brasserie. No se ha confirmado el acceso sin escalones ni los aseos adaptados; indica tus necesidades al elegir mesa."
+        ],
+        "basis": "uncertain"
+      },
+      {
+        "label": [
+          "Parking à proximité",
+          "Nearby parking",
+          "موقف سيارات قريب",
+          "Aparcamiento cercano"
+        ],
+        "text": [
+          "Carré Eden dispose d’un parking souterrain public payant à quelques rues. Il ne s’agit pas du parking du Grand Café.",
+          "Carré Eden has paid public underground parking a short distance away. It is not the Grand Café’s own parking.",
+          "يتوفر بمركز كاري إيدن موقف عمومي مؤدى عنه تحت الأرض على بعد مسافة قصيرة، وليس موقفاً خاصاً بالمقهى.",
+          "Carré Eden dispone de aparcamiento público subterráneo de pago a poca distancia. No es un aparcamiento propio del Grand Café."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "sources": [
+      "https://www.grandcafedelaposte.restaurant/menu/",
+      "https://www.grandcafedelaposte.restaurant/conditions-generales/",
+      "https://www.grandcafedelaposte.restaurant/espaces/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d1119627-Reviews-Le_Grand_Cafe_de_la_Poste-Marrakech_Marrakech_Safi.html",
+      "https://restaurantguru.com/Grand-Cafe-de-la-Poste-Marrakesh",
+      "https://carreedenshoppingcenter.ma/parking/"
+    ],
+    "reviewNotes": "Accessibility directory/visitor reports conflict; do not mark as wheelchair accessible. Operator confirms upstairs lounge and distinct seating. Multiple reports highlight terrace; official space page corroborates. Nearby commercial public parking, not own."
+  }
+}
