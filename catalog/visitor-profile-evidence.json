@@ -669,11 +669,14 @@
     "maures-eyewear-majorelle": {
       "sources": [
         "https://maureseyewear.com/points-de-vente/",
-        "https://maureseyewear.com/opticien-marrakech/"
+        "https://maureseyewear.com/opticien-marrakech/",
+        "https://maureseyewear.com/qui-sommes-nous/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No clinical diagnoses, health outcomes, unverified credentials, prices, guaranteed stock, discounts or turnaround."
     },
     "alcott-carre-eden": {
       "sources": [
@@ -686,7 +689,10 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official ALCOTT locator and dated opening report at Carré Eden; shared verified shopping center point, not indoor unit."
+      "geo": "Official ALCOTT locator and dated opening report at Carré Eden; shared verified shopping center point, not indoor unit.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing exact branch date and floor already useful; no branch-specific stock, alteration, policies or price. Hold.",
+      "qualityEvidenceLimited": true
     },
     "safe-bag-box-amani": {
       "sources": [
@@ -694,14 +700,18 @@
         "https://safebagbox.com/contact/",
         "https://hotel-amani.com/",
         "https://www.myguidemarrakech.com/fr/hebergement/amani-hotel",
-        "https://mapcarta.com/N4269289489"
+        "https://mapcarta.com/N4269289489",
+        "https://safebagbox.com/location-luggage-storage-in-amani/",
+        "https://safebagbox.com/frequently-asked-questions/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.627031,
         -8.015373
       ],
-      "geo": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates."
+      "geo": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Remove volatile existing price claims; sizes and capacities retained. No guarantees/theft or security claims, no camera/security details."
     },
     "amani-hotel-suites-spa": {
       "sources": [
@@ -709,77 +719,104 @@
         "https://hotel-amani.com/fr/accueil/",
         "https://hotel-amani.com/asian-restaurant/",
         "https://www.myguidemarrakech.com/fr/hebergement/amani-hotel",
-        "https://mapcarta.com/N4269289489"
+        "https://mapcarta.com/N4269289489",
+        "https://hotel-amani.com/home/",
+        "https://www.booking.com/hotel/ma/amani-residence.en-gb.html"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.627031,
         -8.015373
       ],
-      "geo": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates."
+      "geo": "Official hotel and locker branch same address 11 Rue Abou Bakr Seddiq; My Guide named hotel exact address and coordinates 31.627031,-8.015373; OSM named Hotel Amani node 4269289489 corroborates.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Direct hotel site currently 503, existing good hotel profile and room section retained. No secondary-only changes.",
+      "qualityEvidenceLimited": true
     },
     "marcelona": {
       "sources": [
         "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R005.html",
         "https://www.movenpickmarrakech.com/restauration/marcelona/",
-        "https://latribunedemarrakech.com/marcelona-restaurant-espagnol-marrakech/"
+        "https://latribunedemarrakech.com/marcelona-restaurant-espagnol-marrakech/",
+        "https://movenpick.accor.com/fr/hotels/marrakech/B4P6/restaurants/R005.html",
+        "https://www.info-marrakech.com/loisirs/le-marcelona-ne-veut-plus-etre-un-restaurant-dhotel-sa-nouvelle-porte-change-la-donne/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6244222,
         -8.0157307
       ],
-      "geo": "Accor official hotel property coordinates, shared with restaurant property; not precise restaurant entrance."
+      "geo": "Accor official hotel property coordinates, shared with restaurant property; not precise restaurant entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Avoid prices or live happy hour, scheduled performance, chef current claim unless operator current exact; no claims about halal/pork beyond confirmed published menu, keep no unverified food guarantees."
     },
     "33-rue-majorelle": {
       "sources": [
         "https://33ruemajorelle.com/",
         "https://33ruemajorelle.com/collections/33-rue-majorelle",
         "https://33ruemajorelle.com/policies/terms-of-service",
-        "https://mapcarta.com/fr/N14341920003"
+        "https://mapcarta.com/fr/N14341920003",
+        "https://www.timeout.com/morocco/things-to-do/best-shopping-in-marrakech"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.64105,
         -8.0018
       ],
-      "geo": "Named OSM node 14341920003 opposite Jardin Majorelle, consistent with official street address."
+      "geo": "Named OSM node 14341920003 opposite Jardin Majorelle, consistent with official street address.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "User explicitly rejected over-copy and catalog/stock claims. Existing approved profile retained.",
+      "qualityEvidenceLimited": true
     },
     "norya-ayron-gueliz": {
       "sources": [
         "https://www.norya-ayron.com/fr/norya-ayron-boutiques/",
         "https://www.norya-ayron.com/fr/contact-us/",
         "https://www.norya-ayron.com/fr/home/",
-        "https://el-fenn.com/a-walking-guide-to-gueliz-marrakech/"
+        "https://el-fenn.com/a-walking-guide-to-gueliz-marrakech/",
+        "https://www.norya-ayron.com/norya-ayron-boutiques/",
+        "https://www.norya-ayron.com/story/",
+        "https://www.cntravellerme.com/story/marrakech-hotels-restaurants-shops",
+        "https://www.norya-ayron.com/fr/shop/yasmin/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No store-specific fixed hours, inventory, bespoke alteration or sustainability certification, do not claim first-hand access."
     },
     "gontran-cherrier-m-avenue": {
       "sources": [
         "https://gontrancherriermarrakech.com/",
         "https://gontrancherriermarrakech.com/en/menu/",
-        "https://m-avenue.ma/cafes-et-restaurants/gontran-cherrier/"
+        "https://m-avenue.ma/cafes-et-restaurants/gontran-cherrier/",
+        "https://gontrancherriermarrakech.com/wp-content/uploads/2026/10/MENU-A4-GC-2026-7.pdf",
+        "https://gontrancherriermarrakech.com/wp-content/uploads/2025/11/CATALOGUE-GONTRAN-CHERRIER-2509-1.pdf"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
+      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, exact current pastries, delivery guarantees, allergy claims, time or opening hours unconfirmed."
     },
     "latelier-du-clean-m-avenue": {
       "sources": [
         "https://m-avenue.ma/experience-m-avenue-/latelier-du-clean/",
-        "https://m-avenue.ma/plan/"
+        "https://m-avenue.ma/plan/",
+        "https://latelierduclean.com/pressing",
+        "https://latelierduclean.com/presentation"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
+      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No rates, promised turnaround, courier or stain removal results. Company phone covers Marrakech M Avenue and other Marrakech industrial activity; contact label general."
     },
     "longchamp-m-avenue": {
       "sources": [
@@ -793,20 +830,27 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
+      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile distinguishes bags, travel goods, current branch and hours caveat. No branch stock or after-sales promises; add branch email if missing.",
+      "qualityEvidenceLimited": true
     },
     "lacoste-carre-eden": {
       "sources": [
         "https://carreedenshoppingcenter.ma/lacoste/",
         "https://safari.ma/magasins",
-        "https://safari.ma/marque/4-lacoste-homme"
+        "https://safari.ma/marque/4-lacoste-homme",
+        "https://lacoste.ma/magasins"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.63497,
         -8.01142
       ],
-      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Exact phone conflicting, current Safari number distinct and existing contact; no branch-specific stock or services. Existing profile adequate.",
+      "qualityEvidenceLimited": true
     },
     "gant-carre-eden": {
       "sources": [
@@ -819,47 +863,63 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch-specific services or inventory. Current profile warns about differing closing hours; add exact public email only if absent.",
+      "qualityEvidenceLimited": true
     },
     "step-in-carre-eden": {
       "sources": [
         "https://carreedenshoppingcenter.ma/stepin/",
         "https://safari.ma/stores",
-        "https://mapcarta.com/fr/W1265771974"
+        "https://mapcarta.com/fr/W1265771974",
+        "https://safari.ma/magasins",
+        "https://carreedenshoppingcenter.ma/pour-lui/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.63497,
         -8.01142
       ],
-      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Don't promise specific models. Brand website lists Step In number, Lacoste site also shows same number for Lacoste; Safari separately lists Lacoste +212524434630. Maintain current numbers and use mall-hours caveat."
     },
     "hugo-m-avenue": {
       "sources": [
         "https://m-avenue.ma/en/shopping-lifestyle/hugo/",
         "https://www.hugoboss.com/us/hugo-store-2-avenue-de-la-m-nara-marrakech/",
-        "https://safari.ma/stores"
+        "https://safari.ma/stores",
+        "https://www.hugoboss.com/fr/hugo-store-2-avenue-de-la-m-nara-marrakech/",
+        "https://safari.ma/magasins",
+        "https://m-avenue.ma/shopping-lifestyle/hugo/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+      "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Opening times conflict, existing caveat valid. No evidence of branch-specific denim line beyond name, do not claim inventory.",
+      "qualityEvidenceLimited": true
     },
     "maison-fatim-m-avenue": {
       "sources": [
         "https://maisonfatim.com/contact",
         "https://maisonfatim.com/caftan",
         "https://m-avenue.ma/shopping-lifestyle/fatim-haute-couture/",
-        "https://maisonfatim.com/rendez-vous"
+        "https://maisonfatim.com/rendez-vous",
+        "https://maisonfatim.com/apropos"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+      "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No lead time, price, shipping, availability, exclusive materials, awards, quality promises or onsite Marrakech manufacturing."
     },
     "gant-m-avenue": {
       "sources": [
@@ -872,7 +932,10 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No local stock, alterations or service details. Add direct branch email only if not already present.",
+      "qualityEvidenceLimited": true
     },
     "lacoste-m-avenue": {
       "sources": [
@@ -885,7 +948,10 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct source confirming in-store stock, precise local hours or services. Existing content distinguishes location.",
+      "qualityEvidenceLimited": true
     },
     "boss-m-avenue": {
       "sources": [
@@ -897,7 +963,10 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch-specific made-to-measure/alterations, products by gender or availability. Existing profile adequate.",
+      "qualityEvidenceLimited": true
     },
     "urban-jungle-m-avenue": {
       "sources": [
@@ -911,7 +980,10 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Brand categories shown on national webshop do not prove physical branch stock. No direct branch phone. Existing profile adequate, do not pad.",
+      "qualityEvidenceLimited": true
     },
     "diamantine-carre-eden": {
       "sources": [
@@ -924,7 +996,9 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official Carré Eden location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+      "geo": "Official Carré Eden location and brand locator confirm tenant; shared verified center point, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch-specific current stock, tailoring/alteration services or price. Existing telephone and unit retained."
     },
     "cabinet-dentaire-dr-karim-zihri": {
       "sources": [
