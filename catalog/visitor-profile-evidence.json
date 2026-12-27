@@ -2491,6 +2491,97 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Official brand confirms both outlets and womenswear/accessories; M Avenue confirms skincare and advice. No store-level stock, hours or precise brand inventory inferred."
+    },
+    "la-grande-recre-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/shopping-lifestyle/la-grande-recre/",
+        "https://m-avenue.ma/plan/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Mall directory confirms branch but no branch-specific stock, unit or service facts beyond existing. Hold rather than pad.",
+      "qualityEvidenceLimited": true
+    },
+    "mart-studio-marrakech": {
+      "sources": [
+        "https://m-artstudio.ma/",
+        "https://m-artstudio.ma/a-propos/",
+        "https://m-artstudio.ma/inscription/",
+        "https://m-artstudio.ma/pole-creatif/",
+        "https://m-artstudio.ma/contact/",
+        "https://m-artstudio.ma/workshop/",
+        "https://m-artstudio.ma/prestations-artistiques/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Age minimum differs by discipline; reception hours not class schedule. No current specific classes/dates/fees."
+    },
+    "mesa-brasserie-portugaise": {
+      "sources": [
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+        "https://www.pestana.com/content/dam/pestana/pt_pt/destinations/morocco/marrakech/pestana-cr7-marrakech/documents/pestana-cr7-marrakech-mesa-brasserie-portugaise-menu.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official linked regular menu 200 PDF; no prices, menu changes noted. Capacity from operator, not guarantee."
+    },
+    "inverse-by-cr7-marrakech": {
+      "sources": [
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+        "https://www.pestana.com/content/dam/pestana/fr_fr/destinations/morocco/marrakech/pestana-cr7-marrakech/documents/pestana-cr7-marrakech-inverse.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official linked PDF marks vegetarian/vegan collectively, alcohol and pork; do not claim kitchen certification, no guaranteed match broadcasts."
+    },
+    "pestana-cr7-marrakech": {
+      "sources": [
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official room dimensions, 6-adult connected suites and travel restrictions; no reservation guarantee, fees or transport arrangements."
+    },
+    "palais-des-congres-de-marrakech": {
+      "sources": [
+        "https://movenpick.accor.com/fr/hotels/marrakech/B4P6/meetings.html",
+        "https://movenpick.accor.com/fr/hotels/marrakech/B4P6/meetings/S001.html",
+        "https://movenpick.accor.com/fr/hotels/marrakech/B4P6/meetings/S002.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator conflicting Royal ballroom area 754/1754 m² and Ambassadors theater 500/detail seats 432; acknowledge setup-dependent and no guarantee. Ministers 1700 theater published."
+    },
+    "loulous-marrakech": {
+      "sources": [
+        "https://loulousmarrakech.com/",
+        "https://loulousmarrakech.com/menu/",
+        "https://loulousmarrakech.com/contact/",
+        "https://loulousmarrakech.com/the-show/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "French and English show start times differ 8:30 and 9:30; omit fixed time. No dietary certification, prices or holiday terms."
+    },
+    "lardoise-du-marche": {
+      "sources": [
+        "https://ardoise-marrakech.com/",
+        "https://ardoise-marrakech.com/contactez-nous/",
+        "https://ardoise-marrakech.com/brasserie-a-marrakech-gueliz/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile accurately covers seasonal menu, inconsistent footer hours and main dishes. No new stable verified details; no filler.",
+      "qualityEvidenceLimited": true
+    },
+    "la-cuisine-de-mona": {
+      "sources": [
+        "https://www.lacuisinedemona.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official menu link direct 200, selective typical dishes; no copied full menu or prices, no allergy/vegan guarantee."
+    },
+    "royal-tennis-club-de-marrakech": {
+      "sources": [
+        "https://grandprixhassan2.com/contact/",
+        "https://www.frmt.ma/wp-content/uploads/2023/06/Liste-des-clubs-affillies-FRMT_maj2023.pdf",
+        "https://jubopadel.com/worldwide-presence/royal-tennis-club-of-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Tournament contact is not club membership contact; federation list from 2023 insufficient for contemporary membership details. Current tournament belongs in agenda. Existing facility and padel info adequate; hold.",
+      "qualityEvidenceLimited": true
     }
   }
 }

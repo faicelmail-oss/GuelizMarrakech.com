@@ -13211,12 +13211,12 @@
         "El restaurante anuncia horario diario de 11 a 23 y reservas por web o teléfono. Comprueba los precios actuales y disponibilidad en su carta oficial."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "La Cuisine de Mona est un restaurant libanais de quartier, installé dans la résidence Mamoune à Camp El Ghoul. Sa carte réunit mezzés froids et chauds, grillades marinées, plats liba",
-      "La Cuisine de Mona is a neighborhood Lebanese restaurant in the Mamoune residence in Camp El Ghoul. Its menu includes hot and cold mezze, marinated grilled dishes, Lebanese specialti",
-      "مطبخ مونا مطعم لبناني في حي كامب الغول داخل إقامة مأمونة. تجمع قائمته المازة الباردة والساخنة والمشاوي المتبلة والأطباق والحلويات اللبنانية.",
-      "La Cuisine de Mona es un restaurante libanés de barrio en la residencia Mamoune de Camp El Ghoul. Su carta reúne mezze fríos y calientes, carnes marinadas a la parrilla, especialidad"
+      "La Cuisine de Mona est une table libanaise de quartier dans la résidence Mamoune à Camp El Ghoul. Les mezzés chauds et froids, grillades marinées et…",
+      "La Cuisine de Mona is a neighborhood Lebanese restaurant in Résidence Mamoune in Camp El Ghoul. Hot and cold mezze, marinated grilled dishes and Lebanese…",
+      "مطبخ منى اللبناني مطعم في إقامة مامون بحي كامب الغول. تتكون قائمته من المقبلات الساخنة والباردة والمشاوي المتبلة والحلويات اللبنانية، للمشاركة أو لوجبة فردية.",
+      "La Cuisine de Mona es un restaurante libanés de barrio en la residencia Mamoune de Camp El Ghoul. Los mezze calientes y fríos, parrilladas marinadas y…"
     ],
     "reference": "https://www.lacuisinedemona.com/en/",
     "menu": "https://www.lacuisinedemona.com/#menu",
@@ -13227,6 +13227,109 @@
       "reservation",
       "lunch",
       "dinner"
+    ],
+    "editorialProfile": {
+      "about": [
+        "La Cuisine de Mona est une table libanaise de quartier dans la résidence Mamoune à Camp El Ghoul. Les mezzés chauds et froids, grillades marinées et desserts libanais composent une carte pensée pour partager ou pour un repas individuel.",
+        "La Cuisine de Mona is a neighborhood Lebanese restaurant in Résidence Mamoune in Camp El Ghoul. Hot and cold mezze, marinated grilled dishes and Lebanese desserts make up a menu suited to sharing or individual meals.",
+        "مطبخ منى اللبناني مطعم في إقامة مامون بحي كامب الغول. تتكون قائمته من المقبلات الساخنة والباردة والمشاوي المتبلة والحلويات اللبنانية، للمشاركة أو لوجبة فردية.",
+        "La Cuisine de Mona es un restaurante libanés de barrio en la residencia Mamoune de Camp El Ghoul. Los mezze calientes y fríos, parrilladas marinadas y postres libaneses forman una carta para compartir o comer individualmente."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine libanaise",
+            "Lebanese cooking",
+            "المطبخ اللبناني",
+            "Cocina libanesa"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Mezzés froids",
+                "Cold mezze",
+                "المقبلات الباردة",
+                "Mezze fríos"
+              ],
+              "text": [
+                "Houmous, baba ghanouj, taboulé, fattouche, feuilles de vigne au riz et moujaddara aux lentilles et oignons. Plusieurs entrées reposent sur les légumes et les légumineuses.",
+                "Hummus, baba ghanouj, tabbouleh, fattoush, rice-stuffed vine leaves and lentil-and-onion mujaddara. Several starters feature vegetables and legumes.",
+                "حمص وبابا غنوج وتبولة وفتوش وورق عنب محشو بالأرز ومجدرة العدس والبصل. تعتمد عدة مقبلات على الخضر والقطاني.",
+                "Hummus, baba ganoush, tabulé, fattoush, hojas de parra rellenas de arroz y mujaddara de lentejas y cebolla. Varios entrantes se basan en verduras y legumbres."
+              ]
+            },
+            {
+              "title": [
+                "Mezzés chauds et grillades",
+                "Hot mezze and grills",
+                "المقبلات الساخنة والمشاوي",
+                "Mezze calientes y parrilla"
+              ],
+              "text": [
+                "Falafel, fatayer aux épinards et kebbé côtoient le chich taouk (brochettes de poulet marinées), la kafta et le shawarma. Pour finir, mouhallabieh à la fleur d’oranger et pâtisseries libanaises.",
+                "Falafel, spinach fatayer and kibbeh accompany shish tawook (marinated chicken skewers), kafta and shawarma. Desserts include orange blossom muhallabieh and Lebanese pastries.",
+                "فلافل وفطاير السبانخ وكبة إلى جانب شيش طاووق (أسياخ دجاج متبلة) وكفتة وشاورما. من الحلويات المهلبية بماء الزهر والحلويات اللبنانية.",
+                "Falafel, fatayer de espinacas y kibbeh junto a shish tawook (brochetas de pollo marinado), kafta y shawarma. Entre los postres hay muhallabieh de azahar y pastelería libanesa."
+              ],
+              "link": {
+                "url": "https://www.lacuisinedemona.com/",
+                "label": [
+                  "Carte officielle",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Ingrédients et allergies",
+                "Ingredients and allergies",
+                "المكونات والحساسيات",
+                "Ingredientes y alergias"
+              ],
+              "text": [
+                "Les recettes incluent notamment sésame, fruits à coque, blé et produits laitiers selon les plats. Des entrées à base de légumes peuvent convenir à certains régimes ; demandez à l’équipe de confirmer la composition.",
+                "Recipes include sesame, nuts, wheat and dairy depending on the dish. Vegetable-based starters may suit some diets; ask staff to confirm ingredients.",
+                "تشمل الوصفات حسب الطبق السمسم والمكسرات والقمح ومنتجات الحليب. قد تناسب بعض المقبلات النباتية أنظمة غذائية معينة؛ اسأل الفريق للتأكد من المكونات.",
+                "Según el plato, se utilizan sésamo, frutos secos, trigo y lácteos. Los entrantes de verduras pueden adaptarse a ciertas dietas; consulta al personal los ingredientes."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Adresse et service",
+            "Location and service",
+            "العنوان والخدمة",
+            "Dirección y servicio"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Résidence Mamoune 5",
+                "Résidence Mamoune 5",
+                "إقامة مامون 5",
+                "Residencia Mamoune 5"
+              ],
+              "text": [
+                "Local 115B de la résidence Mamoune 5. Service annoncé tous les jours de 11 h à 23 h ; réservations au +212 618 13 79 59.",
+                "Unit 115B in Résidence Mamoune 5. Service is listed daily from 11 AM to 11 PM; reservations at +212 618 13 79 59.",
+                "المحل 115B في إقامة مامون 5. توقيت الخدمة المعلن يوميًا 11:00–23:00؛ الحجوزات على ‎+212 618 13 79 59.",
+                "Local 115B de la residencia Mamoune 5. Servicio anunciado todos los días de 11:00 a 23:00; reservas en +212 618 13 79 59."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "La Cuisine de Mona est une table libanaise de quartier dans la résidence Mamoune à Camp El Ghoul. Les mezzés chauds et froids, grillades marinées et desserts libanais composent une carte pensée pour partager ou pour un repas individuel.",
+      "La Cuisine de Mona is a neighborhood Lebanese restaurant in Résidence Mamoune in Camp El Ghoul. Hot and cold mezze, marinated grilled dishes and Lebanese desserts make up a menu suited to sharing or individual meals.",
+      "مطبخ منى اللبناني مطعم في إقامة مامون بحي كامب الغول. تتكون قائمته من المقبلات الساخنة والباردة والمشاوي المتبلة والحلويات اللبنانية، للمشاركة أو لوجبة فردية.",
+      "La Cuisine de Mona es un restaurante libanés de barrio en la residencia Mamoune de Camp El Ghoul. Los mezze calientes y fríos, parrilladas marinadas y postres libaneses forman una carta para compartir o comer individualmente."
     ]
   },
   {
@@ -13320,12 +13423,12 @@
         "El local recomienda reservar con antelación, especialmente para cenas con espectáculo, grupos y eventos. Comprueba condiciones y precio de las veladas especiales antes de pagar."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Loulou’s Marrakech est un restaurant avec terrasse et dîner-spectacle situé sur le boulevard Mohammed VI à l’Hivernage. Il propose une cuisine marocaine, méditerranéenne et levantine",
-      "Loulou’s Marrakech is a restaurant with terrace seating and dinner entertainment on Boulevard Mohammed VI in Hivernage. Its Moroccan, Mediterranean and Levantine menu is complemented",
-      "لولوز مراكش مطعم بشرفة وعروض عشاء على شارع محمد السادس بالحي الشتوي. يقدم أطباقاً مغربية ومتوسطية ومشرقية مع عروض حية في المساء.",
-      "Loulou’s Marrakech es un restaurante con terraza y cena con espectáculo en el bulevar Mohammed VI, Hivernage. Ofrece cocina marroquí, mediterránea y levantina, con actuaciones en dir"
+      "Loulou’s, sur le boulevard Mohammed VI, associe une table marocaine et levantine à un restaurant de soirée. La terrasse est proposée pour déjeuner ou…",
+      "On Boulevard Mohammed VI, Loulou’s combines Moroccan and Levantine dining with evening entertainment. The terrace offers a quieter lunch or dinner…",
+      "يجمع لولوز في شارع محمد السادس بين المطبخ المغربي والمشرقي وأجواء السهر. تُقترح الشرفة للغداء أو العشاء في أجواء أهدأ، بينما ترافق الموسيقى والعروض خدمة…",
+      "En el bulevar Mohammed VI, Loulou’s combina cocina marroquí y levantina con entretenimiento nocturno. La terraza ofrece un ambiente más tranquilo para…"
     ],
     "reference": "https://loulousmarrakech.com/contact/",
     "menu": "https://loulousmarrakech.com/menu/",
@@ -13345,6 +13448,123 @@
     "discoveryCuisines": [
       "mediterranean",
       "moroccan"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Loulou’s, sur le boulevard Mohammed VI, associe une table marocaine et levantine à un restaurant de soirée. La terrasse est proposée pour déjeuner ou dîner dans une ambiance plus calme, tandis que les animations et la musique rythment le service du soir selon la programmation.",
+        "On Boulevard Mohammed VI, Loulou’s combines Moroccan and Levantine dining with evening entertainment. The terrace offers a quieter lunch or dinner setting, while music and performances accompany evening service according to the program.",
+        "يجمع لولوز في شارع محمد السادس بين المطبخ المغربي والمشرقي وأجواء السهر. تُقترح الشرفة للغداء أو العشاء في أجواء أهدأ، بينما ترافق الموسيقى والعروض خدمة المساء حسب البرنامج.",
+        "En el bulevar Mohammed VI, Loulou’s combina cocina marroquí y levantina con entretenimiento nocturno. La terraza ofrece un ambiente más tranquilo para almorzar o cenar, mientras la música y los espectáculos acompañan la cena según la programación."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et carte",
+            "Cuisine and menu",
+            "المطبخ والقائمة",
+            "Cocina y carta"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Mezzés et cuisine levantine",
+                "Mezze and Levantine cooking",
+                "المقبلات والمطبخ المشرقي",
+                "Mezze y cocina levantina"
+              ],
+              "text": [
+                "Houmous, baba ghanoush, muhammara, falafels et feuilles de vigne, avec du pain pita. La carte propose aussi des entrées chaudes inspirées des traditions marocaines et méditerranéennes.",
+                "Hummus, baba ghanoush, muhammara, falafel and stuffed vine leaves, served with pita. The menu also includes hot starters inspired by Moroccan and Mediterranean traditions.",
+                "حمص وبابا غنوج ومحمرة وفلافل وورق عنب مع خبز البيتا. تضم القائمة أيضًا مقبلات ساخنة تجمع بين التقاليد المغربية والمتوسطية.",
+                "Hummus, baba ganoush, muhammara, falafel y hojas de parra rellenas, con pan pita. También hay entrantes calientes inspirados en tradiciones marroquíes y mediterráneas."
+              ]
+            },
+            {
+              "title": [
+                "Plats marocains et méditerranéens",
+                "Moroccan and Mediterranean mains",
+                "أطباق مغربية ومتوسطية",
+                "Platos marroquíes y mediterráneos"
+              ],
+              "text": [
+                "Parmi les plats figurent tanjia de Marrakech, tajines, couscous, poissons à la chermoula et sayadieh. Le menu comprend également risottos et pâtes ; desserts comme kunafa et m’hancha.",
+                "Dishes include Marrakech tanjia, tagines, couscous, fish with chermoula and sayadieh. The menu also offers risotto and pasta, plus desserts such as kunafa and m’hancha.",
+                "من الأطباق الطنجية المراكشية والطواجن والكسكس والسمك بالشرمولة والصيادية. تشمل القائمة كذلك الريزوتو والمعكرونة وحلويات مثل الكنافة والمحنشة.",
+                "Entre los platos figuran tanjia de Marrakech, tajines, cuscús, pescado con chermoula y sayadieh. También hay risottos y pasta, además de postres como kunafa y m’hancha."
+              ],
+              "link": {
+                "url": "https://loulousmarrakech.com/menu/",
+                "label": [
+                  "Carte officielle",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Choix alimentaires",
+                "Dietary requests",
+                "الخيارات الغذائية",
+                "Opciones alimentarias"
+              ],
+              "text": [
+                "Des options végétariennes sont annoncées. Le restaurant invite à préciser les demandes végétaliennes ou sans gluten et les allergies ; les adaptations dépendent du plat et des ingrédients.",
+                "Vegetarian options are listed. The restaurant asks guests to specify vegan or gluten-free requests and allergies; adaptations depend on the dish and ingredients.",
+                "تُعرض خيارات نباتية. يطلب المطعم توضيح الرغبات النباتية الصرفة أو الخالية من الغلوتين والحساسيات؛ تعتمد إمكانية التعديل على الطبق والمكونات.",
+                "Se anuncian opciones vegetarianas. El restaurante pide indicar solicitudes veganas o sin gluten y alergias; las adaptaciones dependen del plato y sus ingredientes."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Soirées et groupes",
+            "Evenings and groups",
+            "الأمسيات والمجموعات",
+            "Noches y grupos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Dîner animé",
+                "Dinner entertainment",
+                "عشاء مع عروض",
+                "Cena con espectáculo"
+              ],
+              "text": [
+                "Le restaurant annonce un service de midi à 2 h du matin. Les pages officielles donnent des heures de début de spectacle différentes : confirmez la programmation et l’horaire de votre soirée lors de la réservation.",
+                "The restaurant lists opening from noon to 2 AM. Its official pages give different show start times; confirm the program and timing for your chosen evening when reserving.",
+                "يعلن المطعم عن توقيت من 12:00 إلى 2:00 ليلًا. تعرض الصفحات الرسمية ساعات مختلفة لبداية العروض؛ أكد البرنامج والتوقيت للأمسية المختارة عند الحجز.",
+                "El restaurante anuncia horario de 12:00 a 2:00. Sus páginas oficiales indican distintas horas de inicio del espectáculo; confirma el programa y la hora de la noche elegida al reservar."
+              ]
+            },
+            {
+              "title": [
+                "Groupes et privatisation",
+                "Groups and private hire",
+                "المجموعات والحجز الخاص",
+                "Grupos y eventos privados"
+              ],
+              "text": [
+                "Menus de groupe, menus personnalisés et privatisation partielle ou totale sont proposés sur demande. Les places et les prestations varient selon le format retenu ; carte bancaire acceptée selon le restaurant.",
+                "Group menus, customized menus and partial or full venue hire are available by request. Capacity and services depend on the format; the restaurant lists card payment.",
+                "تُقترح قوائم جماعية ومخصصة وحجز جزئي أو كامل للمكان عند الطلب. تختلف السعة والخدمات حسب نوع المناسبة؛ يعلن المطعم قبول البطاقة البنكية.",
+                "Se ofrecen menús de grupo, menús personalizados y alquiler parcial o total bajo petición. La capacidad y los servicios dependen del formato; el restaurante anuncia pago con tarjeta."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Loulou’s, sur le boulevard Mohammed VI, associe une table marocaine et levantine à un restaurant de soirée. La terrasse est proposée pour déjeuner ou dîner dans une ambiance plus calme, tandis que les animations et la musique rythment le service du soir selon la programmation.",
+      "On Boulevard Mohammed VI, Loulou’s combines Moroccan and Levantine dining with evening entertainment. The terrace offers a quieter lunch or dinner setting, while music and performances accompany evening service according to the program.",
+      "يجمع لولوز في شارع محمد السادس بين المطبخ المغربي والمشرقي وأجواء السهر. تُقترح الشرفة للغداء أو العشاء في أجواء أهدأ، بينما ترافق الموسيقى والعروض خدمة المساء حسب البرنامج.",
+      "En el bulevar Mohammed VI, Loulou’s combina cocina marroquí y levantina con entretenimiento nocturno. La terraza ofrece un ambiente más tranquilo para almorzar o cenar, mientras la música y los espectáculos acompañan la cena según la programación."
     ]
   },
   {
@@ -13381,15 +13601,109 @@
         "Para asistir a un espectáculo, confirma la sala y la entrada con el organizador. Para un evento privado, solicita un presupuesto con aforo según montaje, medios audiovisuales, restauración y condiciones de acceso."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Palais des Congrès de Marrakech, relié au Mövenpick Mansour Eddahbi sur le boulevard Mohammed VI, accueille congrès, salons, concerts et galas. Ses auditoriums et salles modulable",
-      "The Palais des Congrès de Marrakech, connected to the Mövenpick Mansour Eddahbi on Boulevard Mohammed VI, hosts conferences, exhibitions, concerts and gala events. Its auditoriums an",
-      "قصر المؤتمرات بمراكش متصل بفندق موفنبيك منصور الذهبي بشارع محمد السادس في الحي الشتوي، ويحتضن المؤتمرات والمعارض والحفلات الفنية والسهرات. يوفر مدرجات وقاعات متعددة الاستخدامات للقاء",
-      "El Palacio de Congresos de Marrakech, conectado al Mövenpick Mansour Eddahbi en el bulevar Mohammed VI, acoge congresos, ferias, conciertos y galas. Sus auditorios y salas flexibles "
+      "Le Palais des Congrès se trouve sur le boulevard Mohammed VI, relié au complexe Mövenpick Mansour Eddahbi. Il accueille aussi bien des conférences et…",
+      "The Palais des Congrès is on Boulevard Mohammed VI, connected to the Mövenpick Mansour Eddahbi complex. It hosts conferences, conventions, exhibitions,…",
+      "يوجد قصر المؤتمرات بشارع محمد السادس ويرتبط بمجمع موفنبيك منصور الذهبي. يستضيف المؤتمرات والمعارض والحفلات والاستقبالات في مدرجات وقاعات متعددة…",
+      "El Palais des Congrès está en bulevar Mohammed VI, conectado al complejo Mövenpick Mansour Eddahbi. Acoge congresos, convenciones, ferias, conciertos y…"
     ],
     "reference": "https://mice.visitmarrakech.com/fr/prestataires/palais-des-congres-de-marrakech",
-    "email": "hotel.marrakech.reservations@movenpick.com"
+    "email": "hotel.marrakech.reservations@movenpick.com",
+    "editorialProfile": {
+      "about": [
+        "Le Palais des Congrès se trouve sur le boulevard Mohammed VI, relié au complexe Mövenpick Mansour Eddahbi. Il accueille aussi bien des conférences et conventions que des salons, concerts et réceptions ; les espaces comprennent des auditoriums, des salles modulables et des espaces d’accueil.",
+        "The Palais des Congrès is on Boulevard Mohammed VI, connected to the Mövenpick Mansour Eddahbi complex. It hosts conferences, conventions, exhibitions, concerts and receptions in auditoriums, flexible meeting rooms and reception areas.",
+        "يوجد قصر المؤتمرات بشارع محمد السادس ويرتبط بمجمع موفنبيك منصور الذهبي. يستضيف المؤتمرات والمعارض والحفلات والاستقبالات في مدرجات وقاعات متعددة الاستخدامات وفضاءات استقبال.",
+        "El Palais des Congrès está en bulevar Mohammed VI, conectado al complejo Mövenpick Mansour Eddahbi. Acoge congresos, convenciones, ferias, conciertos y recepciones en auditorios, salas modulables y espacios de acogida."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Principaux espaces",
+            "Main event spaces",
+            "الفضاءات الرئيسية",
+            "Principales espacios"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Auditorium des Ministres",
+                "Ministers Auditorium",
+                "مدرج الوزراء",
+                "Auditorio de Ministros"
+              ],
+              "text": [
+                "Grand auditorium sur plusieurs niveaux, annoncé à 1 700 places en théâtre, avec cinq cabines de traduction et régie. La capacité effective dépend de l’événement.",
+                "Large multi-level auditorium listed for 1,700 theater seats, with five interpretation booths and a control room. Actual capacity depends on the event.",
+                "مدرج كبير متعدد المستويات بسعة معلنة 1700 مقعد بترتيب المسرح، مع خمس مقصورات للترجمة وغرفة تحكم. تتوقف السعة الفعلية على المناسبة.",
+                "Gran auditorio de varios niveles anunciado para 1.700 plazas en teatro, con cinco cabinas de interpretación y sala de control. La capacidad efectiva depende del evento."
+              ]
+            },
+            {
+              "title": [
+                "Auditorium des Ambassadeurs",
+                "Ambassadors Auditorium",
+                "مدرج السفراء",
+                "Auditorio de Embajadores"
+              ],
+              "text": [
+                "Espace de 500 m², avec 432 sièges annoncés dans la fiche détaillée, trois cabines de traduction et régie. Le tableau général affiche une capacité théâtre différente ; confirmez la disposition avec le lieu.",
+                "A 500 m² space with 432 seats in the detailed venue description, three interpretation booths and a control room. The general capacity table differs; confirm the layout with the venue.",
+                "فضاء بمساحة 500 م² مع 432 مقعدًا وفق البطاقة التفصيلية وثلاث مقصورات للترجمة وغرفة تحكم. يعرض الجدول العام سعة مختلفة؛ أكد الترتيب مع إدارة المكان.",
+                "Espacio de 500 m² con 432 asientos según la ficha detallada, tres cabinas de interpretación y sala de control. La tabla general indica otra capacidad; confirma la disposición con el recinto."
+              ]
+            },
+            {
+              "title": [
+                "Salle Royale et salles Fès",
+                "Royal Ballroom and Fes rooms",
+                "القاعة الملكية وقاعات فاس",
+                "Salón Real y salas Fez"
+              ],
+              "text": [
+                "Salle Royale pour les réceptions, galas et conventions ; salles Fès modulables pour formations et réunions. Les différentes fiches de la salle Royale ne donnent pas la même surface ; les dimensions et capacités doivent être confirmées sur devis.",
+                "Royal Ballroom for receptions, galas and conventions; flexible Fes rooms for training and meetings. The ballroom dimensions differ between operator pages; confirm size and capacity in the venue proposal.",
+                "القاعة الملكية للاستقبالات والحفلات والمؤتمرات؛ وقاعات فاس قابلة للتعديل للتكوين والاجتماعات. تختلف أرقام مساحة القاعة الملكية بين صفحات المشغل؛ يتم تأكيد المساحة والسعة في عرض المكان.",
+                "Salón Real para recepciones, galas y convenciones; salas Fez modulables para formación y reuniones. Las dimensiones del Salón Real difieren entre páginas; confírmalas junto con la capacidad en la propuesta del recinto."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Visite ou organisation",
+            "Attending or organizing an event",
+            "الحضور أو التنظيم",
+            "Asistir u organizar un evento"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Accès et réservation",
+                "Access and event inquiries",
+                "الولوج والاستفسار",
+                "Acceso y consultas"
+              ],
+              "text": [
+                "Pour un spectacle ou un salon, la salle et l’accès exact doivent être indiqués sur le billet ou par l’organisateur. Pour privatiser un espace, le centre traite les demandes de capacité, restauration, audiovisuel et configuration.",
+                "For a show or exhibition, check the exact hall and entrance on the ticket or with the organizer. For private hire, the center handles requests for capacity, catering, audiovisual equipment and room layout.",
+                "بالنسبة للعروض والمعارض يُرجى التأكد من القاعة والمدخل في التذكرة أو لدى المنظم. للفعاليات الخاصة يستقبل المركز طلبات السعة والطعام والتجهيزات السمعية البصرية وترتيب القاعة.",
+                "Para un espectáculo o feria, consulta la sala y entrada exactas en la entrada o con el organizador. Para eventos privados, el centro atiende solicitudes de capacidad, restauración, audiovisual y montaje."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Palais des Congrès se trouve sur le boulevard Mohammed VI, relié au complexe Mövenpick Mansour Eddahbi. Il accueille aussi bien des conférences et conventions que des salons, concerts et réceptions ; les espaces comprennent des auditoriums, des salles modulables et des espaces d’accueil.",
+      "The Palais des Congrès is on Boulevard Mohammed VI, connected to the Mövenpick Mansour Eddahbi complex. It hosts conferences, conventions, exhibitions, concerts and receptions in auditoriums, flexible meeting rooms and reception areas.",
+      "يوجد قصر المؤتمرات بشارع محمد السادس ويرتبط بمجمع موفنبيك منصور الذهبي. يستضيف المؤتمرات والمعارض والحفلات والاستقبالات في مدرجات وقاعات متعددة الاستخدامات وفضاءات استقبال.",
+      "El Palais des Congrès está en bulevar Mohammed VI, conectado al complejo Mövenpick Mansour Eddahbi. Acoge congresos, convenciones, ferias, conciertos y recepciones en auditorios, salas modulables y espacios de acogida."
+    ]
   },
   {
     "name": "Pestana CR7 Marrakech",
@@ -13429,12 +13743,12 @@
         "El marcador corresponde a M Avenue; consulta el plano oficial para localizar la entrada exacta."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Sur M Avenue, le Pestana CR7 Marrakech est un hôtel lifestyle de 174 chambres et suites, associant hébergement contemporain et inspirations marocaines. Piscine extérieure sur le toit",
-      "Pestana CR7 Marrakech is a 174-room lifestyle hotel on M Avenue in Hivernage, with Moroccan-inspired rooms and suites. It offers an outdoor rooftop pool, fitness center, Infinite spa",
-      "يقع فندق بيستانا CR7 مراكش في إم أفنيو بالحي الشتوي، ويضم 174 غرفة وجناحاً بطابع عصري مستوحى من المغرب. تتوفر به مسبح خارجي فوق السطح وقاعة للياقة وسبا إنفينيت ومطعم ميزا البرتغالي و",
-      "Pestana CR7 Marrakech es un hotel de 174 habitaciones y suites en M Avenue, en Hivernage, con diseño de inspiración marroquí. Cuenta con piscina exterior en la azotea, gimnasio, spa "
+      "Pestana CR7 Marrakech est un hôtel de M Avenue qui combine hébergement, espace de travail et loisirs. Il dispose de 174 chambres et suites, dont des…",
+      "Pestana CR7 Marrakech is a hotel on M Avenue combining accommodation, work facilities and leisure. It has 174 rooms and suites, including connecting…",
+      "بيستانا CR7 مراكش فندق في إم أفنيو يجمع الإقامة وفضاءات العمل والترفيه. يضم 174 غرفة وجناحًا، منها أجنحة متصلة، ومسبحًا على السطح وقاعة رياضة وسبا إنفينيت.",
+      "Pestana CR7 Marrakech es un hotel de M Avenue que combina alojamiento, espacios de trabajo y ocio. Tiene 174 habitaciones y suites, incluidas suites…"
     ],
     "reference": "https://m-avenue.ma/en/experience-m-avenue-/pestana-cr7-marrakech/",
     "email": "cr7marrakech@pestana.com",
@@ -13444,6 +13758,114 @@
       "breakfast",
       "reservation",
       "meeting_room"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Pestana CR7 Marrakech est un hôtel de M Avenue qui combine hébergement, espace de travail et loisirs. Il dispose de 174 chambres et suites, dont des suites communicantes, d’une piscine sur le rooftop, d’une salle de sport et du spa Infinite.",
+        "Pestana CR7 Marrakech is a hotel on M Avenue combining accommodation, work facilities and leisure. It has 174 rooms and suites, including connecting suites, a rooftop pool, fitness center and Infinite spa.",
+        "بيستانا CR7 مراكش فندق في إم أفنيو يجمع الإقامة وفضاءات العمل والترفيه. يضم 174 غرفة وجناحًا، منها أجنحة متصلة، ومسبحًا على السطح وقاعة رياضة وسبا إنفينيت.",
+        "Pestana CR7 Marrakech es un hotel de M Avenue que combina alojamiento, espacios de trabajo y ocio. Tiene 174 habitaciones y suites, incluidas suites comunicadas, piscina en la azotea, gimnasio y spa Infinite."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et groupes",
+            "Rooms and groups",
+            "الغرف والمجموعات",
+            "Habitaciones y grupos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Suites Junior et CR7",
+                "Junior and CR7 Suites",
+                "أجنحة جونيور وCR7",
+                "Suites Junior y CR7"
+              ],
+              "text": [
+                "Les suites CR7 de 46 m² et leurs variantes Avenue sont annoncées pour trois adultes. Les suites Junior offrent un espace de séjour supplémentaire. Les vues et types de couchage diffèrent selon la catégorie.",
+                "CR7 Suites and their Avenue variants (46 m²) are listed for three adults. Junior Suites offer additional living space. Views and bed types vary according to category.",
+                "تُعرض أجنحة CR7 وأنواعها المطلة على إم أفنيو بمساحة 46 م² لثلاثة بالغين. توفر أجنحة جونيور فضاء جلوس إضافيًا. تختلف الإطلالة وأنواع الأسرّة حسب الفئة.",
+                "Las suites CR7 y sus variantes Avenue (46 m²) se anuncian para tres adultos. Las suites Junior ofrecen espacio de estar adicional. Las vistas y tipos de cama varían según la categoría."
+              ]
+            },
+            {
+              "title": [
+                "Suites communicantes",
+                "Connecting suites",
+                "الأجنحة المتصلة",
+                "Suites comunicadas"
+              ],
+              "text": [
+                "Deux suites Junior de 44 m² chacune, reliées par une porte intérieure, sont annoncées pour six adultes ; d’autres combinaisons suite et suite Junior existent. Confirmez la configuration avant de réserver.",
+                "Two 44 m² Junior Suites linked by an internal door are listed for six adults; other Suite and Junior Suite combinations exist. Confirm the configuration before booking.",
+                "تتوفر أجنحة جونيور متصلة، مساحة كل واحد 44 م²، بباب داخلي وسعة معلنة لستة بالغين؛ توجد أيضًا ترتيبات تجمع جناحًا وجونيور. تأكد من الترتيب قبل الحجز.",
+                "Dos suites Junior de 44 m² cada una, unidas por puerta interior, se anuncian para seis adultos; existen otras combinaciones de suite y Junior. Confirma la distribución antes de reservar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et séjour",
+            "Dining and stay",
+            "المطاعم والإقامة",
+            "Restauración y estancia"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "MESA et Inverse",
+                "MESA and Inverse",
+                "ميسا وإنفيرس",
+                "MESA e Inverse"
+              ],
+              "text": [
+                "MESA est la brasserie portugaise spécialisée notamment dans les produits de la mer ; Inverse est le sports bar du rez-de-chaussée. Le rooftop dispose d’une piscine et d’un bar.",
+                "MESA is the Portuguese brasserie with a seafood focus; Inverse is the ground-floor sports bar. The rooftop features a pool and a bar.",
+                "ميسا براسري برتغالية تركز على فواكه البحر؛ وإنفيرس بار رياضي في الطابق الأرضي. يوجد على السطح مسبح وبار.",
+                "MESA es la brasserie portuguesa con especial atención al marisco; Inverse es el bar deportivo de la planta baja. En la azotea hay piscina y bar."
+              ]
+            },
+            {
+              "title": [
+                "Réunions professionnelles",
+                "Business meetings",
+                "الاجتماعات المهنية",
+                "Reuniones profesionales"
+              ],
+              "text": [
+                "Le centre d’affaires propose cinq salles de réunion avec Wi-Fi et équipements audiovisuels. La capacité dépend de la salle et de la disposition souhaitée.",
+                "The business center has five meeting rooms with Wi-Fi and audiovisual equipment. Capacity depends on the selected room and layout.",
+                "يضم مركز الأعمال خمس قاعات اجتماعات بواي فاي وتجهيزات سمعية بصرية. تختلف السعة حسب القاعة والترتيب المطلوب.",
+                "El centro de negocios cuenta con cinco salas con wifi y equipos audiovisuales. La capacidad depende de la sala y disposición elegidas."
+              ]
+            },
+            {
+              "title": [
+                "Arrivée et accès routier",
+                "Check-in and vehicle access",
+                "الوصول والولوج بالسيارة",
+                "Entrada y acceso en coche"
+              ],
+              "text": [
+                "Arrivée à partir de 15 h, départ à midi. L’hôtel signale des restrictions possibles d’accès en voiture sur M Avenue les week-ends et en été, entre 19 h et 1 h ; renseignez-vous avant votre arrivée.",
+                "Check-in from 3 PM, check-out by noon. The hotel warns of possible vehicle access restrictions on M Avenue on weekends and during summer from 7 PM to 1 AM; check before arriving.",
+                "تسجيل الوصول من 15:00 والمغادرة عند الظهر. ينبه الفندق لاحتمال تقييد الولوج بالسيارة إلى إم أفنيو في نهاية الأسبوع وصيفًا من 19:00 إلى 1:00؛ استفسر قبل الوصول.",
+                "Entrada desde las 15:00, salida a las 12:00. El hotel advierte de posibles restricciones de acceso en coche a M Avenue los fines de semana y en verano de 19:00 a 1:00; consulta antes de llegar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Pestana CR7 Marrakech est un hôtel de M Avenue qui combine hébergement, espace de travail et loisirs. Il dispose de 174 chambres et suites, dont des suites communicantes, d’une piscine sur le rooftop, d’une salle de sport et du spa Infinite.",
+      "Pestana CR7 Marrakech is a hotel on M Avenue combining accommodation, work facilities and leisure. It has 174 rooms and suites, including connecting suites, a rooftop pool, fitness center and Infinite spa.",
+      "بيستانا CR7 مراكش فندق في إم أفنيو يجمع الإقامة وفضاءات العمل والترفيه. يضم 174 غرفة وجناحًا، منها أجنحة متصلة، ومسبحًا على السطح وقاعة رياضة وسبا إنفينيت.",
+      "Pestana CR7 Marrakech es un hotel de M Avenue que combina alojamiento, espacios de trabajo y ocio. Tiene 174 habitaciones y suites, incluidas suites comunicadas, piscina en la azotea, gimnasio y spa Infinite."
     ]
   },
   {
@@ -13480,17 +13902,95 @@
         "El marcador corresponde a M Avenue; consulta el plano oficial para localizar la entrada exacta."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Inverse by CR7 est le bar sportif du Pestana CR7 sur M Avenue. L’adresse associe retransmissions de grandes rencontres sportives, cuisine de bar et boissons signature. L’hôtel publie",
-      "Inverse by CR7 is the sports bar at Pestana CR7 on M Avenue, combining major sports broadcasts, bar food and signature drinks. The hotel lists seating capacity for 132 people and ext",
-      "إنفيرس CR7 هو البار الرياضي لفندق بيستانا في إم أفنيو، ويجمع بين متابعة المباريات الكبرى وأطباق البار ومشروبات خاصة. يعلن الفندق عن طاقة استيعاب 132 شخصاً وساعات ممتدة يومي الجمعة وا",
-      "Inverse by CR7 es el bar deportivo del Pestana CR7 en M Avenue. Combina grandes retransmisiones deportivas, cocina de bar y bebidas de autor. El hotel anuncia capacidad para 132 pers"
+      "Inverse by CR7 est le sports bar du Pestana CR7 Marrakech, sur M Avenue. Le lieu associe retransmissions sportives, cuisine de bar, plats à partager et…",
+      "Inverse by CR7 is the sports bar at Pestana CR7 Marrakech on M Avenue. It combines sports broadcasts, bar food, sharing plates and cocktails, distinct…",
+      "إنفيرس CR7 بار رياضي في فندق بيستانا CR7 مراكش في إم أفنيو. يجمع بث المباريات وأطباق البار والأطباق المشتركة والكوكتيلات، وهو منفصل عن براسري ميسا.",
+      "Inverse by CR7 es el bar deportivo del Pestana CR7 Marrakech, en M Avenue. Combina retransmisiones deportivas, comida de bar, platos para compartir y…"
     ],
     "reference": "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
     "email": "cr7marrakech@pestana.com",
     "hours": "Monday 17:00-00:00, Tuesday 17:00-00:00, Wednesday 17:00-00:00, Thursday 17:00-00:00, Friday 17:00-02:00, Saturday 17:00-02:00, Sunday 17:00-00:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "Inverse by CR7 est le sports bar du Pestana CR7 Marrakech, sur M Avenue. Le lieu associe retransmissions sportives, cuisine de bar, plats à partager et cocktails, dans une ambiance différente de celle de la brasserie MESA.",
+        "Inverse by CR7 is the sports bar at Pestana CR7 Marrakech on M Avenue. It combines sports broadcasts, bar food, sharing plates and cocktails, distinct from the MESA brasserie.",
+        "إنفيرس CR7 بار رياضي في فندق بيستانا CR7 مراكش في إم أفنيو. يجمع بث المباريات وأطباق البار والأطباق المشتركة والكوكتيلات، وهو منفصل عن براسري ميسا.",
+        "Inverse by CR7 es el bar deportivo del Pestana CR7 Marrakech, en M Avenue. Combina retransmisiones deportivas, comida de bar, platos para compartir y cócteles, en un espacio distinto de MESA."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Carte et matchs",
+            "Food and matches",
+            "القائمة والمباريات",
+            "Carta y partidos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Plats à partager",
+                "Sharing plates",
+                "أطباق للمشاركة",
+                "Platos para compartir"
+              ],
+              "text": [
+                "La carte propose houmous, guacamole, ailes de poulet, croquettes portugaises et autres bouchées. Les plats principaux incluent burgers, sandwiches portugais et fish and chips.",
+                "The menu includes hummus, guacamole, chicken wings, Portuguese croquettes and other snacks. Main dishes include burgers, Portuguese sandwiches and fish and chips.",
+                "تضم القائمة الحمص والغواكامولي وأجنحة الدجاج والكروكيت البرتغالي ومقبلات أخرى. تشمل الأطباق الرئيسية البرغر والسندويشات البرتغالية والسمك مع البطاطس.",
+                "La carta incluye hummus, guacamole, alitas de pollo, croquetas portuguesas y otros aperitivos. Entre los platos principales hay hamburguesas, bocadillos portugueses y fish and chips."
+              ]
+            },
+            {
+              "title": [
+                "Choix alimentaires",
+                "Dietary choices",
+                "الخيارات الغذائية",
+                "Opciones alimentarias"
+              ],
+              "text": [
+                "La carte repère les options végétariennes ou végétaliennes ainsi que les plats contenant de l’alcool ou du porc. Des informations sur les allergènes sont disponibles auprès de l’équipe.",
+                "The menu labels vegetarian or vegan dishes and those containing alcohol or pork. Allergen information is available from the team.",
+                "توضع علامات على الأطباق النباتية أو النباتية الصرفة، وكذلك الأطباق المحتوية على الكحول أو لحم الخنزير. تتوفر معلومات مسببات الحساسية لدى الفريق.",
+                "La carta identifica platos vegetarianos o veganos y los que contienen alcohol o cerdo. El personal ofrece información sobre alérgenos."
+              ],
+              "link": {
+                "url": "https://www.pestana.com/content/dam/pestana/fr_fr/destinations/morocco/marrakech/pestana-cr7-marrakech/documents/pestana-cr7-marrakech-inverse.pdf",
+                "label": [
+                  "Carte officielle (PDF)",
+                  "Official menu (PDF)",
+                  "القائمة الرسمية (PDF)",
+                  "Carta oficial (PDF)"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Retransmissions",
+                "Sports broadcasts",
+                "بث المباريات",
+                "Retransmisiones deportivas"
+              ],
+              "text": [
+                "Le bar présente un programme de matchs et annonce 132 places. Pour une rencontre précise ou un groupe, confirmez la retransmission et la table par téléphone : +212 524 33 36 04.",
+                "The bar shows sports and lists capacity for 132. For a particular match or group, confirm the broadcast and table by phone: +212 524 33 36 04.",
+                "يعرض البار المباريات ويعلن عن سعة 132 شخصًا. لمباراة محددة أو مجموعة، تأكد من البث والطاولة عبر الهاتف ‎+212 524 33 36 04.",
+                "El bar retransmite deportes y anuncia capacidad para 132 personas. Para un partido concreto o grupo, confirma la retransmisión y mesa por teléfono: +212 524 33 36 04."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Inverse by CR7 est le sports bar du Pestana CR7 Marrakech, sur M Avenue. Le lieu associe retransmissions sportives, cuisine de bar, plats à partager et cocktails, dans une ambiance différente de celle de la brasserie MESA.",
+      "Inverse by CR7 is the sports bar at Pestana CR7 Marrakech on M Avenue. It combines sports broadcasts, bar food, sharing plates and cocktails, distinct from the MESA brasserie.",
+      "إنفيرس CR7 بار رياضي في فندق بيستانا CR7 مراكش في إم أفنيو. يجمع بث المباريات وأطباق البار والأطباق المشتركة والكوكتيلات، وهو منفصل عن براسري ميسا.",
+      "Inverse by CR7 es el bar deportivo del Pestana CR7 Marrakech, en M Avenue. Combina retransmisiones deportivas, comida de bar, platos para compartir y cócteles, en un espacio distinto de MESA."
+    ]
   },
   {
     "name": "MESA – Brasserie Portugaise",
@@ -13526,12 +14026,12 @@
         "El marcador corresponde a M Avenue; consulta el plano oficial para localizar la entrada exacta."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "La brasserie MESA du Pestana CR7 propose une cuisine portugaise d’inspiration maritime avec des influences marocaines. Sa carte officielle met notamment en avant la cataplana de la m",
-      "MESA at Pestana CR7 serves Portuguese seafood cooking with Moroccan influences. The hotel highlights seafood cataplana, Bulhão Pato-style clams and Carabineiros prawns. The restauran",
-      "يقدم مطعم ميزا في فندق بيستانا CR7 أطباقاً برتغالية بحرية بلمسات مغربية، من بينها كاتابلانا المأكولات البحرية والمحار على طريقة بولهاو باتو والروبيان الكبير كارابينيروس. يقدم الفطور ",
-      "MESA, en el Pestana CR7, sirve cocina portuguesa de inspiración marinera con influencias marroquíes. Destacan la cataplana de marisco, las almejas al estilo Bulhão Pato y los carabin"
+      "MESA est la brasserie portugaise du Pestana CR7 Marrakech, sur M Avenue. La cuisine fait une large place aux recettes de poisson et de fruits de mer du…",
+      "MESA is the Portuguese brasserie at Pestana CR7 Marrakech on M Avenue. Its menu centers on Portuguese fish and seafood recipes, grilled dishes and…",
+      "ميسا براسري برتغالية داخل فندق بيستانا CR7 مراكش في إم أفنيو. يركز مطبخها على وصفات السمك وفواكه البحر البرتغالية والمشاوي واللمسات المغربية.",
+      "MESA es la brasserie portuguesa del Pestana CR7 Marrakech en M Avenue. Su cocina da protagonismo a recetas portuguesas de pescado y marisco, platos a la…"
     ],
     "reference": "https://m-avenue.ma/en/experience-m-avenue-/pestana-cr7-marrakech/",
     "email": "cr7marrakech@pestana.com",
@@ -13541,6 +14041,95 @@
       "breakfast",
       "lunch",
       "dinner"
+    ],
+    "editorialProfile": {
+      "about": [
+        "MESA est la brasserie portugaise du Pestana CR7 Marrakech, sur M Avenue. La cuisine fait une large place aux recettes de poisson et de fruits de mer du Portugal, aux grillades et aux influences marocaines.",
+        "MESA is the Portuguese brasserie at Pestana CR7 Marrakech on M Avenue. Its menu centers on Portuguese fish and seafood recipes, grilled dishes and Moroccan influences.",
+        "ميسا براسري برتغالية داخل فندق بيستانا CR7 مراكش في إم أفنيو. يركز مطبخها على وصفات السمك وفواكه البحر البرتغالية والمشاوي واللمسات المغربية.",
+        "MESA es la brasserie portuguesa del Pestana CR7 Marrakech en M Avenue. Su cocina da protagonismo a recetas portuguesas de pescado y marisco, platos a la parrilla e influencias marroquíes."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine portugaise",
+            "Portuguese cooking",
+            "المطبخ البرتغالي",
+            "Cocina portuguesa"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Poissons et fruits de mer",
+                "Fish and seafood",
+                "الأسماك وفواكه البحر",
+                "Pescado y marisco"
+              ],
+              "text": [
+                "La carte présente palourdes à l’ail et à la coriandre (Bulhão Pato), poulpe grillé façon Lagareiro, morue à Brás et riz portugais aux fruits de mer. L’hôtel met également en avant la cataplana de fruits de mer et les grosses crevettes Carabineiros selon disponibilité.",
+                "The menu includes garlic-and-cilantro clams (Bulhão Pato), grilled Lagareiro-style octopus, Bacalhau à Brás and Portuguese seafood rice. The hotel also highlights seafood cataplana and Carabineiros prawns, subject to availability.",
+                "تضم القائمة محارًا بالثوم والقزبر على طريقة بولهاو باتو وأخطبوطًا مشويًا على طريقة لاغاريرُو وسمك القد على طريقة براس وأرز فواكه البحر البرتغالي. يشير الفندق كذلك إلى الكاتابلانا والقمرون الكبير كارابينيروس حسب التوافر.",
+                "La carta incluye almejas al ajo y cilantro (Bulhão Pato), pulpo a lagareiro, bacalao à Brás y arroz portugués de marisco. El hotel también destaca la cataplana y los carabineros, según disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Autres plats et desserts",
+                "Other dishes and desserts",
+                "أطباق وحلويات أخرى",
+                "Otros platos y postres"
+              ],
+              "text": [
+                "Plats de viande, poulet Piri-Piri, préparations de légumes et desserts portugais comme le pastel de nata. Une formule déjeuner de semaine est également présentée.",
+                "Meat dishes, piri-piri chicken, vegetable dishes and Portuguese desserts such as pastel de nata. A weekday lunch option is also listed.",
+                "أطباق اللحوم ودجاج بيري بيري وتحضيرات الخضر والحلويات البرتغالية مثل باستيل دي ناتا. تُعرض أيضًا صيغة غداء أيام الأسبوع.",
+                "Platos de carne, pollo piri-piri, preparaciones de verduras y postres portugueses como pastel de nata. También se anuncia una fórmula de almuerzo entre semana."
+              ],
+              "link": {
+                "url": "https://www.pestana.com/content/dam/pestana/pt_pt/destinations/morocco/marrakech/pestana-cr7-marrakech/documents/pestana-cr7-marrakech-mesa-brasserie-portugaise-menu.pdf",
+                "label": [
+                  "Carte officielle (PDF)",
+                  "Official menu (PDF)",
+                  "القائمة الرسمية (PDF)",
+                  "Carta oficial (PDF)"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Service et réservation",
+            "Service and reservations",
+            "الخدمة والحجز",
+            "Servicio y reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Horaires annoncés",
+                "Published meal periods",
+                "أوقات الوجبات المعلنة",
+                "Horarios anunciados"
+              ],
+              "text": [
+                "Petit-déjeuner 7 h–10 h 30 ; autres repas 12 h–22 h. Le restaurant annonce une capacité de 100 personnes, selon la disposition. Téléphone : +212 524 33 36 02.",
+                "Breakfast 7–10:30 AM; other meals noon–10 PM. The restaurant lists capacity for 100, depending on seating arrangements. Phone: +212 524 33 36 02.",
+                "الفطور 7:00–10:30؛ الوجبات الأخرى 12:00–22:00. يعلن المطعم عن سعة 100 شخص حسب ترتيب المقاعد. الهاتف: ‎+212 524 33 36 02.",
+                "Desayuno de 7:00 a 10:30; otras comidas de 12:00 a 22:00. El restaurante anuncia capacidad para 100 personas según disposición. Teléfono: +212 524 33 36 02."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "MESA est la brasserie portugaise du Pestana CR7 Marrakech, sur M Avenue. La cuisine fait une large place aux recettes de poisson et de fruits de mer du Portugal, aux grillades et aux influences marocaines.",
+      "MESA is the Portuguese brasserie at Pestana CR7 Marrakech on M Avenue. Its menu centers on Portuguese fish and seafood recipes, grilled dishes and Moroccan influences.",
+      "ميسا براسري برتغالية داخل فندق بيستانا CR7 مراكش في إم أفنيو. يركز مطبخها على وصفات السمك وفواكه البحر البرتغالية والمشاوي واللمسات المغربية.",
+      "MESA es la brasserie portuguesa del Pestana CR7 Marrakech en M Avenue. Su cocina da protagonismo a recetas portuguesas de pescado y marisco, platos a la parrilla e influencias marroquíes."
     ]
   },
   {
@@ -13581,17 +14170,111 @@
         "Inscripciones: 06 62 24 60 80 o 06 66 79 92 90; eventos: 06 62 21 74 20."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "M’Art Studio est un centre artistique et périscolaire installé au local L105 de M Avenue. Il propose des activités de peinture, sculpture et arts plastiques, robotique, musique et ch",
-      "M’Art Studio is an arts and extracurricular center at unit L105 of M Avenue. Its programs cover painting, sculpture and visual arts, robotics, music and singing, theater, dance, shor",
-      "إم آرت ستوديو مركز فني وأنشطة موازية بمحل L105 في إم أفنيو. يقدم الرسم والنحت والفنون التشكيلية والروبوتيك والموسيقى والغناء والمسرح والرقص وورشات قصيرة ودروس اليوغا، حسب العمر والمس",
-      "M’Art Studio es un centro artístico y de actividades extraescolares en el local L105 de M Avenue. Ofrece pintura, escultura y artes plásticas, robótica, música y canto, teatro, danza"
+      "M’Art Studio est un centre artistique et périscolaire de M Avenue, au local L105. Les espaces de cours sont répartis sur plusieurs niveaux, avec des…",
+      "M’Art Studio is an arts and extracurricular center at M Avenue, unit L105. Its studios occupy several floors, with rooms dedicated to visual arts, music,…",
+      "إم آرت ستوديو مركز فني للأنشطة الموازية في إم أفنيو، المحل L105. تتوزع قاعات الدروس على عدة مستويات، مخصصة للفنون التشكيلية والموسيقى والروبوتيك والمسرح…",
+      "M’Art Studio es un centro artístico y extraescolar en M Avenue, local L105. Sus salas se distribuyen en varias plantas, dedicadas a las artes plásticas,…"
     ],
     "reference": "https://m-artstudio.ma/contact/",
     "email": "contact@m-artstudio.ma",
     "discoveryFeatures": [
       "family"
+    ],
+    "editorialProfile": {
+      "about": [
+        "M’Art Studio est un centre artistique et périscolaire de M Avenue, au local L105. Les espaces de cours sont répartis sur plusieurs niveaux, avec des salles dédiées à la pratique artistique, à la musique, à la robotique, au théâtre et à la danse.",
+        "M’Art Studio is an arts and extracurricular center at M Avenue, unit L105. Its studios occupy several floors, with rooms dedicated to visual arts, music, robotics, theater and dance.",
+        "إم آرت ستوديو مركز فني للأنشطة الموازية في إم أفنيو، المحل L105. تتوزع قاعات الدروس على عدة مستويات، مخصصة للفنون التشكيلية والموسيقى والروبوتيك والمسرح والرقص.",
+        "M’Art Studio es un centro artístico y extraescolar en M Avenue, local L105. Sus salas se distribuyen en varias plantas, dedicadas a las artes plásticas, música, robótica, teatro y danza."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Activités et disciplines",
+            "Activities and disciplines",
+            "الأنشطة والتخصصات",
+            "Actividades y disciplinas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Arts visuels et robotique",
+                "Visual arts and robotics",
+                "الفنون التشكيلية والروبوتيك",
+                "Artes plásticas y robótica"
+              ],
+              "text": [
+                "Peinture, sculpture, réalisation manuelle, graphisme et robotique. Les activités sont organisées par niveaux et l’âge minimal dépend du cours.",
+                "Painting, sculpture, craft projects, graphic design and robotics. Activities are organized by level, with minimum ages depending on the class.",
+                "الرسم والنحت والأشغال اليدوية والتصميم الغرافيكي والروبوتيك. تُنظم الأنشطة حسب المستوى ويختلف الحد الأدنى للعمر حسب الدرس.",
+                "Pintura, escultura, manualidades, diseño gráfico y robótica. Las actividades se organizan por niveles y la edad mínima depende del curso."
+              ]
+            },
+            {
+              "title": [
+                "Danse, musique et scène",
+                "Dance, music and performance",
+                "الرقص والموسيقى والمسرح",
+                "Danza, música y escena"
+              ],
+              "text": [
+                "Danse classique et contemporaine, modern jazz, hip-hop et autres styles ; chant, chorale, musique, théâtre et comédie musicale. Le centre programme aussi yoga et fitness.",
+                "Classical and contemporary dance, modern jazz, hip-hop and other styles; singing, choir, music, theater and musical theater. The center also schedules yoga and fitness.",
+                "الرقص الكلاسيكي والمعاصر والمودرن جاز والهيب هوب وأنماط أخرى؛ الغناء والجوقة والموسيقى والمسرح والمسرح الغنائي. يبرمج المركز كذلك اليوغا واللياقة.",
+                "Danza clásica y contemporánea, jazz moderno, hip-hop y otros estilos; canto, coro, música, teatro y teatro musical. El centro también programa yoga y fitness."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Ateliers et inscriptions",
+            "Workshops and enrollment",
+            "الورشات والتسجيل",
+            "Talleres e inscripción"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Cours réguliers ou ateliers",
+                "Regular classes or workshops",
+                "دروس منتظمة أو ورشات",
+                "Cursos regulares o talleres"
+              ],
+              "text": [
+                "Cours réguliers et masterclasses ponctuelles, selon la discipline. Certains ateliers durent deux à trois heures. Le centre accueille selon le programme dès trois ou quatre ans ; vérifiez l’âge du groupe choisi.",
+                "Regular courses and occasional masterclasses depending on discipline. Some workshops last two to three hours. Programs may start from age three or four; verify the age group for the chosen class.",
+                "دروس منتظمة وورشات متخصصة حسب المجال. تدوم بعض الورشات ساعتين إلى ثلاث ساعات. تبدأ بعض البرامج من سن ثلاث أو أربع سنوات؛ تأكد من الفئة العمرية للدرس المختار.",
+                "Cursos regulares y talleres puntuales según disciplina. Algunos talleres duran dos o tres horas. Ciertos programas comienzan a partir de tres o cuatro años; confirma el grupo de edad elegido."
+              ]
+            },
+            {
+              "title": [
+                "Inscriptions et événements",
+                "Enrollment and events",
+                "التسجيل والفعاليات",
+                "Inscripciones y eventos"
+              ],
+              "text": [
+                "Accueil du lundi au vendredi 10 h–19 h, samedi 9 h–14 h. Inscriptions : +212 662 24 60 80 ou +212 666 79 92 90 ; demandes événementielles : +212 662 21 74 20.",
+                "Reception Monday–Friday 10 AM–7 PM, Saturday 9 AM–2 PM. Enrollment: +212 662 24 60 80 or +212 666 79 92 90; events: +212 662 21 74 20.",
+                "الاستقبال من الاثنين إلى الجمعة 10:00–19:00، السبت 9:00–14:00. التسجيل: ‎+212 662 24 60 80 أو ‎+212 666 79 92 90؛ الفعاليات: ‎+212 662 21 74 20.",
+                "Recepción de lunes a viernes de 10:00 a 19:00, sábado de 9:00 a 14:00. Inscripción: +212 662 24 60 80 o +212 666 79 92 90; eventos: +212 662 21 74 20."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "M’Art Studio est un centre artistique et périscolaire de M Avenue, au local L105. Les espaces de cours sont répartis sur plusieurs niveaux, avec des salles dédiées à la pratique artistique, à la musique, à la robotique, au théâtre et à la danse.",
+      "M’Art Studio is an arts and extracurricular center at M Avenue, unit L105. Its studios occupy several floors, with rooms dedicated to visual arts, music, robotics, theater and dance.",
+      "إم آرت ستوديو مركز فني للأنشطة الموازية في إم أفنيو، المحل L105. تتوزع قاعات الدروس على عدة مستويات، مخصصة للفنون التشكيلية والموسيقى والروبوتيك والمسرح والرقص.",
+      "M’Art Studio es un centro artístico y extraescolar en M Avenue, local L105. Sus salas se distribuyen en varias plantas, dedicadas a las artes plásticas, música, robótica, teatro y danza."
     ]
   },
   {
