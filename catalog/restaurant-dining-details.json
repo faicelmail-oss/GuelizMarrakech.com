@@ -1851,5 +1851,747 @@
       "https://www.ask-morocco.com/restaurants/sahbi-sahbi"
     ],
     "reviewNotes": "Pigeon pastilla, lamb-and-pear, prawn tagine and salads independently corroborated by previous diners and editorial source. Dates/menu can change; not an operator-confirmed current menu. Do not copy anecdotes, ratings, or mark these dishes as current Restaurant MenuItem schema."
+  },
+  "little-italy-marrakech": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://littleitalymarrakech.com/en/menu/",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Parmigiana d'aubergines",
+          "Eggplant parmigiana",
+          "بارميجيانا الباذنجان",
+          "Parmigiana de berenjena"
+        ],
+        "description": [
+          "Gratin italien de tranches d'aubergine, tomate et deux fromages.",
+          "Baked layers of eggplant with tomato, mozzarella and Parmesan.",
+          "طبقات الباذنجان المخبوزة مع الطماطم والموزاريلا والبارميزان.",
+          "Capas de berenjena al horno con tomate, mozzarella y parmesano."
+        ]
+      },
+      {
+        "name": [
+          "Raviolis ricotta-épinards",
+          "Ricotta and spinach ravioli",
+          "رافيولي بالريكوتا والسبانخ",
+          "Raviolis de ricotta y espinacas"
+        ],
+        "description": [
+          "Pâtes fraîches farcies, tomates cerises et basilic.",
+          "Fresh filled pasta served with cherry tomatoes and basil.",
+          "معكرونة طازجة محشوة بالريكوتا والسبانخ مع طماطم كرزية وريحان.",
+          "Pasta fresca rellena, con tomates cherry y albahaca."
+        ]
+      },
+      {
+        "name": [
+          "Pizza à la burrata",
+          "Burrata pizza",
+          "بيتزا بالبورّاتا",
+          "Pizza de burrata"
+        ],
+        "description": [
+          "Pizza au feu de bois garnie de tomate, mozzarella, burrata entière et basilic.",
+          "Wood-fired tomato and mozzarella pizza topped with a whole burrata and basil.",
+          "بيتزا بفرن الحطب مع الطماطم والموزاريلا وبورّاتا كاملة والريحان.",
+          "Pizza al horno de leña con tomate, mozzarella, una burrata entera y albahaca."
+        ]
+      },
+      {
+        "name": [
+          "Tiramisù pistache",
+          "Pistachio tiramisù",
+          "تيراميسو بالفستق",
+          "Tiramisú de pistacho"
+        ],
+        "description": [
+          "Variation du dessert italien classique à la crème de pistache.",
+          "A pistachio cream variation of the classic Italian layered dessert.",
+          "نسخة بكريمة الفستق من الحلوى الإيطالية التقليدية ذات الطبقات.",
+          "Versión del clásico postre italiano en capas con crema de pistacho."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Sans gluten",
+          "Gluten-free",
+          "خالٍ من الغلوتين",
+          "Sin gluten"
+        ],
+        "text": [
+          "Pâtes sans gluten proposées ; contamination croisée à confirmer.",
+          "Gluten-free pasta available; cross-contact must be confirmed.",
+          "معكرونة خالية من الغلوتين؛ يُرجى التأكد من احتمال التلامس بين المكونات.",
+          "Pasta sin gluten disponible; confirma el riesgo de contacto cruzado."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Jambon",
+          "Ham",
+          "شرائح اللحم",
+          "Jamón"
+        ],
+        "text": [
+          "Option jambon de dinde pour certains plats signalés à la carte.",
+          "Turkey ham option on some marked dishes.",
+          "خيار شرائح الديك الرومي لبعض الأطباق المميزة في القائمة.",
+          "Opción de jamón de pavo en algunos platos señalados."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Stationnement",
+          "Parking",
+          "موقف السيارات",
+          "Aparcamiento"
+        ],
+        "text": [
+          "Service voiturier à l'arrivée.",
+          "Valet parking on arrival.",
+          "خدمة ركن السيارات عند الوصول.",
+          "Servicio de aparcacoches a la llegada."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Service voiturier",
+          "Valet parking",
+          "خدمة ركن السيارات",
+          "Servicio de aparcacoches"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Cuisine ouverte",
+          "Open kitchen",
+          "مطبخ مفتوح",
+          "Cocina abierta"
+        ],
+        "text": [
+          "Four à pizza visible depuis la salle.",
+          "Pizza oven visible from the dining room.",
+          "فرن البيتزا ظاهر من قاعة المطعم.",
+          "Horno de pizza visible desde el comedor."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Allergies",
+          "Allergies",
+          "الحساسية",
+          "Alergias"
+        ],
+        "text": [
+          "L'équipe peut renseigner sur les ingrédients ; signaler toute allergie.",
+          "Staff can discuss ingredients; flag any allergy.",
+          "يمكن للطاقم توضيح المكونات؛ يرجى الإبلاغ عن أي حساسية.",
+          "El equipo puede informar sobre los ingredientes; avisa de cualquier alergia."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Boissons",
+          "Drinks",
+          "المشروبات",
+          "Bebidas"
+        ],
+        "text": [
+          "Cave de vins italiens et marocains, cocktails avec ou sans alcool.",
+          "Italian and Moroccan wines, alcoholic and alcohol-free cocktails.",
+          "نبيذ إيطالي ومغربي وكوكتيلات كحولية وغير كحولية.",
+          "Vinos italianos y marroquíes, cócteles con y sin alcohol."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Carte de la semaine",
+          "Weekly specials",
+          "أطباق الأسبوع",
+          "Menú semanal"
+        ],
+        "text": [
+          "Suggestions hebdomadaires en complément de la carte permanente.",
+          "Weekly specials alongside the regular menu.",
+          "اقتراحات أسبوعية إلى جانب القائمة المعتادة.",
+          "Sugerencias semanales además de la carta habitual."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://littleitalymarrakech.com/en/menu/"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://littleitalymarrakech.com/en/contact-us/"
+      }
+    ],
+    "sources": [
+      "https://littleitalymarrakech.com/en/menu/",
+      "https://littleitalymarrakech.com/en/the-restaurant/",
+      "https://littleitalymarrakech.com/en/contact-us/",
+      "https://littleitalymarrakech.com/en/",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d23731772-Reviews-Little_Italy_Marrakech-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Recurring guest remarks about fresh pasta, visible pizza oven and pistachio tiramisu corroborated operator. Generic wheelchair-access listing lacks entrance/restroom detail; don't mark as verified. Valet explicitly operator."
+  },
+  "catanzaro": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://www.catanzaro.ma/la-carte",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Burrata et caponata",
+          "Burrata and caponata",
+          "بورّاتا وكابوناتا",
+          "Burrata y caponata"
+        ],
+        "description": [
+          "Fromage crémeux accompagné de légumes siciliens mijotés, olives et câpres.",
+          "Creamy burrata with Sicilian eggplant, tomato, onions, olives and capers.",
+          "جبن بورّاتا كريمي مع باذنجان وطماطم وبصل وزيتون وكبار على الطريقة الصقلية.",
+          "Burrata cremosa con berenjena, tomate, cebolla, aceitunas y alcaparras al estilo siciliano."
+        ],
+        "diet": [
+          "VegetarianDiet"
+        ]
+      },
+      {
+        "name": [
+          "Pizza piccante",
+          "Spicy piccante pizza",
+          "بيتزا بيكانتي الحارة",
+          "Pizza piccante"
+        ],
+        "description": [
+          "Pizza au feu de bois, sauce tomate pimentée, mozzarella, viande hachée et merguez.",
+          "Wood-fired pizza with spicy tomato sauce, mozzarella, ground meat and merguez.",
+          "بيتزا بفرن الحطب مع صلصة طماطم حارة وموزاريلا ولحم مفروم ومرقاز.",
+          "Pizza al horno de leña con tomate picante, mozzarella, carne picada y merguez."
+        ]
+      },
+      {
+        "name": [
+          "Spaghetti alla norma",
+          "Spaghetti alla norma",
+          "سباغيتي ألا نورما",
+          "Espaguetis alla norma"
+        ],
+        "description": [
+          "Pâtes siciliennes à l'aubergine, tomate, oignon et ail.",
+          "Sicilian-style pasta with eggplant, tomato, onion and garlic.",
+          "معكرونة على الطريقة الصقلية مع الباذنجان والطماطم والبصل والثوم.",
+          "Pasta al estilo siciliano con berenjena, tomate, cebolla y ajo."
+        ],
+        "diet": [
+          "VegetarianDiet"
+        ]
+      },
+      {
+        "name": [
+          "Saltimbocca alla romana",
+          "Saltimbocca alla romana",
+          "سالتيمبوكا على الطريقة الرومانية",
+          "Saltimbocca alla romana"
+        ],
+        "description": [
+          "Escalope de veau à la sauge et au jambon cru.",
+          "Veal escalope with sage and dry-cured ham.",
+          "شريحة لحم عجل مع المريمية وشرائح لحم مجفف.",
+          "Escalope de ternera con salvia y jamón curado."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Végétarien",
+          "Vegetarian",
+          "نباتي",
+          "Vegetariano"
+        ],
+        "text": [
+          "Pizzas, pâtes et gratins végétariens signalés à la carte.",
+          "Vegetarian pizzas, pasta and baked dishes marked on the menu.",
+          "بيتزا ومعكرونة وأطباق مخبوزة نباتية مميزة في القائمة.",
+          "Pizzas, pasta y gratinados vegetarianos señalados en la carta."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Jambon",
+          "Ham",
+          "شرائح اللحم",
+          "Jamón"
+        ],
+        "text": [
+          "Certains plats contiennent du porc ; option jambon halal sur d'autres. Cuisine entièrement halal non garantie.",
+          "Some dishes contain pork; others offer halal ham. The entire kitchen is not guaranteed halal.",
+          "بعض الأطباق تحتوي على لحم الخنزير؛ وتتوفر شرائح لحم حلال في أطباق أخرى. لا ضمان بأن المطبخ حلال بالكامل.",
+          "Algunos platos contienen cerdo; otros ofrecen jamón halal. No se garantiza que toda la cocina sea halal."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Stationnement",
+          "Parking",
+          "موقف السيارات",
+          "Aparcamiento"
+        ],
+        "text": [
+          "Dans la rue ou au parking public de Carré Eden.",
+          "Street parking or the nearby Carré Eden public garage.",
+          "موقف في الشارع أو الموقف العمومي لكاري إيدن.",
+          "Aparcamiento en la calle o en el aparcamiento público de Carré Eden."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "À emporter",
+          "Takeout",
+          "للأخذ خارج المطعم",
+          "Para llevar"
+        ],
+        "text": [
+          "Commande à emporter et livraison.",
+          "Takeout and delivery.",
+          "الطلب للأخذ خارج المطعم والتوصيل.",
+          "Comida para llevar y reparto a domicilio."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Accessibilité",
+          "Accessibility",
+          "سهولة الولوج",
+          "Accesibilidad"
+        ],
+        "text": [
+          "Accès sans marche et WC adaptés à confirmer.",
+          "Step-free entry and accessible restrooms not confirmed.",
+          "الولوج بدون درج ودورات المياه المهيأة غير مؤكدين.",
+          "Acceso sin escalones y baños adaptados sin confirmar."
+        ],
+        "basis": "uncertain"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://www.catanzaro.ma/la-carte"
+      }
+    ],
+    "sources": [
+      "https://www.catanzaro.ma/la-carte",
+      "https://www.catanzaro.ma/nous-trouver",
+      "https://www.catanzaro.ma/",
+      "https://restaurantguru.com/Catanzaro-Marrakesh",
+      "https://marocindex.com/en/marrakech/restaurant/le-catanzaro",
+      "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1413046-catanzaro.html"
+    ],
+    "reviewNotes": "Menu and operator location page verify parking, marked vegetarian dishes and choice of ham, delivery/takeout. Conflicting accessibility claims across third-party sources so no positive or negative guarantee. Verify saltimbocca ham type menu says jambon cru, other pork ham explicit; avoid if uncertain."
+  },
+  "plus61-marrakech": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://plus61.com/menu",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Bruschetta de poulpe mariné",
+          "Pickled octopus bruschetta",
+          "بروشيتا بالأخطبوط المتبل",
+          "Bruschetta de pulpo marinado"
+        ],
+        "description": [
+          "Au déjeuner : poulpe mariné sur focaccia, accompagné d'aïoli.",
+          "Lunch: pickled octopus on focaccia with aioli.",
+          "الغداء: أخطبوط متبل على فوكاتشا مع صلصة الأيولي.",
+          "Almuerzo: pulpo marinado sobre focaccia con alioli."
+        ]
+      },
+      {
+        "name": [
+          "Tortellini aux crevettes et burrata",
+          "Prawn and burrata tortellini",
+          "تورتيليني بالقمرون والبورّاتا",
+          "Tortellini de gambas y burrata"
+        ],
+        "description": [
+          "Au déjeuner : pâtes farcies aux crevettes et burrata, beurre citronné et soja blanc.",
+          "Lunch: filled pasta with prawns and burrata, lemon butter and white soy.",
+          "الغداء: معكرونة محشوة بالقمرون والبورّاتا مع زبدة الليمون والصويا البيضاء.",
+          "Almuerzo: pasta rellena de gambas y burrata, mantequilla de limón y soja blanca."
+        ]
+      },
+      {
+        "name": [
+          "Cavatelli à la ricotta",
+          "Ricotta cavatelli",
+          "كافاتيلّي بالريكوتا",
+          "Cavatelli de ricotta"
+        ],
+        "description": [
+          "Au dîner : petites pâtes aux champignons et stracciatella, beurre noisette et sauge.",
+          "Dinner: small pasta shells with mushrooms, stracciatella, browned butter and sage.",
+          "العشاء: معكرونة صغيرة بالفطر وستراتشاتيلا وزبدة محمرة ومريمية.",
+          "Cena: pasta corta con setas, stracciatella, mantequilla tostada y salvia."
+        ]
+      },
+      {
+        "name": [
+          "Panna cotta à la ricotta",
+          "Ricotta panna cotta",
+          "بانا كوتا بالريكوتا",
+          "Panna cotta de ricotta"
+        ],
+        "description": [
+          "Dessert crémeux à la ricotta, caramel au café espresso.",
+          "Creamy ricotta dessert with espresso caramel.",
+          "حلوى كريمية بالريكوتا وكراميل قهوة الإسبريسو.",
+          "Postre cremoso de ricotta con caramelo de café expreso."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Carte saisonnière",
+          "Seasonal menu",
+          "قائمة موسمية",
+          "Carta de temporada"
+        ],
+        "text": [
+          "Carte du déjeuner distincte de celle du dîner ; plats selon les produits de saison.",
+          "Separate lunch and dinner menus with seasonal changes.",
+          "قائمة الغداء مختلفة عن العشاء وتتغير حسب المنتجات الموسمية.",
+          "Cartas distintas para el almuerzo y la cena; cambios según la temporada."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "À emporter",
+          "Takeout",
+          "للأخذ خارج المطعم",
+          "Para llevar"
+        ],
+        "text": [
+          "Retrait ou livraison du lundi au samedi, de 12 h à 16 h.",
+          "Pickup or delivery Monday–Saturday, noon to 4 PM.",
+          "الأخذ من المطعم أو التوصيل من الاثنين إلى السبت، 12:00–16:00.",
+          "Recogida o reparto de lunes a sábado, de 12:00 a 16:00."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Groupes",
+          "Groups",
+          "المجموعات",
+          "Grupos"
+        ],
+        "text": [
+          "Dès 6 personnes : demande par e-mail et acompte.",
+          "Groups of 6+: email inquiry and deposit required.",
+          "ابتداءً من 6 أشخاص: طلب عبر البريد الإلكتروني وتسبيق.",
+          "Grupos de 6 o más: consulta por correo y depósito."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Allergènes",
+          "Allergens",
+          "مسببات الحساسية",
+          "Alérgenos"
+        ],
+        "text": [
+          "Fruits à coque, sésame et produits de la mer présents dans plusieurs plats ; signaler toute allergie.",
+          "Several dishes contain nuts, sesame or seafood; disclose allergies.",
+          "تحتوي أطباق عدة على المكسرات أو السمسم أو المأكولات البحرية؛ يرجى الإبلاغ عن الحساسية.",
+          "Varios platos incluyen frutos secos, sésamo o marisco; avisa de alergias."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Cadre",
+          "Setting",
+          "الفضاء",
+          "Espacio"
+        ],
+        "text": [
+          "En face du cinéma Colisée, avec cuisine contemporaine et bar.",
+          "Across from Cinéma Colisée, with contemporary cooking and a bar.",
+          "مقابل سينما كوليزي، بمطبخ معاصر وبار.",
+          "Frente al cine Colisée, con cocina contemporánea y bar."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Cartes déjeuner et dîner",
+          "Lunch and dinner menus",
+          "قائمتا الغداء والعشاء",
+          "Cartas de almuerzo y cena"
+        ],
+        "url": "https://plus61.com/menu"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://plus61.com/visit"
+      }
+    ],
+    "sources": [
+      "https://plus61.com/menu",
+      "https://plus61.com/s/lunch-english-holiday.pdf",
+      "https://plus61.com/s/english-dinner-holiday.pdf",
+      "https://plus61.com/visit",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d15328960-Reviews-Plus_61-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d15328960-Reviews-Plus_61-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Current linked holiday lunch and dinner PDFs downloaded from first-party HTML, dates from currently linked holiday menus and visit page says regular menu/service. Differentiate meal periods. Don't promise allergen-free kitchen or wheelchair specifics without verification."
+  },
+  "la-mome-marrakech": {
+    "checked": "2026-12-27",
+    "menuUrl": "https://lamomemarrakech.com/wp-content/uploads/2026/09/Menu-La-Mome-V.-10-Sep-.pdf",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Œufs Bénédicte au saumon",
+          "Smoked salmon eggs Benedict",
+          "بيض بنديكت بالسلمون المدخن",
+          "Huevos Benedict con salmón"
+        ],
+        "description": [
+          "Formule petit-déjeuner avec œuf Bénédicte, saumon fumé et avocat.",
+          "Breakfast Benedict with smoked salmon and avocado.",
+          "فطور بيض بنديكت مع السلمون المدخن والأفوكادو.",
+          "Huevos Benedict de desayuno con salmón ahumado y aguacate."
+        ]
+      },
+      {
+        "name": [
+          "Arancini à la truffe",
+          "Truffle arancini",
+          "أرانشيني بالكمأة",
+          "Arancini de trufa"
+        ],
+        "description": [
+          "Croquettes de riz croustillantes, mozzarella et crème de truffe.",
+          "Crisp rice croquettes with melted mozzarella and truffle cream.",
+          "كروكيت الأرز المقرمش مع موزاريلا ذائبة وكريمة الكمأة.",
+          "Croquetas crujientes de arroz con mozzarella fundida y crema de trufa."
+        ]
+      },
+      {
+        "name": [
+          "Tigre qui pleure",
+          "Crying tiger beef",
+          "طبق النمر الباكي باللحم",
+          "Ternera tigre que llora"
+        ],
+        "description": [
+          "Filet de bœuf avec sauce d'inspiration thaïlandaise et purée.",
+          "Beef fillet served with a Thai-style sauce and mashed potatoes.",
+          "فيليه لحم بقري مع صلصة على الطريقة التايلاندية وبطاطس مهروسة.",
+          "Filete de ternera con salsa de estilo tailandés y puré de patatas."
+        ]
+      },
+      {
+        "name": [
+          "Tajine de poulet aux olives",
+          "Chicken and olive tagine",
+          "طاجين الدجاج بالزيتون",
+          "Tajín de pollo con aceitunas"
+        ],
+        "description": [
+          "Poulet mijoté à la marocaine, olives et citron confit.",
+          "Moroccan-style slow-cooked chicken with olives and preserved lemon.",
+          "دجاج مطهو ببطء على الطريقة المغربية مع الزيتون والحامض المصير.",
+          "Pollo guisado al estilo marroquí con aceitunas y limón confitado."
+        ]
+      },
+      {
+        "name": [
+          "Pavlova aux fruits rouges",
+          "Red berry pavlova",
+          "بافلوفا بالفواكه الحمراء",
+          "Pavlova de frutos rojos"
+        ],
+        "description": [
+          "Meringue, fruits rouges, sorbet fraise et chantilly.",
+          "Meringue dessert with red berry preserve, strawberry sorbet and whipped cream.",
+          "حلوى الميرانغ مع الفواكه الحمراء ومثلجات الفراولة والقشدة المخفوقة.",
+          "Postre de merengue con confitura de frutos rojos, sorbete de fresa y nata montada."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Petit-déjeuner",
+          "Breakfast",
+          "الفطور",
+          "Desayuno"
+        ],
+        "text": [
+          "Formules parisienne, continentale et brunch ; boulangerie et pâtisserie sur place.",
+          "Parisian, continental and brunch options; on-site bakery and pastry shop.",
+          "خيارات فطور باريسية وقارية وبرانش؛ مخبزة وحلويات في المكان.",
+          "Opciones de desayuno parisino, continental y brunch; panadería y pastelería en el local."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Brunch",
+          "Brunch",
+          "البرانش",
+          "Brunch"
+        ],
+        "text": [
+          "Proposé de 7 h à 16 h.",
+          "Available 7 AM–4 PM.",
+          "متاح من السابعة صباحًا حتى الرابعة مساءً.",
+          "Disponible de 7:00 a 16:00."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Cuisine marocaine",
+          "Moroccan cooking",
+          "المطبخ المغربي",
+          "Cocina marroquí"
+        ],
+        "text": [
+          "Tajines et tanjia à partir de midi ; couscous du vendredi.",
+          "Tagines and tanjia from noon; Friday couscous.",
+          "الطواجن والطنجية ابتداءً من الظهر؛ كسكس الجمعة.",
+          "Tajines y tanjia desde mediodía; cuscús los viernes."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Enfants",
+          "Children",
+          "الأطفال",
+          "Niños"
+        ],
+        "text": [
+          "Menu enfants avec petits burgers.",
+          "Children’s menu with mini burgers.",
+          "قائمة للأطفال تضم برغر صغير.",
+          "Menú infantil con minihamburguesas."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Menu enfants",
+          "Children's menu",
+          "قائمة للأطفال",
+          "Menú infantil"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Terrasse",
+          "Terrace",
+          "الشرفة",
+          "Terraza"
+        ],
+        "text": [
+          "Terrasse sur Guéliz Plaza, place du 16 Novembre.",
+          "Terrace at Guéliz Plaza, Place du 16 Novembre.",
+          "شرفة في جليز بلازا، ساحة 16 نونبر.",
+          "Terraza en Guéliz Plaza, plaza del 16 de Noviembre."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Terrasse",
+          "Terrace",
+          "شرفة",
+          "Terraza"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Dîner",
+          "Dinner",
+          "العشاء",
+          "Cena"
+        ],
+        "text": [
+          "Service du soir à partir de 18 h 30.",
+          "Evening service from 6:30 PM.",
+          "خدمة العشاء ابتداءً من السادسة والنصف مساءً.",
+          "Servicio de cena a partir de las 18:30."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://lamomemarrakech.com/fr/menu/"
+      }
+    ],
+    "sources": [
+      "https://lamomemarrakech.com/fr/menu/",
+      "https://lamomemarrakech.com/wp-content/uploads/2026/09/Menu-La-Mome-V.-10-Sep-.pdf",
+      "https://lamomemarrakech.com/fr/restaurant/",
+      "https://sam.ma/restaurant/la-mome-marrakech",
+      "https://sam.ma/en/restaurant/la-mome-marrakech"
+    ],
+    "reviewNotes": "First-party 32-page PDF linked directly from official menu HTML, OCR pages 11,17–29. Third-party current review/menu corroborates breakfast/children. No precise verified access or parking claim. Brunch timing third-party corroboration; check official PDF p11/p14 full before publish, omit timing if not confirmed."
   }
 }
