@@ -104,7 +104,12 @@
     "jawhara-fleurs",
     "hilal-sport-marrakech",
     "najm-car-marrakech",
-    "moslime-car-marrakech"
+    "moslime-car-marrakech",
+    "la-dragee-dor-marrakech",
+    "gm-cafe-gourmet",
+    "magimag-m-avenue",
+    "faces-m-avenue",
+    "epicure-gourmet-market"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1582,6 +1587,67 @@
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "First-party multi-language contacts and Waze match street and phone, conflict in street number resolved by using building/street address only. Named map embed viewport too broad to use as pin."
+    },
+    "la-dragee-dor-marrakech": {
+      "sources": [
+        "https://ladrageedor.com/nos-boutiques/",
+        "https://ladrageedor.com/edito/",
+        "https://ladrageedor.com/mariage/",
+        "https://www.waze.com/live-map/directions/ma/mraksh-aasfy/mraksh/la-dragee-dor?to=place.ChIJs7_QVJfurw0RW196TStT-y0"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Current official store page and named map match street and phone. Different building/unit details in 2025 catalogue and map; street only."
+    },
+    "gm-cafe-gourmet": {
+      "sources": [
+        "https://gmcafe.ma/contactez-nous/",
+        "https://gmcafe.ma/",
+        "https://sam.ma/restaurant/gm-cafe-gourmet-marrakech",
+        "https://fournigo.ma/nouvelles-ouvertures/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Current operator site and recent SAM listing confirm cafe identity and avenue, December reopening report corroborates current operation. Official short maps link unavailable to resolve exact coordinate."
+    },
+    "magimag-m-avenue": {
+      "sources": [
+        "https://magimag.ma/nos-magasins",
+        "https://m-avenue.ma/shopping-lifestyle/magimag/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official operator branch page and M Avenue tenant confirm exact complex; shared verified M Avenue location, not surveyed individual entrance."
+    },
+    "faces-m-avenue": {
+      "sources": [
+        "https://facesbeauty.ma/storelocator",
+        "https://m-avenue.ma/shopping-lifestyle/faces/",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/faces-beauty-m-avenue?to=place.ChIJtbhSUV7vrw0RUd_3NpVpLIo"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Operator store locator and official tenant page plus Waze confirm named M Avenue branch; shared verified complex marker."
+    },
+    "epicure-gourmet-market": {
+      "sources": [
+        "https://m-avenue.ma/en/experience-m-avenue-/epicure-gourmet-market/",
+        "https://m-avenue.ma/plan/",
+        "https://www.origamimi.com/2024/01/24/lepicerie-fine-du-mois-epicure-gourmet-market/",
+        "https://www.origamimi.com/2025/12/10/les-gourmandises-des-fetes/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue tenant and current mall plan corroborate independent local editorial profile; shared verified complex point."
     }
   }
 }

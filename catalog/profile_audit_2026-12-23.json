@@ -5253,6 +5253,78 @@
       "gaps": [
         "Exact unit number and business hours conflicting; no pin, no rates or commercial promises."
       ]
+    },
+    {
+      "name": "La Dragée d’Or Marrakech",
+      "slug": "la-dragee-dor-marrakech",
+      "sourceUrls": [
+        "https://ladrageedor.com/nos-boutiques/",
+        "https://ladrageedor.com/edito/",
+        "https://ladrageedor.com/mariage/",
+        "https://www.waze.com/live-map/directions/ma/mraksh-aasfy/mraksh/la-dragee-dor?to=place.ChIJs7_QVJfurw0RW196TStT-y0"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Conflicting building/unit and Sunday hours, no exact pin or opening schedule."
+      ]
+    },
+    {
+      "name": "GM Café Gourmet",
+      "slug": "gm-cafe-gourmet",
+      "sourceUrls": [
+        "https://gmcafe.ma/contactez-nous/",
+        "https://gmcafe.ma/",
+        "https://sam.ma/restaurant/gm-cafe-gourmet-marrakech",
+        "https://fournigo.ma/nouvelles-ouvertures/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact hours and street corner uncertain; only official phone/email published."
+      ]
+    },
+    {
+      "name": "Magimag M Avenue",
+      "slug": "magimag-m-avenue",
+      "sourceUrls": [
+        "https://magimag.ma/nos-magasins",
+        "https://m-avenue.ma/shopping-lifestyle/magimag/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No branch-specific hours or precise storefront pin; no repair/warranty promises."
+      ]
+    },
+    {
+      "name": "Faces M Avenue",
+      "slug": "faces-m-avenue",
+      "sourceUrls": [
+        "https://facesbeauty.ma/storelocator",
+        "https://m-avenue.ma/shopping-lifestyle/faces/",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/faces-beauty-m-avenue?to=place.ChIJtbhSUV7vrw0RUd_3NpVpLIo"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No branch-specific contact/hours verified, no product availability or prices."
+      ]
+    },
+    {
+      "name": "Epicure Gourmet Market",
+      "slug": "epicure-gourmet-market",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/experience-m-avenue-/epicure-gourmet-market/",
+        "https://m-avenue.ma/plan/",
+        "https://www.origamimi.com/2024/01/24/lepicerie-fine-du-mois-epicure-gourmet-market/",
+        "https://www.origamimi.com/2025/12/10/les-gourmandises-des-fetes/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No operator-owned website or branch-specific contact/hours verified. Do not assign mall's generic phone."
+      ]
     }
   ]
 }
