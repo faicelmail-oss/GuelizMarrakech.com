@@ -2593,5 +2593,733 @@
       "https://sam.ma/en/restaurant/la-mome-marrakech"
     ],
     "reviewNotes": "First-party 32-page PDF linked directly from official menu HTML, OCR pages 11,17–29. Third-party current review/menu corroborates breakfast/children. No precise verified access or parking claim. Brunch timing third-party corroboration; check official PDF p11/p14 full before publish, omit timing if not confirmed."
+  },
+  "le-petit-cornichon": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://lepetitcornichonmarrakech.com/menu/",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Tarte tatin d'échalotes",
+          "Shallot tarte tatin",
+          "تارت تاتان بالكراث",
+          "Tarta tatin de chalotas"
+        ],
+        "description": [
+          "Tarte renversée aux échalotes, accompagnée de crème acidulée.",
+          "Upside-down shallot tart with a tangy cream.",
+          "تارت مقلوبة بالكراث مع كريمة حامضة قليلًا.",
+          "Tarta invertida de chalotas con crema ligeramente ácida."
+        ]
+      },
+      {
+        "name": [
+          "Bœuf Wellington",
+          "Beef Wellington",
+          "لحم بقري ويلينغتون",
+          "Solomillo Wellington"
+        ],
+        "description": [
+          "Filet de bœuf en croûte, accompagné d'une mousseline de pommes de terre.",
+          "Beef in a pastry crust, served with smooth whipped potatoes.",
+          "فيليه لحم بقري مغلف بعجين مع بطاطس مهروسة ناعمة.",
+          "Solomillo de ternera envuelto en hojaldre, con puré de patatas suave."
+        ]
+      },
+      {
+        "name": [
+          "Macaronis au homard",
+          "Lobster macaroni gratin",
+          "غراتان المعكرونة بالكركند",
+          "Gratinado de macarrones con bogavante"
+        ],
+        "description": [
+          "Macaronis gratinés au homard et au comté.",
+          "Baked macaroni with lobster and aged Comté cheese.",
+          "معكرونة مخبوزة بالكركند وجبن كومتي المعتق.",
+          "Macarrones gratinados con bogavante y queso comté curado."
+        ]
+      },
+      {
+        "name": [
+          "Magret de canard rôti",
+          "Roasted duck breast",
+          "صدر بط مشوي",
+          "Magret de pato asado"
+        ],
+        "description": [
+          "Magret au sirop d'érable avec gratin dauphinois.",
+          "Duck breast glazed with maple syrup and served with creamy baked potatoes.",
+          "صدر بط بشراب القيقب مع غراتان البطاطس بالكريمة.",
+          "Magret glaseado con sirope de arce y gratinado de patatas."
+        ]
+      },
+      {
+        "name": [
+          "Cheesecake basque",
+          "Basque cheesecake",
+          "تشيزكيك باسكي",
+          "Tarta de queso vasca"
+        ],
+        "description": [
+          "Gâteau au fromage cuit dans la tradition du Pays basque.",
+          "Baked cheesecake in the Basque style.",
+          "كعكة جبن مخبوزة على الطريقة الباسكية.",
+          "Tarta de queso horneada al estilo vasco."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Déjeuner",
+          "Lunch",
+          "الغداء",
+          "Almuerzo"
+        ],
+        "text": [
+          "Formule bistronomique renouvelée chaque semaine.",
+          "Weekly changing bistro-style set menu.",
+          "قائمة غداء على طريقة البيسترو تتغير أسبوعيًا.",
+          "Menú de bistró que cambia cada semana."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Dîner",
+          "Dinner",
+          "العشاء",
+          "Cena"
+        ],
+        "text": [
+          "Carte semi-gastronomique évoluant avec les saisons.",
+          "Seasonal fine-dining-style menu.",
+          "قائمة عشاء راقية تتغير حسب الموسم.",
+          "Carta de cocina refinada que cambia con la temporada."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Terrasse",
+          "Terrace",
+          "الشرفة",
+          "Terraza"
+        ],
+        "text": [
+          "Petite terrasse arborée et salle intérieure.",
+          "Small planted terrace and indoor dining room.",
+          "شرفة صغيرة مزينة بالنباتات وقاعة داخلية.",
+          "Pequeña terraza con plantas y comedor interior."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Allergènes",
+          "Allergens",
+          "مسببات الحساسية",
+          "Alérgenos"
+        ],
+        "text": [
+          "Crustacés, lait et gluten présents dans certains plats.",
+          "Some dishes contain shellfish, dairy or gluten.",
+          "تحتوي بعض الأطباق على القشريات أو الحليب أو الغلوتين.",
+          "Algunos platos contienen crustáceos, lácteos o gluten."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Accessibilité",
+          "Accessibility",
+          "سهولة الولوج",
+          "Accesibilidad"
+        ],
+        "text": [
+          "Entrée signalée accessible en fauteuil roulant ; WC adaptés à confirmer.",
+          "Entrance reported as wheelchair-accessible; accessible restrooms not confirmed.",
+          "المدخل موصوف بأنه مناسب للكراسي المتحركة؛ المراحيض المهيأة غير مؤكدة.",
+          "Entrada indicada como accesible en silla de ruedas; baños adaptados sin confirmar."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Horaires",
+          "Hours",
+          "الأوقات",
+          "Horarios"
+        ],
+        "text": [
+          "Déjeuner et dîner en semaine ; confirmer les éventuels services du week-end.",
+          "Weekday lunch and dinner; confirm any weekend service.",
+          "الغداء والعشاء خلال أيام الأسبوع؛ يُرجى التأكد من خدمة نهاية الأسبوع.",
+          "Almuerzo y cena entre semana; confirma el servicio de fin de semana."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Boissons",
+          "Drinks",
+          "المشروبات",
+          "Bebidas"
+        ],
+        "text": [
+          "Cave de vins, notamment de petits producteurs français.",
+          "Wine list focusing on smaller French producers.",
+          "قائمة نبيذ خاصة بمنتجين فرنسيين صغار.",
+          "Carta de vinos centrada en pequeños productores franceses."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://lepetitcornichonmarrakech.com/menu/"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://lepetitcornichonmarrakech.com/contact/"
+      }
+    ],
+    "sources": [
+      "https://lepetitcornichonmarrakech.com/menu/",
+      "https://lepetitcornichonmarrakech.com/",
+      "https://lepetitcornichonmarrakech.com/contact/",
+      "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Le-Petit-Cornichon.html",
+      "https://vivre-le-maroc.com/lieu/le-petit-cornichon",
+      "https://restaurantguru.com/Le-Petit-Cornichon-Marrakesh",
+      "https://marocindex.com/marrakech/restaurant/le-petit-cornichon"
+    ],
+    "reviewNotes": "First-party menu names/ingredients; 50 Best and local editorial corroborate terrace and lunch; directory access reports not precise enough to guarantee toilets/interior, qualify. Official contact says weekend closed, other listings differ; no change to official hours. Avoid template footer."
+  },
+  "bagatelle": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://7a39ba6a-8aa4-4c84-b853-6a9f5e34c890.usrfiles.com/ugd/7a39ba_a8e063c21f2e4037815bb6b45fa7d8ef.pdf",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Saumon fumé au bois d'argan",
+          "Argan-wood smoked salmon",
+          "سلمون مدخن بخشب الأركان",
+          "Salmón ahumado con madera de argán"
+        ],
+        "description": [
+          "Saumon fumé avec le bois de l'arganier marocain.",
+          "Salmon smoked over Moroccan argan wood.",
+          "سلمون مدخن بخشب شجرة الأركان المغربية.",
+          "Salmón ahumado con madera del argán marroquí."
+        ]
+      },
+      {
+        "name": [
+          "Soupe à l'oignon gratinée",
+          "French onion soup",
+          "حساء البصل الفرنسي",
+          "Sopa de cebolla gratinada"
+        ],
+        "description": [
+          "Soupe d'oignons traditionnelle avec fromage gratiné.",
+          "Traditional onion soup finished with melted cheese.",
+          "حساء بصل تقليدي مغطى بجبن محمر.",
+          "Sopa tradicional de cebolla con queso gratinado."
+        ]
+      },
+      {
+        "name": [
+          "Pastilla au poulet et amandes",
+          "Chicken and almond pastilla",
+          "بسطيلة بالدجاج واللوز",
+          "Pastela de pollo y almendras"
+        ],
+        "description": [
+          "Feuilleté marocain sucré-salé au poulet et aux amandes.",
+          "Sweet-savory Moroccan pastry filled with chicken and almonds.",
+          "بسطيلة مغربية تجمع بين الحلو والمالح بالدجاج واللوز.",
+          "Pastel marroquí de hojaldre agridulce con pollo y almendras."
+        ]
+      },
+      {
+        "name": [
+          "Tajine d'agneau aux pruneaux",
+          "Lamb and prune tagine",
+          "طاجين الغنم بالبرقوق المجفف",
+          "Tajín de cordero con ciruelas"
+        ],
+        "description": [
+          "Agneau mijoté avec des pruneaux dans la tradition marocaine.",
+          "Slow-cooked lamb with prunes in the Moroccan tradition.",
+          "لحم غنم مطهو ببطء مع البرقوق المجفف على الطريقة المغربية.",
+          "Cordero cocinado lentamente con ciruelas pasas al estilo marroquí."
+        ]
+      },
+      {
+        "name": [
+          "Crème brûlée orange-vanille",
+          "Orange and vanilla crème brûlée",
+          "كريم بروليه بالبرتقال والفانيلا",
+          "Crème brûlée de naranja y vainilla"
+        ],
+        "description": [
+          "Crème à la vanille parfumée au zeste d'orange, sous une croûte caramélisée.",
+          "Vanilla custard scented with orange zest under a caramelized sugar crust.",
+          "كريمة بالفانيلا وقشر البرتقال تحت طبقة سكر مكرمل.",
+          "Crema de vainilla aromatizada con piel de naranja y cubierta de azúcar caramelizado."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Cuisine marocaine",
+          "Moroccan classics",
+          "المطبخ المغربي",
+          "Clásicos marroquíes"
+        ],
+        "text": [
+          "Pastilla, tajines et couscous du vendredi.",
+          "Pastilla, tagines and Friday couscous.",
+          "بسطيلة وطواجن وكسكس الجمعة.",
+          "Pastela, tajines y cuscús de los viernes."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Déjeuner",
+          "Lunch",
+          "الغداء",
+          "Almuerzo"
+        ],
+        "text": [
+          "12 h–15 h, jusqu'à 16 h le dimanche.",
+          "Noon–3 PM, until 4 PM on Sundays.",
+          "من الظهر حتى الثالثة، وحتى الرابعة يوم الأحد.",
+          "12:00–15:00, hasta las 16:00 los domingos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Dîner",
+          "Dinner",
+          "العشاء",
+          "Cena"
+        ],
+        "text": [
+          "19 h–23 h tous les jours.",
+          "7–11 PM daily.",
+          "من السابعة حتى الحادية عشرة مساءً يوميًا.",
+          "19:00–23:00 todos los días."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Terrasse",
+          "Terrace",
+          "الشرفة",
+          "Terraza"
+        ],
+        "text": [
+          "Terrasse extérieure ombragée et brumisée.",
+          "Shaded outdoor terrace with mist cooling.",
+          "شرفة خارجية مظللة ومزودة برذاذ منعش.",
+          "Terraza exterior sombreada con nebulización."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Porc",
+          "Pork",
+          "لحم الخنزير",
+          "Cerdo"
+        ],
+        "text": [
+          "La carte signale les plats qui contiennent du porc.",
+          "Dishes that contain pork are marked on the menu.",
+          "الأطباق المحتوية على لحم الخنزير مميزة في القائمة.",
+          "Los platos con cerdo están señalados en la carta."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Accessibilité",
+          "Accessibility",
+          "سهولة الولوج",
+          "Accesibilidad"
+        ],
+        "text": [
+          "Accès en fauteuil roulant signalé ; détails des WC et du seuil à confirmer.",
+          "Wheelchair access reported; threshold and restroom details not confirmed.",
+          "تتوفر إشارة إلى إمكانية الولوج بالكراسي المتحركة؛ تفاصيل المدخل والمراحيض غير مؤكدة.",
+          "Acceso en silla de ruedas indicado; detalles del umbral y baños sin confirmar."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://www.restaurant-bagatelle-marrakech.com/menu"
+      }
+    ],
+    "sources": [
+      "https://www.restaurant-bagatelle-marrakech.com/menu",
+      "https://www.restaurant-bagatelle-marrakech.com/",
+      "https://7a39ba6a-8aa4-4c84-b853-6a9f5e34c890.usrfiles.com/ugd/7a39ba_a8e063c21f2e4037815bb6b45fa7d8ef.pdf",
+      "https://www.visitmarrakech.com/fr/restaurants/bagatelle",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d1097815-Reviews-Bagatelle-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d1097815-Reviews-Bagatelle-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Official linked PDF menu matched actual dishes, pork marking and service hours. Friday couscous reported by operator-managed listing and reviewers; shaded terrace corroborated tourism board. Wheelchair listing lacks exact entrance and restroom details; no schema access guarantee."
+  },
+  "le-petit-paris": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Petit-déjeuner Goutte d'Or",
+          "Goutte d’Or Moroccan breakfast",
+          "فطور غوت دور المغربي",
+          "Desayuno marroquí Goutte d’Or"
+        ],
+        "description": [
+          "Msemen, baghrir, batbout, amlou, jben et œufs au khlii, avec boisson chaude et jus.",
+          "Moroccan flatbreads and pancakes, amlou, fresh jben cheese and eggs with preserved meat, with hot drink and juice.",
+          "مسمن وبغرير وبطبوط وأملو وجبن بلدي وبيض بالخليع مع مشروب ساخن وعصير.",
+          "Panes y crepes marroquíes, amlou, queso fresco jben y huevos con carne conservada, con bebida caliente y zumo."
+        ]
+      },
+      {
+        "name": [
+          "Brick au thon",
+          "Tuna brick",
+          "بريك بالتونة",
+          "Brick de atún"
+        ],
+        "description": [
+          "Feuilleté croustillant garni de thon, œufs, oignons et pommes de terre.",
+          "Crisp pastry filled with tuna, eggs, onions and mashed potatoes.",
+          "رقائق مقرمشة محشوة بالتونة والبيض والبصل والبطاطس المهروسة.",
+          "Masa crujiente rellena de atún, huevos, cebolla y patatas."
+        ]
+      },
+      {
+        "name": [
+          "Émincé de poulet aux champignons",
+          "Chicken and mushroom sauté",
+          "شرائح الدجاج بالفطر",
+          "Pollo salteado con champiñones"
+        ],
+        "description": [
+          "Émincé de poulet aux champignons avec accompagnement au choix.",
+          "Sliced chicken with mushrooms and a choice of side.",
+          "شرائح دجاج بالفطر مع مرافق حسب الاختيار.",
+          "Pollo en tiras con champiñones y guarnición a elegir."
+        ]
+      },
+      {
+        "name": [
+          "Fondant chocolat cœur amlou",
+          "Chocolate fondant with amlou center",
+          "فوندو الشوكولاتة بقلب أملو",
+          "Coulant de chocolate con corazón de amlou"
+        ],
+        "description": [
+          "Gâteau au chocolat au cœur d'amlou, pâte marocaine traditionnellement à base d'amandes et d'huile d'argan.",
+          "Chocolate cake with a molten amlou center, a Moroccan spread traditionally made with almonds and argan oil.",
+          "كعكة شوكولاتة بقلب أملو، معجون مغربي تقليدي من اللوز وزيت الأركان.",
+          "Pastel de chocolate con corazón de amlou, pasta marroquí tradicional de almendras y aceite de argán."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Petit-déjeuner",
+          "Breakfast",
+          "الفطور",
+          "Desayuno"
+        ],
+        "text": [
+          "Formules marocaines, viennoiseries, œufs et toasts.",
+          "Moroccan breakfast sets, pastries, eggs and toast.",
+          "وجبات فطور مغربية ومعجنات وبيض وتوست.",
+          "Desayunos marroquíes, bollería, huevos y tostadas."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Boissons",
+          "Drinks",
+          "المشروبات",
+          "Bebidas"
+        ],
+        "text": [
+          "Cafés, jus frais et matcha chaud ou glacé.",
+          "Coffee, fresh juices and hot or iced matcha.",
+          "قهوة وعصائر طازجة وماتشا ساخنة أو مثلجة.",
+          "Café, zumos naturales y matcha caliente o con hielo."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Allergènes",
+          "Allergens",
+          "مسببات الحساسية",
+          "Alérgenos"
+        ],
+        "text": [
+          "Amandes, œufs, lait et gluten présents dans certains plats et desserts.",
+          "Some dishes and desserts contain almonds, eggs, dairy or gluten.",
+          "تحتوي بعض الأطباق والحلويات على اللوز والبيض والحليب أو الغلوتين.",
+          "Algunos platos y postres contienen almendras, huevos, lácteos o gluten."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Horaires",
+          "Hours",
+          "الأوقات",
+          "Horarios"
+        ],
+        "text": [
+          "Lundi–vendredi 9 h–20 h ; samedi–dimanche 10 h–22 h.",
+          "Monday–Friday 9 AM–8 PM; weekends 10 AM–10 PM.",
+          "الاثنين–الجمعة 9 صباحًا–8 مساءً؛ السبت والأحد 10 صباحًا–10 مساءً.",
+          "Lunes–viernes 9:00–20:00; sábado y domingo 10:00–22:00."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservations",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Sur place ou par téléphone.",
+          "In person or by phone.",
+          "في المكان أو عبر الهاتف.",
+          "En el local o por teléfono."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf"
+      }
+    ],
+    "sources": [
+      "https://lepetitparis.ma/",
+      "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d34106787-Reviews-Le_Petit_Paris-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d34106787-Reviews-Le_Petit_Paris-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Official Moroccan operator site with linked 16-page image menu OCR confirms dishes, first-party exact hours and address. Small number of independent reviews corroborate breakfast/lunch/early evening but not specific accessibility, parking or guarantees. No unrelated French Le Petit Paris."
+  },
+  "le-loft": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://www.restaurant-loft.com/menu",
+    "replacePractical": true,
+    "dishes": [
+      {
+        "name": [
+          "Os à moelle",
+          "Roasted bone marrow",
+          "نخاع العظم المشوي",
+          "Tuétano asado"
+        ],
+        "description": [
+          "Moelle servie avec fleur de sel de l'Atlas et toasts grillés.",
+          "Bone marrow served with Atlas fleur de sel and grilled toast.",
+          "نخاع عظم مع زهرة ملح الأطلس وخبز محمص.",
+          "Tuétano servido con flor de sal del Atlas y tostadas."
+        ]
+      },
+      {
+        "name": [
+          "Tartare de bœuf au couteau",
+          "Hand-cut beef tartare",
+          "تارتار اللحم البقري",
+          "Tartar de ternera cortado a cuchillo"
+        ],
+        "description": [
+          "Filet de bœuf cru découpé au couteau, accompagné de frites.",
+          "Raw beef fillet chopped by hand, served with fries.",
+          "فيليه لحم بقري نيء مقطع بالسكين يقدم مع بطاطس مقلية.",
+          "Solomillo de ternera crudo cortado a cuchillo con patatas fritas."
+        ]
+      },
+      {
+        "name": [
+          "Foie de veau persillé",
+          "Veal liver with parsley",
+          "كبد العجل بالبقدونس",
+          "Hígado de ternera al perejil"
+        ],
+        "description": [
+          "Foie de veau à l'ail et au persil, servi avec purée maison.",
+          "Veal liver with garlic and parsley, served with house-made mashed potatoes.",
+          "كبد عجل بالثوم والبقدونس يقدم مع بطاطس مهروسة محضرة في المطعم.",
+          "Hígado de ternera con ajo y perejil, acompañado de puré casero."
+        ]
+      },
+      {
+        "name": [
+          "Île flottante",
+          "Floating island",
+          "إيل فلوتانت",
+          "Isla flotante"
+        ],
+        "description": [
+          "Dessert français de blancs d'œufs sur crème anglaise, avec nougatine et caramel.",
+          "French dessert of soft egg whites floating on custard, with caramel and crunchy nougatine.",
+          "حلوى فرنسية من بياض البيض على كريمة إنجليزية مع الكراميل ونوغاتين مقرمش.",
+          "Postre francés de claras sobre crema inglesa, con caramelo y nougatine crujiente."
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Formule du midi",
+          "Weekday set lunch",
+          "وجبة الغداء",
+          "Menú de mediodía"
+        ],
+        "text": [
+          "Lundi–vendredi, 12 h–16 h, hors jours fériés.",
+          "Monday–Friday, noon–4 PM, except public holidays.",
+          "الاثنين–الجمعة، من الظهر إلى الرابعة، باستثناء العطل الرسمية.",
+          "Lunes–viernes, 12:00–16:00, excepto festivos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Végétarien",
+          "Vegetarian",
+          "نباتي",
+          "Vegetariano"
+        ],
+        "text": [
+          "Nems végétariens proposés à la carte.",
+          "Vegetarian spring rolls listed on the menu.",
+          "لفائف نيم نباتية متوفرة في القائمة.",
+          "Rollitos vietnamitas vegetarianos en la carta."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Alcool",
+          "Alcohol",
+          "الكحول",
+          "Alcohol"
+        ],
+        "text": [
+          "Certains plats peuvent être flambés au cognac ; vins au verre.",
+          "Some dishes can be flambéed with cognac; wine by the glass.",
+          "بعض الأطباق يمكن تحميرها بالكونياك؛ نبيذ بالكأس.",
+          "Algunos platos se pueden flambear con coñac; vinos por copa."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Groupes",
+          "Groups",
+          "المجموعات",
+          "Grupos"
+        ],
+        "text": [
+          "Capacité annoncée jusqu'à 70 personnes pour groupes et événements.",
+          "Stated capacity up to 70 for groups and events.",
+          "سعة معلنة حتى 70 شخصًا للمجموعات والمناسبات.",
+          "Capacidad indicada de hasta 70 personas para grupos y eventos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Carte",
+          "Menu",
+          "القائمة",
+          "Carta"
+        ],
+        "text": [
+          "Cuisine de bistrot et suggestions du jour, notamment la pêche du jour.",
+          "Bistro classics and daily specials, including the catch of the day.",
+          "أطباق البيسترو التقليدية واقتراحات اليوم ومنها سمك اليوم.",
+          "Clásicos de bistró y sugerencias del día, incluida la pesca del día."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://www.restaurant-loft.com/menu"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://www.restaurant-loft.com/"
+      }
+    ],
+    "sources": [
+      "https://www.restaurant-loft.com/menu",
+      "https://www.restaurant-loft.com/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d2720589-Reviews-Restaurant_Le_LOFT-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d2720589-Reviews-Restaurant_Le_LOFT-Marrakech_Marrakech_Safi.html"
+    ],
+    "reviewNotes": "Operator exact menu matches recurring guest reports about veal liver, bone marrow, tartare. Official set lunch hours and group capacity. Street parking listed but exact restrictions/availability not confirmed; access listings inconclusive. No claim of fully vegetarian/halal menu."
   }
 }
