@@ -1246,12 +1246,15 @@
         "https://www.cliniqueibntofail.com/contactez-nous",
         "https://www.cliniqueibntofail.com/la-clinique/prsentation-de-la-clinique",
         "https://www.cliniqueibntofail.com/hopital-prive-marrakech-gueliz",
-        "https://www.cliniqueibntofail.com/"
+        "https://www.cliniqueibntofail.com/",
+        "https://www.cliniqueibntofail.com/specialite/clinique-urgences-marrakech-gueliz",
+        "https://www.cliniqueibntofail.com/detail-post/pour-la-sante-de-vos-yeux"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Private Clinique Ibn Tofail is distinct from public CHU Hôpital Ibn Tofail. Historical facility counts and equipment models may be stale; omit. Phone confirmed on contact page; no guarantee of emergency admission or clinic-wide opening hours."
+        "Private Clinique Ibn Tofail is distinct from public CHU Hôpital Ibn Tofail. Historical facility counts and equipment models may be stale; omit. Phone confirmed on contact page; no guarantee of emergency admission or clinic-wide opening hours.",
+        "Previous explicit eye-emergency exclusion cannot be confirmed on latest official emergency information; clinic homepage mentions ophthalmic services, but overnight coverage not confirmed. Remove categorical exclusion and make no guarantee of specialty emergency availability."
       ]
     },
     {
@@ -1518,12 +1521,14 @@
         "https://www.restaurant-mammamia.com/menu",
         "https://www.restaurant-mammamia.com/reservation",
         "https://www.visitmarrakech.com/fr/restaurants/mamma-mia",
-        "https://marocindex.com/en/marrakech/restaurant/mamma-mia"
+        "https://marocindex.com/en/marrakech/restaurant/mamma-mia",
+        "https://www.restaurant-mammamia.com/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Tourism board map at 31.63449,-8.01314 and directory Waze pin 31.6347018,-8.0131463 are within ~24m; the latter matches adjacent Loft address. No exact guarantee of doorway or allergens. Official menu specifically mentions pork and halal alternatives for some dishes, never label the restaurant halal."
+        "Tourism board map at 31.63449,-8.01314 and directory Waze pin 31.6347018,-8.0131463 are within ~24m; the latter matches adjacent Loft address. No exact guarantee of doorway or allergens. Official menu specifically mentions pork and halal alternatives for some dishes, never label the restaurant halal.",
+        "No menu prices or full list, dietary distinctions limited to verified published details."
       ]
     },
     {
@@ -1538,9 +1543,10 @@
         "https://aroundus.com/p/175320019-my-kechmara"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official contact +212 663 25 97 10 differs from old directory number, use official. Primary hours 10–02, some older third-party hours differ; verify kitchen service when booking. Dated menu PDF not price guarantee. Coordinates agree two matching address sources."
+        "Official contact +212 663 25 97 10 differs from old directory number, use official. Primary hours 10–02, some older third-party hours differ; verify kitchen service when booking. Dated menu PDF not price guarantee. Coordinates agree two matching address sources.",
+        "No prices or happy-hour claims; linked menu points to another brand, only own website examples used."
       ]
     },
     {
@@ -1553,9 +1559,10 @@
         "https://www.telecontact.ma/annonceur/beauty-success/3166190/marrakech.php"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official store list branch address and phone verified; site link staging.bs.nw.ma is stale, use official store page. Directions links to map viewport without shop pin and differs from reliable Plaza location, omit shop coordinate. Group-wide services and catalogue stock cannot be guaranteed in each store."
+        "Official store list branch address and phone verified; site link staging.bs.nw.ma is stale, use official store page. Directions links to map viewport without shop pin and differs from reliable Plaza location, omit shop coordinate. Group-wide services and catalogue stock cannot be guaranteed in each store.",
+        "Existing branch-specific hours and broad products adequate; no stock or available treatments inferred."
       ]
     },
     {
@@ -1566,12 +1573,14 @@
         "https://yza-shop.com/contact",
         "https://yza-shop.com/reservationatelier",
         "https://yza-shop.com/histoire",
-        "https://www.visitmarrakech.com/fr/shopping/yza-atelier-boutique-dartisanat-feminin-a-gueliz"
+        "https://www.visitmarrakech.com/fr/shopping/yza-atelier-boutique-dartisanat-feminin-a-gueliz",
+        "https://yza-shop.com/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official Google place ID link does not expose a coordinate; official tourism pin 31.63403,-8.01380 conflicts with adjacent Rôtisserie official pin by about 120m. No precise map point until verified; official street address retained. No promise of seeing particular artisan activity or a fixed creative-workshop schedule."
+        "Official Google place ID link does not expose a coordinate; official tourism pin 31.63403,-8.01380 conflicts with adjacent Rôtisserie official pin by about 120m. No precise map point until verified; official street address retained. No promise of seeing particular artisan activity or a fixed creative-workshop schedule.",
+        "No lifetime repair guarantee, wage or shipping promise, fixed production time or workshop fee claims."
       ]
     },
     {
@@ -1585,9 +1594,10 @@
         "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/fadila-el-gadi?to=place.ChIJkxK5jo7urw0RmfztGL-xPL4"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Brand confirms distinct Guéliz store at 61 Rue Yougoslavie, separate from Royal Mansour. No verified current opening hours. Passage and shop number 40 are independently reported; not asserting specific door number. Waze listing confirmed address but exact coordinates not reliably extractable."
+        "Brand confirms distinct Guéliz store at 61 Rue Yougoslavie, separate from Royal Mansour. No verified current opening hours. Passage and shop number 40 are independently reported; not asserting specific door number. Waze listing confirmed address but exact coordinates not reliably extractable.",
+        "No pricing, model availability, guarantees or celebrity endorsement claims."
       ]
     },
     {
@@ -1600,9 +1610,10 @@
         "https://www.yellowpages.ma/phone-212-524458200-LIBRAIRIE-PAPETERIE-GUELIZ-EL-OUAFI-OUSSAMA-Marrakech-MAEN45673.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Maison du Livre professional listing provides official contact and address, Google shortlink resolved to named EL OUAFI OUSSAMA exact pin. Waze/Yellow pages give rue Sourya 10; use association's precise building/shop label rather than duplicate listing. No independently verified official website or hours; third-party hours differ, omit."
+        "Maison du Livre professional listing provides official contact and address, Google shortlink resolved to named EL OUAFI OUSSAMA exact pin. Waze/Yellow pages give rue Sourya 10; use association's precise building/shop label rather than duplicate listing. No independently verified official website or hours; third-party hours differ, omit.",
+        "No direct source confirming stock or current hours; existing neighborhood profile sufficient."
       ]
     },
     {
@@ -1616,9 +1627,10 @@
         "https://ar.charika.ma/societe-confection-arc-en-ciel-12952"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official branch phone and address verified; official Google link resolves exact Arc en Ciel Confection coordinate, distinguish workshop at Al Massar and Marrakech Garden showroom. Email is company-wide. No verified branch opening hours."
+        "Official branch phone and address verified; official Google link resolves exact Arc en Ciel Confection coordinate, distinguish workshop at Al Massar and Marrakech Garden showroom. Email is company-wide. No verified branch opening hours.",
+        "No workshop production guarantees, exact hours or client claims."
       ]
     },
     {
@@ -1630,9 +1642,10 @@
         "https://marrakech.jeffdebruges.ma/nos-boutiques/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official French branch page currently lists Mon–Sat 09:00–20:00 and Sun 11:00–18:00; cached Morocco-specific shop page showed 09:00–19:30 Mon–Sat, currently redirects to password gate. Retain Sunday hours as agreed in practical notes, do not add structured conflicting hours. No claims of French discount schemes or delivery options in Morocco; no precise point confirmed."
+        "Official French branch page currently lists Mon–Sat 09:00–20:00 and Sun 11:00–18:00; cached Morocco-specific shop page showed 09:00–19:30 Mon–Sat, currently redirects to password gate. Retain Sunday hours as agreed in practical notes, do not add structured conflicting hours. No claims of French discount schemes or delivery options in Morocco; no precise point confirmed.",
+        "Branch-specific offerings, avoid France terms, prices, delivery promises and stock guarantees."
       ]
     },
     {
@@ -1645,9 +1658,10 @@
         "https://maps.app.goo.gl/bbkZHsZXbPygBes5A"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official map shortlink resolves named property exact coordinate. Official site lists 08:00 opening but independent menu site 10:00; use official hours, distinguish kitchen hours and brunch availability. Menu sources report Mediterranean dishes, no unsupported recurring DJ or guaranteed pétanque sessions. Not assuming halal, vegan, accessibility or prices."
+        "Official map shortlink resolves named property exact coordinate. Official site lists 08:00 opening but independent menu site 10:00; use official hours, distinguish kitchen hours and brunch availability. Menu sources report Mediterranean dishes, no unsupported recurring DJ or guaranteed pétanque sessions. Not assuming halal, vegan, accessibility or prices.",
+        "Official site confirms hours, location and contacts. Existing profile covers cuisine and garden; direct current menu inaccessible."
       ]
     },
     {
@@ -1661,9 +1675,10 @@
         "https://www.charika.ma/societe-la-truffe-941734"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Multiple recent local sources confirm December 2025 opening, exact address, public phone and Mon–Sat hours, but no direct official website found. Hours are reported, not official; precise map point not independently verified. Do not promise specific premium products in stock, same-day delivery, dietary certification, or seasonal offers."
+        "Multiple recent local sources confirm December 2025 opening, exact address, public phone and Mon–Sat hours, but no direct official website found. Hours are reported, not official; precise map point not independently verified. Do not promise specific premium products in stock, same-day delivery, dietary certification, or seasonal offers.",
+        "Recent founder/business reporting and supplied stock themes; no current product guarantee, prices or fixed hours."
       ]
     },
     {

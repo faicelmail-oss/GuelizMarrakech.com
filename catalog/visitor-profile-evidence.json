@@ -216,10 +216,13 @@
       "sources": [
         "https://www.cliniqueibntofail.com/specialite/clinique-urgences-marrakech-gueliz",
         "https://www.cliniqueibntofail.com/contactez-nous",
-        "https://www.cliniqueibntofail.com/la-clinique/prsentation-de-la-clinique"
+        "https://www.cliniqueibntofail.com/la-clinique/prsentation-de-la-clinique",
+        "https://www.cliniqueibntofail.com/detail-post/pour-la-sante-de-vos-yeux"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Previous explicit eye-emergency exclusion cannot be confirmed on latest official emergency information; clinic homepage mentions ophthalmic services, but overnight coverage not confirmed. Remove categorical exclusion and make no guarantee of specialty emergency availability."
     },
     "polyclinique-les-narcisses": {
       "sources": [
@@ -3765,6 +3768,86 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No price copying, current program and ticket mode depend on screening, accessibility/parking unverified."
+    },
+    "la-truffe-epicerie-fine": {
+      "sources": [
+        "https://mwnlifestyle.com/2026/12/08/from-music-to-gourmet-food-sofia-marikhs-la-truffe-celebrates-one-year-in-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Recent founder/business reporting and supplied stock themes; no current product guarantee, prices or fixed hours."
+    },
+    "petanque-social-club": {
+      "sources": [
+        "https://pscmarrakech.com/",
+        "https://www.timeout.com/marrakech/restaurants/petanque-social-club"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official site confirms hours, location and contacts. Existing profile covers cuisine and garden; direct current menu inaccessible.",
+      "qualityEvidenceLimited": true
+    },
+    "jeff-de-bruges-marrakech-gueliz": {
+      "sources": [
+        "https://www.jeff-de-bruges.com/jeff-de-bruges-marrakech-gueliz",
+        "https://marrakech.jeffdebruges.ma/boutique/jeff-de-bruges-marrak/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch-specific offerings, avoid France terms, prices, delivery promises and stock guarantees."
+    },
+    "arc-en-ciel-confection-gueliz": {
+      "sources": [
+        "https://arcenciel.odoo.com/nos-magasin",
+        "https://arcenciel.odoo.com/contactus"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No workshop production guarantees, exact hours or client claims."
+    },
+    "librairie-papeterie-gueliz": {
+      "sources": [
+        "https://www.goafricaonline.com/ma/715196-librairie-papeterie-gueliz"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct source confirming stock or current hours; existing neighborhood profile sufficient.",
+      "qualityEvidenceLimited": true
+    },
+    "fadila-el-gadi": {
+      "sources": [
+        "https://www.fadilaelgadi.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No pricing, model availability, guarantees or celebrity endorsement claims."
+    },
+    "maison-yza-marrakech": {
+      "sources": [
+        "https://yza-shop.com/",
+        "https://yza-shop.com/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No lifetime repair guarantee, wage or shipping promise, fixed production time or workshop fee claims."
+    },
+    "beauty-success-marrakech-plaza": {
+      "sources": [
+        "https://beautysuccess.co/nos-points-de-vente/store/view/key/5",
+        "https://www.beautysuccess.fr/magasins-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific hours and broad products adequate; no stock or available treatments inferred.",
+      "qualityEvidenceLimited": true
+    },
+    "my-kechmara": {
+      "sources": [
+        "https://mykechmara-rooftop.com/",
+        "https://mykechmara-rooftop.com/contact-us/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices or happy-hour claims; linked menu points to another brand, only own website examples used."
+    },
+    "mamma-mia": {
+      "sources": [
+        "https://www.restaurant-mammamia.com/",
+        "https://www.restaurant-mammamia.com/menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No menu prices or full list, dietary distinctions limited to verified published details."
     }
   }
 }
