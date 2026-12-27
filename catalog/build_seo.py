@@ -504,6 +504,8 @@ from live_programmes import build as build_live_programmes
 build_live_programmes(ROOT,ORIGIN,read,write,data,new,indexed,graph,setgraph)
 from pharmacy_page import build as build_pharmacy_page
 build_pharmacy_page(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
+from hospital_hub import build as build_hospital_hub
+build_hospital_hub(ORIGIN,read,write,meta,lg,setgraph,data,new,indexed,lastmod)
 from venue_activity import build as build_venue_activity
 build_venue_activity(ROOT,ORIGIN,read,write,data,new,graph,setgraph)
 finish_sections(ROOT,ORIGIN,read,write,indexed,lastmod,all_redirects,json.loads((ROOT/'catalog/neighbourhood.json').read_text())['events'],json.loads((ROOT/'catalog/local-news.json').read_text()))
