@@ -3,7 +3,7 @@ No automated outreach, fetched proof, or mutation of the public catalogue.
 """
 import secrets,re,ipaddress
 from urllib.parse import urlencode,urlsplit
-from flask import abort, request, redirect, render_template_string
+from flask import abort, request, redirect, render_template_string, session
 from correction import route_path
 
 PUBLIC = 'https://guelizmarrakech.com'
@@ -157,7 +157,143 @@ fieldset.claim-section{border:0;border-bottom:1px solid var(--line);margin:0;pad
 .claim-history article{border-top:1px solid var(--line);padding:12px 0}.claim-history article p{font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media(max-width:600px){.claim-mast{padding-top:16px;padding-bottom:16px}.claim-brand strong{font-size:28px}.claim-brand img{width:31px;height:31px}.claim-main{padding-top:22px}.claim-back{margin-bottom:20px}.claim-grid,.claim-data{grid-template-columns:1fr;row-gap:14px}.claim-section{padding:18px 0}.claim-primary{width:100%}.claim-secondary{width:100%}}
+
+/* A restrained, accessible receipt using the existing Guéliz typography. */
+.claim-receipt{color:var(--ink);background:#fff;border:1px solid #e1e4e0;border-radius:12px;padding:0;width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 20px 70px #172a2430;box-sizing:border-box}
+.claim-receipt::backdrop{background:rgba(22,33,30,.58);backdrop-filter:blur(3px)}
+.claim-receipt-inner{padding:30px 34px 28px;border-top:4px solid #253c37}
+.claim-receipt-label{font-size:.77rem;letter-spacing:.035em;font-weight:720;color:#52605b;margin:0 0 15px}
+.claim-receipt-mark{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid #34413e;border-radius:50%;margin-bottom:14px;color:#253c37}
+.claim-receipt-mark svg{width:24px;height:24px}
+.claim-receipt h2{font-size:clamp(1.5rem,4vw,1.9rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 10px}
+.claim-receipt-lead{font-size:.96rem;line-height:1.6;margin:0 0 18px;color:#4e5854}
+.claim-receipt-summary{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:14px 0;border-block:1px solid #e0e3de;margin:0 0 19px}
+.claim-receipt-summary strong{display:block;font-size:.98rem;line-height:1.3}
+.claim-receipt-summary small{display:block;font-size:.75rem;color:#59635b;margin-top:5px}
+.claim-receipt-pill{font-weight:700;font-size:.75rem;color:#72531b;background:#fbf4e4;border:1px solid #ebd8b1;padding:5px 8px;border-radius:4px;text-align:center;flex:none}
+.claim-receipt h3{font-size:1rem;margin:0 0 12px}
+.claim-receipt-steps{counter-reset:step;list-style:none;margin:0;padding:0}
+.claim-receipt-steps li{counter-increment:step;display:grid;grid-template-columns:24px 1fr;gap:11px;margin:0 0 14px;align-items:start}
+.claim-receipt-steps li:before{content:counter(step);width:24px;height:24px;border:1px solid #cbd1cb;border-radius:50%;display:grid;place-items:center;font-size:.76rem;font-weight:700}
+.claim-receipt-steps li strong{font-size:.91rem;display:block;margin:1px 0 3px}
+.claim-receipt-steps li p{font-size:.86rem;color:#59635b;margin:0;line-height:1.5}
+.claim-receipt-track{font-size:.84rem;line-height:1.55;border-top:1px solid #e0e3de;padding-top:13px;margin:6px 0 16px;color:#59635b}
+.claim-receipt .claim-primary{width:100%;box-sizing:border-box}
+.claim-receipt-view{border:0;background:none;color:var(--ink);padding:0;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;margin:8px 0}
+.claim-optional-proof summary{cursor:pointer;font-weight:700;font-size:.95rem;padding:10px 0}
+@media(max-width:600px){.claim-receipt-inner{padding:19px 20px 20px}.claim-receipt-summary{flex-wrap:wrap}.claim-receipt{max-height:calc(100dvh - 24px);width:calc(100vw - 24px)}}
+
 """
+RECEIPT_COPY={
+  "fr": {
+    "label": "Demande de gestion de fiche",
+    "title": "Votre demande a bien été reçue",
+    "lead": "Votre demande pour gérer la fiche de cet établissement a été enregistrée par Guéliz Marrakech. Notre équipe va examiner votre dossier.",
+    "status": "En cours de vérification",
+    "ref": "Référence de la demande",
+    "next": "Que se passe-t-il maintenant ?",
+    "steps": [
+      [
+        "Examen de votre demande",
+        "Notre équipe vérifie votre lien avec l’établissement et votre habilitation à le représenter."
+      ],
+      [
+        "Informations complémentaires, si nécessaire",
+        "Nous pourrons vous contacter à l’aide de vos coordonnées professionnelles ou vous demander un justificatif complémentaire."
+      ],
+      [
+        "Accès à votre espace professionnel",
+        "Une fois votre rôle confirmé, vous pourrez gérer votre fiche et répondre aux contributions de la communauté."
+      ]
+    ],
+    "track": "Vous pouvez suivre l’avancement de votre demande dans votre espace professionnel. Aucune autre démarche n’est nécessaire pour le moment.",
+    "close": "Suivre ma demande",
+    "view": "Voir la confirmation de réception",
+    "extra": "Ajouter des informations à ma demande",
+    "pending": "Notre équipe examine votre demande et vérifie votre habilitation à représenter cet établissement. Vous n’avez aucune autre démarche à effectuer pour le moment. Vous pourrez suivre son avancement ici."
+  },
+  "en": {
+    "label": "Business profile management request",
+    "title": "We’ve received your request",
+    "lead": "Guéliz Marrakech has registered your request to manage this establishment’s profile. Our team will review it.",
+    "status": "Under review",
+    "ref": "Request reference",
+    "next": "What happens next?",
+    "steps": [
+      [
+        "Request review",
+        "Our team will check your relationship to the establishment and your authority to represent it."
+      ],
+      [
+        "Additional information, if needed",
+        "We may contact you using your business contact information or ask for additional evidence."
+      ],
+      [
+        "Access to your business workspace",
+        "Once your role is verified, you’ll be able to manage your profile and respond to community contributions."
+      ]
+    ],
+    "track": "You can track your request in your business workspace. There is nothing else you need to do for now.",
+    "close": "View my request",
+    "view": "View receipt confirmation",
+    "extra": "Add information to my request",
+    "pending": "Our team is reviewing your request and verifying your authority to represent this establishment. No further action is required at this time. You can track its progress here."
+  },
+  "ar": {
+    "label": "طلب إدارة صفحة المؤسسة",
+    "title": "تم استلام طلبك بنجاح",
+    "lead": "سجّل فريق جليز مراكش طلبك لإدارة صفحة هذه المؤسسة. سيقوم فريقنا بمراجعته.",
+    "status": "قيد المراجعة والتحقق",
+    "ref": "مرجع الطلب",
+    "next": "ماذا سيحدث بعد ذلك؟",
+    "steps": [
+      [
+        "مراجعة الطلب",
+        "سيتحقق فريقنا من علاقتك بالمؤسسة وصلاحيتك لتمثيلها."
+      ],
+      [
+        "معلومات إضافية عند الحاجة",
+        "قد نتواصل معك عبر بيانات الاتصال المهنية أو نطلب منك تقديم معلومات إضافية."
+      ],
+      [
+        "الدخول إلى فضاء المهنيين",
+        "بعد التحقق من صفتك، ستتمكن من إدارة الصفحة والرد على مساهمات أعضاء الموقع."
+      ]
+    ],
+    "track": "يمكنك متابعة حالة طلبك من فضاء المهنيين. لا يلزمك اتخاذ أي إجراء آخر حالياً.",
+    "close": "متابعة طلبي",
+    "view": "عرض تأكيد استلام الطلب",
+    "extra": "إضافة معلومات إلى طلبي",
+    "pending": "يراجع فريقنا طلبك ويتحقق من صلاحيتك لتمثيل المؤسسة. لا يلزمك اتخاذ أي إجراء آخر حالياً. يمكنك متابعة حالة الطلب هنا."
+  },
+  "es": {
+    "label": "Solicitud de gestión de ficha",
+    "title": "Hemos recibido tu solicitud",
+    "lead": "Guéliz Marrakech ha registrado tu solicitud para gestionar la ficha de este establecimiento. Nuestro equipo la revisará.",
+    "status": "En revisión",
+    "ref": "Referencia de la solicitud",
+    "next": "¿Qué sucede a continuación?",
+    "steps": [
+      [
+        "Revisión de la solicitud",
+        "Nuestro equipo comprobará tu vínculo con el establecimiento y tu autorización para representarlo."
+      ],
+      [
+        "Información adicional, si es necesario",
+        "Podremos ponernos en contacto contigo a través de tus datos profesionales o solicitarte información adicional."
+      ],
+      [
+        "Acceso al espacio profesional",
+        "Una vez verificada tu función, podrás gestionar la ficha y responder a las aportaciones de la comunidad."
+      ]
+    ],
+    "track": "Puedes consultar el estado de tu solicitud en el espacio profesional. No tienes que hacer nada más por el momento.",
+    "close": "Consultar mi solicitud",
+    "view": "Ver confirmación de recepción",
+    "extra": "Añadir información a mi solicitud",
+    "pending": "Nuestro equipo está revisando tu solicitud y comprobando tu autorización para representar al establecimiento. No necesitas realizar ningún otro trámite por ahora. Puedes consultar el estado aquí."
+  }
+}
 HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="same-origin"><title>{{f.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css"><style>{{style|safe}}</style></head>
 <body><header class="claim-mast claim-shell"><a class="claim-brand" href="{{public}}{{home}}" aria-label="Guéliz Marrakech"><img src="/assets/gueliz-icon.svg" alt=""><span><strong>guéliz</strong><small>Marrakech</small></span></a><a class="claim-account" href="{{account_path}}">{{workspace_label}}</a></header>
 <main class="claim-main" id="main"><a class="claim-back" href="{{back}}">{{f.back}}</a>
@@ -166,10 +302,23 @@ HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% end
 {% if not m %}<section class="claim-section"><h2>{{t.login}}</h2><p class="claim-note">{{account_help}}</p><p><a class="claim-primary owner-account-link" href="{{account_path}}">{{account_label}}</a></p></section>
 {% elif not enabled %}<p>{{t.closed}}</p>
 {% elif active %}
-{% if active.status=='pending' %}<section class="claim-section"><span class="claim-status">{{f.pending}}</span><p class="claim-note">{{t.pending}}</p><h2>{{t.challenge}}</h2><code class="claim-code" dir="ltr">{{active.challenge}}</code><p class="claim-note">{{t.challengehelp}}</p></section>
+{% if active.status=='pending' %}<section class="claim-section"><span class="claim-status">{{receipt.status}}</span><p class="claim-note">{{receipt.pending}}</p><button class="claim-receipt-view" type="button" id="claim-receipt-view">{{receipt.view}}</button></section>
+<dialog id="claim-receipt" class="claim-receipt" aria-labelledby="claim-receipt-title" aria-describedby="claim-receipt-lead" data-auto="{{ 'yes' if show_receipt else 'no' }}">
+<div class="claim-receipt-inner">
+<p class="claim-receipt-label">GUÉLIZ MARRAKECH · {{receipt.label}}</p>
+<div class="claim-receipt-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></div>
+<h2 id="claim-receipt-title">{{receipt.title}}</h2>
+<p id="claim-receipt-lead" class="claim-receipt-lead">{{receipt.lead}}</p>
+<div class="claim-receipt-summary"><div><strong>{{name}}</strong><small>{{receipt.ref}} <b dir="ltr">#{{active.id}}</b></small></div><span class="claim-receipt-pill">{{receipt.status}}</span></div>
+<h3>{{receipt.next}}</h3>
+<ol class="claim-receipt-steps">{% for heading,body in receipt.steps %}<li><div><strong>{{heading}}</strong><p>{{body}}</p></div></li>{% endfor %}</ol>
+<p class="claim-receipt-track">{{receipt.track}}</p>
+<button type="button" id="claim-receipt-close" class="claim-primary" autofocus>{{receipt.close}}</button>
+</div></dialog>
+<script>(function(){const d=document.getElementById('claim-receipt'),v=document.getElementById('claim-receipt-view'),c=document.getElementById('claim-receipt-close');if(!d||!v||!c)return;function open(){if(d.open)return;if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');}function close(){if(typeof d.close==='function')d.close();else d.removeAttribute('open');v.focus();}v.addEventListener('click',open);c.addEventListener('click',close);if(d.dataset.auto==='yes')open();})();</script>
 {% if active.first_name %}<section class="claim-section"><h2>{{f.details}}</h2><p class="claim-note">{{f.contact_note}}</p><dl class="claim-data"><div><dt>{{f.first}}</dt><dd>{{active.first_name}}</dd></div><div><dt>{{f.last}}</dt><dd>{{active.last_name}}</dd></div><div><dt>{{f.role}}</dt><dd>{{role_labels.get(active.role_code,active.role)}}{% if active.role_detail %} · {{active.role_detail}}{% endif %}</dd></div><div><dt>{{f.email}}</dt><dd dir="auto">{{active.email}}</dd></div><div><dt>{{f.phone}}</dt><dd dir="ltr">{{active.phone}}</dd></div></dl></section>
 {% else %}<section class="claim-section"><h2>{{f.legacy}}</h2><p class="claim-note">{{f.legacy_note}}</p></section>{% endif %}
-<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="proof"><input type="hidden" name="claim_id" value="{{active.id}}"><section class="claim-section"><h2>{{f.verification}}</h2><div class="claim-grid">{% if active.first_name %}<label class="claim-field">{{f.website}}<input type="url" name="website" dir="ltr" maxlength="500" value="{{draft.get('website',active.website)}}"></label><label class="claim-field">{{f.business_page}}<input type="url" name="business_page" dir="ltr" maxlength="500" value="{{draft.get('business_page',active.business_page)}}"></label>{% endif %}<label class="claim-field span">{{f.evidence}}<textarea name="proof" maxlength="1500">{{draft.get('proof',active.proof)}}</textarea></label></div><p class="claim-note">{{f.evidence_help}}</p><button class="claim-primary">{{t.saveproof}}</button></section></form>
+<details class="claim-optional-proof"{% if error %} open{% endif %}><summary>{{receipt.extra}}</summary><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="proof"><input type="hidden" name="claim_id" value="{{active.id}}"><section class="claim-section"><h2>{{f.verification}}</h2><div class="claim-grid">{% if active.first_name %}<label class="claim-field">{{f.website}}<input type="url" name="website" dir="ltr" maxlength="500" value="{{draft.get('website',active.website)}}"></label><label class="claim-field">{{f.business_page}}<input type="url" name="business_page" dir="ltr" maxlength="500" value="{{draft.get('business_page',active.business_page)}}"></label>{% endif %}<label class="claim-field span">{{f.evidence}}<textarea name="proof" maxlength="1500">{{draft.get('proof',active.proof)}}</textarea></label></div><p class="claim-note">{{f.evidence_help}}</p><button class="claim-primary">{{t.saveproof}}</button></section></form></details>
 {% elif active.status=='approved' %}<section class="claim-section"><span class="claim-status approved">{{f.approved}}</span><p class="claim-note">{{t.approved}}</p><p><a class="claim-primary owner-workspace-link" href="/owner/workspace?lang={{lang}}&amp;place={{slug}}">{{workspace_label}}</a></p></section>{% endif %}
 <form method="post" class="claim-section"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="withdraw"><input type="hidden" name="claim_id" value="{{active.id}}"><label class="claim-consent"><input type="checkbox" name="confirm" value="yes" required>{{t.confirmwithdraw}}</label><button class="claim-secondary">{{t.revoke if active.status=='approved' else t.withdraw}}</button></form>
 {% else %}
@@ -238,7 +387,15 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
                     active=c.execute("SELECT q.id,q.status,q.challenge,q.proof,q.role,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.member_id=%s AND q.place=%s AND q.status IN ('pending','approved')",(m['id'],slug)).fetchone()
                     previous=c.execute("SELECT status,updated FROM owner_claims WHERE member_id=%s AND place=%s AND status NOT IN ('pending','approved') ORDER BY updated DESC LIMIT 20",(m['id'],slug)).fetchall()
                     proposals=c.execute("SELECT p.kind,p.body,p.status FROM owner_proposals p JOIN owner_claims q ON q.id=p.claim_id WHERE q.member_id=%s AND q.place=%s ORDER BY p.created DESC LIMIT 100",(m['id'],slug)).fetchall()
-            return private(render_template_string(HTML,lang=lang,t=t,f=FORM_COPY[lang],role_labels=dict(zip(ROLE_CODES,FORM_COPY[lang]['roles'])),draft=draft or {},public=PUBLIC,home=HOME[lang],slug=slug,workspace_label={"fr":"Ouvrir mon espace professionnel","en":"Open my business workspace","ar":"فتح فضاء المهنيين","es":"Abrir mi espacio profesional"}[lang],style=CLAIM_STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=PUBLIC+{"fr":"/compte/entreprises/","en":"/en/account/businesses/","ar":"/ar/hisabi/moassasati/","es":"/es/cuenta/negocios/"}[lang]+("?"+urlencode({"claim":slug,"return":path}) if not m else ""),account_help={"fr":"Accédez à votre espace professionnel pour déposer et suivre votre demande.","en":"Sign in to your business workspace to submit and track your request.","ar":"سجّل الدخول إلى فضاء المهنيين لتقديم طلبك ومتابعته.","es":"Accede a tu espacio profesional para presentar y consultar tu solicitud."}[lang],account_label={"fr":"Se connecter ou créer un compte","en":"Sign in or create an account","ar":"تسجيل الدخول أو إنشاء حساب","es":"Iniciar sesión o crear una cuenta"}[lang],m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
+            show_receipt=False
+            if m and active and active['status']=='pending' and request.method=='GET' and not error:
+                receipt_id=str(active['id'])
+                seen=session.get('owner_receipts_seen',[])
+                if not isinstance(seen,list):seen=[]
+                if receipt_id not in seen:
+                    session['owner_receipts_seen']=(seen+[receipt_id])[-20:]
+                    show_receipt=True
+            return private(render_template_string(HTML,receipt=RECEIPT_COPY[lang],show_receipt=show_receipt,lang=lang,t=t,f=FORM_COPY[lang],role_labels=dict(zip(ROLE_CODES,FORM_COPY[lang]['roles'])),draft=draft or {},public=PUBLIC,home=HOME[lang],slug=slug,workspace_label={"fr":"Ouvrir mon espace professionnel","en":"Open my business workspace","ar":"فتح فضاء المهنيين","es":"Abrir mi espacio profesional"}[lang],style=CLAIM_STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=PUBLIC+{"fr":"/compte/entreprises/","en":"/en/account/businesses/","ar":"/ar/hisabi/moassasati/","es":"/es/cuenta/negocios/"}[lang]+("?"+urlencode({"claim":slug,"return":path}) if not m else ""),account_help={"fr":"Accédez à votre espace professionnel pour déposer et suivre votre demande.","en":"Sign in to your business workspace to submit and track your request.","ar":"سجّل الدخول إلى فضاء المهنيين لتقديم طلبك ومتابعته.","es":"Accede a tu espacio profesional para presentar y consultar tu solicitud."}[lang],account_label={"fr":"Se connecter ou créer un compte","en":"Sign in or create an account","ar":"تسجيل الدخول أو إنشاء حساب","es":"Iniciar sesión o crear una cuenta"}[lang],m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
         if request.method=='GET':return page()
         guard()
         if not m:abort(401)
