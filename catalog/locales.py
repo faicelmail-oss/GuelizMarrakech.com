@@ -150,3 +150,5 @@ T['babystore']=('shop','Store','Magasin de puériculture|Baby products store|م�
 
 T['billiards']=('culture','SportsActivityLocation','Salle de billard|Billiards hall|قاعة بلياردو|Sala de billar','Billard • snooker • café|Billiards • snooker • café|بلياردو • سنوكر • مقهى|Billar • snooker • café')
 T['perfumerystudio']=('shop','Store','Atelier de parfumerie|Perfume studio|ورشة صناعة العطور|Taller de perfumería','Création de parfums • ateliers|Perfume creation • workshops|صناعة العطور • ورشات|Creación de perfumes • talleres')
+
+T['audiovisualstudio']=('services','LocalBusiness','Studio audiovisuel|Audiovisual production studio|استوديو إنتاج سمعي بصري|Estudio de producción audiovisual','Podcasts • photo • vidéo|Podcasts • photography • video|بودكاست • تصوير • فيديو|Pódcast • fotografía • vídeo')

@@ -5526,6 +5526,75 @@
       "gaps": [
         "Operator address and practice description verified; exact entrance not verified."
       ]
+    },
+    {
+      "name": "Spicy Asian Kitchen",
+      "slug": "spicy-asian-kitchen",
+      "sourceUrls": [
+        "https://www.spicyasiankitchen.com/",
+        "https://www.spicyasiankitchen.com/fr",
+        "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Five names and their provider identities absent from 396. Spicy address and precise Google Maps point directly linked from https://www.spicyasiankitchen.com/fr. Split daily lunch and dinner hours as official published. If hours parser cannot support split shifts, omit hours field, retain decision facts."
+      ]
+    },
+    {
+      "name": "Guéliz Édition",
+      "slug": "gueliz-edition",
+      "sourceUrls": [
+        "https://www.guelizedition.com/",
+        "https://www.guelizedition.com/contact",
+        "https://www.booking.com/hotel/ma/gueliz-seven-stays.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Guéliz Édition provider website and contact independently corroborated by current https://www.booking.com/hotel/ma/gueliz-seven-stays.html. Name and address confirmed; no specific pin/amenity promises."
+      ]
+    },
+    {
+      "name": "Ani Design",
+      "slug": "ani-design",
+      "sourceUrls": [
+        "https://anidesign.ma/visit",
+        "https://anidesign.ma/questions-frequentes",
+        "https://anidesign.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Ani Design official physical showroom https://anidesign.ma/visit and https://anidesign.ma/questions-frequentes. Google link is address query, not exact coordinate."
+      ]
+    },
+    {
+      "name": "Oriion Studio",
+      "slug": "oriion-studio",
+      "sourceUrls": [
+        "https://oriionstudio.com/contact/",
+        "https://oriionstudio.com/",
+        "https://oriionstudio.com/cgv/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Oriion studio official published contact and premises https://oriionstudio.com/contact/ and legal https://oriionstudio.com/cgv/. Shares Al Majid building with existing Le Meurice Immobilier but different service and office. No exact entrance pin."
+      ]
+    },
+    {
+      "name": "CSB Architecture",
+      "slug": "csb-architecture",
+      "sourceUrls": [
+        "https://csbarchitecture.ma/contact/",
+        "https://csbarchitecture.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "CSB Architecture primary https://csbarchitecture.ma/contact/ corroborates branch and direct business contact. Portfolio at https://csbarchitecture.ma/ spans architecture and planning, not property brokerage. No office hours or exact unit pin published."
+      ]
     }
   ]
 }
