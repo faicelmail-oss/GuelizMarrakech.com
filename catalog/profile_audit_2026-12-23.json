@@ -4391,6 +4391,74 @@
       "gaps": [
         "General brand contact shared across branches; no delivery, pricing or turnaround claims."
       ]
+    },
+    {
+      "name": "GANT M Avenue",
+      "slug": "gant-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/shopping-lifestyle/gant/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/5-gant-homme"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "Lacoste M Avenue",
+      "slug": "lacoste-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/shopping-lifestyle/lacoste/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/4-lacoste-homme"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Branch hours not listed by operator."
+      ]
+    },
+    {
+      "name": "BOSS M Avenue",
+      "slug": "boss-m-avenue",
+      "sourceUrls": [
+        "https://www.hugoboss.com/fr/boss-store-2-avenue-de-la-m-nera-marrakech/",
+        "https://m-avenue.ma/en/shopping-lifestyle/boss/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No branch phone independently published."
+      ]
+    },
+    {
+      "name": "Urban Jungle M Avenue",
+      "slug": "urban-jungle-m-avenue",
+      "sourceUrls": [
+        "https://ma.urbanjunglestore.com/pages/urban-jungle-marrakech-m-avenue",
+        "https://www.urbanjunglestore.com/pages/marrakech",
+        "https://m-avenue.ma/shopping-lifestyle/urban-jungle/",
+        "https://hudson.com.mt/hudson-stores-in-morocco/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Conflicting national helpdesk contact numbers omitted; no direct branch number."
+      ]
+    },
+    {
+      "name": "Diamantine Carré Eden",
+      "slug": "diamantine-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/diamantine/",
+        "https://carreedenshoppingcenter.ma/pour-elle/",
+        "https://dev.diamantine.com/nos-magasins/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "The mall lists a Casablanca number; used branch-specific Marrakech phone from brand locator. No branch-specific hours."
+      ]
     }
   ]
 }

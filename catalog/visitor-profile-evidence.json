@@ -44,7 +44,12 @@
     "gant-carre-eden",
     "step-in-carre-eden",
     "hugo-m-avenue",
-    "maison-fatim-m-avenue"
+    "maison-fatim-m-avenue",
+    "gant-m-avenue",
+    "lacoste-m-avenue",
+    "boss-m-avenue",
+    "urban-jungle-m-avenue",
+    "diamantine-carre-eden"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -775,6 +780,71 @@
         -8.0167539
       ],
       "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+    },
+    "gant-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/shopping-lifestyle/gant/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/5-gant-homme"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+    },
+    "lacoste-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/shopping-lifestyle/lacoste/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/4-lacoste-homme"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+    },
+    "boss-m-avenue": {
+      "sources": [
+        "https://www.hugoboss.com/fr/boss-store-2-avenue-de-la-m-nera-marrakech/",
+        "https://m-avenue.ma/en/shopping-lifestyle/boss/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+    },
+    "urban-jungle-m-avenue": {
+      "sources": [
+        "https://ma.urbanjunglestore.com/pages/urban-jungle-marrakech-m-avenue",
+        "https://www.urbanjunglestore.com/pages/marrakech",
+        "https://m-avenue.ma/shopping-lifestyle/urban-jungle/",
+        "https://hudson.com.mt/hudson-stores-in-morocco/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+    },
+    "diamantine-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/diamantine/",
+        "https://carreedenshoppingcenter.ma/pour-elle/",
+        "https://dev.diamantine.com/nos-magasins/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official Carré Eden location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
     }
   }
 }
