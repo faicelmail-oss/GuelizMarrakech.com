@@ -189,10 +189,14 @@
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-el-filali",
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/grand-gueliz",
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz",
-        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit",
+        "https://lematin.ma/pharmacie/marrakech/gueliz/el-filali"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official association confirms same address. No ordinary opening hours or additional stable information; current duty depends on live roster. No changes or speculative advice.",
+      "qualityEvidenceLimited": true
     },
     "clinique-gueliz": {
       "sources": [
@@ -2946,6 +2950,84 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Existing profile already covers verified salon, services and schedule. No reliable specific service durations or prices; celebrity imagery omitted.",
       "qualityEvidenceLimited": true
+    },
+    "bouquets-et-fleurs": {
+      "sources": [
+        "https://bouquetsetfleurs.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No current catalog prices, delivery commitments, or guarantees of availability."
+    },
+    "the-bloom-room": {
+      "sources": [
+        "https://www.thebloomroommarrakech.com/",
+        "https://www.thebloomroommarrakech.com/weddings-events"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No exact stock, opening times, or wedding logistics promises."
+    },
+    "scenes-de-lin": {
+      "sources": [
+        "https://scenes-de-lin.com/",
+        "https://scenes-de-lin.com/collection/",
+        "https://scenes-de-lin.com/notre-histoire/",
+        "https://scenes-de-lin.com/le-showroom/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Separate the Guéliz shop and Sidi Ghanem showroom; no speculative projects or stock promises."
+    },
+    "vincini-bottier": {
+      "sources": [
+        "https://www.vincinibottier.com/",
+        "https://www.vincinibottier.com/la-marque/",
+        "https://www.vincinibottier.com/services-2/",
+        "https://www.vincinibottier.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices or promises on custom production and repairs."
+    },
+    "mong-thai-therapy": {
+      "sources": [
+        "https://mongthai-marrakech.com/",
+        "https://mongthai-marrakech.com/nos-massages/",
+        "https://mongthai-marrakech.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No wellness or medical efficacy claims, prices, or unverified access guarantees."
+    },
+    "zushi-restaurant": {
+      "sources": [
+        "https://zushi.ma/",
+        "https://www.madein.city/marrakech/fr/places/zushi-marrakech-hky2rjw9f9l8t55iblg6bb5w/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers cuisine and service modes; current official home only accessible via search snippets, no richer stable verifiable material.",
+      "qualityEvidenceLimited": true
+    },
+    "poka-by-katsura": {
+      "sources": [
+        "https://pokamarrakech.com/",
+        "https://pokamarrakech.com/contact/",
+        "https://pokamarrakech.com/carte-poka-2026/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers established menu and reservations. Current full menu not reliably accessible; opening hours differ, no speculative additions.",
+      "qualityEvidenceLimited": true
+    },
+    "lyne-coffee": {
+      "sources": [
+        "https://lynecoffee.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Selected menu examples only, no prices or menu-wide copying, check scheduled dishes if changed."
+    },
+    "rooftop-garden-nobu": {
+      "sources": [
+        "https://www.nobuhotels.com/marrakech/dining/rooftop-garden-restaurant-sushi-bar/",
+        "https://www.nobuhotels.com/marrakech/fr/dining/rooftop-garden-restaurant-sushi-bar/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Weekend bar start time inconsistent; omit bar hours. No claims of day visitor pool access."
     }
   }
 }
