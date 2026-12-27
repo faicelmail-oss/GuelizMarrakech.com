@@ -1554,156 +1554,209 @@
         "https://patisseriegato.ma/contact/",
         "https://patisseriegato.ma/salon-de-the/",
         "https://www.kerix.net/fr/annuaire-entreprise/gato",
-        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/pastry-gato%2C-marrakech%2C-morocco?to=place.ChIJG41SNInurw0RCaSSN44rRl4"
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/pastry-gato%2C-marrakech%2C-morocco?to=place.ChIJG41SNInurw0RCaSSN44rRl4",
+        "https://patisseriegato.ma/patisseries-marocaines/",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/patisserie-gato-%28r%29%EF%B8%8F?to=place.ChIJG41SNInurw0RCaSSN44rRl4"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official business contact and named Waze address confirm Rue Hassania near Chifa. Exact map coordinate not extracted."
+      "geo": "Official business contact and named Waze address confirm Rue Hassania near Chifa. Exact map coordinate not extracted.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official site copyright displays 2020–2024 and published 2022; exact current brunch times and distinct shop/salon hours merit clarification. No accessibility/access claims beyond source, no ingredient/allergen guarantees, delivery or prices."
     },
     "jawhara-fleurs": {
       "sources": [
         "https://jawharafleurs.com/",
         "https://www.telecontact.ma/annonceur/jawhara-fleur/3345662/marrakech.php",
-        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/jawhara-fleurs?to=place.ChIJE3hm03_vrw0RZe2FV575mL4"
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/jawhara-fleurs?to=place.ChIJE3hm03_vrw0RZe2FV575mL4",
+        "https://jawharafleurs.com/fleuriste-marrakech"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Operator footer, Telecontact and named map listing match street number and phone. No precise coordinate established."
+      "geo": "Operator footer, Telecontact and named map listing match street number and phone. No precise coordinate established.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No confirmed physical shop opening hours; seven-day customer support does not establish store schedule. No delivery terms, prices, refunds, product availability."
     },
     "hilal-sport-marrakech": {
       "sources": [
         "https://hilalsport.ma/magasins",
         "https://hilalsport.ma/",
         "https://www.kerix.net/fr/annuaire-entreprise/hilalsport",
-        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/hilalsport-marrakech?to=place.ChIJgXFwdgDvrw0RkjhH_avlfP4"
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/hilalsport-marrakech?to=place.ChIJgXFwdgDvrw0RkjhH_avlfP4",
+        "https://hilalsport.ma/content/6-notre-service-dedie-aux-professionnels"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6330595,
         -8.004693
       ],
-      "geo": "Official branch and Kerix identify exact building Koutoubia Center 2, whose first-party named map point is verified for Mong Thai Therapy. Shared complex marker, not individual entrance."
+      "geo": "Official branch and Kerix identify exact building Koutoubia Center 2, whose first-party named map point is verified for Mong Thai Therapy. Shared complex marker, not individual entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch inventory, fittings, equipment repair or delivery commitments. B2B program network-level only."
     },
     "najm-car-marrakech": {
       "sources": [
         "https://www.najmcar.com/fr/contact",
         "https://www.najmcar.com/fr/cars",
-        "https://www.telecontact.ma/annonceur/najm-car/3070323/marrakech.php"
+        "https://www.telecontact.ma/annonceur/najm-car/3070323/marrakech.php",
+        "https://www.najmcar.com/fr/minibus",
+        "https://www.najmcar.com/fr/reservation",
+        "https://www.najmcar.com/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6366,
         -8.0158
       ],
-      "geo": "Official branch address and embedded named map center 31.6365136,-8.015845 corroborate verified Jakar building marker from Flou. Shared building marker only."
+      "geo": "Official branch address and embedded named map center 31.6365136,-8.015845 corroborate verified Jakar building marker from Flou. Shared building marker only.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Vehicle availability and rental eligibility unknown; no terms, fee, deposit, insurance claims, transfer or delivery promises."
     },
     "moslime-car-marrakech": {
       "sources": [
         "https://moslimecar.com/fr/contact/",
         "https://moslimecar.com/fr/Location-de-Voitures-Marrakech/",
         "https://www.goafricaonline.com/ma/771833-moslimecar-location-voitures-marrakech-maroc",
-        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/moslimecar-location-voiture-marrakech?to=place.ChIJe58cZYrurw0Rr0Wa1hC8k6s"
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/moslimecar-location-voiture-marrakech?to=place.ChIJe58cZYrurw0Rr0Wa1hC8k6s",
+        "https://moslimecar.com/fr/location-de-voiture-marrakech/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "First-party multi-language contacts and Waze match street and phone, conflict in street number resolved by using building/street address only. Named map embed viewport too broad to use as pin."
+      "geo": "First-party multi-language contacts and Waze match street and phone, conflict in street number resolved by using building/street address only. Named map embed viewport too broad to use as pin.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No explicit routine office hours verified. No contractual promises, rental conditions, prices, guaranteed specific model or transfer promotion."
     },
     "la-dragee-dor-marrakech": {
       "sources": [
         "https://ladrageedor.com/nos-boutiques/",
         "https://ladrageedor.com/edito/",
         "https://ladrageedor.com/mariage/",
-        "https://www.waze.com/live-map/directions/ma/mraksh-aasfy/mraksh/la-dragee-dor?to=place.ChIJs7_QVJfurw0RW196TStT-y0"
+        "https://www.waze.com/live-map/directions/ma/mraksh-aasfy/mraksh/la-dragee-dor?to=place.ChIJs7_QVJfurw0RW196TStT-y0",
+        "https://ladrageedor.com/acheter/",
+        "https://mylittlekech.com/la-dragee-dor-marrakech/",
+        "https://ladrageedor.com/devis/",
+        "https://ladrageedor.com/naissances/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Current official store page and named map match street and phone. Different building/unit details in 2025 catalogue and map; street only."
+      "geo": "Current official store page and named map match street and phone. Different building/unit details in 2025 catalogue and map; street only.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, seasonal stock, lead times, exact current Sunday schedule, dietary or allergen status, delivery promises, commercial discount, specific personalization availability without direct confirmation."
     },
     "gm-cafe-gourmet": {
       "sources": [
         "https://gmcafe.ma/contactez-nous/",
         "https://gmcafe.ma/",
         "https://sam.ma/restaurant/gm-cafe-gourmet-marrakech",
-        "https://fournigo.ma/nouvelles-ouvertures/"
+        "https://fournigo.ma/nouvelles-ouvertures/",
+        "https://gmcafe.ma/menu/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Current operator site and recent SAM listing confirm cafe identity and avenue, December reopening report corroborates current operation. Official short maps link unavailable to resolve exact coordinate."
+      "geo": "Current operator site and recent SAM listing confirm cafe identity and avenue, December reopening report corroborates current operation. Official short maps link unavailable to resolve exact coordinate.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No exact current breakfast service cutoff, terrace, children's facilities, vegetarian/allergen guarantees, reservation flow, pricing, off-site delivery, Sunday schedule. Homepage contains unrelated template placeholder text and unrelated Unsplash images; do not use or imitate."
     },
     "magimag-m-avenue": {
       "sources": [
         "https://magimag.ma/nos-magasins",
-        "https://m-avenue.ma/shopping-lifestyle/magimag/"
+        "https://m-avenue.ma/shopping-lifestyle/magimag/",
+        "https://latribunedemarrakech.com/magimag-apple-sur-m-avenue/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official operator branch page and M Avenue tenant confirm exact complex; shared verified M Avenue location, not surveyed individual entrance."
+      "geo": "Official operator branch page and M Avenue tenant confirm exact complex; shared verified M Avenue location, not surveyed individual entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch-specific opening hours, repair desk, appointments, technical support, training dates, financing, guarantee or stock. Apple reseller claim from retailer and M Avenue; no direct Apple locator confirmation. No website catalogue dump."
     },
     "faces-m-avenue": {
       "sources": [
         "https://facesbeauty.ma/storelocator",
         "https://m-avenue.ma/shopping-lifestyle/faces/",
-        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/faces-beauty-m-avenue?to=place.ChIJtbhSUV7vrw0RUd_3NpVpLIo"
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/faces-beauty-m-avenue?to=place.ChIJtbhSUV7vrw0RUd_3NpVpLIo",
+        "https://facesbeauty.ma/about-us"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Operator store locator and official tenant page plus Waze confirm named M Avenue branch; shared verified complex marker."
+      "geo": "Operator store locator and official tenant page plus Waze confirm named M Avenue branch; shared verified complex marker.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No current branch-specific phone, hours, makeup appointment, complimentary application, skin consultation, sample/tester access, gift wrapping, stock, price or exact entrance. Do not pad with the national catalog.",
+      "qualityEvidenceLimited": true
     },
     "epicure-gourmet-market": {
       "sources": [
         "https://m-avenue.ma/en/experience-m-avenue-/epicure-gourmet-market/",
         "https://m-avenue.ma/plan/",
         "https://www.origamimi.com/2024/01/24/lepicerie-fine-du-mois-epicure-gourmet-market/",
-        "https://www.origamimi.com/2025/12/10/les-gourmandises-des-fetes/"
+        "https://www.origamimi.com/2025/12/10/les-gourmandises-des-fetes/",
+        "https://shoelifer.com/lifestyle/food/epiceries-fines-adresses-pimper-vos-repas-fetes/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant and current mall plan corroborate independent local editorial profile; shared verified complex point."
+      "geo": "Official M Avenue tenant and current mall plan corroborate independent local editorial profile; shared verified complex point.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No verified tenant hours, menu, service at tables, alcohol, particular stocks, prices, dietary/halal guarantee, store-specific phone, exact entrance. Do not mix with Gourmet Market by La Table du Marché."
     },
     "yves-rocher-mohammed-v": {
       "sources": [
         "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/yves-rocher?to=place.ChIJl2zoqI7urw0R1elyrGad9t8",
         "https://coiffeur.ma/salon/yves-rocher-marrakech",
         "https://www.goafricaonline.com/ma/713898-yves-rocher",
-        "https://www.yves-rocher.ma/nos_magasins#!/l/marrakech/avenue-mohammed-v-157/2817737"
+        "https://www.yves-rocher.ma/nos_magasins#!/l/marrakech/avenue-mohammed-v-157/2817737",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/yves-rocher?to=place.ChIJl2zoqI7urw0R1elyrGad9t8",
+        "https://www.yves-rocher.ma/faq-les-magasins"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not claim national LPG, body treatment, nail services, loyalty/promotional benefits, stock, price or specific ingredients safety. Conflicting old number 0524448262 omitted. Accessibility/card claims only from salon directory and not independently confirmed. No entrance pin. Independent branch directory lists facial/waxing services, but current operator-specific service confirmation remains unavailable; no new public promise or detail.",
+      "qualityEvidenceLimited": true
     },
     "candy-house-m-avenue": {
       "sources": [
         "https://m-avenue.ma/en/experience-m-avenue-/candy-house/",
-        "https://m-avenue.ma/en/infos-pratiques/"
+        "https://m-avenue.ma/en/infos-pratiques/",
+        "https://m-avenue.ma/experience-m-avenue-/candy-house/",
+        "https://m-avenue.ma/plan/",
+        "https://www.sgg.gov.ma/Portals/1/BO_AJLA/BOAL_5688.pdf#page=137",
+        "https://fr.cybo.com/MA/marrakech/confiseries"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant, shared verified complex point from parent M Avenue Marrakech (regional tourism board GeoCoordinates corroborated by official address); exact entrance not asserted."
+      "geo": "Official M Avenue tenant, shared verified complex point from parent M Avenue Marrakech (regional tourism board GeoCoordinates corroborated by official address); exact entrance not asserted.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No verified phone from primary source, unit entrance GPS, exact hours, particular brands, loose/by-weight sales, gift boxes, allergy/halal status, stock or prices. Third-party phone not adopted.",
+      "qualityEvidenceLimited": true
     },
     "uno-menara-mall": {
       "sources": [
         "https://uno.ma/apple-marrakech-menara-mall-uno",
         "https://uno.ma/showroom",
-        "https://menaramall.com/shops/uno"
+        "https://menaramall.com/shops/uno",
+        "https://www.menaramall.com/shops/uno",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/uno.ma-apple-authorized-reseller-in-marrakech-menara-mall?to=place.ChIJUYSfww_vrw0R42rsK6YgabM"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6186366,
         -8.0092535
       ],
-      "geo": "Official Menara Mall tenant and duplicate-specific UNO branch page; shared verified Menara Mall ShoppingCenter property pin, no indoor unit or entrance asserted."
+      "geo": "Official Menara Mall tenant and duplicate-specific UNO branch page; shared verified Menara Mall ShoppingCenter property pin, no indoor unit or entrance asserted.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No specific device or accessory stock, authorized repair center status, same-day repairs, warranty conditions, trade-in rates, finance or prices. Apple-authorized reseller status stated by store and mall, not independently confirmed in Apple locator."
     },
     "alpha-vision-gueliz": {
       "sources": [
@@ -1714,21 +1767,28 @@
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator presents services at network level, no proof every service is performed at Guéliz premises, no medical outcomes, emergency care, languages, availability or exact entrance. Do not infer professional license.",
+      "qualityEvidenceLimited": true
     },
     "galerie-des-tanneurs-maison-m-avenue": {
       "sources": [
         "https://m-avenue.ma/en/shopping-lifestyle/galerie-des-tanneurs-maison/",
         "https://m-avenue.ma/shopping-lifestyle/galerie-des-tanneurs-maison/",
         "https://www.galeriedestanneurs.com/home/nos-magasins/",
-        "https://m-avenue.ma/en/infos-pratiques/"
+        "https://m-avenue.ma/en/infos-pratiques/",
+        "https://www.leshardis.com/2026/06/bonnes-adresses-marrakech-maroc/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue dedicated Maison tenant page; shared verified M Avenue complex property pin (regional tourism board), no exact shop entrance asserted."
+      "geo": "Official M Avenue dedicated Maison tenant page; shared verified M Avenue complex property pin (regional tourism board), no exact shop entrance asserted.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No individual shop phone, hours, unit, catalogue, delivery, made-to-measure, or specific chair/table/lighting stock independently confirmed. Do not copy the downtown clothing store's product claims or contact. An interior design portfolio for Galerie des Tanneurs M Avenue describes leather goods, not necessarily this separate Maison concept; do not transfer it.",
+      "qualityEvidenceLimited": true
     },
     "atelier-bebe-sante": {
       "sources": [

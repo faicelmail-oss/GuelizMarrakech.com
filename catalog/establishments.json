@@ -19252,16 +19252,16 @@
     "website": "https://patisseriegato.ma/",
     "phone": "+212 524 43 47 23",
     "profileDescriptions": [
-      "GATÔ est une pâtisserie marocaine et un petit salon de thé de la rue Hassania. Les pâtisseries traditionnelles, notamment celles aux amandes et au miel, occupent une place centrale dans la vitrine. On peut également prendre un thé ou un petit-déjeuner sur place ou choisir une boîte de gâteaux à emporter.",
-      "GATÔ is a Moroccan pastry shop and small tea room on Rue Hassania. Traditional sweets, including almond- and honey-based pastries, are central to its offering. Visitors can also stop for tea or breakfast, or choose an assortment of sweets to take away.",
-      "غاتو محل للحلويات المغربية وصالون شاي صغير في زنقة الحسانية بجليز. يشتهر بتشكيلة الحلويات التقليدية التي يدخل فيها اللوز والعسل. يمكن تناول الشاي أو الفطور في المحل أو اختيار علبة حلويات لأخذها معك.",
-      "GATÔ es una pastelería marroquí y un pequeño salón de té en la rue Hassania. Los dulces tradicionales, incluidos los de almendra y miel, protagonizan el escaparate. También se puede tomar un té o desayunar allí, o elegir un surtido para llevar."
+      "GATÔ associe pâtisserie marocaine et salon de thé dans la rue Hassania. L’établissement prépare des douceurs traditionnelles que l’on peut emporter ou déguster sur place. Le salon de thé dispose d’un espace intérieur et d’une terrasse.",
+      "GATÔ combines a Moroccan pastry shop and tea room on Rue Hassania. Its traditional sweets can be taken away or enjoyed on site. The tea room has indoor seating and a terrace.",
+      "يجمع غاطو بين محل للحلويات المغربية وصالون للشاي بزنقة الحسنية. يقدم حلويات تقليدية يمكن أخذها أو تذوقها في المكان، ويضم صالون الشاي فضاءً داخلياً وتراساً.",
+      "GATÔ combina una pastelería marroquí y un salón de té en la rue Hassania. Sus dulces tradicionales se pueden llevar o degustar en el local, cuyo salón de té dispone de zona interior y terraza."
     ],
     "profileMeta": [
-      "GATÔ est une pâtisserie marocaine et un petit salon de thé de la rue Hassania. Les pâtisseries traditionnelles, notamment celles aux amandes et au miel, occupent une place centrale dans la vitrine. On peut également prendre un thé ou un petit-déjeuner sur place ou choisir une boîte de gâteaux à emporter.",
-      "GATÔ is a Moroccan pastry shop and small tea room on Rue Hassania. Traditional sweets, including almond- and honey-based pastries, are central to its offering. Visitors can also stop for tea or breakfast, or choose an assortment of sweets to take away.",
-      "غاتو محل للحلويات المغربية وصالون شاي صغير في زنقة الحسانية بجليز. يشتهر بتشكيلة الحلويات التقليدية التي يدخل فيها اللوز والعسل. يمكن تناول الشاي أو الفطور في المحل أو اختيار علبة حلويات لأخذها معك.",
-      "GATÔ es una pastelería marroquí y un pequeño salón de té en la rue Hassania. Los dulces tradicionales, incluidos los de almendra y miel, protagonizan el escaparate. También se puede tomar un té o desayunar allí, o elegir un surtido para llevar."
+      "GATÔ associe pâtisserie marocaine et salon de thé dans la rue Hassania. L’établissement prépare des douceurs traditionnelles que l’on peut emporter ou.",
+      "GATÔ combines a Moroccan pastry shop and tea room on Rue Hassania. Its traditional sweets can be taken away or enjoyed on site. The tea room has indoor.",
+      "يجمع غاطو بين محل للحلويات المغربية وصالون للشاي بزنقة الحسنية. يقدم حلويات تقليدية يمكن أخذها أو تذوقها في المكان، ويضم صالون الشاي فضاءً داخلياً وتراساً.",
+      "GATÔ combina una pastelería marroquí y un salón de té en la rue Hassania. Sus dulces tradicionales se pueden llevar o degustar en el local, cuyo salón de."
     ],
     "profileServices": [
       "Pâtisseries marocaines • Salon de thé • Petit-déjeuner • Coffrets de gâteaux",
@@ -19285,7 +19285,99 @@
     ],
     "reference": "https://patisseriegato.ma/contact/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "GATÔ associe pâtisserie marocaine et salon de thé dans la rue Hassania. L’établissement prépare des douceurs traditionnelles que l’on peut emporter ou déguster sur place. Le salon de thé dispose d’un espace intérieur et d’une terrasse.",
+        "GATÔ combines a Moroccan pastry shop and tea room on Rue Hassania. Its traditional sweets can be taken away or enjoyed on site. The tea room has indoor seating and a terrace.",
+        "يجمع غاطو بين محل للحلويات المغربية وصالون للشاي بزنقة الحسنية. يقدم حلويات تقليدية يمكن أخذها أو تذوقها في المكان، ويضم صالون الشاي فضاءً داخلياً وتراساً.",
+        "GATÔ combina una pastelería marroquí y un salón de té en la rue Hassania. Sus dulces tradicionales se pueden llevar o degustar en el local, cuyo salón de té dispone de zona interior y terraza."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Pâtisserie et salon de thé",
+            "Pastries and tea room",
+            "الحلويات وصالون الشاي",
+            "Pastelería y salón de té"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Pâtisseries marocaines",
+                "Moroccan pastries",
+                "الحلويات المغربية",
+                "Dulces marroquíes"
+              ],
+              "text": [
+                "Cornes de gazelle, fekkas et briouates au miel illustrent les douceurs traditionnelles. Les pâtisseries sont notamment proposées au poids.",
+                "Gazelle horns, fekkas biscuits and honeyed briouates are examples of traditional sweets. Pastries are also offered by weight.",
+                "كعب الغزال والفقاص والبريوات المعسلة من أمثلة الحلويات التقليدية. وتباع الحلويات أيضاً بالوزن.",
+                "Cuernos de gacela, galletas fekkas y briouats con miel son ejemplos de dulces tradicionales. Las pastas también se venden al peso."
+              ],
+              "link": {
+                "url": "https://patisseriegato.ma/patisseries-marocaines/",
+                "label": [
+                  "Pâtisseries marocaines",
+                  "Moroccan pastries",
+                  "الحلويات المغربية",
+                  "Dulces marroquíes"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Petit-déjeuner et thé",
+                "Breakfast and tea",
+                "الفطور والشاي",
+                "Desayuno y té"
+              ],
+              "text": [
+                "Thés marocains, café, petit-déjeuner et brunch, avec notamment des msemen, baghrir ou œufs au khlii.",
+                "Moroccan teas, coffee, breakfast and brunch, with options such as msemen, baghrir and eggs with khlii.",
+                "شاي مغربي وقهوة وفطور وبرانش، مع خيارات مثل المسمن والبغرير والبيض بالخليع.",
+                "Tés marroquíes, café, desayunos y brunch, con opciones como msemen, baghrir y huevos con khlii."
+              ],
+              "link": {
+                "url": "https://patisseriegato.ma/salon-de-the/",
+                "label": [
+                  "Salon de thé",
+                  "Tea room",
+                  "صالون الشاي",
+                  "Salón de té"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Commandes pour occasions",
+                "Orders for occasions",
+                "طلبات المناسبات",
+                "Pedidos para ocasiones"
+              ],
+              "text": [
+                "La pâtisserie reçoit aussi des demandes liées aux événements et occasions privées.",
+                "The pastry shop also accepts inquiries for events and private occasions.",
+                "يستقبل محل الحلويات كذلك استفسارات للمناسبات والفعاليات الخاصة.",
+                "La pastelería también recibe consultas para eventos y ocasiones privadas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "hours": "Monday 08:30-19:30, Tuesday 08:30-19:30, Wednesday 08:30-19:30, Thursday 08:30-19:30, Friday 08:30-19:30, Saturday 08:30-19:30",
+    "officialHours": true,
+    "closedDays": [
+      "Sunday"
+    ],
+    "hoursNote": [
+      "Pâtisserie : lundi–samedi, 8 h 30–19 h 30. Salon de thé : 9 h 30–19 h 30. Fermé le dimanche.",
+      "Pastry shop: Monday–Saturday, 8:30 AM–7:30 PM. Tea room: 9:30 AM–7:30 PM. Closed Sunday.",
+      "محل الحلويات: الاثنين–السبت، 8:30 صباحاً–7:30 مساءً. صالون الشاي: 9:30 صباحاً–7:30 مساءً. مغلق الأحد.",
+      "Pastelería: lunes–sábado, 8:30–19:30. Salón de té: 9:30–19:30. Domingo cerrado."
+    ]
   },
   {
     "name": "Jawhara Fleurs",
@@ -19296,16 +19388,16 @@
     "whatsapp": "+212 600 95 40 99",
     "email": "jawharafleurs.light@gmail.com",
     "profileDescriptions": [
-      "Jawhara Fleurs est un fleuriste du boulevard Zerktouni qui prépare des bouquets et compositions florales pour les occasions personnelles et les événements. La boutique propose également des arrangements en vase et des cadeaux associés aux fleurs.",
-      "Jawhara Fleurs is a florist on Boulevard Zerktouni offering bouquets and floral arrangements for personal occasions and events. Its range also includes vase arrangements and flower-related gifts.",
-      "جوهرة فلور محل للزهور في شارع محمد الزرقطوني بجليز. يعد باقات وتنسيقات زهرية للمناسبات الشخصية والأعراس وغيرها، ويقدم أيضاً تنسيقات داخل المزهريات وهدايا مرتبطة بالزهور.",
-      "Jawhara Fleurs es una floristería del bulevar Zerktouni que prepara ramos y arreglos florales para celebraciones y eventos. También ofrece composiciones en jarrones y regalos relacionados con las flores."
+      "Jawhara Fleurs est un fleuriste de Guéliz qui associe compositions pour cadeaux personnels et créations florales pour des occasions. La boutique de Marrakech est distincte du point de vente de Casablanca.",
+      "Jawhara Fleurs is a Gueliz florist that combines personal gift arrangements with floral design for special occasions. The Marrakech store is separate from the Casablanca location.",
+      "جوهرة فلور محل للزهور في جليز، يجمع بين التنسيقات المخصصة للهدايا الشخصية وتصاميم الزهور للمناسبات. يختلف متجر مراكش عن فرع الدار البيضاء.",
+      "Jawhara Fleurs es una floristería de Guéliz que combina arreglos para regalos personales y diseño floral para ocasiones. La tienda de Marrakech es distinta de la de Casablanca."
     ],
     "profileMeta": [
-      "Jawhara Fleurs est un fleuriste du boulevard Zerktouni qui prépare des bouquets et compositions florales pour les occasions personnelles et les événements. La boutique propose également des arrangements en vase et des cadeaux associés aux fleurs.",
-      "Jawhara Fleurs is a florist on Boulevard Zerktouni offering bouquets and floral arrangements for personal occasions and events. Its range also includes vase arrangements and flower-related gifts.",
-      "جوهرة فلور محل للزهور في شارع محمد الزرقطوني بجليز. يعد باقات وتنسيقات زهرية للمناسبات الشخصية والأعراس وغيرها، ويقدم أيضاً تنسيقات داخل المزهريات وهدايا مرتبطة بالزهور.",
-      "Jawhara Fleurs es una floristería del bulevar Zerktouni que prepara ramos y arreglos florales para celebraciones y eventos. También ofrece composiciones en jarrones y regalos relacionados con las flores."
+      "Jawhara Fleurs est un fleuriste de Guéliz qui associe compositions pour cadeaux personnels et créations florales pour des occasions. La boutique de.",
+      "Jawhara Fleurs is a Gueliz florist that combines personal gift arrangements with floral design for special occasions. The Marrakech store is separate from.",
+      "جوهرة فلور محل للزهور في جليز، يجمع بين التنسيقات المخصصة للهدايا الشخصية وتصاميم الزهور للمناسبات. يختلف متجر مراكش عن فرع الدار البيضاء.",
+      "Jawhara Fleurs es una floristería de Guéliz que combina arreglos para regalos personales y diseño floral para ocasiones. La tienda de Marrakech es."
     ],
     "profileServices": [
       "Bouquets personnalisés • Compositions en vase • Décoration florale d’événements",
@@ -19329,7 +19421,79 @@
     ],
     "reference": "https://jawharafleurs.com/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "Jawhara Fleurs est un fleuriste de Guéliz qui associe compositions pour cadeaux personnels et créations florales pour des occasions. La boutique de Marrakech est distincte du point de vente de Casablanca.",
+        "Jawhara Fleurs is a Gueliz florist that combines personal gift arrangements with floral design for special occasions. The Marrakech store is separate from the Casablanca location.",
+        "جوهرة فلور محل للزهور في جليز، يجمع بين التنسيقات المخصصة للهدايا الشخصية وتصاميم الزهور للمناسبات. يختلف متجر مراكش عن فرع الدار البيضاء.",
+        "Jawhara Fleurs es una floristería de Guéliz que combina arreglos para regalos personales y diseño floral para ocasiones. La tienda de Marrakech es distinta de la de Casablanca."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Fleurs et occasions",
+            "Flowers and occasions",
+            "الزهور والمناسبات",
+            "Flores y ocasiones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Bouquets et cadeaux",
+                "Bouquets and gifts",
+                "الباقات والهدايا",
+                "Ramos y regalos"
+              ],
+              "text": [
+                "Bouquets, compositions en vase et associations de fleurs et chocolats figurent parmi les formats de cadeaux.",
+                "Gift formats include bouquets, arrangements in vases and flower-and-chocolate combinations.",
+                "تشمل أشكال الهدايا باقات الزهور وتنسيقات المزهريات وتشكيلات الزهور مع الشوكولاتة.",
+                "Los formatos de regalo incluyen ramos, arreglos en jarrones y combinaciones de flores y chocolates."
+              ]
+            },
+            {
+              "title": [
+                "Personnalisation",
+                "Customization",
+                "التخصيص",
+                "Personalización"
+              ],
+              "text": [
+                "Les demandes de bouquets peuvent préciser les couleurs, l’emballage et la présentation souhaités.",
+                "Bouquet inquiries can specify preferred colors, wrapping and presentation.",
+                "يمكن تحديد الألوان والتغليف وطريقة التقديم المرغوبة عند طلب باقة.",
+                "Las consultas para ramos pueden especificar colores, envoltorio y presentación deseados."
+              ],
+              "link": {
+                "url": "https://jawharafleurs.com/fleuriste-marrakech",
+                "label": [
+                  "Sélection de Marrakech",
+                  "Marrakech selection",
+                  "تشكيلة مراكش",
+                  "Selección de Marrakech"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Mariages et événements",
+                "Weddings and events",
+                "حفلات الزواج والمناسبات",
+                "Bodas y eventos"
+              ],
+              "text": [
+                "La création florale pour mariages et événements constitue un service distinct des bouquets cadeaux.",
+                "Floral design for weddings and events is a separate service from gift bouquets.",
+                "يشكل تصميم الزهور لحفلات الزواج والمناسبات خدمة منفصلة عن باقات الهدايا.",
+                "El diseño floral para bodas y eventos es un servicio distinto de los ramos de regalo."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Hilal Sport Marrakech",
@@ -19343,16 +19507,16 @@
     ],
     "officialHours": true,
     "profileDescriptions": [
-      "La succursale marrakchie de Hilal Sport est un magasin d’articles de sport situé avenue Hassan II, dans le Koutoubia Center 2. L’enseigne couvre plusieurs disciplines, des sports collectifs aux équipements de fitness, de musculation et d’entraînement, pour les particuliers et les structures sportives.",
-      "Hilal Sport’s Marrakech branch is a sporting goods store in Koutoubia Center 2 on Avenue Hassan II. The retailer covers multiple disciplines, from team sports to fitness, strength training and workout equipment, serving both individual and organizational customers.",
-      "فرع هلال سبور بمراكش محل للمستلزمات الرياضية في مركز الكتبية 2 بشارع الحسن الثاني. تقدم العلامة معدات لمجموعة من الرياضات الجماعية والفردية، ومنها مستلزمات اللياقة البدنية وتقوية العضلات والتدريب للأفراد والهيئات الرياضية.",
-      "La sucursal de Hilal Sport en Marrakech es una tienda de artículos deportivos ubicada en Koutoubia Center 2, avenida Hassan II. La marca cubre varias disciplinas, desde deportes de equipo hasta material de fitness, musculación y entrenamiento, para particulares y entidades deportivas."
+      "Hilal Sport est un magasin multisports du Koutoubia Center 2, avenue Hassan II. Son assortiment associe vêtements de sport, chaussures et matériel destiné à plusieurs disciplines plutôt qu’à une seule pratique.",
+      "Hilal Sport is a multi-sport retailer at Koutoubia Center 2 on Avenue Hassan II. Its range combines sportswear, footwear and equipment for multiple disciplines rather than one particular activity.",
+      "هلال سبور متجر متعدد الرياضات في مركز الكتبية 2 بشارع الحسن الثاني. يجمع بين الملابس والأحذية الرياضية والمعدات المخصصة لمجموعة من الرياضات، وليس لنشاط واحد فقط.",
+      "Hilal Sport es una tienda multideportiva en Koutoubia Center 2, avenida Hassan II. Su selección combina ropa, calzado y equipamiento para diversas disciplinas, en lugar de una única actividad."
     ],
     "profileMeta": [
-      "La succursale marrakchie de Hilal Sport est un magasin d’articles de sport situé avenue Hassan II, dans le Koutoubia Center 2. L’enseigne couvre plusieurs disciplines, des sports collectifs aux équipements de fitness, de musculation et d’entraînement, pour les particuliers et les structures sportives.",
-      "Hilal Sport’s Marrakech branch is a sporting goods store in Koutoubia Center 2 on Avenue Hassan II. The retailer covers multiple disciplines, from team sports to fitness, strength training and workout equipment, serving both individual and organizational customers.",
-      "فرع هلال سبور بمراكش محل للمستلزمات الرياضية في مركز الكتبية 2 بشارع الحسن الثاني. تقدم العلامة معدات لمجموعة من الرياضات الجماعية والفردية، ومنها مستلزمات اللياقة البدنية وتقوية العضلات والتدريب للأفراد والهيئات الرياضية.",
-      "La sucursal de Hilal Sport en Marrakech es una tienda de artículos deportivos ubicada en Koutoubia Center 2, avenida Hassan II. La marca cubre varias disciplinas, desde deportes de equipo hasta material de fitness, musculación y entrenamiento, para particulares y entidades deportivas."
+      "Hilal Sport est un magasin multisports du Koutoubia Center 2, avenue Hassan II. Son assortiment associe vêtements de sport, chaussures et matériel destiné.",
+      "Hilal Sport is a multi-sport retailer at Koutoubia Center 2 on Avenue Hassan II. Its range combines sportswear, footwear and equipment for multiple.",
+      "هلال سبور متجر متعدد الرياضات في مركز الكتبية 2 بشارع الحسن الثاني. يجمع بين الملابس والأحذية الرياضية والمعدات المخصصة لمجموعة من الرياضات، وليس لنشاط.",
+      "Hilal Sport es una tienda multideportiva en Koutoubia Center 2, avenida Hassan II. Su selección combina ropa, calzado y equipamiento para diversas."
     ],
     "profileServices": [
       "Articles multisports • Matériel de fitness • Équipements de musculation • Vêtements de sport",
@@ -19375,7 +19539,79 @@
       ]
     ],
     "reference": "https://hilalsport.ma/magasins",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Hilal Sport est un magasin multisports du Koutoubia Center 2, avenue Hassan II. Son assortiment associe vêtements de sport, chaussures et matériel destiné à plusieurs disciplines plutôt qu’à une seule pratique.",
+        "Hilal Sport is a multi-sport retailer at Koutoubia Center 2 on Avenue Hassan II. Its range combines sportswear, footwear and equipment for multiple disciplines rather than one particular activity.",
+        "هلال سبور متجر متعدد الرياضات في مركز الكتبية 2 بشارع الحسن الثاني. يجمع بين الملابس والأحذية الرياضية والمعدات المخصصة لمجموعة من الرياضات، وليس لنشاط واحد فقط.",
+        "Hilal Sport es una tienda multideportiva en Koutoubia Center 2, avenida Hassan II. Su selección combina ropa, calzado y equipamiento para diversas disciplinas, en lugar de una única actividad."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Sports et équipement",
+            "Sports and equipment",
+            "الرياضات والمعدات",
+            "Deportes y equipamiento"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Sports collectifs et de raquette",
+                "Team and racket sports",
+                "الرياضات الجماعية ورياضات المضرب",
+                "Deportes de equipo y de raqueta"
+              ],
+              "text": [
+                "La gamme de l’enseigne couvre les sports collectifs et de raquette, avec notamment des ballons et des raquettes.",
+                "The retailer’s range covers team and racket sports, including products such as balls and rackets.",
+                "تشمل منتجات المتجر الرياضات الجماعية ورياضات المضرب، ومنها الكرات والمضارب.",
+                "La gama abarca deportes de equipo y de raqueta, con artículos como balones y raquetas."
+              ]
+            },
+            {
+              "title": [
+                "Course, fitness et autres disciplines",
+                "Running, fitness and other disciplines",
+                "الجري واللياقة ورياضات أخرى",
+                "Running, fitness y otras disciplinas"
+              ],
+              "text": [
+                "Vêtements et chaussures de course ou de fitness, matériel pour sports aquatiques et sports de combat.",
+                "Running and fitness apparel and footwear, plus equipment for aquatic and combat sports.",
+                "ملابس وأحذية الجري واللياقة، ومعدات الرياضات المائية والقتالية.",
+                "Ropa y calzado para running y fitness, además de equipamiento para deportes acuáticos y de combate."
+              ]
+            },
+            {
+              "title": [
+                "Écoles, clubs et associations",
+                "Schools, clubs and organizations",
+                "المدارس والأندية والجمعيات",
+                "Escuelas, clubes y asociaciones"
+              ],
+              "text": [
+                "L’enseigne dispose d’un service distinct de demandes professionnelles pour les organisations qui recherchent du matériel sportif.",
+                "The retailer has a separate professional-equipment inquiry service for organizations sourcing sports equipment.",
+                "توفر العلامة خدمة منفصلة للطلبات المهنية للمؤسسات الباحثة عن معدات رياضية.",
+                "La cadena dispone de un servicio separado de consultas de equipamiento profesional para organizaciones."
+              ],
+              "link": {
+                "url": "https://hilalsport.ma/content/6-notre-service-dedie-aux-professionnels",
+                "label": [
+                  "Service professionnel de l’enseigne",
+                  "Professional equipment inquiries",
+                  "استفسارات المعدات المهنية",
+                  "Consultas de equipamiento profesional"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Najm Car Marrakech",
@@ -19387,16 +19623,16 @@
     "hours": "Monday 08:30-19:30, Tuesday 08:30-19:30, Wednesday 08:30-19:30, Thursday 08:30-19:30, Friday 08:30-19:30, Saturday 08:30-19:30, Sunday 08:30-19:30",
     "officialHours": true,
     "profileDescriptions": [
-      "Najm Car est une agence de location automobile implantée dans la résidence Jakar, à l’angle de l’avenue Mohammed V et de la rue El Beqal. Elle propose plusieurs catégories de véhicules, notamment des voitures de tourisme, des 4x4 et des véhicules adaptés aux groupes.",
-      "Najm Car is a car rental agency in Résidence Jakar at the corner of Avenue Mohammed V and Rue El Beqal. The agency offers several vehicle categories, including passenger cars, four-wheel-drive vehicles and larger vehicles for groups.",
-      "نجم كار وكالة لكراء السيارات في إقامة جاكار عند تقاطع شارع محمد الخامس وزنقة البقال بجليز. توفر فئات متنوعة من السيارات، بما فيها سيارات الركاب وسيارات الدفع الرباعي ومركبات أكبر للمجموعات.",
-      "Najm Car es una agencia de alquiler de coches en Résidence Jakar, en la esquina de la avenida Mohammed V y la rue El Beqal. Ofrece varias categorías de vehículos, incluidos turismos, todoterrenos y vehículos de mayor capacidad para grupos."
+      "Najm Car est une agence de location automobile dont l’activité à Marrakech remonte à 1993. Elle distingue les véhicules de tourisme, les 4×4 et les véhicules destinés aux groupes.",
+      "Najm Car is a vehicle-rental agency that has operated in Marrakech since 1993. Its fleet is organized around passenger cars, four-wheel-drive vehicles and group vehicles.",
+      "نجم كار وكالة لكراء السيارات تعمل بمراكش منذ سنة 1993. تقسم أسطولها إلى سيارات سياحية وسيارات دفع رباعي ومركبات للمجموعات.",
+      "Najm Car es una agencia de alquiler de vehículos que opera en Marrakech desde 1993. Su flota se organiza en turismos, vehículos todoterreno y vehículos para grupos."
     ],
     "profileMeta": [
-      "Najm Car est une agence de location automobile implantée dans la résidence Jakar, à l’angle de l’avenue Mohammed V et de la rue El Beqal. Elle propose plusieurs catégories de véhicules, notamment des voitures de tourisme, des 4x4 et des véhicules adaptés aux groupes.",
-      "Najm Car is a car rental agency in Résidence Jakar at the corner of Avenue Mohammed V and Rue El Beqal. The agency offers several vehicle categories, including passenger cars, four-wheel-drive vehicles and larger vehicles for groups.",
-      "نجم كار وكالة لكراء السيارات في إقامة جاكار عند تقاطع شارع محمد الخامس وزنقة البقال بجليز. توفر فئات متنوعة من السيارات، بما فيها سيارات الركاب وسيارات الدفع الرباعي ومركبات أكبر للمجموعات.",
-      "Najm Car es una agencia de alquiler de coches en Résidence Jakar, en la esquina de la avenida Mohammed V y la rue El Beqal. Ofrece varias categorías de vehículos, incluidos turismos, todoterrenos y vehículos de mayor capacidad para grupos."
+      "Najm Car est une agence de location automobile dont l’activité à Marrakech remonte à 1993. Elle distingue les véhicules de tourisme, les 4×4 et les.",
+      "Najm Car is a vehicle-rental agency that has operated in Marrakech since 1993. Its fleet is organized around passenger cars, four-wheel-drive vehicles and.",
+      "نجم كار وكالة لكراء السيارات تعمل بمراكش منذ سنة 1993. تقسم أسطولها إلى سيارات سياحية وسيارات دفع رباعي ومركبات للمجموعات.",
+      "Najm Car es una agencia de alquiler de vehículos que opera en Marrakech desde 1993. Su flota se organiza en turismos, vehículos todoterreno y vehículos."
     ],
     "profileServices": [
       "Location de voitures • 4x4 • Véhicules pour groupes",
@@ -19419,27 +19655,151 @@
       ]
     ],
     "reference": "https://www.najmcar.com/fr/contact",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Najm Car est une agence de location automobile dont l’activité à Marrakech remonte à 1993. Elle distingue les véhicules de tourisme, les 4×4 et les véhicules destinés aux groupes.",
+        "Najm Car is a vehicle-rental agency that has operated in Marrakech since 1993. Its fleet is organized around passenger cars, four-wheel-drive vehicles and group vehicles.",
+        "نجم كار وكالة لكراء السيارات تعمل بمراكش منذ سنة 1993. تقسم أسطولها إلى سيارات سياحية وسيارات دفع رباعي ومركبات للمجموعات.",
+        "Najm Car es una agencia de alquiler de vehículos que opera en Marrakech desde 1993. Su flota se organiza en turismos, vehículos todoterreno y vehículos para grupos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Catégories de véhicules",
+            "Vehicle categories",
+            "فئات المركبات",
+            "Categorías de vehículos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Voitures de tourisme",
+                "Passenger cars",
+                "السيارات السياحية",
+                "Turismos"
+              ],
+              "text": [
+                "Citadines, berlines, modèles manuels ou automatiques et véhicules familiaux à 7 places.",
+                "Compact cars, sedans, manual and automatic models, and seven-seat family vehicles.",
+                "سيارات صغيرة للمدينة وسيارات عادية بطرازات يدوية أو أوتوماتيكية، ومركبات عائلية بسبعة مقاعد.",
+                "Urbanos, berlinas, modelos manuales o automáticos y vehículos familiares de siete plazas."
+              ],
+              "link": {
+                "url": "https://www.najmcar.com/fr/cars",
+                "label": [
+                  "Voir les voitures",
+                  "View passenger cars",
+                  "اطّلع على السيارات السياحية",
+                  "Ver turismos"
+                ]
+              }
+            },
+            {
+              "title": [
+                "4×4",
+                "Four-wheel drive",
+                "الدفع الرباعي",
+                "Todoterrenos"
+              ],
+              "text": [
+                "Une catégorie distincte regroupe les véhicules à quatre roues motrices.",
+                "Four-wheel-drive vehicles are presented in a separate category.",
+                "تُعرض سيارات الدفع الرباعي ضمن فئة مستقلة.",
+                "Los vehículos de tracción a las cuatro ruedas se presentan en una categoría independiente."
+              ],
+              "link": {
+                "url": "https://www.najmcar.com/fr/4x4",
+                "label": [
+                  "Voir les 4×4",
+                  "View 4×4 vehicles",
+                  "اطّلع على سيارات الدفع الرباعي",
+                  "Ver vehículos 4×4"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Véhicules de groupe",
+                "Group vehicles",
+                "مركبات المجموعات",
+                "Vehículos para grupos"
+              ],
+              "text": [
+                "La catégorie minibus présente des véhicules à 9 et 17 places ; les modalités de conduite sont à convenir avec l’agence.",
+                "The minibus category includes nine- and seventeen-seat vehicles; driving arrangements must be confirmed with the agency.",
+                "تعرض فئة الحافلات الصغيرة مركبات بتسعة وسبعة عشر مقعداً؛ ويجب الاتفاق مع الوكالة بشأن ترتيبات القيادة.",
+                "La categoría de minibuses incluye vehículos de nueve y diecisiete plazas; las condiciones de conducción deben acordarse con la agencia."
+              ],
+              "link": {
+                "url": "https://www.najmcar.com/fr/minibus",
+                "label": [
+                  "Voir les minibus",
+                  "View minibuses",
+                  "اطّلع على الحافلات الصغيرة",
+                  "Ver minibuses"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Demande de location",
+            "Rental inquiries",
+            "طلبات الكراء",
+            "Consultas de alquiler"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Demande auprès de l’agence",
+                "Contact the agency",
+                "التواصل مع الوكالة",
+                "Contacto con la agencia"
+              ],
+              "text": [
+                "Le site permet de demander un véhicule pour des dates et lieux de départ et de retour précis.",
+                "The agency’s website allows rental inquiries for a specific vehicle, dates and pickup/return locations.",
+                "يتيح موقع الوكالة طلب مركبة حسب تواريخ وأماكن الانطلاق والإرجاع المحددة.",
+                "El sitio de la agencia permite consultar un vehículo para fechas y lugares concretos de recogida y devolución."
+              ],
+              "link": {
+                "url": "https://www.najmcar.com/fr/reservation",
+                "label": [
+                  "Demander une location",
+                  "Request a rental",
+                  "طلب كراء",
+                  "Consultar alquiler"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Moslime Car Marrakech",
     "type": "carrental",
-    "address": "Immeuble Ennakhil, rue Oum Errabia, près de l’avenue Mohammed V, Guéliz, Marrakech 40000, Maroc",
+    "address": "3 rue Oum Arrabii, immeuble Ennakhil, Guéliz, Marrakech 40000, Maroc",
     "website": "https://moslimecar.com/",
     "phone": "+212 661 37 39 58",
     "whatsapp": "+212 661 37 39 58",
     "email": "contact@moslimecar.com",
     "profileDescriptions": [
-      "Moslime Car est une agence de location automobile située dans l’immeuble Ennakhil, rue Oum Errabia. Elle propose des citadines, des modèles à boîte automatique, des SUV et des véhicules de plus grande capacité pour les déplacements personnels ou professionnels.",
-      "Moslime Car is a car rental agency in the Ennakhil building on Rue Oum Errabia. Its offering covers compact cars, automatic models, SUVs and higher-capacity vehicles for personal or business travel.",
-      "موسليم كار وكالة لكراء السيارات بعمارة النخيل في زنقة أم الربيع بجليز. تقدم سيارات صغيرة وسيارات بناقل حركة أوتوماتيكي وسيارات رياضية متعددة الاستعمالات ومركبات ذات سعة أكبر للرحلات الشخصية والمهنية.",
-      "Moslime Car es una agencia de alquiler de vehículos en el edificio Ennakhil, rue Oum Errabia. Su oferta incluye coches compactos, automáticos, SUV y vehículos de mayor capacidad para desplazamientos personales o profesionales."
+      "Moslime Car est une agence de location automobile installée à Marrakech, près de l’avenue Mohammed V. Sa gamme couvre les déplacements urbains, les besoins des familles et les véhicules de catégorie supérieure.",
+      "Moslime Car is a Marrakech vehicle-rental agency near Avenue Mohammed V. Its fleet categories cover city driving, family needs and premium vehicles.",
+      "موسليم كار وكالة لكراء السيارات في مراكش قرب شارع محمد الخامس. تشمل فئات أسطولها السيارات المناسبة للتنقل داخل المدينة والمركبات العائلية والسيارات من الفئات الراقية.",
+      "Moslime Car es una agencia de alquiler de vehículos en Marrakech, cerca de la avenida Mohammed V. Sus categorías abarcan desplazamientos urbanos, necesidades familiares y vehículos de gama superior."
     ],
     "profileMeta": [
-      "Moslime Car est une agence de location automobile située dans l’immeuble Ennakhil, rue Oum Errabia. Elle propose des citadines, des modèles à boîte automatique, des SUV et des véhicules de plus grande capacité pour les déplacements personnels ou professionnels.",
-      "Moslime Car is a car rental agency in the Ennakhil building on Rue Oum Errabia. Its offering covers compact cars, automatic models, SUVs and higher-capacity vehicles for personal or business travel.",
-      "موسليم كار وكالة لكراء السيارات بعمارة النخيل في زنقة أم الربيع بجليز. تقدم سيارات صغيرة وسيارات بناقل حركة أوتوماتيكي وسيارات رياضية متعددة الاستعمالات ومركبات ذات سعة أكبر للرحلات الشخصية والمهنية.",
-      "Moslime Car es una agencia de alquiler de vehículos en el edificio Ennakhil, rue Oum Errabia. Su oferta incluye coches compactos, automáticos, SUV y vehículos de mayor capacidad para desplazamientos personales o profesionales."
+      "Moslime Car est une agence de location automobile installée à Marrakech, près de l’avenue Mohammed V. Sa gamme couvre les déplacements urbains, les.",
+      "Moslime Car is a Marrakech vehicle-rental agency near Avenue Mohammed V. Its fleet categories cover city driving, family needs and premium vehicles.",
+      "موسليم كار وكالة لكراء السيارات في مراكش قرب شارع محمد الخامس. تشمل فئات أسطولها السيارات المناسبة للتنقل داخل المدينة والمركبات العائلية والسيارات من.",
+      "Moslime Car es una agencia de alquiler de vehículos en Marrakech, cerca de la avenida Mohammed V. Sus categorías abarcan desplazamientos urbanos,."
     ],
     "profileServices": [
       "Location de voitures • Véhicules automatiques • SUV • Véhicules 7 et 9 places",
@@ -19463,25 +19823,97 @@
     ],
     "reference": "https://moslimecar.com/fr/contact/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "Moslime Car est une agence de location automobile installée à Marrakech, près de l’avenue Mohammed V. Sa gamme couvre les déplacements urbains, les besoins des familles et les véhicules de catégorie supérieure.",
+        "Moslime Car is a Marrakech vehicle-rental agency near Avenue Mohammed V. Its fleet categories cover city driving, family needs and premium vehicles.",
+        "موسليم كار وكالة لكراء السيارات في مراكش قرب شارع محمد الخامس. تشمل فئات أسطولها السيارات المناسبة للتنقل داخل المدينة والمركبات العائلية والسيارات من الفئات الراقية.",
+        "Moslime Car es una agencia de alquiler de vehículos en Marrakech, cerca de la avenida Mohammed V. Sus categorías abarcan desplazamientos urbanos, necesidades familiares y vehículos de gama superior."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Choisir un véhicule",
+            "Vehicle categories",
+            "فئات المركبات",
+            "Categorías de vehículos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Citadines et berlines",
+                "City cars and sedans",
+                "سيارات المدينة والسيارات العادية",
+                "Urbanos y berlinas"
+              ],
+              "text": [
+                "Citadines compactes et berlines de taille moyenne, avec boîtes manuelles ou automatiques selon le modèle.",
+                "Compact city cars and midsize sedans, with manual or automatic transmissions depending on the model.",
+                "سيارات صغيرة للمدينة وسيارات متوسطة الحجم، بصناديق سرعة يدوية أو أوتوماتيكية بحسب الطراز.",
+                "Urbanos compactos y berlinas medianas, con cambio manual o automático según el modelo."
+              ]
+            },
+            {
+              "title": [
+                "Familles et groupes",
+                "Families and groups",
+                "العائلات والمجموعات",
+                "Familias y grupos"
+              ],
+              "text": [
+                "La flotte présentée comprend notamment des véhicules familiaux à 7 places et des minibus à 9 places.",
+                "The fleet listing includes seven-seat family vehicles and nine-seat minibuses.",
+                "تشمل تشكيلة الأسطول سيارات عائلية بسبعة مقاعد وحافلات صغيرة بتسعة مقاعد.",
+                "La flota presentada incluye vehículos familiares de siete plazas y minibuses de nueve plazas."
+              ]
+            },
+            {
+              "title": [
+                "SUV et modèles haut de gamme",
+                "SUVs and premium vehicles",
+                "سيارات الدفع الرباعي والفئات الراقية",
+                "SUV y vehículos de gama alta"
+              ],
+              "text": [
+                "SUV, modèles 4×4 et berlines de catégorie supérieure figurent dans des segments distincts.",
+                "SUVs, four-wheel-drive models and premium sedans are presented in distinct segments.",
+                "تظهر السيارات الرياضية متعددة الاستخدامات وطرازات الدفع الرباعي والسيارات الراقية ضمن فئات مستقلة.",
+                "Los SUV, los modelos 4×4 y las berlinas de gama alta se presentan en segmentos distintos."
+              ],
+              "link": {
+                "url": "https://moslimecar.com/fr/location-de-voiture-marrakech/",
+                "label": [
+                  "Voir les catégories de véhicules",
+                  "View vehicle categories",
+                  "اطّلع على فئات المركبات",
+                  "Ver categorías de vehículos"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "La Dragée d’Or Marrakech",
     "type": "chocolatier",
-    "address": "Rue du Capitaine Arrigui, Guéliz, Marrakech 40000, Maroc",
+    "address": "50 rue du Capitaine Arrigui, Guéliz, Marrakech 40000, Maroc",
     "website": "https://ladrageedor.com/nos-boutiques/",
     "phone": "+212 524 45 71 37",
     "profileDescriptions": [
-      "La Dragée d’Or est une chocolaterie marocaine dont la boutique de Marrakech se trouve rue du Capitaine Arrigui. Elle propose une gamme de chocolats, notamment pralinés et ganaches, ainsi que des compositions et coffrets destinés aux cadeaux, aux mariages et aux naissances.",
-      "La Dragée d’Or is a Moroccan chocolatier with a Marrakech store on Rue du Capitaine Arrigui. Its selection includes pralines, ganaches and chocolate gift arrangements for personal celebrations, weddings and births.",
-      "لا دراجي دور علامة مغربية للشوكولاتة، ويقع متجرها بمراكش في زنقة الكابتن عريقي بجليز. تعرض أصنافاً من الشوكولاتة مثل البراليني والغاناش، وتنسيقات وعلب هدايا للأعراس والولادات والمناسبات الشخصية.",
-      "La Dragée d’Or es una chocolatería marroquí con tienda en la rue du Capitaine Arrigui. Ofrece bombones, ganaches y composiciones y cajas de chocolate para regalos, bodas y nacimientos."
+      "La Dragée d’Or est une maison marocaine de chocolat fondée en 1997. Sa boutique de Guéliz s’adresse à la fois aux achats individuels et aux cadeaux, avec des présentations adaptées aux occasions familiales ou professionnelles.",
+      "La Dragée d’Or is a Moroccan chocolate house established in 1997. Its Gueliz shop serves personal purchases and gift occasions, including family and business celebrations.",
+      "لا دراجي دور دار مغربية للشوكولاتة تأسست سنة 1997. يقدم متجرها في جليز الشوكولاتة للاقتناء الشخصي والهدايا، بما في ذلك المناسبات العائلية والمهنية.",
+      "La Dragée d’Or es una casa marroquí de chocolate fundada en 1997. Su tienda de Guéliz está orientada tanto a compras personales como a regalos para ocasiones familiares y profesionales."
     ],
     "profileMeta": [
-      "La Dragée d’Or est une chocolaterie marocaine dont la boutique de Marrakech se trouve rue du Capitaine Arrigui. Elle propose une gamme de chocolats, notamment pralinés et ganaches, ainsi que des compositions et coffrets destinés aux cadeaux, aux mariages et aux naissances.",
-      "La Dragée d’Or is a Moroccan chocolatier with a Marrakech store on Rue du Capitaine Arrigui. Its selection includes pralines, ganaches and chocolate gift arrangements for personal celebrations, weddings and births.",
-      "لا دراجي دور علامة مغربية للشوكولاتة، ويقع متجرها بمراكش في زنقة الكابتن عريقي بجليز. تعرض أصنافاً من الشوكولاتة مثل البراليني والغاناش، وتنسيقات وعلب هدايا للأعراس والولادات والمناسبات الشخصية.",
-      "La Dragée d’Or es una chocolatería marroquí con tienda en la rue du Capitaine Arrigui. Ofrece bombones, ganaches y composiciones y cajas de chocolate para regalos, bodas y nacimientos."
+      "La Dragée d’Or est une maison marocaine de chocolat fondée en 1997. Sa boutique de Guéliz s’adresse à la fois aux achats individuels et aux cadeaux, avec.",
+      "La Dragée d’Or is a Moroccan chocolate house established in 1997. Its Gueliz shop serves personal purchases and gift occasions, including family and.",
+      "لا دراجي دور دار مغربية للشوكولاتة تأسست سنة 1997. يقدم متجرها في جليز الشوكولاتة للاقتناء الشخصي والهدايا، بما في ذلك المناسبات العائلية والمهنية.",
+      "La Dragée d’Or es una casa marroquí de chocolate fundada en 1997. Su tienda de Guéliz está orientada tanto a compras personales como a regalos para."
     ],
     "profileServices": [
       "Chocolaterie • Coffrets cadeaux • Compositions pour événements • Cadeaux d’entreprise",
@@ -19505,7 +19937,90 @@
     ],
     "reference": "https://ladrageedor.com/nos-boutiques/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "La Dragée d’Or est une maison marocaine de chocolat fondée en 1997. Sa boutique de Guéliz s’adresse à la fois aux achats individuels et aux cadeaux, avec des présentations adaptées aux occasions familiales ou professionnelles.",
+        "La Dragée d’Or is a Moroccan chocolate house established in 1997. Its Gueliz shop serves personal purchases and gift occasions, including family and business celebrations.",
+        "لا دراجي دور دار مغربية للشوكولاتة تأسست سنة 1997. يقدم متجرها في جليز الشوكولاتة للاقتناء الشخصي والهدايا، بما في ذلك المناسبات العائلية والمهنية.",
+        "La Dragée d’Or es una casa marroquí de chocolate fundada en 1997. Su tienda de Guéliz está orientada tanto a compras personales como a regalos para ocasiones familiares y profesionales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chocolats et cadeaux",
+            "Chocolates and gifts",
+            "الشوكولاتة والهدايا",
+            "Chocolates y regalos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chocolats",
+                "Chocolate selection",
+                "تشكيلة الشوكولاتة",
+                "Selección de chocolates"
+              ],
+              "text": [
+                "Pralinés, ganaches, bouchées croquantes, florentins et mendiants constituent les familles de produits de la maison.",
+                "The chocolate house’s product families include pralines, ganaches, crisp chocolate pieces, florentines and mendiants.",
+                "تشمل عائلات منتجات الدار البراليني والغاناش وقطع الشوكولاتة المقرمشة والفلورنتين والمنديان.",
+                "Las familias de productos incluyen pralinés, ganaches, piezas crujientes de chocolate, florentinas y mendiants."
+              ]
+            },
+            {
+              "title": [
+                "Coffrets et présentations",
+                "Gift presentation",
+                "علب وتنسيقات الهدايا",
+                "Presentación de regalos"
+              ],
+              "text": [
+                "La maison propose des coffrets ainsi que des présentations chocolatées sur des supports en céramique ou en verre.",
+                "The house offers boxed gifts and chocolate-filled presentations using ceramic and glass pieces.",
+                "تقدم الدار علب هدايا وتنسيقات شوكولاتة على أطباق وقطع خزفية أو زجاجية.",
+                "La casa ofrece cajas de regalo y presentaciones de chocolate en piezas de cerámica o cristal."
+              ],
+              "link": {
+                "url": "https://ladrageedor.com/idees-cadeaux-chocolats/",
+                "label": [
+                  "Idées cadeaux de la maison",
+                  "Chocolate gift options",
+                  "خيارات هدايا الشوكولاتة",
+                  "Opciones de regalos de chocolate"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Demandes pour occasions",
+                "Occasion inquiries",
+                "طلبات المناسبات",
+                "Solicitudes para ocasiones"
+              ],
+              "text": [
+                "Les demandes pour mariages, naissances, réceptions et cadeaux d’entreprise peuvent être adressées directement à la maison.",
+                "Wedding, birth, reception and business-gift inquiries can be made directly with the chocolate house.",
+                "يمكن توجيه طلبات حفلات الزواج والولادات والاستقبالات وهدايا الشركات مباشرة إلى الدار.",
+                "Se pueden realizar consultas directamente a la casa para bodas, nacimientos, recepciones y regalos de empresa."
+              ],
+              "link": {
+                "url": "https://ladrageedor.com/devis/",
+                "label": [
+                  "Demande de devis",
+                  "Request a quote",
+                  "طلب عرض سعر",
+                  "Solicitar presupuesto"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "hours": "Monday 09:30-20:00, Tuesday 09:30-20:00, Wednesday 09:30-20:00, Thursday 09:30-20:00, Friday 09:30-20:00, Saturday 09:30-20:00",
+    "officialHours": true
   },
   {
     "name": "GM Café Gourmet",
@@ -19515,16 +20030,16 @@
     "phone": "+212 618 38 00 05",
     "email": "contact@gmcafe.ma",
     "profileDescriptions": [
-      "GM Café Gourmet est un café-restaurant situé avenue Moulay El Hassan, dans le secteur de l’Hivernage. L’adresse associe petit-déjeuner, brunch et restauration à la carte, avec des influences marocaines, italiennes et asiatiques. La terrasse permet aussi de s’installer pour une pause café.",
-      "GM Café Gourmet is a cafe and restaurant on Avenue Moulay El Hassan in Hivernage. It combines breakfast and brunch with an à la carte menu shaped by Moroccan, Italian and Asian influences. There is also terrace seating for a coffee break.",
-      "جي إم كافي غورمي مقهى ومطعم بشارع مولاي الحسن في الحيفرناج. يقدم الفطور والبرانش وقائمة أطباق متنوعة مستوحاة من المطبخ المغربي والإيطالي والآسيوي. كما يضم تراساً للجلوس وتناول القهوة.",
-      "GM Café Gourmet es una cafetería-restaurante en la avenida Moulay El Hassan, en Hivernage. Combina desayunos y brunch con una carta de influencias marroquíes, italianas y asiáticas. También dispone de terraza para tomar un café."
+      "GM Café Gourmet est un café-restaurant de l’Hivernage consacré à la fois aux petits-déjeuners, aux brunchs et aux repas à la carte. Sa carte associe des traditions de petit-déjeuner de plusieurs régions à une offre de restauration plus large.",
+      "GM Café Gourmet is a cafe-restaurant in Hivernage with a focus on breakfast and brunch as well as a wider à-la-carte food menu. Its breakfast selection draws on different regional traditions.",
+      "جي إم كافيه غورميه مقهى ومطعم في الحي الشتوي يركز على الفطور والبرانش إلى جانب وجبات متنوعة حسب القائمة. تستلهم أصناف الفطور فيه تقاليد مناطق مختلفة.",
+      "GM Café Gourmet es una cafetería-restaurante de Hivernage, centrada en desayunos y brunch además de una carta de comidas más amplia. Los desayunos se inspiran en diversas tradiciones regionales."
     ],
     "profileMeta": [
-      "GM Café Gourmet est un café-restaurant situé avenue Moulay El Hassan, dans le secteur de l’Hivernage. L’adresse associe petit-déjeuner, brunch et restauration à la carte, avec des influences marocaines, italiennes et asiatiques. La terrasse permet aussi de s’installer pour une pause café.",
-      "GM Café Gourmet is a cafe and restaurant on Avenue Moulay El Hassan in Hivernage. It combines breakfast and brunch with an à la carte menu shaped by Moroccan, Italian and Asian influences. There is also terrace seating for a coffee break.",
-      "جي إم كافي غورمي مقهى ومطعم بشارع مولاي الحسن في الحيفرناج. يقدم الفطور والبرانش وقائمة أطباق متنوعة مستوحاة من المطبخ المغربي والإيطالي والآسيوي. كما يضم تراساً للجلوس وتناول القهوة.",
-      "GM Café Gourmet es una cafetería-restaurante en la avenida Moulay El Hassan, en Hivernage. Combina desayunos y brunch con una carta de influencias marroquíes, italianas y asiáticas. También dispone de terraza para tomar un café."
+      "GM Café Gourmet est un café-restaurant de l’Hivernage consacré à la fois aux petits-déjeuners, aux brunchs et aux repas à la carte. Sa carte associe des.",
+      "GM Café Gourmet is a cafe-restaurant in Hivernage with a focus on breakfast and brunch as well as a wider à-la-carte food menu. Its breakfast selection.",
+      "جي إم كافيه غورميه مقهى ومطعم في الحي الشتوي يركز على الفطور والبرانش إلى جانب وجبات متنوعة حسب القائمة. تستلهم أصناف الفطور فيه تقاليد مناطق مختلفة.",
+      "GM Café Gourmet es una cafetería-restaurante de Hivernage, centrada en desayunos y brunch además de una carta de comidas más amplia. Los desayunos se."
     ],
     "profileServices": [
       "Petit-déjeuner et brunch • Café • Cuisine internationale • Terrasse",
@@ -19548,7 +20063,81 @@
     ],
     "reference": "https://gmcafe.ma/contactez-nous/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "GM Café Gourmet est un café-restaurant de l’Hivernage consacré à la fois aux petits-déjeuners, aux brunchs et aux repas à la carte. Sa carte associe des traditions de petit-déjeuner de plusieurs régions à une offre de restauration plus large.",
+        "GM Café Gourmet is a cafe-restaurant in Hivernage with a focus on breakfast and brunch as well as a wider à-la-carte food menu. Its breakfast selection draws on different regional traditions.",
+        "جي إم كافيه غورميه مقهى ومطعم في الحي الشتوي يركز على الفطور والبرانش إلى جانب وجبات متنوعة حسب القائمة. تستلهم أصناف الفطور فيه تقاليد مناطق مختلفة.",
+        "GM Café Gourmet es una cafetería-restaurante de Hivernage, centrada en desayunos y brunch además de una carta de comidas más amplia. Los desayunos se inspiran en diversas tradiciones regionales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La carte",
+            "Food menu",
+            "قائمة الطعام",
+            "Carta de comidas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Petits-déjeuners et brunchs",
+                "Breakfast and brunch",
+                "الفطور والبرانش",
+                "Desayunos y brunch"
+              ],
+              "text": [
+                "Petits-déjeuners marocain, libanais, parisien ou méditerranéen. L’offre à la carte comprend des œufs, omelettes, bols et pain perdu.",
+                "Moroccan, Lebanese, Parisian and Mediterranean breakfast styles. À-la-carte choices include egg dishes, omelets, bowls and French toast.",
+                "أصناف فطور مغربية ولبنانية وباريسية ومتوسطية، إلى جانب أطباق البيض والعجة وأطباق الباول والخبز الفرنسي المحمص.",
+                "Desayunos marroquíes, libaneses, parisinos y mediterráneos. A la carta hay platos de huevo, tortillas, bowls y tostadas francesas."
+              ]
+            },
+            {
+              "title": [
+                "Déjeuner et dîner",
+                "Lunch and dinner",
+                "الغداء والعشاء",
+                "Almuerzo y cena"
+              ],
+              "text": [
+                "Plats marocains, poissons et viandes, pâtes, pizzas et salades, avec des desserts présentés en vitrine.",
+                "Moroccan dishes, fish and meat, pasta, pizza and salads, with a dessert display.",
+                "أطباق مغربية وأسماك ولحوم ومعكرونة وبيتزا وسلطات، مع حلويات معروضة في الواجهة.",
+                "Platos marroquíes, pescados y carnes, pasta, pizzas y ensaladas, con postres expuestos en vitrina."
+              ],
+              "link": {
+                "url": "https://gmcafe.ma/menu/",
+                "label": [
+                  "Voir la carte officielle",
+                  "View the official menu",
+                  "اطّلع على القائمة الرسمية",
+                  "Ver la carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Café et boissons",
+                "Coffee and drinks",
+                "القهوة والمشروبات",
+                "Café y bebidas"
+              ],
+              "text": [
+                "Cafés et thés, café glacé, matcha, jus frais, smoothies et mocktails.",
+                "Coffee and tea, iced coffee, matcha, fresh juices, smoothies and mocktails.",
+                "قهوة وشاي وقهوة مثلجة وماتشا وعصائر طازجة وسموذي وكوكتيلات غير كحولية.",
+                "Café y té, café helado, matcha, zumos frescos, smoothies y cócteles sin alcohol."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "hours": "Monday 08:00-00:00, Tuesday 08:00-00:00, Wednesday 08:00-00:00, Thursday 08:00-00:00, Friday 08:00-00:00, Saturday 08:00-00:00",
+    "officialHours": true
   },
   {
     "name": "Magimag M Avenue",
@@ -19557,16 +20146,16 @@
     "website": "https://magimag.ma/nos-magasins",
     "phone": "+212 524 43 31 72",
     "profileDescriptions": [
-      "La boutique Magimag de M Avenue est spécialisée dans les appareils et accessoires Apple. Elle présente notamment des ordinateurs Mac, des iPhone, des iPad et des équipements complémentaires. Le showroom est un point de vente physique pour découvrir les appareils et obtenir des conseils avant achat.",
-      "Magimag at M Avenue specializes in Apple devices and accessories. Its showroom presents Mac computers, iPhones, iPads and related equipment. It is a physical retail location for exploring devices and getting advice before purchasing.",
-      "ماغيماغ بإم أفنيو متجر متخصص في أجهزة آبل وملحقاتها، بما فيها حواسيب ماك وآيفون وآيباد وتجهيزات مكملة. يتيح فضاء العرض اكتشاف الأجهزة والاستفسار عنها قبل الشراء.",
-      "Magimag en M Avenue se especializa en dispositivos y accesorios Apple. Su espacio de exposición reúne ordenadores Mac, iPhone, iPad y equipos complementarios. Es una tienda física donde conocer los dispositivos y recibir asesoramiento antes de comprar."
+      "Magimag est un showroom spécialisé dans l’univers Apple sur M Avenue. L’espace est consacré à la présentation d’appareils et à l’accompagnement des clients qui souhaitent comparer les produits avant de faire leur choix.",
+      "Magimag is an Apple-focused showroom at M Avenue, designed for viewing devices and getting guidance when comparing products before choosing one.",
+      "ماجيماج صالة عرض متخصصة في أجهزة آبل في إم أفنيو. يتيح المكان التعرف على الأجهزة والحصول على إرشادات لمقارنة المنتجات قبل اختيارها.",
+      "Magimag es un showroom especializado en dispositivos Apple en M Avenue, dedicado a presentar equipos y ayudar a los clientes a comparar productos antes de elegirlos."
     ],
     "profileMeta": [
-      "La boutique Magimag de M Avenue est spécialisée dans les appareils et accessoires Apple. Elle présente notamment des ordinateurs Mac, des iPhone, des iPad et des équipements complémentaires. Le showroom est un point de vente physique pour découvrir les appareils et obtenir des conseils avant achat.",
-      "Magimag at M Avenue specializes in Apple devices and accessories. Its showroom presents Mac computers, iPhones, iPads and related equipment. It is a physical retail location for exploring devices and getting advice before purchasing.",
-      "ماغيماغ بإم أفنيو متجر متخصص في أجهزة آبل وملحقاتها، بما فيها حواسيب ماك وآيفون وآيباد وتجهيزات مكملة. يتيح فضاء العرض اكتشاف الأجهزة والاستفسار عنها قبل الشراء.",
-      "Magimag en M Avenue se especializa en dispositivos y accesorios Apple. Su espacio de exposición reúne ordenadores Mac, iPhone, iPad y equipos complementarios. Es una tienda física donde conocer los dispositivos y recibir asesoramiento antes de comprar."
+      "Magimag est un showroom spécialisé dans l’univers Apple sur M Avenue. L’espace est consacré à la présentation d’appareils et à l’accompagnement des.",
+      "Magimag is an Apple-focused showroom at M Avenue, designed for viewing devices and getting guidance when comparing products before choosing one.",
+      "ماجيماج صالة عرض متخصصة في أجهزة آبل في إم أفنيو. يتيح المكان التعرف على الأجهزة والحصول على إرشادات لمقارنة المنتجات قبل اختيارها.",
+      "Magimag es un showroom especializado en dispositivos Apple en M Avenue, dedicado a presentar equipos y ayudar a los clientes a comparar productos antes de."
     ],
     "profileServices": [
       "Ordinateurs Mac • iPhone et iPad • Accessoires Apple • Conseil en magasin",
@@ -19589,7 +20178,56 @@
       ]
     ],
     "reference": "https://magimag.ma/nos-magasins",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Magimag est un showroom spécialisé dans l’univers Apple sur M Avenue. L’espace est consacré à la présentation d’appareils et à l’accompagnement des clients qui souhaitent comparer les produits avant de faire leur choix.",
+        "Magimag is an Apple-focused showroom at M Avenue, designed for viewing devices and getting guidance when comparing products before choosing one.",
+        "ماجيماج صالة عرض متخصصة في أجهزة آبل في إم أفنيو. يتيح المكان التعرف على الأجهزة والحصول على إرشادات لمقارنة المنتجات قبل اختيارها.",
+        "Magimag es un showroom especializado en dispositivos Apple en M Avenue, dedicado a presentar equipos y ayudar a los clientes a comparar productos antes de elegirlos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "En magasin",
+            "In the showroom",
+            "داخل صالة العرض",
+            "En el showroom"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Démonstrations",
+                "Hands-on demonstrations",
+                "تجربة الأجهزة",
+                "Demostraciones"
+              ],
+              "text": [
+                "Les espaces Apple de Marrakech permettent notamment de découvrir et d’essayer des Mac, iPhone et iPad.",
+                "The Marrakech Apple spaces include demonstrations and hands-on opportunities for Mac, iPhone and iPad.",
+                "تتيح فضاءات آبل في مراكش التعرف على أجهزة ماك وآيفون وآيباد وتجربتها.",
+                "Los espacios Apple de Marrakech permiten conocer y probar equipos Mac, iPhone y iPad."
+              ]
+            },
+            {
+              "title": [
+                "Accessoires et choix d’un appareil",
+                "Accessories and device selection",
+                "الإكسسوارات واختيار الأجهزة",
+                "Accesorios y elección de dispositivos"
+              ],
+              "text": [
+                "Le showroom présente également des accessoires et accompagne le choix d’un appareil en fonction des besoins.",
+                "The showroom also presents accessories and offers guidance about choosing a device for particular needs.",
+                "تعرض صالة العرض أيضاً الإكسسوارات وتساعد في اختيار الجهاز وفق الاحتياجات.",
+                "El showroom también presenta accesorios y ofrece orientación para elegir un dispositivo según las necesidades."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Faces M Avenue",
@@ -19636,16 +20274,16 @@
     "type": "finegrocery",
     "address": "M Avenue, avenue de la Ménara, Hivernage, Marrakech 40000, Maroc",
     "profileDescriptions": [
-      "Epicure Gourmet Market est une épicerie fine située à M Avenue. Elle réunit une sélection de produits alimentaires pour composer un repas, un apéritif ou un panier gourmand, notamment des fromages, de la charcuterie et des produits d’épicerie venus de différents pays.",
-      "Epicure Gourmet Market is a specialty grocery at M Avenue. It brings together foods for meals, appetizers and gourmet baskets, including cheeses, charcuterie and pantry products from different countries.",
-      "إبيكور غورمي ماركت متجر للمنتجات الغذائية المختارة داخل إم أفنيو. يجمع أصنافاً لإعداد الوجبات والمقبلات والسلال الغذائية، بما فيها الأجبان واللحوم المعالجة ومنتجات البقالة من دول مختلفة.",
-      "Epicure Gourmet Market es una tienda de alimentación gourmet en M Avenue. Reúne productos para comidas, aperitivos y cestas de regalo, como quesos, charcutería y artículos de despensa de distintos países."
+      "Épicure Gourmet Market est une épicerie fine de M Avenue, spécialisée dans les produits alimentaires de sélection. Elle se distingue d’un supermarché généraliste par l’orientation gastronomique de son assortiment, notamment autour des produits de table et des ingrédients de cuisine.",
+      "Epicure Gourmet Market is a specialty grocery at M Avenue with a food-focused selection. Its emphasis is on gourmet pantry items and foods for the table rather than general supermarket shopping.",
+      "إبيكيور غورميه ماركت متجر للمواد الغذائية المختارة في إم أفنيو. يركز على منتجات المائدة ومكونات الطبخ المتخصصة بدلاً من تشكيلة السوبرماركت العامة.",
+      "Epicure Gourmet Market es una tienda de alimentación especializada en M Avenue, centrada en productos gastronómicos para la despensa y la mesa, en lugar de la compra general de supermercado."
     ],
     "profileMeta": [
-      "Epicure Gourmet Market est une épicerie fine située à M Avenue. Elle réunit une sélection de produits alimentaires pour composer un repas, un apéritif ou un panier gourmand, notamment des fromages, de la charcuterie et des produits d’épicerie venus de différents pays.",
-      "Epicure Gourmet Market is a specialty grocery at M Avenue. It brings together foods for meals, appetizers and gourmet baskets, including cheeses, charcuterie and pantry products from different countries.",
-      "إبيكور غورمي ماركت متجر للمنتجات الغذائية المختارة داخل إم أفنيو. يجمع أصنافاً لإعداد الوجبات والمقبلات والسلال الغذائية، بما فيها الأجبان واللحوم المعالجة ومنتجات البقالة من دول مختلفة.",
-      "Epicure Gourmet Market es una tienda de alimentación gourmet en M Avenue. Reúne productos para comidas, aperitivos y cestas de regalo, como quesos, charcutería y artículos de despensa de distintos países."
+      "Épicure Gourmet Market est une épicerie fine de M Avenue, spécialisée dans les produits alimentaires de sélection. Elle se distingue d’un supermarché.",
+      "Epicure Gourmet Market is a specialty grocery at M Avenue with a food-focused selection. Its emphasis is on gourmet pantry items and foods for the table.",
+      "إبيكيور غورميه ماركت متجر للمواد الغذائية المختارة في إم أفنيو. يركز على منتجات المائدة ومكونات الطبخ المتخصصة بدلاً من تشكيلة السوبرماركت العامة.",
+      "Epicure Gourmet Market es una tienda de alimentación especializada en M Avenue, centrada en productos gastronómicos para la despensa y la mesa, en lugar."
     ],
     "profileServices": [
       "Épicerie fine • Fromages • Charcuterie • Produits du monde",
@@ -19668,7 +20306,79 @@
       ]
     ],
     "reference": "https://m-avenue.ma/en/experience-m-avenue-/epicure-gourmet-market/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Épicure Gourmet Market est une épicerie fine de M Avenue, spécialisée dans les produits alimentaires de sélection. Elle se distingue d’un supermarché généraliste par l’orientation gastronomique de son assortiment, notamment autour des produits de table et des ingrédients de cuisine.",
+        "Epicure Gourmet Market is a specialty grocery at M Avenue with a food-focused selection. Its emphasis is on gourmet pantry items and foods for the table rather than general supermarket shopping.",
+        "إبيكيور غورميه ماركت متجر للمواد الغذائية المختارة في إم أفنيو. يركز على منتجات المائدة ومكونات الطبخ المتخصصة بدلاً من تشكيلة السوبرماركت العامة.",
+        "Epicure Gourmet Market es una tienda de alimentación especializada en M Avenue, centrada en productos gastronómicos para la despensa y la mesa, en lugar de la compra general de supermercado."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La sélection",
+            "Food selection",
+            "المنتجات الغذائية",
+            "Selección de alimentos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Fromages et charcuterie",
+                "Cheese and charcuterie",
+                "الأجبان واللحوم المصنعة",
+                "Quesos y charcutería"
+              ],
+              "text": [
+                "Produits de crémerie, fromages et charcuterie constituent une partie de l’offre, adaptée notamment à la composition d’un plateau.",
+                "Cheese, dairy products and charcuterie make up part of the range, useful for putting together a serving board.",
+                "تشكل الأجبان ومنتجات الألبان واللحوم المصنعة جزءاً من التشكيلة، ويمكن استخدامها لإعداد أطباق التقديم.",
+                "Los quesos, productos lácteos y charcutería forman parte de la selección, útil para preparar una tabla de aperitivos."
+              ]
+            },
+            {
+              "title": [
+                "Épicerie sèche",
+                "Pantry ingredients",
+                "مكونات المؤن",
+                "Productos de despensa"
+              ],
+              "text": [
+                "Huiles, condiments, conserves et ingrédients d’épicerie sèche, dont des pâtes, vinaigres et épices.",
+                "Oils, condiments, preserves and pantry ingredients including pasta, vinegars and spices.",
+                "زيوت وتوابل ومعلبات ومكونات غذائية جافة، منها المعكرونة والخل والبهارات.",
+                "Aceites, condimentos, conservas y productos de despensa, como pasta, vinagres y especias."
+              ]
+            },
+            {
+              "title": [
+                "Trouver le magasin",
+                "Finding the store",
+                "العثور على المتجر",
+                "Encontrar la tienda"
+              ],
+              "text": [
+                "Épicure figure sur le plan de M Avenue dans l’allée commerciale.",
+                "Epicure is listed on the M Avenue shopping-street map.",
+                "يظهر متجر إبيكيور في خريطة إم أفنيو ضمن الممر التجاري.",
+                "Epicure figura en el plano de la avenida comercial M Avenue."
+              ],
+              "link": {
+                "url": "https://m-avenue.ma/plan/",
+                "label": [
+                  "Plan de M Avenue",
+                  "M Avenue map",
+                  "خريطة إم أفنيو",
+                  "Plano de M Avenue"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Yves Rocher Mohammed V",
@@ -19759,16 +20469,16 @@
     "website": "https://uno.ma/apple-marrakech-menara-mall-uno",
     "reference": "https://uno.ma/showroom",
     "profileDescriptions": [
-      "Le magasin UNO.ma du Menara Mall est un revendeur agréé Apple proposant notamment smartphones, tablettes, ordinateurs et accessoires de la marque. La boutique propose des conseils et de l’assistance pour choisir ou utiliser ses appareils. Il s’agit du point de vente du Menara Mall, distinct de celui de Carré Eden.",
-      "UNO.ma at Menara Mall is an authorized Apple reseller offering smartphones, tablets, computers and brand accessories, with help choosing and using devices. This is the Menara Mall store, separate from the Carré Eden branch.",
-      "متجر UNO.ma داخل منارة مول موزع معتمد لمنتجات آبل ويعرض الهواتف والأجهزة اللوحية والحواسيب والملحقات، مع تقديم المشورة والمساعدة في اختيار الأجهزة واستخدامها. هذا الفرع منفصل عن فرع كاري إيدن.",
-      "UNO.ma en Menara Mall es un distribuidor autorizado de Apple con teléfonos, tabletas, ordenadores y accesorios de la marca, además de asesoramiento para elegir y utilizar dispositivos. Es una sucursal distinta de la de Carré Eden."
+      "UNO à Menara Mall est une boutique spécialisée dans les appareils Apple, située dans la galerie marchande de l’avenue Mohammed VI. Cette adresse est distincte de la boutique UNO de Carré Eden et combine vente d’appareils et accompagnement dans leur choix.",
+      "UNO at Menara Mall is an Apple-focused electronics store in the shopping gallery on Avenue Mohammed VI. This location is separate from the UNO branch at Carré Eden and combines device retail with product-selection assistance.",
+      "متجر أونو في منارة مول متخصص في أجهزة آبل داخل الرواق التجاري بشارع محمد السادس. يختلف هذا الفرع عن متجر أونو في كاري إيدن، ويجمع بين بيع الأجهزة والمساعدة في اختيارها.",
+      "UNO en Menara Mall es una tienda de electrónica especializada en dispositivos Apple, situada en la galería comercial de la avenida Mohammed VI. Es distinta de la sucursal de Carré Eden y combina la venta de dispositivos con orientación para elegirlos."
     ],
     "profileMeta": [
-      "Le magasin UNO.ma du Menara Mall est un revendeur agréé Apple proposant notamment smartphones, tablettes, ordinateurs et accessoires de la marque. La boutique propose des conseils et de l’assistance pour choisir ou utiliser ses appareils. Il s’agit du point de vente du Menara Mall, distinct de celui de Carré Eden.",
-      "UNO.ma at Menara Mall is an authorized Apple reseller offering smartphones, tablets, computers and brand accessories, with help choosing and using devices. This is the Menara Mall store, separate from the Carré Eden branch.",
-      "متجر UNO.ma داخل منارة مول موزع معتمد لمنتجات آبل ويعرض الهواتف والأجهزة اللوحية والحواسيب والملحقات، مع تقديم المشورة والمساعدة في اختيار الأجهزة واستخدامها. هذا الفرع منفصل عن فرع كاري إيدن.",
-      "UNO.ma en Menara Mall es un distribuidor autorizado de Apple con teléfonos, tabletas, ordenadores y accesorios de la marca, además de asesoramiento para elegir y utilizar dispositivos. Es una sucursal distinta de la de Carré Eden."
+      "UNO à Menara Mall est une boutique spécialisée dans les appareils Apple, située dans la galerie marchande de l’avenue Mohammed VI. Cette adresse est.",
+      "UNO at Menara Mall is an Apple-focused electronics store in the shopping gallery on Avenue Mohammed VI. This location is separate from the UNO branch at.",
+      "متجر أونو في منارة مول متخصص في أجهزة آبل داخل الرواق التجاري بشارع محمد السادس. يختلف هذا الفرع عن متجر أونو في كاري إيدن، ويجمع بين بيع الأجهزة.",
+      "UNO en Menara Mall es una tienda de electrónica especializada en dispositivos Apple, situada en la galería comercial de la avenida Mohammed VI. Es."
     ],
     "profileServices": [
       "iPhone • iPad • Mac • Accessoires Apple • Conseil et assistance",
@@ -19793,7 +20503,79 @@
     "profileReviewed": "2026-12-27",
     "phone": "+212 808 62 73 46",
     "hours": "Monday 10:00-21:00, Tuesday 10:00-21:00, Wednesday 10:00-21:00, Thursday 10:00-21:00, Friday 10:00-22:00, Saturday 10:00-22:00, Sunday 10:00-21:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "UNO à Menara Mall est une boutique spécialisée dans les appareils Apple, située dans la galerie marchande de l’avenue Mohammed VI. Cette adresse est distincte de la boutique UNO de Carré Eden et combine vente d’appareils et accompagnement dans leur choix.",
+        "UNO at Menara Mall is an Apple-focused electronics store in the shopping gallery on Avenue Mohammed VI. This location is separate from the UNO branch at Carré Eden and combines device retail with product-selection assistance.",
+        "متجر أونو في منارة مول متخصص في أجهزة آبل داخل الرواق التجاري بشارع محمد السادس. يختلف هذا الفرع عن متجر أونو في كاري إيدن، ويجمع بين بيع الأجهزة والمساعدة في اختيارها.",
+        "UNO en Menara Mall es una tienda de electrónica especializada en dispositivos Apple, situada en la galería comercial de la avenida Mohammed VI. Es distinta de la sucursal de Carré Eden y combina la venta de dispositivos con orientación para elegirlos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Appareils et accessoires",
+            "Devices and accessories",
+            "الأجهزة والإكسسوارات",
+            "Dispositivos y accesorios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Appareils",
+                "Devices",
+                "الأجهزة",
+                "Dispositivos"
+              ],
+              "text": [
+                "Smartphones, tablettes et ordinateurs, avec accompagnement pour choisir un appareil.",
+                "Smartphones, tablets and computers, with assistance choosing a device.",
+                "هواتف ذكية وأجهزة لوحية وحواسيب، مع مساعدة في اختيار الجهاز.",
+                "Teléfonos inteligentes, tabletas y ordenadores, con asesoramiento para elegir un dispositivo."
+              ]
+            },
+            {
+              "title": [
+                "Accessoires",
+                "Accessories",
+                "الإكسسوارات",
+                "Accesorios"
+              ],
+              "text": [
+                "La gamme de l’enseigne couvre les accessoires officiels, notamment câbles, chargeurs et protections pour appareils.",
+                "The retailer's product range includes official accessories, such as charging cables, chargers and protective cases.",
+                "تشمل تشكيلة المتجر إكسسوارات رسمية مثل كابلات الشحن والشواحن والأغطية الواقية.",
+                "La gama de la tienda incluye accesorios oficiales, como cables de carga, cargadores y fundas protectoras."
+              ]
+            },
+            {
+              "title": [
+                "Contact mobile du magasin",
+                "Store mobile contact",
+                "رقم الهاتف المحمول للمتجر",
+                "Contacto móvil de la tienda"
+              ],
+              "text": [
+                "+212 664 94 99 97 (téléphone et WhatsApp).",
+                "+212 664 94 99 97 (phone and WhatsApp).",
+                "‎+212 664 94 99 97 (الهاتف وواتساب).",
+                "+212 664 94 99 97 (teléfono y WhatsApp)."
+              ],
+              "link": {
+                "url": "https://uno.ma/apple-marrakech-menara-mall-uno",
+                "label": [
+                  "Page de la boutique",
+                  "Branch page",
+                  "صفحة الفرع",
+                  "Página de la sucursal"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Alpha Vision Guéliz",
