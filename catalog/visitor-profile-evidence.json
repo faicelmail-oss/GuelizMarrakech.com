@@ -93,7 +93,7 @@
     "the-quick-laundry-marrakech",
     "pressing-palacio-marrakech",
     "gsi-informatique-marrakech",
-    "le-bistrot-d-amaia",
+    "le-bistrot-damaia",
     "la-collegiale-marrakech"
   ],
   "existing_slugs": [
@@ -1431,17 +1431,6 @@
       "coords": null,
       "geo": "Official operator lists Rue Ibn Toumart and linked named business map; registry corroborates GSI business identity but registered office elsewhere."
     },
-    "le-bistrot-d-amaia": {
-      "sources": [
-        "https://bistrot-amaia-restaurant-marrakech.com/",
-        "https://bistrot-amaia-restaurant-marrakech.com/index.php/contact/",
-        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/2197824-le-bistrot-d-amaia.html",
-        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html"
-      ],
-      "reviewed": "2026-12-27",
-      "coords": null,
-      "geo": "Operator, Petit Futé and Tripadvisor confirm address and name; third-party map pin geographically inconsistent."
-    },
     "la-collegiale-marrakech": {
       "sources": [
         "https://lacollegialemarrakech.com/",
@@ -1453,6 +1442,17 @@
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "Official address and professional directory corroborate 78 Hassan II, current menu confirmed on operator site."
+    },
+    "le-bistrot-damaia": {
+      "sources": [
+        "https://bistrot-amaia-restaurant-marrakech.com/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/contact/",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/2197824-le-bistrot-d-amaia.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Operator, Petit Futé and Tripadvisor confirm address and name; third-party map pin geographically inconsistent."
     }
   }
 }

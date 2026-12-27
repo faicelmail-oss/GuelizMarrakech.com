@@ -37,7 +37,8 @@ def install(app, db):
   if not grant(token):abort(404)
   session['private_business_demo']=TOKEN_HASH
   return redirect(preview(request.args.get('lang','en')),303)
- @app.get(PREVIEW,defaults={'lang':'en'})
+ @app.get(PREVIEW)
+ def demo_page_legacy():return demo_page('en')
  @app.get('/owner/demo-preview/<lang>/'+SLUG+'/')
  def demo_page(lang):
   if not active() or lang not in LANGS:abort(404)
