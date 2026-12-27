@@ -3363,6 +3363,90 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Branch confirms services and weekday hours, Saturday opening label but no exact times. Existing profile adequate, no guarantee of safe deposit availability.",
       "qualityEvidenceLimited": true
+    },
+    "bmci-mohammed-v": {
+      "sources": [
+        "https://www.bmci.ma/nos-agences/marrakech-mohamed-v/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific services and weekday schedule confirmed. Exact Saturday hours and safe deposit availability not established.",
+      "qualityEvidenceLimited": true
+    },
+    "bmci-gueliz": {
+      "sources": [
+        "https://www.bmci.ma/nos-agences/marrakech-gueliz/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific exchange counter, entrance and hours confirmed. No forex availability or rate claims.",
+      "qualityEvidenceLimited": true
+    },
+    "carismen": {
+      "sources": [
+        "https://carismen.com/",
+        "https://carismen.com/pages/rendez-vous",
+        "https://carismen.com/pages/costume-mariage-marrakech",
+        "https://carismen.com/pages/nos-services"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No rates, stock or fixed tailoring lead time."
+    },
+    "signature-by-raja": {
+      "sources": [
+        "https://signaturebyraja.com/",
+        "https://signaturebyraja.com/caftan-sur-mesure-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No guaranteed turnaround, rental fee, shipping or fitting claims."
+    },
+    "scarf-in-gueliz": {
+      "sources": [
+        "https://scarfin.ma/",
+        "https://scarfin.ma/pages/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Exact branch hours and location confirmed; no model availability, brand claims or exchange policy assurances."
+    },
+    "hotel-ibn-batouta": {
+      "sources": [
+        "https://hotelibnbatouta.com/nos-chambres/",
+        "https://www.hotelibnbatouta.com/apb-room-type/chambre-standard/",
+        "https://www.hotelibnbatouta.com/apb-room-type/chambre-luxe/",
+        "https://www.hotelibnbatouta.com/apb-room-type/suite/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Room sizes confirmed on operator search results; do not imply all branches same features or guarantee accessibility, prices or arrival conditions."
+    },
+    "hotel-nassim": {
+      "sources": [
+        "https://arihmarrakechsafi.com/hotel/nassim-hotel/",
+        "https://www.booking.com/hotel/ma/nassim.en-gb.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Hotel association confirms existing basic details; no current operator site or room measurements. No unsupported expansion.",
+      "qualityEvidenceLimited": true
+    },
+    "studio-victor-hugo": {
+      "sources": [
+        "https://studiovictorhugo.ma/",
+        "https://studiovictorhugo.ma/contact.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No price copying or promise of acceptance for visa or ID photos."
+    },
+    "lys-imprimerie": {
+      "sources": [
+        "https://lysimprimerie.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No quoted prices, production lead-time promises or client endorsement claims."
+    },
+    "uprint-gueliz": {
+      "sources": [
+        "https://uprint.ma/votre-imprimeur-a-marrakech",
+        "https://uprint.ma/agences"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Customer agency distinct from event production site; no price or delivery guarantees."
     }
   }
 }

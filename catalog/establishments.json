@@ -7982,14 +7982,83 @@
         "La agencia de Guéliz recibe a clientes; la red también tiene un centro de producción para eventos separado, sin atención al público. Confirma la recogida y el plazo real antes de aprobar el pedido."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "UPRINT Guéliz est une agence d’impression située à la résidence Miramas, magasin 6. Elle traite les commandes des particuliers et des professionnels :…",
-      "UPRINT Guéliz is a printing agency at Résidence Miramas, unit 6. It handles personal and commercial orders for small- and large-format printing, promotional…",
-      "يوبرينت كيليز وكالة طباعة بإقامة ميراماس المحل رقم 6. تستقبل طلبات الأفراد والمهنيين للطباعة بالأحجام الصغيرة والكبيرة، ومواد التواصل والإشهار واللافتات…",
-      "UPRINT Guéliz es una agencia de impresión situada en el local 6 de la résidence Miramas. Gestiona pedidos de particulares y empresas: impresión de pequeño y…"
+      "UPRINT Guéliz est une agence d’impression au local 6 de la résidence Miramas. Elle reçoit les demandes de supports de communication des commerces, hôtels,…",
+      "UPRINT Guéliz is a printing agency at unit 6, Résidence Miramas. It receives communication-material orders from shops, hotels, riads and event organizers,…",
+      "يو برينت جليز وكالة طباعة بالمحل 6 في إقامة ميراماس. تستقبل طلبات مواد التواصل للمتاجر والفنادق ودور الضيافة ومنظمي الفعاليات، من الطباعة الورقية إلى…",
+      "UPRINT Guéliz es una agencia de impresión en el local 6 de Résidence Miramas. Recibe pedidos de materiales de comunicación de comercios, hoteles, riads y…"
     ],
-    "reference": "https://uprint.ma/agences"
+    "reference": "https://uprint.ma/agences",
+    "editorialProfile": {
+      "about": [
+        "UPRINT Guéliz est une agence d’impression au local 6 de la résidence Miramas. Elle reçoit les demandes de supports de communication des commerces, hôtels, riads et organisateurs d’événements, de l’impression de papier à la signalétique et aux objets personnalisés.",
+        "UPRINT Guéliz is a printing agency at unit 6, Résidence Miramas. It receives communication-material orders from shops, hotels, riads and event organizers, ranging from paper printing to signage and personalized products.",
+        "يو برينت جليز وكالة طباعة بالمحل 6 في إقامة ميراماس. تستقبل طلبات مواد التواصل للمتاجر والفنادق ودور الضيافة ومنظمي الفعاليات، من الطباعة الورقية إلى اللافتات والمنتجات المخصصة.",
+        "UPRINT Guéliz es una agencia de impresión en el local 6 de Résidence Miramas. Recibe pedidos de materiales de comunicación de comercios, hoteles, riads y organizadores de eventos, desde impresión en papel hasta señalización y objetos personalizados."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Produits et commande",
+            "Products and orders",
+            "المنتجات والطلبات",
+            "Productos y pedidos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Petit format",
+                "Small-format printing",
+                "الطباعة الصغيرة",
+                "Impresión de pequeño formato"
+              ],
+              "text": [
+                "L’agence prend en charge les besoins de petit format, tels que cartes, menus, supports promotionnels et documents. Le format, nombre d’exemplaires, papier et finitions permettent de chiffrer le projet.",
+                "The agency handles small-format needs such as cards, menus, promotional materials and documents. Size, number of copies, paper and finishes help determine the quote.",
+                "تتعامل الوكالة مع الطباعة بالأحجام الصغيرة مثل البطاقات والقوائم والمواد الترويجية والوثائق. تساعد المقاسات والكمية والورق والتشطيب على تحديد عرض السعر.",
+                "La agencia gestiona pequeños formatos como tarjetas, menús, materiales promocionales y documentos. Las dimensiones, cantidad de copias, papel y acabados permiten preparar el presupuesto."
+              ]
+            },
+            {
+              "title": [
+                "Grand format et personnalisation",
+                "Large format and customization",
+                "الأحجام الكبيرة والتخصيص",
+                "Gran formato y personalización"
+              ],
+              "text": [
+                "Signalétique, habillage de vitrines et véhicules, dispositifs de PLV, textile et objets publicitaires font partie des services annoncés. Les travaux qui nécessitent une pose sur place doivent être précisés lors de la demande.",
+                "Signage, window and vehicle graphics, point-of-sale displays, textile and branded merchandise are among the listed services. Projects requiring on-site installation should be specified when requesting a quote.",
+                "تشمل الخدمات المعلنة اللافتات وتغطية الواجهات والمركبات وتجهيزات العرض في نقاط البيع والمنسوجات والمنتجات الإعلانية. يجب تحديد المشاريع التي تتطلب التركيب بالموقع عند طلب العرض.",
+                "Entre los servicios figuran señalización, rotulación de escaparates y vehículos, expositores de punto de venta, textil y artículos promocionales. Indique al solicitar presupuesto si el proyecto requiere instalación."
+              ]
+            },
+            {
+              "title": [
+                "Agence Guéliz",
+                "Guéliz agency",
+                "وكالة جليز",
+                "Agencia de Guéliz"
+              ],
+              "text": [
+                "L’accueil se situe à l’angle des rues du Capitaine Arrigui et du Draa. Horaires : lundi–vendredi 9 h–13 h et 14 h 30–18 h 30, samedi 9 h 30–13 h. L’agence reçoit les clients ; confirmez la date et le lieu de retrait avant production.",
+                "The customer agency is at the corner of Rue du Capitaine Arrigui and Rue du Draa. Hours: Monday–Friday 9 AM–1 PM and 2:30–6:30 PM; Saturday 9:30 AM–1 PM. Confirm collection location and date before production.",
+                "توجد وكالة الاستقبال عند تقاطع زنقة الكابتن أريغي وزنقة درعة. التوقيت الاثنين إلى الجمعة 09:00–13:00 و14:30–18:30، والسبت 09:30–13:00. تحقق من مكان وتاريخ التسلم قبل الإنتاج.",
+                "La oficina de atención está en la esquina de rue du Capitaine Arrigui y rue du Draa. Horario: lunes a viernes 09:00–13:00 y 14:30–18:30; sábado 09:30–13:00. Confirme lugar y fecha de recogida antes de producir."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "UPRINT Guéliz est une agence d’impression au local 6 de la résidence Miramas. Elle reçoit les demandes de supports de communication des commerces, hôtels, riads et organisateurs d’événements, de l’impression de papier à la signalétique et aux objets personnalisés.",
+      "UPRINT Guéliz is a printing agency at unit 6, Résidence Miramas. It receives communication-material orders from shops, hotels, riads and event organizers, ranging from paper printing to signage and personalized products.",
+      "يو برينت جليز وكالة طباعة بالمحل 6 في إقامة ميراماس. تستقبل طلبات مواد التواصل للمتاجر والفنادق ودور الضيافة ومنظمي الفعاليات، من الطباعة الورقية إلى اللافتات والمنتجات المخصصة.",
+      "UPRINT Guéliz es una agencia de impresión en el local 6 de Résidence Miramas. Recibe pedidos de materiales de comunicación de comercios, hoteles, riads y organizadores de eventos, desde impresión en papel hasta señalización y objetos personalizados."
+    ]
   },
   {
     "name": "LYS Imprimerie",
@@ -8033,14 +8102,83 @@
         "El horario oficial es 9–12:30 y 14:30–19 h de lunes a jueves; el viernes reabre a las 15 h, sábado 9–13 h y domingo cerrado."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "LYS Imprimerie est un atelier d’impression et de fabrication graphique situé à l’angle de l’avenue de la 4e D.M.M. et de la rue du Lieutenant Lamure. Son…",
-      "LYS Imprimerie is a print and graphic production workshop at the corner of Avenue de la 4e D.M.M. and Rue du Lieutenant Lamure. Its services cover offset,…",
-      "ليس إمبريميري مطبعة وورشة للإنتاج الطباعي والرسومي عند تقاطع شارع الفرقة الجبلية الرابعة وشارع الملازم لامور. وتشمل خدماتها طباعة الأوفست والطباعة الرقمية…",
-      "LYS Imprimerie es un taller de impresión y producción gráfica en la esquina de la avenue de la 4e D.M.M. con la rue du Lieutenant Lamure. Ofrece impresión…"
+      "LYS Imprimerie est un atelier d’impression et de production graphique à l’angle de l’avenue de la 4e D.M.M. et de la rue du Lieutenant Lamure. Son…",
+      "LYS Imprimerie is a print and graphic production workshop at the corner of Avenue de la 4e D.M.M. and Rue du Lieutenant Lamure. Its work combines paper…",
+      "إل واي إس مطبعة وورشة إنتاج بصري عند تقاطع شارع الفرقة الرابعة الجبلية وزنقة الملازم لامور. تجمع بين الطباعة الورقية والطباعة الإعلانية بالأحجام الكبيرة…",
+      "LYS Imprimerie es un taller de impresión y producción gráfica en la esquina de avenue de la 4e D.M.M. y rue du Lieutenant Lamure. Combina impresión en…"
     ],
-    "reference": "https://lysimprimerie.com/"
+    "reference": "https://lysimprimerie.com/",
+    "editorialProfile": {
+      "about": [
+        "LYS Imprimerie est un atelier d’impression et de production graphique à l’angle de l’avenue de la 4e D.M.M. et de la rue du Lieutenant Lamure. Son activité associe impression papier, communication visuelle grand format et personnalisation d’objets destinés notamment aux commerces et aux événements.",
+        "LYS Imprimerie is a print and graphic production workshop at the corner of Avenue de la 4e D.M.M. and Rue du Lieutenant Lamure. Its work combines paper printing, large-format visual communication and customization of products for businesses and events.",
+        "إل واي إس مطبعة وورشة إنتاج بصري عند تقاطع شارع الفرقة الرابعة الجبلية وزنقة الملازم لامور. تجمع بين الطباعة الورقية والطباعة الإعلانية بالأحجام الكبيرة وتخصيص المنتجات للمتاجر والمناسبات.",
+        "LYS Imprimerie es un taller de impresión y producción gráfica en la esquina de avenue de la 4e D.M.M. y rue du Lieutenant Lamure. Combina impresión en papel, comunicación visual de gran formato y personalización de productos para comercios y eventos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Supports et fabrication",
+            "Print products and production",
+            "المطبوعات والإنتاج",
+            "Soportes y producción"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Impression papier",
+                "Paper printing",
+                "الطباعة الورقية",
+                "Impresión en papel"
+              ],
+              "text": [
+                "Cartes de visite, flyers, brochures, menus et emballages sont proposés avec différentes techniques. L’impression numérique est destinée notamment aux petites séries ; l’offset aux volumes plus importants. Les finitions comprennent pelliculage, vernis ou découpe selon le projet.",
+                "Business cards, flyers, brochures, menus and packaging are produced with different techniques. Digital printing is used for smaller runs and offset for larger volumes. Available finishes include lamination, varnish or specialty cutting depending on the project.",
+                "تنتج المطبعة بطاقات الزيارة والمنشورات والكتيبات والقوائم والتغليف بتقنيات مختلفة. الطباعة الرقمية للكميات الصغيرة والأوفست للكميات الأكبر. تشمل التشطيبات التغليف والتلميع والقص الخاص حسب المشروع.",
+                "Se producen tarjetas de visita, folletos, catálogos, menús y embalajes con diferentes técnicas. La impresión digital se destina a tiradas pequeñas y la offset a volúmenes mayores. Los acabados incluyen laminado, barniz o troquelado según el proyecto."
+              ]
+            },
+            {
+              "title": [
+                "Signalétique et objets",
+                "Signage and branded items",
+                "اللافتات والمنتجات المخصصة",
+                "Señalización y objetos"
+              ],
+              "text": [
+                "Le grand format comprend bâches, vinyles, affiches, habillage de vitrines et véhicules. L’atelier présente aussi enseignes, drapeaux et objets promotionnels, ainsi que des impressions sur textile ou toile. La pose peut être discutée selon les besoins du chantier.",
+                "Large-format work includes banners, vinyl, posters, shop-window and vehicle graphics. The workshop also lists signs, flags and promotional items, plus textile and canvas printing. Discuss installation for projects that require it.",
+                "تشمل الطباعة الكبيرة اللافتات والفينيل والملصقات وتغطية الواجهات والمركبات. وتعرض الورشة لافتات وأعلامًا وهدايا إعلانية وطباعة على النسيج والقماش. يمكن الاتفاق على التركيب حسب المشروع.",
+                "El gran formato incluye lonas, vinilos, carteles y rotulación de escaparates y vehículos. El taller también presenta rótulos, banderas, objetos promocionales e impresión textil o en lienzo. Consulte la instalación según el proyecto."
+              ]
+            },
+            {
+              "title": [
+                "Devis et horaires",
+                "Quotes and hours",
+                "عروض الأسعار والتوقيت",
+                "Presupuesto y horario"
+              ],
+              "text": [
+                "Pour recevoir un devis, transmettez les quantités, dimensions, support, finition, fichier et date souhaitée. La maquette doit être validée avant impression. Lundi–jeudi 9 h–12 h 30 et 14 h 30–19 h ; vendredi reprise à 15 h, samedi 9 h–13 h.",
+                "For a quote, provide quantity, dimensions, material, finish, artwork and deadline. Artwork approval precedes printing. Monday–Thursday 9 AM–12:30 PM and 2:30–7 PM; Friday afternoon from 3 PM, Saturday 9 AM–1 PM.",
+                "للحصول على عرض سعر، أرسل الكمية والمقاسات والخامة والتشطيب والملف والأجل. تُعتمد المعاينة قبل الطباعة. الاثنين إلى الخميس 09:00–12:30 و14:30–19:00؛ الجمعة بعد الظهر من 15:00 والسبت 09:00–13:00.",
+                "Para un presupuesto, indique cantidades, medidas, soporte, acabado, archivo y fecha. La maqueta se aprueba antes de imprimir. Lunes a jueves 09:00–12:30 y 14:30–19:00; viernes por la tarde desde 15:00, sábado 09:00–13:00."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "LYS Imprimerie est un atelier d’impression et de production graphique à l’angle de l’avenue de la 4e D.M.M. et de la rue du Lieutenant Lamure. Son activité associe impression papier, communication visuelle grand format et personnalisation d’objets destinés notamment aux commerces et aux événements.",
+      "LYS Imprimerie is a print and graphic production workshop at the corner of Avenue de la 4e D.M.M. and Rue du Lieutenant Lamure. Its work combines paper printing, large-format visual communication and customization of products for businesses and events.",
+      "إل واي إس مطبعة وورشة إنتاج بصري عند تقاطع شارع الفرقة الرابعة الجبلية وزنقة الملازم لامور. تجمع بين الطباعة الورقية والطباعة الإعلانية بالأحجام الكبيرة وتخصيص المنتجات للمتاجر والمناسبات.",
+      "LYS Imprimerie es un taller de impresión y producción gráfica en la esquina de avenue de la 4e D.M.M. y rue du Lieutenant Lamure. Combina impresión en papel, comunicación visual de gran formato y personalización de productos para comercios y eventos."
+    ]
   },
   {
     "name": "Studio Victor Hugo",
@@ -8083,14 +8221,83 @@
         "La web detalla formatos y tarifas de copias, ampliaciones, documentos y digitalización. Para cantidades grandes, formatos especiales o cintas antiguas, solicita precio y plazo actualizados."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Studio Victor Hugo est un laboratoire photo et un service d'impression situé face au lycée Victor Hugo, sur l’avenue de la 4e D.M.M., et indique être…",
-      "Studio Victor Hugo is a photo lab and printing service opposite Lycée Victor Hugo on Avenue de la 4e D.M.M., trading since 2016 according to its website. It…",
-      "استوديو فيكتور هوغو مختبر تصوير وخدمات طباعة في الجهة المقابلة لثانوية فيكتور هوغو بشارع الفرقة الجبلية الرابعة، ويذكر موقعه أنه مفتوح منذ عام 2016. يقدم…",
-      "Studio Victor Hugo es un laboratorio fotográfico y servicio de impresión frente al Lycée Victor Hugo, en la avenue de la 4e D.M.M., abierto desde 2016 según…"
+      "Studio Victor Hugo est un laboratoire photo et un service d’impression ouvert depuis 2016, en face du lycée Victor Hugo sur l’avenue de la 4e D.M.M. Il…",
+      "Studio Victor Hugo is a photo lab and printing service operating since 2016 opposite Lycée Victor Hugo on Avenue de la 4e D.M.M. It handles ID…",
+      "استوديو فيكتور هوغو مختبر تصوير وخدمات طباعة منذ 2016 مقابل ثانوية فيكتور هوغو بشارع الفرقة الرابعة الجبلية. يقدم صور الهوية وطباعة الصور ورقمنة الوسائط…",
+      "Studio Victor Hugo es un laboratorio fotográfico y servicio de impresión abierto desde 2016 frente al Lycée Victor Hugo, en la avenida de la 4e D.M.M.…"
     ],
-    "reference": "https://studiovictorhugo.ma/contact.html"
+    "reference": "https://studiovictorhugo.ma/contact.html",
+    "editorialProfile": {
+      "about": [
+        "Studio Victor Hugo est un laboratoire photo et un service d’impression ouvert depuis 2016, en face du lycée Victor Hugo sur l’avenue de la 4e D.M.M. Il traite les besoins de photographie d’identité, de tirage et de numérisation ainsi que les travaux de reprographie du quotidien.",
+        "Studio Victor Hugo is a photo lab and printing service operating since 2016 opposite Lycée Victor Hugo on Avenue de la 4e D.M.M. It handles ID photography, photo printing and digitization as well as everyday document printing.",
+        "استوديو فيكتور هوغو مختبر تصوير وخدمات طباعة منذ 2016 مقابل ثانوية فيكتور هوغو بشارع الفرقة الرابعة الجبلية. يقدم صور الهوية وطباعة الصور ورقمنة الوسائط وخدمات طباعة الوثائق اليومية.",
+        "Studio Victor Hugo es un laboratorio fotográfico y servicio de impresión abierto desde 2016 frente al Lycée Victor Hugo, en la avenida de la 4e D.M.M. Realiza fotografías de identidad, copias fotográficas, digitalización e impresión de documentos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Photographie et impression",
+            "Photography and printing",
+            "التصوير والطباعة",
+            "Fotografía e impresión"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Photos officielles et tirages",
+                "Official photos and prints",
+                "صور الوثائق وطباعة الصور",
+                "Fotos oficiales y copias"
+              ],
+              "text": [
+                "Le studio propose des photographies d’identité, de passeport et de visa, ainsi que des tirages à partir de fichiers numériques, agrandissements et restauration de photos anciennes. Indiquez le document concerné pour le format demandé par l’autorité compétente.",
+                "The studio offers ID, passport and visa photography, digital photo prints, enlargements and restoration of older photos. Specify the document so the format requirements of the relevant authority can be discussed.",
+                "يقدم الاستوديو صور الهوية والجواز والتأشيرة وطباعة الصور الرقمية وتكبيرها وترميم الصور القديمة. حدد الوثيقة المعنية لمناقشة المقاس المطلوب لدى الجهة المختصة.",
+                "El estudio realiza fotografías de identidad, pasaporte y visado, copias de archivos digitales, ampliaciones y restauración de fotos antiguas. Indique el documento para consultar el formato exigido por la autoridad competente."
+              ]
+            },
+            {
+              "title": [
+                "Reprographie et numérisation",
+                "Document printing and digitization",
+                "طباعة الوثائق والرقمنة",
+                "Reprografía y digitalización"
+              ],
+              "text": [
+                "Impressions A4 ou A3, photocopies, scans PDF, plastification et reliure spirale font partie des services. L’atelier numérise également les cassettes VHS, MiniDV et Hi8 ; demandez un délai pour les lots ou supports anciens.",
+                "Services include A4 or A3 printing, photocopying, PDF scans, lamination and spiral binding. The studio also digitizes VHS, MiniDV and Hi8 tapes; ask for an estimated timeline for batches or older media.",
+                "تشمل الخدمات الطباعة A4 أو A3 والنسخ والمسح بصيغة PDF والتغليف البلاستيكي والتجليد الحلزوني. يرقمن الاستوديو أشرطة VHS وMiniDV وHi8؛ اسأل عن الأجل للكميات أو الأشرطة القديمة.",
+                "Los servicios incluyen impresión A4 o A3, fotocopias, escaneado PDF, plastificación y encuadernación en espiral. También digitaliza cintas VHS, MiniDV y Hi8; consulte el plazo para lotes o soportes antiguos."
+              ]
+            },
+            {
+              "title": [
+                "Accès et horaires",
+                "Location and hours",
+                "الموقع والتوقيت",
+                "Ubicación y horario"
+              ],
+              "text": [
+                "Ouvert sans rendez-vous du lundi au samedi de 9 h 30 à 19 h, face au lycée Victor Hugo. Il s’agit du studio photo, distinct du laboratoire médical Victor Hugo. Pour un travail spécifique, appelez le +212 604 91 98 86.",
+                "Walk-ins are listed Monday–Saturday 9:30 AM–7 PM, opposite Lycée Victor Hugo. This is the photo studio, separate from the medical laboratory of the same name. For a specific project, call +212 604 91 98 86.",
+                "يستقبل دون موعد من الاثنين إلى السبت 09:30–19:00 مقابل ثانوية فيكتور هوغو. هذا استوديو تصوير مستقل عن المختبر الطبي الذي يحمل الاسم نفسه. لخدمة خاصة اتصل على +212 604 91 98 86.",
+                "Atiende sin cita de lunes a sábado 09:30–19:00, frente al Lycée Victor Hugo. Es el estudio fotográfico, distinto del laboratorio médico del mismo nombre. Para un trabajo específico, llame al +212 604 91 98 86."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Studio Victor Hugo est un laboratoire photo et un service d’impression ouvert depuis 2016, en face du lycée Victor Hugo sur l’avenue de la 4e D.M.M. Il traite les besoins de photographie d’identité, de tirage et de numérisation ainsi que les travaux de reprographie du quotidien.",
+      "Studio Victor Hugo is a photo lab and printing service operating since 2016 opposite Lycée Victor Hugo on Avenue de la 4e D.M.M. It handles ID photography, photo printing and digitization as well as everyday document printing.",
+      "استوديو فيكتور هوغو مختبر تصوير وخدمات طباعة منذ 2016 مقابل ثانوية فيكتور هوغو بشارع الفرقة الرابعة الجبلية. يقدم صور الهوية وطباعة الصور ورقمنة الوسائط وخدمات طباعة الوثائق اليومية.",
+      "Studio Victor Hugo es un laboratorio fotográfico y servicio de impresión abierto desde 2016 frente al Lycée Victor Hugo, en la avenida de la 4e D.M.M. Realiza fotografías de identidad, copias fotográficas, digitalización e impresión de documentos."
+    ]
   },
   {
     "name": "Hôtel Nassim",
@@ -8190,14 +8397,83 @@
         "Los distribuidores anuncian recepción 24 horas, traslado al aeropuerto de pago y aparcamiento en la calle. Confirma el traslado, el aparcamiento y la hora de llegada directamente."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Entre le jardin Harti et l’avenue Mohammed V, l’Hôtel Ibn Batouta est installé avenue Yacoub El Marini, près de Marrakech Plaza. L'hôtel propose des…",
-      "Hôtel Ibn Batouta is on Avenue Yacoub El Marini between Harti Garden and Avenue Mohammed V, near Marrakech Plaza. Rooms and suites are offered with…",
-      "يقع فندق ابن بطوطة في شارع يعقوب المريني بين حديقة الحارثي وشارع محمد الخامس، بالقرب من مراكش بلازا. يوفر غرفاً وأجنحة بشرفات أو تراسات حسب الفئة، إلى جانب…",
-      "El Hôtel Ibn Batouta se sitúa en la avenida Yacoub El Marini, entre el jardín Harti y la avenida Mohammed V, cerca de Marrakech Plaza. Ofrece habitaciones y…"
+      "L’Hôtel Ibn Batouta se situe avenue Yacoub El Marini, entre le jardin Harti et l’avenue Mohammed V. Sa décoration associe des touches Art déco et…",
+      "Hôtel Ibn Batouta is on Avenue Yacoub El Marini between Harti Garden and Avenue Mohammed V. Its design blends Art Deco and Moroccan touches. Rooms,…",
+      "يقع فندق ابن بطوطة بشارع يعقوب المريني بين حديقة الحارثي وشارع محمد الخامس. يجمع ديكوره بين لمسات الآرت ديكو والطابع المغربي. يضم غرفًا وأجنحة ومطعمًا…",
+      "Hôtel Ibn Batouta está en avenida Yacoub El Marini, entre el jardín Harti y la avenida Mohammed V. Su decoración combina elementos art déco y marroquíes.…"
     ],
-    "reference": "https://hotelibnbatouta.com/contact/"
+    "reference": "https://hotelibnbatouta.com/contact/",
+    "editorialProfile": {
+      "about": [
+        "L’Hôtel Ibn Batouta se situe avenue Yacoub El Marini, entre le jardin Harti et l’avenue Mohammed V. Sa décoration associe des touches Art déco et marocaines. Les chambres, suites, restaurant et piscine en font un hôtel de séjour urbain, proche de Marrakech Plaza.",
+        "Hôtel Ibn Batouta is on Avenue Yacoub El Marini between Harti Garden and Avenue Mohammed V. Its design blends Art Deco and Moroccan touches. Rooms, suites, restaurant and pool support a city stay near Marrakech Plaza.",
+        "يقع فندق ابن بطوطة بشارع يعقوب المريني بين حديقة الحارثي وشارع محمد الخامس. يجمع ديكوره بين لمسات الآرت ديكو والطابع المغربي. يضم غرفًا وأجنحة ومطعمًا ومسبحًا لإقامة حضرية قرب مراكش بلازا.",
+        "Hôtel Ibn Batouta está en avenida Yacoub El Marini, entre el jardín Harti y la avenida Mohammed V. Su decoración combina elementos art déco y marroquíes. Las habitaciones, suites, restaurante y piscina completan una estancia urbana cerca de Marrakech Plaza."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et services",
+            "Rooms and services",
+            "الغرف والخدمات",
+            "Habitaciones y servicios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Catégories de chambres",
+                "Room categories",
+                "فئات الغرف",
+                "Categorías de habitación"
+              ],
+              "text": [
+                "Les chambres standard sont annoncées à 15 m², les chambres Deluxe à 22 m² et les suites à 30 m². L’hôtel propose aussi des balcons ou terrasses selon les catégories. Les fiches chambres indiquent bureau, Wi-Fi, minibar et coffre.",
+                "Standard rooms are listed at 15 m², Deluxe rooms at 22 m² and suites at 30 m². Balconies or terraces are offered depending on category. Room specifications list a desk, Wi-Fi, minibar and safe.",
+                "تبلغ مساحة الغرف العادية المعلنة 15 مترًا مربعًا وديلوكس 22 والأجنحة 30. كما يوفر الفندق شرفات أو تراسات حسب الفئة. وتذكر مواصفات الغرف مكتبًا وواي فاي وميني بار وخزنة.",
+                "Las habitaciones estándar se anuncian con 15 m², Deluxe con 22 m² y suites con 30 m². Hay balcones o terrazas según la categoría. Las fichas indican escritorio, Wi-Fi, minibar y caja fuerte."
+              ]
+            },
+            {
+              "title": [
+                "Restaurant et piscine",
+                "Restaurant and pool",
+                "المطعم والمسبح",
+                "Restaurante y piscina"
+              ],
+              "text": [
+                "Le restaurant reçoit les clients pour un petit-déjeuner buffet, le déjeuner et le dîner. Le café dispose d’une terrasse ; l’établissement possède également une piscine sur le toit. Vérifiez le plan de repas et les conditions d’accès compris dans votre réservation.",
+                "The restaurant serves buffet breakfast, lunch and dinner, with a café and terrace. The property also has a rooftop pool. Check which meal plan and facility access are included in your reservation.",
+                "يستقبل المطعم النزلاء للإفطار على شكل بوفيه والغداء والعشاء. للمقهى تراس، ويضم الفندق مسبحًا على السطح. تحقق من نظام الوجبات وشروط الولوج المشمولة في حجزك.",
+                "El restaurante sirve desayuno buffet, almuerzo y cena, y el café dispone de terraza. El hotel cuenta también con piscina en la azotea. Compruebe el plan de comidas y accesos incluidos en su reserva."
+              ]
+            },
+            {
+              "title": [
+                "Accessibilité et arrivée",
+                "Accessibility and arrival",
+                "الولوج والوصول",
+                "Accesibilidad y llegada"
+              ],
+              "text": [
+                "Une chambre adaptée aux personnes à mobilité réduite est annoncée. Contactez l’hôtel pour vérifier les dimensions, accès et équipements requis, ainsi que les modalités d’arrivée, de stationnement ou de transfert selon votre séjour.",
+                "The hotel advertises a room adapted for guests with reduced mobility. Contact it to confirm required dimensions, access and equipment, as well as arrival, parking or transfer arrangements for your stay.",
+                "يعلن الفندق عن غرفة مهيأة للأشخاص ذوي الحركة المحدودة. تواصل معه للتحقق من المقاسات والولوج والتجهيزات المطلوبة وترتيبات الوصول أو الوقوف أو النقل بحسب إقامتك.",
+                "El hotel anuncia una habitación adaptada para personas con movilidad reducida. Contacte para confirmar dimensiones, acceso y equipamiento necesarios, así como condiciones de llegada, aparcamiento o traslado."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Hôtel Ibn Batouta se situe avenue Yacoub El Marini, entre le jardin Harti et l’avenue Mohammed V. Sa décoration associe des touches Art déco et marocaines. Les chambres, suites, restaurant et piscine en font un hôtel de séjour urbain, proche de Marrakech Plaza.",
+      "Hôtel Ibn Batouta is on Avenue Yacoub El Marini between Harti Garden and Avenue Mohammed V. Its design blends Art Deco and Moroccan touches. Rooms, suites, restaurant and pool support a city stay near Marrakech Plaza.",
+      "يقع فندق ابن بطوطة بشارع يعقوب المريني بين حديقة الحارثي وشارع محمد الخامس. يجمع ديكوره بين لمسات الآرت ديكو والطابع المغربي. يضم غرفًا وأجنحة ومطعمًا ومسبحًا لإقامة حضرية قرب مراكش بلازا.",
+      "Hôtel Ibn Batouta está en avenida Yacoub El Marini, entre el jardín Harti y la avenida Mohammed V. Su decoración combina elementos art déco y marroquíes. Las habitaciones, suites, restaurante y piscina completan una estancia urbana cerca de Marrakech Plaza."
+    ]
   },
   {
     "name": "Scarf'in Guéliz",
@@ -8241,14 +8517,83 @@
         "El teléfono y WhatsApp corresponden al servicio de atención de la marca, útil para confirmar existencias, un modelo o una entrega antes de ir."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Scarf’in est une enseigne spécialisée dans les foulards, châles et hijabs, avec une boutique C5 au Marrakech Plaza. Les collections proposent notamment des…",
-      "Scarf’in specialises in shawls, scarves and hijabs, with a shop at C5 in Marrakech Plaza. Its collections include solids, prints, square scarves, crepe and…",
-      "سكارف إن علامة متخصصة في الشالات والأوشحة والحجاب، لها متجر C5 في مراكش بلازا. تتنوع تشكيلاتها بين القطع السادة والمطبوعة والأوشحة المربعة وخامات الكريب…",
-      "Scarf’in se especializa en chales, pañuelos e hiyabs. Su tienda C5 de Marrakech Plaza reúne modelos lisos y estampados, pañuelos cuadrados y tejidos como…"
+      "Scarf’in est une boutique de châles, foulards et accessoires située dans le complexe Marrakech Plaza. L’offre distingue les matières, imprimés et formats,…",
+      "Scarf’in is a shawl, scarf and accessories shop at Marrakech Plaza. The brand distinguishes fabrics, prints and sizes across its collections of solid and…",
+      "سكارف إن متجر للشالات والفولارات والإكسسوارات بمراكش بلازا. تميز تشكيلته الأقمشة والنقوش والمقاسات، وتشمل الشالات السادة والمنقوشة والفولارات والأوشحة…",
+      "Scarf’in es una tienda de chales, pañuelos y accesorios en Marrakech Plaza. La marca distingue tejidos, estampados y tamaños en sus colecciones de chales…"
     ],
-    "reference": "https://scarfin.ma/pages/contact"
+    "reference": "https://scarfin.ma/pages/contact",
+    "editorialProfile": {
+      "about": [
+        "Scarf’in est une boutique de châles, foulards et accessoires située dans le complexe Marrakech Plaza. L’offre distingue les matières, imprimés et formats, avec des collections de châles unis et à motifs, de foulards, d’écharpes et de bonnets.",
+        "Scarf’in is a shawl, scarf and accessories shop at Marrakech Plaza. The brand distinguishes fabrics, prints and sizes across its collections of solid and patterned shawls, scarves and undercaps.",
+        "سكارف إن متجر للشالات والفولارات والإكسسوارات بمراكش بلازا. تميز تشكيلته الأقمشة والنقوش والمقاسات، وتشمل الشالات السادة والمنقوشة والفولارات والأوشحة والقبعات.",
+        "Scarf’in es una tienda de chales, pañuelos y accesorios en Marrakech Plaza. La marca distingue tejidos, estampados y tamaños en sus colecciones de chales lisos y estampados, pañuelos y gorros."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Collections et boutique",
+            "Collections and store",
+            "المجموعات والمتجر",
+            "Colecciones y tienda"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Matières et formats",
+                "Fabrics and styles",
+                "الأقمشة والأشكال",
+                "Tejidos y formatos"
+              ],
+              "text": [
+                "La marque présente des châles en crêpe, jersey, modal et satin, avec des versions unies, imprimées ou dégradées. Les foulards carrés et écharpes complètent la gamme. Les compositions, dimensions et conseils d’entretien varient selon le modèle.",
+                "The brand offers crepe, jersey, modal and satin shawls, including solid, printed and graduated-color versions. Square scarves and longer wraps complement the range. Fiber content, dimensions and care instructions vary by model.",
+                "تعرض العلامة شالات من الكريب والجيرسي والمودال والساتان السادة أو المنقوشة أو المتدرجة الألوان. وتكمل التشكيلة فولارات مربعة وأوشحة طويلة. تختلف المكونات والمقاسات وتعليمات العناية حسب النموذج.",
+                "La marca ofrece chales de crepé, jersey, modal y satén, en versiones lisas, estampadas o degradadas. Los pañuelos cuadrados y bufandas completan la gama. Composición, medidas y cuidados varían según el modelo."
+              ]
+            },
+            {
+              "title": [
+                "Accessoires",
+                "Accessories",
+                "الإكسسوارات",
+                "Accesorios"
+              ],
+              "text": [
+                "Des bonnets, pinces, épingles et boîtes cadeau figurent aussi au catalogue. Le choix de taille, texture et couleur en boutique dépend des collections et de leur disponibilité.",
+                "Undercaps, clips, pins and gift boxes also feature in the catalog. In-store choices of size, texture and color depend on the collections and availability.",
+                "تظهر في الكتالوج كذلك قبعات داخلية ومشابك ودبابيس وعلب هدايا. تعتمد خيارات المقاسات والملمس والألوان في المتجر على المجموعات والمتوفر.",
+                "El catálogo incluye además gorros interiores, clips, alfileres y cajas regalo. Las opciones de talla, textura y color en tienda dependen de las colecciones y disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Accès et horaires",
+                "Location and hours",
+                "الموقع والتوقيت",
+                "Ubicación y horario"
+              ],
+              "text": [
+                "La boutique est le local C5 de Marrakech Plaza, dans le passage entre Etam et Marwa, avant le café Queen’s. Les horaires publiés sont 10 h–14 h et 15 h–20 h tous les jours.",
+                "Find unit C5 at Marrakech Plaza in the passage between Etam and Marwa, before Queen's café. Published hours are 10 AM–2 PM and 3–8 PM daily.",
+                "المتجر بالمحل C5 في مراكش بلازا، في الممر بين إيتام ومروى قبل مقهى كوينز. التوقيت المعلن يوميًا 10:00–14:00 و15:00–20:00.",
+                "Local C5 de Marrakech Plaza, en el pasaje entre Etam y Marwa, antes del café Queen’s. Horario publicado todos los días de 10:00–14:00 y 15:00–20:00."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Scarf’in est une boutique de châles, foulards et accessoires située dans le complexe Marrakech Plaza. L’offre distingue les matières, imprimés et formats, avec des collections de châles unis et à motifs, de foulards, d’écharpes et de bonnets.",
+      "Scarf’in is a shawl, scarf and accessories shop at Marrakech Plaza. The brand distinguishes fabrics, prints and sizes across its collections of solid and patterned shawls, scarves and undercaps.",
+      "سكارف إن متجر للشالات والفولارات والإكسسوارات بمراكش بلازا. تميز تشكيلته الأقمشة والنقوش والمقاسات، وتشمل الشالات السادة والمنقوشة والفولارات والأوشحة والقبعات.",
+      "Scarf’in es una tienda de chales, pañuelos y accesorios en Marrakech Plaza. La marca distingue tejidos, estampados y tamaños en sus colecciones de chales lisos y estampados, pañuelos y gorros."
+    ]
   },
   {
     "name": "Signature by Raja",
@@ -8296,14 +8641,83 @@
         "El atelier anuncia envíos internacionales. Confirma plazo, gastos de envío y condiciones de devolución antes de hacer el pedido."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Signature by Raja est un atelier-boutique de mode marocaine au 16 rue des Vieux Marrakechis, proche de Carré Eden. Il propose des caftans, takchitas et…",
-      "Signature by Raja is a Moroccan fashion atelier and boutique at 16 Rue des Vieux Marrakechis near Carré Eden. Raja El Kouatli offers caftans, takchitas and…",
-      "سيغناتور باي رجاء مشغل ومتجر للأزياء المغربية يقع في 16 زنقة المراكشيين القدامى قرب كاري إيدن. تقدم المصممة رجاء الكواتلي قفاطين وتكاشط وجلابيب جاهزة أو…",
-      "Signature by Raja es un atelier y tienda de moda marroquí en el número 16 de la calle des Vieux Marrakechis, cerca de Carré Eden. Raja El Kouatli ofrece…"
+      "Signature by Raja est l’atelier de la couturière Raja El Kouatli, au 16 rue des Vieux Marrakechis. Il propose des caftans, takchitas et djellabas en…",
+      "Signature by Raja is dressmaker Raja El Kouatli's atelier at 16 Rue des Vieux Marrakechis. It offers caftans, takchitas and djellabas as collections or…",
+      "سيغناتور باي رجاء ورشة الخياطة والمصممة رجاء الكوطي في 16 زنقة المراكشيين القدامى. تعرض القفاطين والتكشيطات والجلابيب ضمن المجموعات أو حسب القياس، مع كراء…",
+      "Signature by Raja es el taller de la modista Raja El Kouatli en 16 rue des Vieux Marrakechis. Ofrece caftanes, takchitas y chilabas de colección o a…"
     ],
-    "reference": "https://signaturebyraja.com/caftan-sur-mesure-marrakech/"
+    "reference": "https://signaturebyraja.com/caftan-sur-mesure-marrakech/",
+    "editorialProfile": {
+      "about": [
+        "Signature by Raja est l’atelier de la couturière Raja El Kouatli, au 16 rue des Vieux Marrakechis. Il propose des caftans, takchitas et djellabas en collections ou sur mesure, ainsi que des tenues de cérémonie disponibles à la location selon les modèles.",
+        "Signature by Raja is dressmaker Raja El Kouatli's atelier at 16 Rue des Vieux Marrakechis. It offers caftans, takchitas and djellabas as collections or custom garments, as well as occasionwear for rental depending on the design.",
+        "سيغناتور باي رجاء ورشة الخياطة والمصممة رجاء الكوطي في 16 زنقة المراكشيين القدامى. تعرض القفاطين والتكشيطات والجلابيب ضمن المجموعات أو حسب القياس، مع كراء أزياء المناسبات حسب النماذج المتوفرة.",
+        "Signature by Raja es el taller de la modista Raja El Kouatli en 16 rue des Vieux Marrakechis. Ofrece caftanes, takchitas y chilabas de colección o a medida, además de prendas de ceremonia en alquiler según el modelo."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Collections et création",
+            "Collections and custom creation",
+            "المجموعات والتصميم",
+            "Colecciones y confección"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Caftan, takchita et djellaba",
+                "Caftans, takchitas and djellabas",
+                "القفطان والتكشيطة والجلابة",
+                "Caftanes, takchitas y chilabas"
+              ],
+              "text": [
+                "Le caftan et la takchita à deux pièces s’adressent notamment aux cérémonies, tandis que la djellaba est une autre silhouette de la collection. Les créations utilisent des matières telles que soie, velours et brocart avec des ornements de sfifa et d’aakad.",
+                "Caftans and two-piece takchitas are geared toward occasions, while the djellaba is another silhouette in the collection. Designs use fabrics such as silk, velvet and brocade with sfifa and aakad trimming.",
+                "القفطان والتكشيطة ذات القطعتين من أزياء المناسبات، بينما تعد الجلابة تصميمًا آخر ضمن المجموعة. تستخدم التصاميم أقمشة مثل الحرير والمخمل والبروكار مع زينة السفيفة والعقاد.",
+                "Los caftanes y las takchitas de dos piezas están orientados a ceremonias; la chilaba constituye otra silueta de la colección. Se utilizan tejidos como seda, terciopelo y brocado, con acabados de sfifa y aakad."
+              ]
+            },
+            {
+              "title": [
+                "Confection personnelle et location",
+                "Custom orders and rental",
+                "التفصيل والكراء",
+                "Encargos a medida y alquiler"
+              ],
+              "text": [
+                "Le sur-mesure commence par le choix du tissu, de la couleur, de la coupe et des broderies, puis les mesures et essayages. La boutique distingue vente, confection et location ; pour une cérémonie, communiquez la date afin de convenir du délai ou des conditions de location.",
+                "Custom work starts with fabric, color, cut and embroidery choices, then measurements and fittings. The atelier distinguishes purchase, custom orders and rental; share the event date to agree on lead time or rental arrangements.",
+                "يبدأ التفصيل باختيار النسيج واللون والقصة والتطريز ثم أخذ المقاسات والتجارب. تميز الورشة بين البيع والتفصيل والكراء؛ للمناسبة حدد التاريخ للاتفاق على الأجل أو ترتيبات الكراء.",
+                "La confección a medida empieza con la elección del tejido, color, corte y bordados, seguida de medidas y pruebas. El taller distingue venta, encargo y alquiler; indique la fecha del evento para acordar plazos o condiciones de alquiler."
+              ]
+            },
+            {
+              "title": [
+                "Consultations et horaires",
+                "Consultations and hours",
+                "الاستشارات والتوقيت",
+                "Consultas y horario"
+              ],
+              "text": [
+                "Rendez-vous à l’atelier ou consultation à distance sont proposés. La page principale indique du lundi au samedi 10 h 30–14 h et 15 h 30–20 h, avec fermeture dimanche. Les commandes à distance nécessitent de convenir des mesures et modalités avant validation.",
+                "The atelier offers in-person and remote consultations. Its main page lists Monday–Saturday 10:30 AM–2 PM and 3:30–8 PM, closed Sunday. For remote orders, measurements and terms must be agreed before confirmation.",
+                "تقترح الورشة مواعيد داخل المحل واستشارات عن بعد. تذكر الصفحة الرئيسية التوقيت من الاثنين إلى السبت 10:30–14:00 و15:30–20:00، والأحد مغلق. للطلبات عن بعد يتعين الاتفاق على المقاسات والترتيبات قبل التأكيد.",
+                "El taller ofrece citas presenciales y consultas a distancia. Su página principal indica lunes a sábado 10:30–14:00 y 15:30–20:00; cerrado domingo. Para pedidos a distancia, acuerde medidas y condiciones antes de confirmar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Signature by Raja est l’atelier de la couturière Raja El Kouatli, au 16 rue des Vieux Marrakechis. Il propose des caftans, takchitas et djellabas en collections ou sur mesure, ainsi que des tenues de cérémonie disponibles à la location selon les modèles.",
+      "Signature by Raja is dressmaker Raja El Kouatli's atelier at 16 Rue des Vieux Marrakechis. It offers caftans, takchitas and djellabas as collections or custom garments, as well as occasionwear for rental depending on the design.",
+      "سيغناتور باي رجاء ورشة الخياطة والمصممة رجاء الكوطي في 16 زنقة المراكشيين القدامى. تعرض القفاطين والتكشيطات والجلابيب ضمن المجموعات أو حسب القياس، مع كراء أزياء المناسبات حسب النماذج المتوفرة.",
+      "Signature by Raja es el taller de la modista Raja El Kouatli en 16 rue des Vieux Marrakechis. Ofrece caftanes, takchitas y chilabas de colección o a medida, además de prendas de ceremonia en alquiler según el modelo."
+    ]
   },
   {
     "name": "Carismen",
@@ -8350,14 +8764,83 @@
         "El acceso es por el número 61 de la calle de Yougoslavie, local 67 del pasaje Ghandouri. Reserva una prueba por WhatsApp y confirma la hora. Se anuncia entrega exclusivamente dentro de Marruecos."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Carismen est une maison de confection masculine installée au passage Ghandouri, accessible depuis le 61 rue de Yougoslavie à Guéliz. Elle propose costumes,…",
-      "Carismen is a menswear tailoring house in Passage Ghandouri, reached from 61 Rue de Yougoslavie in Guéliz. Its range includes ready-to-wear and…",
-      "كاريسمن دار خياطة رجالية تقع في ممر الغندوري بمدخل 61 زنقة يوغوسلافيا في كيليز. تعرض بدلاً وسترات وملابس سهرة جاهزة أو مفصلة حسب القياس، مع أخذ المقاسات…",
-      "Carismen es una sastrería masculina ubicada en el pasaje Ghandouri, con acceso desde el número 61 de la calle de Yougoslavie, en Guéliz. Ofrece trajes,…"
+      "Maison de tailleur créée en 1987, Carismen se trouve au local 67 du passage Ghandouri. Elle distingue ses collections masculines de prêt-à-porter, son…",
+      "Founded in 1987, Carismen is a menswear tailoring house at unit 67 in Passage Ghandouri. It distinguishes its ready-to-wear collections, made-to-measure…",
+      "تأسست كاريسمن سنة 1987 وتوجد في المحل 67 بممر غندوري. تجمع بين الملابس الرجالية الجاهزة وورشة التفصيل حسب القياس وإنتاج الأزياء المهنية للمقاولات.",
+      "Fundada en 1987, Carismen es una sastrería masculina en el local 67 de Passage Ghandouri. Distingue las colecciones de prêt-à-porter, el taller a medida y…"
     ],
-    "reference": "https://carismen.com/pages/rendez-vous"
+    "reference": "https://carismen.com/pages/rendez-vous",
+    "editorialProfile": {
+      "about": [
+        "Maison de tailleur créée en 1987, Carismen se trouve au local 67 du passage Ghandouri. Elle distingue ses collections masculines de prêt-à-porter, son atelier de confection sur mesure et son activité d’uniformes pour les entreprises.",
+        "Founded in 1987, Carismen is a menswear tailoring house at unit 67 in Passage Ghandouri. It distinguishes its ready-to-wear collections, made-to-measure atelier and uniform business for professional clients.",
+        "تأسست كاريسمن سنة 1987 وتوجد في المحل 67 بممر غندوري. تجمع بين الملابس الرجالية الجاهزة وورشة التفصيل حسب القياس وإنتاج الأزياء المهنية للمقاولات.",
+        "Fundada en 1987, Carismen es una sastrería masculina en el local 67 de Passage Ghandouri. Distingue las colecciones de prêt-à-porter, el taller a medida y los uniformes para empresas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Costumes et confection",
+            "Suits and tailoring",
+            "البدلات والتفصيل",
+            "Trajes y confección"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Prêt-à-porter et cérémonie",
+                "Ready-to-wear and occasions",
+                "الجاهز والمناسبات",
+                "Prêt-à-porter y ceremonias"
+              ],
+              "text": [
+                "Les collections Absolue et Grand Atelier proposent des costumes pour différentes occasions, tandis que la collection Art Cérémonial comprend des smokings. Pour les mariages, la maison propose également des costumes ou smokings à louer, selon disponibilité.",
+                "The Absolue and Grand Atelier collections offer suits for different occasions, while the Art Cérémonial line includes tuxedos. Wedding suits and tuxedos are also available for rental, subject to availability.",
+                "تقدم مجموعتا أبسوليو وغراند أتولييه بدلات لمناسبات مختلفة، وتضم مجموعة آرت سيري مونيال بدلات السهرة. تتوفر أيضًا إمكانية كراء بدلات الأعراس والسموكينغ حسب المتوفر.",
+                "Las colecciones Absolue y Grand Atelier ofrecen trajes para distintas ocasiones; Art Cérémonial incluye esmóquines. Para bodas también se ofrece alquiler de trajes o esmóquines, según disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Sur mesure",
+                "Made to measure",
+                "حسب القياس",
+                "A medida"
+              ],
+              "text": [
+                "Le premier rendez-vous porte sur la coupe, le tissu et les détails ainsi que les mesures. Des essayages permettent ensuite d’ajuster le vêtement. La maison travaille notamment avec des laines et tissus italiens ; le délai dépend du modèle et du tissu sélectionnés.",
+                "The initial appointment covers cut, fabric, details and measurements, followed by fittings to adjust the garment. The atelier works with Italian wool and fabrics, among others; lead time depends on the selected model and fabric.",
+                "يتناول الموعد الأول القصة والنسيج والتفاصيل وأخذ المقاسات، ثم تأتي التجارب لضبط القطعة. تشتغل الورشة خصوصًا بالصوف والأقمشة الإيطالية، ويعتمد الأجل على النموذج والنسيج المختارين.",
+                "La primera cita abarca corte, tejido, detalles y medidas, seguida de pruebas para ajustar la prenda. El taller trabaja, entre otros materiales, con lana y tejidos italianos; el plazo depende del modelo y tejido elegidos."
+              ]
+            },
+            {
+              "title": [
+                "Uniformes et rendez-vous",
+                "Uniforms and appointments",
+                "الأزياء المهنية والمواعيد",
+                "Uniformes y citas"
+              ],
+              "text": [
+                "Les commandes d’uniformes pour hôtels et entreprises font partie de l’activité. Pour un projet professionnel, précisez les quantités, postes, coupes et échéance. Pour un essayage à la boutique, prenez rendez-vous via WhatsApp au +212 660 409 360.",
+                "Uniform orders for hotels and businesses are part of the service. For a professional project, specify quantities, job roles, styles and deadline. To arrange a fitting at the boutique, contact +212 660 409 360 on WhatsApp.",
+                "تشمل الخدمات طلبات الأزياء الموحدة للفنادق والمقاولات. للمشروع المهني حدد الكميات والمهام والقصة والأجل. لحجز موعد تجربة بالمتجر، تواصل عبر واتساب على +212 660 409 360.",
+                "Los pedidos de uniformes para hoteles y empresas forman parte del servicio. Para un proyecto profesional, indique cantidades, puestos, cortes y plazo. Para una prueba en la tienda, contacte por WhatsApp en +212 660 409 360."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Maison de tailleur créée en 1987, Carismen se trouve au local 67 du passage Ghandouri. Elle distingue ses collections masculines de prêt-à-porter, son atelier de confection sur mesure et son activité d’uniformes pour les entreprises.",
+      "Founded in 1987, Carismen is a menswear tailoring house at unit 67 in Passage Ghandouri. It distinguishes its ready-to-wear collections, made-to-measure atelier and uniform business for professional clients.",
+      "تأسست كاريسمن سنة 1987 وتوجد في المحل 67 بممر غندوري. تجمع بين الملابس الرجالية الجاهزة وورشة التفصيل حسب القياس وإنتاج الأزياء المهنية للمقاولات.",
+      "Fundada en 1987, Carismen es una sastrería masculina en el local 67 de Passage Ghandouri. Distingue las colecciones de prêt-à-porter, el taller a medida y los uniformes para empresas."
+    ]
   },
   {
     "name": "BMCI Guéliz",
