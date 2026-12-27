@@ -69,7 +69,12 @@
     "inside-beauty-marrakech",
     "chocolathe",
     "qafila-society",
-    "om-studio-marrakech"
+    "om-studio-marrakech",
+    "fitlab-marrakech",
+    "elevate-cycle",
+    "dandara-m-avenue",
+    "envie-shoes-m-avenue",
+    "la-rotonde-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1125,6 +1130,74 @@
         -8.0157307
       ],
       "geo": "Official studio location within Mövenpick; same hotel's verified Accor property coordinates, not internal studio entrance."
+    },
+    "fitlab-marrakech": {
+      "sources": [
+        "https://fitlab.ma/",
+        "https://marocindex.com/marrakech/salle-de-sport/fitlab",
+        "https://www.dailysweat.co/fr/morocco/marrakech/fitlab-8e1245",
+        "https://lesmills.ma/find-clubs/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6298452,
+        -8.0166507
+      ],
+      "geo": "Official FITLAB named Google map embed matches independent named map coordinates in Marocindex directions."
+    },
+    "elevate-cycle": {
+      "sources": [
+        "https://www.elevate-cycle.com/",
+        "https://www.elevate-cycle.com/conditions-generales-de-vente",
+        "https://gofitpass.com/ma/fr/facility/elevate-cycle-marrakech/",
+        "https://www.myguidemarrakech.com/wellness/elevate-wellness-room"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6331192,
+        -8.0149357
+      ],
+      "geo": "Official site LocalBusiness latitude/longitude matches named My Guide venue at 191 Rue Mohammed el Beqal."
+    },
+    "dandara-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/shopping-lifestyle/dandara-2/",
+        "https://m-avenue.ma/en/shopping-lifestyle/dandara/",
+        "https://ma.linkedin.com/company/ndjs"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "M Avenue official tenant listing and franchise operator NDJS location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront."
+    },
+    "envie-shoes-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/shopping-lifestyle/envie-shoes/",
+        "https://fr.linkedin.com/posts/vogue-retail-group_vogueretailgroup-envie-retailmorocco-activity-7417949259095785472-PvVS",
+        "https://www.vogueretailshop.ma/nos-magasins/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue tenant page and Vogue Retail Group opening corroborate branch. Shared verified M Avenue complex location, not surveyed entrance."
+    },
+    "la-rotonde-marrakech": {
+      "sources": [
+        "https://larotondemarrakech.com/",
+        "https://brasserielarotondemarrakech.com/",
+        "https://ousortir.ma/lieu/la-rotonde-marrakech/",
+        "https://maps.app.goo.gl/xJTQRGmcUk4YD3af7"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6314968,
+        -8.0168636
+      ],
+      "geo": "Operator's maps.app.goo.gl link resolves to named La Rotonde Marrakech Google Place (explicit 3d/4d coordinates); agrees with OuSortir listing."
     }
   }
 }
