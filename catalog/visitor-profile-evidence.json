@@ -99,7 +99,12 @@
     "french-vibe-marrakech",
     "ouadia-hair-marrakech",
     "beauty-bar-concept",
-    "la-bottega-marrakech"
+    "la-bottega-marrakech",
+    "patisserie-gato",
+    "jawhara-fleurs",
+    "hilal-sport-marrakech",
+    "najm-car-marrakech",
+    "moslime-car-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1518,6 +1523,65 @@
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "Operator indexed address, corroborated by restaurant guide and independent claimed listing. In Hivernage within wider Guéliz area."
+    },
+    "patisserie-gato": {
+      "sources": [
+        "https://patisseriegato.ma/contact/",
+        "https://patisseriegato.ma/salon-de-the/",
+        "https://www.kerix.net/fr/annuaire-entreprise/gato",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/pastry-gato%2C-marrakech%2C-morocco?to=place.ChIJG41SNInurw0RCaSSN44rRl4"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official business contact and named Waze address confirm Rue Hassania near Chifa. Exact map coordinate not extracted."
+    },
+    "jawhara-fleurs": {
+      "sources": [
+        "https://jawharafleurs.com/",
+        "https://www.telecontact.ma/annonceur/jawhara-fleur/3345662/marrakech.php",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/jawhara-fleurs?to=place.ChIJE3hm03_vrw0RZe2FV575mL4"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Operator footer, Telecontact and named map listing match street number and phone. No precise coordinate established."
+    },
+    "hilal-sport-marrakech": {
+      "sources": [
+        "https://hilalsport.ma/magasins",
+        "https://hilalsport.ma/",
+        "https://www.kerix.net/fr/annuaire-entreprise/hilalsport",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/hilalsport-marrakech?to=place.ChIJgXFwdgDvrw0RkjhH_avlfP4"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6330595,
+        -8.004693
+      ],
+      "geo": "Official branch and Kerix identify exact building Koutoubia Center 2, whose first-party named map point is verified for Mong Thai Therapy. Shared complex marker, not individual entrance."
+    },
+    "najm-car-marrakech": {
+      "sources": [
+        "https://www.najmcar.com/fr/contact",
+        "https://www.najmcar.com/fr/cars",
+        "https://www.telecontact.ma/annonceur/najm-car/3070323/marrakech.php"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6366,
+        -8.0158
+      ],
+      "geo": "Official branch address and embedded named map center 31.6365136,-8.015845 corroborate verified Jakar building marker from Flou. Shared building marker only."
+    },
+    "moslime-car-marrakech": {
+      "sources": [
+        "https://moslimecar.com/fr/contact/",
+        "https://moslimecar.com/fr/Location-de-Voitures-Marrakech/",
+        "https://www.goafricaonline.com/ma/771833-moslimecar-location-voitures-marrakech-maroc",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/moslimecar-location-voiture-marrakech?to=place.ChIJe58cZYrurw0Rr0Wa1hC8k6s"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "First-party multi-language contacts and Waze match street and phone, conflict in street number resolved by using building/street address only. Named map embed viewport too broad to use as pin."
     }
   }
 }

@@ -5180,6 +5180,79 @@
       "gaps": [
         "Operator site responds HTTP503, no public website button. Hours and email conflict, withheld. Exact coordinate unverified."
       ]
+    },
+    {
+      "name": "Pâtisserie GATÔ",
+      "slug": "patisserie-gato",
+      "sourceUrls": [
+        "https://patisseriegato.ma/contact/",
+        "https://patisseriegato.ma/salon-de-the/",
+        "https://www.kerix.net/fr/annuaire-entreprise/gato",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/pastry-gato%2C-marrakech%2C-morocco?to=place.ChIJG41SNInurw0RCaSSN44rRl4"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Opening time differs between published contact and tea-room page; no exact hours asserted."
+      ]
+    },
+    {
+      "name": "Jawhara Fleurs",
+      "slug": "jawhara-fleurs",
+      "sourceUrls": [
+        "https://jawharafleurs.com/",
+        "https://www.telecontact.ma/annonceur/jawhara-fleur/3345662/marrakech.php",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/jawhara-fleurs?to=place.ChIJE3hm03_vrw0RZe2FV575mL4"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No store hours confirmed; no merchant delivery/return conditions."
+      ]
+    },
+    {
+      "name": "Hilal Sport Marrakech",
+      "slug": "hilal-sport-marrakech",
+      "sourceUrls": [
+        "https://hilalsport.ma/magasins",
+        "https://hilalsport.ma/",
+        "https://www.kerix.net/fr/annuaire-entreprise/hilalsport",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/hilalsport-marrakech?to=place.ChIJgXFwdgDvrw0RkjhH_avlfP4"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Friday afternoon opening time differs slightly in third-party map; official branch schedule used. No stock or price claims."
+      ]
+    },
+    {
+      "name": "Najm Car Marrakech",
+      "slug": "najm-car-marrakech",
+      "sourceUrls": [
+        "https://www.najmcar.com/fr/contact",
+        "https://www.najmcar.com/fr/cars",
+        "https://www.telecontact.ma/annonceur/najm-car/3070323/marrakech.php"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No commercial terms, rates or availability guarantees. No precise unit entrance."
+      ]
+    },
+    {
+      "name": "Moslime Car Marrakech",
+      "slug": "moslime-car-marrakech",
+      "sourceUrls": [
+        "https://moslimecar.com/fr/contact/",
+        "https://moslimecar.com/fr/Location-de-Voitures-Marrakech/",
+        "https://www.goafricaonline.com/ma/771833-moslimecar-location-voitures-marrakech-maroc",
+        "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/moslimecar-location-voiture-marrakech?to=place.ChIJe58cZYrurw0Rr0Wa1hC8k6s"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact unit number and business hours conflicting; no pin, no rates or commercial promises."
+      ]
     }
   ]
 }
