@@ -3028,6 +3028,89 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Weekend bar start time inconsistent; omit bar hours. No claims of day visitor pool access."
+    },
+    "nobu-restaurant-marrakech": {
+      "sources": [
+        "https://www.noburestaurants.com/nobu-marrakech/home",
+        "https://www.noburestaurants.com/nobu-marrakech/contact-and-hours"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Closing times differ between official sources; distinguish lounge and rooftop. No price or availability claims."
+    },
+    "nobu-hotel-marrakech": {
+      "sources": [
+        "https://www.nobuhotels.com/marrakech/",
+        "https://www.nobuhotels.com/marrakech/contact-us/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Named suite specifications only; no room stock, rate, transfer or spa access guarantees."
+    },
+    "hivernage-hotel-spa": {
+      "sources": [
+        "https://www.hivernage-hotel.com/",
+        "https://www.hivernage-hotel.com/contactez-nous/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Room and spa specifications, no availability or rates; parking conditional."
+    },
+    "palais-jad-mahal": {
+      "sources": [
+        "https://www.palaisjadmahal.com/fr",
+        "https://www.palaisjadmahal.com/fr/menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Typical published show sequence, no date-specific festive menus or price claims."
+    },
+    "comptoir-darna": {
+      "sources": [
+        "https://www.comptoirmarrakech.com/",
+        "https://www.comptoirmarrakech.com/en/faq"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No rates or guarantees; specific table allocation conditional. Keep separate from booking functionality."
+    },
+    "puma-marrakech-plaza": {
+      "sources": [
+        "https://planetsport.ma/fr/pointsdevente"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific location/hours sufficient. Brand-wide catalog does not verify local stock.",
+      "qualityEvidenceLimited": true
+    },
+    "new-balance-marrakech-plaza": {
+      "sources": [
+        "https://planetsport.ma/fr/pointsdevente"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific location and hours sufficient. Brand-wide catalog does not verify local models or stock.",
+      "qualityEvidenceLimited": true
+    },
+    "planet-sport-carre-eden": {
+      "sources": [
+        "https://planetsport.ma/fr/pointsdevente",
+        "https://carreedenshoppingcenter.ma/planet-sport/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch profile already distinguishes two floors and conflicting hours; no stock or assortment guarantees.",
+      "qualityEvidenceLimited": true
+    },
+    "starbucks-gare-de-marrakech": {
+      "sources": [
+        "https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech",
+        "https://locations.alshaya.com/starbucks/ma/marrakech/gare-de-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch profile covers station and pickup; generic franchise copy misidentifies a station as an airport, do not replicate. No new meaningful branch-specific details.",
+      "qualityEvidenceLimited": true
+    },
+    "starbucks-carre-eden": {
+      "sources": [
+        "https://locations.starbucks.co.ma/fr/marrakech/carre-eden",
+        "https://locations.alshaya.com/starbucks/ma/marrakech/carre-eden"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch profile covers mall floor, pickup and inconsistent hours. Franchise-wide menu is not inventory or opening-time evidence.",
+      "qualityEvidenceLimited": true
     }
   }
 }
