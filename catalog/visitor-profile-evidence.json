@@ -94,7 +94,12 @@
     "pressing-palacio-marrakech",
     "gsi-informatique-marrakech",
     "le-bistrot-damaia",
-    "la-collegiale-marrakech"
+    "la-collegiale-marrakech",
+    "nk-nails-bar-lounge",
+    "french-vibe-marrakech",
+    "ouadia-hair-marrakech",
+    "beauty-bar-concept",
+    "la-bottega-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1453,6 +1458,66 @@
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "Operator, Petit Futé and Tripadvisor confirm address and name; third-party map pin geographically inconsistent."
+    },
+    "nk-nails-bar-lounge": {
+      "sources": [
+        "https://www.nknailsbar.com/contactez-nous/",
+        "https://www.nknailsbar.com/",
+        "https://coiffeur.ma/salon/nk-nails-bar-lounge-beauty-center-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official address and telephone corroborated. No named exact coordinate in operator map link."
+    },
+    "french-vibe-marrakech": {
+      "sources": [
+        "https://frenchvibemarrakech.com/contact",
+        "https://frenchvibemarrakech.com/a-propos",
+        "https://coiffeur.ma/salon/french-vibe-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6376209,
+        -8.0100333
+      ],
+      "geo": "Operator's map embed center matches independently listed local plus code JXQQ+2X; location marker, not surveyed entrance."
+    },
+    "ouadia-hair-marrakech": {
+      "sources": [
+        "https://ouadiahairmarrakech.com/",
+        "https://ouadiahairmarrakech.com/contact",
+        "https://coiffeur.ma/salon/ouadia-hair-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6339054,
+        -8.0098043
+      ],
+      "geo": "Named operator contact page LocalBusiness coordinates and corroborated Rue Tariq Bnou Ziad address."
+    },
+    "beauty-bar-concept": {
+      "sources": [
+        "https://beautybarconcepts.com/",
+        "https://beautybarconcepts.com/services",
+        "https://coiffeur.ma/salon/beauty-bar-concept-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.633312,
+        -8.007359
+      ],
+      "geo": "Operator names Marrakech Plaza, corroborated by professional listing. Verified shared building marker."
+    },
+    "la-bottega-marrakech": {
+      "sources": [
+        "https://labottega.ma/a-propos/",
+        "https://labottega.ma/notre-menu/",
+        "https://www.bestrestaurantsmarrakech.com/fr/restaurant-marrakech/la-bottega-restaurant-marrakech-restaurants-maroc.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Operator indexed address, corroborated by restaurant guide and independent claimed listing. In Hivernage within wider Guéliz area."
     }
   }
 }

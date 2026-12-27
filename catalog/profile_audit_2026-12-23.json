@@ -5109,6 +5109,77 @@
       "gaps": [
         "No verified exact opening hours or coordinate; no menu pricing claims."
       ]
+    },
+    {
+      "name": "NK Nails Bar Lounge",
+      "slug": "nk-nails-bar-lounge",
+      "sourceUrls": [
+        "https://www.nknailsbar.com/contactez-nous/",
+        "https://www.nknailsbar.com/",
+        "https://coiffeur.ma/salon/nk-nails-bar-lounge-beauty-center-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact entrance coordinates not independently verified. Official schedule preferred to third-party Sunday conflict."
+      ]
+    },
+    {
+      "name": "French Vibe Marrakech",
+      "slug": "french-vibe-marrakech",
+      "sourceUrls": [
+        "https://frenchvibemarrakech.com/contact",
+        "https://frenchvibemarrakech.com/a-propos",
+        "https://coiffeur.ma/salon/french-vibe-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Street number not published; marker from official map center."
+      ]
+    },
+    {
+      "name": "Ouadia Hair Marrakech",
+      "slug": "ouadia-hair-marrakech",
+      "sourceUrls": [
+        "https://ouadiahairmarrakech.com/",
+        "https://ouadiahairmarrakech.com/contact",
+        "https://coiffeur.ma/salon/ouadia-hair-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Conflicting opening times between operator pages and third parties, withheld. No building number published."
+      ]
+    },
+    {
+      "name": "Beauty Bar Concept",
+      "slug": "beauty-bar-concept",
+      "sourceUrls": [
+        "https://beautybarconcepts.com/",
+        "https://beautybarconcepts.com/services",
+        "https://coiffeur.ma/salon/beauty-bar-concept-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact individual unit entrance not verified."
+      ]
+    },
+    {
+      "name": "La Bottega Marrakech",
+      "slug": "la-bottega-marrakech",
+      "sourceUrls": [
+        "https://labottega.ma/a-propos/",
+        "https://labottega.ma/notre-menu/",
+        "https://www.bestrestaurantsmarrakech.com/fr/restaurant-marrakech/la-bottega-restaurant-marrakech-restaurants-maroc.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator site responds HTTP503, no public website button. Hours and email conflict, withheld. Exact coordinate unverified."
+      ]
     }
   ]
 }
