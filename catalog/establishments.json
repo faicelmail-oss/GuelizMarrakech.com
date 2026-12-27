@@ -17,8 +17,78 @@
       "Cocina marroquí casera • Tajines y cuscús • Comidas y cenas • Tarjeta y efectivo"
     ],
     "reference": "https://restaurantchezfatima.com/menu/",
-    "profileReviewed": "2026-12-23",
-    "instagram": "https://www.instagram.com/chezfatimarrakech/"
+    "profileReviewed": "2026-12-27",
+    "instagram": "https://www.instagram.com/chezfatimarrakech/",
+    "editorialProfile": {
+      "about": [
+        "Chez Fatima est un restaurant marocain situé au 50 rue Mohammed El Beqal. La carte privilégie des recettes du quotidien marocain, des entrées traditionnelles aux plats mijotés, avec quelques propositions internationales.",
+        "Chez Fatima is a Moroccan restaurant at 50 Rue Mohammed El Beqal. Its menu focuses on everyday Moroccan cooking, from traditional starters to slow-cooked dishes, alongside a few international options.",
+        "عند فاطمة مطعم مغربي بزنقة محمد البقال رقم 50، يركز على وصفات المطبخ المغربي اليومي من المقبلات التقليدية إلى الأطباق المطهية على مهل، إلى جانب بعض الخيارات العالمية.",
+        "Chez Fatima es un restaurante marroquí en el 50 de la rue Mohammed El Beqal. Su carta se centra en recetas cotidianas marroquíes, desde entrantes tradicionales hasta guisos, junto con algunas opciones internacionales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et spécialités",
+            "Cuisine and specialties",
+            "المأكولات والتخصصات",
+            "Cocina y especialidades"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Saveurs marocaines",
+                "Moroccan dishes",
+                "المأكولات المغربية",
+                "Platos marroquíes"
+              ],
+              "text": [
+                "La carte associe notamment zaalouk, harira et pastilla à des tajines, rfissa, seffa et tanjia marrakchia. Plusieurs choix végétariens sont indiqués.",
+                "The menu includes zaalouk, harira and pastilla alongside tagines, rfissa, seffa and Marrakech-style tanjia. Several vegetarian options are identified.",
+                "تجمع القائمة الزعلوك والحريرة والبسطيلة مع الطواجن والرفيسة والسفة والطنجية المراكشية، وتشير إلى عدة خيارات نباتية.",
+                "La carta incluye zaalouk, harira y pastela, además de tajines, rfissa, seffa y tanjia de Marrakech. Se señalan varias opciones vegetarianas."
+              ],
+              "link": {
+                "url": "https://restaurantchezfatima.com/menu/",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Couscous du vendredi",
+                "Friday couscous",
+                "كسكس الجمعة",
+                "Cuscús del viernes"
+              ],
+              "text": [
+                "Le couscous traditionnel est annoncé le vendredi jusqu’à 16 h, en version végétarienne, au poulet ou au bœuf.",
+                "Traditional couscous is listed on Fridays until 4 PM, with vegetarian, chicken or beef options.",
+                "يقدم الكسكس التقليدي يوم الجمعة حتى 4 مساءً، بخيارات نباتية أو بالدجاج أو بلحم البقر.",
+                "El cuscús tradicional se ofrece los viernes hasta las 16:00, con opciones vegetariana, de pollo o de ternera."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Chez Fatima est un restaurant marocain situé au 50 rue Mohammed El Beqal. La carte privilégie des recettes du quotidien marocain, des entrées traditionnelles aux plats mijotés, avec quelques propositions internationales.",
+      "Chez Fatima is a Moroccan restaurant at 50 Rue Mohammed El Beqal. Its menu focuses on everyday Moroccan cooking, from traditional starters to slow-cooked dishes, alongside a few international options.",
+      "عند فاطمة مطعم مغربي بزنقة محمد البقال رقم 50، يركز على وصفات المطبخ المغربي اليومي من المقبلات التقليدية إلى الأطباق المطهية على مهل، إلى جانب بعض الخيارات العالمية.",
+      "Chez Fatima es un restaurante marroquí en el 50 de la rue Mohammed El Beqal. Su carta se centra en recetas cotidianas marroquíes, desde entrantes tradicionales hasta guisos, junto con algunas opciones internacionales."
+    ],
+    "profileMeta": [
+      "Chez Fatima est un restaurant marocain situé au 50 rue Mohammed El Beqal. La carte privilégie des recettes du quotidien marocain, des entrées…",
+      "Chez Fatima is a Moroccan restaurant at 50 Rue Mohammed El Beqal. Its menu focuses on everyday Moroccan cooking, from traditional starters to slow-cooked…",
+      "عند فاطمة مطعم مغربي بزنقة محمد البقال رقم 50، يركز على وصفات المطبخ المغربي اليومي من المقبلات التقليدية إلى الأطباق المطهية على مهل، إلى جانب بعض…",
+      "Chez Fatima es un restaurante marroquí en el 50 de la rue Mohammed El Beqal. Su carta se centra en recetas cotidianas marroquíes, desde entrantes…"
+    ]
   },
   {
     "name": "Beldi Fusion Kitchen Guéliz",
@@ -38,12 +108,12 @@
       "Cocina marroquí e internacional • Parrilla, pizza y pasta • Menú infantil • Zona de juegos"
     ],
     "profileMeta": [
-      "Beldi Fusion Kitchen Guéliz : cuisine marocaine et internationale, menu enfant, carte, adresse et horaires.",
-      "Beldi Fusion Kitchen Guéliz: Moroccan and international cuisine, children's menu, address and opening hours.",
-      "بلدي فيوجن كيتشن كيليز: مطبخ مغربي وعالمي، قائمة الأطفال والعنوان وساعات العمل.",
-      "Beldi Fusion Kitchen Guéliz: cocina marroquí e internacional, menú infantil, dirección y horarios."
+      "Beldi Fusion Kitchen Guéliz propose une carte qui associe cuisine marocaine et plats internationaux. Cette adresse du groupe Beldi Fusion Kitchen se…",
+      "Beldi Fusion Kitchen Guéliz combines Moroccan cooking with international dishes. This location is distinct from the group’s Targa and Victor Hugo restaurants.",
+      "يقدم بلدي فيوجن كيتشن بجليز قائمة تجمع المأكولات المغربية والأطباق العالمية. ويختلف هذا الفرع عن فرعي العلامة في تارغا وفيكتور هوغو.",
+      "Beldi Fusion Kitchen Guéliz combina cocina marroquí y platos internacionales. Este local es distinto de los establecimientos de Targa y Victor Hugo del grupo."
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "decisionFacts": [
       [
         "Menu enfant et espace de jeux",
@@ -65,6 +135,70 @@
         "Cocina marroquí e internacional: parrilla, pizza y pasta",
         "Consultar las condiciones de acceso a la zona de juegos"
       ]
+    ],
+    "editorialProfile": {
+      "about": [
+        "Beldi Fusion Kitchen Guéliz propose une carte qui associe cuisine marocaine et plats internationaux. Cette adresse du groupe Beldi Fusion Kitchen se distingue de ses restaurants de Targa et Victor Hugo.",
+        "Beldi Fusion Kitchen Guéliz combines Moroccan cooking with international dishes. This location is distinct from the group’s Targa and Victor Hugo restaurants.",
+        "يقدم بلدي فيوجن كيتشن بجليز قائمة تجمع المأكولات المغربية والأطباق العالمية. ويختلف هذا الفرع عن فرعي العلامة في تارغا وفيكتور هوغو.",
+        "Beldi Fusion Kitchen Guéliz combina cocina marroquí y platos internacionales. Este local es distinto de los establecimientos de Targa y Victor Hugo del grupo."
+      ],
+      "sections": [
+        {
+          "title": [
+            "À la carte",
+            "Menu selection",
+            "القائمة",
+            "Carta"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine et plats",
+                "Food and dishes",
+                "الأطباق",
+                "Cocina y platos"
+              ],
+              "text": [
+                "Tajines et salades marocaines côtoient bowls, pizzas, pâtes, poissons et volailles. Le menu couvre aussi les desserts et les boissons.",
+                "Moroccan tagines and salads sit alongside bowls, pizza, pasta, fish and poultry. The menu also includes desserts and drinks.",
+                "تضم القائمة الطواجن والسلطات المغربية إلى جانب أطباق الباول والبيتزا والمعكرونة والأسماك والدواجن، فضلاً عن الحلويات والمشروبات.",
+                "Los tajines y ensaladas marroquíes conviven con bowls, pizzas, pasta, pescado y aves. La carta también incluye postres y bebidas."
+              ]
+            },
+            {
+              "title": [
+                "Menu pour enfants",
+                "Kids’ menu",
+                "قائمة الأطفال",
+                "Menú infantil"
+              ],
+              "text": [
+                "Une rubrique spécifique du menu est consacrée aux enfants, distincte de la carte principale. Le menu en ligne est organisé par adresse du groupe.",
+                "A separate menu section is dedicated to children. The online menu is organized by branch.",
+                "تتضمن القائمة قسماً خاصاً بالأطفال منفصلاً عن القائمة الرئيسية. تنظم القائمة الإلكترونية حسب كل فرع.",
+                "La carta incluye una sección específica para niños, distinta de la principal. El menú en línea está organizado por local."
+              ],
+              "link": {
+                "url": "https://order.beldifusionkitchen.ma/marrakech/bfk-marrakech/store",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Beldi Fusion Kitchen Guéliz propose une carte qui associe cuisine marocaine et plats internationaux. Cette adresse du groupe Beldi Fusion Kitchen se distingue de ses restaurants de Targa et Victor Hugo.",
+      "Beldi Fusion Kitchen Guéliz combines Moroccan cooking with international dishes. This location is distinct from the group’s Targa and Victor Hugo restaurants.",
+      "يقدم بلدي فيوجن كيتشن بجليز قائمة تجمع المأكولات المغربية والأطباق العالمية. ويختلف هذا الفرع عن فرعي العلامة في تارغا وفيكتور هوغو.",
+      "Beldi Fusion Kitchen Guéliz combina cocina marroquí y platos internacionales. Este local es distinto de los establecimientos de Targa y Victor Hugo del grupo."
     ]
   },
   {
@@ -86,13 +220,13 @@
       "Cocina marroquí tradicional • Platos vegetarianos • Cena • Comida viernes y sábado • Reservas"
     ],
     "profileMeta": [
-      "Al Fassia Guéliz à Marrakech : cuisine marocaine traditionnelle, carte végétarienne, horaires, adresse et réservation.",
-      "Al Fassia Guéliz Marrakech: traditional Moroccan cooking, vegetarian dishes, opening hours, address and reservations.",
-      "الفاسية كيليز بمراكش: مطبخ مغربي تقليدي وأطباق نباتية وساعات العمل والعنوان والحجز.",
-      "Al Fassia Guéliz, Marrakech: cocina marroquí tradicional, platos vegetarianos, horarios, dirección y reservas."
+      "Al Fassia Guéliz est le premier restaurant de la famille Chab, à l’origine du projet qui a placé les femmes au cœur de la cuisine et du service. L’adresse…",
+      "Al Fassia Guéliz is the Chab family’s original restaurant, the starting point of a project that put women at the center of the kitchen and service. Its…",
+      "الفاسية جليز أول مطعم لعائلة الشاب، وكان أساس مشروع وضع النساء في صلب الطهي والخدمة. يقدم عنوان شارع الزرقطوني مأكولات مغربية تقليدية حسب الطلب في قاعة…",
+      "Al Fassia Guéliz es el primer restaurante de la familia Chab, origen de un proyecto que situó a las mujeres en el centro de la cocina y del servicio. Su…"
     ],
     "reference": "https://alfassia.com/fr/al-fassia-gueliz/",
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "whatsapp": "https://wa.me/212670024389",
     "closedDays": [
       "Tuesday"
@@ -122,6 +256,70 @@
         "Platos vegetarianos en la carta",
         "Reservas por internet con al menos 24 horas de antelación"
       ]
+    ],
+    "editorialProfile": {
+      "about": [
+        "Al Fassia Guéliz est le premier restaurant de la famille Chab, à l’origine du projet qui a placé les femmes au cœur de la cuisine et du service. L’adresse du boulevard Zerktouni défend une cuisine marocaine traditionnelle à la carte, dans un décor de restaurant marocain.",
+        "Al Fassia Guéliz is the Chab family’s original restaurant, the starting point of a project that put women at the center of the kitchen and service. Its Boulevard Zerktouni address offers traditional Moroccan à la carte cuisine in a Moroccan dining-room setting.",
+        "الفاسية جليز أول مطعم لعائلة الشاب، وكان أساس مشروع وضع النساء في صلب الطهي والخدمة. يقدم عنوان شارع الزرقطوني مأكولات مغربية تقليدية حسب الطلب في قاعة بطابع مغربي.",
+        "Al Fassia Guéliz es el primer restaurante de la familia Chab, origen de un proyecto que situó a las mujeres en el centro de la cocina y del servicio. Su local del bulevar Zerktouni ofrece cocina marroquí tradicional a la carta en un comedor de estilo marroquí."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et service",
+            "Cuisine and service",
+            "المأكولات والخدمة",
+            "Cocina y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine marocaine traditionnelle",
+                "Traditional Moroccan cuisine",
+                "المطبخ المغربي التقليدي",
+                "Cocina marroquí tradicional"
+              ],
+              "text": [
+                "Le restaurant propose une carte marocaine traditionnelle avec des plats végétariens. L’établissement d’Aguedal propose la même orientation culinaire dans un autre cadre ; il s’agit d’une adresse distincte.",
+                "The restaurant serves a traditional Moroccan menu with vegetarian dishes. The Aguedal restaurant follows the same culinary approach in a different setting and location.",
+                "يقدم المطعم قائمة مغربية تقليدية تشمل أطباقاً نباتية. ويتبع مطعم أكدال نفس التوجه في أجواء وعنوان مختلفين.",
+                "El restaurante sirve una carta marroquí tradicional con platos vegetarianos. El restaurante de Aguedal comparte la misma orientación culinaria en otro entorno y ubicación."
+              ],
+              "link": {
+                "url": "https://alfassia.com/fr/al-fassia-gueliz/",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Déjeuner et dîner",
+                "Lunch and dinner",
+                "الغداء والعشاء",
+                "Almuerzo y cena"
+              ],
+              "text": [
+                "Dîner 17 h–23 h les jours habituels. Vendredi et samedi : déjeuner 12 h 30–14 h 30, dîner 19 h–23 h. Fermé le mardi ; les demandes en ligne doivent être confirmées par le restaurant.",
+                "Dinner 5–11 PM on regular opening days. Friday and Saturday: lunch 12:30–2:30 PM, dinner 7–11 PM. Closed Tuesday; online requests require the restaurant’s confirmation.",
+                "العشاء من 5 إلى 11 مساءً في الأيام العادية. الجمعة والسبت: الغداء 12:30–2:30 ظهراً والعشاء 7–11 مساءً. مغلق الثلاثاء؛ يجب تأكيد طلب الحجز الإلكتروني من المطعم.",
+                "Cena 17:00–23:00 los días habituales. Viernes y sábado: almuerzo 12:30–14:30, cena 19:00–23:00. Cerrado el martes; las solicitudes en línea requieren confirmación del restaurante."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Al Fassia Guéliz est le premier restaurant de la famille Chab, à l’origine du projet qui a placé les femmes au cœur de la cuisine et du service. L’adresse du boulevard Zerktouni défend une cuisine marocaine traditionnelle à la carte, dans un décor de restaurant marocain.",
+      "Al Fassia Guéliz is the Chab family’s original restaurant, the starting point of a project that put women at the center of the kitchen and service. Its Boulevard Zerktouni address offers traditional Moroccan à la carte cuisine in a Moroccan dining-room setting.",
+      "الفاسية جليز أول مطعم لعائلة الشاب، وكان أساس مشروع وضع النساء في صلب الطهي والخدمة. يقدم عنوان شارع الزرقطوني مأكولات مغربية تقليدية حسب الطلب في قاعة بطابع مغربي.",
+      "Al Fassia Guéliz es el primer restaurante de la familia Chab, origen de un proyecto que situó a las mujeres en el centro de la cocina y del servicio. Su local del bulevar Zerktouni ofrece cocina marroquí tradicional a la carta en un comedor de estilo marroquí."
     ]
   },
   {
@@ -141,13 +339,13 @@
       "Brasserie francesa y mediterránea • Desayunos, comidas y cenas • Panadería y pastelería • Terraza • Música nocturna"
     ],
     "profileMeta": [
-      "La Môme Marrakech à Guéliz Plaza : restaurant français, café, boulangerie, pâtisserie, terrasse, carte et horaires.",
-      "La Môme Marrakech at Guéliz Plaza: French restaurant, café, bakery, patisserie, terrace, menu and hours.",
-      "لا موم مراكش في كيليز بلازا: مطعم فرنسي ومقهى ومخبز وحلويات وشرفة وقائمة الطعام.",
-      "La Môme Marrakech en Guéliz Plaza: restaurante francés, cafetería, panadería, pastelería, terraza y horarios."
+      "La Môme Marrakech occupe une adresse du complexe Guéliz Plaza, place du 16 Novembre, mêlant café, restaurant français et méditerranéen, boulangerie…",
+      "La Môme Marrakech occupies a location at Guéliz Plaza, Place du 16 Novembre, combining a café, French and Mediterranean restaurant, artisan bakery and…",
+      "لاموم مراكش فضاء بمجمع جليز بلازا بساحة 16 نونبر يجمع المقهى والمطعم الفرنسي والمتوسطي والمخبزة الحرفية والحلويات. يستلهم ديكوره تصميم المنازل الباريسية.",
+      "La Môme Marrakech ocupa un local de Guéliz Plaza, en la plaza del 16 de Noviembre, que reúne café, restaurante francés y mediterráneo, panadería artesanal…"
     ],
     "reference": "https://lamomemarrakech.com/en/menu/",
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "decisionFacts": [
       [
         "Petit déjeuner, boulangerie et pâtisserie",
@@ -173,6 +371,70 @@
         "Servicio de cena desde las 18:30",
         "Música y artistas según programación"
       ]
+    ],
+    "editorialProfile": {
+      "about": [
+        "La Môme Marrakech occupe une adresse du complexe Guéliz Plaza, place du 16 Novembre, mêlant café, restaurant français et méditerranéen, boulangerie artisanale et pâtisserie. Le décor s’inspire des grandes demeures parisiennes.",
+        "La Môme Marrakech occupies a location at Guéliz Plaza, Place du 16 Novembre, combining a café, French and Mediterranean restaurant, artisan bakery and pastry shop. The interior draws on Parisian residential architecture.",
+        "لاموم مراكش فضاء بمجمع جليز بلازا بساحة 16 نونبر يجمع المقهى والمطعم الفرنسي والمتوسطي والمخبزة الحرفية والحلويات. يستلهم ديكوره تصميم المنازل الباريسية.",
+        "La Môme Marrakech ocupa un local de Guéliz Plaza, en la plaza del 16 de Noviembre, que reúne café, restaurante francés y mediterráneo, panadería artesanal y pastelería. El interior se inspira en las grandes residencias parisinas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et ambiance",
+            "Dining and setting",
+            "المأكولات والأجواء",
+            "Cocina y ambiente"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Café, boulangerie et pâtisserie",
+                "Café, bakery and pastries",
+                "المقهى والمخبزة والحلويات",
+                "Café, panadería y pastelería"
+              ],
+              "text": [
+                "Pains, viennoiseries et pâtisseries de style français, avec service de petit-déjeuner et de brunch en terrasse.",
+                "French-style breads, viennoiserie and pastries, with breakfast and brunch service on the terrace.",
+                "خبز ومعجنات وحلويات على الطريقة الفرنسية مع خدمة الفطور والبرنش في التراس.",
+                "Panes, bollería y pastelería de estilo francés, con servicio de desayuno y brunch en terraza."
+              ]
+            },
+            {
+              "title": [
+                "Restaurant et soirée",
+                "Restaurant and evening",
+                "المطعم والمساء",
+                "Restaurante y noche"
+              ],
+              "text": [
+                "La cuisine associe influences françaises et méditerranéennes pour le déjeuner et le dîner. Le dîner est proposé à partir de 18 h 30 ; les animations musicales dépendent de la programmation.",
+                "The restaurant serves French and Mediterranean-influenced food at lunch and dinner. Dinner starts at 6:30 PM; music and performances depend on the program.",
+                "تجمع المأكولات بين التأثيرات الفرنسية والمتوسطية للغداء والعشاء. يبدأ العشاء الساعة 6:30 مساءً، وتختلف العروض الموسيقية حسب البرنامج.",
+                "La cocina combina influencias francesas y mediterráneas en almuerzo y cena. La cena empieza a las 18:30; la animación musical depende de la programación."
+              ],
+              "link": {
+                "url": "https://lamomemarrakech.com/fr/menu/",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "La Môme Marrakech occupe une adresse du complexe Guéliz Plaza, place du 16 Novembre, mêlant café, restaurant français et méditerranéen, boulangerie artisanale et pâtisserie. Le décor s’inspire des grandes demeures parisiennes.",
+      "La Môme Marrakech occupies a location at Guéliz Plaza, Place du 16 Novembre, combining a café, French and Mediterranean restaurant, artisan bakery and pastry shop. The interior draws on Parisian residential architecture.",
+      "لاموم مراكش فضاء بمجمع جليز بلازا بساحة 16 نونبر يجمع المقهى والمطعم الفرنسي والمتوسطي والمخبزة الحرفية والحلويات. يستلهم ديكوره تصميم المنازل الباريسية.",
+      "La Môme Marrakech ocupa un local de Guéliz Plaza, en la plaza del 16 de Noviembre, que reúne café, restaurante francés y mediterráneo, panadería artesanal y pastelería. El interior se inspira en las grandes residencias parisinas."
     ]
   },
   {
@@ -193,9 +455,79 @@
       "Cocina marroquí contemporánea • Comidas y cenas • Opciones vegetarianas y veganas • Grupos y eventos privados"
     ],
     "reference": "https://azalaiurbansouk.com/menu.php",
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "closedDays": [
       "Sunday"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Azalaï Urban Souk est une table de cuisine marocaine contemporaine du boulevard El Mansour Eddahbi, sous la direction du chef Faiçal Zahraoui. Elle revisite des recettes et produits marocains au moyen de techniques culinaires modernes, avec une attention particulière au dressage.",
+        "Azalaï Urban Souk is a contemporary Moroccan restaurant on Boulevard El Mansour Eddahbi, led by chef Faiçal Zahraoui. It reinterprets Moroccan recipes and ingredients through modern culinary techniques and careful presentation.",
+        "أزالاي أوربان سوق مطعم للمطبخ المغربي المعاصر بشارع المنصور الذهبي يديره الشيف فيصل زهراوي. يعيد تقديم الوصفات والمكونات المغربية بتقنيات طهي حديثة مع اهتمام بطريقة تقديم الأطباق.",
+        "Azalaï Urban Souk es un restaurante de cocina marroquí contemporánea en el boulevard El Mansour Eddahbi, dirigido por el chef Faiçal Zahraoui. Reinterpreta recetas e ingredientes marroquíes mediante técnicas modernas y una cuidada presentación."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Carte et cadre",
+            "Menu and setting",
+            "القائمة والأجواء",
+            "Carta y ambiente"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine créative",
+                "Creative cuisine",
+                "المطبخ الإبداعي",
+                "Cocina creativa"
+              ],
+              "text": [
+                "Les entrées et plats puisent dans des inspirations telles que la bissara et la pastilla, retravaillées avec des ingrédients et techniques contemporains. La carte propose aussi poissons, légumes et desserts.",
+                "Starters and mains draw on inspirations such as bissara and pastilla, reworked with contemporary ingredients and techniques. The menu also offers fish, vegetables and desserts.",
+                "تستلهم المقبلات والأطباق وصفات مثل البيصارة والبسطيلة وتعيد تقديمها بمكونات وتقنيات معاصرة. توجد كذلك أطباق السمك والخضروات والحلويات.",
+                "Entrantes y principales se inspiran en recetas como bissara y pastela, reinterpretadas con ingredientes y técnicas contemporáneos. La carta también ofrece pescado, verduras y postres."
+              ],
+              "link": {
+                "url": "https://azalaiurbansouk.com/menu.php?lang=fr",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adresse et table",
+                "Location and reservations",
+                "الموقع والحجز",
+                "Ubicación y reservas"
+              ],
+              "text": [
+                "69 boulevard El Mansour Eddahbi, immeuble Belkahia. Le site officiel propose la réservation de table et la consultation de la carte.",
+                "69 Boulevard El Mansour Eddahbi, Belkahia building. The restaurant’s website offers table requests and menu information.",
+                "69 شارع المنصور الذهبي، عمارة بلقاهية. يتيح الموقع الرسمي طلب الحجز والاطلاع على القائمة.",
+                "69 boulevard El Mansour Eddahbi, edificio Belkahia. El sitio oficial permite solicitar mesa y consultar la carta."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Azalaï Urban Souk est une table de cuisine marocaine contemporaine du boulevard El Mansour Eddahbi, sous la direction du chef Faiçal Zahraoui. Elle revisite des recettes et produits marocains au moyen de techniques culinaires modernes, avec une attention particulière au dressage.",
+      "Azalaï Urban Souk is a contemporary Moroccan restaurant on Boulevard El Mansour Eddahbi, led by chef Faiçal Zahraoui. It reinterprets Moroccan recipes and ingredients through modern culinary techniques and careful presentation.",
+      "أزالاي أوربان سوق مطعم للمطبخ المغربي المعاصر بشارع المنصور الذهبي يديره الشيف فيصل زهراوي. يعيد تقديم الوصفات والمكونات المغربية بتقنيات طهي حديثة مع اهتمام بطريقة تقديم الأطباق.",
+      "Azalaï Urban Souk es un restaurante de cocina marroquí contemporánea en el boulevard El Mansour Eddahbi, dirigido por el chef Faiçal Zahraoui. Reinterpreta recetas e ingredientes marroquíes mediante técnicas modernas y una cuidada presentación."
+    ],
+    "profileMeta": [
+      "Azalaï Urban Souk est une table de cuisine marocaine contemporaine du boulevard El Mansour Eddahbi, sous la direction du chef Faiçal Zahraoui. Elle…",
+      "Azalaï Urban Souk is a contemporary Moroccan restaurant on Boulevard El Mansour Eddahbi, led by chef Faiçal Zahraoui. It reinterprets Moroccan recipes and…",
+      "أزالاي أوربان سوق مطعم للمطبخ المغربي المعاصر بشارع المنصور الذهبي يديره الشيف فيصل زهراوي. يعيد تقديم الوصفات والمكونات المغربية بتقنيات طهي حديثة مع…",
+      "Azalaï Urban Souk es un restaurante de cocina marroquí contemporánea en el boulevard El Mansour Eddahbi, dirigido por el chef Faiçal Zahraoui.…"
     ]
   },
   {
@@ -215,17 +547,81 @@
       "Cocina bistronómica francesa • Carta y platos de temporada • Comidas y cenas • Eventos privados"
     ],
     "profileMeta": [
-      "L’Ô à la Bouche à Guéliz : cuisine bistronomique française du chef Hervé Paulus, carte, réservation et horaires.",
-      "L’Ô à la Bouche in Guéliz: French bistronomic cuisine by Hervé Paulus, menu, reservations and opening hours.",
-      "لو آ لا بوش في كيليز: مطبخ فرنسي بإشراف هيرفي بولوس، قائمة الطعام والحجوزات وساعات العمل.",
-      "L’Ô à la Bouche en Guéliz: cocina bistronómica francesa de Hervé Paulus, carta, reservas y horarios."
+      "L’Ô à la Bouche est un restaurant bistronomique de Guéliz dirigé par le chef alsacien Hervé Paulus. Sa cuisine est française, avec une carte et des…",
+      "L’Ô à la Bouche is a French bistronomic restaurant in Guéliz led by Alsatian chef Hervé Paulus. Its menu and specials alternate with the meal service and…",
+      "لو آ لا بوش مطعم للمطبخ الفرنسي العصري بجليز يديره الشيف الألزاسي Hervé Paulus. تتغير القائمة والاقتراحات حسب الخدمة والمكونات المتاحة.",
+      "L’Ô à la Bouche es un restaurante de cocina francesa bistronómica en Guéliz, dirigido por el chef alsaciano Hervé Paulus. Su carta y sugerencias varían…"
     ],
     "reference": "https://loalabouche.ma/menu",
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "officialHours": true,
     "closedDays": [
       "Monday",
       "Sunday"
+    ],
+    "editorialProfile": {
+      "about": [
+        "L’Ô à la Bouche est un restaurant bistronomique de Guéliz dirigé par le chef alsacien Hervé Paulus. Sa cuisine est française, avec une carte et des suggestions qui laissent varier les propositions en fonction du service et des produits.",
+        "L’Ô à la Bouche is a French bistronomic restaurant in Guéliz led by Alsatian chef Hervé Paulus. Its menu and specials alternate with the meal service and available ingredients.",
+        "لو آ لا بوش مطعم للمطبخ الفرنسي العصري بجليز يديره الشيف الألزاسي Hervé Paulus. تتغير القائمة والاقتراحات حسب الخدمة والمكونات المتاحة.",
+        "L’Ô à la Bouche es un restaurante de cocina francesa bistronómica en Guéliz, dirigido por el chef alsaciano Hervé Paulus. Su carta y sugerencias varían según el servicio y los productos disponibles."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et menus",
+            "Cuisine and menus",
+            "المأكولات والقوائم",
+            "Cocina y menús"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Carte bistronomique",
+                "Bistronomic menu",
+                "القائمة الفرنسية",
+                "Carta bistronómica"
+              ],
+              "text": [
+                "Entrées, poissons et fruits de mer, plats de viande et desserts français. Le restaurant distingue la carte, les suggestions et les formules de menu.",
+                "Starters, fish and seafood, meat dishes and French desserts. The restaurant separates its à la carte menu, specials and set menus.",
+                "المقبلات والأسماك والمأكولات البحرية وأطباق اللحوم والحلويات الفرنسية. يفصل المطعم بين القائمة والاقتراحات والقوائم المحددة.",
+                "Entrantes, pescados, mariscos, carnes y postres franceses. El restaurante distingue la carta, las sugerencias y los menús cerrados."
+              ],
+              "link": {
+                "url": "https://loalabouche.ma/menu",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Groupes et événements",
+                "Groups and events",
+                "المجموعات والفعاليات",
+                "Grupos y eventos"
+              ],
+              "text": [
+                "Le restaurant publie une programmation ponctuelle de dîners thématiques et accepte les demandes de groupe ou de privatisation directement.",
+                "The restaurant publishes occasional themed dinners and handles group or private-event requests directly.",
+                "يعلن المطعم عن عشاءات موضوعاتية من حين لآخر ويستقبل طلبات المجموعات أو المناسبات الخاصة مباشرة.",
+                "El restaurante publica cenas temáticas ocasionales y atiende directamente las solicitudes de grupos o eventos privados."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Ô à la Bouche est un restaurant bistronomique de Guéliz dirigé par le chef alsacien Hervé Paulus. Sa cuisine est française, avec une carte et des suggestions qui laissent varier les propositions en fonction du service et des produits.",
+      "L’Ô à la Bouche is a French bistronomic restaurant in Guéliz led by Alsatian chef Hervé Paulus. Its menu and specials alternate with the meal service and available ingredients.",
+      "لو آ لا بوش مطعم للمطبخ الفرنسي العصري بجليز يديره الشيف الألزاسي Hervé Paulus. تتغير القائمة والاقتراحات حسب الخدمة والمكونات المتاحة.",
+      "L’Ô à la Bouche es un restaurante de cocina francesa bistronómica en Guéliz, dirigido por el chef alsaciano Hervé Paulus. Su carta y sugerencias varían según el servicio y los productos disponibles."
     ]
   },
   {
@@ -264,14 +660,78 @@
         "Reservas: formulario del grupo, elegir Guéliz"
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Installée dans une villa de l’avenue Mohammed V, L’Adresse Guéliz est la succursale du groupe L’Adresse dans la ville nouvelle. L’établissement réunit les…",
-      "At Villa 1 on Avenue Mohammed V, L’Adresse Guéliz is the L’Adresse group’s new-town café and restaurant. Local and international dishes sit alongside its…",
-      "يقع مطعم ومقهى لادريس كيليز في الفيلا رقم 1 بشارع محمد الخامس، وهو فرع المجموعة في المدينة الجديدة. يجمع بين المقهى والمطعم ويقدم أطباقاً مستوحاة من المطبخ…",
-      "En Villa 1 de la avenida Mohammed V, L’Adresse Guéliz es la cafetería y restaurante del grupo en la ciudad nueva. Su propuesta combina platos de inspiración…"
+      "L’Adresse Guéliz est l’un des cafés-restaurants du groupe L’Adresse à Marrakech, situé villa 1 avenue Mohammed V. L’établissement propose une restauration…",
+      "L’Adresse Guéliz is one of the L’Adresse group’s Marrakech café-restaurants, located at Villa 1 on Avenue Mohammed V. It offers locally and…",
+      "لادريس جليز أحد مقاهي ومطاعم مجموعة L’Adresse بمراكش، ويقع بالفيلا 1 في شارع محمد الخامس. يقدم مأكولات بتأثيرات محلية وعالمية في فضاء معاصر.",
+      "L’Adresse Guéliz es uno de los cafés-restaurantes del grupo L’Adresse en Marrakech, situado en Villa 1 de la avenida Mohammed V. Ofrece cocina de…"
     ],
-    "reference": "https://groupe-ladresse.com/contact/"
+    "reference": "https://groupe-ladresse.com/contact/",
+    "editorialProfile": {
+      "about": [
+        "L’Adresse Guéliz est l’un des cafés-restaurants du groupe L’Adresse à Marrakech, situé villa 1 avenue Mohammed V. L’établissement propose une restauration aux inspirations locales et internationales dans un cadre contemporain.",
+        "L’Adresse Guéliz is one of the L’Adresse group’s Marrakech café-restaurants, located at Villa 1 on Avenue Mohammed V. It offers locally and internationally inspired food in a contemporary setting.",
+        "لادريس جليز أحد مقاهي ومطاعم مجموعة L’Adresse بمراكش، ويقع بالفيلا 1 في شارع محمد الخامس. يقدم مأكولات بتأثيرات محلية وعالمية في فضاء معاصر.",
+        "L’Adresse Guéliz es uno de los cafés-restaurantes del grupo L’Adresse en Marrakech, situado en Villa 1 de la avenida Mohammed V. Ofrece cocina de inspiración local e internacional en un entorno contemporáneo."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Restaurant et réservation",
+            "Dining and reservations",
+            "المطعم والحجز",
+            "Restaurante y reservas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Service",
+                "Dining",
+                "خدمة المطعم",
+                "Servicio"
+              ],
+              "text": [
+                "Café et restaurant dans le même établissement. Le groupe présente un service à Guéliz avec carte et formulaire de réservation propres au point de vente.",
+                "A café and restaurant in one venue. The group has a dedicated Guéliz page with a menu and branch-specific reservation form.",
+                "مقهى ومطعم في مكان واحد. تقدم المجموعة صفحة خاصة بفرع جليز تضم القائمة واستمارة حجز الفرع.",
+                "Café y restaurante en un mismo local. El grupo dispone de una página dedicada a Guéliz con carta y formulario de reserva del establecimiento."
+              ],
+              "link": {
+                "url": "https://groupe-ladresse.com/restaurants/gueliz/",
+                "label": [
+                  "Carte de Guéliz",
+                  "Guéliz menu",
+                  "قائمة جليز",
+                  "Carta de Guéliz"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Choisir la bonne adresse",
+                "Choose the correct location",
+                "اختيار العنوان الصحيح",
+                "Elegir el local correcto"
+              ],
+              "text": [
+                "Cette adresse se distingue des restaurants L’Adresse Allal El Fassi et Jamaâ El Fna. Pour une réservation, sélectionner le restaurant Guéliz.",
+                "This is distinct from L’Adresse Allal El Fassi and Jamaâ El Fna. Select the Guéliz restaurant when requesting a table.",
+                "يختلف هذا الفرع عن لادريس علال الفاسي وجامع الفنا. اختر مطعم جليز عند طلب الحجز.",
+                "Este local es distinto de L’Adresse Allal El Fassi y Jamaâ El Fna. Seleccione el restaurante de Guéliz al solicitar una mesa."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Adresse Guéliz est l’un des cafés-restaurants du groupe L’Adresse à Marrakech, situé villa 1 avenue Mohammed V. L’établissement propose une restauration aux inspirations locales et internationales dans un cadre contemporain.",
+      "L’Adresse Guéliz is one of the L’Adresse group’s Marrakech café-restaurants, located at Villa 1 on Avenue Mohammed V. It offers locally and internationally inspired food in a contemporary setting.",
+      "لادريس جليز أحد مقاهي ومطاعم مجموعة L’Adresse بمراكش، ويقع بالفيلا 1 في شارع محمد الخامس. يقدم مأكولات بتأثيرات محلية وعالمية في فضاء معاصر.",
+      "L’Adresse Guéliz es uno de los cafés-restaurantes del grupo L’Adresse en Marrakech, situado en Villa 1 de la avenida Mohammed V. Ofrece cocina de inspiración local e internacional en un entorno contemporáneo."
+    ]
   },
   {
     "name": "Mizaan",
@@ -314,14 +774,78 @@
         "Noches: DJ residentes según programa; cierre 02:00 jue–sáb"
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Au 255 avenue Mohammed V, Mizaan mêle cuisine marocaine contemporaine et influences méditerranéennes et orientales. Le restaurant privilégie les assiettes à…",
-      "At 255 Avenue Mohammed V, Mizaan brings contemporary Moroccan cooking together with Mediterranean and Middle Eastern influences. Its focus is on plates to…",
-      "يقع ميزان في الرقم 255 بشارع محمد الخامس، ويجمع المطبخ المغربي المعاصر بتأثيرات متوسطية وشرقية. يركز المطعم على الأطباق المخصصة للمشاركة، ويعرض موقعه أطباق…",
-      "En el número 255 de la avenida Mohammed V, Mizaan combina cocina marroquí contemporánea con influencias mediterráneas y orientales. La propuesta se centra…"
+      "Mizaan est un restaurant de Guéliz où le chef Abdel Alaoui mêle cuisine marocaine et influences méditerranéennes autour d’assiettes à partager. Son décor…",
+      "Mizaan is a Guéliz restaurant where chef Abdel Alaoui combines Moroccan and Mediterranean influences in dishes designed for sharing. Its interior draws on…",
+      "ميزان مطعم بجليز يجمع فيه الشيف عبد العلوي بين المطبخ المغربي وتأثيرات المتوسط في أطباق للمشاركة. ويستلهم ديكوره المواد والصناعة التقليدية المغربية.",
+      "Mizaan es un restaurante de Guéliz donde el chef Abdel Alaoui combina influencias marroquíes y mediterráneas en platos para compartir. Su interior recurre…"
     ],
-    "reference": "https://www.mizaan-marrakech.com/contact"
+    "reference": "https://www.mizaan-marrakech.com/contact",
+    "editorialProfile": {
+      "about": [
+        "Mizaan est un restaurant de Guéliz où le chef Abdel Alaoui mêle cuisine marocaine et influences méditerranéennes autour d’assiettes à partager. Son décor fait appel aux matières et au savoir-faire des artisans marocains.",
+        "Mizaan is a Guéliz restaurant where chef Abdel Alaoui combines Moroccan and Mediterranean influences in dishes designed for sharing. Its interior draws on Moroccan materials and craftsmanship.",
+        "ميزان مطعم بجليز يجمع فيه الشيف عبد العلوي بين المطبخ المغربي وتأثيرات المتوسط في أطباق للمشاركة. ويستلهم ديكوره المواد والصناعة التقليدية المغربية.",
+        "Mizaan es un restaurante de Guéliz donde el chef Abdel Alaoui combina influencias marroquíes y mediterráneas en platos para compartir. Su interior recurre a materiales y saber hacer artesanal marroquí."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et ambiance",
+            "Cuisine and setting",
+            "المأكولات والأجواء",
+            "Cocina y ambiente"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Assiettes à partager",
+                "Sharing plates",
+                "أطباق للمشاركة",
+                "Platos para compartir"
+              ],
+              "text": [
+                "La carte comprend notamment salades, viandes grillées, poissons et recettes végétariennes, végétaliennes ou sans gluten identifiées par le restaurant. Les besoins alimentaires peuvent être abordés avec l’équipe.",
+                "The menu includes salads, grilled meats, fish and vegetarian, vegan or gluten-free options identified by the restaurant. Dietary requirements can be discussed with the team.",
+                "تشمل القائمة السلطات واللحوم المشوية والأسماك وخيارات نباتية أو خالية من المنتجات الحيوانية أو الغلوتين يحددها المطعم. يمكن مناقشة الاحتياجات الغذائية مع الفريق.",
+                "La carta incluye ensaladas, carnes a la parrilla, pescados y opciones vegetarianas, veganas o sin gluten identificadas por el restaurante. Consulte al equipo los requisitos alimentarios."
+              ],
+              "link": {
+                "url": "https://www.mizaan-marrakech.com/menu",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Déjeuner et soirée",
+                "Lunch and evening",
+                "الغداء والمساء",
+                "Almuerzo y noche"
+              ],
+              "text": [
+                "La terrasse accueille le déjeuner. En soirée, le restaurant met également l’accent sur les cocktails et une ambiance musicale avec DJ selon le programme.",
+                "The terrace serves lunch. In the evening the restaurant also focuses on cocktails and music with DJs according to its program.",
+                "يستقبل التراس الزوار للغداء. وفي المساء يقدم المطعم الكوكتيلات والموسيقى مع دي جي حسب البرنامج.",
+                "La terraza acoge el almuerzo. Por la noche, el restaurante también destaca por los cócteles y la música con DJ según la programación."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Mizaan est un restaurant de Guéliz où le chef Abdel Alaoui mêle cuisine marocaine et influences méditerranéennes autour d’assiettes à partager. Son décor fait appel aux matières et au savoir-faire des artisans marocains.",
+      "Mizaan is a Guéliz restaurant where chef Abdel Alaoui combines Moroccan and Mediterranean influences in dishes designed for sharing. Its interior draws on Moroccan materials and craftsmanship.",
+      "ميزان مطعم بجليز يجمع فيه الشيف عبد العلوي بين المطبخ المغربي وتأثيرات المتوسط في أطباق للمشاركة. ويستلهم ديكوره المواد والصناعة التقليدية المغربية.",
+      "Mizaan es un restaurante de Guéliz donde el chef Abdel Alaoui combina influencias marroquíes y mediterráneas en platos para compartir. Su interior recurre a materiales y saber hacer artesanal marroquí."
+    ]
   },
   {
     "name": "Grand Café de la Poste",
@@ -372,14 +896,78 @@
         "Wifi y cargadores; pasta y pan sin gluten bajo petición (suplemento de 20 MAD por el pan; consulte precauciones por alergias)."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Installée dans un bâtiment des années 1920 à l’angle du boulevard El Mansour Eddahbi et de l’avenue Imam Malik, cette brasserie a été reprise en 2005 et…",
-      "This 1920s brasserie stands at the corner of Boulevard El Mansour Eddahbi and Avenue Imam Malik; it changed hands in 2005 and was restored by Studio KO. Its…",
-      "تقع هذه البراسري التاريخية في مبنى يعود إلى عشرينيات القرن الماضي عند تقاطع شارع المنصور الذهبي وشارع الإمام مالك، وانتقلت إلى إدارة جديدة سنة 2005 وجددها…",
-      "Esta brasserie ocupa un edificio de los años veinte en la esquina del bulevar El Mansour Eddahbi y la avenida Imam Malik; cambió de propietarios en 2005 y…"
+      "Le Grand Café de la Poste occupe une adresse historique de la Ville Nouvelle, dont l’établissement remonte aux années 1920. Repris en 2005, ce…",
+      "Grand Café de la Poste occupies a historic Ville Nouvelle address dating to the 1920s. Taken over in 2005, this Guéliz café-brasserie retains the…",
+      "غران كافي دو لا بوست عنوان تاريخي من المدينة الجديدة يعود إلى عشرينيات القرن العشرين. أعيد تسيير المقهى والمطعم في جليز سنة 2005 مع الحفاظ على الطابع…",
+      "Grand Café de la Poste ocupa una dirección histórica de la Ville Nouvelle que se remonta a la década de 1920. Relanzado en 2005, este café-brasserie de…"
     ],
-    "reference": "https://www.grandcafedelaposte.restaurant/menu/"
+    "reference": "https://www.grandcafedelaposte.restaurant/menu/",
+    "editorialProfile": {
+      "about": [
+        "Le Grand Café de la Poste occupe une adresse historique de la Ville Nouvelle, dont l’établissement remonte aux années 1920. Repris en 2005, ce café-brasserie de Guéliz a conservé l’esprit architectural du lieu, avec terrasse, brasserie, mezzanine et salon à l’étage.",
+        "Grand Café de la Poste occupies a historic Ville Nouvelle address dating to the 1920s. Taken over in 2005, this Guéliz café-brasserie retains the building’s architectural character, with a terrace, brasserie, mezzanine and upstairs lounge.",
+        "غران كافي دو لا بوست عنوان تاريخي من المدينة الجديدة يعود إلى عشرينيات القرن العشرين. أعيد تسيير المقهى والمطعم في جليز سنة 2005 مع الحفاظ على الطابع المعماري للمكان، بما فيه التراس والقاعة والطابق النصفي والصالون العلوي.",
+        "Grand Café de la Poste ocupa una dirección histórica de la Ville Nouvelle que se remonta a la década de 1920. Relanzado en 2005, este café-brasserie de Guéliz conserva el carácter arquitectónico del lugar, con terraza, comedor, entreplanta y salón superior."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine, espaces et musique",
+            "Food, spaces and music",
+            "المأكولات والفضاءات والموسيقى",
+            "Cocina, espacios y música"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Brasserie française",
+                "French brasserie",
+                "مطعم فرنسي",
+                "Brasserie francesa"
+              ],
+              "text": [
+                "Petit-déjeuner marocain ou de style continental, puis cuisine de brasserie française avec entrées, poissons, viandes, plats classiques et desserts. La carte évolue avec les suggestions.",
+                "Moroccan or Continental-style breakfast, followed by French brasserie cooking with starters, fish, meat dishes, classics and desserts. The menu changes with seasonal specials.",
+                "فطور مغربي أو قاري، ثم مأكولات المطاعم الفرنسية التقليدية من المقبلات والأسماك واللحوم والأطباق الكلاسيكية والحلويات. تتغير القائمة حسب الاقتراحات.",
+                "Desayuno marroquí o continental, seguido de cocina de brasserie francesa con entrantes, pescado, carnes, clásicos y postres. La carta cambia con las sugerencias."
+              ],
+              "link": {
+                "url": "https://www.grandcafedelaposte.restaurant/menu/",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Plusieurs espaces",
+                "Distinct spaces",
+                "فضاءات متعددة",
+                "Distintos espacios"
+              ],
+              "text": [
+                "La terrasse donne sur Guéliz ; le salon de l’étage accueille des soirées musicales. Brasserie et mezzanine offrent un autre cadre pour les repas.",
+                "The terrace overlooks Guéliz; the upstairs lounge hosts music events. The brasserie and mezzanine provide other dining settings.",
+                "يطل التراس على جليز ويستقبل الصالون العلوي أمسيات موسيقية. وتوفر قاعة المطعم والطابق النصفي أجواء مختلفة لتناول الطعام.",
+                "La terraza da a Guéliz; el salón superior acoge veladas musicales. El comedor y la entreplanta ofrecen otros ambientes para comer."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Grand Café de la Poste occupe une adresse historique de la Ville Nouvelle, dont l’établissement remonte aux années 1920. Repris en 2005, ce café-brasserie de Guéliz a conservé l’esprit architectural du lieu, avec terrasse, brasserie, mezzanine et salon à l’étage.",
+      "Grand Café de la Poste occupies a historic Ville Nouvelle address dating to the 1920s. Taken over in 2005, this Guéliz café-brasserie retains the building’s architectural character, with a terrace, brasserie, mezzanine and upstairs lounge.",
+      "غران كافي دو لا بوست عنوان تاريخي من المدينة الجديدة يعود إلى عشرينيات القرن العشرين. أعيد تسيير المقهى والمطعم في جليز سنة 2005 مع الحفاظ على الطابع المعماري للمكان، بما فيه التراس والقاعة والطابق النصفي والصالون العلوي.",
+      "Grand Café de la Poste ocupa una dirección histórica de la Ville Nouvelle que se remonta a la década de 1920. Relanzado en 2005, este café-brasserie de Guéliz conserva el carácter arquitectónico del lugar, con terraza, comedor, entreplanta y salón superior."
+    ]
   },
   {
     "name": "Azar",
@@ -431,14 +1019,78 @@
         "Garantía reembolsable para grupos de más de ocho los fines de semana"
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "À l’angle de la rue de Yougoslavie et du boulevard Hassan II, Azar associe cuisine marocaine et libanaise et dîner-spectacle. La carte mêle mezzés à…",
-      "At the corner of Rue de Yougoslavie and Boulevard Hassan II, Azar combines Moroccan and Lebanese dining with evening entertainment. Share mezze or order…",
-      "يقع مطعم أزار عند تقاطع شارع يوغوسلافيا وشارع الحسن الثاني ويجمع بين المطبخ المغربي واللبناني والعروض المسائية. تشمل القائمة مقبلات للمشاركة وطواجن وكسكساً…",
-      "En la esquina de la calle Yougoslavie y el bulevar Hassan II, Azar combina cocina marroquí y libanesa con cena-espectáculo. La carta incluye mezze para…"
+      "Azar est un restaurant de soirée situé à l’angle de la rue Yougoslavie et du boulevard Hassan II. La cuisine marocaine et libanaise est associée à un…",
+      "Azar is an evening restaurant at the corner of Rue Yougoslavie and Boulevard Hassan II. It combines Moroccan and Lebanese cuisine with a dinner show…",
+      "أزار مطعم مسائي عند تقاطع زنقة يوغوسلافيا وشارع الحسن الثاني. يجمع المطبخ المغربي واللبناني مع عشاء وعروض للرقص والموسيقى الحية والدي جي حسب البرنامج.",
+      "Azar es un restaurante nocturno en la esquina de la rue Yougoslavie y el boulevard Hassan II. Combina cocina marroquí y libanesa con cena-espectáculo,…"
     ],
-    "reference": "https://www.azarmarrakech.com/en/le-live-and-show"
+    "reference": "https://www.azarmarrakech.com/en/le-live-and-show",
+    "editorialProfile": {
+      "about": [
+        "Azar est un restaurant de soirée situé à l’angle de la rue Yougoslavie et du boulevard Hassan II. La cuisine marocaine et libanaise est associée à un dîner-spectacle avec danse, musique live et DJ selon la programmation.",
+        "Azar is an evening restaurant at the corner of Rue Yougoslavie and Boulevard Hassan II. It combines Moroccan and Lebanese cuisine with a dinner show featuring dance, live music and DJs according to the program.",
+        "أزار مطعم مسائي عند تقاطع زنقة يوغوسلافيا وشارع الحسن الثاني. يجمع المطبخ المغربي واللبناني مع عشاء وعروض للرقص والموسيقى الحية والدي جي حسب البرنامج.",
+        "Azar es un restaurante nocturno en la esquina de la rue Yougoslavie y el boulevard Hassan II. Combina cocina marroquí y libanesa con cena-espectáculo, danza, música en directo y DJ según la programación."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Dîner et spectacle",
+            "Dinner and show",
+            "العشاء والعروض",
+            "Cena y espectáculo"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine marocaine et libanaise",
+                "Moroccan and Lebanese cuisine",
+                "المطبخ المغربي واللبناني",
+                "Cocina marroquí y libanesa"
+              ],
+              "text": [
+                "Mezzés, grillades, tajines et couscous constituent les principales familles de plats. Le bar propose aussi des cocktails de la maison.",
+                "Mezze, grilled dishes, tagines and couscous are key menu categories. The bar also offers house cocktails.",
+                "المقبلات الشرقية والمشاوي والطواجن والكسكس من الفئات الرئيسية للأطباق، ويقدم البار كوكتيلات المطعم.",
+                "Mezze, platos a la parrilla, tajines y cuscús son categorías principales de la carta. El bar también ofrece cócteles de la casa."
+              ]
+            },
+            {
+              "title": [
+                "Dîner-spectacle",
+                "Dinner show",
+                "العشاء والعرض",
+                "Cena-espectáculo"
+              ],
+              "text": [
+                "Le restaurant annonce deux spectacles de danse orientale par soirée, accompagnés d’un DJ et de musique live selon les jours. Le dîner et les animations sont organisés ensemble ; consulter le programme pour le créneau choisi.",
+                "The restaurant advertises two oriental dance performances per evening, with a DJ and live music depending on the day. Dinner and entertainment are organized together; check the program for your chosen date.",
+                "يعلن المطعم عن عرضين للرقص الشرقي في المساء، مع دي جي وموسيقى حية حسب اليوم. ينظم العشاء والعروض معاً؛ تحقق من البرنامج ليوم الزيارة.",
+                "El restaurante anuncia dos espectáculos de danza oriental por noche, con DJ y música en directo según el día. Cena y entretenimiento se organizan conjuntamente; consulte el programa de la fecha elegida."
+              ],
+              "link": {
+                "url": "https://www.azarmarrakech.com/en/le-live-and-show",
+                "label": [
+                  "Programme du spectacle",
+                  "Show program",
+                  "برنامج العروض",
+                  "Programa del espectáculo"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Azar est un restaurant de soirée situé à l’angle de la rue Yougoslavie et du boulevard Hassan II. La cuisine marocaine et libanaise est associée à un dîner-spectacle avec danse, musique live et DJ selon la programmation.",
+      "Azar is an evening restaurant at the corner of Rue Yougoslavie and Boulevard Hassan II. It combines Moroccan and Lebanese cuisine with a dinner show featuring dance, live music and DJs according to the program.",
+      "أزار مطعم مسائي عند تقاطع زنقة يوغوسلافيا وشارع الحسن الثاني. يجمع المطبخ المغربي واللبناني مع عشاء وعروض للرقص والموسيقى الحية والدي جي حسب البرنامج.",
+      "Azar es un restaurante nocturno en la esquina de la rue Yougoslavie y el boulevard Hassan II. Combina cocina marroquí y libanesa con cena-espectáculo, danza, música en directo y DJ según la programación."
+    ]
   },
   {
     "name": "Amandine – Liberté",
@@ -478,15 +1130,70 @@
         "Novedades y creaciones en Instagram"
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Amandine, maison de pâtisserie et salon de thé fondée en 1997 à Marrakech, possède deux boutiques à Guéliz. Celle du 6 rue de la Liberté propose des…",
-      "Founded in Marrakech in 1997, Amandine is a pastry and tea-room business with two Guéliz shops. The 6 Rue de la Liberté shop offers artisan pastry and…",
-      "أماندين دار للحلويات وصالون شاي تأسست في مراكش سنة 1997، ولها فرعان في كيليز. يقدم فرع 6 شارع الحرية معجنات وحلويات محضرة حرفياً. يفتح في الساعة 08:00 ويغلق…",
-      "Amandine, pastelería y salón de té fundada en Marrakech en 1997, tiene dos tiendas en Guéliz. La del 6 de la calle Liberté ofrece creaciones artesanales de…"
+      "Amandine est une maison de pâtisserie et salon de thé établie à Marrakech depuis 1997. Sa boutique de la rue de la Liberté est l’une de ses deux adresses…",
+      "Amandine is a Marrakech pastry shop and tea room established in 1997. Its Rue de la Liberté shop is one of two Guéliz locations, separate from the Rue…",
+      "أماندين محل للحلويات وصالون للشاي تأسس بمراكش عام 1997. متجر زنقة الحرية أحد عنوانيه في جليز، وهو مختلف عن متجر زنقة محمد البقال.",
+      "Amandine es una pastelería y salón de té fundada en Marrakech en 1997. Su tienda de la rue de la Liberté es una de sus dos ubicaciones en Guéliz, distinta…"
     ],
     "reference": "https://www.instagram.com/amandinemarrakech/",
-    "openingWindow": "08:00–20:00"
+    "openingWindow": "08:00–20:00",
+    "editorialProfile": {
+      "about": [
+        "Amandine est une maison de pâtisserie et salon de thé établie à Marrakech depuis 1997. Sa boutique de la rue de la Liberté est l’une de ses deux adresses à Guéliz, distincte du magasin de la rue Mohammed El Beqal.",
+        "Amandine is a Marrakech pastry shop and tea room established in 1997. Its Rue de la Liberté shop is one of two Guéliz locations, separate from the Rue Mohammed El Beqal store.",
+        "أماندين محل للحلويات وصالون للشاي تأسس بمراكش عام 1997. متجر زنقة الحرية أحد عنوانيه في جليز، وهو مختلف عن متجر زنقة محمد البقال.",
+        "Amandine es una pastelería y salón de té fundada en Marrakech en 1997. Su tienda de la rue de la Liberté es una de sus dos ubicaciones en Guéliz, distinta de la de la rue Mohammed El Beqal."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Pâtisserie et adresse",
+            "Pastries and location",
+            "الحلويات والموقع",
+            "Pastelería y ubicación"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Pâtisserie et salon de thé",
+                "Pastry shop and tea room",
+                "الحلويات وصالون الشاي",
+                "Pastelería y salón de té"
+              ],
+              "text": [
+                "Pâtisseries artisanales et viennoiseries font partie de l’univers de la maison. Les nouvelles créations sont présentées sur ses canaux officiels.",
+                "The bakery’s offer includes artisan pastries and viennoiserie. New creations are presented on its official channels.",
+                "تشمل منتجات المحل الحلويات المصنوعة بشكل حرفي والمعجنات. تعرض الإبداعات الجديدة عبر القنوات الرسمية للعلامة.",
+                "Su oferta incluye pastelería artesanal y bollería. Las nuevas creaciones se presentan en sus canales oficiales."
+              ]
+            },
+            {
+              "title": [
+                "Boutique rue de la Liberté",
+                "Rue de la Liberté shop",
+                "متجر زنقة الحرية",
+                "Tienda rue de la Liberté"
+              ],
+              "text": [
+                "6 rue de la Liberté, horaires 8 h–20 h. L’adresse Mohammed El Beqal suit un horaire différent (8 h–21 h). Téléphone commun : +212 524 43 56 83.",
+                "6 Rue de la Liberté, hours 8 AM–8 PM. The Mohammed El Beqal shop follows different hours (8 AM–9 PM). Shared phone: +212 524 43 56 83.",
+                "6 زنقة الحرية، من 8 صباحاً إلى 8 مساءً. لمتجر محمد البقال توقيت مختلف (8 صباحاً–9 مساءً). الهاتف المشترك: +212 524 43 56 83.",
+                "6 rue de la Liberté, horario 8:00–20:00. La tienda Mohammed El Beqal tiene otro horario (8:00–21:00). Teléfono compartido: +212 524 43 56 83."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Amandine est une maison de pâtisserie et salon de thé établie à Marrakech depuis 1997. Sa boutique de la rue de la Liberté est l’une de ses deux adresses à Guéliz, distincte du magasin de la rue Mohammed El Beqal.",
+      "Amandine is a Marrakech pastry shop and tea room established in 1997. Its Rue de la Liberté shop is one of two Guéliz locations, separate from the Rue Mohammed El Beqal store.",
+      "أماندين محل للحلويات وصالون للشاي تأسس بمراكش عام 1997. متجر زنقة الحرية أحد عنوانيه في جليز، وهو مختلف عن متجر زنقة محمد البقال.",
+      "Amandine es una pastelería y salón de té fundada en Marrakech en 1997. Su tienda de la rue de la Liberté es una de sus dos ubicaciones en Guéliz, distinta de la de la rue Mohammed El Beqal."
+    ]
   },
   {
     "name": "Monquotidien Guéliz",
@@ -533,14 +1240,92 @@
         "Catering del grupo"
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Monquotidien de Guéliz, au 41–43 rue de Yougoslavie, réunit boulangerie, pâtisserie et restaurant. Son catalogue couvre les pains marocains de semoule ou…",
-      "Monquotidien’s Guéliz branch at 41–43 Rue de Yougoslavie combines a bakery, pastry shop and restaurant. The catalogue features Moroccan semolina and barley…",
-      "يجمع فرع مون كوتيديان في كيليز، في 41–43 شارع يوغوسلافيا، بين المخبزة ومحل الحلويات والمطعم. يقدم خبز السميد والشعير والمعجنات الفرنسية والكيك والحلويات…",
-      "La sucursal de Monquotidien en Guéliz, en los números 41–43 de la calle Yougoslavie, reúne panadería, pastelería y restaurante. Su catálogo incluye pan…"
+      "Monquotidien Guéliz est une adresse de boulangerie, pâtisserie et restauration située rue Yougoslavie. Le groupe propose une gamme de produits sucrés et…",
+      "Monquotidien Guéliz is a bakery, pastry shop and restaurant on Rue Yougoslavie. The group offers sweet and savory products and a restaurant menu combining…",
+      "مون كوتيديان جليز مخبزة ومحل للحلويات ومطعم بزنقة يوغوسلافيا. تقدم المجموعة منتجات حلوة ومالحة ومأكولات تجمع الأطباق المغربية والتوجهات المعاصرة.",
+      "Monquotidien Guéliz es una panadería, pastelería y restaurante en la rue Yougoslavie. El grupo ofrece productos dulces y salados y una carta de…"
     ],
-    "reference": "https://monquotidien.ma/restaurant"
+    "reference": "https://monquotidien.ma/restaurant",
+    "editorialProfile": {
+      "about": [
+        "Monquotidien Guéliz est une adresse de boulangerie, pâtisserie et restauration située rue Yougoslavie. Le groupe propose une gamme de produits sucrés et salés et une offre de restauration qui associe plats marocains et créations contemporaines.",
+        "Monquotidien Guéliz is a bakery, pastry shop and restaurant on Rue Yougoslavie. The group offers sweet and savory products and a restaurant menu combining Moroccan dishes with contemporary options.",
+        "مون كوتيديان جليز مخبزة ومحل للحلويات ومطعم بزنقة يوغوسلافيا. تقدم المجموعة منتجات حلوة ومالحة ومأكولات تجمع الأطباق المغربية والتوجهات المعاصرة.",
+        "Monquotidien Guéliz es una panadería, pastelería y restaurante en la rue Yougoslavie. El grupo ofrece productos dulces y salados y una carta de restaurante que combina platos marroquíes y propuestas contemporáneas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Boulangerie et restauration",
+            "Bakery and dining",
+            "المخبزة والمطعم",
+            "Panadería y restauración"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Pains, douceurs et salé",
+                "Bread, sweets and savory items",
+                "الخبز والحلويات والمملحات",
+                "Pan, dulces y salados"
+              ],
+              "text": [
+                "Pains, viennoiseries, pâtisseries, gâteaux et spécialités marocaines sucrées, ainsi que des quiches, feuilletés et autres bouchées salées.",
+                "Bread, viennoiserie, pastries, cakes and Moroccan sweets, plus quiches, savory pastries and other small bites.",
+                "الخبز والمعجنات والحلويات والكعك والمأكولات المغربية الحلوة، إضافة إلى الكيش والفطائر المالحة والمقبلات الصغيرة.",
+                "Pan, bollería, pasteles y dulces marroquíes, además de quiches, hojaldres salados y otros bocados."
+              ]
+            },
+            {
+              "title": [
+                "Gamme sans gluten",
+                "Gluten-free range",
+                "مجموعة خالية من الغلوتين",
+                "Gama sin gluten"
+              ],
+              "text": [
+                "Monquotidien présente une gamme spécifique de produits sans gluten. En cas d’allergie ou de maladie cœliaque, les conditions de préparation et de contamination croisée restent à confirmer auprès de l’équipe.",
+                "Monquotidien lists a dedicated gluten-free range. For allergies or celiac disease, confirm preparation and cross-contact precautions directly with the team.",
+                "تعرض العلامة فئة خاصة من المنتجات الخالية من الغلوتين. في حال الحساسية أو الداء البطني، يجب التأكد من طريقة التحضير واحتياطات التلوث التبادلي مباشرة مع الفريق.",
+                "Monquotidien presenta una gama específica sin gluten. En caso de alergia o celiaquía, confirme directamente con el equipo las precauciones de preparación y contacto cruzado."
+              ],
+              "link": {
+                "url": "https://monquotidien.ma/sans-gluten",
+                "label": [
+                  "Gamme sans gluten",
+                  "Gluten-free range",
+                  "مجموعة خالية من الغلوتين",
+                  "Gama sin gluten"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Adresse et autres services",
+                "Location and other services",
+                "الموقع وخدمات أخرى",
+                "Ubicación y otros servicios"
+              ],
+              "text": [
+                "41–43 rue Yougoslavie, Guéliz. Le groupe propose également un service traiteur pour des demandes de repas et événements personnalisés.",
+                "41–43 Rue Yougoslavie, Guéliz. The group also offers catering for customized meals and event inquiries.",
+                "41–43 زنقة يوغوسلافيا، جليز. تقدم المجموعة كذلك خدمات الإطعام للوجبات والفعاليات حسب الطلب.",
+                "41–43 rue Yougoslavie, Guéliz. El grupo también ofrece catering para comidas y eventos personalizados."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Monquotidien Guéliz est une adresse de boulangerie, pâtisserie et restauration située rue Yougoslavie. Le groupe propose une gamme de produits sucrés et salés et une offre de restauration qui associe plats marocains et créations contemporaines.",
+      "Monquotidien Guéliz is a bakery, pastry shop and restaurant on Rue Yougoslavie. The group offers sweet and savory products and a restaurant menu combining Moroccan dishes with contemporary options.",
+      "مون كوتيديان جليز مخبزة ومحل للحلويات ومطعم بزنقة يوغوسلافيا. تقدم المجموعة منتجات حلوة ومالحة ومأكولات تجمع الأطباق المغربية والتوجهات المعاصرة.",
+      "Monquotidien Guéliz es una panadería, pastelería y restaurante en la rue Yougoslavie. El grupo ofrece productos dulces y salados y una carta de restaurante que combina platos marroquíes y propuestas contemporáneas."
+    ]
   },
   {
     "name": "Bagatelle",
@@ -583,14 +1368,78 @@
         "El restaurante publica su menú semanal en su web."
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Fondée en 1949 par Hélène Collomb, Bagatelle a conservé le décor et les recettes d’une brasserie familiale française, enrichies de spécialités marocaines.…",
-      "Founded in 1949 by Hélène Collomb, Bagatelle preserves the atmosphere and family recipes of a French brasserie alongside Moroccan specialties. The third…",
-      "أسست هيلين كولومب مطعم باغاتيل سنة 1949، وحافظ على طابع البراسري الفرنسية ووصفاتها العائلية إلى جانب الأطباق المغربية. يديره الجيل الثالث منذ 2003، ويقدم في…",
-      "Fundada en 1949 por Hélène Collomb, Bagatelle conserva el ambiente y las recetas familiares de una brasserie francesa junto con especialidades marroquíes.…"
+      "Ouvert en 1949, Bagatelle est un restaurant-bar de la rue Yougoslavie à Guéliz. Sa cuisine prolonge la tradition de la brasserie française avec des…",
+      "Opened in 1949, Bagatelle is a restaurant and bar on Rue Yougoslavie in Guéliz. Its cuisine follows French brasserie traditions with classic dishes and…",
+      "افتتح باغاتيل سنة 1949، وهو مطعم وبار بزنقة يوغوسلافيا في جليز. يقدم مأكولات مستوحاة من تقاليد المطاعم الفرنسية وأطباقاً مغربية، في فضاء مرتبط بتاريخ الحي.",
+      "Abierto en 1949, Bagatelle es un restaurante y bar en la rue Yougoslavie de Guéliz. Su cocina mantiene la tradición de brasserie francesa con clásicos y…"
     ],
-    "reference": "https://www.restaurant-bagatelle-marrakech.com/menu"
+    "reference": "https://www.restaurant-bagatelle-marrakech.com/menu",
+    "editorialProfile": {
+      "about": [
+        "Ouvert en 1949, Bagatelle est un restaurant-bar de la rue Yougoslavie à Guéliz. Sa cuisine prolonge la tradition de la brasserie française avec des classiques et quelques plats marocains, dans un cadre qui conserve la mémoire du quartier.",
+        "Opened in 1949, Bagatelle is a restaurant and bar on Rue Yougoslavie in Guéliz. Its cuisine follows French brasserie traditions with classic dishes and some Moroccan specialties, in a setting connected with the neighborhood’s history.",
+        "افتتح باغاتيل سنة 1949، وهو مطعم وبار بزنقة يوغوسلافيا في جليز. يقدم مأكولات مستوحاة من تقاليد المطاعم الفرنسية وأطباقاً مغربية، في فضاء مرتبط بتاريخ الحي.",
+        "Abierto en 1949, Bagatelle es un restaurante y bar en la rue Yougoslavie de Guéliz. Su cocina mantiene la tradición de brasserie francesa con clásicos y algunos platos marroquíes, en un entorno vinculado a la historia del barrio."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Carte et service",
+            "Menu and service",
+            "القائمة والخدمة",
+            "Carta y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "La carte",
+                "Menu",
+                "القائمة",
+                "Carta"
+              ],
+              "text": [
+                "La maison distingue ses classiques, suggestions et menu de la semaine. La cuisine est orientée brasserie française et marocaine.",
+                "The restaurant distinguishes its classics, specials and weekly menu, focusing on French and Moroccan brasserie cuisine.",
+                "يميز المطعم بين الأطباق الكلاسيكية والاقتراحات وقائمة الأسبوع، مع التركيز على المطبخ الفرنسي والمغربي.",
+                "El restaurante distingue sus clásicos, sugerencias y menú semanal, con una cocina de brasserie francesa y marroquí."
+              ],
+              "link": {
+                "url": "https://www.restaurant-bagatelle-marrakech.com/menu",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Service du midi et du soir",
+                "Lunch and dinner",
+                "الغداء والعشاء",
+                "Almuerzo y cena"
+              ],
+              "text": [
+                "103 rue Yougoslavie. Déjeuner 12 h–15 h, jusqu’à 16 h le dimanche ; dîner 19 h–23 h.",
+                "103 Rue Yougoslavie. Lunch noon–3 PM, until 4 PM Sunday; dinner 7–11 PM.",
+                "103 زنقة يوغوسلافيا. الغداء من 12 ظهراً إلى 3 مساءً، وحتى 4 مساءً الأحد؛ العشاء 7–11 مساءً.",
+                "103 rue Yougoslavie. Almuerzo 12:00–15:00, hasta las 16:00 el domingo; cena 19:00–23:00."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Ouvert en 1949, Bagatelle est un restaurant-bar de la rue Yougoslavie à Guéliz. Sa cuisine prolonge la tradition de la brasserie française avec des classiques et quelques plats marocains, dans un cadre qui conserve la mémoire du quartier.",
+      "Opened in 1949, Bagatelle is a restaurant and bar on Rue Yougoslavie in Guéliz. Its cuisine follows French brasserie traditions with classic dishes and some Moroccan specialties, in a setting connected with the neighborhood’s history.",
+      "افتتح باغاتيل سنة 1949، وهو مطعم وبار بزنقة يوغوسلافيا في جليز. يقدم مأكولات مستوحاة من تقاليد المطاعم الفرنسية وأطباقاً مغربية، في فضاء مرتبط بتاريخ الحي.",
+      "Abierto en 1949, Bagatelle es un restaurante y bar en la rue Yougoslavie de Guéliz. Su cocina mantiene la tradición de brasserie francesa con clásicos y algunos platos marroquíes, en un entorno vinculado a la historia del barrio."
+    ]
   },
   {
     "name": "Les Négociants",
@@ -680,14 +1529,92 @@
         "Los cursos habituales de cocina y el brunch diario se celebran en el centro Amal Targa, otra dirección."
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Ouvert en 2013, le restaurant Amal de Guéliz est aussi un lieu de formation professionnelle pour les femmes. Les apprenties et leurs formatrices préparent…",
-      "Opened in 2013, Amal's Guéliz restaurant also operates as a vocational training kitchen for women. Trainees and chefs prepare seasonal Moroccan lunches,…",
-      "افتتح مطعم أمل في كيليز سنة 2013 وهو أيضاً فضاء للتكوين المهني للنساء. تعد المتدربات والطاهيات يومياً غداءً مغربياً موسمياً يقدم في المطعم والحديقة، وتدعم…",
-      "Abierto en 2013, Amal Guéliz funciona también como cocina de formación profesional para mujeres. Las aprendices y cocineras preparan almuerzos marroquíes de…"
+      "Amal Guéliz est le premier restaurant du projet associatif Amal, ouvert en 2013. Il constitue un lieu de formation pratique pour les femmes qui apprennent…",
+      "Amal Guéliz is the first restaurant of the Amal nonprofit initiative, opened in 2013. It is a hands-on training venue where women learn cooking and…",
+      "أمل جليز هو أول مطعم للمشروع الجمعوي أمل، افتتح سنة 2013. يشكل فضاءً للتكوين العملي للنساء في مهن الطهي وخدمة المطعم، ويقدم وجبة غداء مغربية للزوار.",
+      "Amal Guéliz es el primer restaurante del proyecto sin ánimo de lucro Amal, inaugurado en 2013. Es un espacio de formación práctica en cocina y servicio…"
     ],
-    "reference": "https://www.amalnonprofit.org/contact.html"
+    "reference": "https://www.amalnonprofit.org/contact.html",
+    "editorialProfile": {
+      "about": [
+        "Amal Guéliz est le premier restaurant du projet associatif Amal, ouvert en 2013. Il constitue un lieu de formation pratique pour les femmes qui apprennent les métiers de la cuisine et du service et sert un déjeuner marocain aux visiteurs.",
+        "Amal Guéliz is the first restaurant of the Amal nonprofit initiative, opened in 2013. It is a hands-on training venue where women learn cooking and restaurant service while serving Moroccan lunch to visitors.",
+        "أمل جليز هو أول مطعم للمشروع الجمعوي أمل، افتتح سنة 2013. يشكل فضاءً للتكوين العملي للنساء في مهن الطهي وخدمة المطعم، ويقدم وجبة غداء مغربية للزوار.",
+        "Amal Guéliz es el primer restaurante del proyecto sin ánimo de lucro Amal, inaugurado en 2013. Es un espacio de formación práctica en cocina y servicio para mujeres, que ofrece almuerzo marroquí a sus visitantes."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Restaurant et formation",
+            "Restaurant and training",
+            "المطعم والتكوين",
+            "Restaurante y formación"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Un restaurant de formation",
+                "A training restaurant",
+                "مطعم للتكوين",
+                "Restaurante de formación"
+              ],
+              "text": [
+                "Les apprenties et les chefs préparent et servent des plats marocains en lien avec le programme de formation d’Amal. La carte évolue selon les produits de saison.",
+                "Trainees and chefs prepare and serve Moroccan dishes as part of Amal’s training program. The menu changes with seasonal ingredients.",
+                "تعد المتدربات والطهاة الأطباق المغربية ويقدمنها ضمن برنامج تكوين أمل. تتغير القائمة حسب المنتجات الموسمية.",
+                "Las alumnas y chefs preparan y sirven platos marroquíes como parte del programa de formación de Amal. La carta varía según los productos de temporada."
+              ]
+            },
+            {
+              "title": [
+                "Service du déjeuner",
+                "Lunch service",
+                "خدمة الغداء",
+                "Servicio de almuerzo"
+              ],
+              "text": [
+                "Ouvert du lundi au samedi de midi à 15 h 30 ; fermé dimanche. Le couscous du vendredi attire une clientèle plus nombreuse ; la réservation est recommandée ce jour-là.",
+                "Open Monday–Saturday noon–3:30 PM; closed Sunday. Friday couscous attracts more diners, so booking ahead is recommended on Fridays.",
+                "يفتح من الاثنين إلى السبت من 12 ظهراً إلى 3:30 مساءً؛ مغلق الأحد. يستقطب كسكس الجمعة عدداً أكبر من الزبائن، لذا ينصح بالحجز مسبقاً يوم الجمعة.",
+                "Abierto de lunes a sábado de 12:00 a 15:30; cerrado el domingo. El cuscús del viernes atrae a más comensales, por lo que se recomienda reservar ese día."
+              ],
+              "link": {
+                "url": "https://www.amalnonprofit.org/fr/gueliz.html",
+                "label": [
+                  "Restaurant Amal",
+                  "Amal restaurant",
+                  "مطعم أمل",
+                  "Restaurante Amal"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Deux centres différents",
+                "Two distinct centers",
+                "مركزان مختلفان",
+                "Dos centros distintos"
+              ],
+              "text": [
+                "Le centre de Guéliz se situe à l’angle des rues Allal Ben Ahmed et Ibn Sina, quartier de l’hôpital. Les ateliers culinaires et le brunch du centre de Targa concernent une autre adresse.",
+                "The Guéliz center is at the corner of Rue Allal Ben Ahmed and Rue Ibn Sina in the hospital district. The cooking workshops and brunch at the Targa center take place at a separate location.",
+                "يقع مركز جليز عند تقاطع زنقتي علال بن أحمد وابن سينا بحي المستشفى. تخص ورشات الطهي والبرنش بمركز تارغا عنواناً آخر.",
+                "El centro de Guéliz está en la esquina de las calles Allal Ben Ahmed e Ibn Sina, en el barrio del hospital. Los talleres culinarios y el brunch del centro de Targa corresponden a otra ubicación."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Amal Guéliz est le premier restaurant du projet associatif Amal, ouvert en 2013. Il constitue un lieu de formation pratique pour les femmes qui apprennent les métiers de la cuisine et du service et sert un déjeuner marocain aux visiteurs.",
+      "Amal Guéliz is the first restaurant of the Amal nonprofit initiative, opened in 2013. It is a hands-on training venue where women learn cooking and restaurant service while serving Moroccan lunch to visitors.",
+      "أمل جليز هو أول مطعم للمشروع الجمعوي أمل، افتتح سنة 2013. يشكل فضاءً للتكوين العملي للنساء في مهن الطهي وخدمة المطعم، ويقدم وجبة غداء مغربية للزوار.",
+      "Amal Guéliz es el primer restaurante del proyecto sin ánimo de lucro Amal, inaugurado en 2013. Es un espacio de formación práctica en cocina y servicio para mujeres, que ofrece almuerzo marroquí a sus visitantes."
+    ]
   },
   {
     "name": "Y’A HABBIBI MARRAKECH - Restaurant marocain",
@@ -728,14 +1655,78 @@
         "La carta de bebidas incluye té marroquí, zumos y cócteles sin alcohol."
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "À l’angle de la rue de la Liberté et de la rue Loubnane, Ya Habbibi est une table familiale associant recettes marocaines et influences internationales. Le…",
-      "At Rue de la Liberté and Rue Loubnane, Ya Habbibi is a family-run restaurant combining Moroccan recipes with international influences. It serves brunch,…",
-      "عند تقاطع شارع الحرية وشارع لبنان، يقدم مطعم يا حبيبي العائلي وصفات مغربية بلمسات عالمية، مع البرانش والوجبات والمشروبات غير الكحولية. يوجد فضاء عمل مشترك…",
-      "En la esquina de Liberté con Loubnane, Ya Habbibi es un restaurante familiar que combina recetas marroquíes con influencias internacionales. Sirve brunch,…"
+      "Ya Habbibi est un restaurant familial à l’angle de la rue de la Liberté et de la rue Loubnane. Il combine cuisine marocaine, inspirations internationales,…",
+      "Ya Habbibi is a family-oriented restaurant at the corner of Rue de la Liberté and Rue Loubnane. It combines Moroccan cuisine, international influences,…",
+      "يا حبيبي مطعم عائلي عند تقاطع زنقتي الحرية ولبنان، يجمع بين المطبخ المغربي وتأثيرات عالمية والبرنش وفضاء للعمل المشترك بالطابق العلوي.",
+      "Ya Habbibi es un restaurante familiar en el cruce de las calles de la Liberté y Loubnane. Combina cocina marroquí, influencias internacionales, brunch y…"
     ],
-    "reference": "https://ya-habbibi.com/menu.html"
+    "reference": "https://ya-habbibi.com/menu.html",
+    "editorialProfile": {
+      "about": [
+        "Ya Habbibi est un restaurant familial à l’angle de la rue de la Liberté et de la rue Loubnane. Il combine cuisine marocaine, inspirations internationales, brunch et un espace de coworking à l’étage.",
+        "Ya Habbibi is a family-oriented restaurant at the corner of Rue de la Liberté and Rue Loubnane. It combines Moroccan cuisine, international influences, brunch and an upstairs coworking space.",
+        "يا حبيبي مطعم عائلي عند تقاطع زنقتي الحرية ولبنان، يجمع بين المطبخ المغربي وتأثيرات عالمية والبرنش وفضاء للعمل المشترك بالطابق العلوي.",
+        "Ya Habbibi es un restaurante familiar en el cruce de las calles de la Liberté y Loubnane. Combina cocina marroquí, influencias internacionales, brunch y un espacio de coworking en la planta superior."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Restauration et espace de travail",
+            "Dining and workspace",
+            "المطعم وفضاء العمل",
+            "Restauración y espacio de trabajo"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Carte et brunch",
+                "Menu and brunch",
+                "القائمة والبرنش",
+                "Carta y brunch"
+              ],
+              "text": [
+                "Le restaurant propose des plats marocains et des inspirations internationales, ainsi qu’un brunch et des boissons non alcoolisées, dont thés marocains, jus frais et mocktails.",
+                "The restaurant offers Moroccan and internationally inspired food, brunch and nonalcoholic beverages including Moroccan tea, fresh juices and mocktails.",
+                "يقدم المطعم أطباقاً مغربية وأخرى مستوحاة من مطابخ عالمية، والبرنش ومشروبات غير كحولية منها الشاي المغربي والعصائر الطازجة والموكتيلات.",
+                "El restaurante ofrece platos marroquíes e internacionales, brunch y bebidas sin alcohol, entre ellas té marroquí, zumos frescos y mocktails."
+              ],
+              "link": {
+                "url": "https://ya-habbibi.com/menu.html",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Coworking et événements",
+                "Coworking and events",
+                "العمل المشترك والفعاليات",
+                "Coworking y eventos"
+              ],
+              "text": [
+                "Le dernier étage accueille un espace de coworking. L’équipe propose aussi des menus personnalisés sur demande pour des anniversaires, événements professionnels ou rencontres privées.",
+                "The top floor has a coworking area. The team also offers personalized menus by arrangement for birthdays, business events or private gatherings.",
+                "يوجد فضاء للعمل المشترك بالطابق الأخير. يقدم الفريق أيضاً قوائم مخصصة حسب الطلب لأعياد الميلاد والفعاليات المهنية والتجمعات الخاصة.",
+                "La planta superior dispone de una zona de coworking. El equipo ofrece también menús personalizados previa consulta para cumpleaños, eventos empresariales o encuentros privados."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Ya Habbibi est un restaurant familial à l’angle de la rue de la Liberté et de la rue Loubnane. Il combine cuisine marocaine, inspirations internationales, brunch et un espace de coworking à l’étage.",
+      "Ya Habbibi is a family-oriented restaurant at the corner of Rue de la Liberté and Rue Loubnane. It combines Moroccan cuisine, international influences, brunch and an upstairs coworking space.",
+      "يا حبيبي مطعم عائلي عند تقاطع زنقتي الحرية ولبنان، يجمع بين المطبخ المغربي وتأثيرات عالمية والبرنش وفضاء للعمل المشترك بالطابق العلوي.",
+      "Ya Habbibi es un restaurante familiar en el cruce de las calles de la Liberté y Loubnane. Combina cocina marroquí, influencias internacionales, brunch y un espacio de coworking en la planta superior."
+    ]
   },
   {
     "name": "Pensée Café & Restaurant",
@@ -780,14 +1771,101 @@
         "Entrada, asientos y aseos anunciados como accesibles en silla de ruedas; reservas de grupos disponibles."
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Au rez-de-chaussée du Stars Hotel, Pensée reçoit aussi les visiteurs extérieurs. Salle et terrasse accueillent café, petits-déjeuners buffet, tajines,…",
-      "At street level in Stars Hotel, Pensée welcomes non-residents as well as hotel guests. Its dining room and terrace serve coffee, breakfast buffets, tagines,…",
-      "يقع مطعم بينسيه بالطابق الأرضي لفندق ستارز ويستقبل الزوار أيضاً. يقدم في القاعة والشرفة القهوة وبوفيه الإفطار والطواجن والبيتزا وأطباق القائمة، مع عروض…",
-      "En la planta baja de Stars Hotel, Pensée recibe también a clientes no alojados. Salón y terraza ofrecen café, bufé de desayuno, tajines, pizzas y platos a…"
+      "Pensée Café & Restaurant se situe au Stars Hotel, angle rues Sebou et Ouadi Naffis. L’établissement sert à la carte des plats marocains et internationaux,…",
+      "Pensée Café & Restaurant is inside Stars Hotel at the corner of Rue Sebou and Rue Ouadi Naffis. It serves Moroccan and international à la carte dishes and…",
+      "يوجد مقهى ومطعم Pensée داخل فندق ستارز عند تقاطع زنقتي سبو ووادي نفيس. يقدم أطباقاً مغربية وعالمية حسب الطلب وصيغ بوفيه في أوقات مختلفة من اليوم، ويستقبل…",
+      "Pensée Café & Restaurant se encuentra en Stars Hotel, en la esquina de las calles Sebou y Ouadi Naffis. Sirve platos marroquíes e internacionales a la…"
     ],
-    "reference": "https://penseemarrakech.com/questions-frequentes/"
+    "reference": "https://penseemarrakech.com/questions-frequentes/",
+    "editorialProfile": {
+      "about": [
+        "Pensée Café & Restaurant se situe au Stars Hotel, angle rues Sebou et Ouadi Naffis. L’établissement sert à la carte des plats marocains et internationaux, et propose plusieurs formules de buffet à différents moments de la journée. Il est également ouvert aux visiteurs extérieurs à l’hôtel.",
+        "Pensée Café & Restaurant is inside Stars Hotel at the corner of Rue Sebou and Rue Ouadi Naffis. It serves Moroccan and international à la carte dishes and offers different buffet formats throughout the day. Non-hotel guests are welcome.",
+        "يوجد مقهى ومطعم Pensée داخل فندق ستارز عند تقاطع زنقتي سبو ووادي نفيس. يقدم أطباقاً مغربية وعالمية حسب الطلب وصيغ بوفيه في أوقات مختلفة من اليوم، ويستقبل أيضاً الزوار من خارج الفندق.",
+        "Pensée Café & Restaurant se encuentra en Stars Hotel, en la esquina de las calles Sebou y Ouadi Naffis. Sirve platos marroquíes e internacionales a la carta y ofrece distintos formatos de bufé durante el día. También recibe a personas que no se alojan en el hotel."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Repas et formules",
+            "Dining and meal formats",
+            "المأكولات والصيغ",
+            "Comidas y modalidades"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Petit-déjeuner et déjeuner",
+                "Breakfast and lunch",
+                "الفطور والغداء",
+                "Desayuno y almuerzo"
+              ],
+              "text": [
+                "Petit-déjeuner buffet le matin, puis formule de semaine de midi à 16 h avec un plat servi à table et un buffet d’entrées et desserts. Le brunch du week-end est proposé samedi et dimanche de 13 h à 15 h 30.",
+                "Morning breakfast buffet, then a weekday lunch from noon to 4 PM with a table-served main course and starter and dessert buffet. Weekend brunch runs Saturday and Sunday 1–3:30 PM.",
+                "بوفيه الفطور صباحاً، ثم صيغة غداء خلال الأسبوع من 12 ظهراً إلى 4 مساءً بطبق يقدم على الطاولة وبوفيه للمقبلات والحلويات. يقدم البرنش السبت والأحد من 1 إلى 3:30 مساءً.",
+                "Bufé de desayuno por la mañana, seguido de una fórmula de almuerzo entre semana de 12:00 a 16:00 con plato servido en mesa y bufé de entrantes y postres. Brunch sábado y domingo de 13:00 a 15:30."
+              ]
+            },
+            {
+              "title": [
+                "Dîner et couscous",
+                "Dinner and couscous",
+                "العشاء والكسكس",
+                "Cena y cuscús"
+              ],
+              "text": [
+                "Buffet dîner quotidien de 20 h à 22 h 30 avec grillades et préparations minute. Le vendredi, couscous végétarien, au poulet ou au bœuf en version individuelle ou à partager.",
+                "Daily dinner buffet 8–10:30 PM with grilled and freshly prepared items. Friday couscous is available in vegetarian, chicken or beef versions, individually or to share.",
+                "بوفيه العشاء يومياً من 8 إلى 10:30 مساءً مع المشاوي والتحضير المباشر. يقدم الكسكس يوم الجمعة نباتياً أو بالدجاج أو بلحم البقر في حصص فردية أو مشتركة.",
+                "Bufé de cena diario de 20:00 a 22:30 con parrilla y preparaciones al momento. Los viernes, cuscús vegetariano, de pollo o ternera, en raciones individuales o para compartir."
+              ],
+              "link": {
+                "url": "https://penseemarrakech.com/nos-buffets/",
+                "label": [
+                  "Formules du restaurant",
+                  "Restaurant meal options",
+                  "صيغ المطعم",
+                  "Modalidades del restaurante"
+                ]
+              }
+            },
+            {
+              "title": [
+                "À la carte et boissons",
+                "À la carte and beverages",
+                "القائمة والمشروبات",
+                "Carta y bebidas"
+              ],
+              "text": [
+                "Cuisine marocaine et internationale à la carte. Le restaurant annonce une cuisine halal et ne sert pas d’alcool. Les boissons sont facturées séparément dans certaines formules buffet.",
+                "Moroccan and international à la carte cuisine. The restaurant states that its food is halal and that it does not serve alcohol. Beverages are charged separately in some buffet formats.",
+                "مأكولات مغربية وعالمية حسب الطلب. يعلن المطعم أن مأكولاته حلال ولا يقدم الكحول. تحسب المشروبات بشكل منفصل في بعض صيغ البوفيه.",
+                "Cocina marroquí e internacional a la carta. El restaurante indica que su cocina es halal y no sirve alcohol. Las bebidas se cobran aparte en algunas modalidades de bufé."
+              ],
+              "link": {
+                "url": "https://penseemarrakech.com/menu/",
+                "label": [
+                  "Menu officiel",
+                  "Official menu",
+                  "القائمة الرسمية",
+                  "Carta oficial"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Pensée Café & Restaurant se situe au Stars Hotel, angle rues Sebou et Ouadi Naffis. L’établissement sert à la carte des plats marocains et internationaux, et propose plusieurs formules de buffet à différents moments de la journée. Il est également ouvert aux visiteurs extérieurs à l’hôtel.",
+      "Pensée Café & Restaurant is inside Stars Hotel at the corner of Rue Sebou and Rue Ouadi Naffis. It serves Moroccan and international à la carte dishes and offers different buffet formats throughout the day. Non-hotel guests are welcome.",
+      "يوجد مقهى ومطعم Pensée داخل فندق ستارز عند تقاطع زنقتي سبو ووادي نفيس. يقدم أطباقاً مغربية وعالمية حسب الطلب وصيغ بوفيه في أوقات مختلفة من اليوم، ويستقبل أيضاً الزوار من خارج الفندق.",
+      "Pensée Café & Restaurant se encuentra en Stars Hotel, en la esquina de las calles Sebou y Ouadi Naffis. Sirve platos marroquíes e internacionales a la carta y ofrece distintos formatos de bufé durante el día. También recibe a personas que no se alojan en el hotel."
+    ]
   },
   {
     "name": "Stars Hotel & Spa",
@@ -843,14 +1921,92 @@
         "Ascensor y habitaciones adaptadas bajo petición; cuna sujeta a disponibilidad."
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "À l’angle des rues Sebou et Oued Nfis, cet hôtel quatre étoiles réunit 44 chambres et suites, le restaurant Pensée et le spa Orélia. Les chambres vont de la…",
-      "On the corner of Rue Sebou and Rue Oued Nfis, this four-star hotel combines 44 rooms and suites with Pensée restaurant and Orélia spa. Accommodation ranges…",
-      "يقع هذا الفندق المصنف أربع نجوم عند تقاطع شارعي سبو ووادي النفيس، ويضم 44 غرفة وجناحاً ومطعم Pensée ومنتجع Orélia الصحي. تتنوع الغرف بين المزدوجة دون شرفة…",
-      "En la esquina de las calles Sebou y Oued Nfis, este hotel de cuatro estrellas reúne 44 habitaciones y suites, el restaurante Pensée y el spa Orélia. Hay…"
+      "Stars Hotel & Spa se situe à l’angle des rues Sebou et Oued Nfis à Guéliz. L’établissement compte 44 chambres et suites réparties en cinq catégories, avec…",
+      "Stars Hotel & Spa is at the corner of Rue Sebou and Rue Oued Nfis in Guéliz. It has 44 rooms and suites across five categories, along with Pensée…",
+      "يقع ستارز هوتيل آند سبا عند تقاطع زنقتي سبو ووادي نفيس في جليز. يضم 44 غرفة وجناحاً في خمس فئات، ومطعم Pensée وسبا Orélia وفضاء على السطح.",
+      "Stars Hotel & Spa está en la esquina de las calles Sebou y Oued Nfis de Guéliz. Cuenta con 44 habitaciones y suites de cinco categorías, restaurante…"
     ],
-    "reference": "https://www.starshotelmarrakech.com/contact/"
+    "reference": "https://www.starshotelmarrakech.com/contact/",
+    "editorialProfile": {
+      "about": [
+        "Stars Hotel & Spa se situe à l’angle des rues Sebou et Oued Nfis à Guéliz. L’établissement compte 44 chambres et suites réparties en cinq catégories, avec le restaurant Pensée, le spa Orélia et un espace sur le toit.",
+        "Stars Hotel & Spa is at the corner of Rue Sebou and Rue Oued Nfis in Guéliz. It has 44 rooms and suites across five categories, along with Pensée restaurant, Orélia spa and a rooftop area.",
+        "يقع ستارز هوتيل آند سبا عند تقاطع زنقتي سبو ووادي نفيس في جليز. يضم 44 غرفة وجناحاً في خمس فئات، ومطعم Pensée وسبا Orélia وفضاء على السطح.",
+        "Stars Hotel & Spa está en la esquina de las calles Sebou y Oued Nfis de Guéliz. Cuenta con 44 habitaciones y suites de cinco categorías, restaurante Pensée, spa Orélia y espacio en la azotea."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Séjour et équipements",
+            "Stay and facilities",
+            "الإقامة والتجهيزات",
+            "Estancia e instalaciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chambres et suites",
+                "Rooms and suites",
+                "الغرف والأجنحة",
+                "Habitaciones y suites"
+              ],
+              "text": [
+                "Chambres doubles, supérieures et deluxe, catégorie triple et suite avec jacuzzi. Le balcon n’est pas présent dans toutes les catégories ; la chambre double standard n’en dispose pas.",
+                "Double, superior and deluxe rooms, a triple option and a suite with jacuzzi. Not all categories include a balcony; the standard double does not.",
+                "غرف مزدوجة وسوبيريور وديلوكس، وغرفة ثلاثية وجناح بجاكوزي. لا تضم كل الفئات شرفة؛ الغرفة المزدوجة العادية دون شرفة.",
+                "Habitaciones dobles, superiores y deluxe, categoría triple y suite con jacuzzi. No todas las categorías incluyen balcón; la doble estándar no lo tiene."
+              ]
+            },
+            {
+              "title": [
+                "Restaurant et spa",
+                "Restaurant and spa",
+                "المطعم والسبا",
+                "Restaurante y spa"
+              ],
+              "text": [
+                "Le petit-déjeuner buffet est inclus dans les tarifs de séjour annoncés et servi de 7 h à 10 h 30. Pensée propose aussi des repas pour les clients extérieurs ; Orélia offre hammam, massages et soins sur réservation.",
+                "Buffet breakfast is included in the hotel’s published stay rates and served 7–10:30 AM. Pensée also serves outside guests; Orélia offers hammam, massage and treatments by appointment.",
+                "يشمل عرض الإقامة المعلن بوفيه الفطور من 7 إلى 10:30 صباحاً. يستقبل Pensée زواراً من خارج الفندق أيضاً، ويقدم Orélia الحمام والتدليك والعناية بالحجز.",
+                "El bufé de desayuno está incluido en las tarifas de estancia publicadas y se sirve de 7:00 a 10:30. Pensée atiende también a visitantes externos; Orélia ofrece hammam, masajes y tratamientos con cita."
+              ]
+            },
+            {
+              "title": [
+                "Piscine du rooftop : travaux",
+                "Rooftop pool: renovation",
+                "مسبح السطح: أشغال",
+                "Piscina de la azotea: obras"
+              ],
+              "text": [
+                "La piscine extérieure est annoncée fermée pour travaux du 1er décembre 2026 au 31 janvier 2027 inclus. Le bassin intérieur d’Orélia est distinct et son accès dépend du soin choisi. Le nouveau Hi Five Rooftop n’est pas encore ouvert.",
+                "The outdoor rooftop pool is announced closed for renovation from December 1, 2026 through January 31, 2027. Orélia’s indoor pool is separate, with access depending on the selected treatment. Hi Five Rooftop has not opened yet.",
+                "أعلن الفندق إغلاق مسبح السطح للأشغال من 1 دجنبر 2026 إلى 31 يناير 2027 ضمناً. مسبح أوريليا الداخلي منفصل ويعتمد دخوله على نوع العناية المختارة. لم يفتتح Hi Five Rooftop بعد.",
+                "Se anuncia el cierre de la piscina exterior por obras del 1 de diciembre de 2026 al 31 de enero de 2027, ambos inclusive. La piscina interior de Orélia es independiente y el acceso depende del tratamiento. Hi Five Rooftop aún no ha abierto."
+              ],
+              "link": {
+                "url": "https://www.starshotelmarrakech.com/piscine/",
+                "label": [
+                  "Information piscine",
+                  "Pool information",
+                  "معلومات المسبح",
+                  "Información de la piscina"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Stars Hotel & Spa se situe à l’angle des rues Sebou et Oued Nfis à Guéliz. L’établissement compte 44 chambres et suites réparties en cinq catégories, avec le restaurant Pensée, le spa Orélia et un espace sur le toit.",
+      "Stars Hotel & Spa is at the corner of Rue Sebou and Rue Oued Nfis in Guéliz. It has 44 rooms and suites across five categories, along with Pensée restaurant, Orélia spa and a rooftop area.",
+      "يقع ستارز هوتيل آند سبا عند تقاطع زنقتي سبو ووادي نفيس في جليز. يضم 44 غرفة وجناحاً في خمس فئات، ومطعم Pensée وسبا Orélia وفضاء على السطح.",
+      "Stars Hotel & Spa está en la esquina de las calles Sebou y Oued Nfis de Guéliz. Cuenta con 44 habitaciones y suites de cinco categorías, restaurante Pensée, spa Orélia y espacio en la azotea."
+    ]
   },
   {
     "name": "Diwane Hotel & Spa",
@@ -901,14 +2057,83 @@
         "Los hammams individuales están separados de las cabinas de masaje."
       ]
     ],
-    "profileReviewed": "2026-12-23",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Diwane occupe le numéro 24 de la rue Yougoslavie. Cet hôtel quatre étoiles associe chambres et suites d’inspiration marocaine, piscine et trois…",
-      "Diwane is a four-star hotel at 24 Rue Yougoslavie with Moroccan-inspired rooms and suites, a swimming pool and three dining venues. Diwane restaurant serves…",
-      "يقع فندق ديوان ذو الأربع نجوم في رقم 24 بشارع يوغوسلافيا. يجمع بين غرف وأجنحة بطابع مغربي ومسبح وثلاثة مطاعم: ديوان للبوفيه، ولا كوبول للأطباق قرب الفناء…",
-      "Diwane es un hotel de cuatro estrellas en el número 24 de la calle Yougoslavie, con habitaciones y suites de inspiración marroquí, piscina y tres…"
+      "Diwane Hotel & Spa est situé au 24 rue Yougoslavie à Guéliz. L’établissement réunit chambres et suites, piscine, plusieurs restaurants et un espace de…",
+      "Diwane Hotel & Spa is at 24 Rue Yougoslavie in Guéliz. It offers rooms and suites, a swimming pool, several restaurants and spa facilities in a setting…",
+      "يقع ديوان هوتيل آند سبا في 24 زنقة يوغوسلافيا بجليز. يجمع الغرف والأجنحة والمسبح وعدة مطاعم وفضاء للسبا، بديكور يجمع عناصر مغربية وتجهيزات معاصرة.",
+      "Diwane Hotel & Spa se encuentra en el 24 de la rue Yougoslavie de Guéliz. Ofrece habitaciones y suites, piscina, varios restaurantes y spa, en un conjunto…"
     ],
-    "reference": "https://diwane-hotel.com/restaurant"
+    "reference": "https://diwane-hotel.com/restaurant",
+    "editorialProfile": {
+      "about": [
+        "Diwane Hotel & Spa est situé au 24 rue Yougoslavie à Guéliz. L’établissement réunit chambres et suites, piscine, plusieurs restaurants et un espace de spa, dans un ensemble qui associe des éléments de décoration marocaine et des équipements contemporains.",
+        "Diwane Hotel & Spa is at 24 Rue Yougoslavie in Guéliz. It offers rooms and suites, a swimming pool, several restaurants and spa facilities in a setting combining Moroccan decorative elements and contemporary amenities.",
+        "يقع ديوان هوتيل آند سبا في 24 زنقة يوغوسلافيا بجليز. يجمع الغرف والأجنحة والمسبح وعدة مطاعم وفضاء للسبا، بديكور يجمع عناصر مغربية وتجهيزات معاصرة.",
+        "Diwane Hotel & Spa se encuentra en el 24 de la rue Yougoslavie de Guéliz. Ofrece habitaciones y suites, piscina, varios restaurantes y spa, en un conjunto que combina decoración marroquí e instalaciones contemporáneas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Hébergement, restaurants et spa",
+            "Accommodation, dining and spa",
+            "الإقامة والمطاعم والسبا",
+            "Alojamiento, restaurantes y spa"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chambres et suites",
+                "Rooms and suites",
+                "الغرف والأجنحة",
+                "Habitaciones y suites"
+              ],
+              "text": [
+                "L’hôtel présente plusieurs catégories de chambres et suites, dont des catégories avec vue piscine ou terrasse et jacuzzi privatifs. Les équipements dépendent du type de logement.",
+                "The hotel lists multiple room and suite categories, including options with pool views or a private terrace and jacuzzi. Amenities depend on the accommodation type.",
+                "يعرض الفندق فئات متعددة من الغرف والأجنحة، منها خيارات تطل على المسبح أو تضم تراساً وجاكوزياً خاصين. تختلف التجهيزات حسب نوع الإقامة.",
+                "El hotel presenta distintas categorías de habitaciones y suites, incluidas opciones con vistas a la piscina o terraza y jacuzzi privados. El equipamiento depende del alojamiento."
+              ]
+            },
+            {
+              "title": [
+                "Trois propositions culinaires",
+                "Dining choices",
+                "خيارات تناول الطعام",
+                "Opciones gastronómicas"
+              ],
+              "text": [
+                "Le restaurant principal sert les buffets du petit-déjeuner et du soir. La Coupole propose pizzas au feu de bois, pâtes et grillades ; OKA Sushi présente des spécialités japonaises.",
+                "The main restaurant serves breakfast and evening buffets. La Coupole offers wood-fired pizza, pasta and grilled dishes; OKA Sushi serves Japanese specialties.",
+                "يقدم المطعم الرئيسي بوفيه الفطور والمساء. يقدم La Coupole البيتزا المطهية بالحطب والمعكرونة والمشاوي؛ ويقدم OKA Sushi تخصصات يابانية.",
+                "El restaurante principal ofrece bufés de desayuno y de noche. La Coupole sirve pizzas al horno de leña, pasta y parrilla; OKA Sushi presenta especialidades japonesas."
+              ]
+            },
+            {
+              "title": [
+                "Ô Diwane Spa",
+                "Ô Diwane Spa",
+                "Ô Diwane Spa",
+                "Ô Diwane Spa"
+              ],
+              "text": [
+                "Le spa dispose de cabines de hammam individuelles, de cabines de soins et massages et d’un espace de détente.",
+                "The spa has private hammam cabins, treatment and massage rooms, and a relaxation area.",
+                "يضم السبا كبائن حمام فردية وغرف العناية والتدليك وفضاء للاسترخاء.",
+                "El spa dispone de cabinas individuales de hammam, salas de tratamientos y masajes, y zona de descanso."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Diwane Hotel & Spa est situé au 24 rue Yougoslavie à Guéliz. L’établissement réunit chambres et suites, piscine, plusieurs restaurants et un espace de spa, dans un ensemble qui associe des éléments de décoration marocaine et des équipements contemporains.",
+      "Diwane Hotel & Spa is at 24 Rue Yougoslavie in Guéliz. It offers rooms and suites, a swimming pool, several restaurants and spa facilities in a setting combining Moroccan decorative elements and contemporary amenities.",
+      "يقع ديوان هوتيل آند سبا في 24 زنقة يوغوسلافيا بجليز. يجمع الغرف والأجنحة والمسبح وعدة مطاعم وفضاء للسبا، بديكور يجمع عناصر مغربية وتجهيزات معاصرة.",
+      "Diwane Hotel & Spa se encuentra en el 24 de la rue Yougoslavie de Guéliz. Ofrece habitaciones y suites, piscina, varios restaurantes y spa, en un conjunto que combina decoración marroquí e instalaciones contemporáneas."
+    ]
   },
   {
     "name": "Bab Hotel",

@@ -7,12 +7,16 @@
       "sourceUrls": [
         "https://restaurantchezfatima.com/",
         "https://restaurantchezfatima.com/menu/",
-        "https://www.origamimi.com/2025/10/29/le-bon-plan-du-mois-chez-fatima/"
+        "https://www.origamimi.com/2025/10/29/le-bon-plan-du-mois-chez-fatima/",
+        "https://restaurantchezfatima.com/wp-content/uploads/2026/07/Menu-Chez-Fatima-Montage-Fr-View-images-1-scaled.jpg",
+        "https://restaurantchezfatima.com/reservation/"
       ],
       "status": "audited",
       "gaps": [
-        "Current reservation policy not independently reconciled; no promise of reservations."
-      ]
+        "Current reservation policy not independently reconciled; no promise of reservations.",
+        "Official menu image reviewed; no prices or menu copied wholesale."
+      ],
+      "reviewed": "2026-12-27"
     },
     {
       "name": "Azalai urban souk",
@@ -21,12 +25,16 @@
         "https://azalaiurbansouk.com/",
         "https://azalaiurbansouk.com/menu.php",
         "https://azalaiurbansouk.com/contact.php",
-        "https://azalaiurbansouk.com/chef.php"
+        "https://azalaiurbansouk.com/chef.php",
+        "https://azalaiurbansouk.com/menu.php?lang=fr",
+        "https://azalaiurbansouk.com/fz-chef/"
       ],
       "status": "audited",
       "gaps": [
-        "Exact map pin not independently verified."
-      ]
+        "Exact map pin not independently verified.",
+        "No menu prices, accolades or unsupported dietary guarantees."
+      ],
+      "reviewed": "2026-12-27"
     },
     {
       "name": "Beldi Fusion Kitchen Guéliz",
@@ -34,12 +42,15 @@
       "sourceUrls": [
         "https://order.beldifusionkitchen.ma/",
         "https://www.madein.city/marrakech/fr/places/beldi-fusion-kitchen-gueliz-iwl71d04c39nkcigtanbga6p/",
-        "https://fliphtml5.com/nwacx/hqkp/2025_BFK_Gue%CC%81liz_v16_-_quantite%CC%81_x_100/"
+        "https://fliphtml5.com/nwacx/hqkp/2025_BFK_Gue%CC%81liz_v16_-_quantite%CC%81_x_100/",
+        "https://order.beldifusionkitchen.ma/marrakech/bfk-marrakech/store"
       ],
       "status": "audited",
       "gaps": [
-        "Official order site covers Marrakech chain; its WhatsApp hours are not branch opening hours. Branch hours remain indicative."
-      ]
+        "Official order site covers Marrakech chain; its WhatsApp hours are not branch opening hours. Branch hours remain indicative.",
+        "No delivery guarantees, play-area access rules or hours not explicitly verified."
+      ],
+      "reviewed": "2026-12-27"
     },
     {
       "name": "Al Fassia Guéliz",
@@ -49,12 +60,15 @@
         "https://alfassia.com/fr/al-fassia-gueliz/",
         "https://alfassia.com/restaurant-booking/",
         "https://alfassia.com/fr/contactez-nous/",
-        "https://alfassia.com/fr/nos-restaurants/"
+        "https://alfassia.com/fr/nos-restaurants/",
+        "https://alfassia.com/fr/reservez-restaurant/"
       ],
       "status": "audited",
       "gaps": [
-        "Official booking page specifically says Tuesday weekly closure despite broad daily-opening wording; honor specific closure."
-      ]
+        "Official booking page specifically says Tuesday weekly closure despite broad daily-opening wording; honor specific closure.",
+        "No guarantee of availability or current dish prices; Tuesday weekly closure explicitly confirmed by official booking page."
+      ],
+      "reviewed": "2026-12-27"
     },
     {
       "name": "La Môme Marrakech",
@@ -62,12 +76,16 @@
       "sourceUrls": [
         "https://lamomemarrakech.com/fr/restaurant/",
         "https://lamomemarrakech.com/fr/contacts/",
-        "https://lamomemarrakech.com/en/menu/"
+        "https://lamomemarrakech.com/en/menu/",
+        "https://lamomemarrakech.com/fr/apropos/",
+        "https://lamomemarrakech.com/fr/menu/"
       ],
       "status": "audited",
       "gaps": [
-        "Official site confirms opens seven days, dinner starts 18:30; full opening/closing times only indicative. No verified branch email; ignore template placeholder."
-      ]
+        "Official site confirms opens seven days, dinner starts 18:30; full opening/closing times only indicative. No verified branch email; ignore template placeholder.",
+        "No menu prices or performance guarantees."
+      ],
+      "reviewed": "2026-12-27"
     },
     {
       "name": "L'Ô à la Bouche",
@@ -80,8 +98,10 @@
       ],
       "status": "audited",
       "gaps": [
-        "Official opening hours corrected from 15:00 to 16:00 lunch closing; phone from existing listing not repeated by official text."
-      ]
+        "Official opening hours corrected from 15:00 to 16:00 lunch closing; phone from existing listing not repeated by official text.",
+        "No menu prices, specific current event or guarantee."
+      ],
+      "reviewed": "2026-12-27"
     },
     {
       "name": "Grand Café de la Poste",
@@ -95,9 +115,10 @@
         "https://www.gaultmillau.ma/fr/restaurant/le-grand-cafe-de-la-poste"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Hours 09:00–01:00 corroborated by Gault&Millau and claimed Tripadvisor listing, not explicit on official website: retain indicative status. Named concert listings published by venue are past; do not present a dated concert as upcoming. Wi-Fi and device charging are offered; do not infer laptop-work policy or a guaranteed gluten-free kitchen."
+        "Hours 09:00–01:00 corroborated by Gault&Millau and claimed Tripadvisor listing, not explicit on official website: retain indicative status. Named concert listings published by venue are past; do not present a dated concert as upcoming. Wi-Fi and device charging are offered; do not infer laptop-work policy or a guaranteed gluten-free kitchen.",
+        "No prices, exact music schedules, deposit or allergen guarantees."
       ]
     },
     {
@@ -209,12 +230,14 @@
       "slug": "ladresse-gueliz",
       "sourceUrls": [
         "https://groupe-ladresse.com/restaurants/gueliz/",
-        "https://groupe-ladresse.com/contact/"
+        "https://groupe-ladresse.com/contact/",
+        "https://groupe-ladresse.com/restaurants/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Group site lists 07:00–01:00 opening hours; kitchen service may differ. No Wi-Fi/laptop/terrace confirmed; don't claim."
+        "Group site lists 07:00–01:00 opening hours; kitchen service may differ. No Wi-Fi/laptop/terrace confirmed; don't claim.",
+        "Branch-specific detailed item list not available; avoid invented dish examples."
       ]
     },
     {
@@ -222,12 +245,16 @@
       "slug": "mizaan",
       "sourceUrls": [
         "https://www.mizaan-marrakech.com/",
-        "https://www.mizaan-marrakech.com/contact"
+        "https://www.mizaan-marrakech.com/contact",
+        "https://www.mizaan-marrakech.com/about",
+        "https://www.mizaan-marrakech.com/menu",
+        "https://www.mizaan-marrakech.com/lunch"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Menu items displayed in official photos may vary; cite cuisine, not guaranteed specific dish. No price or seating guarantee."
+        "Menu items displayed in official photos may vary; cite cuisine, not guaranteed specific dish. No price or seating guarantee.",
+        "No prices, exact dish availability, guarantees of allergen-free preparation or live entertainment schedule."
       ]
     },
     {
@@ -240,9 +267,10 @@
         "https://www.azarmarrakech.com/en/reservation"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Regular minimum age 5; NYE separate minimum 14. Separate NYE event not permanent profile fact; distinguish two different seating windows (reservation calendar is authoritative for exact time). No guaranteed birthday or special table."
+        "Regular minimum age 5; NYE separate minimum 14. Separate NYE event not permanent profile fact; distinguish two different seating windows (reservation calendar is authoritative for exact time). No guaranteed birthday or special table.",
+        "No prices, temporary event availability or age policy inferred from one occasion."
       ]
     },
     {
@@ -254,9 +282,10 @@
         "https://monquotidien.ma/sans-gluten"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Gluten-free product catalogue confirms availability category, not celiac-safe preparation. Do not promise stock in branch or internet ordering: official home page says online shop in development. Catering described at group level."
+        "Gluten-free product catalogue confirms availability category, not celiac-safe preparation. Do not promise stock in branch or internet ordering: official home page says online shop in development. Catering described at group level.",
+        "No celiac-safe claims or guarantees of stock, delivery, price."
       ]
     },
     {
@@ -267,9 +296,10 @@
         "https://www.instagram.com/amandinemarrakech/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official site publishes one schedule per boutique without listing specific weekdays; existing weekly hours corroborate same opening every day but retain note that public holidays may differ. Shared telephone, no distinct phone confirmed. No branch-specific menu or availability guaranteed; precise product list and seating capacity not verified."
+        "Official site publishes one schedule per boutique without listing specific weekdays; existing weekly hours corroborate same opening every day but retain note that public holidays may differ. Shared telephone, no distinct phone confirmed. No branch-specific menu or availability guaranteed; precise product list and seating capacity not verified.",
+        "Official site confirms shops, shop hours, pastry and tea room; no detailed current inventory or prices."
       ]
     },
     {
@@ -525,12 +555,15 @@
         "https://www.starshotelmarrakech.com/",
         "https://www.starshotelmarrakech.com/contact/",
         "https://www.starshotelmarrakech.com/chambres/",
-        "https://www.starshotelmarrakech.com/spa/"
+        "https://www.starshotelmarrakech.com/spa/",
+        "https://www.starshotelmarrakech.com/piscine/",
+        "https://www.starshotelmarrakech.com/restaurant/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Rooftop pool closure officially 1 Dec 2026–31 Jan 2027, recheck before indicating reopening; Hi Five not yet open; exact spa access/price depends on booking; adapted rooms on request."
+        "Rooftop pool closure officially 1 Dec 2026–31 Jan 2027, recheck before indicating reopening; Hi Five not yet open; exact spa access/price depends on booking; adapted rooms on request.",
+        "Rooftop pool construction closure through Jan 31, 2027 explicitly confirmed; Hi Five not yet open. No prices or availability guarantee."
       ]
     },
     {
@@ -543,9 +576,10 @@
         "https://diwane-hotel.com/spa"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Hotel check-in/out not confirmed by operator; no inferred pool or spa access for nonresidents."
+        "Hotel check-in/out not confirmed by operator; no inferred pool or spa access for nonresidents.",
+        "No prices, exact current room inventory or guarantees."
       ]
     },
     {
@@ -663,9 +697,10 @@
         "https://www.visitmarrakech.com/fr/restaurants/bagatelle"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Menu image prices not independently transcribed; seating availability is not guaranteed."
+        "Menu image prices not independently transcribed; seating availability is not guaranteed.",
+        "No specific seasonal dish or price assumptions."
       ]
     },
     {
@@ -677,9 +712,10 @@
         "https://dome.mit.edu/entities/picture/9321830f-e2ac-4f01-adbd-fbc2c25cdf2c"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No standalone official website found; operator-managed Tripadvisor profile confirms current relaunch, but telephone not independently reverified."
+        "No standalone official website found; operator-managed Tripadvisor profile confirms current relaunch, but telephone not independently reverified.",
+        "No verified first-party menu source in this review; existing historical and practical data not expanded."
       ]
     },
     {
@@ -688,12 +724,14 @@
       "sourceUrls": [
         "https://www.amalnonprofit.org/fr/gueliz.html",
         "https://www.amalnonprofit.org/contact.html",
-        "https://www.amalnonprofit.org/fr/experience.html"
+        "https://www.amalnonprofit.org/fr/experience.html",
+        "https://www.amalnonprofit.org/about.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Current seasonal dish selection changes; cooking classes are at Targa, not guaranteed at Guéliz."
+        "Current seasonal dish selection changes; cooking classes are at Targa, not guaranteed at Guéliz.",
+        "No menu prices or exact training revenue claims beyond organization description."
       ]
     },
     {
@@ -705,9 +743,10 @@
         "https://ya-habbibi.com/about.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Coworking access conditions, prices, hours and number of seats not stated; exact brunch times unconfirmed."
+        "Coworking access conditions, prices, hours and number of seats not stated; exact brunch times unconfirmed.",
+        "No current prices, access fees or private booking guarantees."
       ]
     },
     {
@@ -717,12 +756,14 @@
         "https://penseemarrakech.com/",
         "https://penseemarrakech.com/questions-frequentes/",
         "https://penseemarrakech.com/contact/",
-        "https://penseemarrakech.com/nos-buffets/"
+        "https://penseemarrakech.com/nos-buffets/",
+        "https://penseemarrakech.com/menu/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Published offers may change; link current menu; group tables not fully private rooms, no guaranteed parking."
+        "Published offers may change; link current menu; group tables not fully private rooms, no guaranteed parking.",
+        "No current prices or allergen guarantees. Preserve explicit nonalcoholic and halal statement as operator-described."
       ]
     },
     {
