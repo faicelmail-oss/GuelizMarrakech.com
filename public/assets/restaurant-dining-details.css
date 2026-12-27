@@ -1,0 +1,38 @@
+/* Guéliz restaurant information: refined editorial typesetting, not generic cards. */
+main.wrap.conventional .restaurant-dining{padding:27px 0 25px;min-width:0}
+main.wrap.conventional .restaurant-dining h2{color:#20292b;font-size:21px;font-weight:700;line-height:1.35;margin:0}
+main.wrap.conventional .dining-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:17px}
+main.wrap.conventional .dining-date{font-size:12px;font-weight:550;color:#687274;line-height:1.35}
+main.wrap.conventional .dining-dishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;list-style:none;padding:0;margin:0;border-top:1px solid #d5dad9}
+main.wrap.conventional .dining-dish{padding:14px 0 15px;border-bottom:1px solid #e2e6e5;min-width:0;break-inside:avoid}
+main.wrap.conventional .dining-dish-name{font-size:15px;font-weight:700;line-height:1.4;color:#20292b;margin:0 0 4px;overflow-wrap:anywhere}
+main.wrap.conventional .dining-dish p{font-size:13.5px;line-height:1.6;margin:0;color:#465253;overflow-wrap:anywhere;max-width:48ch}
+main.wrap.conventional .dining-diet{display:inline-block;font-size:11px;font-weight:650;line-height:1.4;color:#494f50;border:1px solid #d5dad9;padding:2px 6px;margin:6px 6px 0 0;border-radius:2px}
+main.wrap.conventional .dining-links{display:flex;flex-wrap:wrap;column-gap:0;row-gap:8px;align-items:center;margin-top:15px}
+main.wrap.conventional .dining-links a{font-size:13px;font-weight:700;color:#293d4d;text-decoration:underline;text-underline-offset:3px;line-height:1.45;padding-inline:14px;border-inline-start:1px solid #d5dad9}
+main.wrap.conventional .dining-links a:first-child{padding-inline-start:0;border-inline-start:0}
+main.wrap.conventional .dining-practical h2{margin-bottom:16px}
+main.wrap.conventional .dining-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0;margin:0;column-gap:28px;border-top:1px solid #d5dad9}
+main.wrap.conventional .dining-fact{padding:12px 0 13px;border-bottom:1px solid #e2e6e5;min-width:0;break-inside:avoid}
+main.wrap.conventional .dining-fact dt{color:#334447;font-size:12px;font-weight:700;line-height:1.4;margin:0 0 4px}
+main.wrap.conventional .dining-fact dd{color:#394548;font-size:14px;font-weight:400;line-height:1.5;margin:0;overflow-wrap:anywhere}
+main.wrap.conventional .dining-fact:nth-last-child(-n+2){border-bottom:0}
+main.wrap.conventional .dining-fact:nth-last-child(2):nth-child(even){border-bottom:1px solid #e2e6e5}
+html[dir=rtl] main.wrap.conventional .restaurant-dining h2{font-size:22px}
+html[dir=rtl] main.wrap.conventional .dining-dish-name{font-size:16px}
+html[dir=rtl] main.wrap.conventional .dining-dish p,html[dir=rtl] main.wrap.conventional .dining-fact dd{font-size:15px;line-height:1.65}
+@media(max-width:680px){
+ main.wrap.conventional .restaurant-dining{padding:22px 0 21px}
+ main.wrap.conventional .restaurant-dining h2{font-size:20px}
+ main.wrap.conventional .dining-heading{gap:4px 12px;margin-bottom:12px}
+ main.wrap.conventional .dining-dishes{grid-template-columns:minmax(0,1fr)}
+ main.wrap.conventional .dining-dish{padding:12px 0}
+ main.wrap.conventional .dining-dish-name{font-size:15px}
+ main.wrap.conventional .dining-dish p{font-size:13.5px;line-height:1.55}
+ main.wrap.conventional .dining-facts{grid-template-columns:minmax(0,1fr)}
+ main.wrap.conventional .dining-fact{display:grid;grid-template-columns:minmax(88px,33%) minmax(0,1fr);column-gap:12px;align-items:baseline;padding:11px 0}
+ main.wrap.conventional .dining-fact dt{font-size:12px;margin:0}
+ main.wrap.conventional .dining-fact dd{font-size:13.5px;line-height:1.55}
+ main.wrap.conventional .dining-fact:nth-last-child(2){border-bottom:1px solid #e2e6e5}
+ main.wrap.conventional .dining-links a{font-size:12px;padding-inline:10px}
+}

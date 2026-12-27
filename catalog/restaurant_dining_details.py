@@ -1,6 +1,4 @@
-"""Verified, localized restaurant food examples and visit facts.
-No imported review ratings, external review copies, prices or inferred diet labels.
-"""
+"""Category-specific dining information, rendered from verified localized records."""
 from pathlib import Path
 from html import escape
 from datetime import date
@@ -8,66 +6,100 @@ import json,re
 from urllib.parse import urlsplit
 P=Path(__file__).with_name('restaurant-dining-details.json')
 DATA=json.loads(P.read_text())
-TITLES=['Quelques plats à la carte','Selected dishes','مختارات من الأطباق','Algunos platos de la carta']
-VISIT=['Pour préparer votre visite','Planning your visit','معلومات قبل الزيارة','Antes de tu visita']
+TITLES=['À la carte','On the menu','من قائمة الطعام','En la carta']
+EXAMPLES=['Plats servis précédemment','Previously served dishes','أطباق قُدّمت سابقًا','Platos servidos anteriormente']
+VISIT=['Informations pratiques','Dining information','معلومات عملية','Información práctica']
 MONTHS=[['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],['January','February','March','April','May','June','July','August','September','October','November','December'],['يناير','فبراير','مارس','أبريل','ماي','يونيو','يوليوز','غشت','شتنبر','أكتوبر','نونبر','دجنبر'],['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']]
-def stamp(v,j):
- d=date.fromisoformat(v)
- f=[f'{d.day} {MONTHS[j][d.month-1]} {d.year}',f'{MONTHS[j][d.month-1]} {d.day}, {d.year}',f'{d.day} {MONTHS[j][d.month-1]} {d.year}',f'{d.day} de {MONTHS[j][d.month-1]} de {d.year}']
- return f[j]
+DIETS={'VegetarianDiet':['Végétarien','Vegetarian','نباتي','Vegetariano'],'VeganDiet':['Végan','Vegan','نباتي صرف','Vegano'],'GlutenFreeDiet':['Sans gluten','Gluten-free','خالٍ من الغلوتين','Sin gluten']}
 def localized(v):
  return isinstance(v,list) and len(v)==4 and all(isinstance(x,str) and x.strip() for x in v)
+def https(v):
+ u=urlsplit(v);return u.scheme=='https' and u.hostname and not u.username
 def validate(r):
  date.fromisoformat(r['checked'])
  if r.get('menuDate'):date.fromisoformat(r['menuDate'])
- if r.get('menuUrl'):
-  u=urlsplit(r['menuUrl']);assert u.scheme=='https' and u.hostname and not u.username
+ if r.get('menuUrl'):assert https(r['menuUrl'])
+ if r.get('menuYear'):assert 1900<=r['menuYear']<=date.fromisoformat(r['checked']).year
  items=r.get('dishes',[]);assert 0<len(items)<=8
- for x in items:assert localized(x['name']) and localized(x['description'])
+ for x in items:
+  assert localized(x['name']) and localized(x['description'])
+  assert all(t in DIETS for t in x.get('diet',[]))
  for x in r.get('visit',[]):
   assert localized(x['label']) and localized(x['text']) and x['basis'] in ('operator','recurring','uncertain')
   if 'feature' in x:
    assert x['basis']=='operator' and localized(x['feature']) and isinstance(x.get('value'),bool)
- assert r.get('sources') and all(urlsplit(s).scheme=='https' for s in r['sources'])
+ for x in r.get('links',[]):assert localized(x['label']) and https(x['url'])
+ assert r.get('sources') and all(https(s) for s in r['sources'])
  return r
 def has(d):return d.get('slug') in DATA
 def note(r,j):
- t=stamp(r['checked'],j)
- if r.get('menuDate'):
-  m=stamp(r['menuDate'],j)
-  return [f'Sélection de la carte publiée le {m}, consultée le {t}. Les plats peuvent évoluer.',f'Examples from the menu dated {m}, checked {t}. Dishes may change.',f'مختارات من القائمة المؤرخة في {m}، تمت مراجعتها في {t}. قد تتغيّر الأطباق.',f'Selección de la carta del {m}, consultada el {t}. Los platos pueden cambiar.'][j]
- return [f'Sélection de la carte consultée le {t}. Les plats peuvent évoluer.',f'Examples from the menu checked {t}. Dishes may change.',f'مختارات من القائمة التي تمت مراجعتها في {t}. قد تتغيّر الأطباق.',f'Selección de la carta consultada el {t}. Los platos pueden cambiar.'][j]
+ if r.get('sourceKind')=='reported':
+  return ['La carte peut évoluer','Current menu may differ','قد تتغير القائمة','La carta puede variar'][j]
+ if r.get('menuYear'):
+  y=r['menuYear'];return [f'Carte de {y}',f'{y} menu',f'قائمة {y}',f'Carta de {y}'][j]
+ v=date.fromisoformat(r.get('menuDate') or r['checked'])
+ mon=MONTHS[j][v.month-1];y=v.year
+ return [f'Sélection · {mon} {y}',f'Selection · {mon} {y}',f'مختارات · {mon} {y}',f'Selección · {mon} {y}'][j]
 def apply_schema(node,d,j):
  r=DATA.get(d.get('slug'))
  if not r:return
  validate(r)
- menu={'@type':'Menu','name':TITLES[j],'description':note(r,j),'inLanguage':['fr','en','ar','es'][j],'hasMenuSection':{'@type':'MenuSection','name':TITLES[j],'hasMenuItem':[{'@type':'MenuItem','name':x['name'][j],'description':x['description'][j]} for x in r['dishes']]}}
- if r.get('menuUrl'):menu['url']=r['menuUrl']
- node['hasMenu']=menu
- if r.get('menuUrl'):node['menu']=r['menuUrl']
+ if r.get('sourceKind')!='reported':
+  items=[]
+  for x in r['dishes']:
+   item={'@type':'MenuItem','name':x['name'][j],'description':x['description'][j]}
+   if x.get('diet'):item['suitableForDiet']=['https://schema.org/'+t for t in x['diet']]
+   items.append(item)
+  menu={'@type':'Menu','name':TITLES[j],'description':note(r,j),'inLanguage':['fr','en','ar','es'][j],'hasMenuSection':{'@type':'MenuSection','name':TITLES[j],'hasMenuItem':items}}
+  if r.get('menuUrl'):menu['url']=r['menuUrl']
+  node['hasMenu']=menu
+  if r.get('menuUrl'):node['menu']=r['menuUrl']
  features=[{'@type':'LocationFeatureSpecification','name':x['feature'][j],'value':x['value']} for x in r.get('visit',[]) if 'feature' in x]
  if features:
   existing=node.get('amenityFeature',[])
   if not isinstance(existing,list):existing=[existing]
-  node['amenityFeature']=existing+features
+  node['amenityFeature']=existing+[x for x in features if x not in existing]
+def remove_id(s,id):
+ return re.sub(r'<section\b[^>]*id="'+re.escape(id)+r'"[^>]*>.*?</section>','',s,count=1,flags=re.S)
 def render(s,d,j):
  r=DATA.get(d.get('slug'))
  if not r:return s
  validate(r)
- if 'id="selected-dishes"' in s:return s
- dishes=''.join(f'<article class="restaurant-menu-row no-document"><div class="restaurant-menu-copy"><h3>{escape(x["name"][j])}</h3><p>{escape(x["description"][j])}</p></div></article>' for x in r['dishes'])
- body=f'<section class="information-section restaurant-menus" id="selected-dishes"><h2>{TITLES[j]}</h2><p class="description">{escape(note(r,j))}</p><div class="restaurant-menu-list">{dishes}</div></section>'
- if r.get('visit'):
-  rows=''.join(f'<div><dt>{escape(x["label"][j])}</dt><dd>{escape(x["text"][j])}</dd></div>' for x in r['visit'])
-  body+=f'<section class="information-section restaurant-menus" id="dining-visit"><h2>{VISIT[j]}</h2><dl class="restaurant-visit-facts">{rows}</dl></section>'
- m=re.search(r'<section\b[^>]*id="about"[^>]*>.*?</section>',s,re.S)
- assert m,'Missing About section '+d.get('slug','')
+ if 'data-dining-layout="2"' in s:return s
+ title=(EXAMPLES if r.get('sourceKind')=='reported' else TITLES)[j]
+ # The compact menu and practical panels replace the earlier duplicated,
+ # sprawling restaurant-specific summaries. Never remove other profile sections.
+ for id in ('selected-dishes','dining-visit'):
+  s=remove_id(s,id)
+ if r.get('replacePractical'):
+  s=remove_id(s,'practical')
+  if d.get('slug')=='spicy-asian-kitchen':s=remove_id(s,'editorial-profile-2')
+ else:
+  # For not-yet-migrated practical content, preserve the original.
+  s=re.sub(r'(<section\b[^>]*?)id="practical"',r'\1id="original-practical"',s,count=1)
+ if r.get('sourceKind')!='reported':
+  s=remove_id(s,'products-menu')
+  # Remove detached menu-specific question blocks only when explicitly superseded.
+  if r.get('replacePractical'):s=remove_id(s,'visit-questions')
+ dishes=[]
+ for x in r['dishes']:
+  diets=''.join(f'<span class="dining-diet">{escape(DIETS[t][j])}</span>' for t in x.get('diet',[]))
+  dishes.append(f'<li class="dining-dish"><div class="dining-dish-name">{escape(x["name"][j])}</div><p>{escape(x["description"][j])}</p>{diets}</li>')
+ links=''.join(f'<a href="{escape(x["url"],quote=True)}" target="_blank" rel="noopener noreferrer">{escape(x["label"][j])}</a>' for x in r.get('links',[]))
+ body=f'<section class="information-section restaurant-dining dining-menu" id="selected-dishes" data-dining-layout="2"><div class="dining-heading"><h2>{escape(title)}</h2><span class="dining-date">{escape(note(r,j))}</span></div><ul class="dining-dishes">{"".join(dishes)}</ul>'
+ if links:body+=f'<div class="dining-links">{links}</div>'
+ body+='</section>'
+ facts=''.join(f'<div class="dining-fact"><dt>{escape(x["label"][j])}</dt><dd>{escape(x["text"][j])}</dd></div>' for x in r.get('visit',[]))
+ body+=f'<section class="information-section restaurant-dining dining-practical" id="practical"><h2>{VISIT[j]}</h2><dl class="dining-facts">{facts}</dl></section>'
+ m=re.search(r'<section\b[^>]*id="about"[^>]*>.*?</section>',s,re.S);assert m,'Missing About section '+d.get('slug','')
  s=s[:m.end()]+body+s[m.end():]
  def nav(m):
-  t=m[0]; a=re.search(r'<a href="#about">.*?</a>',t,re.S)
+  t=m[0]
+  t=re.sub(r'<a href="#(?:selected-dishes|practical|products-menu|visit-questions)">.*?</a>','',t,flags=re.S)
+  a=re.search(r'<a href="#about">.*?</a>',t,re.S)
   if not a:return t
-  return t[:a.end()]+f'<a href="#selected-dishes">{TITLES[j]}</a>'+t[a.end():]
+  return t[:a.end()]+f'<a href="#selected-dishes">{escape(title)}</a><a href="#practical">{VISIT[j]}</a>'+t[a.end():]
  s=re.sub(r'<nav class="section-nav"[^>]*>.*?</nav>',nav,s,count=1,flags=re.S)
- css='<link rel="stylesheet" href="/assets/editorial-profile.css">'
- if 'editorial-profile.css' not in s:s=s.replace('</head>',css+'</head>',1)
+ css='<link rel="stylesheet" href="/assets/restaurant-dining-details.css?v=2">'
+ if 'restaurant-dining-details.css' not in s:s=s.replace('</head>',css+'</head>',1)
  return s
