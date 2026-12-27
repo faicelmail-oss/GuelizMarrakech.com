@@ -1733,106 +1733,153 @@
     "atelier-bebe-sante": {
       "sources": [
         "https://atelierbebesante.com/pages/contact",
-        "https://atelierbebesante.com/pages/notre-boutique"
+        "https://atelierbebesante.com/pages/notre-boutique",
+        "https://atelierbebesante.com/collections/sorties",
+        "https://atelierbebesante.com/collections/poussettes",
+        "https://atelierbebesante.com/collections/sieges-auto",
+        "https://atelierbebesante.com/products/coussin-dallaitement-et-de-maternite-doomoo-buddy-classic-grey"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityGaps": "No medical advice, claims about equipment safety or compatibility, stock guarantee, prices, return or delivery promises.",
+      "qualityReviewed": "2026-12-27"
     },
     "intensite-nomade": {
       "sources": [
         "https://intensite-nomade.com/contact/",
         "https://www.frommers.com/destinations/marrakech/shopping/intensit-nomade/",
-        "https://www.africabizinfo.com/fr-MA/intensit%C3%A9-nomade-05244-31333"
+        "https://www.africabizinfo.com/fr-MA/intensit%C3%A9-nomade-05244-31333",
+        "https://intensite-nomade.com/",
+        "https://www.theguardian.com/travel/2006/jul/08/marrakech.morocco.hotels",
+        "https://www.vogue.com/article/destination-of-the-month-marrakech"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityGaps": "No verified store schedule, current tailoring service, product stock, maker-origin or prices. Historical 2006 date documents address, not necessarily founding date.",
+      "qualityReviewed": "2026-12-27"
     },
     "maroc-telecom-menara-mall": {
       "sources": [
         "https://menaramall.com/shops/maroc-telecom",
-        "https://menaramall.com/services"
+        "https://menaramall.com/services",
+        "https://www.menaramall.com/en/shops/maroc-telecom",
+        "https://www.iam.ma/ou-nous-trouver"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6186366,
         -8.0092535
       ],
-      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance"
+      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance",
+      "qualityReviewed": "2026-12-27",
+      "qualityEvidenceLimited": true,
+      "qualityGaps": "Mall operator confirms physical telecom branch, no branch service list. Carrier locator is general, not independently confirmed for exact branch. No SIM/eSIM, payment, account change, repair, language or foreign passport claims; no carrier rates. Existing information sufficient until direct branch evidence appears."
     },
     "beroptic-menara-mall": {
       "sources": [
-        "https://menaramall.com/shops/beroptic"
+        "https://menaramall.com/shops/beroptic",
+        "https://www.menaramall.com/en/shops/beroptic"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6186366,
         -8.0092535
       ],
-      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance"
+      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance",
+      "qualityReviewed": "2026-12-27",
+      "qualityEvidenceLimited": true,
+      "qualityGaps": "Mall operator confirms prescription eyewear, sunglasses and frame guidance; no direct confirmation of repair, contact lenses, eye exams, lens types, turnaround, floor or telephone. Third-party social mirror is insufficient for those extra details. Existing short listing should not be padded."
     },
     "lc-waikiki-menara-mall": {
       "sources": [
-        "https://www.menaramall.com/shops/lc-waikiki"
+        "https://www.menaramall.com/shops/lc-waikiki",
+        "https://www.menaramall.com/en/shops/lc-waikiki",
+        "https://corporate.lcwaikiki.com/en-US/Store-Detail?VID=MA20"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6186366,
         -8.0092535
       ],
-      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance"
+      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance",
+      "qualityReviewed": "2026-12-27",
+      "qualityEvidenceLimited": true,
+      "qualityGaps": "Mall operator confirms the branch and family clothing only. Brand locator MA20 is a distinct Marjane Menara Square branch; no branch-specific stock, phone, floor, fitting facilities, size range, return terms, or independently confirmed hours. Existing short coverage is proportionate; no fabricated expansion."
     },
     "mi-aicha-restaurant": {
       "sources": [
         "https://miaicha.com/",
-        "https://www.annuaire-gratuit.ma/restaurants/mi-aicha-restaurant-s259300.html"
+        "https://www.annuaire-gratuit.ma/restaurants/mi-aicha-restaurant-s259300.html",
+        "https://miaicha.com/la-carte/",
+        "https://miaicha.com/notre-histoire/",
+        "https://miaicha.com/evenements-groupes/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6307933,
         -8.0041036
       ],
-      "geo": "https://www.annuaire-gratuit.ma/restaurants/mi-aicha-restaurant-s259300.html"
+      "geo": "https://www.annuaire-gratuit.ma/restaurants/mi-aicha-restaurant-s259300.html",
+      "qualityGaps": "No volatile prices, delivery terms, guarantee of dish availability or allergy/vegan status.",
+      "qualityReviewed": "2026-12-27"
     },
     "le-cercle-billard-coffee": {
       "sources": [
         "https://lecerclemarrakech.com/",
-        "https://morocco.worldplaces.me/places-in-marrakesh/41726771-le-cercle-billard-cafe-marrakech.html"
+        "https://morocco.worldplaces.me/places-in-marrakesh/41726771-le-cercle-billard-cafe-marrakech.html",
+        "https://lecerclemarrakech.com/index-fr.html"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6383494,
         -8.0157887
       ],
-      "geo": "https://www.google.com/maps/place/Le+Cercle+Billiard+%26+Coffee/@31.6383539,-8.0183636,17z/data=!4m8!3m7!1s0xdafee907769b667:0xe3a57aee426eaaed!8m2!3d31.6383494!4d-8.0157887!9m1!1b1!16s%2Fg%2F1q5hrnc5d"
+      "geo": "https://www.google.com/maps/place/Le+Cercle+Billiard+%26+Coffee/@31.6383539,-8.0183636,17z/data=!4m8!3m7!1s0xdafee907769b667:0xe3a57aee426eaaed!8m2!3d31.6383494!4d-8.0157887!9m1!1b1!16s%2Fg%2F1q5hrnc5d",
+      "qualityGaps": "No pricing, alcohol, age suitability, game availability or broadcast schedule guarantees.",
+      "qualityReviewed": "2026-12-27"
     },
     "scenti-marrakech": {
       "sources": [
         "https://scentimarrakech.com/fr/pages/contact",
-        "https://mio.travel/p/scenti"
+        "https://mio.travel/p/scenti",
+        "https://scentimarrakech.com/fr/pages/masterclass",
+        "https://scentimarrakech.com/products/masterclass-in-english-2-hours",
+        "https://scentimarrakech.com/fr/products/masterclass-in-english-2-hours"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityGaps": "No booking availability, prices, age policy, accessibility or commercial guarantees.",
+      "qualityReviewed": "2026-12-27"
     },
     "yasalam": {
       "sources": [
         "https://yasalam.ma/pages/our-store",
-        "https://yasalam.store/pages/contact"
+        "https://yasalam.store/pages/contact",
+        "https://yasalam.ma/pages/about-us",
+        "https://yasalam.ma/",
+        "https://yasalam.ma/products/marrakech",
+        "https://yasalam.ma/collections/print-sets/products/corps-a-corps-clairvoyance"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityGaps": "No current stock, guarantees, framing prices, opening hours conflict across provider sites.",
+      "qualityReviewed": "2026-12-27"
     },
     "latelier-architectural": {
       "sources": [
         "https://www.latelier-architectural.com/about",
-        "https://www.latelier-architectural.com/"
+        "https://www.latelier-architectural.com/",
+        "https://www.latelier-architectural.com/services"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityGaps": "No verified current professional registration, fees, dates, completed project status or office opening hours.",
+      "qualityReviewed": "2026-12-27"
     },
     "spicy-asian-kitchen": {
       "sources": [
