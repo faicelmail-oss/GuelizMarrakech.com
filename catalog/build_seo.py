@@ -16,6 +16,7 @@ from locales import T
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
 from retail_profiles import schema as retail_schema, enrich as enrich_retail_profile
+from editorial_profile import enrich as enrich_editorial_profile
 from visitor_profiles import build as build_visitor_profiles
 build_visitor_profiles()
 data=json.loads((ROOT/'catalog/establishments.json').read_text())
@@ -219,6 +220,7 @@ for j in range(4):
    if 'guéliz' in d['address'].casefold() or 'gueliz' in d['address'].casefold():
     business.setdefault('containedInPlace',{'@id':ORIGIN+'/#gueliz'})
    structured(business,d,j)
+   if d.get("editorialProfile",{}).get("about"):business["description"]=d["editorialProfile"]["about"][j]
    offering_schema(business,d,j)
    retail_schema(business,d,j)
   s=setgraph(s,g)
@@ -252,6 +254,7 @@ for j in range(4):
    # Avoid repeated heading/row label (business activity) on these enhanced profiles.
    s=re.sub(r'<h3>([^<]+)</h3>(?=<dl class="detail-list"><div class="detail-row"><dt>\1</dt>)','',s,count=1)
   s=enrich_retail_profile(s,d,j)
+  s=enrich_editorial_profile(s,d,j)
   s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
@@ -696,3 +699,4 @@ for u,a in audit.items():
   x=urllib.parse.urlparse(v).path
   assert x in audit and ORIGIN+u in audit[x].alts.values(),('Hreflang reciprocity',u,v)
 print('SEO build audit passed: all canonicals, titles, descriptions, headings, language alternates, JSON-LD and internal links.')
+

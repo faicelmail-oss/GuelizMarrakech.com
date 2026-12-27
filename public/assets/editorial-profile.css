@@ -1,0 +1,24 @@
+/* Restaurant-specific editorial content: preserve the existing profile shell. */
+main.wrap.conventional .restaurant-overview .description{line-height:1.75;max-width:70ch;margin:0;font-size:16px}
+main.wrap.conventional .restaurant-overview .description+.description{margin-top:13px}
+main.wrap.conventional .restaurant-subhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:3px}
+main.wrap.conventional .restaurant-subhead h2{margin-bottom:0}
+main.wrap.conventional .restaurant-subhead>span{font-size:12px;color:#63706a;font-weight:600;white-space:nowrap}
+main.wrap.conventional .restaurant-menu-list{margin-top:13px;border-top:1px solid #e3e7e4}
+main.wrap.conventional .restaurant-menu-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(112px,145px);gap:22px;align-items:start;padding:17px 0;border-bottom:1px solid #e3e7e4;min-width:0}
+main.wrap.conventional .restaurant-menu-row:last-child{padding-bottom:0;border-bottom:0}
+main.wrap.conventional .restaurant-menu-copy{min-width:0}
+main.wrap.conventional .restaurant-menu-copy h3{margin:0 0 6px;font-size:17px;line-height:1.35;color:#212625;font-weight:700}
+main.wrap.conventional .restaurant-menu-copy p{font-size:15px;line-height:1.7;color:#39433e;margin:0;max-width:67ch;overflow-wrap:anywhere}
+main.wrap.conventional .restaurant-document{font-size:13px;font-weight:700;line-height:1.45;color:#205d54;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:baseline;gap:6px;flex-wrap:wrap;justify-content:flex-end;text-align:end;padding-top:5px}
+main.wrap.conventional .restaurant-document span{font-size:10px;font-weight:650;color:#68746e;letter-spacing:.045em;text-decoration:none}
+main.wrap.conventional .restaurant-document:hover{color:#154b43}
+main.wrap.conventional .restaurant-visit-facts{margin:0;border-top:1px solid #e3e7e4}
+main.wrap.conventional .restaurant-visit-facts>div{display:grid;grid-template-columns:minmax(126px,32%) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #e3e7e4}
+main.wrap.conventional .restaurant-visit-facts>div:last-child{border-bottom:0;padding-bottom:0}
+main.wrap.conventional .restaurant-visit-facts dt{color:#232a26;font-weight:700;font-size:14px;line-height:1.5;margin:0}
+main.wrap.conventional .restaurant-visit-facts dd{margin:0;color:#39433e;font-size:14px;line-height:1.65;overflow-wrap:anywhere;min-width:0}
+main.wrap.conventional .restaurant-visit-facts dd a{font-weight:650;color:#205d54;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){main.wrap.conventional .restaurant-overview .description{font-size:15px;line-height:1.7}main.wrap.conventional .restaurant-menu-row{grid-template-columns:1fr;gap:8px;padding:15px 0}main.wrap.conventional .restaurant-document{justify-content:flex-start;text-align:start;padding-top:0;font-size:13px}main.wrap.conventional .restaurant-menu-copy h3{font-size:16px}main.wrap.conventional .restaurant-menu-copy p{font-size:14px;line-height:1.68}main.wrap.conventional .restaurant-visit-facts>div{grid-template-columns:1fr;gap:5px;padding:13px 0}main.wrap.conventional .restaurant-visit-facts dd{font-size:14px;line-height:1.6}}
+main.wrap.conventional .restaurant-menu-row.no-document{grid-template-columns:minmax(0,1fr)}
+main.wrap.conventional .restaurant-visit-facts dd a span{font-size:10px;font-weight:650;margin-inline-start:5px;color:#68746e}
