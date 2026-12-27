@@ -4320,6 +4320,77 @@
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": []
+    },
+    {
+      "name": "Lacoste Carré Eden",
+      "slug": "lacoste-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/lacoste/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/4-lacoste-homme"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Published closing hours differ; precise unit coordinates not confirmed."
+      ]
+    },
+    {
+      "name": "GANT Carré Eden",
+      "slug": "gant-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/gant/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/5-gant-homme"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Published hours conflict; use branch contact."
+      ]
+    },
+    {
+      "name": "Step In Carré Eden",
+      "slug": "step-in-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/stepin/",
+        "https://safari.ma/stores",
+        "https://mapcarta.com/fr/W1265771974"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No individual shop coordinate or independently consistent hours; use center location."
+      ]
+    },
+    {
+      "name": "HUGO M Avenue",
+      "slug": "hugo-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/shopping-lifestyle/hugo/",
+        "https://www.hugoboss.com/us/hugo-store-2-avenue-de-la-m-nara-marrakech/",
+        "https://safari.ma/stores"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Opening times conflict 09:30 vs 10:00; omit precise hours."
+      ]
+    },
+    {
+      "name": "Maison Fatim M Avenue",
+      "slug": "maison-fatim-m-avenue",
+      "sourceUrls": [
+        "https://maisonfatim.com/contact",
+        "https://maisonfatim.com/caftan",
+        "https://m-avenue.ma/shopping-lifestyle/fatim-haute-couture/",
+        "https://maisonfatim.com/rendez-vous"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "General brand contact shared across branches; no delivery, pricing or turnaround claims."
+      ]
     }
   ]
 }

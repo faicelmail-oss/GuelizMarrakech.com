@@ -39,7 +39,12 @@
     "norya-ayron-gueliz",
     "gontran-cherrier-m-avenue",
     "latelier-du-clean-m-avenue",
-    "longchamp-m-avenue"
+    "longchamp-m-avenue",
+    "lacoste-carre-eden",
+    "gant-carre-eden",
+    "step-in-carre-eden",
+    "hugo-m-avenue",
+    "maison-fatim-m-avenue"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -704,6 +709,72 @@
         -8.0167539
       ],
       "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
+    },
+    "lacoste-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/lacoste/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/4-lacoste-homme"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+    },
+    "gant-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/gant/",
+        "https://safari.ma/magasins",
+        "https://safari.ma/marque/5-gant-homme"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+    },
+    "step-in-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/stepin/",
+        "https://safari.ma/stores",
+        "https://mapcarta.com/fr/W1265771974"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official Carré Eden listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+    },
+    "hugo-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/shopping-lifestyle/hugo/",
+        "https://www.hugoboss.com/us/hugo-store-2-avenue-de-la-m-nara-marrakech/",
+        "https://safari.ma/stores"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
+    },
+    "maison-fatim-m-avenue": {
+      "sources": [
+        "https://maisonfatim.com/contact",
+        "https://maisonfatim.com/caftan",
+        "https://m-avenue.ma/shopping-lifestyle/fatim-haute-couture/",
+        "https://maisonfatim.com/rendez-vous"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue listing with independently confirmed brand location. Shared verified shopping center point, not surveyed storefront."
     }
   }
 }
