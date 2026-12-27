@@ -2644,9 +2644,10 @@
         "https://www.dhl.com/ma-en/home/express/shipping-and-tracking/shipping.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official locator dynamic response inaccessible to text crawler; exact current named address and branch ID corroborated by Waze and GoAfrica. Phone is listed contact rather than verified direct branch line. AfroRate coordinate source now parked; withhold pin until independent exact marker confirmed. No quoted rates, customs advice or guaranteed delivery times."
+        "Official locator dynamic response inaccessible to text crawler; exact current named address and branch ID corroborated by Waze and GoAfrica. Phone is listed contact rather than verified direct branch line. AfroRate coordinate source now parked; withhold pin until independent exact marker confirmed. No quoted rates, customs advice or guaranteed delivery times.",
+        "Existing exact branch ID, drop-off and pickup guidance covers practical visit; no current operator confirmation of service cutoffs or detailed hours."
       ]
     },
     {
@@ -2658,12 +2659,14 @@
         "https://www.discovermarrakech.ma/studio-sana-benzaitar",
         "https://luma.com/sdj2c5kb",
         "https://maisonsdumaroc.com/architectures-et-design/design-week-lagos-le-maroc-au-coeur-du-dialogue-africain",
-        "https://wanderlog.com/place/details/4936591/studio-sana-benzaitar-handmade-rugs"
+        "https://wanderlog.com/place/details/4936591/studio-sana-benzaitar-handmade-rugs",
+        "https://www.whitelabel-project.com/collections/studio-sana-benzaitar"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No independent exact named coordinate confirmed; Wanderlog static map centre only, withhold pin. Showroom address distinct from corporate registry. Hours consistent from independent public listings, not directly verified business hours. No blanket shipping or stock promise, no invented price."
+        "No independent exact named coordinate confirmed; Wanderlog static map centre only, withhold pin. Showroom address distinct from corporate registry. Hours consistent from independent public listings, not directly verified business hours. No blanket shipping or stock promise, no invented price.",
+        "Certification partner and studio interview validate technique and showroom. No guaranteed delivery, timelines or ethical certification claims beyond established material."
       ]
     },
     {
@@ -2677,9 +2680,10 @@
         "https://www.theguide.fr/maroc-1/marrakech/restaurants/3069310_terra-mia-cafe-gourmandise-et-ambiance-relaxante"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Opening schedules conflict between guide, directory and menu website; no precise time, price or rating. No inferred Wi-Fi or accessibility, no unconfirmed secondary phone."
+        "Opening schedules conflict between guide, directory and menu website; no precise time, price or rating. No inferred Wi-Fi or accessibility, no unconfirmed secondary phone.",
+        "Existing profile covers pastry, breakfast, terrace and conflicting hours; direct official current menu unavailable."
       ]
     },
     {
@@ -2692,9 +2696,10 @@
         "https://lumentables.com/restaurants/marrakech/catanzaro"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Current French official hours prioritized over older English page; no blanket halal claim, no unverified outdoor seating or allergy guarantee. No guarantee of parking or online availability."
+        "Current French official hours prioritized over older English page; no blanket halal claim, no unverified outdoor seating or allergy guarantee. No guarantee of parking or online availability.",
+        "Selected dish examples and dietary labels, no prices or menu-wide copying."
       ]
     },
     {
@@ -2708,9 +2713,10 @@
         "https://fr.restaurantguru.com/Le-tire-bouchon-Marrakesh"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Current official hours 12–23:30 supersede third-party midnight. Current item prices not independently confirmed; omit. No guaranteed private room capacity, parking or wheelchair restroom specification. Postcode conflicting; omit postcode."
+        "Current official hours 12–23:30 supersede third-party midnight. Current item prices not independently confirmed; omit. No guaranteed private room capacity, parking or wheelchair restroom specification. Postcode conflicting; omit postcode.",
+        "Official site confirms existing hours and facilities but menu not readable; avoid more detail based on third-party dish lists."
       ]
     },
     {
@@ -2724,9 +2730,10 @@
         "https://www.telecontact.ma/annonceur/red-city-sushi/3500743/marrakech.php"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official reservation service hours supersede contradictory third-party hours; no guarantee of instant booking, gluten-free or allergen-free options. No unsupported facilities or delivery terms."
+        "Official reservation service hours supersede contradictory third-party hours; no guarantee of instant booking, gluten-free or allergen-free options. No unsupported facilities or delivery terms.",
+        "No menu prices or stock claims; reservations require restaurant confirmation."
       ]
     },
     {
@@ -2739,9 +2746,10 @@
         "https://www.tripadvisor.com/Restaurant_Review-g293734-d34015069-Reviews-Zola_Turkish_Cuisine-Marrakech_Marrakech_Safi.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official menu doesn't state service hours, SAM and RestaurantGuru differ; withhold exact schedule. No blanket halal or verified vegan claims. No rooftop/accessibility claims. Official menu subdomain works, root domain directory not useful."
+        "Official menu doesn't state service hours, SAM and RestaurantGuru differ; withhold exact schedule. No blanket halal or verified vegan claims. No rooftop/accessibility claims. Official menu subdomain works, root domain directory not useful.",
+        "Selected menu examples only; avoid volatile prices and unconfirmed hours."
       ]
     },
     {
@@ -2752,12 +2760,14 @@
         "https://noma.ma/food/nuit-de-saigon",
         "https://lumentables.com/restaurants/marrakech/nuit-de-saigon",
         "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1035-cuisine-d-asie/c64-restaurant-vietnamien/2200067-nuit-de-saigon.html",
-        "https://vivre-le-maroc.com/lieu/nuit-de-saigon"
+        "https://vivre-le-maroc.com/lieu/nuit-de-saigon",
+        "https://vivre-marrakech.com/sortir/restaurant-marrakech/restaurant-vietnamien-nuit-de-saigon-marrakech/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official website could not be opened; omit link to unavailable site, keep direct contact and Instagram. Hours conflict between owner social and directories; no daily hours or lunch filter. No unverified menu price, vegetarian guarantee or delivery terms."
+        "Official website could not be opened; omit link to unavailable site, keep direct contact and Instagram. Hours conflict between owner social and directories; no daily hours or lunch filter. No unverified menu price, vegetarian guarantee or delivery terms.",
+        "No accessible current direct operator menu. Existing profile covers cuisine and service, inconsistent hours; no filler."
       ]
     },
     {
@@ -2772,9 +2782,10 @@
         "https://www.creditagricole.ma/fr/vactory/locator/list/all"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Exact operator locator matched name/address/phone and resolved coordinate; branch hours remain unconfirmed."
+        "Exact operator locator matched name/address/phone and resolved coordinate; branch hours remain unconfirmed.",
+        "Branch-specific opening and product availability not established; generic digital bank services already summarized. No new claim."
       ]
     },
     {
@@ -2787,9 +2798,10 @@
         "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakech/gueliz-optic?to=place.ChIJ9bYvWo_urw0ReWqTht3iZy8"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official current hours differ from older directories; use official Mon–Sat. No Sunday status, clinical claims, or prices inferred."
+        "Official current hours differ from older directories; use official Mon–Sat. No Sunday status, clinical claims, or prices inferred.",
+        "No medical diagnosis, credentials or guaranteed repair turnaround; weekend hours not established."
       ]
     },
     {

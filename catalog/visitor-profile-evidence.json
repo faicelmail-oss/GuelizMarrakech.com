@@ -3194,6 +3194,91 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Operator page could not be opened; existing verified shop location and services kept. No stock, lens promises or invented opening time.",
       "qualityEvidenceLimited": true
+    },
+    "gueliz-optic": {
+      "sources": [
+        "https://www.guelizoptic.com/",
+        "https://www.guelizoptic.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No medical diagnosis, credentials or guaranteed repair turnaround; weekend hours not established."
+    },
+    "credit-agricole-mansour-dahbi": {
+      "sources": [
+        "https://www.creditagricole.ma/fr/trouvez-une-agence",
+        "https://www.creditagricole.ma/fr/vactory/locator/list/all"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch-specific opening and product availability not established; generic digital bank services already summarized. No new claim.",
+      "qualityEvidenceLimited": true
+    },
+    "nuit-de-saigon": {
+      "sources": [
+        "https://noma.ma/food/nuit-de-saigon",
+        "https://vivre-marrakech.com/sortir/restaurant-marrakech/restaurant-vietnamien-nuit-de-saigon-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No accessible current direct operator menu. Existing profile covers cuisine and service, inconsistent hours; no filler.",
+      "qualityEvidenceLimited": true
+    },
+    "zola-turkish-cuisine": {
+      "sources": [
+        "https://menu.zolamarrakech.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Selected menu examples only; avoid volatile prices and unconfirmed hours."
+    },
+    "red-city-sushi": {
+      "sources": [
+        "https://www.redcitysushi.com/",
+        "https://www.redcitysushi.com/carte",
+        "https://www.redcitysushi.com/reservation"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No menu prices or stock claims; reservations require restaurant confirmation."
+    },
+    "le-tire-bouchon": {
+      "sources": [
+        "https://letirebouchon.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official site confirms existing hours and facilities but menu not readable; avoid more detail based on third-party dish lists.",
+      "qualityEvidenceLimited": true
+    },
+    "catanzaro": {
+      "sources": [
+        "https://www.catanzaro.ma/",
+        "https://www.catanzaro.ma/la-carte"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Selected dish examples and dietary labels, no prices or menu-wide copying."
+    },
+    "terra-mia-cafe": {
+      "sources": [
+        "https://www.gaultmillau.ma/fr/restaurant/terra-mia-cafe",
+        "https://www.petitfute.com/v48159-marrakech/c1169-s-amuser-sortir/c182-bar-cafe/c219-coffee-shop-et-salon-de-the/2143354-terra-mia-cafe.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers pastry, breakfast, terrace and conflicting hours; direct official current menu unavailable.",
+      "qualityEvidenceLimited": true
+    },
+    "studio-sana-benzaitar": {
+      "sources": [
+        "https://label-step.org/dealers/sana-benzaitar/",
+        "https://www.oniriq.fr/storytelling/studio-sana-benzaitar-lame-contemporaine-du-tapis-marocain/",
+        "https://www.whitelabel-project.com/collections/studio-sana-benzaitar"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Certification partner and studio interview validate technique and showroom. No guaranteed delivery, timelines or ethical certification claims beyond established material."
+    },
+    "dhl-service-point-gueliz": {
+      "sources": [
+        "https://locator.dhl.com/results?address=id%3ARBAGL0&clientAppCode=GYD&language=en&lc=MA&resultUom=km",
+        "https://www.goafricaonline.com/ma/830102-dhl-service-point-marrakesh-gueliz-sp"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing exact branch ID, drop-off and pickup guidance covers practical visit; no current operator confirmation of service cutoffs or detailed hours.",
+      "qualityEvidenceLimited": true
     }
   }
 }
