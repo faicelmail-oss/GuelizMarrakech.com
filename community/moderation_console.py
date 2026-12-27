@@ -197,7 +197,15 @@ JS=r"""
  function hashTarget(){const id=location.hash.slice(1);if(!id)return;const d=document.getElementById(id);if(d&&d.matches('.queue-section')){d.open=true;d.hidden=false;requestAnimationFrame(()=>d.scrollIntoView({block:'start'}));}}
  addEventListener('hashchange',hashTarget);hashTarget();
  for(const a of document.querySelectorAll('.nav-link'))a.addEventListener('click',()=>{if(toggle)menu(false)});
- content.addEventListener('submit',e=>{const b=e.submitter,c=e.target.closest('article');if(!b)return;const v=b.value;if(v==='revoked'||(c&&c.dataset.state==='approved'&&v==='rejected')||(c&&c.dataset.state==='published'&&v==='closed')){if(!window.confirm('Confirm this action? The public access or contribution will be removed.'))e.preventDefault();}});
+ content.addEventListener('submit',e=>{const b=e.submitter,c=e.target.closest('article');if(!b)return;const v=b.value;const f=e.target,msg=f.querySelector('.approval-validation');if(msg)msg.hidden=true;
+ if(v==='approved'&&f.querySelector('[name=verification_source]')){
+  let missing=[];const method=f.querySelector('[name=method]'),source=f.querySelector('[name=verification_source]'),note=f.querySelector('[name=note]');
+  if(!method.value)missing.push([method,'Choose a verification method.']);
+  if(!source.value.trim()||!source.validity.valid)missing.push([source,'Enter the independently verified public source URL.']);
+  if(note.value.trim().length<40)missing.push([note,'Enter a verification record of at least 40 characters.']);
+  for(const name of ['source_checked','authority_checked','verified']){const field=f.querySelector('[name='+name+']');if(!field.checked)missing.push([field,'Complete the verification checklist.']);}
+  if(missing.length){e.preventDefault();if(msg){msg.className='approval-validation error';msg.textContent=[...new Set(missing.map(x=>x[1]))].join(' ');msg.hidden=false;}missing[0][0].focus();return;}
+ }if(v==='revoked'||(c&&c.dataset.state==='approved'&&v==='rejected')||(c&&c.dataset.state==='published'&&v==='closed')){if(!window.confirm('Confirm this action? The public access or contribution will be removed.'))e.preventDefault();}});
 })();
 """
 HTML=r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="same-origin"><title>{{title}} · Guéliz Admin</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><style>{{css|safe}}</style></head>

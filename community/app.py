@@ -588,12 +588,14 @@ def administration_presentation(response):
  if not base or response.mimetype!='text/html' or response.direct_passthrough:return response
  part=path[len(base):].strip('/')
  if part not in MODERATION_PAGES and part!='login':return response
- if response.status_code not in (200,401):return response
- if request.method not in ('GET','HEAD') and part!='login':return response
+ if response.status_code not in (200,400,401,409):return response
+ if request.method not in ('GET','HEAD') and part not in ('login','owners'):return response
  try:
   original=response.get_data(as_text=True)
   login_form=bool(re.search(r'<form[^>]+action="/(?:owner/)?moderation/login"',original))
-  authorized=is_moderator() and not login_form and response.status_code==200
+  marked_owner=part=='owners' and 'name="owner-console-page"' in original
+  if response.status_code in (400,409) and not marked_owner:return response
+  authorized=is_moderator() and not login_form and (response.status_code==200 or marked_owner)
   if not authorized and not login_form:return response
   response.set_data(decorate_moderation(original,'' if part=='login' else part,authorized,csrf(),db))
   response.headers['Cache-Control']='no-store, private'
