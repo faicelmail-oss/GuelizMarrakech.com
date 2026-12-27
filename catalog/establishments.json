@@ -15534,16 +15534,16 @@
     "website": "https://www.namarooftopmarrakech.com/",
     "phone": "+212 662 67 00 20",
     "profileDescriptions": [
-      "Restaurant et bar sur le toit du Pestana CR7, à M Avenue. La cuisine eurasienne associe traditions japonaises et européennes : sushi, gyoza, petites assiettes à partager et plats de la mer ou de la terre. Terrasse avec vue sur Marrakech, distincte du restaurant Naama de la médina.",
-      "Restaurant and bar on the roof of Pestana CR7 at M Avenue. Eurasian cooking combines Japanese and European traditions, including sushi, gyoza, sharing dishes, seafood and meat. Terrace with Marrakech views, separate from the similarly named restaurant in the medina.",
-      "مطعم وبار على سطح فندق Pestana CR7 في M Avenue. يجمع المطبخ بين تقاليد يابانية وأوروبية مع السوشي والغيوزا وأطباق المشاركة والأسماك واللحوم. تراس يطل على مراكش، ويختلف المكان عن مطعم نعمة في المدينة العتيقة.",
-      "Restaurante y bar en la azotea del Pestana CR7, M Avenue. Cocina euroasiática que combina tradiciones japonesas y europeas, con sushi, gyoza, platos para compartir, pescado y carne. Terraza con vistas a Marrakech; distinto del restaurante Naama de la medina."
+      "Nāma est installé sur le rooftop du Pestana CR7 à M Avenue. La cuisine eurasienne associe techniques japonaises et influences européennes dans une carte de petites assiettes, plats complets, sushi et créations à partager.",
+      "Nāma sits on the rooftop of Pestana CR7 at M Avenue. Its Eurasian cooking combines Japanese techniques with European influences across small plates, mains, sushi and sharing dishes.",
+      "يقع ناما على سطح فندق بيستانا CR7 في إم أفنيو. يجمع مطبخه الأوراسي بين تقنيات يابانية وتأثيرات أوروبية في المقبلات والأطباق الرئيسية والسوشي وأطباق المشاركة.",
+      "Nāma se encuentra en la azotea de Pestana CR7, en M Avenue. Su cocina euroasiática combina técnicas japonesas e influencias europeas en pequeños platos, principales, sushi y platos para compartir."
     ],
     "profileMeta": [
-      "Restaurant et bar sur le toit du Pestana CR7, à M Avenue. La cuisine eurasienne associe traditions japonaises et européennes : sushi, gyoza, petites assiettes à partager et plats de la mer ou de la terre. Terrasse avec vue sur Marrakech, distincte du restaurant Naama de la médina.",
-      "Restaurant and bar on the roof of Pestana CR7 at M Avenue. Eurasian cooking combines Japanese and European traditions, including sushi, gyoza, sharing dishes, seafood and meat. Terrace with Marrakech views, separate from the similarly named restaurant in the medina.",
-      "مطعم وبار على سطح فندق Pestana CR7 في M Avenue. يجمع المطبخ بين تقاليد يابانية وأوروبية مع السوشي والغيوزا وأطباق المشاركة والأسماك واللحوم. تراس يطل على مراكش، ويختلف المكان عن مطعم نعمة في المدينة العتيقة.",
-      "Restaurante y bar en la azotea del Pestana CR7, M Avenue. Cocina euroasiática que combina tradiciones japonesas y europeas, con sushi, gyoza, platos para compartir, pescado y carne. Terraza con vistas a Marrakech; distinto del restaurante Naama de la medina."
+      "Nāma est installé sur le rooftop du Pestana CR7 à M Avenue. La cuisine eurasienne associe techniques japonaises et influences européennes dans une carte de…",
+      "Nāma sits on the rooftop of Pestana CR7 at M Avenue. Its Eurasian cooking combines Japanese techniques with European influences across small plates, mains…",
+      "يقع ناما على سطح فندق بيستانا CR7 في إم أفنيو. يجمع مطبخه الأوراسي بين تقنيات يابانية وتأثيرات أوروبية في المقبلات والأطباق الرئيسية والسوشي وأطباق…",
+      "Nāma se encuentra en la azotea de Pestana CR7, en M Avenue. Su cocina euroasiática combina técnicas japonesas e influencias europeas en pequeños platos…"
     ],
     "profileServices": [
       "Cuisine japonaise et européenne • Sushi • Rooftop • Cocktails • Réservations",
@@ -15585,8 +15585,111 @@
       "cocktail_bar"
     ],
     "reference": "https://www.namarooftopmarrakech.com/",
-    "profileReviewed": "2026-12-26",
-    "email": "reservations@namarooftopmarrakech.com"
+    "profileReviewed": "2026-12-27",
+    "email": "reservations@namarooftopmarrakech.com",
+    "editorialProfile": {
+      "about": [
+        "Nāma est installé sur le rooftop du Pestana CR7 à M Avenue. La cuisine eurasienne associe techniques japonaises et influences européennes dans une carte de petites assiettes, plats complets, sushi et créations à partager.",
+        "Nāma sits on the rooftop of Pestana CR7 at M Avenue. Its Eurasian cooking combines Japanese techniques with European influences across small plates, mains, sushi and sharing dishes.",
+        "يقع ناما على سطح فندق بيستانا CR7 في إم أفنيو. يجمع مطبخه الأوراسي بين تقنيات يابانية وتأثيرات أوروبية في المقبلات والأطباق الرئيسية والسوشي وأطباق المشاركة.",
+        "Nāma se encuentra en la azotea de Pestana CR7, en M Avenue. Su cocina euroasiática combina técnicas japonesas e influencias europeas en pequeños platos, principales, sushi y platos para compartir."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Une carte eurasienne",
+            "Eurasian menu",
+            "القائمة الأوراسية",
+            "Carta euroasiática"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "À partager",
+                "Sharing plates",
+                "أطباق للمشاركة",
+                "Platos para compartir"
+              ],
+              "text": [
+                "Edamame, houmous au miso, gyozas de champignons ou de poulet, tartares et petites assiettes croustillantes composent la partie à partager. Certains plats associent des ingrédients japonais et des saveurs méditerranéennes.",
+                "Edamame, miso hummus, mushroom or chicken gyoza, tartares and crispy small plates form the sharing section. Some dishes combine Japanese ingredients with Mediterranean flavors.",
+                "تضم أطباق المشاركة الإدامامي والحمص بالميسو والغيوزا بالفطر أو الدجاج والتارتار والمقبلات المقرمشة. تجمع بعض الأطباق بين مكونات يابانية ونكهات متوسطية.",
+                "La sección para compartir reúne edamame, hummus de miso, gyozas de setas o pollo, tártares y pequeños platos crujientes. Algunos platos combinan ingredientes japoneses y sabores mediterráneos."
+              ]
+            },
+            {
+              "title": [
+                "Sushi, poissons et viandes",
+                "Sushi, seafood and meat",
+                "السوشي والأسماك واللحوم",
+                "Sushi, pescado y carne"
+              ],
+              "text": [
+                "Les rolls, nigiris et sashimis côtoient saumon teriyaki, crevettes au curry et viandes grillées. Des plateaux de sushi et certaines pièces de viande sont conçus pour être partagés.",
+                "Rolls, nigiri and sashimi sit alongside teriyaki salmon, curry prawns and grilled meats. Sushi platters and some meat cuts are designed for sharing.",
+                "تتوفر لفائف السوشي والنيغري والساشيمي إلى جانب السلمون بالترياكي والروبيان بالكاري واللحوم المشوية. بعض أطباق السوشي وقطع اللحم مخصصة للمشاركة.",
+                "Los rolls, nigiri y sashimi conviven con salmón teriyaki, gambas al curry y carnes a la parrilla. Las bandejas de sushi y determinadas piezas de carne están pensadas para compartir."
+              ],
+              "link": {
+                "url": "https://www.namarooftopmarrakech.com/_files/ugd/fbecde_9ee0b5c6115d44088824ff95980d0620.pdf",
+                "label": [
+                  "Carte des plats",
+                  "Food menu",
+                  "قائمة الأطباق",
+                  "Carta de comida"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Rooftop et événements",
+            "Rooftop and events",
+            "السطح والمناسبات",
+            "Azotea y eventos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Accès",
+                "Access",
+                "الوصول",
+                "Acceso"
+              ],
+              "text": [
+                "Le restaurant est au sommet du Pestana CR7, dans M Avenue. Les heures de fermeture annoncées diffèrent selon les pages de réservation ; confirmez l’heure du dernier service pour votre date.",
+                "The restaurant is on the roof of Pestana CR7 in M Avenue. Published closing times differ across reservation pages; confirm the last service time for your date.",
+                "يقع المطعم على سطح بيستانا CR7 في إم أفنيو. تختلف ساعات الإغلاق بين صفحات الحجز؛ تحقق من موعد آخر خدمة في التاريخ المطلوب.",
+                "El restaurante está en la azotea de Pestana CR7, en M Avenue. Los horarios de cierre publicados difieren según la página de reserva; confirma la hora del último servicio para tu fecha."
+              ]
+            },
+            {
+              "title": [
+                "Groupes et traiteur",
+                "Groups and catering",
+                "المجموعات وخدمات الطعام",
+                "Grupos y catering"
+              ],
+              "text": [
+                "L’établissement propose aussi des menus personnalisés pour des événements et une activité de traiteur. Pour un groupe important ou une réception, demandez un devis en précisant la date, le lieu et le nombre de convives. Contact : +212 662 67 00 20.",
+                "The venue also offers custom event menus and catering. For a large group or reception, request a quote specifying the date, location and number of guests. Contact: +212 662 67 00 20.",
+                "يقدم المكان أيضاً قوائم مخصصة للمناسبات وخدمات إعداد الطعام للمناسبات. لمجموعة كبيرة أو حفل استقبال، اطلب عرض سعر يحدد التاريخ والمكان وعدد الضيوف. الاتصال: ‎+212 662 67 00 20.",
+                "El establecimiento también ofrece menús personalizados para eventos y catering. Para un grupo grande o una recepción, solicita un presupuesto indicando fecha, lugar y número de comensales. Contacto: +212 662 67 00 20."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Zama Zama Marrakech",
@@ -15717,16 +15820,16 @@
     "website": "https://www.ritzi-marrakech.com/",
     "phone": "+212 663 23 04 84",
     "profileDescriptions": [
-      "Restaurant, bar et lounge près de la gare, associant cuisine italienne et asiatique avec des touches marocaines. Raviolis maison, sushi, satay, poissons et cocktails ; spectacles et musique live lors des soirées.",
-      "Restaurant, bar and lounge near the railway station, blending Italian and Asian cuisines with Moroccan touches. Homemade ravioli, sushi, satay, fish and cocktails; live performances on event nights.",
-      "مطعم وبار ولاونج قرب محطة القطار يجمع المطبخ الإيطالي والآسيوي بلمسات مغربية. رافيولي محضر في المكان وسوشي وساتاي وأسماك وكوكتيلات، مع عروض موسيقية حية في السهرات.",
-      "Restaurante, bar y lounge cerca de la estación, con cocina italiana y asiática de inspiración marroquí. Raviolis caseros, sushi, satay, pescado y cócteles; espectáculos en noches programadas."
+      "Ritzi, dans la résidence Amalfi rue Zoubeir, associe restaurant, bar et lounge autour d’une cuisine italo-asiatique. Les pâtes et raviolis côtoient plats au wok, poissons, sushi et influences marocaines.",
+      "Ritzi in Résidence Amalfi on Rue Zoubeir combines restaurant, bar and lounge around Italian-Asian cooking. Pasta and ravioli sit alongside wok dishes, fish, sushi and Moroccan influences.",
+      "يجمع ريتزي بإقامة أمالفي في شارع الزبير بين مطعم وبار ولاونج بمطبخ إيطالي آسيوي. وتضم القائمة المعكرونة والرافيولي وأطباق الووك والأسماك والسوشي وتأثيرات مغربية.",
+      "Ritzi, en Résidence Amalfi de la rue Zoubeir, reúne restaurante, bar y lounge con cocina italoasiática. La pasta y los raviolis conviven con platos al wok, pescado, sushi e influencias marroquíes."
     ],
     "profileMeta": [
-      "Restaurant, bar et lounge près de la gare, associant cuisine italienne et asiatique avec des touches marocaines. Raviolis maison, sushi, satay, poissons et cocktails ; spectacles et musique live lors des soirées.",
-      "Restaurant, bar and lounge near the railway station, blending Italian and Asian cuisines with Moroccan touches. Homemade ravioli, sushi, satay, fish and cocktails; live performances on event nights.",
-      "مطعم وبار ولاونج قرب محطة القطار يجمع المطبخ الإيطالي والآسيوي بلمسات مغربية. رافيولي محضر في المكان وسوشي وساتاي وأسماك وكوكتيلات، مع عروض موسيقية حية في السهرات.",
-      "Restaurante, bar y lounge cerca de la estación, con cocina italiana y asiática de inspiración marroquí. Raviolis caseros, sushi, satay, pescado y cócteles; espectáculos en noches programadas."
+      "Ritzi, dans la résidence Amalfi rue Zoubeir, associe restaurant, bar et lounge autour d’une cuisine italo-asiatique. Les pâtes et raviolis côtoient plats au…",
+      "Ritzi in Résidence Amalfi on Rue Zoubeir combines restaurant, bar and lounge around Italian-Asian cooking. Pasta and ravioli sit alongside wok dishes, fish…",
+      "يجمع ريتزي بإقامة أمالفي في شارع الزبير بين مطعم وبار ولاونج بمطبخ إيطالي آسيوي. وتضم القائمة المعكرونة والرافيولي وأطباق الووك والأسماك والسوشي وتأثيرات…",
+      "Ritzi, en Résidence Amalfi de la rue Zoubeir, reúne restaurante, bar y lounge con cocina italoasiática. La pasta y los raviolis conviven con platos al wok…"
     ],
     "profileServices": [
       "Cuisine fusion • Bar à cocktails • Dîner • Musique live",
@@ -15764,8 +15867,100 @@
       "reservation"
     ],
     "reference": "https://www.ritzi-marrakech.com/",
-    "profileReviewed": "2026-12-26",
-    "email": "reservations@ritzi-marrakech.com"
+    "profileReviewed": "2026-12-27",
+    "email": "reservations@ritzi-marrakech.com",
+    "editorialProfile": {
+      "about": [
+        "Ritzi, dans la résidence Amalfi rue Zoubeir, associe restaurant, bar et lounge autour d’une cuisine italo-asiatique. Les pâtes et raviolis côtoient plats au wok, poissons, sushi et influences marocaines.",
+        "Ritzi in Résidence Amalfi on Rue Zoubeir combines restaurant, bar and lounge around Italian-Asian cooking. Pasta and ravioli sit alongside wok dishes, fish, sushi and Moroccan influences.",
+        "يجمع ريتزي بإقامة أمالفي في شارع الزبير بين مطعم وبار ولاونج بمطبخ إيطالي آسيوي. وتضم القائمة المعكرونة والرافيولي وأطباق الووك والأسماك والسوشي وتأثيرات مغربية.",
+        "Ritzi, en Résidence Amalfi de la rue Zoubeir, reúne restaurante, bar y lounge con cocina italoasiática. La pasta y los raviolis conviven con platos al wok, pescado, sushi e influencias marroquíes."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les choix à table",
+            "Dining options",
+            "خيارات الطعام",
+            "Opciones de mesa"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Carte italienne et asiatique",
+                "Italian and Asian dishes",
+                "الأطباق الإيطالية والآسيوية",
+                "Carta italiana y asiática"
+              ],
+              "text": [
+                "Les entrées et plats réunissent satay, curry de poulet, raviolis ricotta-épinards, risotto aux champignons et poissons préparés à la manière japonaise. Certaines préparations sont à base de légumes ou de fromage ; confirmez les ingrédients selon votre régime.",
+                "Starters and mains include satay, chicken curry, ricotta-spinach ravioli, mushroom risotto and Japanese-influenced fish dishes. Some options use vegetables or cheese; confirm ingredients for your dietary needs.",
+                "تضم المقبلات والأطباق ساتاي وكاري الدجاج ورافيولي الريكوتا والسبانخ وريزوتو الفطر وأسماكاً بطرق يابانية. تعتمد بعض الخيارات على الخضار أو الجبن؛ تحقق من المكونات حسب نظامك الغذائي.",
+                "Entrantes y principales incluyen satay, curry de pollo, raviolis de ricotta y espinacas, risotto de setas y pescado de inspiración japonesa. Algunas opciones llevan verduras o queso; confirma los ingredientes según tus necesidades."
+              ],
+              "link": {
+                "url": "https://www.ritzi-marrakech.com/en/ritzi-restaurant-en",
+                "label": [
+                  "Carte du restaurant",
+                  "Restaurant menu",
+                  "قائمة المطعم",
+                  "Carta del restaurante"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Sushi et bar",
+                "Sushi and bar",
+                "السوشي والبار",
+                "Sushi y bar"
+              ],
+              "text": [
+                "La carte distingue nigiris, sashimis, rolls et plateaux à partager. Les cocktails et mocktails font l’objet de la carte séparée du bar.",
+                "The sushi list separates nigiri, sashimi, rolls and sharing platters. Cocktails and mocktails are detailed on the separate bar menu.",
+                "تميز قائمة السوشي بين النيغري والساشيمي واللفائف والأطباق المشتركة. وترد الكوكتيلات والمشروبات غير الكحولية في قائمة البار المنفصلة.",
+                "La carta distingue nigiri, sashimi, rolls y bandejas para compartir. Los cócteles y mocktails se presentan en la carta separada del bar."
+              ],
+              "link": {
+                "url": "https://www.ritzi-marrakech.com/en/ritzi-marrakech-bar-en",
+                "label": [
+                  "Carte du bar",
+                  "Bar menu",
+                  "قائمة البار",
+                  "Carta del bar"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Adresse et réservation",
+            "Location and reservation",
+            "العنوان والحجز",
+            "Ubicación y reserva"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Le restaurant Ritzi",
+                "Ritzi restaurant",
+                "مطعم ريتزي",
+                "Restaurante Ritzi"
+              ],
+              "text": [
+                "Il s’agit de l’adresse rue Zoubeir, près de l’avenue Hassan II, séparée du rooftop de l’hôtel partenaire. Le service habituel est du mardi au dimanche en soirée ; vérifiez les disponibilités de la date choisie sur la réservation officielle. Autre numéro de réservation : +212 524 33 94 50.",
+                "This is the Rue Zoubeir location near Avenue Hassan II, separate from the partner hotel rooftop. Usual service is Tuesday through Sunday evenings; confirm availability for your date through the official booking link. Additional reservation number: +212 524 33 94 50.",
+                "هذا هو فرع شارع الزبير قرب شارع الحسن الثاني، منفصل عن سطح الفندق الشريك. الخدمة المعتادة مساء الثلاثاء إلى الأحد؛ تحقق من توفر الموعد عبر رابط الحجز الرسمي. رقم حجز إضافي: ‎+212 524 33 94 50.",
+                "Es la dirección de la rue Zoubeir cerca de la avenida Hassan II, distinta de la azotea del hotel colaborador. El servicio habitual es de martes a domingo por la noche; comprueba la disponibilidad de tu fecha en la reserva oficial. Teléfono adicional de reservas: +212 524 33 94 50."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "La Palette Restaurant Marrakech",
@@ -15774,16 +15969,16 @@
     "website": "https://www.lapalette-restaurant.com/",
     "phone": "+212 622 51 33 11",
     "profileDescriptions": [
-      "Restaurant de Morgane et Gérald dans la rue Moulay Ali : cuisine maison de saison, influences méditerranéennes et internationales, vins français et marocains au verre et cocktails avec ou sans alcool. Décor de matériaux bruts, mezzanine et terrasse.",
-      "Morgane and Gérald’s restaurant on Rue Moulay Ali serves seasonal house-made food with Mediterranean and international influences, French and Moroccan wines by the glass, and cocktails with or without alcohol. Industrial-inspired decor, mezzanine and terrace.",
-      "مطعم مورغان وجيرالد في زنقة مولاي علي يقدم أطباقاً موسمية محضرة في المكان بلمسات متوسطية وعالمية، ونبيذاً فرنسياً ومغربياً بالكأس وكوكتيلات مع الكحول أو بدونه. ديكور من مواد خام وطابق نصفي وتراس.",
-      "El restaurante de Morgane y Gérald en rue Moulay Ali ofrece cocina casera de temporada de inspiración mediterránea e internacional, vinos franceses y marroquíes por copa y cócteles con o sin alcohol. Decoración industrial, entreplanta y terraza."
+      "Sur la rue Moulay Ali, La Palette, tenue par Morgane et Gérald, propose une cuisine maison liée aux saisons, d’inspiration française, méditerranéenne et internationale. Une terrasse végétalisée, des matériaux bruts et une mezzanine composent le décor.",
+      "On Rue Moulay Ali, La Palette, run by Morgane and Gérald, serves house-prepared seasonal food with French, Mediterranean and international influences. A planted terrace, industrial materials and mezzanine define the interior.",
+      "يقدم لا باليت بشارع مولاي علي، بإدارة مورغان وجيرالد، أطباقاً معدة في المطعم حسب الموسم بتأثيرات فرنسية ومتوسطية وعالمية. ويتميز بتراس مزروع ومواد صناعية وطابق نصفي.",
+      "En la rue Moulay Ali, La Palette, a cargo de Morgane y Gérald, ofrece cocina de la casa y de temporada con influencias francesas, mediterráneas e internacionales. Su decoración reúne terraza vegetal, materiales industriales y entreplanta."
     ],
     "profileMeta": [
-      "Restaurant de Morgane et Gérald dans la rue Moulay Ali : cuisine maison de saison, influences méditerranéennes et internationales, vins français et marocains au verre et cocktails avec ou sans alcool. Décor de matériaux bruts, mezzanine et terrasse.",
-      "Morgane and Gérald’s restaurant on Rue Moulay Ali serves seasonal house-made food with Mediterranean and international influences, French and Moroccan wines by the glass, and cocktails with or without alcohol. Industrial-inspired decor, mezzanine and terrace.",
-      "مطعم مورغان وجيرالد في زنقة مولاي علي يقدم أطباقاً موسمية محضرة في المكان بلمسات متوسطية وعالمية، ونبيذاً فرنسياً ومغربياً بالكأس وكوكتيلات مع الكحول أو بدونه. ديكور من مواد خام وطابق نصفي وتراس.",
-      "El restaurante de Morgane y Gérald en rue Moulay Ali ofrece cocina casera de temporada de inspiración mediterránea e internacional, vinos franceses y marroquíes por copa y cócteles con o sin alcohol. Decoración industrial, entreplanta y terraza."
+      "Sur la rue Moulay Ali, La Palette, tenue par Morgane et Gérald, propose une cuisine maison liée aux saisons, d’inspiration française, méditerranéenne et…",
+      "On Rue Moulay Ali, La Palette, run by Morgane and Gérald, serves house-prepared seasonal food with French, Mediterranean and international influences. A…",
+      "يقدم لا باليت بشارع مولاي علي، بإدارة مورغان وجيرالد، أطباقاً معدة في المطعم حسب الموسم بتأثيرات فرنسية ومتوسطية وعالمية. ويتميز بتراس مزروع ومواد صناعية…",
+      "En la rue Moulay Ali, La Palette, a cargo de Morgane y Gérald, ofrece cocina de la casa y de temporada con influencias francesas, mediterráneas e…"
     ],
     "profileServices": [
       "Cuisine maison • Dîner • Vins au verre • Cocktails • Terrasse",
@@ -15820,8 +16015,109 @@
       "cocktail_bar"
     ],
     "reference": "https://www.lapalette-restaurant.com/",
-    "profileReviewed": "2026-12-26",
-    "email": "info@lapalette-restaurant.com"
+    "profileReviewed": "2026-12-27",
+    "email": "info@lapalette-restaurant.com",
+    "editorialProfile": {
+      "about": [
+        "Sur la rue Moulay Ali, La Palette, tenue par Morgane et Gérald, propose une cuisine maison liée aux saisons, d’inspiration française, méditerranéenne et internationale. Une terrasse végétalisée, des matériaux bruts et une mezzanine composent le décor.",
+        "On Rue Moulay Ali, La Palette, run by Morgane and Gérald, serves house-prepared seasonal food with French, Mediterranean and international influences. A planted terrace, industrial materials and mezzanine define the interior.",
+        "يقدم لا باليت بشارع مولاي علي، بإدارة مورغان وجيرالد، أطباقاً معدة في المطعم حسب الموسم بتأثيرات فرنسية ومتوسطية وعالمية. ويتميز بتراس مزروع ومواد صناعية وطابق نصفي.",
+        "En la rue Moulay Ali, La Palette, a cargo de Morgane y Gérald, ofrece cocina de la casa y de temporada con influencias francesas, mediterráneas e internacionales. Su decoración reúne terraza vegetal, materiales industriales y entreplanta."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Une carte de saison",
+            "Seasonal menu",
+            "قائمة موسمية",
+            "Carta de temporada"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Entrées et plats",
+                "Starters and mains",
+                "المقبلات والأطباق الرئيسية",
+                "Entrantes y principales"
+              ],
+              "text": [
+                "La carte habituelle distingue petites entrées, poissons, viandes et pâtes, avec des préparations comme la burrata, les briouates, le saumon et le couscous royal. Les plats évoluent avec les produits de saison.",
+                "The regular menu brings together starters, fish, meat and pasta, with examples including burrata, briouates, salmon and royal couscous. Dishes change with the season.",
+                "تضم القائمة المعتادة المقبلات والأسماك واللحوم والمعكرونة، ومن أمثلتها البوراتا والبريوات وسمك السلمون والكسكس الملكي. تتغير الأطباق حسب الموسم.",
+                "La carta habitual reúne entrantes, pescado, carne y pasta, con ejemplos como burrata, briouates, salmón y cuscús real. Los platos cambian según la temporada."
+              ],
+              "link": {
+                "url": "https://www.lapalette-restaurant.com/copie-de-la-carte",
+                "label": [
+                  "Carte habituelle",
+                  "Regular menu",
+                  "القائمة المعتادة",
+                  "Carta habitual"
+                ]
+              }
+            },
+            {
+              "title": [
+                "À partager et boissons",
+                "Sharing plates and drinks",
+                "أطباق للمشاركة والمشروبات",
+                "Platos para compartir y bebidas"
+              ],
+              "text": [
+                "Des pièces de viande et des poissons à partager complètent la carte selon les arrivages. Les vins français et marocains, dont certains servis au verre, et les cocktails avec ou sans alcool ont une présentation distincte.",
+                "Larger meat and fish dishes to share complement the menu subject to supply. French and Moroccan wines, including some by the glass, and cocktails with or without alcohol are presented separately.",
+                "تكمل القائمة قطع اللحم والأسماك للمشاركة حسب التوفر. وتوجد قائمة منفصلة للنبيذ الفرنسي والمغربي، بما فيه بعض الخيارات بالكأس، إلى جانب الكوكتيلات الكحولية وغير الكحولية.",
+                "Las piezas de carne y pescados para compartir completan la carta según disponibilidad. Los vinos franceses y marroquíes, algunos servidos por copa, y los cócteles con o sin alcohol se presentan por separado."
+              ],
+              "link": {
+                "url": "https://www.lapalette-restaurant.com/la-cave",
+                "label": [
+                  "Carte des vins",
+                  "Wine list",
+                  "قائمة النبيذ",
+                  "Carta de vinos"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Choisir sa table",
+            "Choose your table",
+            "اختيار الطاولة",
+            "Elegir mesa"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Salle et terrasse",
+                "Dining room and terrace",
+                "القاعة والتراس",
+                "Sala y terraza"
+              ],
+              "text": [
+                "La terrasse végétalisée et les banquettes offrent un cadre différent de la salle au plafond décoré de palettes et de la mezzanine. La réservation en ligne est le mode privilégié du restaurant. Les heures de début de service publiées varient entre 18 h et 19 h.",
+                "The planted terrace and bench seating offer a different setting from the dining room with its pallet-decorated ceiling and mezzanine. The restaurant prefers online reservations. Published service start times differ between 6 and 7 PM.",
+                "يوفر التراس المزروع والمقاعد الطويلة أجواء مختلفة عن القاعة ذات السقف المزين بالطبليات والطابق النصفي. يفضل المطعم الحجز عبر الإنترنت. تختلف أوقات بدء الخدمة المنشورة بين السادسة والسابعة مساءً.",
+                "La terraza vegetal y sus bancos ofrecen un ambiente distinto de la sala con techo decorado con palés y la entreplanta. El restaurante prefiere las reservas en línea. Los horarios de inicio publicados difieren entre las 18:00 y 19:00."
+              ],
+              "link": {
+                "url": "https://www.lapalette-restaurant.com/reservations",
+                "label": [
+                  "Réserver une table",
+                  "Reserve a table",
+                  "حجز طاولة",
+                  "Reservar mesa"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "La Casa Restaurant Lounge Marrakech",
@@ -15830,16 +16126,16 @@
     "website": "https://www.lacasarestaurantmarrakech.com/",
     "phone": "+212 661 59 88 53",
     "profileDescriptions": [
-      "Restaurant, bar et club de l’hôtel El Andalous. Carte inspirée des cuisines du monde, DJ et programme d’animations ; soirée à table puis musique.",
-      "Restaurant, bar and club at Hotel El Andalous. An internationally inspired menu, DJs and scheduled entertainment; dinner followed by music.",
-      "مطعم وبار ونادٍ في فندق الأندلس. قائمة مستوحاة من مطابخ العالم مع دي جي وعروض مبرمجة، وعشاء تتبعه الموسيقى.",
-      "Restaurante, bar y club del Hotel El Andalous. Carta internacional, DJ y actuaciones programadas; cena seguida de música."
+      "Installée dans l’hôtel El Andalous, La Casa réunit restaurant, bar lounge et club. On y commence la soirée autour d’une cuisine d’inspiration internationale, puis l’ambiance musicale se prolonge au bar ou dans la partie club.",
+      "At Hotel El Andalous, La Casa combines a restaurant, lounge bar and club. The evening can start with internationally influenced food and continue with music in the bar or club area.",
+      "تجمع لا كازا داخل فندق الأندلس بين مطعم وبار لاونج ونادٍ ليلي. يمكن بدء الأمسية بوجبة مستوحاة من مطابخ العالم ومواصلتها مع الموسيقى في البار أو النادي.",
+      "En el hotel El Andalous, La Casa reúne restaurante, bar lounge y club. La noche puede comenzar con cocina de inspiración internacional y continuar con música en el bar o el club."
     ],
     "profileMeta": [
-      "Restaurant, bar et club de l’hôtel El Andalous. Carte inspirée des cuisines du monde, DJ et programme d’animations ; soirée à table puis musique.",
-      "Restaurant, bar and club at Hotel El Andalous. An internationally inspired menu, DJs and scheduled entertainment; dinner followed by music.",
-      "مطعم وبار ونادٍ في فندق الأندلس. قائمة مستوحاة من مطابخ العالم مع دي جي وعروض مبرمجة، وعشاء تتبعه الموسيقى.",
-      "Restaurante, bar y club del Hotel El Andalous. Carta internacional, DJ y actuaciones programadas; cena seguida de música."
+      "Installée dans l’hôtel El Andalous, La Casa réunit restaurant, bar lounge et club. On y commence la soirée autour d’une cuisine d’inspiration…",
+      "At Hotel El Andalous, La Casa combines a restaurant, lounge bar and club. The evening can start with internationally influenced food and continue with music…",
+      "تجمع لا كازا داخل فندق الأندلس بين مطعم وبار لاونج ونادٍ ليلي. يمكن بدء الأمسية بوجبة مستوحاة من مطابخ العالم ومواصلتها مع الموسيقى في البار أو النادي.",
+      "En el hotel El Andalous, La Casa reúne restaurante, bar lounge y club. La noche puede comenzar con cocina de inspiración internacional y continuar con…"
     ],
     "profileServices": [
       "Dîner • Bar • DJ • Spectacles • Réservation",
@@ -15876,8 +16172,100 @@
       "cocktail_bar"
     ],
     "reference": "https://www.lacasarestaurantmarrakech.com/",
-    "profileReviewed": "2026-12-26",
-    "email": "lacasamarrakech13@gmail.com"
+    "profileReviewed": "2026-12-27",
+    "email": "lacasamarrakech13@gmail.com",
+    "editorialProfile": {
+      "about": [
+        "Installée dans l’hôtel El Andalous, La Casa réunit restaurant, bar lounge et club. On y commence la soirée autour d’une cuisine d’inspiration internationale, puis l’ambiance musicale se prolonge au bar ou dans la partie club.",
+        "At Hotel El Andalous, La Casa combines a restaurant, lounge bar and club. The evening can start with internationally influenced food and continue with music in the bar or club area.",
+        "تجمع لا كازا داخل فندق الأندلس بين مطعم وبار لاونج ونادٍ ليلي. يمكن بدء الأمسية بوجبة مستوحاة من مطابخ العالم ومواصلتها مع الموسيقى في البار أو النادي.",
+        "En el hotel El Andalous, La Casa reúne restaurante, bar lounge y club. La noche puede comenzar con cocina de inspiración internacional y continuar con música en el bar o el club."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Dîner et soirée",
+            "Dinner and nightlife",
+            "العشاء والأمسية",
+            "Cena y ocio nocturno"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Restaurant",
+                "Restaurant",
+                "المطعم",
+                "Restaurante"
+              ],
+              "text": [
+                "La carte d’inspiration internationale fait l’objet de documents distincts en français et en anglais, accessibles depuis le site du restaurant. Consultez-les pour choisir votre repas.",
+                "The internationally influenced menu is available in separate French and English documents through the restaurant’s website. Use those menus to choose your meal.",
+                "تتوفر قائمة الطعام المستوحاة من مطابخ العالم في وثيقتين بالفرنسية والإنجليزية عبر موقع المطعم. يمكن الاطلاع عليهما لاختيار الوجبة.",
+                "La carta de inspiración internacional está disponible en documentos separados en francés e inglés desde la web del restaurante. Consulta las cartas para elegir la comida."
+              ],
+              "link": {
+                "url": "https://www.lacasarestaurantmarrakech.com/menu-page/",
+                "label": [
+                  "Menus du restaurant",
+                  "Restaurant menus",
+                  "قوائم المطعم",
+                  "Cartas del restaurante"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Lounge et club",
+                "Lounge bar and club",
+                "البار والنادي",
+                "Bar y club"
+              ],
+              "text": [
+                "Cocktails classiques et créations accompagnent l’ambiance lounge. Les DJ et animations font partie de la programmation de soirée ; les horaires et conditions d’accès sont à vérifier pour la date choisie.",
+                "Classic and signature cocktails complement the lounge bar. DJs and entertainment form part of the evening programming; confirm timing and entry conditions for the date you choose.",
+                "ترافق الكوكتيلات الكلاسيكية والخاصة أجواء اللاونج. ويشكل الدي جي والعروض جزءاً من برنامج الأمسيات؛ تحقق من التوقيت وشروط الدخول في التاريخ المطلوب.",
+                "Los cócteles clásicos y de autor acompañan el ambiente lounge. Los DJ y actuaciones forman parte de la programación nocturna; confirma los horarios y condiciones de acceso para la fecha elegida."
+              ],
+              "link": {
+                "url": "https://www.lacasarestaurantmarrakech.com/restaurant/",
+                "label": [
+                  "Restaurant et soirées",
+                  "Dining and evenings",
+                  "المطعم والأمسيات",
+                  "Restaurante y noches"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Réservation",
+            "Reservations",
+            "الحجز",
+            "Reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Coordonnées",
+                "Contact",
+                "الاتصال",
+                "Contacto"
+              ],
+              "text": [
+                "La réservation passe par le restaurant. Pour une soirée à La Casa plutôt que dans les autres espaces de l’hôtel, précisez le nom du lieu lors de la demande. Autre numéro : +212 524 44 82 26.",
+                "Book directly with the restaurant. Specify La Casa rather than another venue at the hotel when requesting a table. Additional contact: +212 524 44 82 26.",
+                "يتم الحجز مع المطعم مباشرة. عند طلب طاولة، حدد لا كازا بدل فضاء آخر بالفندق. رقم اتصال إضافي: ‎+212 524 44 82 26.",
+                "Reserva directamente con el restaurante. Especifica La Casa en lugar de otro espacio del hotel al solicitar mesa. Teléfono adicional: +212 524 44 82 26."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Cantobar Marrakech",
@@ -15886,16 +16274,16 @@
     "website": "https://cantobar-marrakech.com/",
     "phone": "+212 650 50 36 59",
     "profileDescriptions": [
-      "Restaurant festif et bar à cocktails avec une scène de karaoké, ouvert depuis 2008. Deux salles à la même adresse : Cantobar au rez-de-chaussée et Back to the 80’s à l’étage, avec décor rétro, musique des années 80 à 2000, et piste de danse. Cuisine méditerranéenne et internationale, tapas à partager et cocktails.",
-      "A restaurant and cocktail bar with a karaoke stage, operating since 2008. Two rooms share one address: Cantobar downstairs and Back to the 80’s upstairs, with retro decor, music from the 1980s to the 2000s, and a dance floor. Mediterranean and international food, sharing plates and cocktails.",
-      "مطعم وبار كوكتيلات مع منصة للكاريوكي منذ 2008. فضاءان في العنوان نفسه: كانتوبار بالطابق الأرضي وباك تو ذي إيتيس بالطابق العلوي بديكور ريترو وموسيقى من الثمانينيات إلى الألفينيات وحلبة رقص. أطباق متوسطية وعالمية ومقبلات للمشاركة.",
-      "Restaurante y coctelería con escenario de karaoke desde 2008. Dos salas en la misma dirección: Cantobar en la planta baja y Back to the 80’s arriba, con decoración retro, música de los 80 a los 2000 y pista de baile. Cocina mediterránea e internacional, tapas y cócteles."
+      "Cantobar est une adresse de dîner, karaoké et musique sur l’avenue Moulay El Hassan Ier. Deux salles proposent des ambiances différentes à la même adresse : Cantobar et Back to the 80’s, avec choix de la salle lors de la réservation.",
+      "Cantobar is a dinner, karaoke and music venue on Avenue Moulay El Hassan I. Two rooms offer distinct atmospheres at the same address: Cantobar and Back to the 80’s, with room selection during reservation.",
+      "كانتوبار مكان للعشاء والكاريوكي والموسيقى بشارع مولاي الحسن الأول. يضم قاعتين بأجواء مختلفة في نفس العنوان: كانتوبار وباك تو ذي إيتِيز، وتُختار القاعة عند الحجز.",
+      "Cantobar es un lugar para cenar, cantar karaoke y escuchar música en la avenida Moulay El Hassan I. Dos salas ofrecen ambientes distintos en la misma dirección: Cantobar y Back to the 80’s, con elección de sala al reservar."
     ],
     "profileMeta": [
-      "Restaurant festif et bar à cocktails avec une scène de karaoké, ouvert depuis 2008. Deux salles à la même adresse : Cantobar au rez-de-chaussée et Back to the 80’s à l’étage, avec décor rétro, musique des années 80 à 2000, et piste de danse. Cuisine méditerranéenne et internationale, tapas à partager et cocktails.",
-      "A restaurant and cocktail bar with a karaoke stage, operating since 2008. Two rooms share one address: Cantobar downstairs and Back to the 80’s upstairs, with retro decor, music from the 1980s to the 2000s, and a dance floor. Mediterranean and international food, sharing plates and cocktails.",
-      "مطعم وبار كوكتيلات مع منصة للكاريوكي منذ 2008. فضاءان في العنوان نفسه: كانتوبار بالطابق الأرضي وباك تو ذي إيتيس بالطابق العلوي بديكور ريترو وموسيقى من الثمانينيات إلى الألفينيات وحلبة رقص. أطباق متوسطية وعالمية ومقبلات للمشاركة.",
-      "Restaurante y coctelería con escenario de karaoke desde 2008. Dos salas en la misma dirección: Cantobar en la planta baja y Back to the 80’s arriba, con decoración retro, música de los 80 a los 2000 y pista de baile. Cocina mediterránea e internacional, tapas y cócteles."
+      "Cantobar est une adresse de dîner, karaoké et musique sur l’avenue Moulay El Hassan Ier. Deux salles proposent des ambiances différentes à la même adresse …",
+      "Cantobar is a dinner, karaoke and music venue on Avenue Moulay El Hassan I. Two rooms offer distinct atmospheres at the same address: Cantobar and Back to…",
+      "كانتوبار مكان للعشاء والكاريوكي والموسيقى بشارع مولاي الحسن الأول. يضم قاعتين بأجواء مختلفة في نفس العنوان: كانتوبار وباك تو ذي إيتِيز، وتُختار القاعة عند…",
+      "Cantobar es un lugar para cenar, cantar karaoke y escuchar música en la avenida Moulay El Hassan I. Dos salas ofrecen ambientes distintos en la misma…"
     ],
     "profileServices": [
       "Cuisine internationale • Tapas • Cocktails • Karaoké • DJ • Soirées privées",
@@ -15932,10 +16320,134 @@
       "reservation"
     ],
     "reference": "https://cantobar-marrakech.com/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "email": "contactcantobar@gmail.com",
     "hours": "Monday 20:00-05:00, Tuesday 20:00-05:00, Wednesday 20:00-05:00, Thursday 20:00-05:00, Friday 20:00-05:00, Saturday 20:00-05:00, Sunday 20:00-05:00",
-    "menu": "https://cantobar-marrakech.com/menu/"
+    "menu": "https://cantobar-marrakech.com/menu/",
+    "editorialProfile": {
+      "about": [
+        "Cantobar est une adresse de dîner, karaoké et musique sur l’avenue Moulay El Hassan Ier. Deux salles proposent des ambiances différentes à la même adresse : Cantobar et Back to the 80’s, avec choix de la salle lors de la réservation.",
+        "Cantobar is a dinner, karaoke and music venue on Avenue Moulay El Hassan I. Two rooms offer distinct atmospheres at the same address: Cantobar and Back to the 80’s, with room selection during reservation.",
+        "كانتوبار مكان للعشاء والكاريوكي والموسيقى بشارع مولاي الحسن الأول. يضم قاعتين بأجواء مختلفة في نفس العنوان: كانتوبار وباك تو ذي إيتِيز، وتُختار القاعة عند الحجز.",
+        "Cantobar es un lugar para cenar, cantar karaoke y escuchar música en la avenida Moulay El Hassan I. Dos salas ofrecen ambientes distintos en la misma dirección: Cantobar y Back to the 80’s, con elección de sala al reservar."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les deux salles",
+            "The two rooms",
+            "القاعتان",
+            "Las dos salas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cantobar",
+                "Cantobar",
+                "كانتوبار",
+                "Cantobar"
+              ],
+              "text": [
+                "La grande salle associe cuisine contemporaine, bar à cocktails, karaoké et DJ résident. Elle accueille également des groupes et repas privés ; sa capacité annoncée est de 276 personnes selon la configuration.",
+                "The main room combines contemporary dining, a cocktail bar, karaoke and a resident DJ. It also hosts groups and private meals; its listed capacity is up to 276 guests depending on configuration.",
+                "تجمع القاعة الرئيسية بين مطبخ معاصر وبار كوكتيلات وكاريوكي ودي جي مقيم. وتستقبل المجموعات والوجبات الخاصة، مع سعة معلنة تصل إلى 276 شخصاً حسب التنظيم.",
+                "La sala principal combina cocina contemporánea, bar de cócteles, karaoke y DJ residente. También recibe grupos y comidas privadas; su aforo anunciado es de hasta 276 personas según la configuración."
+              ],
+              "link": {
+                "url": "https://cantobar-marrakech.com/en/cantobar/",
+                "label": [
+                  "Découvrir Cantobar",
+                  "Explore Cantobar",
+                  "اكتشف كانتوبار",
+                  "Conocer Cantobar"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Back to the 80’s",
+                "Back to the 80’s",
+                "باك تو ذي إيتِيز",
+                "Back to the 80’s"
+              ],
+              "text": [
+                "La seconde salle mise sur un décor rétro, les classiques des années 1980 à 2000, un karaoké et une piste de danse. Les horaires du karaoké varient entre les pages du lieu ; confirmez la programmation avant de venir.",
+                "The second room uses neon-accented retro decor, hits from the 1980s through 2000s, karaoke and a dance floor. Published karaoke times differ; confirm the program for your night.",
+                "تعتمد القاعة الثانية على ديكور ريترو بأضواء نيون وموسيقى من الثمانينيات إلى الألفينيات وكاريوكي وحلبة رقص. تختلف مواعيد الكاريوكي المنشورة؛ تحقق من برنامج الأمسية.",
+                "La segunda sala apuesta por decoración retro con neones, éxitos de los años 80 a 2000, karaoke y pista de baile. Los horarios publicados de karaoke difieren; confirma el programa de tu noche."
+              ],
+              "link": {
+                "url": "https://cantobar-marrakech.com/en/back-to-the-80s/",
+                "label": [
+                  "Découvrir Back to the 80’s",
+                  "Explore Back to the 80’s",
+                  "اكتشف باك تو ذي إيتِيز",
+                  "Conocer Back to the 80’s"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Carte et réservation",
+            "Menu and reservation",
+            "القائمة والحجز",
+            "Carta y reserva"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Dîner et bar",
+                "Dinner and bar",
+                "العشاء والبار",
+                "Cena y bar"
+              ],
+              "text": [
+                "Cuisine méditerranéenne et internationale, assiettes à partager et cocktails ; consultez la carte commune du lieu avant de choisir votre soirée.",
+                "Mediterranean and international cooking, sharing plates and cocktails; view the venue’s menu before choosing your night.",
+                "مطبخ متوسطي وعالمي وأطباق للمشاركة وكوكتيلات؛ اطلع على قائمة المكان قبل اختيار أمسيتك.",
+                "Cocina mediterránea e internacional, platos para compartir y cócteles; consulta la carta del establecimiento antes de elegir tu noche."
+              ],
+              "link": {
+                "url": "https://cantobar-marrakech.com/en/menu/",
+                "label": [
+                  "Voir la carte",
+                  "View menu",
+                  "عرض القائمة",
+                  "Ver carta"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Réserver la bonne salle",
+                "Reserve the right room",
+                "حجز القاعة المناسبة",
+                "Reservar la sala correcta"
+              ],
+              "text": [
+                "Le site distingue Cantobar et Back to the 80’s pour les réservations. Pour un groupe, anniversaire ou soirée privée, précisez le concept choisi et le nombre de participants. Autre numéro : +212 648 48 34 26.",
+                "The site distinguishes Cantobar and Back to the 80’s for reservations. For a group, birthday or private event, specify the room and number of guests. Additional contact: +212 648 48 34 26.",
+                "يميز الموقع بين قاعتي كانتوبار وباك تو ذي إيتِيز عند الحجز. للمجموعات أو أعياد الميلاد أو الأمسيات الخاصة، حدد القاعة وعدد المشاركين. رقم اتصال إضافي: ‎+212 648 48 34 26.",
+                "La web distingue Cantobar y Back to the 80’s en las reservas. Para grupos, cumpleaños o eventos privados, indica la sala elegida y el número de invitados. Teléfono adicional: +212 648 48 34 26."
+              ],
+              "link": {
+                "url": "https://cantobar-marrakech.com/en/contact/",
+                "label": [
+                  "Réservation",
+                  "Reservations",
+                  "الحجز",
+                  "Reservas"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Leopard Marrakech",
@@ -15944,16 +16456,16 @@
     "website": "https://leopardmarrakech.com/",
     "phone": "+212 625 56 65 66",
     "profileDescriptions": [
-      "Restaurant méditerranéen à Hivernage, ouvert au déjeuner et au dîner, avec terrasse, bar et scène. Cuisine aux influences levantines, espagnoles, françaises et marocaines : grillades, poisson, pâtes, tajines et options végétariennes. Le dîner s’accompagne de chanteurs, musiciens et danseurs.",
-      "A Mediterranean restaurant in Hivernage serving lunch and dinner, with a terrace, cocktail bar and stage. Levantine, Spanish, French and Moroccan influences include grilled meats, fish, pasta, tagines and vegetarian dishes. Live singers, musicians and dancers accompany dinner.",
-      "مطعم متوسطي في الحي الشتوي يقدم الغداء والعشاء، مع تراس وبار كوكتيلات ومنصة عروض. قائمة بلمسات شامية وإسبانية وفرنسية ومغربية، تشمل المشويات والأسماك والمعكرونة والطواجن وخيارات نباتية. ترافق العشاء عروض مغنين وموسيقيين وراقصين.",
-      "Restaurante mediterráneo en Hivernage para almuerzo y cena, con terraza, coctelería y escenario. Cocina de inspiración levantina, española, francesa y marroquí: carnes a la parrilla, pescado, pasta, tajines y opciones vegetarianas. Cantantes, músicos y bailarines acompañan la cena."
+      "Leopard Marrakech, sur le boulevard Mohammed VI, mêle cuisine méditerranéenne aux influences libanaises, espagnoles, françaises et marocaines. Le restaurant accueille le déjeuner en terrasse et propose des dîners animés, avec plusieurs espaces distincts à l’intérieur.",
+      "Leopard Marrakech on Boulevard Mohammed VI blends Mediterranean cooking with Lebanese, Spanish, French and Moroccan influences. It offers terrace lunches and lively dinners, with several distinct indoor areas.",
+      "يجمع ليوبارد مراكش بشارع محمد السادس بين مطبخ البحر الأبيض المتوسط وتأثيرات لبنانية وإسبانية وفرنسية ومغربية. يقدم الغداء على التراس وأمسيات عشاء مع عدة فضاءات داخلية مختلفة.",
+      "Leopard Marrakech, en el bulevar Mohammed VI, combina cocina mediterránea con influencias libanesas, españolas, francesas y marroquíes. Ofrece almuerzos en terraza y cenas animadas, con varios espacios interiores."
     ],
     "profileMeta": [
-      "Restaurant méditerranéen à Hivernage, ouvert au déjeuner et au dîner, avec terrasse, bar et scène. Cuisine aux influences levantines, espagnoles, françaises et marocaines : grillades, poisson, pâtes, tajines et options végétariennes. Le dîner s’accompagne de chanteurs, musiciens et danseurs.",
-      "A Mediterranean restaurant in Hivernage serving lunch and dinner, with a terrace, cocktail bar and stage. Levantine, Spanish, French and Moroccan influences include grilled meats, fish, pasta, tagines and vegetarian dishes. Live singers, musicians and dancers accompany dinner.",
-      "مطعم متوسطي في الحي الشتوي يقدم الغداء والعشاء، مع تراس وبار كوكتيلات ومنصة عروض. قائمة بلمسات شامية وإسبانية وفرنسية ومغربية، تشمل المشويات والأسماك والمعكرونة والطواجن وخيارات نباتية. ترافق العشاء عروض مغنين وموسيقيين وراقصين.",
-      "Restaurante mediterráneo en Hivernage para almuerzo y cena, con terraza, coctelería y escenario. Cocina de inspiración levantina, española, francesa y marroquí: carnes a la parrilla, pescado, pasta, tajines y opciones vegetarianas. Cantantes, músicos y bailarines acompañan la cena."
+      "Leopard Marrakech, sur le boulevard Mohammed VI, mêle cuisine méditerranéenne aux influences libanaises, espagnoles, françaises et marocaines. Le restaurant…",
+      "Leopard Marrakech on Boulevard Mohammed VI blends Mediterranean cooking with Lebanese, Spanish, French and Moroccan influences. It offers terrace lunches…",
+      "يجمع ليوبارد مراكش بشارع محمد السادس بين مطبخ البحر الأبيض المتوسط وتأثيرات لبنانية وإسبانية وفرنسية ومغربية. يقدم الغداء على التراس وأمسيات عشاء مع عدة…",
+      "Leopard Marrakech, en el bulevar Mohammed VI, combina cocina mediterránea con influencias libanesas, españolas, francesas y marroquíes. Ofrece almuerzos en…"
     ],
     "profileServices": [
       "Déjeuner • Dîner-spectacle • Terrasse • Cocktails • Menus végétariens • Événements privés",
@@ -15998,10 +16510,116 @@
       "reservation"
     ],
     "reference": "https://leopardmarrakech.com/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "email": "contact@leopardmarrakech.com",
     "hours": "Monday 12:00-02:00, Tuesday 12:00-02:00, Wednesday 12:00-02:00, Thursday 12:00-02:00, Friday 12:00-02:00, Saturday 12:00-02:00, Sunday 12:00-02:00",
-    "menu": "https://leopardmarrakech.com/menu/"
+    "menu": "https://leopardmarrakech.com/menu/",
+    "editorialProfile": {
+      "about": [
+        "Leopard Marrakech, sur le boulevard Mohammed VI, mêle cuisine méditerranéenne aux influences libanaises, espagnoles, françaises et marocaines. Le restaurant accueille le déjeuner en terrasse et propose des dîners animés, avec plusieurs espaces distincts à l’intérieur.",
+        "Leopard Marrakech on Boulevard Mohammed VI blends Mediterranean cooking with Lebanese, Spanish, French and Moroccan influences. It offers terrace lunches and lively dinners, with several distinct indoor areas.",
+        "يجمع ليوبارد مراكش بشارع محمد السادس بين مطبخ البحر الأبيض المتوسط وتأثيرات لبنانية وإسبانية وفرنسية ومغربية. يقدم الغداء على التراس وأمسيات عشاء مع عدة فضاءات داخلية مختلفة.",
+        "Leopard Marrakech, en el bulevar Mohammed VI, combina cocina mediterránea con influencias libanesas, españolas, francesas y marroquíes. Ofrece almuerzos en terraza y cenas animadas, con varios espacios interiores."
+      ],
+      "sections": [
+        {
+          "title": [
+            "À la carte",
+            "À la carte",
+            "قائمة الطعام",
+            "A la carta"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Plats à partager et cuisine méditerranéenne",
+                "Sharing plates and Mediterranean dishes",
+                "أطباق للمشاركة وأطباق متوسطية",
+                "Platos para compartir y cocina mediterránea"
+              ],
+              "text": [
+                "Mezzés et tapas, grillades inspirées du Levant, riz et fruits de mer côtoient tagines et spécialités marrakchies comme la tanjia. Des pâtes et risottos complètent la carte.",
+                "Mezze and tapas, Levantine-inspired grills, rice and seafood appear alongside Moroccan tagines and Marrakech specialties such as tanjia. Pasta and risotto round out the menu.",
+                "تضم القائمة المزة والتاباس والمشاوي المستوحاة من المشرق والأرز والمأكولات البحرية إلى جانب الطواجن والطنجية المراكشية، فضلاً عن المعكرونة والريزوتو.",
+                "La carta reúne mezze y tapas, parrilladas de inspiración levantina, arroz y marisco junto a tajines y especialidades de Marrakech como la tanjia. Se completa con pasta y risotto."
+              ],
+              "link": {
+                "url": "https://leopardmarrakech.com/menu/",
+                "label": [
+                  "Carte du restaurant",
+                  "Restaurant menu",
+                  "قائمة المطعم",
+                  "Carta del restaurante"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Options végétales",
+                "Vegetable-led options",
+                "خيارات نباتية",
+                "Opciones vegetales"
+              ],
+              "text": [
+                "Le restaurant présente notamment un tajine de légumes et un risotto aux champignons. Pour un régime végétalien, une allergie ou une adaptation précise, confirmez les ingrédients auprès de l’équipe.",
+                "The restaurant lists a vegetable tagine and mushroom risotto among its options. For vegan diets, allergies or specific adaptations, confirm ingredients with the team.",
+                "تشمل الخيارات طاجين الخضار وريزوتو الفطر. للنظام النباتي الصرف أو الحساسية أو أي تعديل معين، تحقق من المكونات مع فريق المطعم.",
+                "El restaurante incluye tajín de verduras y risotto de setas. Para una dieta vegana, alergias o adaptaciones específicas, confirma los ingredientes con el equipo."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Les espaces et les groupes",
+            "Dining areas and groups",
+            "الفضاءات والمجموعات",
+            "Espacios y grupos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Terrasse et salle",
+                "Terrace and dining room",
+                "التراس والقاعة",
+                "Terraza y sala"
+              ],
+              "text": [
+                "Une terrasse, une zone intérieure non-fumeurs, un bar lounge et une grande salle dédiée aux dîners-spectacles composent l’établissement. Le programme peut inclure chanteurs, musiciens et danseurs. Le programme habituel présente des performances à partir de 21 h 30 ; vérifiez la soirée choisie.",
+                "The layout includes a terrace, a non-smoking indoor dining area, lounge bar and larger hall for dinner shows. The evening program can include singers, musicians and dancers. The usual program describes performances from 9:30 PM; confirm your chosen evening.",
+                "يتكون المكان من تراس وقاعة داخلية لغير المدخنين وبار لاونج وقاعة كبيرة للعشاء مع العروض. وقد يشمل البرنامج مغنين وموسيقيين وراقصين. يبدأ البرنامج المعتاد للعروض من 21:30؛ تحقق من الأمسية المختارة.",
+                "El local dispone de terraza, zona interior para no fumadores, bar lounge y una sala grande para cenas con espectáculo. La noche puede incluir cantantes, músicos y bailarines. El programa habitual presenta actuaciones a partir de las 21:30; confirma la noche elegida."
+              ]
+            },
+            {
+              "title": [
+                "Repas de groupe",
+                "Group dining",
+                "وجبات المجموعات",
+                "Comidas de grupo"
+              ],
+              "text": [
+                "Les menus de groupe et privatisations distinguent la grande salle (130 places assises annoncées) et la terrasse (20 places assises annoncées). Les formules et configurations se confirment avec le restaurant.",
+                "Group menus and private bookings distinguish the main hall (listed for 130 seated guests) and terrace (listed for 20 seated guests). Confirm packages and configurations with the restaurant.",
+                "تميز وجبات المجموعات والحجوزات الخاصة بين القاعة الرئيسية (130 مقعداً بحسب المنشأة) والتراس (20 مقعداً). تُؤكد الصيغ والتنظيم مع المطعم.",
+                "Los menús de grupo y eventos privados distinguen la sala principal (130 plazas sentadas anunciadas) y la terraza (20 plazas sentadas anunciadas). Confirma las fórmulas y la configuración con el restaurante."
+              ],
+              "link": {
+                "url": "https://leopardmarrakech.com/formules-conviviales/",
+                "label": [
+                  "Menus de groupe",
+                  "Group menus",
+                  "قوائم المجموعات",
+                  "Menús de grupo"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Malak Émeraude",
@@ -16010,16 +16628,16 @@
     "website": "https://www.malakemeraude.com/",
     "phone": "+212 700 72 07 00",
     "profileDescriptions": [
-      "Restaurant-lounge à l’étage près du Savoy et du Menara Mall. La cuisine associe recettes marocaines revisitées et influences internationales ; bar à cocktails, terrasse panoramique et programme de spectacles artistiques pendant les soirées.",
-      "An upstairs restaurant and lounge near Savoy and Menara Mall. The menu combines contemporary Moroccan cooking with international influences. Cocktail bar, panoramic terrace and evening artistic performances.",
-      "مطعم ولاونج بالطابق العلوي قرب فندق سافوي ومينارا مول؛ يجمع المطبخ المغربي المعاصر ولمسات عالمية مع بار كوكتيلات وتراس بانورامي وبرنامج عروض فنية مسائية.",
-      "Restaurante lounge en la planta superior, cerca del Savoy y Menara Mall. Cocina marroquí contemporánea e internacional, coctelería, terraza panorámica y espectáculos por la noche."
+      "Sur l’avenue Mohammed VI, Malak Émeraude est une adresse de dîner-spectacle située à l’étage au-dessus du W Club. Le restaurant associe cuisine marocaine revisitée, influences internationales, bar et terrasse panoramique.",
+      "On Avenue Mohammed VI, Malak Émeraude is a dinner-show venue upstairs above W Club. It combines contemporary Moroccan cuisine, international influences, a bar and a panoramic terrace.",
+      "يقع مالاك إيميرود بشارع محمد السادس في الطابق العلوي فوق دبليو كلوب. يجمع بين عشاء مع عرض فني ومطبخ مغربي معاصر وتأثيرات عالمية وبار وتراس بانورامي.",
+      "En la avenida Mohammed VI, Malak Émeraude es un restaurante con espectáculo situado sobre W Club. Combina cocina marroquí contemporánea, influencias internacionales, bar y terraza panorámica."
     ],
     "profileMeta": [
-      "Restaurant-lounge à l’étage près du Savoy et du Menara Mall. La cuisine associe recettes marocaines revisitées et influences internationales ; bar à cocktails, terrasse panoramique et programme de spectacles artistiques pendant les soirées.",
-      "An upstairs restaurant and lounge near Savoy and Menara Mall. The menu combines contemporary Moroccan cooking with international influences. Cocktail bar, panoramic terrace and evening artistic performances.",
-      "مطعم ولاونج بالطابق العلوي قرب فندق سافوي ومينارا مول؛ يجمع المطبخ المغربي المعاصر ولمسات عالمية مع بار كوكتيلات وتراس بانورامي وبرنامج عروض فنية مسائية.",
-      "Restaurante lounge en la planta superior, cerca del Savoy y Menara Mall. Cocina marroquí contemporánea e internacional, coctelería, terraza panorámica y espectáculos por la noche."
+      "Sur l’avenue Mohammed VI, Malak Émeraude est une adresse de dîner-spectacle située à l’étage au-dessus du W Club. Le restaurant associe cuisine marocaine…",
+      "On Avenue Mohammed VI, Malak Émeraude is a dinner-show venue upstairs above W Club. It combines contemporary Moroccan cuisine, international influences, a…",
+      "يقع مالاك إيميرود بشارع محمد السادس في الطابق العلوي فوق دبليو كلوب. يجمع بين عشاء مع عرض فني ومطبخ مغربي معاصر وتأثيرات عالمية وبار وتراس بانورامي.",
+      "En la avenida Mohammed VI, Malak Émeraude es un restaurante con espectáculo situado sobre W Club. Combina cocina marroquí contemporánea, influencias…"
     ],
     "profileServices": [
       "Cuisine marocaine • Dîner-spectacle • Bar • Terrasse • Groupes",
@@ -16057,7 +16675,113 @@
       "reservation"
     ],
     "reference": "https://www.malakemeraude.com/",
-    "profileReviewed": "2026-12-26"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Sur l’avenue Mohammed VI, Malak Émeraude est une adresse de dîner-spectacle située à l’étage au-dessus du W Club. Le restaurant associe cuisine marocaine revisitée, influences internationales, bar et terrasse panoramique.",
+        "On Avenue Mohammed VI, Malak Émeraude is a dinner-show venue upstairs above W Club. It combines contemporary Moroccan cuisine, international influences, a bar and a panoramic terrace.",
+        "يقع مالاك إيميرود بشارع محمد السادس في الطابق العلوي فوق دبليو كلوب. يجمع بين عشاء مع عرض فني ومطبخ مغربي معاصر وتأثيرات عالمية وبار وتراس بانورامي.",
+        "En la avenida Mohammed VI, Malak Émeraude es un restaurante con espectáculo situado sobre W Club. Combina cocina marroquí contemporánea, influencias internacionales, bar y terraza panorámica."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Le dîner-spectacle",
+            "Dinner and live show",
+            "العشاء والعروض",
+            "Cena y espectáculo"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine et cadre",
+                "Cuisine and setting",
+                "المطبخ والفضاء",
+                "Cocina y ambiente"
+              ],
+              "text": [
+                "Le restaurant présente une cuisine marocaine contemporaine mêlée à des influences internationales. La terrasse surplombe la ville, avec une vue vers l’Atlas lorsque les conditions le permettent.",
+                "The restaurant serves contemporary Moroccan cuisine with international influences. The terrace looks over the city toward the Atlas Mountains when conditions allow.",
+                "يقدم المطعم مطبخاً مغربياً معاصراً مع تأثيرات عالمية، ويطل التراس على المدينة باتجاه جبال الأطلس عندما تسمح الظروف.",
+                "El restaurante ofrece cocina marroquí contemporánea con influencias internacionales. La terraza domina la ciudad con vistas hacia el Atlas cuando las condiciones lo permiten."
+              ]
+            },
+            {
+              "title": [
+                "Spectacle pendant le repas",
+                "Show during dinner",
+                "عرض أثناء العشاء",
+                "Espectáculo durante la cena"
+              ],
+              "text": [
+                "Le programme artistique accompagne le dîner chaque soir selon le concept du restaurant. Pour une représentation ou un horaire précis, confirmez le programme lors de la réservation.",
+                "Live performance accompanies dinner as part of the venue’s regular evening format. Confirm the program when reserving if you have a particular performance or timing in mind.",
+                "ترافق العشاء عروض فنية ضمن برنامج الأمسيات المعتاد. للاستفسار عن عرض أو موعد محدد، أكد البرنامج عند الحجز.",
+                "El espectáculo en directo acompaña la cena como parte del formato habitual de la noche. Confirma la programación al reservar si buscas una actuación u horario concretos."
+              ],
+              "link": {
+                "url": "https://www.malakemeraude.com/programme-artistique/",
+                "label": [
+                  "Programme artistique",
+                  "Live show",
+                  "البرنامج الفني",
+                  "Programa artístico"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Conditions de réservation",
+            "Reservation conditions",
+            "شروط الحجز",
+            "Condiciones de reserva"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Tenue et ponctualité",
+                "Dress and punctuality",
+                "اللباس والالتزام بالوقت",
+                "Vestimenta y puntualidad"
+              ],
+              "text": [
+                "Tenue élégante exigée ; le règlement exclut notamment les vêtements de sport, shorts et claquettes. Un numéro joignable est demandé. Au-delà de 15 minutes de retard, la table peut ne plus être disponible.",
+                "Elegant attire is required; the venue excludes sportswear, shorts and flip-flops. A reachable phone number is required. After a 15-minute delay, the table may no longer be held.",
+                "تُطلب ملابس أنيقة؛ ويستثني نظام المكان خاصة الملابس الرياضية والسراويل القصيرة والنعال. يجب تقديم رقم هاتف متاح، وقد لا تبقى الطاولة محفوظة بعد تأخر 15 دقيقة.",
+                "Se exige vestimenta elegante; el establecimiento excluye ropa deportiva, pantalones cortos y chanclas. Se solicita un teléfono localizable. Tras 15 minutos de retraso, la mesa puede dejar de estar disponible."
+              ]
+            },
+            {
+              "title": [
+                "Groupes",
+                "Groups",
+                "المجموعات",
+                "Grupos"
+              ],
+              "text": [
+                "Les réservations de plus de 15 personnes sont traitées comme demandes de groupe. Pour les conditions et le programme, utilisez les contacts de réservation du restaurant. Autres numéros : +212 700 73 07 00 et +212 700 71 07 00.",
+                "Reservations for more than 15 people are treated as group requests. Use the restaurant’s reservation contacts to discuss conditions and the program. Additional numbers: +212 700 73 07 00 and +212 700 71 07 00.",
+                "تتعامل المنشأة مع الحجوزات لأكثر من 15 شخصاً كطلبات مجموعات. استخدم بيانات الحجز لمناقشة الشروط والبرنامج. أرقام إضافية: ‎+212 700 73 07 00 و‎+212 700 71 07 00.",
+                "Las reservas para más de 15 personas se tramitan como solicitudes de grupo. Utiliza los contactos de reservas para consultar las condiciones y programación. Otros teléfonos: +212 700 73 07 00 y +212 700 71 07 00."
+              ],
+              "link": {
+                "url": "https://www.malakemeraude.com/reservation/",
+                "label": [
+                  "Conditions et réservations",
+                  "Conditions and reservations",
+                  "الشروط والحجز",
+                  "Condiciones y reservas"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Villa Chakamani",
@@ -16069,16 +16793,16 @@
     "instagram": "https://www.instagram.com/villachakamani/",
     "menu": "https://www.villachakamani.com/le-menu-hivernage-marrakech-villa-chakamani/",
     "profileDescriptions": [
-      "Brasserie bistronomique franco-méditerranéenne à l’angle de l’avenue Echouhada et de l’avenue de Paris. Installée dans une villa de 1958 restaurée, elle réunit une salle ouverte sur le jardin, un salon à l’étage avec balcon et un rooftop à ciel ouvert. Le chef Youssef Ait Belkas signe la cuisine ; les soirées associant piano, chant et DJ prolongent le dîner.",
-      "French-Mediterranean bistronomy at the corner of Avenue Echouhada and Avenue de Paris. The restored 1958 villa has a dining room opening onto a garden, an upstairs lounge with a balcony, and an open-air rooftop. Chef Youssef Ait Belkas leads the kitchen; live piano, vocals and resident DJs accompany the evening experience.",
-      "مطعم يقدم أطباقاً فرنسية ومتوسطية بلمسة عصرية عند تقاطع شارع الشهداء وشارع باريس بحي الشتاء. يشغل فيلا مجددة تعود إلى 1958، تضم قاعة تطل على الحديقة وصالوناً بشرفة في الطابق الأول وتراساً مفتوحاً على السطح. يشرف الشيف يوسف آيت بلقاس على المطبخ، وتشمل السهرات العزف على البيانو والغناء والدي جي.",
-      "Brasserie bistronómica francomediterránea en la esquina de la avenida Echouhada con la avenida de París. La villa restaurada de 1958 cuenta con un comedor abierto al jardín, salón superior con balcón y azotea al aire libre. El chef Youssef Ait Belkas dirige la cocina; el piano en directo, la voz y los DJ residentes animan las veladas."
+      "La Villa Chakamani occupe une demeure des années 1950 restaurée, à l’angle de l’avenue Echouhada et de l’avenue de Paris. Sa table d’inspiration bistronomique française s’inscrit dans trois espaces distincts : jardin, salon à l’étage et rooftop.",
+      "Villa Chakamani occupies a restored 1950s villa at the corner of Avenue Echouhada and Avenue de Paris. Its French bistronomy table is divided into three distinct settings: the garden, upstairs lounge and rooftop.",
+      "تشغل فيلا شاكاماني منزلاً مرمماً من خمسينيات القرن الماضي عند تقاطع شارع الشهداء وشارع باريس. وتقدم مطبخاً فرنسياً مستوحى من البيسترونومي في ثلاثة فضاءات: الحديقة وصالون الطابق العلوي والسطح.",
+      "Villa Chakamani ocupa una villa restaurada de los años 50 en la esquina de las avenidas Echouhada y París. Su cocina de inspiración bistronómica francesa se reparte en tres ambientes: jardín, salón superior y azotea."
     ],
     "profileMeta": [
-      "Villa Chakamani : restaurant franco-méditerranéen de l’Hivernage, villa historique, jardin, rooftop et musique live. Carte et réservation à Marrakech.",
-      "Villa Chakamani is a French-Mediterranean restaurant in Hivernage, Marrakech, with garden dining, a rooftop, and live music. Menu and reservations.",
-      "فيلا شاكاماني: مطعم فرنسي متوسطي بحي الشتاء في مراكش، حديقة وتراس على السطح وموسيقى حية. القائمة والحجز.",
-      "Villa Chakamani: restaurante francomediterráneo de Hivernage, Marrakech, con jardín, azotea y música en directo. Carta y reservas."
+      "La Villa Chakamani occupe une demeure des années 1950 restaurée, à l’angle de l’avenue Echouhada et de l’avenue de Paris. Sa table d’inspiration…",
+      "Villa Chakamani occupies a restored 1950s villa at the corner of Avenue Echouhada and Avenue de Paris. Its French bistronomy table is divided into three…",
+      "تشغل فيلا شاكاماني منزلاً مرمماً من خمسينيات القرن الماضي عند تقاطع شارع الشهداء وشارع باريس. وتقدم مطبخاً فرنسياً مستوحى من البيسترونومي في ثلاثة فضاءات…",
+      "Villa Chakamani ocupa una villa restaurada de los años 50 en la esquina de las avenidas Echouhada y París. Su cocina de inspiración bistronómica francesa se…"
     ],
     "profileServices": [
       "Cuisine française et méditerranéenne • Dîner animé • Bar • Jardin et rooftop • Privatisations • Voiturier",
@@ -16123,8 +16847,105 @@
       "groups"
     ],
     "reference": "https://www.villachakamani.com/",
-    "profileReviewed": "2026-12-26",
-    "mapUnverified": true
+    "profileReviewed": "2026-12-27",
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "La Villa Chakamani occupe une demeure des années 1950 restaurée, à l’angle de l’avenue Echouhada et de l’avenue de Paris. Sa table d’inspiration bistronomique française s’inscrit dans trois espaces distincts : jardin, salon à l’étage et rooftop.",
+        "Villa Chakamani occupies a restored 1950s villa at the corner of Avenue Echouhada and Avenue de Paris. Its French bistronomy table is divided into three distinct settings: the garden, upstairs lounge and rooftop.",
+        "تشغل فيلا شاكاماني منزلاً مرمماً من خمسينيات القرن الماضي عند تقاطع شارع الشهداء وشارع باريس. وتقدم مطبخاً فرنسياً مستوحى من البيسترونومي في ثلاثة فضاءات: الحديقة وصالون الطابق العلوي والسطح.",
+        "Villa Chakamani ocupa una villa restaurada de los años 50 en la esquina de las avenidas Echouhada y París. Su cocina de inspiración bistronómica francesa se reparte en tres ambientes: jardín, salón superior y azotea."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Choisir son espace",
+            "Choose a setting",
+            "اختيار الفضاء",
+            "Elegir el espacio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Salle et jardin",
+                "Dining room and garden",
+                "القاعة والحديقة",
+                "Sala y jardín"
+              ],
+              "text": [
+                "La salle du rez-de-chaussée s’ouvre sur un jardin arboré, annoncé pour 84 couverts. C’est le cadre de la partie restaurant de la villa.",
+                "The ground-floor dining room opens onto a tree-lined garden listed for 84 diners. This is the villa’s restaurant setting.",
+                "تفتح قاعة الطابق الأرضي على حديقة مشجرة تتسع بحسب المنشأة لـ84 شخصاً، وهي جزء المطعم في الفيلا.",
+                "La sala de la planta baja se abre a un jardín arbolado anunciado para 84 comensales. Es el espacio de restaurante de la villa."
+              ]
+            },
+            {
+              "title": [
+                "Salon et rooftop",
+                "Lounge and rooftop",
+                "الصالون والسطح",
+                "Salón y azotea"
+              ],
+              "text": [
+                "À l’étage, le salon et son balcon offrent un cadre plus intime. Le rooftop ouvert est annoncé pour 70 couverts ; sa disponibilité dépend de la configuration de la soirée.",
+                "The upstairs lounge and balcony provide a more intimate setting. The open-air rooftop is described as seating 70; availability depends on the evening’s configuration.",
+                "يوفر صالون الطابق العلوي وشرفته أجواء أكثر خصوصية. يتسع السطح المفتوح بحسب المنشأة لـ70 شخصاً، ويعتمد توفره على تنظيم الأمسية.",
+                "El salón superior y su balcón ofrecen un ambiente más íntimo. La azotea al aire libre se anuncia para 70 comensales; su disponibilidad depende de la organización de la noche."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Dîner et réservations",
+            "Dinner and reservations",
+            "العشاء والحجز",
+            "Cena y reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Service",
+                "Service",
+                "الخدمة",
+                "Servicio"
+              ],
+              "text": [
+                "Le dîner s’accompagne d’une programmation musicale pouvant réunir piano, chant et DJ. Les heures d’ouverture publiées diffèrent entre 18 h et 19 h ; le déjeuner est annoncé comme à venir, sans date de démarrage confirmée.",
+                "Dinner is accompanied by a music program that can include piano, vocals and DJs. Published opening times differ between 6 and 7 PM; lunch service is advertised as forthcoming, without a confirmed start date.",
+                "يرافق العشاء برنامج موسيقي قد يضم البيانو والغناء والدي جي. تختلف أوقات الافتتاح المنشورة بين السادسة والسابعة مساءً؛ وخدمة الغداء معلن عنها مستقبلاً دون موعد مؤكد.",
+                "La cena se acompaña de una programación musical que puede incluir piano, canto y DJ. Los horarios publicados difieren entre las 18:00 y las 19:00; el almuerzo se anuncia como próximo, sin fecha confirmada."
+              ]
+            },
+            {
+              "title": [
+                "Modalités",
+                "Booking conditions",
+                "شروط الحجز",
+                "Condiciones"
+              ],
+              "text": [
+                "Réservation conseillée, tenue chic décontractée demandée. Pour un groupe ou une privatisation, précisez l’espace et le nombre de convives ; le service voiturier est proposé en soirée. L’American Express n’est pas acceptée actuellement.",
+                "Reservations are recommended and smart casual clothing is requested. For a group or private event, specify the space and party size; evening valet parking is offered. American Express is not currently accepted.",
+                "يُنصح بالحجز وتُطلب ملابس أنيقة غير رسمية. للمجموعات أو المناسبات الخاصة، حدد الفضاء وعدد الضيوف؛ تتوفر خدمة صف السيارات مساءً. لا تقبل المنشأة بطاقات أمريكان إكسبريس حالياً.",
+                "Se recomienda reservar y se solicita vestimenta elegante informal. Para grupos o eventos privados, indica el espacio y el número de comensales; hay servicio de aparcacoches por la noche. Actualmente no se acepta American Express."
+              ],
+              "link": {
+                "url": "https://www.villachakamani.com/en/contact-en-villa-chakamani-marrakech/",
+                "label": [
+                  "Réservations et privatisations",
+                  "Reservations and private events",
+                  "الحجز والمناسبات الخاصة",
+                  "Reservas y eventos privados"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "MAURES Eyewear Majorelle",
@@ -16617,7 +17438,22 @@
                 "Tortilla, croquetas and patatas bravas are among the restaurant’s Spanish classics. The tapas format allows several dishes to be shared in one meal.",
                 "تضم الأطباق الإسبانية المعروفة تورتيلا وكروكيتاس وباتاتاس برافاس. ويتيح نظام التاباس مشاركة عدة أطباق خلال الوجبة.",
                 "La tortilla, las croquetas y las patatas bravas son algunos de sus clásicos españoles. El formato de tapas permite compartir varios platos en una sola comida."
-              ]
+              ],
+              "link": {
+                "url": "https://m.ahstatic.com/is/content/accorhotels/HCM_RM_4877765pdf",
+                "label": [
+                  "Carte tapas",
+                  "Tapas menu",
+                  "قائمة التاباس",
+                  "Carta de tapas"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
             },
             {
               "title": [
@@ -16631,7 +17467,22 @@
                 "Sangria, cocktails and Spanish wines accompany the menu. The music and decor draw on Spanish culture; contact the restaurant about any scheduled entertainment.",
                 "ترافق القائمة السانغريا والكوكتيلات والنبيذ الإسباني. وتستوحي الموسيقى والديكور الأجواء الإسبانية، ويُستفسر من المطعم عن مواعيد أي عروض.",
                 "Sangría, cócteles y vinos españoles acompañan la carta. La música y la decoración se inspiran en la cultura española; consulta con el restaurante la programación de actuaciones."
-              ]
+              ],
+              "link": {
+                "url": "https://m.ahstatic.com/is/content/accorhotels/HCM_RC_9165658pdf",
+                "label": [
+                  "Carte des boissons",
+                  "Drinks menu",
+                  "قائمة المشروبات",
+                  "Carta de bebidas"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
             }
           ]
         },
