@@ -4677,6 +4677,77 @@
       "gaps": [
         "No verified current branch hours or direct phone. No collection inventory or prices."
       ]
+    },
+    {
+      "name": "Hanane Center & Spa",
+      "slug": "hanane-center-spa",
+      "sourceUrls": [
+        "https://hananecenter.com/",
+        "https://hananecenter.com/nous-contacter/",
+        "https://www.myguidemarrakech.com/wellness/hanane-center-spa-massage-hammam-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official embedded map is street-level only; no verified premise pin. No treatment claims, prices or booking policies."
+      ]
+    },
+    {
+      "name": "Inside Beauty Marrakech",
+      "slug": "inside-beauty-marrakech",
+      "sourceUrls": [
+        "https://www.insidebeauty.info/",
+        "https://coiffeur.ma/salon/inside-beauty-marrakech",
+        "https://marocindex.com/en/marrakech/hair-salon/inside-beauty-marrakech",
+        "https://finder.ma/fr/biz/inside-beauty-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Direct official site returned 503; no website button; conflicting hours omitted. Contact and address corroborated."
+      ]
+    },
+    {
+      "name": "Chocolathé",
+      "slug": "chocolathe",
+      "sourceUrls": [
+        "https://chocolathe.ma/contact",
+        "https://chocolathe.ma/a-propos",
+        "https://citybook.ma/marrakech/restaurant/chocolathe-restaurant"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No health or nutrition claims, menu prices or stock claims."
+      ]
+    },
+    {
+      "name": "Qafila Society",
+      "slug": "qafila-society",
+      "sourceUrls": [
+        "https://qafilasociety.com/our-locations/qafila-society-marrakech/",
+        "https://qafilasociety.com/our-locations/qafila-society-marrakech/meeting-training-rooms/",
+        "https://workin.space/en/morocco/marrakesh/qafila-society"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No verified exact opening hours; no pricing or future accommodation claims."
+      ]
+    },
+    {
+      "name": "OM Studio Marrakech",
+      "slug": "om-studio-marrakech",
+      "sourceUrls": [
+        "https://omyoga.ma/studio/marrakech",
+        "https://omyoga.ma/contact/",
+        "https://www.leguide-marrakech.com/fr/bien-etre/om-yoga-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Class times vary; no fixed opening hours. No prices or class access promises."
+      ]
     }
   ]
 }

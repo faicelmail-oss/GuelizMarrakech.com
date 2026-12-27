@@ -64,7 +64,12 @@
     "birkenstock-carre-eden",
     "time-road-carre-eden",
     "pandora-carre-eden",
-    "pandora-m-avenue"
+    "pandora-m-avenue",
+    "hanane-center-spa",
+    "inside-beauty-marrakech",
+    "chocolathe",
+    "qafila-society",
+    "om-studio-marrakech"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1057,6 +1062,69 @@
         -8.0167539
       ],
       "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+    },
+    "hanane-center-spa": {
+      "sources": [
+        "https://hananecenter.com/",
+        "https://hananecenter.com/nous-contacter/",
+        "https://www.myguidemarrakech.com/wellness/hanane-center-spa-massage-hammam-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": null
+    },
+    "inside-beauty-marrakech": {
+      "sources": [
+        "https://www.insidebeauty.info/",
+        "https://coiffeur.ma/salon/inside-beauty-marrakech",
+        "https://marocindex.com/en/marrakech/hair-salon/inside-beauty-marrakech",
+        "https://finder.ma/fr/biz/inside-beauty-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6390395,
+        -8.0105148
+      ],
+      "geo": "Official address and phone corroborated by Coiffeur.ma and Finder; named Marocindex listing publishes exact directions and structured geocoordinates."
+    },
+    "chocolathe": {
+      "sources": [
+        "https://chocolathe.ma/contact",
+        "https://chocolathe.ma/a-propos",
+        "https://citybook.ma/marrakech/restaurant/chocolathe-restaurant"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6272812,
+        -8.0155274
+      ],
+      "geo": "Official address matches Citybook named Google Place URL with explicit place coordinate (not map viewport)."
+    },
+    "qafila-society": {
+      "sources": [
+        "https://qafilasociety.com/our-locations/qafila-society-marrakech/",
+        "https://qafilasociety.com/our-locations/qafila-society-marrakech/meeting-training-rooms/",
+        "https://workin.space/en/morocco/marrakesh/qafila-society"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6326204,
+        -8.01404
+      ],
+      "geo": "Official exact street and floor confirmed by Workin.space listing with LocalBusiness geocoordinates for the same address."
+    },
+    "om-studio-marrakech": {
+      "sources": [
+        "https://omyoga.ma/studio/marrakech",
+        "https://omyoga.ma/contact/",
+        "https://www.leguide-marrakech.com/fr/bien-etre/om-yoga-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6244222,
+        -8.0157307
+      ],
+      "geo": "Official studio location within Mövenpick; same hotel's verified Accor property coordinates, not internal studio entrance."
     }
   }
 }
