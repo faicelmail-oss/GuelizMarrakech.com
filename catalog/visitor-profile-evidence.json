@@ -84,7 +84,12 @@
     "nouamane-barbershop-gueliz",
     "hba-studio",
     "archimath",
-    "cafe-chez-rania"
+    "cafe-chez-rania",
+    "dai-marrakech",
+    "walida-kitchen",
+    "flou-by-shadia-gueliz",
+    "atelier-44-gueliz",
+    "m-pat-coiffure-gueliz"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1322,6 +1327,65 @@
         -8.01292
       ],
       "geo": "Named OpenStreetMap node 14203640201 via Mapcarta; recent restaurant sources confirm exact street and phone."
+    },
+    "dai-marrakech": {
+      "sources": [
+        "https://www.dairestaurants.com/",
+        "https://www.dairestaurants.com/contact",
+        "https://www.dairestaurants.com/fr/menu",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d28673523-Reviews-Dai_Marrakech-Marrakech_Marrakech_Safi.html"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Exact address supported by operator and independent restaurant listing."
+    },
+    "walida-kitchen": {
+      "sources": [
+        "https://walidakitchen.com/fr/index.html",
+        "https://walidakitchen.com/en/legal-notice.html",
+        "https://sam.ma/restaurant/walida-kitchen-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Operator and SAM independently corroborate 4 rue Rahal Ben Ahmed and phone."
+    },
+    "flou-by-shadia-gueliz": {
+      "sources": [
+        "https://www.floubyshadia.ma/boutiques/marrakech-gueliz/",
+        "https://www.floubyshadia.ma/",
+        "https://www.telecontact.ma/annonceur/flou-by-shadia/3062772/marrakech.php"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6366,
+        -8.0158
+      ],
+      "geo": "Official branch directions coordinates, phone and building identity corroborated."
+    },
+    "atelier-44-gueliz": {
+      "sources": [
+        "https://www.atelier44-marrakech.com/boutiques",
+        "https://www.best-shopping-marrakech.com/shop/atelier-44/",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/atelier-44-marrakech-gueliz?to=place.ChIJ2XFvd8Tvrw0RZMop5RuEVw0",
+        "https://ousortir.ma/lieu/atelier-44/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6351334,
+        -8.0108367
+      ],
+      "geo": "Independent named map destination and exact address corroborated."
+    },
+    "m-pat-coiffure-gueliz": {
+      "sources": [
+        "https://mpat-coiffure.com/",
+        "https://mpat-coiffure.com/salons.html",
+        "https://mpat-coiffure.com/contact.html",
+        "https://mywaqti.com/etablissements/mpat-coiffure-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Operator and listing corroborate Rue Errouda, landmark and schedule."
     }
   }
 }
