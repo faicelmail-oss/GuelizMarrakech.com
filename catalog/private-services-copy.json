@@ -3,7 +3,7 @@
     "title": "Guéliz Private Services",
     "label": "Personal and business services",
     "intro": "Need to find a particular product, arrange a local appointment or prepare a business or private occasion in Marrakech? Tell us what you need, and we will review what assistance we can provide.",
-    "cta": "Request assistance",
+    "cta": "Start a request",
     "heading": "Services",
     "sub": "Tell us what you need. We assess each request individually.",
     "groups": [
@@ -50,7 +50,7 @@
     "select": "Choose a service",
     "details": "What do you need?",
     "placeholder": "For example: a meeting space for six people near Avenue Mohammed V.",
-    "next": "Prepare email",
+    "next": "Prepare request email",
     "preview": "Your request opens in your email app. No message is sent or saved by this page.",
     "travelheading": "Travel reservations",
     "travelcopy": "This service does not arrange hotel bookings, transport, guided visits or other travel services.",
@@ -63,7 +63,7 @@
     "meta": "Personal and business assistance in Marrakech: shopping, gifts, local practical services, dining venues, meeting spaces and supplier research.",
     "email": "Email us directly",
     "privacy": "Privacy policy",
-    "process": "How requests are handled",
+    "process": "How it works",
     "steps": [
       "We review your request and tell you whether we can assist.",
       "We confirm the scope and fee before you decide.",
@@ -76,13 +76,68 @@
     "location_placeholder": "Guéliz, Hivernage, or another area",
     "timeline": "Preferred date or timing (optional)",
     "timeline_placeholder": "e.g. January 12, afternoon",
-    "contact_note": "No online payment or confirmed reservation is made here."
+    "contact_note": "No online payment or confirmed reservation is made here.",
+    "hero_title": "Private Services",
+    "hero_subtitle": "Personal and professional assistance in Marrakech",
+    "select_title": "Select a service",
+    "form_title": "Your request",
+    "form_subtitle": "Tell us about your requirements",
+    "form_intro": "We will review your request, confirm whether we can assist and send you a quote before any commitment.",
+    "fee": "Service fee agreed in advance",
+    "scope": "Local services only. Hotel, transport and guided-tour reservations are excluded.",
+    "fields": [
+      [
+        "Hairdressing, tailoring, local appointments",
+        "Type of service or establishment",
+        "Special requirements (optional)",
+        "e.g. Tailoring appointment on Tuesday afternoon"
+      ],
+      [
+        "Specific products, local shops, gifts",
+        "Product, occasion or preferences",
+        "Approximate budget (optional)",
+        "e.g. Handmade ceramic serving set as a gift"
+      ],
+      [
+        "Alterations, laundry, repairs",
+        "Task or service required",
+        "Special requirements (optional)",
+        "e.g. Alterations to a jacket before Friday"
+      ],
+      [
+        "Private dining, venue research",
+        "Occasion or type of venue",
+        "Number of guests (optional)",
+        "e.g. Quiet private dining room for eight people"
+      ],
+      [
+        "Meeting rooms and coworking options",
+        "Type of space and equipment required",
+        "Number of people (optional)",
+        "e.g. Meeting room for six, with a screen"
+      ],
+      [
+        "Products and professional services",
+        "Product or professional service required",
+        "Quantity or project size (optional)",
+        "e.g. Local supplier for custom furniture"
+      ]
+    ],
+    "hero_text": "For a particular purchase, a private occasion, a meeting or a practical local need, submit your request to our team.",
+    "extra": "Additional information",
+    "optional": "Optional",
+    "selected": "Selected service",
+    "step_headers": [
+      "Your requirements",
+      "Our proposal",
+      "Your decision"
+    ]
   },
   "fr": {
     "title": "Services privés Guéliz",
     "label": "Services aux particuliers et aux professionnels",
     "intro": "Vous recherchez un produit précis, un rendez-vous local ou un lieu pour une réception ou une réunion à Marrakech ? Présentez votre besoin pour que nous puissions examiner l’assistance possible.",
-    "cta": "Présenter une demande",
+    "cta": "Faire une demande",
     "heading": "Nos services",
     "sub": "Chaque demande est examinée en fonction de vos besoins.",
     "groups": [
@@ -129,7 +184,7 @@
     "select": "Choisir un service",
     "details": "Quel est votre besoin ?",
     "placeholder": "Par exemple : un espace de réunion pour six personnes près de l’avenue Mohammed V.",
-    "next": "Préparer un e-mail",
+    "next": "Préparer la demande par e-mail",
     "preview": "Votre demande s’ouvre dans votre messagerie. Aucun message n’est envoyé ni enregistré sur cette page.",
     "travelheading": "Réservations de voyage",
     "travelcopy": "Ce service n’organise pas de réservations d’hôtels, de transports, de visites guidées ni d’autres prestations de voyage.",
@@ -142,7 +197,7 @@
     "meta": "Services aux particuliers et aux professionnels à Marrakech : achats, cadeaux, services du quotidien, restaurants, espaces de réunion et fournisseurs.",
     "email": "Nous écrire directement",
     "privacy": "Politique de confidentialité",
-    "process": "Traitement des demandes",
+    "process": "Fonctionnement",
     "steps": [
       "Nous examinons votre demande et vous indiquons si nous pouvons intervenir.",
       "Nous confirmons le périmètre et les frais avant votre décision.",
@@ -155,7 +210,62 @@
     "location_placeholder": "Guéliz, Hivernage ou un autre quartier",
     "timeline": "Date ou période souhaitée (facultatif)",
     "timeline_placeholder": "Par exemple : le 12 janvier, l’après-midi",
-    "contact_note": "Aucun paiement ni réservation confirmée en ligne."
+    "contact_note": "Aucun paiement ni réservation confirmée en ligne.",
+    "hero_title": "Services privés",
+    "hero_subtitle": "Assistance aux particuliers et aux professionnels à Marrakech",
+    "select_title": "Choisissez un service",
+    "form_title": "Votre demande",
+    "form_subtitle": "Précisez vos besoins",
+    "form_intro": "Nous examinons votre demande, confirmons si nous pouvons intervenir et vous adressons un devis avant tout engagement.",
+    "fee": "Frais de service définis à l’avance",
+    "scope": "Services de proximité uniquement, hors réservations d’hôtels, de transports et de visites guidées.",
+    "fields": [
+      [
+        "Coiffure, retouches, services de proximité",
+        "Type de service ou d’établissement",
+        "Exigences particulières (facultatif)",
+        "Par exemple : rendez-vous chez un retoucheur mardi après-midi"
+      ],
+      [
+        "Produits précis, boutiques locales, cadeaux",
+        "Article, occasion ou préférences",
+        "Budget approximatif (facultatif)",
+        "Par exemple : service de table en céramique artisanale"
+      ],
+      [
+        "Retouches, pressing, réparations",
+        "Tâche ou service souhaité",
+        "Exigences particulières (facultatif)",
+        "Par exemple : retouches d’une veste avant vendredi"
+      ],
+      [
+        "Repas privés, recherche de lieux",
+        "Occasion ou type de lieu souhaité",
+        "Nombre d’invités (facultatif)",
+        "Par exemple : un salon privé et calme pour huit personnes"
+      ],
+      [
+        "Salles de réunion, coworking",
+        "Type d’espace et équipements souhaités",
+        "Nombre de participants (facultatif)",
+        "Par exemple : salle de réunion avec écran pour six personnes"
+      ],
+      [
+        "Produits et prestations professionnelles",
+        "Produit ou prestation recherchée",
+        "Quantité ou taille du projet (facultatif)",
+        "Par exemple : fournisseur de mobilier sur mesure"
+      ]
+    ],
+    "hero_text": "Pour un achat précis, une réception, une réunion ou un besoin du quotidien, adressez votre demande à notre équipe.",
+    "extra": "Informations complémentaires",
+    "optional": "Facultatif",
+    "selected": "Service sélectionné",
+    "step_headers": [
+      "Votre besoin",
+      "Notre proposition",
+      "Votre décision"
+    ]
   },
   "ar": {
     "title": "خدمات جليز الخاصة",
@@ -208,7 +318,7 @@
     "select": "اختر خدمة",
     "details": "ماذا تحتاج؟",
     "placeholder": "مثلاً: قاعة اجتماع لستة أشخاص قرب شارع محمد الخامس.",
-    "next": "إعداد رسالة بريد إلكتروني",
+    "next": "إعداد الطلب عبر البريد الإلكتروني",
     "preview": "يفتح طلبك في تطبيق البريد الإلكتروني. لا تُرسل هذه الصفحة أي رسالة ولا تخزن الطلب.",
     "home": "الرئيسية",
     "all": "الخدمات الخاصة",
@@ -221,7 +331,7 @@
     "meta": "خدمات للأفراد والمهنيين في مراكش: التسوق والهدايا والخدمات اليومية والمطاعم وقاعات الاجتماعات والبحث عن الموردين.",
     "email": "راسلنا مباشرة",
     "privacy": "سياسة الخصوصية",
-    "process": "كيفية معالجة الطلبات",
+    "process": "كيفية الاستفادة",
     "steps": [
       "ندرس طلبك ونخبرك بإمكانية مساعدتك.",
       "نحدد نطاق المساعدة ورسومها قبل أن تقرر.",
@@ -234,13 +344,68 @@
     "location_placeholder": "جليز أو الحي الشتوي أو حي آخر",
     "timeline": "الموعد أو الفترة المطلوبة (اختياري)",
     "timeline_placeholder": "مثلاً: 12 يناير بعد الظهر",
-    "contact_note": "لا يتم الدفع أو تأكيد الحجز عبر هذه الصفحة."
+    "contact_note": "لا يتم الدفع أو تأكيد الحجز عبر هذه الصفحة.",
+    "hero_title": "الخدمات الخاصة",
+    "hero_subtitle": "مساعدة الأفراد والمهنيين في مراكش",
+    "select_title": "اختر خدمة",
+    "form_title": "طلبك",
+    "form_subtitle": "حدد احتياجاتك",
+    "form_intro": "ندرس طلبك ونحدد إمكانية المساعدة ونرسل لك عرض سعر قبل أي التزام.",
+    "fee": "تحديد رسوم الخدمة مسبقاً",
+    "scope": "خدمات محلية فقط، دون حجوزات الفنادق أو النقل أو الزيارات المصحوبة بمرشد.",
+    "fields": [
+      [
+        "الحلاقة والخياطة وخدمات القرب",
+        "نوع الخدمة أو المنشأة",
+        "شروط خاصة (اختياري)",
+        "مثلاً: موعد لدى خياط يوم الثلاثاء بعد الظهر"
+      ],
+      [
+        "منتجات محددة ومتاجر محلية وهدايا",
+        "المنتج أو المناسبة أو التفضيلات",
+        "الميزانية التقريبية (اختياري)",
+        "مثلاً: طقم أواني خزفية يدوية كهدية"
+      ],
+      [
+        "تعديل الملابس والتنظيف والإصلاح",
+        "المهمة أو الخدمة المطلوبة",
+        "شروط خاصة (اختياري)",
+        "مثلاً: تعديل سترة قبل الجمعة"
+      ],
+      [
+        "وجبات خاصة والبحث عن أماكن",
+        "نوع المناسبة أو المكان",
+        "عدد الضيوف (اختياري)",
+        "مثلاً: قاعة طعام خاصة وهادئة لثمانية أشخاص"
+      ],
+      [
+        "قاعات الاجتماعات والعمل المشترك",
+        "نوع الفضاء والتجهيزات المطلوبة",
+        "عدد المشاركين (اختياري)",
+        "مثلاً: قاعة اجتماع لستة أشخاص مع شاشة"
+      ],
+      [
+        "منتجات وخدمات مهنية",
+        "المنتج أو الخدمة المهنية المطلوبة",
+        "الكمية أو حجم المشروع (اختياري)",
+        "مثلاً: مورد أثاث حسب الطلب"
+      ]
+    ],
+    "hero_text": "لشراء منتج معين أو تنظيم مناسبة خاصة أو اجتماع أو تلبية احتياج يومي، أرسل طلبك إلى فريقنا.",
+    "extra": "معلومات إضافية",
+    "optional": "اختياري",
+    "selected": "الخدمة المختارة",
+    "step_headers": [
+      "احتياجك",
+      "اقتراحنا",
+      "قرارك"
+    ]
   },
   "es": {
     "title": "Servicios privados Guéliz",
     "label": "Servicios personales y profesionales",
     "intro": "¿Buscas un producto concreto, una cita con un proveedor local o un espacio para una celebración o reunión en Marrakech? Cuéntanos qué necesitas para evaluar cómo podemos ayudarte.",
-    "cta": "Presentar solicitud",
+    "cta": "Presentar una solicitud",
     "heading": "Nuestros servicios",
     "sub": "Evaluamos cada solicitud según tus necesidades.",
     "groups": [
@@ -287,7 +452,7 @@
     "select": "Elegir un servicio",
     "details": "¿Qué necesitas?",
     "placeholder": "Por ejemplo: una sala de reuniones para seis personas cerca de la avenida Mohammed V.",
-    "next": "Preparar correo",
+    "next": "Preparar solicitud por correo",
     "preview": "La solicitud se abre en tu aplicación de correo. Esta página no envía ni guarda mensajes.",
     "home": "Inicio",
     "all": "Servicios privados",
@@ -300,7 +465,7 @@
     "meta": "Servicios personales y profesionales en Marrakech: compras, regalos, servicios cotidianos, restaurantes, salas de reuniones y búsqueda de proveedores.",
     "email": "Escríbenos directamente",
     "privacy": "Política de privacidad",
-    "process": "Cómo gestionamos las solicitudes",
+    "process": "Cómo funciona",
     "steps": [
       "Evaluamos tu solicitud y te indicamos si podemos ayudarte.",
       "Confirmamos el alcance y los honorarios antes de que decidas.",
@@ -313,6 +478,61 @@
     "location_placeholder": "Guéliz, Hivernage u otro barrio",
     "timeline": "Fecha o momento preferido (opcional)",
     "timeline_placeholder": "Por ejemplo: el 12 de enero por la tarde",
-    "contact_note": "No se realiza ningún pago ni se confirma una reserva en línea."
+    "contact_note": "No se realiza ningún pago ni se confirma una reserva en línea.",
+    "hero_title": "Servicios privados",
+    "hero_subtitle": "Asistencia personal y profesional en Marrakech",
+    "select_title": "Elige un servicio",
+    "form_title": "Tu solicitud",
+    "form_subtitle": "Detalla tus necesidades",
+    "form_intro": "Evaluamos tu solicitud, confirmamos si podemos ayudarte y te enviamos un presupuesto antes de cualquier compromiso.",
+    "fee": "Honorarios acordados de antemano",
+    "scope": "Solo servicios locales. No se gestionan reservas de hoteles, transportes ni visitas guiadas.",
+    "fields": [
+      [
+        "Peluquería, arreglos, servicios locales",
+        "Tipo de servicio o establecimiento",
+        "Requisitos específicos (opcional)",
+        "Por ejemplo: cita en una sastrería el martes por la tarde"
+      ],
+      [
+        "Artículos concretos, comercios y regalos",
+        "Artículo, ocasión o preferencias",
+        "Presupuesto aproximado (opcional)",
+        "Por ejemplo: una vajilla de cerámica artesanal para regalo"
+      ],
+      [
+        "Arreglos, tintorería, reparaciones",
+        "Tarea o servicio requerido",
+        "Requisitos específicos (opcional)",
+        "Por ejemplo: arreglar una chaqueta antes del viernes"
+      ],
+      [
+        "Comidas privadas, búsqueda de espacios",
+        "Ocasión o tipo de espacio",
+        "Número de invitados (opcional)",
+        "Por ejemplo: salón privado y tranquilo para ocho personas"
+      ],
+      [
+        "Salas de reuniones y coworking",
+        "Tipo de espacio y equipamiento",
+        "Número de personas (opcional)",
+        "Por ejemplo: sala de reuniones para seis con pantalla"
+      ],
+      [
+        "Productos y servicios profesionales",
+        "Producto o servicio profesional requerido",
+        "Cantidad o tamaño del proyecto (opcional)",
+        "Por ejemplo: proveedor de muebles a medida"
+      ]
+    ],
+    "hero_text": "Para una compra concreta, una celebración privada, una reunión o una necesidad cotidiana, envía tu solicitud a nuestro equipo.",
+    "extra": "Información adicional",
+    "optional": "Opcional",
+    "selected": "Servicio seleccionado",
+    "step_headers": [
+      "Tus necesidades",
+      "Nuestra propuesta",
+      "Tu decisión"
+    ]
   }
 }

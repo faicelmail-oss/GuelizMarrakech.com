@@ -1,31 +1,32 @@
 (() => {
-  "use strict";
-  const request = document.querySelector("[data-private-services]");
-  if (!request) return;
-  const copy = JSON.parse(request.dataset.copy);
-  const category = document.getElementById("ps-category");
-  const details = document.getElementById("ps-details");
-  const area = document.getElementById("ps-area");
-  const time = document.getElementById("ps-time");
-  const status = document.getElementById("ps-status");
-  document.querySelectorAll(".ps-choose").forEach(link => link.addEventListener("click", event => {
-    event.preventDefault();
-    category.value = link.dataset.category;
-    document.getElementById("request").scrollIntoView({block:"start",behavior:"smooth"});
-    category.focus({preventScroll:true});
-  }));
-  document.getElementById("ps-prepare").addEventListener("click", () => {
-    if (!category.value || details.value.trim().length < 10) {
-      status.textContent = copy.missing;
-      (!category.value ? category : details).focus();
-      return;
-    }
-    const label = category.selectedOptions[0].textContent;
-    const body = [copy.category + ": " + label, copy.detail_label + ": " + details.value.trim()];
-    if (area.value.trim()) body.push(copy.location + ": " + area.value.trim());
-    if (time.value.trim()) body.push(copy.timeline + ": " + time.value.trim());
-    const href = "mailto:commercial@guelizmarrakech.com?subject=" + encodeURIComponent(copy.subject + label) + "&body=" + encodeURIComponent(body.join("\r\n"));
-    status.textContent = copy.email_status;
-    window.location.href = href;
-  });
+ "use strict";
+ const request=document.querySelector("[data-private-services]");if(!request)return;
+ const copy=JSON.parse(request.dataset.copy), $=id=>document.getElementById(id);
+ const category=$("ps-category"),details=$("ps-details"),area=$("ps-area"),time=$("ps-time"),extra=$("ps-extra"),status=$("ps-status"),choices=[...request.querySelectorAll(".ps-service-choice")];
+ function select(ix,focus=false){
+   const f=copy.fields[ix-1];if(!f)return;
+   category.value=String(ix);
+   choices.forEach(button=>button.setAttribute("aria-pressed",String(Number(button.dataset.category)===ix)));
+   $("ps-selection-title").textContent=copy.titles[ix-1];
+   $("ps-description-label").textContent=f[1];
+   $("ps-specific-label").textContent=f[2];
+   details.placeholder=f[3];
+   if(focus && matchMedia("(max-width:650px)").matches) {
+      request.querySelector(".ps-request").scrollIntoView({block:"start",behavior:"smooth"});
+      details.focus({preventScroll:true});
+   }
+ }
+ choices.forEach(button=>button.addEventListener("click",()=>select(Number(button.dataset.category),true)));
+ $("ps-prepare").addEventListener("click",()=>{
+   const idx=Number(category.value);
+   if(!idx||details.value.trim().length<10){status.textContent=copy.missing;(!idx?choices[0]:details).focus();return;}
+   const name=copy.titles[idx-1],f=copy.fields[idx-1];
+   const body=[copy.category+": "+name,f[1]+": "+details.value.trim()];
+   if(extra.value.trim())body.push(f[2]+": "+extra.value.trim());
+   if(area.value.trim())body.push(copy.location+": "+area.value.trim());
+   if(time.value.trim())body.push(copy.timeline+": "+time.value.trim());
+   status.textContent=copy.email_status;
+   window.location.href="mailto:commercial@guelizmarrakech.com?subject="+encodeURIComponent(copy.subject+name)+"&body="+encodeURIComponent(body.join("\r\n"));
+ });
+ select(1);
 })();
