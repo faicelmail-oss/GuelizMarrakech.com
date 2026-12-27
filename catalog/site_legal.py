@@ -21,7 +21,7 @@ META={
  'terms':['Conditions applicables à la consultation du site, aux comptes et aux contributions sur Guéliz Marrakech.','Terms governing access, accounts, and contributions on Guéliz Marrakech.','شروط تصفح جليز مراكش واستخدام الحسابات ونشر المساهمات.','Condiciones de acceso, cuentas y contribuciones en Guéliz Marrakech.'],
  'cookies':['Utilisation des cookies de session et gestion des préférences de navigation sur Guéliz Marrakech.','How session cookies and browser preferences work on Guéliz Marrakech.','استخدام ملفات تعريف الارتباط وإدارة إعدادات المتصفح على جليز مراكش.','Uso de cookies de sesión y gestión de preferencias de navegación en Guéliz Marrakech.'],
  'legal':['Informations sur Guéliz Marrakech, hébergement, propriété intellectuelle et contact.','Information about Guéliz Marrakech, hosting, intellectual property, and contact.','معلومات عن جليز مراكش والاستضافة والملكية الفكرية والتواصل.','Información sobre Guéliz Marrakech, alojamiento, propiedad intelectual y contacto.'],
- 'contact':['Contacter Guéliz Marrakech pour une question, un établissement, un contenu ou vos données personnelles.','Contact Guéliz Marrakech about a place, content, business inquiry, or personal data.','تواصل مع جليز مراكش حول مؤسسة أو محتوى أو استفسار مهني أو بيانات شخصية.','Contacta con Guéliz Marrakech por un lugar, contenido, consulta profesional o datos personales.']}
+ 'contact':['Contacts officiels de Guéliz Marrakech : renseignements, relations commerciales, assistance et affaires juridiques. Adresses e-mail et formulaires.','Guéliz Marrakech contact directory: general information, commercial relations, support, and legal affairs. Email addresses and contact forms.','جهات التواصل مع جليز مراكش: المعلومات العامة والعلاقات التجارية والدعم والشؤون القانونية. عناوين البريد الإلكتروني ونماذج التواصل.','Contactos de Guéliz Marrakech: información, relaciones comerciales, asistencia y asuntos jurídicos. Correos electrónicos y formularios.']}
 P={
  'privacy':[
  [('Les données que nous utilisons','La consultation des adresses et des activités ne nécessite pas de compte. Lorsque vous créez un compte, nous utilisons le nom d’affichage, l’identifiant et les informations nécessaires à sa protection. Les mots de passe et codes de récupération sont conservés sous forme d’empreintes. Les avis, réactions, photos, demandes de représentation et messages transmis sont associés au service que vous choisissez.'),
@@ -95,9 +95,8 @@ CONTACT_INTRO=[
 from legal_detail import EXTRA
 P['legal']=EXTRA['legal']
 P['terms']=EXTRA['terms']
-for j in range(4):
- P['privacy'][j].extend(EXTRA['privacy_extra'][j])
- P['cookies'][j].extend(EXTRA['cookies_extra'][j])
+P['privacy']=EXTRA['privacy_extra']
+P['cookies']=EXTRA['cookies_extra']
 
 PROPERTY_PRIVACY=[
  ('Projets immobiliers','Lorsqu’un propriétaire ou un représentant transmet un bien, ou qu’un acquéreur ou locataire adresse une recherche, nous traitons ses coordonnées, les caractéristiques du projet et les photos facultatives pour examiner la demande, le contacter et faciliter une mise en relation. Après vérification et accord de publication, seules les caractéristiques et photos autorisées du bien, son secteur et le prix si déclaré public sont diffusés. Les coordonnées, l’adresse exacte et les échanges restent privés. Les dossiers non publiés ou clôturés sont supprimés après 180 jours sans activité, sous réserve des obligations légales.'),
@@ -113,7 +112,11 @@ PROPERTY_TERMS=[
 ]
 for j in range(4):
  P['privacy'][j].append(PROPERTY_PRIVACY[j])
- P['terms'][j].append(PROPERTY_TERMS[j])
+ # Integrate the specific property terms into the existing real-estate clause.
+ prop_title,prop_body=PROPERTY_TERMS[j]
+ old_heading,old_body=P['terms'][j][14]
+ extra=["Ne transmettez pas de pièce d’identité, titre de propriété ou coordonnées bancaires via ces formulaires.","Do not submit identity documents, deeds, or bank information through these forms.","لا ترسل وثائق الهوية أو سندات الملكية أو المعلومات البنكية عبر هذه النماذج.","No envíes documentos de identidad, títulos de propiedad ni datos bancarios a través de estos formularios."][j]
+ P['terms'][j][14]=(old_heading,prop_body+' '+extra)
 
 BUSINESS_PRIVACY=[
  ('Présentation d’un établissement','Pour examiner une nouvelle demande de fiche, nous traitons les informations professionnelles transmises et les coordonnées du représentant avec son accord. Les coordonnées privées ne sont pas publiées, et la demande ne crée pas automatiquement une fiche ou un accès professionnel. Les demandes inactives peuvent être supprimées de la file de traitement après un an.'),
@@ -122,6 +125,15 @@ BUSINESS_PRIVACY=[
  ('Solicitudes de fichas de establecimientos','Para revisar una solicitud de nueva ficha, tratamos la información profesional enviada y los datos de contacto de su representante con su consentimiento. Los datos privados no se publican y la solicitud no crea automáticamente una ficha ni un acceso profesional. Las solicitudes inactivas pueden eliminarse de la cola de revisión después de un año.')
 ]
 for j in range(4):P['privacy'][j].append(BUSINESS_PRIVACY[j])
+RETENTION_CONTACT=[
+ ('Conservation des demandes de contact','Les messages de contact résolus sont éligibles à la suppression à partir de 180 jours après leur clôture lors des opérations de nettoyage. Les demandes en cours sont conservées le temps nécessaire à leur traitement et au respect des obligations applicables.'),
+ ('Retention of contact requests','Resolved contact messages are eligible for deletion during cleanup once 180 days have elapsed since resolution. Open requests are retained as needed to handle the request and meet applicable obligations.'),
+ ('مدة الاحتفاظ بطلبات التواصل','تكون رسائل التواصل التي تمت معالجتها قابلة للحذف خلال عمليات التنظيف بعد مرور 180 يوماً على إغلاقها. تُحفظ الطلبات الجارية للمدة اللازمة لمعالجتها والوفاء بالالتزامات المعمول بها.'),
+ ('Conservación de las solicitudes de contacto','Los mensajes resueltos pueden eliminarse durante las tareas de limpieza una vez transcurridos 180 días desde su resolución. Las consultas abiertas se conservan el tiempo necesario para tramitarlas y cumplir las obligaciones aplicables.')]
+for j in range(4):P['privacy'][j].append(RETENTION_CONTACT[j])
+# Headings are numbered by the layout, not duplicated in the copy.
+for j in range(4):P['terms'][j]=[(re.sub(r'^\d+[.،]\s*','',t),b) for t,b in P['terms'][j]]
+
 
 def e(x):return html.escape(str(x),quote=True)
 def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
@@ -131,16 +143,34 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
    s=re.sub(r'(<nav class="nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2].replace(' aria-current="page"','')+m[3],s,flags=re.S)
    for k,v in [('twitter:title',mt),('twitter:description',desc)]:s=re.sub(r'(<meta name="'+k+r'" content=")[^"]*(">)',lambda m:m[1]+e(v)+m[2],s)
    h=origin+u;g={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech'},{'@type':'ContactPage' if key=='contact' else 'WebPage','@id':h+'#webpage','url':h,'name':mt,'description':desc,'inLanguage':LANGS[j],'isPartOf':{'@id':origin+'/#website'}}]};s=setgraph(s,g)
-   sections=''.join(f'<section><h2>{e(t)}</h2><p>{e(b)}</p></section>' for t,b in P[key][j])
-   contact_label=['Formulaire de contact','Contact form','نموذج التواصل','Formulario de contacto'][j]
    if key=='contact':
-    intro,lead=CONTACT_INTRO[j]
-    routes=[]
-    for topic,label,desc,action in CONTACT_COPY[j]:
-     href='https://guelizmarrakech.com/site-contact?'+urlencode({'lang':LANGS[j],'site':origin,'topic':topic})
-     routes.append(f'<section class="contact-route" id="{topic}"><div><h2>{e(label)}</h2><p>{e(desc)}</p></div><a class="contact-route-link" href="{e(href)}">{e(action)}</a></section>')
-    sections=f'<div class="contact-intro"><p class="contact-strap">{e(intro)}</p><p>{e(lead)}</p></div><div class="contact-routes">{"".join(routes)}</div><p class="contact-privacy"><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
-   if key in ['privacy','terms','legal']:sections+=f'<p><a class="legal-action" href="{ROUTES["contact"][j]}">{e(TITLES["contact"][j])}</a></p>'
-   if key=='cookies':sections+=f'<p><a href="{ROUTES["privacy"][j]}">{e(TITLES["privacy"][j])}</a></p>'
+    from contact_directory import contact_body,EMAILS
+    sections=contact_body(origin,j,ROUTES)
+    # ContactPoint describes real departmental addresses without falsely asserting a corporate legal identity.
+    department_types=['general information','commercial inquiries','customer support','legal and privacy inquiries']
+    g['@graph'][1]['mainEntity']=[{'@type':'ContactPoint','contactType':typ,'email':EMAILS[k],'url':h+'#'+topic} for typ,k,topic in zip(department_types,('info','commercial','support','legal'),('general','business','support','privacy'))]
+    s=setgraph(s,g)
+   else:
+    from contact_directory import EMAILS,mail
+    labels=[['Sommaire','Dernière mise à jour : 27 décembre 2026','Contacts et démarches'],['Contents','Last updated: December 27, 2026','Contacts and requests'],['المحتويات','آخر تحديث: 27 دجنبر 2026','التواصل والطلبات'],['Contenido','Última actualización: 27 de diciembre de 2026','Contactos y solicitudes']][j]
+    entries=P[key][j]
+    nav=''.join(f'<a href="#provision-{i+1}">{e(t)}</a>' for i,(t,b) in enumerate(entries))
+    def paragraph(b):
+     # Link only the confirmed addresses as real, accessible mailto actions.
+     escaped=e(b)
+     for k,address in EMAILS.items():escaped=escaped.replace(address,mail(k))
+     escaped=escaped.replace('www.cndp.ma','<a href="https://www.cndp.ma/">www.cndp.ma</a>').replace('(render.com)','(<a href="https://render.com/">render.com</a>)')
+     return escaped
+    content=''.join(f'<section class="legal-provision" id="provision-{i+1}"><h2><span class="legal-number" aria-hidden="true">{i+1:02d}</span>{e(t)}</h2><p>{paragraph(b)}</p></section>' for i,(t,b) in enumerate(entries))
+    from contact_directory import DIRECTORY
+    # Context-specific contacts plus a single link to the departmental directory.
+    appropriate={'privacy':['legal','support'],'terms':['legal','support','commercial'],'cookies':['legal','support'],'legal':['info','commercial','support','legal']}[key]
+    contact_rows=''.join(f'<div><strong>{e(n)}</strong>{mail(k)}</div>' for t,k,n,d,a in DIRECTORY[j] if k in appropriate)
+    if key=='legal':
+     from contact_directory import legal_credits
+     content+=legal_credits(j)
+     nav+=f'<a href="#legal-credits">{e(["Droits et crédits des ressources","Resource rights and credits","حقوق ونسب الموارد","Derechos y créditos de recursos"][j])}</a>'
+    related=''.join(f'<a href="{ROUTES[k][j]}">{e(TITLES[k][j])}</a>' for k in ('legal','privacy','terms','cookies','contact') if k!=key)
+    sections=f'<p class="legal-updated">{e(labels[1])}</p><div class="legal-document"><article class="legal-provisions">{content}<section class="legal-contact-block"><h2>{e(labels[2])}</h2><div class="legal-contact-addresses">{contact_rows}</div><nav>{related}</nav></section></article><aside class="legal-index"><nav aria-label="{e(labels[0])}"><strong>{e(labels[0])}</strong>{nav}</nav></aside></div>'
    body=f'<main id="main" class="wrap site-legal{chr(32)+"contact-page" if key=="contact" else ""}"><h1>{e(title)}</h1>{sections}</main>'
-   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=4"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-24'
+   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=5"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-27'

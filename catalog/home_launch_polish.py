@@ -79,6 +79,7 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   write(u,s)
  # Conventional footer: information and legal links only, no duplicate primary navigation.
  from site_legal import ROUTES,TITLES
+ from contact_directory import EMAILS
  for u in indexed:
   j=next((i for i in [1,2,3] if u.startswith(HOME[i])),0);s=read(u)
   m=re.search(r'<footer\b[^>]*>.*?</footer>',s,re.S)
@@ -86,7 +87,6 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   old=m[0];brand=re.search(r'<a[^>]*class="wordmark"[^>]*>.*?</a>',old,re.S)
   if not brand:continue
   # Institutional footer with a distinct site identity, support and legal columns.
-  from site_legal import CONTACT_COPY
   short=[
    ('Votre référence pour Guéliz.','Le quartier, ses adresses, ses activités et ses entreprises.','Guéliz Marrakech','Nous contacter','Informations légales'),
    ('Your go-to resource for Guéliz.','Local places, businesses, activities, and services.','Guéliz Marrakech','Get in touch','Legal information'),
@@ -94,6 +94,7 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
    ('Tu referencia para descubrir Guéliz.','Lugares, comercios, actividades y servicios del barrio.','Guéliz Marrakech','Contacto','Información legal')
   ][j]
   def a(path,txt):return f'<a href="{e(path)}">{e(txt)}</a>'
+  def em(k):return f'<a class="institutional-email" href="mailto:{EMAILS[k]}"><bdi>{EMAILS[k]}</bdi></a>'
   copy=['Tous droits réservés','All rights reserved','جميع الحقوق محفوظة','Todos los derechos reservados'][j]
   # Separate business and assistance routes from legal information.
   menu=[
@@ -105,8 +106,8 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   cp=ROUTES["contact"][j]
   legal=''.join(a(ROUTES[k][j],TITLES[k][j]) for k in ('legal','privacy','terms','cookies'))
   languages=''.join(a(x,l) for x,l in zip(HOME,['Français','English','العربية','Español']))
-  body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p><div class="institutional-about">{a(ABOUT[j],menu[0])}</div></div><div><strong>{e(menu[1])}</strong>{a("/owner/business-submission?lang="+("fr","en","ar","es")[j],menu[4])}{a(cp+"#business",menu[5])}{a(cp+"#content",menu[6])}</div><div><strong>{e(menu[2])}</strong>{a(cp,menu[7])}{a(cp+"#content",menu[8])}{a(cp+"#privacy",menu[9])}</div><div><strong>{e(menu[3])}</strong>{legal}</div></div><div class="institutional-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span><nav aria-label="{e(menu[10])}">{languages}</nav></div></div></footer>'
-  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=15"></head>',1)
+  body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p><div class="institutional-about">{a(ABOUT[j],menu[0])}{em("info")}</div></div><div><strong>{e(menu[1])}</strong>{a("/owner/business-submission?lang="+("fr","en","ar","es")[j],menu[4])}{a(cp+"#business",menu[5])}{a(cp+"#content",menu[6])}{em("commercial")}</div><div><strong>{e(menu[2])}</strong>{a(cp,menu[7])}{a(cp+"#content",menu[8])}{a(cp+"#support",["Aide et assistance","Account and support","المساعدة والدعم","Cuenta y asistencia"][j])}{em("support")}</div><div><strong>{e(menu[3])}</strong>{legal}{em("legal")}</div></div><div class="institutional-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span><nav aria-label="{e(menu[10])}">{languages}</nav></div></div></footer>'
+  s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=16"></head>',1)
   s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
   # Any legacy credits URL is redirected to the legal notice, where required license information remains.
   for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')
