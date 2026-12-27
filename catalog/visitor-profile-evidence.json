@@ -114,7 +114,12 @@
     "candy-house-m-avenue",
     "uno-menara-mall",
     "alpha-vision-gueliz",
-    "galerie-des-tanneurs-maison-m-avenue"
+    "galerie-des-tanneurs-maison-m-avenue",
+    "atelier-bebe-sante",
+    "intensite-nomade",
+    "maroc-telecom-menara-mall",
+    "beroptic-menara-mall",
+    "lc-waikiki-menara-mall"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1714,6 +1719,59 @@
         -8.0167539
       ],
       "geo": "Official M Avenue dedicated Maison tenant page; shared verified M Avenue complex property pin (regional tourism board), no exact shop entrance asserted."
+    },
+    "atelier-bebe-sante": {
+      "sources": [
+        "https://atelierbebesante.com/pages/contact",
+        "https://atelierbebesante.com/pages/notre-boutique"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Address only; exact verified entrance unavailable."
+    },
+    "intensite-nomade": {
+      "sources": [
+        "https://intensite-nomade.com/contact/",
+        "https://www.frommers.com/destinations/marrakech/shopping/intensit-nomade/",
+        "https://www.africabizinfo.com/fr-MA/intensit%C3%A9-nomade-05244-31333"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Address only; exact verified entrance unavailable."
+    },
+    "maroc-telecom-menara-mall": {
+      "sources": [
+        "https://menaramall.com/shops/maroc-telecom",
+        "https://menaramall.com/services"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6186366,
+        -8.0092535
+      ],
+      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance"
+    },
+    "beroptic-menara-mall": {
+      "sources": [
+        "https://menaramall.com/shops/beroptic"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6186366,
+        -8.0092535
+      ],
+      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance"
+    },
+    "lc-waikiki-menara-mall": {
+      "sources": [
+        "https://www.menaramall.com/shops/lc-waikiki"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6186366,
+        -8.0092535
+      ],
+      "geo": "Official Menara Mall tenant page; shared shopping complex point, not unit entrance"
     }
   }
 }

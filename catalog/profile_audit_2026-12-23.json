@@ -5397,6 +5397,70 @@
       "gaps": [
         "Dedicated Maison page describes furniture/decor. Do not reuse central leather store contact or unrelated Guess text of separate M Avenue Galerie des Tanneurs tenant page. No shop-specific telephone/hour published."
       ]
+    },
+    {
+      "name": "Atelier Bébé & Santé",
+      "slug": "atelier-bebe-sante",
+      "sourceUrls": [
+        "https://atelierbebesante.com/pages/contact",
+        "https://atelierbebesante.com/pages/notre-boutique"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator contact and boutique pages; exact pin not verified."
+      ]
+    },
+    {
+      "name": "Intensité Nomade",
+      "slug": "intensite-nomade",
+      "sourceUrls": [
+        "https://intensite-nomade.com/contact/",
+        "https://www.frommers.com/destinations/marrakech/shopping/intensit-nomade/",
+        "https://www.africabizinfo.com/fr-MA/intensit%C3%A9-nomade-05244-31333"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official contact and independent editorial corroboration; hours not confirmed."
+      ]
+    },
+    {
+      "name": "Maroc Telecom Menara Mall",
+      "slug": "maroc-telecom-menara-mall",
+      "sourceUrls": [
+        "https://menaramall.com/shops/maroc-telecom",
+        "https://menaramall.com/services"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Mall tenant page confirms branch; generic mall timetable not treated as outlet hours."
+      ]
+    },
+    {
+      "name": "Beroptic Menara Mall",
+      "slug": "beroptic-menara-mall",
+      "sourceUrls": [
+        "https://menaramall.com/shops/beroptic"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Mall tenant page confirms branch; no branch-specific contact or hours verified."
+      ]
+    },
+    {
+      "name": "LC Waikiki Menara Mall",
+      "slug": "lc-waikiki-menara-mall",
+      "sourceUrls": [
+        "https://www.menaramall.com/shops/lc-waikiki"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Mall tenant page confirms branch; no branch-specific contact or hours verified."
+      ]
     }
   ]
 }
