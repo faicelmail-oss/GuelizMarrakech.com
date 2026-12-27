@@ -14939,10 +14939,10 @@
       "valet"
     ],
     "profileDescriptions": [
-      "Restaurant avec scène et bar sur la rue de la Liberté, associé à O’Frenchy. Le Luxor propose cuisine fusion, musique live, danse orientale et soirées DJ ; le programme de la soirée peut varier. Les réservations de groupes et privatisations se font auprès de l’équipe.",
-      "Dinner-show restaurant and bar on Rue de la Liberté, affiliated with O’Frenchy. Le Luxor combines fusion cooking, live musicians, oriental dance and DJ nights; check the program for the date of your visit. Group bookings and private events are handled by the venue.",
-      "مطعم مع عروض فنية وبار في زنقة الحرية مرتبط بأو فرينشي. يقدم لو لوكسور المطبخ المدمج والموسيقى الحية والرقص الشرقي وسهرات الدي جي؛ يختلف البرنامج حسب التاريخ. يمكن ترتيب الحجوزات الجماعية والمناسبات الخاصة مع الفريق.",
-      "Restaurante con espectáculo y bar en rue de la Liberté, asociado a O’Frenchy. Le Luxor combina cocina fusión, músicos en directo, danza oriental y sesiones de DJ; consulta el programa para tu fecha. Se gestionan reservas de grupos y eventos privados."
+      "Le Luxor, rue de la Liberté à Guéliz, associe restaurant de cuisine fusion, bar lounge et dîner-spectacle. L’ambiance évolue au cours de la soirée avec musiciens, danse et DJ ; le lieu est lié à O’Frenchy mais dispose de ses propres réservations.",
+      "Le Luxor on Rue de la Liberté in Guéliz combines fusion dining, a lounge bar and dinner shows. Its evening atmosphere develops through musicians, dance and DJs; it is associated with O’Frenchy but has separate reservations.",
+      "يجمع لو لوكسور بشارع الحرية في جليز بين مطعم بمطبخ فيوجن وبار لاونج وعشاء مع عرض. تتطور أجواء الأمسية مع الموسيقيين والرقص والدي جي؛ ويرتبط المكان بأو فرينشي لكن له حجوزاته الخاصة.",
+      "Le Luxor, en la rue de la Liberté de Guéliz, combina cocina fusión, bar lounge y cenas con espectáculo. El ambiente evoluciona con músicos, danza y DJ; está vinculado a O’Frenchy pero dispone de sus propias reservas."
     ],
     "profileServices": [
       "Dîner-spectacle • Cuisine fusion • Musique live et danse • DJ • Cocktails et vins • Voiturier",
@@ -14977,13 +14977,87 @@
       ]
     ],
     "reference": "https://leluxor-marrakech.com/contact-le-luxor-marrakech/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Restaurant avec spectacle et bar à Guéliz : musique live, danse, DJ, cuisine fusion et réservations.",
-      "Dinner-show restaurant in Guéliz: live music, dance, DJs, fusion cuisine and reservations.",
-      "مطعم مع عروض وموسيقى حية ورقص ودي جي في جليز؛ قائمة وحجز.",
-      "Restaurante con espectáculo en Guéliz: música, danza, DJ, cocina fusión y reservas."
-    ]
+      "Le Luxor, rue de la Liberté à Guéliz, associe restaurant de cuisine fusion, bar lounge et dîner-spectacle. L’ambiance évolue au cours de la soirée avec…",
+      "Le Luxor on Rue de la Liberté in Guéliz combines fusion dining, a lounge bar and dinner shows. Its evening atmosphere develops through musicians, dance…",
+      "يجمع لو لوكسور بشارع الحرية في جليز بين مطعم بمطبخ فيوجن وبار لاونج وعشاء مع عرض. تتطور أجواء الأمسية مع الموسيقيين والرقص والدي جي؛ ويرتبط المكان بأو…",
+      "Le Luxor, en la rue de la Liberté de Guéliz, combina cocina fusión, bar lounge y cenas con espectáculo. El ambiente evoluciona con músicos, danza y DJ;…"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Le Luxor, rue de la Liberté à Guéliz, associe restaurant de cuisine fusion, bar lounge et dîner-spectacle. L’ambiance évolue au cours de la soirée avec musiciens, danse et DJ ; le lieu est lié à O’Frenchy mais dispose de ses propres réservations.",
+        "Le Luxor on Rue de la Liberté in Guéliz combines fusion dining, a lounge bar and dinner shows. Its evening atmosphere develops through musicians, dance and DJs; it is associated with O’Frenchy but has separate reservations.",
+        "يجمع لو لوكسور بشارع الحرية في جليز بين مطعم بمطبخ فيوجن وبار لاونج وعشاء مع عرض. تتطور أجواء الأمسية مع الموسيقيين والرقص والدي جي؛ ويرتبط المكان بأو فرينشي لكن له حجوزاته الخاصة.",
+        "Le Luxor, en la rue de la Liberté de Guéliz, combina cocina fusión, bar lounge y cenas con espectáculo. El ambiente evoluciona con músicos, danza y DJ; está vinculado a O’Frenchy pero dispone de sus propias reservas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Dîner et bar",
+            "Dinner and bar",
+            "العشاء والبار",
+            "Cena y bar"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Carte fusion",
+                "Fusion menu",
+                "قائمة الفيوجن",
+                "Carta fusión"
+              ],
+              "text": [
+                "Cuisine fusion internationale aux influences marocaines, avec des cartes distinctes pour les plats, les boissons et les vins.",
+                "International fusion cuisine with Moroccan influences, with separate food, drinks and wine menus.",
+                "مطبخ عالمي ممزوج بتأثيرات مغربية، مع قوائم منفصلة للأطباق والمشروبات والنبيذ.",
+                "Cocina fusión internacional con influencias marroquíes, con cartas separadas de platos, bebidas y vinos."
+              ]
+            },
+            {
+              "title": [
+                "Le spectacle",
+                "Dinner show",
+                "العرض",
+                "Espectáculo"
+              ],
+              "text": [
+                "Les soirées associent musique live, danse orientale et sessions de DJ. Pour une table face à la scène, précisez votre préférence au moment de la réservation ; le programme et la disposition peuvent varier.",
+                "Nights combine live music, oriental dance and DJ sets. If you prefer a table facing the stage, specify this when reserving; the program and seating arrangement can vary.",
+                "تجمع الأمسيات بين الموسيقى الحية والرقص الشرقي وعروض الدي جي. إذا كنت ترغب في طاولة أمام المسرح، حدد تفضيلك عند الحجز؛ قد يختلف البرنامج وتنظيم الجلوس.",
+                "Las noches reúnen música en directo, danza oriental y sesiones de DJ. Si prefieres mesa frente al escenario, indícalo al reservar; la programación y distribución pueden variar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Réserver",
+            "Reservations",
+            "الحجز",
+            "Reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Soirée et groupe",
+                "Evening or group",
+                "الأمسية والمجموعات",
+                "Noche o grupo"
+              ],
+              "text": [
+                "Les réservations de soirée et les demandes de groupe ou d’événement privé se font auprès du Luxor. Les offres spéciales et horaires peuvent différer selon la date choisie.",
+                "Evening reservations and group or private-event requests go through Le Luxor. Special offers and hours may differ depending on the chosen date.",
+                "يتم حجز الأمسيات والمجموعات والمناسبات الخاصة عبر لو لوكسور. قد تختلف العروض والساعات حسب التاريخ المختار.",
+                "Las reservas de noche, grupos y eventos privados se consultan con Le Luxor. Las ofertas especiales y horarios pueden variar según la fecha elegida."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Leone Discoteca Marrakech",
@@ -14993,10 +15067,10 @@
     "phone": "+212 663 46 25 56",
     "email": "reservation-leone@moma-maroc.com",
     "profileDescriptions": [
-      "Discothèque de la Villa Yvette, à l’Hivernage, consacrée à la musique électronique. La cabine DJ se trouve au centre de la piste, entourée du public ; les soirées explorent la deep house, l’afro-house et la techno mélodique. Le club dispose de tables et d’un bar à cocktails.",
-      "Electronic music club in Villa Yvette, Hivernage, with the DJ booth at the center of the dance floor. The program spans deep house, Afro-house and melodic techno, with guest DJs, table reservations and a cocktail bar.",
-      "نادٍ ليلي في فيلا يفيت بالحي الشتوي، مخصص للموسيقى الإلكترونية. تقع منصة الدي جي وسط ساحة الرقص، ويتنوع البرنامج بين الديب هاوس والأفرو هاوس والتكنو الميلودي، مع طاولات للحجز وبار للكوكتيلات.",
-      "Discoteca de música electrónica en Villa Yvette, Hivernage, con cabina de DJ en el centro de la pista. Su programación combina deep house, afro house y techno melódico; dispone de mesas y bar de cócteles."
+      "Leone Discoteca occupe la Villa Yvette dans l’Hivernage, à côté du restaurant Noto. Le club se consacre aux musiques électroniques, avec une cabine DJ centrale au milieu de la piste et une programmation qui varie selon les artistes invités.",
+      "Leone Discoteca occupies Villa Yvette in Hivernage beside Noto restaurant. The electronic music club centers on a DJ booth in the middle of the dance floor and a program that changes with guest artists.",
+      "يشغل ليوني ديسكوتيكا فيلا يفيت بالحي الشتوي بجانب مطعم نوتو. يركز النادي على الموسيقى الإلكترونية بمنصة دي جي وسط حلبة الرقص وبرنامج يتغير حسب الفنانين الضيوف.",
+      "Leone Discoteca ocupa Villa Yvette en Hivernage, junto al restaurante Noto. El club se centra en música electrónica, con cabina de DJ en medio de la pista y programación que cambia según los artistas invitados."
     ],
     "profileServices": [
       "Discothèque • DJ internationaux • Piste de danse • Tables et cocktails",
@@ -15027,18 +15101,124 @@
       ]
     ],
     "profileMeta": [
-      "Discothèque de musique électronique à l’Hivernage : DJ, programmation et réservations.",
-      "Hivernage electronic music nightclub: guest DJs, event calendar and reservations.",
-      "نادٍ ليلي للموسيقى الإلكترونية في الحي الشتوي، برنامج الدي جي والحجز.",
-      "Discoteca de música electrónica en Hivernage: DJs, programa y reservas."
+      "Leone Discoteca occupe la Villa Yvette dans l’Hivernage, à côté du restaurant Noto. Le club se consacre aux musiques électroniques, avec une cabine DJ…",
+      "Leone Discoteca occupies Villa Yvette in Hivernage beside Noto restaurant. The electronic music club centers on a DJ booth in the middle of the dance…",
+      "يشغل ليوني ديسكوتيكا فيلا يفيت بالحي الشتوي بجانب مطعم نوتو. يركز النادي على الموسيقى الإلكترونية بمنصة دي جي وسط حلبة الرقص وبرنامج يتغير حسب الفنانين…",
+      "Leone Discoteca ocupa Villa Yvette en Hivernage, junto al restaurante Noto. El club se centra en música electrónica, con cabina de DJ en medio de la pista…"
     ],
     "reference": "https://www.leone-discoteca.com/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "discoveryFeatures": [
       "nightclub_access",
       "dj",
       "cocktail_bar"
-    ]
+    ],
+    "editorialProfile": {
+      "about": [
+        "Leone Discoteca occupe la Villa Yvette dans l’Hivernage, à côté du restaurant Noto. Le club se consacre aux musiques électroniques, avec une cabine DJ centrale au milieu de la piste et une programmation qui varie selon les artistes invités.",
+        "Leone Discoteca occupies Villa Yvette in Hivernage beside Noto restaurant. The electronic music club centers on a DJ booth in the middle of the dance floor and a program that changes with guest artists.",
+        "يشغل ليوني ديسكوتيكا فيلا يفيت بالحي الشتوي بجانب مطعم نوتو. يركز النادي على الموسيقى الإلكترونية بمنصة دي جي وسط حلبة الرقص وبرنامج يتغير حسب الفنانين الضيوف.",
+        "Leone Discoteca ocupa Villa Yvette en Hivernage, junto al restaurante Noto. El club se centra en música electrónica, con cabina de DJ en medio de la pista y programación que cambia según los artistas invitados."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La musique",
+            "Music programming",
+            "الموسيقى",
+            "Programación musical"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Électro et techno",
+                "Electronic music and techno",
+                "الموسيقى الإلكترونية والتكنو",
+                "Electrónica y techno"
+              ],
+              "text": [
+                "Deep house, Afro-house, techno et tech house font partie des univers musicaux programmés, suivant les collectifs et DJ de la soirée. La page des événements passés permet de se faire une idée de l’identité musicale du club.",
+                "Deep house, Afro-house, techno and tech house are among the styles programmed, depending on each night's DJs and collectives. The past-event archive provides a sense of the club’s musical identity.",
+                "تضم الأنماط المبرمجة ديب هاوس وأفرو هاوس وتكنو وتيك هاوس حسب مجموعات وفناني الأمسية. يتيح أرشيف الأحداث السابقة التعرف على الهوية الموسيقية للنادي.",
+                "Deep house, Afro house, techno y tech house forman parte de los estilos programados, según los DJ y colectivos de cada noche. El archivo de eventos anteriores permite conocer la identidad musical del club."
+              ],
+              "link": {
+                "url": "https://www.leone-discoteca.com/en/events/",
+                "label": [
+                  "Artistes et soirées passés",
+                  "Past artists and events",
+                  "الفنانون والأمسيات السابقة",
+                  "Artistas y eventos anteriores"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Piste et bar",
+                "Dance floor and bar",
+                "حلبة الرقص والبار",
+                "Pista y bar"
+              ],
+              "text": [
+                "La configuration de la salle place le DJ au centre de la piste, avec un bar et des réservations de tables. L’expérience est pensée autour de la musique et de la danse plutôt que d’un dîner.",
+                "The room places the DJ at the center of the dance floor, with a bar and table reservations. The experience focuses on music and dancing rather than dinner.",
+                "تضع القاعة منصة الدي جي وسط حلبة الرقص مع بار وإمكانية حجز الطاولات. تركز التجربة على الموسيقى والرقص بدلاً من العشاء.",
+                "La sala sitúa al DJ en el centro de la pista, con bar y reservas de mesas. La experiencia se centra en música y baile más que en una cena."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Horaires et accès",
+            "Hours and entry",
+            "الساعات والدخول",
+            "Horarios y acceso"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Soirées habituelles",
+                "Regular club nights",
+                "الأمسيات المعتادة",
+                "Noches habituales"
+              ],
+              "text": [
+                "Le club ouvre habituellement les vendredis et samedis de 23 h 30 à 5 h. Des ouvertures exceptionnelles sont possibles pour des programmes spécifiques ; vérifiez la date annoncée.",
+                "The club normally opens Fridays and Saturdays, 11:30 PM to 5 AM. Special programming can include additional opening nights; check the announced date.",
+                "يفتح النادي عادة يومي الجمعة والسبت من 23:30 إلى 05:00. قد يفتح استثنائياً في أيام إضافية لبرامج خاصة؛ تحقق من التاريخ المعلن.",
+                "El club abre habitualmente los viernes y sábados de 23:30 a 5:00. La programación especial puede incluir noches adicionales; consulta la fecha anunciada."
+              ]
+            },
+            {
+              "title": [
+                "Réserver",
+                "Reservations",
+                "الحجز",
+                "Reservas"
+              ],
+              "text": [
+                "La réservation d’une table au Leone est distincte de celle du Noto. Les billets d’entrée et les tables peuvent obéir à des modalités différentes. Contact : +212 663 46 25 56.",
+                "Leone table reservations are separate from reservations at Noto. Admission tickets and table bookings can have different terms. Contact: +212 663 46 25 56.",
+                "حجوزات طاولات ليوني مستقلة عن حجوزات نوتو. قد تختلف شروط تذاكر الدخول عن شروط حجز الطاولات. للتواصل: ‎+212 663 46 25 56.",
+                "Las reservas de mesa de Leone son independientes de las de Noto. Las entradas y las mesas pueden tener condiciones distintas. Contacto: +212 663 46 25 56."
+              ],
+              "link": {
+                "url": "https://www.leone-discoteca.com/en/about-leone-discoteca/",
+                "label": [
+                  "Informations du club",
+                  "Club information",
+                  "معلومات النادي",
+                  "Información del club"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Noto Marrakech",
@@ -15048,10 +15228,10 @@
     "phone": "+212 663 45 46 57",
     "email": "reservation@moma-maroc.com",
     "profileDescriptions": [
-      "Restaurant italien festif du chef Emilio Giagnoni à la Villa Yvette. La carte privilégie antipasti, pâtes, poissons et viandes à partager. Terrasse sous pergola, salle intérieure et étage dédié aux groupes ; chanteurs et musiciens accompagnent les dîners, puis musique DJ.",
-      "Italian dinner restaurant at Villa Yvette led by chef Emilio Giagnoni. Antipasti, pasta, seafood and meat dishes are designed for sharing. A pergola terrace, indoor dining room and dedicated group floor offer different settings; live singers and musicians lead into a DJ atmosphere.",
-      "مطعم إيطالي احتفالي في فيلا يفيت بإشراف الشيف إميليو جيانيوني. تقدم القائمة مقبلات وباستا وأسماكاً ولحوماً للمشاركة، مع تراس تحت عريشة وقاعة داخلية وطابق مخصص للمجموعات، وغناء وموسيقى حية ثم دي جي.",
-      "Restaurante italiano festivo en Villa Yvette, dirigido por el chef Emilio Giagnoni. Antipasti, pasta, pescados y carnes para compartir, terraza con pérgola, salón interior y una planta para grupos. Música en directo y después DJ."
+      "À la Villa Yvette dans l’Hivernage, Noto propose une cuisine italienne à partager signée Emilio Giagnoni. La terrasse sous pergola, la salle intérieure et l’étage réservé aux groupes offrent plusieurs cadres de dîner, dans une ambiance musicale en progression au fil de la soirée.",
+      "At Villa Yvette in Hivernage, Noto serves Italian sharing dishes by chef Emilio Giagnoni. The pergola terrace, indoor dining room and group floor provide different dinner settings, with music building throughout the evening.",
+      "يقع نوتو في فيلا يفيت بالحي الشتوي ويقدم أطباقاً إيطالية للمشاركة بإشراف إميليو جيانيوني. يوفر التراس تحت العريشة والقاعة الداخلية والطابق المخصص للمجموعات فضاءات مختلفة للعشاء مع تصاعد الأجواء الموسيقية خلال الأمسية.",
+      "En Villa Yvette, Hivernage, Noto ofrece cocina italiana para compartir del chef Emilio Giagnoni. La terraza bajo una pérgola, la sala interior y la planta para grupos ofrecen distintos ambientes de cena, con música que aumenta a lo largo de la noche."
     ],
     "profileServices": [
       "Cuisine italienne • Dîner • Terrasse • Musique live et DJ • Groupes et privatisation",
@@ -15082,13 +15262,13 @@
       ]
     ],
     "profileMeta": [
-      "Restaurant italien festif avec terrasse et musique à l’Hivernage.",
-      "Italian dinner restaurant with terrace and live music in Hivernage.",
-      "مطعم إيطالي احتفالي مع تراس وموسيقى حية في الحي الشتوي.",
-      "Restaurante italiano festivo con terraza y música en Hivernage."
+      "À la Villa Yvette dans l’Hivernage, Noto propose une cuisine italienne à partager signée Emilio Giagnoni. La terrasse sous pergola, la salle intérieure et…",
+      "At Villa Yvette in Hivernage, Noto serves Italian sharing dishes by chef Emilio Giagnoni. The pergola terrace, indoor dining room and group floor provide…",
+      "يقع نوتو في فيلا يفيت بالحي الشتوي ويقدم أطباقاً إيطالية للمشاركة بإشراف إميليو جيانيوني. يوفر التراس تحت العريشة والقاعة الداخلية والطابق المخصص…",
+      "En Villa Yvette, Hivernage, Noto ofrece cocina italiana para compartir del chef Emilio Giagnoni. La terraza bajo una pérgola, la sala interior y la planta…"
     ],
     "reference": "https://www.noto-marrakech.com/a-propos/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "menu": "https://www.noto-marrakech.com/menu/",
     "discoveryCuisines": [
       "italian"
@@ -15100,7 +15280,99 @@
       "live_music"
     ],
     "hours": "Monday 19:00-02:00, Tuesday 19:00-02:00, Wednesday 19:00-02:00, Thursday 19:00-02:00, Friday 19:00-02:00, Saturday 19:00-02:00, Sunday 19:00-02:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "À la Villa Yvette dans l’Hivernage, Noto propose une cuisine italienne à partager signée Emilio Giagnoni. La terrasse sous pergola, la salle intérieure et l’étage réservé aux groupes offrent plusieurs cadres de dîner, dans une ambiance musicale en progression au fil de la soirée.",
+        "At Villa Yvette in Hivernage, Noto serves Italian sharing dishes by chef Emilio Giagnoni. The pergola terrace, indoor dining room and group floor provide different dinner settings, with music building throughout the evening.",
+        "يقع نوتو في فيلا يفيت بالحي الشتوي ويقدم أطباقاً إيطالية للمشاركة بإشراف إميليو جيانيوني. يوفر التراس تحت العريشة والقاعة الداخلية والطابق المخصص للمجموعات فضاءات مختلفة للعشاء مع تصاعد الأجواء الموسيقية خلال الأمسية.",
+        "En Villa Yvette, Hivernage, Noto ofrece cocina italiana para compartir del chef Emilio Giagnoni. La terraza bajo una pérgola, la sala interior y la planta para grupos ofrecen distintos ambientes de cena, con música que aumenta a lo largo de la noche."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La carte italienne",
+            "Italian menu",
+            "القائمة الإيطالية",
+            "Carta italiana"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Antipasti et pâtes",
+                "Antipasti and pasta",
+                "المقبلات والمعكرونة",
+                "Antipasti y pasta"
+              ],
+              "text": [
+                "La carte rassemble antipasti, pâtes et plats méditerranéens, avec notamment burrata, palourdes, raviolis et linguine. Les grands plats à partager constituent une catégorie à part.",
+                "The menu brings together antipasti, pasta and Mediterranean mains, including burrata, clams, ravioli and linguine. Larger sharing dishes form a separate category.",
+                "تضم القائمة المقبلات والمعكرونة والأطباق المتوسطية مثل البوراتا والمحار والرافيولي واللينغويني. وتشكل الأطباق الكبيرة للمشاركة قسماً مستقلاً.",
+                "La carta reúne antipasti, pasta y platos mediterráneos, como burrata, almejas, ravioli y linguine. Los platos grandes para compartir forman una categoría aparte."
+              ],
+              "link": {
+                "url": "https://www.noto-marrakech.com/en/restaurant-menu/",
+                "label": [
+                  "Carte du restaurant",
+                  "Restaurant menu",
+                  "قائمة المطعم",
+                  "Carta del restaurante"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Terrasse ou salle",
+                "Terrace or dining room",
+                "التراس أو القاعة",
+                "Terraza o sala"
+              ],
+              "text": [
+                "La terrasse sous pergola en iroko donne sur un espace végétalisé. La salle intérieure, au parquet et aux rideaux de velours rouge, propose un cadre plus intime. Musiciens et chanteurs accompagnent le dîner avant les DJ.",
+                "The iroko pergola terrace overlooks a planted outdoor space. Inside, wood flooring and red velvet curtains make for a more intimate room. Musicians and singers accompany dinner before the DJs.",
+                "يطل التراس تحت عريشة خشب الإيوكو على فضاء مزروع. وفي الداخل توفر الأرضية الخشبية وستائر المخمل الأحمر أجواء أكثر خصوصية. يرافق الموسيقيون والمغنون العشاء قبل الدي جي.",
+                "La terraza bajo una pérgola de iroko da a un espacio ajardinado. La sala interior, con suelo de madera y cortinas de terciopelo rojo, ofrece un ambiente más íntimo. Músicos y cantantes acompañan la cena antes de los DJ."
+              ],
+              "link": {
+                "url": "https://www.noto-marrakech.com/en/terrace/",
+                "label": [
+                  "Découvrir la terrasse",
+                  "Explore the terrace",
+                  "اكتشف التراس",
+                  "Conocer la terraza"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Réservations",
+            "Reservations",
+            "الحجوزات",
+            "Reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Dîner ou groupe",
+                "Dinner or group",
+                "العشاء أو المجموعات",
+                "Cena o grupo"
+              ],
+              "text": [
+                "Réservation conseillée, notamment le week-end ; tenue élégante demandée. Pour un dîner de groupe ou un événement privé, l’étage dédié dispose d’un contact distinct : events@moma-maroc.com ou +212 663 44 86 32. Le club Leone voisin a son propre système de réservation.",
+                "Reservations are recommended, particularly on weekends; smart, elegant attire is requested. For a group dinner or private event, the dedicated floor has a separate contact: events@moma-maroc.com or +212 663 44 86 32. Neighboring Leone club takes separate reservations.",
+                "يُستحسن الحجز ولا سيما في نهاية الأسبوع، ويُطلب ارتداء ملابس أنيقة. للاستفسار عن عشاء جماعي أو مناسبة خاصة في الطابق المخصص: events@moma-maroc.com أو ‎+212 663 44 86 32. لنادي ليوني المجاور حجوزات مستقلة.",
+                "Se recomienda reservar, especialmente los fines de semana, y se pide vestir con elegancia. Para cenas de grupo o eventos privados en la planta dedicada: events@moma-maroc.com o +212 663 44 86 32. El club Leone contiguo tiene sus propias reservas."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Folk Marrakech",
@@ -15174,10 +15446,10 @@
     "email": "contact@ledouar.com",
     "menu": "https://ledouar.com/la-carte/",
     "profileDescriptions": [
-      "Restaurant marocain sur le toit de Meydene, à M Avenue. La cuisine met à l’honneur les recettes régionales : chhiwates, couscous doukkali, tagra de sardines, kadra de daurade et tajines. Le cadre évoque une place de village ; des stations de préparation permettent de découvrir certains savoir-faire. Cette adresse est distincte du restaurant Le Douar Médina.",
-      "Moroccan rooftop restaurant at Meydene on M Avenue, with regional recipes including small chhiwates plates, Doukkala-style couscous, sardine tagra, sea bream kadra and tagines. The setting evokes a village square, with preparation stations showcasing some traditional techniques. This is separate from the Medina branch.",
-      "مطعم مغربي على سطح ميدين في إم أفنيو يقدم وصفات جهوية منها الشهيوات والكسكس الدكالي وطاجين الطݣرة بالسردين وقدرة سمك الدنيس والطواجن. يستوحي المكان ساحة الدوار، مع محطات تحضير لبعض المهارات التقليدية. هذا الفرع مختلف عن مطعم الدوار في المدينة العتيقة.",
-      "Restaurante marroquí en la azotea de Meydene, M Avenue. Sirve recetas regionales como chhiwates, cuscús de Doukkala, tagra de sardinas, kadra de dorada y tajines. El espacio recuerda a una plaza de pueblo, con estaciones de preparación de técnicas tradicionales. Es un local distinto del de la medina."
+      "Sur le rooftop de Meydene à M Avenue, Le Douar rassemble des recettes villageoises de différentes régions du Maroc, avec un décor inspiré des places de douar et de petits ateliers de préparation. Cette adresse est distincte du restaurant de la médina.",
+      "On the Meydene rooftop at M Avenue, Le Douar brings together village recipes from different Moroccan regions, with a village-square-inspired setting and small preparation stations. This address is separate from the medina location.",
+      "يجمع لو دوار على سطح ميدين بإم أفنيو وصفات قروية من مناطق المغرب المختلفة، في فضاء مستوحى من ساحات الدواوير مع ورش صغيرة للتحضير. وهذا العنوان منفصل عن فرع المدينة العتيقة.",
+      "En la azotea de Meydene en M Avenue, Le Douar reúne recetas rurales de distintas regiones de Marruecos, en un entorno inspirado en las plazas de los pueblos y con pequeños espacios de preparación. Esta dirección es diferente de la de la medina."
     ],
     "profileServices": [
       "Cuisine marocaine régionale • Déjeuner et dîner • Rooftop • Groupes et événements privés",
@@ -15208,10 +15480,10 @@
       ]
     ],
     "profileMeta": [
-      "Restaurant marocain sur le toit de Meydene, à M Avenue. La cuisine met à l’honneur les recettes régionales : chhiwates, couscous doukkali, tagra de sardines, kadra de daurade et tajines. Le cadre évoque une place de village ; des stations de préparation permettent de découvrir certains savoir-faire. Cette adresse est distincte du restaurant Le Douar Médina.",
-      "Moroccan rooftop restaurant at Meydene on M Avenue, with regional recipes including small chhiwates plates, Doukkala-style couscous, sardine tagra, sea bream kadra and tagines. The setting evokes a village square, with preparation stations showcasing some traditional techniques. This is separate from the Medina branch.",
-      "مطعم مغربي على سطح ميدين في إم أفنيو يقدم وصفات جهوية منها الشهيوات والكسكس الدكالي وطاجين الطݣرة بالسردين وقدرة سمك الدنيس والطواجن. يستوحي المكان ساحة الدوار، مع محطات تحضير لبعض المهارات التقليدية. هذا الفرع مختلف عن مطعم الدوار في المدينة العتيقة.",
-      "Restaurante marroquí en la azotea de Meydene, M Avenue. Sirve recetas regionales como chhiwates, cuscús de Doukkala, tagra de sardinas, kadra de dorada y tajines. El espacio recuerda a una plaza de pueblo, con estaciones de preparación de técnicas tradicionales. Es un local distinto del de la medina."
+      "Sur le rooftop de Meydene à M Avenue, Le Douar rassemble des recettes villageoises de différentes régions du Maroc, avec un décor inspiré des places de…",
+      "On the Meydene rooftop at M Avenue, Le Douar brings together village recipes from different Moroccan regions, with a village-square-inspired setting and…",
+      "يجمع لو دوار على سطح ميدين بإم أفنيو وصفات قروية من مناطق المغرب المختلفة، في فضاء مستوحى من ساحات الدواوير مع ورش صغيرة للتحضير. وهذا العنوان منفصل عن…",
+      "En la azotea de Meydene en M Avenue, Le Douar reúne recetas rurales de distintas regiones de Marruecos, en un entorno inspirado en las plazas de los…"
     ],
     "discoveryCuisines": [
       "moroccan"
@@ -15225,7 +15497,113 @@
       "parking"
     ],
     "reference": "https://ledouar.com/",
-    "profileReviewed": "2026-12-26"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Sur le rooftop de Meydene à M Avenue, Le Douar rassemble des recettes villageoises de différentes régions du Maroc, avec un décor inspiré des places de douar et de petits ateliers de préparation. Cette adresse est distincte du restaurant de la médina.",
+        "On the Meydene rooftop at M Avenue, Le Douar brings together village recipes from different Moroccan regions, with a village-square-inspired setting and small preparation stations. This address is separate from the medina location.",
+        "يجمع لو دوار على سطح ميدين بإم أفنيو وصفات قروية من مناطق المغرب المختلفة، في فضاء مستوحى من ساحات الدواوير مع ورش صغيرة للتحضير. وهذا العنوان منفصل عن فرع المدينة العتيقة.",
+        "En la azotea de Meydene en M Avenue, Le Douar reúne recetas rurales de distintas regiones de Marruecos, en un entorno inspirado en las plazas de los pueblos y con pequeños espacios de preparación. Esta dirección es diferente de la de la medina."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Une carte régionale",
+            "Regional menu",
+            "قائمة من المطبخ الجهوي",
+            "Carta regional"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chhiwates et entrées",
+                "Chhiwates and starters",
+                "شهيوات ومقبلات",
+                "Chhiwates y entrantes"
+              ],
+              "text": [
+                "Les petites assiettes chaudes et froides comprennent des recettes telles que les pois chiches au cumin, la bissara et des préparations de légumes. Elles précèdent les couscous, poissons et viandes.",
+                "Hot and cold small plates include dishes such as cumin-seasoned chickpeas, bissara and vegetable preparations. They lead into couscous, fish and meat dishes.",
+                "تضم الأطباق الصغيرة الساخنة والباردة وصفات مثل الحمص بالكمون والبيصارة وأطباق الخضار، قبل الكسكس وأطباق السمك واللحوم.",
+                "Los pequeños platos fríos y calientes incluyen garbanzos al comino, bissara y preparaciones de verduras. Les siguen cuscús, pescados y carnes."
+              ]
+            },
+            {
+              "title": [
+                "Les régions du Maroc à table",
+                "Moroccan regional specialties",
+                "وصفات من جهات المغرب",
+                "Especialidades regionales marroquíes"
+              ],
+              "text": [
+                "La carte associe couscous doukkali, tagra de sardines de Tétouan, kadra de daurade à la fassie et berrania d’inspiration oujdie. Le couscous d’orge de Tiwardit illustre une autre tradition régionale. Les recettes et disponibilités évoluent avec la carte.",
+                "The menu includes Doukkali couscous, Tetouan sardine tagra, Fez-style sea bream kadra and Oujda-inspired berrania. Barley couscous from Tiwardit illustrates another regional tradition. Recipes and availability change with the menu.",
+                "تضم القائمة كسكس دكالة وطاكرة السردين التطوانية وقدرة الدنيس الفاسية والبرانية الوجدية. ويمثل كسكس الشعير من تيوارديت تقليداً جهوياً آخر. تتغير الوصفات حسب القائمة والتوفر.",
+                "La carta reúne cuscús de Doukkala, tagra de sardinas de Tetuán, kadra de dorada al estilo de Fez y berrania de inspiración oujdí. El cuscús de cebada de Tiwardit refleja otra tradición regional. Las recetas y disponibilidad cambian con la carta."
+              ],
+              "link": {
+                "url": "https://ledouar.com/en/menu/",
+                "label": [
+                  "Carte du Douar",
+                  "Le Douar menu",
+                  "قائمة لو دوار",
+                  "Carta de Le Douar"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Le rooftop de Meydene",
+            "Meydene rooftop",
+            "سطح ميدين",
+            "Azotea de Meydene"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Le cadre",
+                "Setting",
+                "الفضاء",
+                "El espacio"
+              ],
+              "text": [
+                "Le décor évoque les villages marocains, avec des stations où certains éléments de cuisine traditionnelle peuvent être préparés. Il ne faut pas confondre ce rooftop avec l’adresse au Musée de l’Art Culinaire Marocain dans la médina.",
+                "The decor evokes Moroccan villages, with stations where some traditional ingredients may be prepared. This rooftop is separate from the restaurant at the Museum of Moroccan Culinary Arts in the medina.",
+                "يستوحي الديكور القرى المغربية ويضم فضاءات قد يتم فيها تحضير بعض مكونات المطبخ التقليدي. وهو منفصل عن المطعم في متحف فنون الطبخ المغربي بالمدينة العتيقة.",
+                "La decoración evoca los pueblos marroquíes, con espacios donde se pueden preparar algunos ingredientes tradicionales. La azotea es distinta del restaurante del Museo de Arte Culinario Marroquí en la medina."
+              ]
+            },
+            {
+              "title": [
+                "Repas et groupes",
+                "Meals and groups",
+                "الوجبات والمجموعات",
+                "Comidas y grupos"
+              ],
+              "text": [
+                "L’adresse exacte est Rooftop Meydene, local L32. Les services indiqués pour M Avenue sont le déjeuner de 12 h à 16 h 30 et le dîner de 19 h à minuit. Les événements privés se demandent séparément.",
+                "The exact address is Meydene rooftop, unit L32. M Avenue's published meal periods are lunch from noon to 4:30 PM and dinner from 7 PM to midnight. Private events are arranged separately.",
+                "العنوان الدقيق هو سطح ميدين، المحل L32. أوقات الخدمة المنشورة لفرع إم أفنيو هي الغداء من 12:00 إلى 16:30 والعشاء من 19:00 إلى منتصف الليل. تُطلب المناسبات الخاصة بشكل منفصل.",
+                "La dirección exacta es la azotea de Meydene, local L32. Los turnos publicados para M Avenue son almuerzo de 12:00 a 16:30 y cena de 19:00 a medianoche. Los eventos privados se consultan por separado."
+              ],
+              "link": {
+                "url": "https://ledouar.com/en/booking-contact/",
+                "label": [
+                  "Réservation",
+                  "Reservations",
+                  "الحجز",
+                  "Reservas"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "The Mix Marrakech",
@@ -15235,10 +15613,10 @@
     "phone": "+212 655 10 20 02",
     "menu": "https://www.mixmarrakech.com/menu/",
     "profileDescriptions": [
-      "Restaurant-lounge sur deux niveaux au 18 rue de la Liberté. L’entrée discrète au bout d’un couloir ouvre sur une salle avec bar et cabine DJ centrale. La carte mêle tapas et cuisine méditerranéenne : poulpe grillé, croquettes falafel, bar au fenouil, burgers et desserts maison. Les soirées ont des thèmes musicaux réguliers.",
-      "Two-level restaurant and lounge at 18 Rue de la Liberté. A discreet corridor leads to a dining room with a central DJ booth and bar. The Mediterranean-inspired menu includes sharing plates such as grilled octopus, falafel, sea bass with fennel, burgers and house-made desserts. Regular themed music nights are a feature.",
-      "مطعم ولاونج بطابقين في رقم 18 زنقة الحرية. يؤدي مدخل هادئ في نهاية ممر إلى قاعة مع بار ومنصة دي جي وسطية. تجمع القائمة بين المقبلات المشتركة ونكهات البحر الأبيض المتوسط، مثل الأخطبوط المشوي والفلافل والقاروص بالشمر والبرغر والحلويات. ويقدم المكان سهرات موسيقية أسبوعية.",
-      "Restaurante lounge de dos plantas en el 18 de rue de la Liberté. Un discreto pasillo lleva a la sala con bar y cabina de DJ central. La carta mediterránea de tapas incluye pulpo a la parrilla, falafel, lubina con hinojo, hamburguesas y postres caseros. Organiza noches musicales temáticas."
+      "The Mix est un restaurant-lounge installé sur deux niveaux rue de la Liberté, à Guéliz. Sa salle autour d’une cabine DJ et d’un bar mêle plats à partager d’inspiration méditerranéenne, street food et soirées musicales.",
+      "The Mix is a two-level restaurant and lounge on Rue de la Liberté in Guéliz. Its dining space around a central DJ booth and bar combines Mediterranean-style sharing plates, street food and music nights.",
+      "ذا ميكس مطعم ولاونج بطابقين في شارع الحرية بجليز، تجمع قاعته حول منصة الدي جي والبار بين أطباق المشاركة ذات الإلهام المتوسطي وأطعمة الشارع والأمسيات الموسيقية.",
+      "The Mix es un restaurante lounge de dos plantas en la rue de la Liberté, Guéliz. Su sala, alrededor de una cabina de DJ central y un bar, combina platos mediterráneos para compartir, comida callejera y noches musicales."
     ],
     "profileServices": [
       "Cuisine méditerranéenne • Tapas • Cocktails • DJ et soirées dansantes • Groupes et privatisation",
@@ -15269,10 +15647,10 @@
       ]
     ],
     "profileMeta": [
-      "Restaurant-lounge sur deux niveaux au 18 rue de la Liberté. L’entrée discrète au bout d’un couloir ouvre sur une salle avec bar et cabine DJ centrale. La carte mêle tapas et cuisine méditerranéenne : poulpe grillé, croquettes falafel, bar au fenouil, burgers et desserts maison. Les soirées ont des thèmes musicaux réguliers.",
-      "Two-level restaurant and lounge at 18 Rue de la Liberté. A discreet corridor leads to a dining room with a central DJ booth and bar. The Mediterranean-inspired menu includes sharing plates such as grilled octopus, falafel, sea bass with fennel, burgers and house-made desserts. Regular themed music nights are a feature.",
-      "مطعم ولاونج بطابقين في رقم 18 زنقة الحرية. يؤدي مدخل هادئ في نهاية ممر إلى قاعة مع بار ومنصة دي جي وسطية. تجمع القائمة بين المقبلات المشتركة ونكهات البحر الأبيض المتوسط، مثل الأخطبوط المشوي والفلافل والقاروص بالشمر والبرغر والحلويات. ويقدم المكان سهرات موسيقية أسبوعية.",
-      "Restaurante lounge de dos plantas en el 18 de rue de la Liberté. Un discreto pasillo lleva a la sala con bar y cabina de DJ central. La carta mediterránea de tapas incluye pulpo a la parrilla, falafel, lubina con hinojo, hamburguesas y postres caseros. Organiza noches musicales temáticas."
+      "The Mix est un restaurant-lounge installé sur deux niveaux rue de la Liberté, à Guéliz. Sa salle autour d’une cabine DJ et d’un bar mêle plats à partager…",
+      "The Mix is a two-level restaurant and lounge on Rue de la Liberté in Guéliz. Its dining space around a central DJ booth and bar combines…",
+      "ذا ميكس مطعم ولاونج بطابقين في شارع الحرية بجليز، تجمع قاعته حول منصة الدي جي والبار بين أطباق المشاركة ذات الإلهام المتوسطي وأطعمة الشارع والأمسيات…",
+      "The Mix es un restaurante lounge de dos plantas en la rue de la Liberté, Guéliz. Su sala, alrededor de una cabina de DJ central y un bar, combina platos…"
     ],
     "discoveryCuisines": [
       "mediterranean",
@@ -15286,10 +15664,111 @@
       "live_music"
     ],
     "reference": "https://www.mixmarrakech.com/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "hours": "Monday 18:30-02:00, Tuesday 18:30-02:00, Wednesday 18:30-02:00, Thursday 18:30-02:00, Friday 18:30-02:00, Saturday 18:30-02:00, Sunday 18:30-02:00",
     "officialHours": true,
-    "email": "contact@mixmarrakech.com"
+    "email": "contact@mixmarrakech.com",
+    "editorialProfile": {
+      "about": [
+        "The Mix est un restaurant-lounge installé sur deux niveaux rue de la Liberté, à Guéliz. Sa salle autour d’une cabine DJ et d’un bar mêle plats à partager d’inspiration méditerranéenne, street food et soirées musicales.",
+        "The Mix is a two-level restaurant and lounge on Rue de la Liberté in Guéliz. Its dining space around a central DJ booth and bar combines Mediterranean-style sharing plates, street food and music nights.",
+        "ذا ميكس مطعم ولاونج بطابقين في شارع الحرية بجليز، تجمع قاعته حول منصة الدي جي والبار بين أطباق المشاركة ذات الإلهام المتوسطي وأطعمة الشارع والأمسيات الموسيقية.",
+        "The Mix es un restaurante lounge de dos plantas en la rue de la Liberté, Guéliz. Su sala, alrededor de una cabina de DJ central y un bar, combina platos mediterráneos para compartir, comida callejera y noches musicales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La carte et le bar",
+            "Food and bar",
+            "قائمة الطعام والبار",
+            "Carta y bar"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Entrées et plats à partager",
+                "Small plates and mains",
+                "المقبلات وأطباق المشاركة",
+                "Entrantes y principales"
+              ],
+              "text": [
+                "Falafels, poulpe grillé et autres tapas précèdent notamment bar grillé au fenouil, burgers ou tajine de poulet. Les desserts maison incluent des interprétations de classiques méditerranéens et marocains.",
+                "Falafel, grilled octopus and other tapas precede dishes such as grilled sea bass with fennel, burgers and chicken tagine. House desserts feature interpretations of Mediterranean and Moroccan classics.",
+                "تضم المقبلات الفلافل والأخطبوط المشوي والتاباس، ومن الأطباق سمك القاروص المشوي بالشمر والبرغر وطاجين الدجاج. وتمتد الحلويات المعدة في المطعم إلى وصفات متوسطية ومغربية.",
+                "Los falafels, pulpo a la parrilla y otras tapas dan paso a platos como lubina con hinojo, hamburguesas o tajín de pollo. Los postres de la casa reinterpretan clásicos mediterráneos y marroquíes."
+              ],
+              "link": {
+                "url": "https://www.mixmarrakech.com/menu/",
+                "label": [
+                  "Carte du restaurant",
+                  "Restaurant menu",
+                  "قائمة المطعم",
+                  "Carta del restaurante"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Ambiance et cocktails",
+                "Music and cocktails",
+                "الأجواء والكوكتيلات",
+                "Ambiente y cócteles"
+              ],
+              "text": [
+                "La programmation alterne disco, soirées latines, fusions Gnawa et autres styles selon les dates. Le bar propose une carte distincte de cocktails et boissons.",
+                "Programming alternates disco, Latin nights, Gnawa fusion and other styles depending on the date. The bar has a separate cocktail and drinks list.",
+                "يتناوب البرنامج بين الديسكو والأمسيات اللاتينية ومزج موسيقى كناوة وأنماط أخرى حسب التاريخ. ويقدم البار قائمة منفصلة للكوكتيلات والمشروبات.",
+                "La programación alterna disco, noches latinas, fusiones gnawa y otros estilos según la fecha. El bar dispone de una carta separada de cócteles y bebidas."
+              ],
+              "link": {
+                "url": "https://www.mixmarrakech.com/drinks/",
+                "label": [
+                  "Carte des boissons",
+                  "Drinks menu",
+                  "قائمة المشروبات",
+                  "Carta de bebidas"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Groupes et privatisations",
+            "Groups and private events",
+            "المجموعات والمناسبات الخاصة",
+            "Grupos y eventos privados"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Événements",
+                "Events",
+                "المناسبات",
+                "Eventos"
+              ],
+              "text": [
+                "Le lieu propose des menus personnalisés et une privatisation partielle ou totale sur demande. Pour un anniversaire ou un événement d’entreprise, précisez le nombre de convives et l’ambiance souhaitée.",
+                "The venue offers customized menus and partial or full private bookings by request. For a birthday or corporate event, specify party size and preferred atmosphere.",
+                "يقدم المكان قوائم مخصصة وإمكانية حجز جزء من المكان أو كله حسب الطلب. للمناسبات الخاصة أو المهنية، حدد عدد الضيوف والأجواء المطلوبة.",
+                "El local ofrece menús personalizados y reservas privadas parciales o totales bajo petición. Para cumpleaños o eventos de empresa, indica el número de comensales y el ambiente deseado."
+              ],
+              "link": {
+                "url": "https://www.mixmarrakech.com/fr/evenement-prive/",
+                "label": [
+                  "Événements privés",
+                  "Private events",
+                  "المناسبات الخاصة",
+                  "Eventos privados"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "iKôya Marrakech",
@@ -15299,10 +15778,10 @@
     "phone": "+212 662 62 24 52",
     "menu": "https://ikoyamarrakech.com/ikoya-marrakech-menu/",
     "profileDescriptions": [
-      "Restaurant, bar et lounge festif de l’avenue Echouhada, à l’Hivernage. iKôya associe produits et techniques culinaires asiatiques à une cuisine fusion internationale, avec carte de plats, boissons et performances pendant le dîner. Cette adresse est distincte de Safran by Kôya.",
-      "Festive restaurant, bar and lounge on Avenue Echouhada in Hivernage. iKôya brings Asian ingredients and techniques together with international fusion cooking, drinks and dinner performances. It is separate from Safran by Kôya.",
-      "مطعم وبار ولاونج احتفالي في شارع الشهداء بالحي الشتوي. يقدم إيكويا مطبخاً يمزج المكونات والتقنيات الآسيوية مع نكهات عالمية، وقائمة مشروبات وعروضاً أثناء العشاء. هذا المكان منفصل عن Safran by Kôya.",
-      "Restaurante, bar y lounge festivo en avenida Echouhada, Hivernage. iKôya combina ingredientes y técnicas asiáticas con cocina fusión internacional, bebidas y actuaciones durante la cena. Es distinto de Safran by Kôya."
+      "iKôya est un restaurant-bar festif de l’avenue Echouhada. Sa carte associe les cuisines japonaise, thaïlandaise et chinoise à des influences latino-américaines, avec sushi, petites assiettes, plats au wok et menus dégustation.",
+      "iKôya is a lively restaurant and bar on Avenue Echouhada. Its menu combines Japanese, Thai and Chinese cooking with Latin American influences, including sushi, small plates, wok dishes and tasting menus.",
+      "إيكويا مطعم وبار بأجواء احتفالية في شارع الشهداء، يجمع بين مطابخ اليابان وتايلاند والصين وتأثيرات أمريكا اللاتينية مع السوشي والمقبلات وأطباق الووك وقوائم التذوق.",
+      "iKôya es un restaurante y bar animado en la avenida Echouhada. Su carta combina cocina japonesa, tailandesa y china con influencias latinoamericanas, con sushi, pequeños platos, wok y menús degustación."
     ],
     "profileServices": [
       "Cuisine fusion asiatique • Dîner-spectacle • Bar et cocktails • Réservations",
@@ -15333,10 +15812,10 @@
       ]
     ],
     "profileMeta": [
-      "Restaurant, bar et lounge festif de l’avenue Echouhada, à l’Hivernage. iKôya associe produits et techniques culinaires asiatiques à une cuisine fusion internationale, avec carte de plats, boissons et performances pendant le dîner. Cette adresse est distincte de Safran by Kôya.",
-      "Festive restaurant, bar and lounge on Avenue Echouhada in Hivernage. iKôya brings Asian ingredients and techniques together with international fusion cooking, drinks and dinner performances. It is separate from Safran by Kôya.",
-      "مطعم وبار ولاونج احتفالي في شارع الشهداء بالحي الشتوي. يقدم إيكويا مطبخاً يمزج المكونات والتقنيات الآسيوية مع نكهات عالمية، وقائمة مشروبات وعروضاً أثناء العشاء. هذا المكان منفصل عن Safran by Kôya.",
-      "Restaurante, bar y lounge festivo en avenida Echouhada, Hivernage. iKôya combina ingredientes y técnicas asiáticas con cocina fusión internacional, bebidas y actuaciones durante la cena. Es distinto de Safran by Kôya."
+      "iKôya est un restaurant-bar festif de l’avenue Echouhada. Sa carte associe les cuisines japonaise, thaïlandaise et chinoise à des influences…",
+      "iKôya is a lively restaurant and bar on Avenue Echouhada. Its menu combines Japanese, Thai and Chinese cooking with Latin American influences, including…",
+      "إيكويا مطعم وبار بأجواء احتفالية في شارع الشهداء، يجمع بين مطابخ اليابان وتايلاند والصين وتأثيرات أمريكا اللاتينية مع السوشي والمقبلات وأطباق الووك وقوائم…",
+      "iKôya es un restaurante y bar animado en la avenida Echouhada. Su carta combina cocina japonesa, tailandesa y china con influencias latinoamericanas, con…"
     ],
     "discoveryCuisines": [
       "fusion",
@@ -15349,9 +15828,127 @@
       "cocktail_bar"
     ],
     "reference": "https://ikoyamarrakech.com/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "hours": "Monday 18:00-02:00, Tuesday 18:00-02:00, Wednesday 18:00-02:00, Thursday 18:00-02:00, Friday 18:00-02:00, Saturday 18:00-02:00, Sunday 18:00-02:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "iKôya est un restaurant-bar festif de l’avenue Echouhada. Sa carte associe les cuisines japonaise, thaïlandaise et chinoise à des influences latino-américaines, avec sushi, petites assiettes, plats au wok et menus dégustation.",
+        "iKôya is a lively restaurant and bar on Avenue Echouhada. Its menu combines Japanese, Thai and Chinese cooking with Latin American influences, including sushi, small plates, wok dishes and tasting menus.",
+        "إيكويا مطعم وبار بأجواء احتفالية في شارع الشهداء، يجمع بين مطابخ اليابان وتايلاند والصين وتأثيرات أمريكا اللاتينية مع السوشي والمقبلات وأطباق الووك وقوائم التذوق.",
+        "iKôya es un restaurante y bar animado en la avenida Echouhada. Su carta combina cocina japonesa, tailandesa y china con influencias latinoamericanas, con sushi, pequeños platos, wok y menús degustación."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Carte fusion",
+            "Fusion menu",
+            "قائمة الفيوجن",
+            "Carta fusión"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Sushi, dim sum et petites assiettes",
+                "Sushi, dim sum and small plates",
+                "السوشي والديم سام والمقبلات",
+                "Sushi, dim sum y pequeños platos"
+              ],
+              "text": [
+                "Le menu distingue nigiris, sashimis et rolls, dim sum, bao et brochettes robatayaki. Des préparations de type ceviche ou tacos introduisent les influences latino-américaines.",
+                "The menu separates nigiri, sashimi and rolls from dim sum, bao and robatayaki skewers. Ceviche-style and taco dishes add the Latin American influence.",
+                "تميز القائمة بين النيغري والساشيمي واللفائف والديم سام والباو وأسياخ الروباتاياكي. وتبرز التأثيرات اللاتينية في السيفيتشي والتاكو.",
+                "La carta distingue nigiri, sashimi y rolls, dim sum, bao y brochetas robatayaki. Preparaciones como ceviche y tacos aportan el toque latinoamericano."
+              ]
+            },
+            {
+              "title": [
+                "Woks et dégustation",
+                "Wok dishes and tasting menus",
+                "أطباق الووك وقوائم التذوق",
+                "Wok y degustación"
+              ],
+              "text": [
+                "Nouilles sautées aux légumes, currys et poissons cuisinés au miso ou au teriyaki figurent parmi les possibilités. Le restaurant présente aussi des menus dégustation pour deux personnes, à vérifier lors de la réservation.",
+                "Vegetable fried noodles, curries and fish prepared with miso or teriyaki are among the options. Tasting menus for two are also presented; check availability when reserving.",
+                "من الخيارات معكرونة مقلية بالخضار والكاري وأسماك معدة بالميسو أو الترياكي. كما يعرض المطعم قوائم تذوق لشخصين؛ تحقق من التوفر عند الحجز.",
+                "Entre las opciones figuran fideos salteados con verduras, curry y pescado al miso o teriyaki. También se presentan menús degustación para dos personas; comprueba la disponibilidad al reservar."
+              ],
+              "link": {
+                "url": "https://ikoyamarrakech.com/ikoya-Marrakech-Food-Menu",
+                "label": [
+                  "Carte des plats",
+                  "Food menu",
+                  "قائمة الأطباق",
+                  "Carta de comida"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Soirée et boissons",
+            "Evening and drinks",
+            "الأمسية والمشروبات",
+            "Noche y bebidas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Bar",
+                "Bar",
+                "البار",
+                "Bar"
+              ],
+              "text": [
+                "Une carte de boissons séparée complète la restauration et l’animation. Pour les allergies ou exigences alimentaires, le menu invite les visiteurs à informer l’équipe.",
+                "A separate drinks list accompanies dining and entertainment. Guests are asked to tell staff about allergies or dietary requirements.",
+                "توجد قائمة مشروبات منفصلة إلى جانب الطعام والعروض. وتطلب القائمة إبلاغ الفريق عن أي حساسية أو احتياجات غذائية.",
+                "Una carta de bebidas separada acompaña la comida y actuaciones. La carta pide informar al personal sobre alergias o necesidades alimentarias."
+              ],
+              "link": {
+                "url": "https://ikoyamarrakech.com/ikoya-Marrakech-Drinks-Menu",
+                "label": [
+                  "Carte des boissons",
+                  "Drinks menu",
+                  "قائمة المشروبات",
+                  "Carta de bebidas"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Dîner et spectacle",
+                "Dinner and show",
+                "العشاء والعروض",
+                "Cena y espectáculo"
+              ],
+              "text": [
+                "Service annoncé chaque soir de 18 h à 2 h. Pour connaître les animations et conditions du jour, contactez le restaurant iKôya Marrakech, distinct de Safran by Kôya.",
+                "Service is advertised nightly from 6 PM to 2 AM. Contact iKôya Marrakech for the day’s entertainment and dining arrangements; it is separate from Safran by Kôya.",
+                "الخدمة معلنة كل مساء من 18:00 إلى 02:00. لمعرفة عروض اليوم وشروط العشاء، تواصل مع إيكويا مراكش، المنفصل عن سافران باي كويا.",
+                "El servicio se anuncia a diario de 18:00 a 02:00. Para consultar las actuaciones y condiciones de la noche, contacta con iKôya Marrakech, distinto de Safran by Kôya."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "L’Envers Marrakech",
@@ -15361,10 +15958,10 @@
     "phone": "+212 662 55 24 78",
     "instagram": "https://www.instagram.com/lenversmarrakech/",
     "profileDescriptions": [
-      "Bar musical et espace de danse au 29 rue Ibn Aïcha, à Guéliz. L’Envers accueille des DJ de la scène électronique marocaine et internationale, avec des sessions d’écoute, des sets house et techno et des rencontres entre collectifs. On peut aussi y prendre un verre et partager de petites assiettes.",
-      "Music bar and dance space at 29 Rue Ibn Aïcha in Guéliz. L’Envers hosts Moroccan and international electronic music DJs, with listening sessions, house and techno sets and guest collectives. Drinks and small sharing plates are also part of the venue’s offer.",
-      "بار موسيقي وفضاء للرقص في رقم 29 زنقة ابن عائشة بجليز. يستضيف لانفير منسقي الموسيقى الإلكترونية من المغرب وخارجه، مع جلسات استماع وعروض هاوس وتكنو ولقاءات بين المجموعات الفنية. يقدم المكان أيضاً مشروبات وأطباقاً صغيرة للمشاركة.",
-      "Bar musical y espacio de baile en el 29 de la rue Ibn Aïcha, en Guéliz. L’Envers recibe DJs de la escena electrónica marroquí e internacional, sesiones de escucha, house, techno y colectivos invitados. También ofrece bebidas y pequeños platos para compartir."
+      "L’Envers est un bar musical et espace de danse de la rue Ibn Aïcha à Guéliz. Sa programmation privilégie les musiques électroniques, les sessions d’écoute et les collectifs locaux ou invités, plutôt qu’un format de dîner-spectacle.",
+      "L’Envers is a music bar and dance space on Rue Ibn Aïcha in Guéliz. Its program favors electronic music, listening sessions, and local or guest collectives rather than a dinner-show format.",
+      "لانفيرز بار موسيقي وفضاء للرقص بشارع ابن عائشة في جليز، يركز برنامجه على الموسيقى الإلكترونية وجلسات الاستماع والمجموعات المحلية والضيوف، بدل صيغة العشاء مع عرض.",
+      "L’Envers es un bar musical y espacio de baile en la rue Ibn Aïcha, en Guéliz. Su programación se centra en música electrónica, sesiones de escucha y colectivos locales o invitados, más que en una cena con espectáculo."
     ],
     "profileServices": [
       "Bar musical • Petites assiettes • DJ house et techno • Réservations",
@@ -15395,17 +15992,91 @@
       ]
     ],
     "profileMeta": [
-      "Bar musical et espace de danse au 29 rue Ibn Aïcha, à Guéliz. L’Envers accueille des DJ de la scène électronique marocaine et internationale, avec des sessions d’écoute, des sets house et techno et des rencontres entre collectifs. On peut aussi y prendre un verre et partager de petites assiettes.",
-      "Music bar and dance space at 29 Rue Ibn Aïcha in Guéliz. L’Envers hosts Moroccan and international electronic music DJs, with listening sessions, house and techno sets and guest collectives. Drinks and small sharing plates are also part of the venue’s offer.",
-      "بار موسيقي وفضاء للرقص في رقم 29 زنقة ابن عائشة بجليز. يستضيف لانفير منسقي الموسيقى الإلكترونية من المغرب وخارجه، مع جلسات استماع وعروض هاوس وتكنو ولقاءات بين المجموعات الفنية. يقدم المكان أيضاً مشروبات وأطباقاً صغيرة للمشاركة.",
-      "Bar musical y espacio de baile en el 29 de la rue Ibn Aïcha, en Guéliz. L’Envers recibe DJs de la escena electrónica marroquí e internacional, sesiones de escucha, house, techno y colectivos invitados. También ofrece bebidas y pequeños platos para compartir."
+      "L’Envers est un bar musical et espace de danse de la rue Ibn Aïcha à Guéliz. Sa programmation privilégie les musiques électroniques, les sessions d’écoute…",
+      "L’Envers is a music bar and dance space on Rue Ibn Aïcha in Guéliz. Its program favors electronic music, listening sessions, and local or guest…",
+      "لانفيرز بار موسيقي وفضاء للرقص بشارع ابن عائشة في جليز، يركز برنامجه على الموسيقى الإلكترونية وجلسات الاستماع والمجموعات المحلية والضيوف، بدل صيغة العشاء…",
+      "L’Envers es un bar musical y espacio de baile en la rue Ibn Aïcha, en Guéliz. Su programación se centra en música electrónica, sesiones de escucha y…"
     ],
     "discoveryFeatures": [
       "reservation",
       "dj"
     ],
     "reference": "https://ra.co/events/2615929",
-    "profileReviewed": "2026-12-26"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "L’Envers est un bar musical et espace de danse de la rue Ibn Aïcha à Guéliz. Sa programmation privilégie les musiques électroniques, les sessions d’écoute et les collectifs locaux ou invités, plutôt qu’un format de dîner-spectacle.",
+        "L’Envers is a music bar and dance space on Rue Ibn Aïcha in Guéliz. Its program favors electronic music, listening sessions, and local or guest collectives rather than a dinner-show format.",
+        "لانفيرز بار موسيقي وفضاء للرقص بشارع ابن عائشة في جليز، يركز برنامجه على الموسيقى الإلكترونية وجلسات الاستماع والمجموعات المحلية والضيوف، بدل صيغة العشاء مع عرض.",
+        "L’Envers es un bar musical y espacio de baile en la rue Ibn Aïcha, en Guéliz. Su programación se centra en música electrónica, sesiones de escucha y colectivos locales o invitados, más que en una cena con espectáculo."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Programmation musicale",
+            "Music programming",
+            "البرنامج الموسيقي",
+            "Programación musical"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Sets et sessions d’écoute",
+                "DJ sets and listening sessions",
+                "عروض الدي جي وجلسات الاستماع",
+                "Sesiones de DJ y escucha"
+              ],
+              "text": [
+                "La programmation alterne house, techno et leurs variantes, avec des sessions thématiques et des artistes invités selon les soirées.",
+                "The program alternates house, techno and related styles, with themed listening sessions and guest artists depending on the night.",
+                "تتناوب برامج الهاوس والتكنو وأنماطهما مع جلسات استماع موضوعية وفنانين ضيوف حسب الأمسية.",
+                "La programación alterna house, techno y estilos relacionados, con sesiones temáticas y artistas invitados según la noche."
+              ]
+            },
+            {
+              "title": [
+                "Bar",
+                "Bar",
+                "البار",
+                "Bar"
+              ],
+              "text": [
+                "Le lieu propose des boissons et de petites assiettes à partager autour de la musique, sans prétendre au format d’un grand restaurant. Vérifiez la programmation et les conditions du soir avant de vous déplacer.",
+                "The venue offers drinks and small plates around the music rather than a large full-service restaurant format. Check the program and entry conditions for the evening before visiting.",
+                "يقدم المكان المشروبات وأطباقاً صغيرة للمشاركة مع الموسيقى، وليس بصيغة مطعم كبير. تحقق من البرنامج وشروط الأمسية قبل التوجه.",
+                "El local ofrece bebidas y pequeños platos para compartir al ritmo de la música, en lugar del formato de un gran restaurante. Consulta la programación y condiciones de entrada de la noche antes de acudir."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Avant la soirée",
+            "Before visiting",
+            "قبل الأمسية",
+            "Antes de ir"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Réservations et accès",
+                "Reservations and entry",
+                "الحجز والدخول",
+                "Reservas y acceso"
+              ],
+              "text": [
+                "Réservations auprès du lieu au +212 662 55 24 78 ou via @lenversmarrakech. Les conditions d’âge et horaires varient selon les événements ; consultez la fiche de la date choisie.",
+                "Reservations through the venue at +212 662 55 24 78 or @lenversmarrakech. Age requirements and hours vary by event; check the listing for your chosen date.",
+                "يتم الحجز مع المكان على الرقم ‎+212 662 55 24 78 أو عبر @lenversmarrakech. تختلف شروط السن والساعات حسب الحدث؛ تحقق من صفحة التاريخ المطلوب.",
+                "Reserva con el local en el +212 662 55 24 78 o a través de @lenversmarrakech. Los requisitos de edad y horarios varían según el evento; consulta la ficha de la fecha elegida."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Vita Nova Marrakech",
@@ -15414,16 +16085,16 @@
     "website": "https://www.vita-nova.ma/",
     "phone": "+212 524 42 39 39",
     "profileDescriptions": [
-      "Trattoria et pizzeria italienne à Guéliz, tenue par Diego Teso, originaire de Venise. Pâtes fraîches, pizzas au feu de bois, antipasti, viandes et poissons préparés dans l’esprit des recettes italiennes ; salle voûtée en briques et terrasse.",
-      "Italian trattoria and pizzeria in Guéliz run by Diego Teso, originally from Venice. Fresh pasta, wood-fired pizza, antipasti, meat and seafood follow traditional Italian recipes. Brick-vaulted dining room and terrace.",
-      "مطعم إيطالي وبيتزيريا في جليز يديرهما دييغو تيسو من البندقية. يقدم المعكرونة الطازجة وبيتزا الفرن بالحطب والمقبلات واللحوم والأسماك على الطريقة الإيطالية، مع قاعة بأقواس من الطوب وتراس.",
-      "Trattoria y pizzería italiana en Guéliz dirigida por Diego Teso, originario de Venecia. Pasta fresca, pizza de horno de leña, antipasti, carne y pescado de tradición italiana, en una sala de bóvedas de ladrillo y terraza."
+      "La trattoria-pizzeria Vita Nova, à Guéliz, est tenue par Diego Teso, originaire de Venise. Elle s’appuie sur les recettes italiennes traditionnelles, notamment les pâtes fraîches et les pizzas cuites au feu de bois, avec une salle voûtée en briques et une terrasse.",
+      "Vita Nova is a Guéliz trattoria and pizzeria run by Diego Teso, originally from Venice. Its traditional Italian menu centers on fresh pasta and wood-fired pizzas, served in a brick-vaulted dining room or on the terrace.",
+      "فيتا نوفا مطعم بيتزا إيطالي بجليز يديره دييغو تيسو من البندقية. تعتمد قائمته على الوصفات الإيطالية التقليدية، خاصة المعكرونة الطازجة والبيتزا بفرن الحطب، في قاعة بقباب من الطوب وتراس.",
+      "Vita Nova es una trattoria y pizzería de Guéliz dirigida por Diego Teso, originario de Venecia. Su carta italiana tradicional se centra en pasta fresca y pizzas al horno de leña, en una sala abovedada de ladrillo y una terraza."
     ],
     "profileMeta": [
-      "Trattoria et pizzeria italienne à Guéliz, tenue par Diego Teso, originaire de Venise. Pâtes fraîches, pizzas au feu de bois, antipasti, viandes et poissons préparés dans l’esprit des recettes italiennes ; salle voûtée en briques et terrasse.",
-      "Italian trattoria and pizzeria in Guéliz run by Diego Teso, originally from Venice. Fresh pasta, wood-fired pizza, antipasti, meat and seafood follow traditional Italian recipes. Brick-vaulted dining room and terrace.",
-      "مطعم إيطالي وبيتزيريا في جليز يديرهما دييغو تيسو من البندقية. يقدم المعكرونة الطازجة وبيتزا الفرن بالحطب والمقبلات واللحوم والأسماك على الطريقة الإيطالية، مع قاعة بأقواس من الطوب وتراس.",
-      "Trattoria y pizzería italiana en Guéliz dirigida por Diego Teso, originario de Venecia. Pasta fresca, pizza de horno de leña, antipasti, carne y pescado de tradición italiana, en una sala de bóvedas de ladrillo y terraza."
+      "La trattoria-pizzeria Vita Nova, à Guéliz, est tenue par Diego Teso, originaire de Venise. Elle s’appuie sur les recettes italiennes traditionnelles,…",
+      "Vita Nova is a Guéliz trattoria and pizzeria run by Diego Teso, originally from Venice. Its traditional Italian menu centers on fresh pasta and wood-fired…",
+      "فيتا نوفا مطعم بيتزا إيطالي بجليز يديره دييغو تيسو من البندقية. تعتمد قائمته على الوصفات الإيطالية التقليدية، خاصة المعكرونة الطازجة والبيتزا بفرن الحطب،…",
+      "Vita Nova es una trattoria y pizzería de Guéliz dirigida por Diego Teso, originario de Venecia. Su carta italiana tradicional se centra en pasta fresca y…"
     ],
     "profileServices": [
       "Cuisine italienne • Pizza au feu de bois • Pâtes fraîches • Terrasse • Réservation",
@@ -15464,8 +16135,105 @@
       "reservation"
     ],
     "reference": "https://www.vita-nova.ma/",
-    "profileReviewed": "2026-12-26",
-    "email": "contact@vita-nova.ma"
+    "profileReviewed": "2026-12-27",
+    "email": "contact@vita-nova.ma",
+    "editorialProfile": {
+      "about": [
+        "La trattoria-pizzeria Vita Nova, à Guéliz, est tenue par Diego Teso, originaire de Venise. Elle s’appuie sur les recettes italiennes traditionnelles, notamment les pâtes fraîches et les pizzas cuites au feu de bois, avec une salle voûtée en briques et une terrasse.",
+        "Vita Nova is a Guéliz trattoria and pizzeria run by Diego Teso, originally from Venice. Its traditional Italian menu centers on fresh pasta and wood-fired pizzas, served in a brick-vaulted dining room or on the terrace.",
+        "فيتا نوفا مطعم بيتزا إيطالي بجليز يديره دييغو تيسو من البندقية. تعتمد قائمته على الوصفات الإيطالية التقليدية، خاصة المعكرونة الطازجة والبيتزا بفرن الحطب، في قاعة بقباب من الطوب وتراس.",
+        "Vita Nova es una trattoria y pizzería de Guéliz dirigida por Diego Teso, originario de Venecia. Su carta italiana tradicional se centra en pasta fresca y pizzas al horno de leña, en una sala abovedada de ladrillo y una terraza."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La cuisine italienne",
+            "Italian cooking",
+            "المطبخ الإيطالي",
+            "Cocina italiana"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Antipasti et pâtes",
+                "Antipasti and pasta",
+                "المقبلات والمعكرونة",
+                "Antipasti y pasta"
+              ],
+              "text": [
+                "Les recettes vénitiennes comprennent notamment des sardines aigres-douces, tandis que la carte des pâtes distingue raviolis frais ricotta-épinards, tagliatelles et pâtes traditionnelles, dont linguine aux fruits de mer.",
+                "Venetian-inspired dishes include sweet-and-sour sardines, while the pasta menu separates fresh ricotta-spinach ravioli, tagliatelle and traditional pasta, including seafood linguine.",
+                "تضم الوصفات المستوحاة من البندقية سرديناً حلو المذاق وحامضاً، وتفرق قائمة المعكرونة بين رافيولي الريكوتا والسبانخ الطازجة والتالياتيللي والمعكرونة التقليدية ومنها لينغويني بالمأكولات البحرية.",
+                "Entre las recetas venecianas figuran sardinas agridulces, mientras que la carta de pasta distingue raviolis frescos de ricotta y espinacas, tagliatelle y pastas tradicionales, entre ellas linguine con marisco."
+              ]
+            },
+            {
+              "title": [
+                "Pizzas et plats",
+                "Pizza and main courses",
+                "البيتزا والأطباق الرئيسية",
+                "Pizzas y platos principales"
+              ],
+              "text": [
+                "Les pizzas sont préparées au feu de bois, avec des garnitures variées incluant des options sans viande. La carte comprend aussi viandes, poissons et douceurs italiennes telles que tiramisu et panna cotta.",
+                "Pizzas are cooked in a wood-fired oven, with a choice of toppings including meat-free options. The menu also includes meat, fish and Italian desserts such as tiramisu and panna cotta.",
+                "تطهى البيتزا بفرن الحطب بحشوات متنوعة منها خيارات دون لحوم. وتضم القائمة اللحوم والأسماك والحلويات الإيطالية مثل التيراميسو والبانا كوتا.",
+                "Las pizzas se cocinan en horno de leña, con ingredientes variados, incluidas opciones sin carne. La carta también ofrece carne, pescado y postres italianos como tiramisú y panna cotta."
+              ],
+              "link": {
+                "url": "https://www.vita-nova.ma/",
+                "label": [
+                  "Carte et réservation",
+                  "Menu and reservation",
+                  "القائمة والحجز",
+                  "Carta y reserva"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Informations utiles",
+            "Practical details",
+            "معلومات مفيدة",
+            "Información práctica"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Régimes alimentaires",
+                "Dietary requirements",
+                "الاحتياجات الغذائية",
+                "Necesidades alimentarias"
+              ],
+              "text": [
+                "Des pâtes sans gluten sont proposées avec supplément ; la carte comprend aussi des pizzas végétariennes et des plats contenant du porc. Pour une allergie ou une maladie cœliaque, demandez les précautions relatives aux contacts croisés.",
+                "Gluten-free pasta is offered for an additional charge; the menu includes vegetarian pizza and dishes containing pork. For allergies or celiac disease, ask the restaurant about cross-contact precautions.",
+                "تتوفر معكرونة دون غلوتين مقابل تكلفة إضافية، كما تضم القائمة بيتزا نباتية وأطباقاً تحتوي على لحم الخنزير. في حالات الحساسية أو الداء البطني، استفسر عن احتياطات التلامس بين المكونات.",
+                "Se ofrece pasta sin gluten con suplemento; la carta incluye pizza vegetariana y platos con cerdo. Para alergias o celiaquía, consulta al restaurante las precauciones frente al contacto cruzado."
+              ]
+            },
+            {
+              "title": [
+                "Service",
+                "Service",
+                "الخدمة",
+                "Servicio"
+              ],
+              "text": [
+                "Service habituel du lundi au samedi le midi et le soir ; le dimanche, le restaurant annonce un service continu. Pour une réservation ou des horaires particuliers, utilisez le contact direct.",
+                "Usual service is lunch and dinner Monday through Saturday, with continuous service advertised on Sunday. For a reservation or special opening hours, use the direct contact.",
+                "الخدمة المعتادة من الاثنين إلى السبت للغداء والعشاء، ويعلن المطعم عن خدمة متواصلة يوم الأحد. للحجز أو الساعات الخاصة، استخدم بيانات الاتصال المباشرة.",
+                "El servicio habitual es de almuerzo y cena de lunes a sábado, con servicio continuo anunciado los domingos. Para reservar o conocer horarios especiales, utiliza el contacto directo."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "La Table du Marché Hivernage",
@@ -15474,16 +16242,16 @@
     "website": "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
     "phone": "+212 524 42 41 09",
     "profileDescriptions": [
-      "Restaurant de l’Hivernage Hotel & Spa, à l’angle de l’avenue Echouhada et de la rue des Temples. La cuisine de saison utilise les produits du terroir, avec poissons et viandes au Josper, volaille rôtie et desserts. Le Gourmet Market et le Premium Bar du complexe proposent des offres distinctes.",
-      "Restaurant at Hivernage Hotel & Spa on the corner of Avenue Echouhada and Rue des Temples. Seasonal cuisine features regional produce, charcoal-oven fish and meat, roasted chicken and desserts. The hotel’s Gourmet Market and Premium Bar have separate offers.",
-      "مطعم في فندق Hivernage Hotel & Spa عند زاوية شارع الشهداء وزنقة المعابد. يقدم مطبخاً موسمياً بمنتجات محلية وأسماكاً ولحوماً بفرن جوسبر ودجاجاً مشوياً وحلويات. ويقدم Gourmet Market وPremium Bar عروضاً مستقلة.",
-      "Restaurante en Hivernage Hotel & Spa, en la esquina de avenida Echouhada y rue des Temples. Cocina de temporada con productos locales, pescado y carne en horno Josper, pollo asado y postres. Gourmet Market y Premium Bar del complejo tienen ofertas distintas."
+      "La Table du Marché du Hivernage Hotel & Spa propose une cuisine de saison à l’angle de l’avenue Echouhada et de la rue des Temples. Le restaurant privilégie les produits du terroir et les cuissons au four à braises, dans un espace distinct de la boutique Gourmet Market et du Premium Bar.",
+      "La Table du Marché at Hivernage Hotel & Spa serves seasonal cooking at the corner of Avenue Echouhada and Rue des Temples. Local produce and charcoal-oven cooking are central to the restaurant, separate from the Gourmet Market and Premium Bar.",
+      "تقدم لا تابل دو مارشيه بفندق هيفرناج هوتيل آند سبا مطبخاً موسمياً عند تقاطع شارع الشهداء وشارع المعابد. وتعتمد على المنتجات المحلية والطهي بفرن الجمر في مطعم منفصل عن متجر غورميه ماركت وبريميوم بار.",
+      "La Table du Marché del Hivernage Hotel & Spa ofrece cocina de temporada en la esquina de la avenida Echouhada y la rue des Temples. Los productos locales y la cocción al carbón son centrales en el restaurante, separado del Gourmet Market y del Premium Bar."
     ],
     "profileMeta": [
-      "Restaurant de l’Hivernage Hotel & Spa, à l’angle de l’avenue Echouhada et de la rue des Temples. La cuisine de saison utilise les produits du terroir, avec poissons et viandes au Josper, volaille rôtie et desserts. Le Gourmet Market et le Premium Bar du complexe proposent des offres distinctes.",
-      "Restaurant at Hivernage Hotel & Spa on the corner of Avenue Echouhada and Rue des Temples. Seasonal cuisine features regional produce, charcoal-oven fish and meat, roasted chicken and desserts. The hotel’s Gourmet Market and Premium Bar have separate offers.",
-      "مطعم في فندق Hivernage Hotel & Spa عند زاوية شارع الشهداء وزنقة المعابد. يقدم مطبخاً موسمياً بمنتجات محلية وأسماكاً ولحوماً بفرن جوسبر ودجاجاً مشوياً وحلويات. ويقدم Gourmet Market وPremium Bar عروضاً مستقلة.",
-      "Restaurante en Hivernage Hotel & Spa, en la esquina de avenida Echouhada y rue des Temples. Cocina de temporada con productos locales, pescado y carne en horno Josper, pollo asado y postres. Gourmet Market y Premium Bar del complejo tienen ofertas distintas."
+      "La Table du Marché du Hivernage Hotel & Spa propose une cuisine de saison à l’angle de l’avenue Echouhada et de la rue des Temples. Le restaurant…",
+      "La Table du Marché at Hivernage Hotel & Spa serves seasonal cooking at the corner of Avenue Echouhada and Rue des Temples. Local produce and charcoal-oven…",
+      "تقدم لا تابل دو مارشيه بفندق هيفرناج هوتيل آند سبا مطبخاً موسمياً عند تقاطع شارع الشهداء وشارع المعابد. وتعتمد على المنتجات المحلية والطهي بفرن الجمر في…",
+      "La Table du Marché del Hivernage Hotel & Spa ofrece cocina de temporada en la esquina de la avenida Echouhada y la rue des Temples. Los productos locales…"
     ],
     "profileServices": [
       "Cuisine de saison • Grill Josper • Déjeuner et dîner • Réservation",
@@ -15523,9 +16291,92 @@
       "reservation"
     ],
     "reference": "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "hours": "Monday 12:30-02:00, Tuesday 12:30-02:00, Wednesday 12:30-02:00, Thursday 12:30-02:00, Friday 12:30-02:00, Saturday 12:30-02:00, Sunday 12:30-02:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "La Table du Marché du Hivernage Hotel & Spa propose une cuisine de saison à l’angle de l’avenue Echouhada et de la rue des Temples. Le restaurant privilégie les produits du terroir et les cuissons au four à braises, dans un espace distinct de la boutique Gourmet Market et du Premium Bar.",
+        "La Table du Marché at Hivernage Hotel & Spa serves seasonal cooking at the corner of Avenue Echouhada and Rue des Temples. Local produce and charcoal-oven cooking are central to the restaurant, separate from the Gourmet Market and Premium Bar.",
+        "تقدم لا تابل دو مارشيه بفندق هيفرناج هوتيل آند سبا مطبخاً موسمياً عند تقاطع شارع الشهداء وشارع المعابد. وتعتمد على المنتجات المحلية والطهي بفرن الجمر في مطعم منفصل عن متجر غورميه ماركت وبريميوم بار.",
+        "La Table du Marché del Hivernage Hotel & Spa ofrece cocina de temporada en la esquina de la avenida Echouhada y la rue des Temples. Los productos locales y la cocción al carbón son centrales en el restaurante, separado del Gourmet Market y del Premium Bar."
+      ],
+      "sections": [
+        {
+          "title": [
+            "La table",
+            "Restaurant",
+            "المطعم",
+            "El restaurante"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine au four Josper",
+                "Cooking over charcoal",
+                "الطهي بفرن الجمر",
+                "Cocina al carbón"
+              ],
+              "text": [
+                "La carte met notamment en avant le loup de mer, le demi-poulet rôti à la moutarde et l’entrecôte, préparés au four Josper. Les accompagnements et les desserts suivent l’offre de saison.",
+                "The restaurant highlights sea bass, mustard-roasted half chicken and ribeye cooked in a Josper charcoal oven. Accompaniments and desserts follow the seasonal offering.",
+                "من الأطباق التي يبرزها المطعم سمك القاروص ونصف دجاجة مشوية بالخردل وشرائح لحم البقر المطهوة بفرن الجمر جوسبر. تتبع الأطباق الجانبية والحلويات الخيارات الموسمية.",
+                "El restaurante destaca la lubina, el medio pollo asado a la mostaza y el entrecot cocinados en horno de carbón Josper. Las guarniciones y postres siguen la oferta de temporada."
+              ],
+              "link": {
+                "url": "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
+                "label": [
+                  "Le restaurant et sa carte",
+                  "Restaurant and menu",
+                  "المطعم وقائمة الطعام",
+                  "Restaurante y carta"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Les adresses de l’hôtel",
+                "Other venues at the hotel",
+                "فضاءات الفندق الأخرى",
+                "Otros locales del hotel"
+              ],
+              "text": [
+                "Le Gourmet Market propose un format boutique-café avec pains et pâtisseries, tandis que le Premium Bar constitue un espace bar séparé. La Table du Marché à Hivernage n’est pas le point de vente Carré Eden.",
+                "Gourmet Market is the hotel’s bakery and pastry café, while Premium Bar is a separate bar. The Hivernage restaurant is distinct from the Carré Eden location.",
+                "يقدم غورميه ماركت فضاء متجر ومقهى للمخبوزات والحلويات، بينما يشكل بريميوم بار فضاء بار منفصلاً. مطعم الحي الشتوي غير متجر كاري إيدن.",
+                "El Gourmet Market funciona como tienda-café de panadería y pastelería, mientras que Premium Bar es un bar separado. El restaurante de Hivernage no es el local de Carré Eden."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Réservations",
+            "Reservations",
+            "الحجوزات",
+            "Reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Contact du restaurant",
+                "Restaurant contact",
+                "اتصال المطعم",
+                "Contacto del restaurante"
+              ],
+              "text": [
+                "Pour une table au restaurant Hivernage, le numéro direct publié est le +212 524 42 41 09. Le contact général de l’hôtel est distinct.",
+                "For a table at the Hivernage restaurant, the published direct number is +212 524 42 41 09. The hotel’s general contact is separate.",
+                "لحجز طاولة في مطعم الحي الشتوي، الرقم المباشر المنشور هو ‎+212 524 42 41 09. اتصال الفندق العام منفصل.",
+                "Para reservar mesa en el restaurante de Hivernage, el teléfono directo publicado es +212 524 42 41 09. El contacto general del hotel es distinto."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Nāma Rooftop Marrakech",

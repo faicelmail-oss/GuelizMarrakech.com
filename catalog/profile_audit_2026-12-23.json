@@ -5985,6 +5985,154 @@
         "No nightly promotions or prices; verify catering quote, varying hours, no allergy guarantee or vegetarian certification.",
         "The official contact and catering pages are indexed but returned direct 503 during live-link test; omit new links. Food PDF confirmed 200."
       ]
+    },
+    {
+      "name": "La Table du Marché Hivernage",
+      "slug": "la-table-du-marche-hivernage",
+      "sourceUrls": [
+        "https://www.hivernage-hotel.com/en/restaurant-marrakech/",
+        "https://www.hivernage-hotel.com/restaurant-hivernage-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Existing strong summary but practical NYE references should be separated. Check current regular food menu link, avoid historic Gourmet Market PDF mistaking for main restaurant."
+      ]
+    },
+    {
+      "name": "Vita Nova Marrakech",
+      "slug": "vita-nova-marrakech",
+      "sourceUrls": [
+        "https://www.vita-nova.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Avoid pricing supplement amounts; don't claim safe for celiac/allergies. Use operator menu link, distinct antipasti/pasta/pizza/dietary and usual hours only if verified."
+      ]
+    },
+    {
+      "name": "L’Envers Marrakech",
+      "slug": "lenvers-marrakech",
+      "sourceUrls": [
+        "https://ra.co/clubs/149982",
+        "https://ra.co/events/2615929",
+        "https://ra.co/events/2607072",
+        "https://ra.co/events/2383193",
+        "https://www.instagram.com/lenversmarrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No fixed menu/door price, don't use competitor concierge or unsupported third-party info. Existing Dec 26/27 dates expire; replace with stable profile descriptions and link current organizer listing, keep agenda records intact."
+      ]
+    },
+    {
+      "name": "iKôya Marrakech",
+      "slug": "ikoya-marrakech",
+      "sourceUrls": [
+        "https://ikoyamarrakech.com/",
+        "https://ikoyamarrakech.com/ikoya-marrakech-menu/",
+        "https://ikoyamarrakech.com/ikoya-Marrakech-Food-Menu",
+        "https://ikoyamarrakech.com/ikoya-Marrakech-Drinks-Menu"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No scheduled performance guarantees, no dietary certification, price or holiday menu details."
+      ]
+    },
+    {
+      "name": "The Mix Marrakech",
+      "slug": "the-mix-marrakech",
+      "sourceUrls": [
+        "https://www.mixmarrakech.com/",
+        "https://www.mixmarrakech.com/menu/",
+        "https://www.mixmarrakech.com/drinks/",
+        "https://www.mixmarrakech.com/fr/evenement-prive/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Weekly artist times are subject to change; use separately authorized agenda for date-specific programming. Avoid overclaiming private hire, menu availability."
+      ]
+    },
+    {
+      "name": "Le Douar M Avenue",
+      "slug": "le-douar-m-avenue",
+      "sourceUrls": [
+        "https://ledouar.com/",
+        "https://ledouar.com/en/menu/",
+        "https://ledouar.com/en/le-douar/",
+        "https://ledouar.com/en/find-us/",
+        "https://ledouar.com/en/booking-contact/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Menu page footer broad 12–00 vs exact 'find us' meal hours; use split services if confirmed. No parking/capacity guarantees or temporary event details."
+      ]
+    },
+    {
+      "name": "Folk Marrakech",
+      "slug": "folk-marrakech",
+      "sourceUrls": [
+        "https://www.folkmarrakech.com/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Existing baseline includes cuisine, show, reservations; don't reconstruct menu or hours without current primary evidence. Hold if access fails."
+      ]
+    },
+    {
+      "name": "Noto Marrakech",
+      "slug": "noto-marrakech",
+      "sourceUrls": [
+        "https://www.noto-marrakech.com/",
+        "https://www.noto-marrakech.com/a-propos/",
+        "https://www.noto-marrakech.com/en/",
+        "https://www.noto-marrakech.com/en/about/",
+        "https://www.noto-marrakech.com/en/restaurant-menu/",
+        "https://www.noto-marrakech.com/en/terrace/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No guarantee menu stock, timing, event entry, capacity; use distinct group/venue sections and current regular menu link."
+      ]
+    },
+    {
+      "name": "Leone Discoteca Marrakech",
+      "slug": "leone-discoteca-marrakech",
+      "sourceUrls": [
+        "https://www.leone-discoteca.com/",
+        "https://www.leone-discoteca.com/en/about-leone-discoteca/",
+        "https://www.leone-discoteca.com/en/events/",
+        "https://www.leone-discoteca.com/en/new-years-eve/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No cover price, age/ID rule or priority entry unless explicit. Keep holiday exception contextual if current rather than promise normal service; agenda maintains actual dates."
+      ]
+    },
+    {
+      "name": "Le Luxor Marrakech",
+      "slug": "le-luxor-marrakech",
+      "sourceUrls": [
+        "https://leluxor-marrakech.com/",
+        "https://leluxor-marrakech.com/contact-le-luxor-marrakech/",
+        "https://leluxor-marrakech.com/nos-cartes-le-luxor-marrakech/",
+        "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Notre-cartes.pdf",
+        "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Boissons-Le-Luxor.pdf",
+        "https://leluxor-marrakech.com/reservation-le-luxor-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Related O'Frenchy branding in PDF, don't conflate venues. No exact prices, nightly program or dietary claims; use operator menu page if uncertain."
+      ]
     }
   ]
 }
