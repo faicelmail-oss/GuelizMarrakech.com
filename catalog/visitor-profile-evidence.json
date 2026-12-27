@@ -3848,6 +3848,87 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No menu prices or full list, dietary distinctions limited to verified published details."
+    },
+    "le-loft": {
+      "sources": [
+        "https://www.restaurant-loft.com/",
+        "https://www.restaurant-loft.com/menu",
+        "https://www.restaurant-loft.com/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No set-menu prices or guaranteed stock; original address unchanged."
+    },
+    "tapero-restaurant": {
+      "sources": [
+        "https://taperorestaurant.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, exact show guarantees, or guaranteed reservation acceptance; hours differ in other listings."
+    },
+    "restaurant-mb-marrakech": {
+      "sources": [
+        "https://restaurant-mb.com/",
+        "https://restaurant-mb.com/menu/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No seasonal or event price claims; timing for special events belongs in agenda."
+    },
+    "le-petit-cornichon": {
+      "sources": [
+        "https://lepetitcornichonmarrakech.com/",
+        "https://lepetitcornichonmarrakech.com/menu/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No copying menu or dated rankings; service hours dispute retained."
+    },
+    "le-petit-paris": {
+      "sources": [
+        "https://lepetitparis.ma/",
+        "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "PDF images not text readable; use operator descriptions and existing menu distinctions, no prices."
+    },
+    "little-italy-marrakech": {
+      "sources": [
+        "https://littleitalymarrakech.com/",
+        "https://littleitalymarrakech.com/la-carte/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices or stable weekly-menu claims."
+    },
+    "rotisserie-de-la-paix": {
+      "sources": [
+        "https://www.rotisseriedelapaix.com/",
+        "https://www.rotisseriedelapaix.com/menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator now presents Diaffa separately; no fixed performance promise; menu examples only."
+    },
+    "hotel-mont-gueliz": {
+      "sources": [
+        "https://www.montgueliz-hotel.com/",
+        "https://www.booking.com/hotel/ma/montgueliz.fr.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator site contains generic resort text not attributable to this hotel; existing verified basics sufficient, do not claim villas or specialist facilities.",
+      "qualityEvidenceLimited": true
+    },
+    "instituto-cervantes-de-marrakech": {
+      "sources": [
+        "https://marrakech.cervantes.es/fr/",
+        "https://marrakech.cervantes.es/es/sobre_nosotros_centro_espanol.htm"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No stale course fees or registration promises; temporary library closure remains to confirm."
+    },
+    "le-68-bar-a-vin": {
+      "sources": [
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/1618702-le-68-bar-a-vin.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct source confirming current menu, hours or wine; existing practical description adequate.",
+      "qualityEvidenceLimited": true
     }
   }
 }

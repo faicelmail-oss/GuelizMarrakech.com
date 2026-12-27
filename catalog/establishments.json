@@ -4986,14 +4986,83 @@
         "DELE es una titulación oficial; consulte las próximas convocatorias y plazos de inscripción, distintos del calendario de cursos."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Installé au 14 bis avenue Mohammed V, l’Instituto Cervantes de Marrakech est un centre public espagnol consacré à l’apprentissage de l’espagnol et à la…",
-      "At 14 Bis Avenue Mohammed V, Instituto Cervantes de Marrakech is a Spanish public cultural and language institute dedicated to teaching Spanish and…",
-      "يقع معهد ثيربانتيس بمراكش في 14 مكرر شارع محمد الخامس، وهو مؤسسة عمومية إسبانية لتعليم اللغة الإسبانية والتعريف بثقافات العالم الناطق بها. يقدم دروساً عامة…",
-      "En el 14 bis de la avenida Mohammed V, el Instituto Cervantes de Marrakech es una institución pública española dedicada a la enseñanza del español y la…"
+      "L’Instituto Cervantes de Marrakech est un centre public espagnol de langue et de culture au 14 bis boulevard Mohammed V. Installé dans un bâtiment de cinq…",
+      "Instituto Cervantes de Marrakech is a Spanish public language and cultural center at 14 Bis Boulevard Mohammed V. Its five-story building houses…",
+      "معهد ثيربانتيس بمراكش مركز عمومي إسباني للغة والثقافة في 14 مكرر شارع محمد الخامس. يضم مبناه المكون من خمسة طوابق قاعات للدروس ومختبرًا متعدد الوسائط…",
+      "El Instituto Cervantes de Marrakech es un centro público español de lengua y cultura en 14 bis boulevard Mohammed V. Su edificio de cinco plantas alberga…"
     ],
-    "reference": "https://marrakech.cervantes.es/es/sobre_nosotros_centro_espanol.htm"
+    "reference": "https://marrakech.cervantes.es/es/sobre_nosotros_centro_espanol.htm",
+    "editorialProfile": {
+      "about": [
+        "L’Instituto Cervantes de Marrakech est un centre public espagnol de langue et de culture au 14 bis boulevard Mohammed V. Installé dans un bâtiment de cinq étages, il comporte des salles de cours, une salle multimédia, un auditorium et la bibliothèque José Ángel Valente.",
+        "Instituto Cervantes de Marrakech is a Spanish public language and cultural center at 14 Bis Boulevard Mohammed V. Its five-story building houses classrooms, a multimedia room, auditorium and the José Ángel Valente library.",
+        "معهد ثيربانتيس بمراكش مركز عمومي إسباني للغة والثقافة في 14 مكرر شارع محمد الخامس. يضم مبناه المكون من خمسة طوابق قاعات للدروس ومختبرًا متعدد الوسائط وقاعة للأنشطة ومكتبة خوسيه أنخيل فالينتي.",
+        "El Instituto Cervantes de Marrakech es un centro público español de lengua y cultura en 14 bis boulevard Mohammed V. Su edificio de cinco plantas alberga aulas, aula multimedia, salón de actos y biblioteca José Ángel Valente."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cours et activités",
+            "Courses and activities",
+            "الدروس والأنشطة",
+            "Cursos y actividades"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Apprendre l’espagnol",
+                "Learning Spanish",
+                "تعلم الإسبانية",
+                "Aprender español"
+              ],
+              "text": [
+                "L'institut propose des cours généraux et spécialisés, notamment de conversation et pour entreprises. Les débutants commencent au niveau A1 ; les personnes qui connaissent déjà l’espagnol peuvent se renseigner sur un test de placement. L’offre en ligne AVE est une possibilité distincte.",
+                "The institute offers general and specialized Spanish courses, including conversation and business classes. Beginners start at A1; learners with prior Spanish can inquire about a placement test. The online AVE option is separate.",
+                "يقدم المعهد دروس الإسبانية العامة والمتخصصة، منها المحادثة ودروس المقاولات. يبدأ المبتدئون بالمستوى A1؛ ويمكن لمن لديهم معرفة سابقة الاستفسار عن اختبار تحديد المستوى. خيار التعلم عبر AVE مستقل.",
+                "El instituto ofrece cursos generales y especializados de español, incluidos conversación y empresas. Los principiantes empiezan en A1; quienes ya saben español pueden consultar una prueba de nivel. La opción en línea AVE es independiente."
+              ]
+            },
+            {
+              "title": [
+                "Examens DELE et calendrier",
+                "DELE exams and calendar",
+                "امتحانات DELE والتقويم",
+                "Exámenes DELE y calendario"
+              ],
+              "text": [
+                "Le centre prépare aux diplômes DELE, distincts des cours eux-mêmes. Les calendriers de formation et d’examen ont leurs propres sessions, tarifs et dates d’inscription ; consultez le calendrier officiel actualisé avant de vous inscrire.",
+                "The center prepares students for DELE qualifications, separate from the courses themselves. Course and exam calendars have different sessions, fees and registration dates; check the current official calendar before enrolling.",
+                "يعد المركز الطلبة لشهادات DELE المستقلة عن الدروس نفسها. لكل من الدورات والامتحانات مواعيد ورسوم وتواريخ تسجيل خاصة؛ تحقق من التقويم الرسمي المحدث قبل التسجيل.",
+                "El centro prepara para los diplomas DELE, distintos de los cursos en sí. Los calendarios de formación y exámenes tienen sesiones, tarifas y fechas de matrícula propias; consulte el calendario oficial actualizado antes de inscribirse."
+              ]
+            },
+            {
+              "title": [
+                "Bibliothèque et culture",
+                "Library and culture",
+                "المكتبة والثقافة",
+                "Biblioteca y cultura"
+              ],
+              "text": [
+                "La bibliothèque José Ángel Valente possède un catalogue de livres et documents audiovisuels, avec des ressources numériques. Des rencontres culturelles sont organisées dans l’auditorium ou sur la terrasse selon le programme. Confirmez l’accès à la bibliothèque, dont la fermeture temporaire a été annoncée.",
+                "The José Ángel Valente library holds books and audiovisual material, with digital resources. Cultural events take place in the auditorium or on the terrace according to the program. Confirm current library access, as a temporary closure has been announced.",
+                "تتوفر مكتبة خوسيه أنخيل فالينتي على كتب ومواد سمعية بصرية وموارد رقمية. تُنظم فعاليات ثقافية في قاعة الأنشطة أو التراس حسب البرنامج. تحقق من ولوج المكتبة حاليًا بعد الإعلان عن إغلاق مؤقت.",
+                "La biblioteca José Ángel Valente dispone de libros y materiales audiovisuales, con recursos digitales. Se organizan actividades culturales en el salón de actos o la terraza según programa. Confirme el acceso actual a la biblioteca, cuyo cierre temporal se ha anunciado."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Instituto Cervantes de Marrakech est un centre public espagnol de langue et de culture au 14 bis boulevard Mohammed V. Installé dans un bâtiment de cinq étages, il comporte des salles de cours, une salle multimédia, un auditorium et la bibliothèque José Ángel Valente.",
+      "Instituto Cervantes de Marrakech is a Spanish public language and cultural center at 14 Bis Boulevard Mohammed V. Its five-story building houses classrooms, a multimedia room, auditorium and the José Ángel Valente library.",
+      "معهد ثيربانتيس بمراكش مركز عمومي إسباني للغة والثقافة في 14 مكرر شارع محمد الخامس. يضم مبناه المكون من خمسة طوابق قاعات للدروس ومختبرًا متعدد الوسائط وقاعة للأنشطة ومكتبة خوسيه أنخيل فالينتي.",
+      "El Instituto Cervantes de Marrakech es un centro público español de lengua y cultura en 14 bis boulevard Mohammed V. Su edificio de cinco plantas alberga aulas, aula multimedia, salón de actos y biblioteca José Ángel Valente."
+    ]
   },
   {
     "name": "Hôtel Mont Guéliz",
@@ -5106,14 +5175,83 @@
         "Los grupos pueden solicitar una zona del jardín y un menú adaptado."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Derrière sa façade du 68 rue Yougoslavie, la Rôtisserie de la Paix ouvre sur un grand jardin arboré, aménagé pour déjeuner ou dîner à ciel ouvert. Cette…",
-      "Behind its frontage at 68 Rue Yougoslavie, Rôtisserie de la Paix opens onto a large tree-lined garden for lunch or dinner outdoors. This family-run…",
-      "خلف واجهته في رقم 68 بشارع يوغوسلافيا، يفتح مطعم روتيسري دو لا بيه على حديقة واسعة تتوسطها الأشجار لتناول الغداء أو العشاء في الهواء الطلق. وهو مطعم عائلي…",
-      "Tras su fachada en el número 68 de la calle Yougoslavie, Rôtisserie de la Paix se abre a un amplio jardín arbolado para almorzar o cenar al aire libre. Este…"
+      "Au 68 rue de Yougoslavie, la Rôtisserie de la Paix est une adresse historique de Guéliz abritant un grand jardin derrière sa façade. Le restaurant…",
+      "At 68 Rue de Yougoslavie, Rôtisserie de la Paix is a historic Guéliz address with a large garden behind its street frontage. The family-run restaurant…",
+      "في 68 زنقة يوغوسلافيا، روتيسري دو لا بي عنوان تاريخي بجليز يخفي حديقة واسعة خلف واجهته. يجمع المطعم العائلي الدجاج المشوي والمشاوي والوصفات المغربية، مع…",
+      "En 68 rue de Yougoslavie, Rôtisserie de la Paix es un establecimiento histórico de Guéliz con un gran jardín tras la fachada. El restaurante familiar…"
     ],
-    "reference": "https://www.rotisseriedelapaix.com/menu"
+    "reference": "https://www.rotisseriedelapaix.com/menu",
+    "editorialProfile": {
+      "about": [
+        "Au 68 rue de Yougoslavie, la Rôtisserie de la Paix est une adresse historique de Guéliz abritant un grand jardin derrière sa façade. Le restaurant familial associe poulet rôti, grillades et recettes marocaines, avec une autre proposition de dîner marocain présentée sous le nom de Diaffa.",
+        "At 68 Rue de Yougoslavie, Rôtisserie de la Paix is a historic Guéliz address with a large garden behind its street frontage. The family-run restaurant combines roast chicken, grilled food and Moroccan recipes, with a separate Moroccan dinner concept named Diaffa.",
+        "في 68 زنقة يوغوسلافيا، روتيسري دو لا بي عنوان تاريخي بجليز يخفي حديقة واسعة خلف واجهته. يجمع المطعم العائلي الدجاج المشوي والمشاوي والوصفات المغربية، مع صيغة أخرى للعشاء المغربي باسم ضيافة.",
+        "En 68 rue de Yougoslavie, Rôtisserie de la Paix es un establecimiento histórico de Guéliz con un gran jardín tras la fachada. El restaurante familiar combina pollo asado, parrilla y recetas marroquíes, con una propuesta diferenciada de cena llamada Diaffa."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Jardin et restauration",
+            "Garden and dining",
+            "الحديقة والمطعم",
+            "Jardín y restauración"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine de rôtisserie",
+                "Rotisserie dishes",
+                "أطباق المشواة",
+                "Platos de asador"
+              ],
+              "text": [
+                "Le poulet rôti, les salades et viandes grillées forment un volet de la carte. Tajines, couscous, pastilla et tanjia sont également présentés, à côté de propositions végétales comme les légumes farcis selon la carte.",
+                "Roast chicken, salads and grilled meats form one part of the menu. Tagines, couscous, pastilla and tanjia are also featured, alongside vegetable options such as stuffed vegetables depending on the menu.",
+                "يشكل الدجاج المشوي والسلطات واللحوم المشوية جزءًا من القائمة. كما تعرض الطواجن والكسكس والبسطيلة والطنجية إلى جانب اختيارات بالخضر مثل الخضر المحشوة حسب القائمة.",
+                "Pollo asado, ensaladas y carnes a la parrilla forman parte de la carta. También se presentan tajines, cuscús, pastela y tanjia, junto a opciones vegetales como verduras rellenas según el menú."
+              ]
+            },
+            {
+              "title": [
+                "Jardin et familles",
+                "Garden and families",
+                "الحديقة والعائلات",
+                "Jardín y familias"
+              ],
+              "text": [
+                "Le jardin à ciel ouvert permet de s’installer sous les arbres ; l’établissement décrit également des loisirs pour les enfants. Pour les familles, les repas en plein air et les groupes, le choix de l’emplacement peut être précisé lors de la réservation.",
+                "The open-air garden offers tables beneath the trees; the venue also describes recreational features for children. Families, outdoor diners and groups can request a seating area when booking.",
+                "تتيح الحديقة المفتوحة الجلوس تحت الأشجار؛ ويذكر المكان أيضًا أنشطة ترفيهية للأطفال. للعائلات والوجبات في الهواء الطلق والمجموعات يمكن تحديد مكان الجلوس عند الحجز.",
+                "El jardín al aire libre ofrece mesas bajo los árboles; el local describe además zonas recreativas para niños. Familias, comensales al aire libre y grupos pueden indicar la ubicación deseada al reservar."
+              ]
+            },
+            {
+              "title": [
+                "Diaffa et événements",
+                "Diaffa and events",
+                "ضيافة والفعاليات",
+                "Diaffa y eventos"
+              ],
+              "text": [
+                "Le site présente aussi Diaffa comme une proposition de dîner marocain en soirée, distincte du service de rôtisserie. Pour un groupe ou une privatisation du jardin, convenez avec l’équipe du menu, de l’espace et de la date. La rôtisserie annonce midi–minuit tous les jours.",
+                "The website also presents Diaffa as an evening Moroccan dining concept, distinct from rotisserie service. For groups or private garden events, agree the menu, space and date with the team. The rotisserie lists daily hours from noon to midnight.",
+                "يعرض الموقع أيضًا ضيافة كصيغة عشاء مغربي مسائية مستقلة عن خدمة المشواة. لمجموعة أو مناسبة خاصة بالحديقة اتفق مع الفريق على القائمة والفضاء والتاريخ. تعلن المشواة فتحها يوميًا من الظهر إلى منتصف الليل.",
+                "La web presenta Diaffa como propuesta de cena marroquí nocturna, distinta del servicio de asador. Para grupos o eventos privados en el jardín, acuerde menú, espacio y fecha con el equipo. El asador anuncia horario diario de mediodía a medianoche."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Au 68 rue de Yougoslavie, la Rôtisserie de la Paix est une adresse historique de Guéliz abritant un grand jardin derrière sa façade. Le restaurant familial associe poulet rôti, grillades et recettes marocaines, avec une autre proposition de dîner marocain présentée sous le nom de Diaffa.",
+      "At 68 Rue de Yougoslavie, Rôtisserie de la Paix is a historic Guéliz address with a large garden behind its street frontage. The family-run restaurant combines roast chicken, grilled food and Moroccan recipes, with a separate Moroccan dinner concept named Diaffa.",
+      "في 68 زنقة يوغوسلافيا، روتيسري دو لا بي عنوان تاريخي بجليز يخفي حديقة واسعة خلف واجهته. يجمع المطعم العائلي الدجاج المشوي والمشاوي والوصفات المغربية، مع صيغة أخرى للعشاء المغربي باسم ضيافة.",
+      "En 68 rue de Yougoslavie, Rôtisserie de la Paix es un establecimiento histórico de Guéliz con un gran jardín tras la fachada. El restaurante familiar combina pollo asado, parrilla y recetas marroquíes, con una propuesta diferenciada de cena llamada Diaffa."
+    ]
   },
   {
     "name": "Little Italy Marrakech",
@@ -5162,14 +5300,83 @@
         "Para grupos grandes o eventos privados, contacta directamente con el restaurante."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Little Italy Marrakech occupe la Villa Biaritz au 48 rue Mohammed El Beqal. Sous la direction du chef Gianfranco Anzini, la cuisine parcourt les recettes…",
-      "Little Italy Marrakech is based in Villa Biaritz at 48 Rue Mohammed El Beqal. Chef Gianfranco Anzini's kitchen spans Italian recipes, from antipasti to…",
-      "يقع مطعم ليتل إيطالي مراكش في فيلا بياريتز برقم 48 شارع محمد البقال. ويقدم الشيف جيانفرانكو أنزيني وصفات إيطالية متنوعة، من المقبلات إلى المعكرونة الطازجة…",
-      "Little Italy Marrakech está en Villa Biaritz, número 48 de la calle Mohammed El Beqal. La cocina del chef Gianfranco Anzini recorre recetas italianas, desde…"
+      "Little Italy Marrakech occupe la Villa Biaritz au 48 rue Mohammed El Beqal. Dans ce restaurant italien, le chef Gianfranco Anzini propose une carte qui…",
+      "Little Italy Marrakech occupies Villa Biaritz at 48 Rue Mohammed El Beqal. Chef Gianfranco Anzini's Italian restaurant serves dishes drawing on several…",
+      "ليتل إيطالي مراكش في فيلا بياريتز، 48 زنقة محمد البقال. يقدم الشيف جيانفرانكو أنزيني أطباقًا من مناطق إيطالية متعددة، من الريزوتو والمعكرونة الطازجة إلى…",
+      "Little Italy Marrakech ocupa Villa Biaritz en 48 rue Mohammed El Beqal. El chef Gianfranco Anzini ofrece una carta de varias regiones de Italia, desde…"
     ],
-    "reference": "https://littleitalymarrakech.com/la-carte/"
+    "reference": "https://littleitalymarrakech.com/la-carte/",
+    "editorialProfile": {
+      "about": [
+        "Little Italy Marrakech occupe la Villa Biaritz au 48 rue Mohammed El Beqal. Dans ce restaurant italien, le chef Gianfranco Anzini propose une carte qui traverse plusieurs régions d’Italie, du risotto et des pâtes fraîches aux pizzas cuites au four et aux fritures.",
+        "Little Italy Marrakech occupies Villa Biaritz at 48 Rue Mohammed El Beqal. Chef Gianfranco Anzini's Italian restaurant serves dishes drawing on several regions of Italy, from risotto and fresh pasta to oven-baked pizza and fried specialties.",
+        "ليتل إيطالي مراكش في فيلا بياريتز، 48 زنقة محمد البقال. يقدم الشيف جيانفرانكو أنزيني أطباقًا من مناطق إيطالية متعددة، من الريزوتو والمعكرونة الطازجة إلى البيتزا بالفرن والمقليات.",
+        "Little Italy Marrakech ocupa Villa Biaritz en 48 rue Mohammed El Beqal. El chef Gianfranco Anzini ofrece una carta de varias regiones de Italia, desde risotto y pasta fresca hasta pizza al horno y frituras."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et service",
+            "Cuisine and service",
+            "المطبخ والخدمة",
+            "Cocina y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Antipasti, pâtes et pizzas",
+                "Antipasti, pasta and pizza",
+                "المقبلات والمعكرونة والبيتزا",
+                "Antipasti, pasta y pizza"
+              ],
+              "text": [
+                "La carte est organisée entre entrées de la terre et de la mer, pâtes, risottos, plats principaux et pizzas. Exemples : caprese, aubergines à la parmesane, raviolis, pizzas tomate et mozzarella ; certains plats évoluent avec le menu de la semaine.",
+                "The menu separates land and seafood starters, pasta, risottos, mains and pizza. Examples include caprese, baked eggplant with cheese, ravioli and tomato-and-mozzarella pizza; some dishes change with the weekly menu.",
+                "تتوزع القائمة بين المقبلات البرية والبحرية والمعكرونة والريزوتو والأطباق الرئيسية والبيتزا. من الأمثلة الكابريزي والباذنجان بالجبن والرافيولي وبيتزا الطماطم والموزاريلا؛ وتتغير بعض الأطباق مع قائمة الأسبوع.",
+                "La carta distingue entrantes de tierra y mar, pasta, risottos, platos principales y pizzas. Ejemplos: caprese, berenjenas a la parmesana, ravioli y pizza de tomate y mozzarella; algunos platos cambian con el menú semanal."
+              ]
+            },
+            {
+              "title": [
+                "Déjeuner et dîner",
+                "Lunch and dinner",
+                "الغداء والعشاء",
+                "Almuerzo y cena"
+              ],
+              "text": [
+                "Le restaurant publie une sélection hebdomadaire en plus de sa carte. Le soir, le bar propose vins et cocktails, distinctement du service de cuisine. Pour les restrictions alimentaires, indiquez vos besoins au moment de la réservation.",
+                "The restaurant publishes a weekly selection alongside its regular menu. In the evening the bar serves wines and cocktails, separately from kitchen service. Mention dietary restrictions when booking.",
+                "ينشر المطعم اختيارات أسبوعية إلى جانب قائمته. وفي المساء يقدم البار النبيذ والكوكتيلات بشكل مستقل عن خدمة المطبخ. اذكر الاحتياجات الغذائية عند الحجز.",
+                "El restaurante publica una selección semanal además de su carta. Por la noche el bar ofrece vinos y cócteles, de forma separada del servicio de cocina. Indique requisitos alimentarios al reservar."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et accès",
+                "Hours and access",
+                "التوقيت والولوج",
+                "Horario y acceso"
+              ],
+              "text": [
+                "Ouvert tous les jours de midi à 1 h, jusqu’à 2 h certains soirs selon le site. Vérifiez l’heure des dernières commandes si vous venez pour dîner tard. Le restaurant annonce également un service voiturier et accueille les demandes de groupe.",
+                "Open daily noon–1 AM, until 2 AM on some evenings according to the website. Check last orders for a late meal. Valet parking and group inquiries are also advertised.",
+                "يفتح يوميًا من الظهر إلى 01:00 وحتى 02:00 بعض الليالي حسب الموقع. تحقق من وقت آخر الطلبات للعشاء المتأخر. يعلن كذلك عن خدمة ركن السيارات واستقبال طلبات المجموعات.",
+                "Abierto todos los días de 12:00 a 01:00, hasta las 02:00 algunas noches según la web. Consulte la última comanda para cenar tarde. Anuncia también aparcacoches y consultas para grupos."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Little Italy Marrakech occupe la Villa Biaritz au 48 rue Mohammed El Beqal. Dans ce restaurant italien, le chef Gianfranco Anzini propose une carte qui traverse plusieurs régions d’Italie, du risotto et des pâtes fraîches aux pizzas cuites au four et aux fritures.",
+      "Little Italy Marrakech occupies Villa Biaritz at 48 Rue Mohammed El Beqal. Chef Gianfranco Anzini's Italian restaurant serves dishes drawing on several regions of Italy, from risotto and fresh pasta to oven-baked pizza and fried specialties.",
+      "ليتل إيطالي مراكش في فيلا بياريتز، 48 زنقة محمد البقال. يقدم الشيف جيانفرانكو أنزيني أطباقًا من مناطق إيطالية متعددة، من الريزوتو والمعكرونة الطازجة إلى البيتزا بالفرن والمقليات.",
+      "Little Italy Marrakech ocupa Villa Biaritz en 48 rue Mohammed El Beqal. El chef Gianfranco Anzini ofrece una carta de varias regiones de Italia, desde risotto y pasta fresca hasta pizza al horno y frituras."
+    ]
   },
   {
     "name": "Le Petit Paris",
@@ -5213,14 +5420,83 @@
         "Reserva por teléfono en el 06 73 73 20 84."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Petit Paris est un bistrot d'inspiration parisienne au 5 rue Ibn Atya. Sa carte couvre plusieurs moments de la journée : des viennoiseries et tartines au…",
-      "Le Petit Paris is a Parisian-style bistro at 5 Rue Ibn Atya. Its menu covers different moments of the day: pastries and toast for breakfast, Moroccan…",
-      "لو بوتي باري بيسترو مستوحى من مقاهي باريس في رقم 5 بشارع ابن عطية. وتتنوع قائمته بين المعجنات والخبز المحمص للفطور، ووصفات مغربية مع المسمن والبغرير وأملو،…",
-      "Le Petit Paris es un bistró de inspiración parisina en el número 5 de la calle Ibn Atya. Su carta cubre distintos momentos del día: bollería y tostadas para…"
+      "Le Petit Paris est un bistrot d’inspiration parisienne au 5 rue Ibn Atya, à Guéliz. Il propose des petits-déjeuners, un déjeuner de bistrot et un service…",
+      "Le Petit Paris is a Parisian-inspired bistro at 5 Rue Ibn Atya in Guéliz. It serves breakfast, bistro lunch and evening meals, combining French recipes…",
+      "لو بوتي باري بيسترو بطابع باريسي في 5 زنقة ابن عطية بجليز. يقدم الفطور وغداء البيسترو والوجبات المسائية مع جمع وصفات فرنسية ولمسات مغربية.",
+      "Le Petit Paris es un bistró de inspiración parisina en 5 rue Ibn Atya, Guéliz. Ofrece desayuno, almuerzo de bistró y servicio de noche, combinando recetas…"
     ],
-    "reference": "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf"
+    "reference": "https://lepetitparis.ma/wp-content/uploads/2026/02/menu-le-petit-paris-01-1_compressed.pdf",
+    "editorialProfile": {
+      "about": [
+        "Le Petit Paris est un bistrot d’inspiration parisienne au 5 rue Ibn Atya, à Guéliz. Il propose des petits-déjeuners, un déjeuner de bistrot et un service du soir, en combinant des recettes françaises et des touches marocaines dans ses formules.",
+        "Le Petit Paris is a Parisian-inspired bistro at 5 Rue Ibn Atya in Guéliz. It serves breakfast, bistro lunch and evening meals, combining French recipes and Moroccan touches in its offerings.",
+        "لو بوتي باري بيسترو بطابع باريسي في 5 زنقة ابن عطية بجليز. يقدم الفطور وغداء البيسترو والوجبات المسائية مع جمع وصفات فرنسية ولمسات مغربية.",
+        "Le Petit Paris es un bistró de inspiración parisina en 5 rue Ibn Atya, Guéliz. Ofrece desayuno, almuerzo de bistró y servicio de noche, combinando recetas francesas y toques marroquíes."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Petit-déjeuner et repas",
+            "Breakfast and meals",
+            "الفطور والوجبات",
+            "Desayuno y comidas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Formules du matin",
+                "Morning sets",
+                "صيغ الفطور",
+                "Fórmulas de la mañana"
+              ],
+              "text": [
+                "Parmi les formules du matin, le petit-déjeuner Goutte d’Or s’inspire des traditions marocaines ; d’autres choix associent viennoiseries, œufs ou tartines. Le café sert aussi des boissons chaudes et des jus.",
+                "The Goutte d'Or breakfast draws on Moroccan traditions, while other morning sets feature pastries, eggs or toast. The café also serves hot drinks and juices.",
+                "تستوحي صيغة الفطور غوت دور من التقاليد المغربية، بينما تجمع خيارات أخرى المعجنات أو البيض أو الخبز المحمص. يقدم المقهى أيضًا المشروبات الساخنة والعصائر.",
+                "El desayuno Goutte d’Or se inspira en tradiciones marroquíes; otras fórmulas incluyen bollería, huevos o tostadas. La cafetería sirve también bebidas calientes y zumos."
+              ]
+            },
+            {
+              "title": [
+                "Cuisine et service",
+                "Cuisine and service",
+                "المطبخ والخدمة",
+                "Cocina y servicio"
+              ],
+              "text": [
+                "La carte du déjeuner et du dîner privilégie des recettes de bistrot français et des créations plus contemporaines. Elle est présentée séparément de la carte du matin ; consultez les propositions du jour pour un plat ou une restriction précise.",
+                "The lunch and dinner menu focuses on French bistro dishes and more contemporary preparations. It is presented separately from the breakfast menu; consult today's offering for a particular dish or dietary need.",
+                "تركز قائمة الغداء والعشاء على أطباق البيسترو الفرنسي والوصفات الأكثر معاصرة. تُعرض بشكل مستقل عن قائمة الفطور؛ تحقق من عرض اليوم لطبق أو احتياج غذائي محدد.",
+                "La carta de almuerzo y cena se centra en platos de bistró francés y preparaciones más contemporáneas. Es independiente del desayuno; consulte la oferta del día para un plato o requisito concreto."
+              ]
+            },
+            {
+              "title": [
+                "Horaires",
+                "Hours",
+                "التوقيت",
+                "Horario"
+              ],
+              "text": [
+                "Lundi–vendredi 9 h–20 h ; samedi et dimanche 10 h–22 h selon le site. Le bistrot se trouve au numéro 5 rue Ibn Atya ; les demandes de réservation se font par téléphone au +212 673 73 20 84 ou sur place.",
+                "Monday–Friday 9 AM–8 PM; Saturday and Sunday 10 AM–10 PM according to the website. Find the bistro at 5 Rue Ibn Atya; table requests can be made by phone at +212 673 73 20 84 or in person.",
+                "الاثنين إلى الجمعة 09:00–20:00؛ السبت والأحد 10:00–22:00 حسب الموقع. يقع البيسترو في 5 زنقة ابن عطية؛ يمكن طلب طاولة بالهاتف +212 673 73 20 84 أو بالمحل.",
+                "Lunes a viernes 09:00–20:00; sábado y domingo 10:00–22:00 según la web. El bistró está en 5 rue Ibn Atya; se puede solicitar mesa por teléfono en +212 673 73 20 84 o en el local."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Petit Paris est un bistrot d’inspiration parisienne au 5 rue Ibn Atya, à Guéliz. Il propose des petits-déjeuners, un déjeuner de bistrot et un service du soir, en combinant des recettes françaises et des touches marocaines dans ses formules.",
+      "Le Petit Paris is a Parisian-inspired bistro at 5 Rue Ibn Atya in Guéliz. It serves breakfast, bistro lunch and evening meals, combining French recipes and Moroccan touches in its offerings.",
+      "لو بوتي باري بيسترو بطابع باريسي في 5 زنقة ابن عطية بجليز. يقدم الفطور وغداء البيسترو والوجبات المسائية مع جمع وصفات فرنسية ولمسات مغربية.",
+      "Le Petit Paris es un bistró de inspiración parisina en 5 rue Ibn Atya, Guéliz. Ofrece desayuno, almuerzo de bistró y servicio de noche, combinando recetas francesas y toques marroquíes."
+    ]
   },
   {
     "name": "Le Petit Cornichon",
@@ -5276,14 +5552,83 @@
         "La web oficial indica dos servicios de lunes a viernes y cierre el fin de semana; otros horarios difieren, confirma al reservar."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Petit Cornichon est un bistrot gastronomique au 27 rue Moulay Ali, animé par le chef Erwann Lance. Le déjeuner s'articule autour d'une formule…",
-      "Le Petit Cornichon is a gastronomic bistro at 27 Rue Moulay Ali, led by chef Erwann Lance. Lunch features a weekly changing bistro set menu; the evening…",
-      "لو بوتي كورنيشون بيسترو راق في رقم 27 بشارع مولاي علي بإشراف الشيف إروان لانس. ويقدم في الغداء قائمة بيسترو تتجدد أسبوعياً، بينما تتغير قائمة العشاء بحسب…",
-      "Le Petit Cornichon es un bistró gastronómico en el número 27 de la calle Moulay Ali, dirigido por el chef Erwann Lance. El almuerzo ofrece un menú de bistró…"
+      "Le Petit Cornichon est un bistrot gastronomique au 27 rue Moulay Ali, dirigé en cuisine par Erwann Lance. Le principe se distingue selon le moment de la…",
+      "Le Petit Cornichon is a gastronomic bistro at 27 Rue Moulay Ali, led in the kitchen by chef Erwann Lance. Its approach differs between a lunch menu…",
+      "لو بوتي كورنيشون بيسترو غاسترونومي في 27 زنقة مولاي علي يشرف على مطبخه الشيف إروان لانس. تختلف الصيغة بين غداء تتجدد قائمته أسبوعيًا وعشاء أكثر تفصيلًا…",
+      "Le Petit Cornichon es un bistró gastronómico en 27 rue Moulay Ali, dirigido en cocina por Erwann Lance. Su enfoque distingue un menú de almuerzo renovado…"
     ],
-    "reference": "https://lepetitcornichonmarrakech.com/"
+    "reference": "https://lepetitcornichonmarrakech.com/",
+    "editorialProfile": {
+      "about": [
+        "Le Petit Cornichon est un bistrot gastronomique au 27 rue Moulay Ali, dirigé en cuisine par Erwann Lance. Le principe se distingue selon le moment de la journée : un menu de déjeuner renouvelé chaque semaine et une carte du soir plus élaborée, travaillée avec les saisons.",
+        "Le Petit Cornichon is a gastronomic bistro at 27 Rue Moulay Ali, led in the kitchen by chef Erwann Lance. Its approach differs between a lunch menu renewed weekly and a more elaborate dinner menu shaped by the seasons.",
+        "لو بوتي كورنيشون بيسترو غاسترونومي في 27 زنقة مولاي علي يشرف على مطبخه الشيف إروان لانس. تختلف الصيغة بين غداء تتجدد قائمته أسبوعيًا وعشاء أكثر تفصيلًا حسب المواسم.",
+        "Le Petit Cornichon es un bistró gastronómico en 27 rue Moulay Ali, dirigido en cocina por Erwann Lance. Su enfoque distingue un menú de almuerzo renovado cada semana y una carta de cena más elaborada, adaptada a la temporada."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Déjeuner et dîner",
+            "Lunch and dinner",
+            "الغداء والعشاء",
+            "Almuerzo y cena"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Le déjeuner",
+                "Lunch",
+                "الغداء",
+                "Almuerzo"
+              ],
+              "text": [
+                "Le menu du midi est pensé comme une cuisine de bistrot et évolue chaque semaine. Il convient de consulter la sélection du moment pour un déjeuner, plutôt que de s’attendre à retrouver un plat publié précédemment.",
+                "The lunch menu follows a bistro approach and changes weekly. Check the current selection for lunch rather than expecting a previously published dish to be available.",
+                "تعتمد قائمة الغداء على مطبخ البيسترو وتتغير أسبوعيًا. تحقق من الاختيار الحالي بدل توقع توفر طبق نشر سابقًا.",
+                "El menú de almuerzo sigue un enfoque de bistró y cambia cada semana. Consulte la selección actual en lugar de esperar que esté disponible un plato publicado anteriormente."
+              ]
+            },
+            {
+              "title": [
+                "Le dîner",
+                "Dinner",
+                "العشاء",
+                "Cena"
+              ],
+              "text": [
+                "Le soir, la carte évolue selon les produits de saison et prend une orientation semi-gastronomique. Le restaurant dispose d’une salle et d’une petite terrasse signalée dans les guides. Les régimes particuliers et allergies sont à préciser en amont.",
+                "In the evening the menu evolves with seasonal ingredients and takes a semi-gastronomic approach. The restaurant has a dining room and a small terrace reported in guides. Discuss dietary restrictions and allergies ahead of time.",
+                "مساءً تتطور القائمة حسب المنتجات الموسمية وتتخذ طابعًا نصف غاسترونومي. للمطعم قاعة وتراس صغير تشير إليه الأدلة. يجب تحديد الاحتياجات الغذائية والحساسية مسبقًا.",
+                "Por la noche la carta cambia con los ingredientes de temporada y adopta un enfoque semigastronómico. El restaurante cuenta con comedor y pequeña terraza según las guías. Indique requisitos alimentarios y alergias con antelación."
+              ]
+            },
+            {
+              "title": [
+                "Service",
+                "Service",
+                "الخدمة",
+                "Servicio"
+              ],
+              "text": [
+                "La page de contact indique deux services les jours ouvrés et une fermeture le week-end ; les horaires d’autres sources diffèrent. Confirmez le créneau du déjeuner ou du dîner auprès du restaurant avant de vous déplacer.",
+                "The contact page indicates two weekday services and weekend closure; other published hours differ. Confirm the lunch or dinner slot with the restaurant before visiting.",
+                "تشير صفحة التواصل إلى خدمتين في أيام العمل وإغلاق نهاية الأسبوع، فيما تختلف مواقيت المصادر الأخرى. تحقق من توقيت الغداء أو العشاء قبل التنقل.",
+                "La página de contacto indica dos servicios entre semana y cierre el fin de semana; otros horarios publicados difieren. Confirme la franja de almuerzo o cena antes de acudir."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Petit Cornichon est un bistrot gastronomique au 27 rue Moulay Ali, dirigé en cuisine par Erwann Lance. Le principe se distingue selon le moment de la journée : un menu de déjeuner renouvelé chaque semaine et une carte du soir plus élaborée, travaillée avec les saisons.",
+      "Le Petit Cornichon is a gastronomic bistro at 27 Rue Moulay Ali, led in the kitchen by chef Erwann Lance. Its approach differs between a lunch menu renewed weekly and a more elaborate dinner menu shaped by the seasons.",
+      "لو بوتي كورنيشون بيسترو غاسترونومي في 27 زنقة مولاي علي يشرف على مطبخه الشيف إروان لانس. تختلف الصيغة بين غداء تتجدد قائمته أسبوعيًا وعشاء أكثر تفصيلًا حسب المواسم.",
+      "Le Petit Cornichon es un bistró gastronómico en 27 rue Moulay Ali, dirigido en cocina por Erwann Lance. Su enfoque distingue un menú de almuerzo renovado cada semana y una carta de cena más elaborada, adaptada a la temporada."
+    ]
   },
   {
     "name": "Restaurant MB Marrakech",
@@ -5344,14 +5689,83 @@
         "Reservas de grupos y eventos privados a coordinar con el equipo."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Restaurant MB Marrakech propose une table bistronomique française et méditerranéenne au 149 rue Khalid Ben El Oualid. Le chef Christophe Pionnier travaille…",
-      "Restaurant MB Marrakech serves French and Mediterranean bistro gastronomy at 149 Rue Khalid Ben El Oualid. Chef Christophe Pionnier's menu includes fish and…",
-      "يقدم مطعم إم بي مراكش مطبخ بيسترو فرنسياً ومتوسطياً راقياً في رقم 149 بشارع خالد بن الوليد. ويعتمد الشيف كريستوف بيونييه على الأسماك والمأكولات البحرية بحسب…",
-      "Restaurant MB Marrakech ofrece cocina de bistró francesa y mediterránea en el número 149 de la calle Khalid Ben El Oualid. El chef Christophe Pionnier…"
+      "Restaurant MB Marrakech est un restaurant bistronomique du 149 rue Khalid Ben El Oualid. Le chef Christophe Pionnier y associe des influences françaises…",
+      "Restaurant MB Marrakech is a bistro-gastronomy restaurant at 149 Rue Khalid Ben El Oualid. Chef Christophe Pionnier combines French and Mediterranean…",
+      "مطعم إم بي مراكش مطعم بطابع البيسترونومي في 149 زنقة خالد بن الوليد. يجمع الشيف كريستوف بيونيي بين التأثيرات الفرنسية والمتوسطية إلى جانب الكوكتيلات وعشاء…",
+      "Restaurant MB Marrakech es un restaurante de bistronomía en 149 rue Khalid Ben El Oualid. El chef Christophe Pionnier combina influencias francesas y…"
     ],
-    "reference": "https://restaurant-mb.com/menu/"
+    "reference": "https://restaurant-mb.com/menu/",
+    "editorialProfile": {
+      "about": [
+        "Restaurant MB Marrakech est un restaurant bistronomique du 149 rue Khalid Ben El Oualid. Le chef Christophe Pionnier y associe des influences françaises et méditerranéennes dans une salle qui fait aussi place aux cocktails et aux dîners événementiels.",
+        "Restaurant MB Marrakech is a bistro-gastronomy restaurant at 149 Rue Khalid Ben El Oualid. Chef Christophe Pionnier combines French and Mediterranean influences, alongside cocktails and occasional special-event dinners.",
+        "مطعم إم بي مراكش مطعم بطابع البيسترونومي في 149 زنقة خالد بن الوليد. يجمع الشيف كريستوف بيونيي بين التأثيرات الفرنسية والمتوسطية إلى جانب الكوكتيلات وعشاء المناسبات.",
+        "Restaurant MB Marrakech es un restaurante de bistronomía en 149 rue Khalid Ben El Oualid. El chef Christophe Pionnier combina influencias francesas y mediterráneas, con cócteles y cenas especiales puntuales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Carte et moments de service",
+            "Menu and service",
+            "القائمة والخدمة",
+            "Carta y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine du chef",
+                "Chef's cooking",
+                "مطبخ الشيف",
+                "Cocina del chef"
+              ],
+              "text": [
+                "La carte présente des entrées et plats de bistrot gastronomique, notamment gravlax de saumon, produits de la mer et préparations de viande, ainsi que des desserts de pâtisserie. Le chef fait évoluer la sélection avec les produits de saison.",
+                "The menu presents modern bistro starters and mains, including salmon gravlax, seafood and meat preparations, along with pastry desserts. The selection evolves with seasonal ingredients.",
+                "تعرض القائمة المقبلات والأطباق بطابع البيسترونومي، ومنها السلمون المتبل والمأكولات البحرية وأطباق اللحوم وحلويات المعجنات. تتغير التشكيلة وفق المنتجات الموسمية.",
+                "La carta presenta entrantes y platos de bistronomía moderna, como gravlax de salmón, marisco y carnes, además de postres de pastelería. La selección evoluciona con los productos de temporada."
+              ]
+            },
+            {
+              "title": [
+                "Déjeuner Semano et dîner",
+                "Semano lunch and dinner",
+                "غداء سيمانو والعشاء",
+                "Almuerzo Semano y cena"
+              ],
+              "text": [
+                "Le menu Semano est une offre de déjeuner du mardi au samedi, distincte de la carte du soir. Le dîner propose aussi un menu découverte. Les menus de fêtes et les événements de musique ou dégustation suivent leur propre calendrier.",
+                "The Semano menu is a lunch offering Tuesday–Saturday, distinct from the evening menu. Dinner also features a tasting menu. Holiday menus and music or tasting events follow separate schedules.",
+                "قائمة سيمانو عرض للغداء من الثلاثاء إلى السبت مستقل عن قائمة العشاء. يشمل العشاء أيضًا قائمة تذوق. لقوائم الأعياد والفعاليات الموسيقية أو التذوق جداول خاصة.",
+                "El menú Semano es una oferta de almuerzo de martes a sábado, distinta de la carta de noche. La cena incluye también un menú degustación. Los menús festivos y eventos musicales o de cata siguen calendarios propios."
+              ]
+            },
+            {
+              "title": [
+                "Réunions et accès",
+                "Groups and access",
+                "المجموعات والولوج",
+                "Grupos y acceso"
+              ],
+              "text": [
+                "Le restaurant annonce un voiturier au déjeuner et au dîner. Les groupes et privatisations peuvent faire l’objet de demandes particulières ; indiquez le nombre de personnes et la date pour obtenir les conditions auprès de l’équipe.",
+                "Valet parking is advertised for lunch and dinner. Group meals and private events can be requested; share the date and party size to obtain arrangements from the team.",
+                "يعلن المطعم خدمة ركن السيارات في الغداء والعشاء. يمكن تقديم طلبات للمجموعات والفضاءات الخاصة؛ حدد التاريخ وعدد الأشخاص للحصول على الشروط من الفريق.",
+                "Se anuncia aparcacoches durante almuerzo y cena. Es posible solicitar comidas de grupo y eventos privados; indique fecha y número de personas para conocer las condiciones."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Restaurant MB Marrakech est un restaurant bistronomique du 149 rue Khalid Ben El Oualid. Le chef Christophe Pionnier y associe des influences françaises et méditerranéennes dans une salle qui fait aussi place aux cocktails et aux dîners événementiels.",
+      "Restaurant MB Marrakech is a bistro-gastronomy restaurant at 149 Rue Khalid Ben El Oualid. Chef Christophe Pionnier combines French and Mediterranean influences, alongside cocktails and occasional special-event dinners.",
+      "مطعم إم بي مراكش مطعم بطابع البيسترونومي في 149 زنقة خالد بن الوليد. يجمع الشيف كريستوف بيونيي بين التأثيرات الفرنسية والمتوسطية إلى جانب الكوكتيلات وعشاء المناسبات.",
+      "Restaurant MB Marrakech es un restaurante de bistronomía en 149 rue Khalid Ben El Oualid. El chef Christophe Pionnier combina influencias francesas y mediterráneas, con cócteles y cenas especiales puntuales."
+    ]
   },
   {
     "name": "Tapero Restaurant",
@@ -5406,14 +5820,83 @@
         "Las solicitudes en línea requieren confirmación del equipo por WhatsApp."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Tapero est un restaurant-bar avec animations au 5 rue de la Liberté. Sa carte associe les tapas, paellas, patatas bravas et gazpacho à des choix…",
-      "Tapero is a restaurant-bar with entertainment at 5 Rue de la Liberté. Its menu combines tapas, paella, patatas bravas and gazpacho with Mediterranean and…",
-      "تابيرو مطعم وبار يقدم عروضاً في رقم 5 بشارع الحرية. وتجمع قائمته بين التاباس والباييلا والبطاطس برافاس والغازباتشو وخيارات متوسطية وعالمية. وينظم أمسيات…",
-      "Tapero es un restaurante-bar con animación en el número 5 de la calle de la Liberté. La carta combina tapas, paella, patatas bravas y gazpacho con opciones…"
+      "Tapero est un restaurant et bar d’ambiance au 5 rue de la Liberté. Deux salles distinctes accueillent les repas autour d’une cuisine espagnole et…",
+      "Tapero is a restaurant and nightlife bar at 5 Rue de la Liberté. Two distinct rooms host meals centered on Spanish and Mediterranean cooking and evening…",
+      "تابيرو مطعم وبار بأجواء ترفيهية في 5 زنقة الحرية. يضم قاعتين مختلفتين تستقبلان وجبات من المطبخ الإسباني والمتوسطي وسهرات بالموسيقى والعروض حسب البرمجة.",
+      "Tapero es un restaurante y bar de ambiente en 5 rue de la Liberté. Dos salas distintas acogen comidas de inspiración española y mediterránea y noches…"
     ],
-    "reference": "https://taperorestaurant.com/"
+    "reference": "https://taperorestaurant.com/",
+    "editorialProfile": {
+      "about": [
+        "Tapero est un restaurant et bar d’ambiance au 5 rue de la Liberté. Deux salles distinctes accueillent les repas autour d’une cuisine espagnole et méditerranéenne, puis des soirées animées avec musique et spectacles selon la programmation.",
+        "Tapero is a restaurant and nightlife bar at 5 Rue de la Liberté. Two distinct rooms host meals centered on Spanish and Mediterranean cooking and evening entertainment with music and performances according to the program.",
+        "تابيرو مطعم وبار بأجواء ترفيهية في 5 زنقة الحرية. يضم قاعتين مختلفتين تستقبلان وجبات من المطبخ الإسباني والمتوسطي وسهرات بالموسيقى والعروض حسب البرمجة.",
+        "Tapero es un restaurante y bar de ambiente en 5 rue de la Liberté. Dos salas distintas acogen comidas de inspiración española y mediterránea y noches animadas con música y espectáculos según la programación."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et soirée",
+            "Dining and entertainment",
+            "المطبخ والسهر",
+            "Cocina y ocio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Tapas et paella",
+                "Tapas and paella",
+                "التاباس والباييا",
+                "Tapas y paella"
+              ],
+              "text": [
+                "La carte met en avant tapas, paellas, patatas bravas et gaspacho, qui permettent aussi bien de commander plusieurs petites assiettes que de prendre un plat principal. Les variantes et accompagnements peuvent changer selon la carte.",
+                "The menu highlights tapas, paella, patatas bravas and gazpacho, with options for sharing several small dishes or ordering a main course. Variations and sides may change with the menu.",
+                "تركز القائمة على التاباس والباييا وباتاتاس برافاس والغاسباتشو، ما يتيح طلب أطباق صغيرة للمشاركة أو طبق رئيسي. قد تتغير الأصناف والمرافقات حسب القائمة.",
+                "La carta destaca tapas, paellas, patatas bravas y gazpacho, para pedir varias raciones pequeñas o un plato principal. Las variantes y guarniciones pueden cambiar con la carta."
+              ]
+            },
+            {
+              "title": [
+                "Deux salles et programmation",
+                "Two rooms and programming",
+                "قاعتان وبرمجة",
+                "Dos salas y programación"
+              ],
+              "text": [
+                "Le bar lounge et les espaces de restauration accueillent différentes ambiances. Le restaurant annonce du karaoké du dimanche au mercredi et des soirées de musique ou danse selon son programme ; confirmez la date d’un spectacle précis.",
+                "The lounge and dining spaces offer different settings. The venue advertises karaoke Sunday–Wednesday and music or dance nights according to its schedule; confirm a specific show date.",
+                "توفر فضاءات اللاونج والطعام أجواء مختلفة. يعلن المطعم كاريوكي من الأحد إلى الأربعاء وسهرات موسيقى أو رقص حسب البرنامج؛ تحقق من تاريخ العرض المحدد.",
+                "El lounge y las salas ofrecen ambientes distintos. El local anuncia karaoke de domingo a miércoles y noches de música o baile según el programa; confirme la fecha de un espectáculo concreto."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et table",
+                "Hours and table reservations",
+                "التوقيت وحجز الطاولة",
+                "Horario y mesa"
+              ],
+              "text": [
+                "Le site annonce une ouverture quotidienne de midi à 2 h du matin ; certaines autres fiches donnent un horaire plus tardif. Les demandes de table via le formulaire doivent être confirmées par le restaurant, en particulier pour un événement ou une soirée à plusieurs.",
+                "The website lists daily hours from noon to 2 AM; some other listings show a later opening. Table requests through the form need confirmation from the restaurant, particularly for an event or larger gathering.",
+                "يعلن الموقع فتحه يوميًا من الظهر إلى 02:00 صباحًا، فيما تشير بعض الفيش الأخرى إلى فتح متأخر. تتطلب طلبات الطاولة عبر الاستمارة تأكيد المطعم، خاصة للمناسبات والمجموعات.",
+                "La web anuncia horario diario de 12:00 a 02:00; otras fichas indican una apertura más tardía. Las solicitudes de mesa mediante el formulario requieren confirmación del restaurante, especialmente para eventos o grupos."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Tapero est un restaurant et bar d’ambiance au 5 rue de la Liberté. Deux salles distinctes accueillent les repas autour d’une cuisine espagnole et méditerranéenne, puis des soirées animées avec musique et spectacles selon la programmation.",
+      "Tapero is a restaurant and nightlife bar at 5 Rue de la Liberté. Two distinct rooms host meals centered on Spanish and Mediterranean cooking and evening entertainment with music and performances according to the program.",
+      "تابيرو مطعم وبار بأجواء ترفيهية في 5 زنقة الحرية. يضم قاعتين مختلفتين تستقبلان وجبات من المطبخ الإسباني والمتوسطي وسهرات بالموسيقى والعروض حسب البرمجة.",
+      "Tapero es un restaurante y bar de ambiente en 5 rue de la Liberté. Dos salas distintas acogen comidas de inspiración española y mediterránea y noches animadas con música y espectáculos según la programación."
+    ]
   },
   {
     "name": "Le Loft",
@@ -5465,14 +5948,83 @@
         "El mismo teléfono oficial atiende reservas, recogidas y entregas."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Installé rue de la Liberté depuis 2012, Le Loft propose les classiques du bistrot français et des suggestions qui suivent les saisons. On y retrouve…",
-      "Le Loft has been serving French bistro cooking on Rue de la Liberté since 2012. Its menu includes garlic butter snails, hand-cut beef tartare and grilled…",
-      "يقدم لو لوفت منذ عام 2012 أطباق البيسترو الفرنسي في شارع الحرية، من بينها الحلزون بزبدة الثوم وتارتار اللحم المقطع بالسكين واللحوم المشوية، إلى جانب أطباق…",
-      "Desde 2012, Le Loft ofrece cocina de bistró francés en la calle de la Liberté. Su carta incluye caracoles con mantequilla de ajo, tartar de ternera cortado…"
+      "Le Loft est un bistrot français de la rue de la Liberté, ouvert à Guéliz depuis 2012. Il propose une carte de classiques français et des suggestions…",
+      "Le Loft is a French bistro on Rue de la Liberté, open in Guéliz since 2012. Its menu combines French classics and seasonal specials with a weekday lunch…",
+      "لو لوفت بيسترو فرنسي بزنقة الحرية افتتح بجليز سنة 2012. يقدم قائمة أطباق فرنسية كلاسيكية واقتراحات موسمية مع صيغة غداء خلال الأسبوع وخيارات لوجبات المجموعات.",
+      "Le Loft es un bistró francés en rue de la Liberté, abierto en Guéliz desde 2012. Su carta combina clásicos franceses y sugerencias de temporada, con…"
     ],
-    "reference": "https://www.restaurant-loft.com/contact"
+    "reference": "https://www.restaurant-loft.com/contact",
+    "editorialProfile": {
+      "about": [
+        "Le Loft est un bistrot français de la rue de la Liberté, ouvert à Guéliz depuis 2012. Il propose une carte de classiques français et des suggestions saisonnières, avec une formule de déjeuner en semaine et des possibilités de repas pour les groupes.",
+        "Le Loft is a French bistro on Rue de la Liberté, open in Guéliz since 2012. Its menu combines French classics and seasonal specials with a weekday lunch set and arrangements for group meals.",
+        "لو لوفت بيسترو فرنسي بزنقة الحرية افتتح بجليز سنة 2012. يقدم قائمة أطباق فرنسية كلاسيكية واقتراحات موسمية مع صيغة غداء خلال الأسبوع وخيارات لوجبات المجموعات.",
+        "Le Loft es un bistró francés en rue de la Liberté, abierto en Guéliz desde 2012. Su carta combina clásicos franceses y sugerencias de temporada, con fórmula de almuerzo entre semana y opciones para grupos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et service",
+            "Cuisine and service",
+            "المطبخ والخدمة",
+            "Cocina y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine de bistrot",
+                "Bistro cooking",
+                "مطبخ البيسترو",
+                "Cocina de bistró"
+              ],
+              "text": [
+                "La carte s’inspire des plats traditionnels français, notamment des entrées au beurre persillé, plats de viande et préparations grillées. Des suggestions du jour complètent la carte selon les produits de saison, avec des vins proposés à la verse.",
+                "The menu draws on traditional French dishes, including garlic-and-parsley-butter starters, meat dishes and grilled preparations. Seasonal daily specials complement the menu, with wines available by the glass.",
+                "تستلهم القائمة الأطباق الفرنسية التقليدية، ومنها مقبلات بزبدة البقدونس والثوم وأطباق اللحم والمشاوي. تكملها اقتراحات يومية حسب الموسم، مع النبيذ بالكأس.",
+                "La carta se inspira en platos franceses tradicionales, como entrantes con mantequilla de ajo y perejil, carnes y preparaciones a la parrilla. Las sugerencias del día se adaptan a la temporada y se ofrece vino por copa."
+              ]
+            },
+            {
+              "title": [
+                "Formule du déjeuner",
+                "Weekday lunch",
+                "صيغة الغداء",
+                "Fórmula de almuerzo"
+              ],
+              "text": [
+                "La formule de déjeuner est annoncée de midi à 16 h, du lundi au vendredi hors jours fériés. Les suggestions évoluent selon la carte ; pour un plat ou une restriction alimentaire, vérifiez directement les possibilités.",
+                "The lunch set is advertised noon–4 PM Monday–Friday, excluding public holidays. Specials change with the menu; confirm a particular dish or dietary requirement directly.",
+                "يعلن عن صيغة الغداء من الظهر إلى 16:00 من الاثنين إلى الجمعة باستثناء العطل. تتغير الاقتراحات حسب القائمة؛ تحقق من طبق أو احتياج غذائي محدد مباشرة.",
+                "La fórmula de almuerzo se anuncia de 12:00 a 16:00 de lunes a viernes, excepto festivos. Las sugerencias cambian con la carta; consulte un plato o requisito alimentario concreto."
+              ]
+            },
+            {
+              "title": [
+                "Repas de groupe",
+                "Group meals",
+                "وجبات المجموعات",
+                "Comidas de grupo"
+              ],
+              "text": [
+                "Le restaurant annonce une capacité maximale de 70 personnes pour les groupes et événements. Pour un menu à composer, indiquez la date, le nombre de convives et les besoins lors de la demande de devis.",
+                "The restaurant lists a maximum capacity of 70 for groups and events. For a tailored menu, specify the date, party size and requirements when asking for a quote.",
+                "يعلن المطعم عن سعة قصوى 70 شخصًا للمجموعات والفعاليات. لقائمة مخصصة حدد التاريخ وعدد الضيوف والاحتياجات عند طلب عرض السعر.",
+                "El restaurante anuncia capacidad máxima de 70 personas para grupos y eventos. Para un menú a medida, indique fecha, número de comensales y necesidades al solicitar presupuesto."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Loft est un bistrot français de la rue de la Liberté, ouvert à Guéliz depuis 2012. Il propose une carte de classiques français et des suggestions saisonnières, avec une formule de déjeuner en semaine et des possibilités de repas pour les groupes.",
+      "Le Loft is a French bistro on Rue de la Liberté, open in Guéliz since 2012. Its menu combines French classics and seasonal specials with a weekday lunch set and arrangements for group meals.",
+      "لو لوفت بيسترو فرنسي بزنقة الحرية افتتح بجليز سنة 2012. يقدم قائمة أطباق فرنسية كلاسيكية واقتراحات موسمية مع صيغة غداء خلال الأسبوع وخيارات لوجبات المجموعات.",
+      "Le Loft es un bistró francés en rue de la Liberté, abierto en Guéliz desde 2012. Su carta combina clásicos franceses y sugerencias de temporada, con fórmula de almuerzo entre semana y opciones para grupos."
+    ]
   },
   {
     "name": "Mamma Mia",
