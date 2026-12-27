@@ -147,3 +147,6 @@ T['portuguese']=('food','Restaurant','Restaurant portugais|Portuguese restaurant
 T['luggage_storage']=('services','LocalBusiness','Consigne à bagages|Luggage storage|حفظ الأمتعة|Consigna de equipaje','Garde de bagages • modalités de dépôt|Luggage storage • drop-off arrangements|حفظ الأمتعة • شروط الإيداع|Consigna • condiciones de depósito')
 
 T['babystore']=('shop','Store','Magasin de puériculture|Baby products store|متجر مستلزمات الرضع|Tienda de puericultura','Puériculture • vêtements • jouets|Baby essentials • clothing • toys|مستلزمات الرضع • الملابس • الألعاب|Puericultura • ropa • juguetes')
+
+T['billiards']=('culture','SportsActivityLocation','Salle de billard|Billiards hall|قاعة بلياردو|Sala de billar','Billard • snooker • café|Billiards • snooker • café|بلياردو • سنوكر • مقهى|Billar • snooker • café')
+T['perfumerystudio']=('shop','Store','Atelier de parfumerie|Perfume studio|ورشة صناعة العطور|Taller de perfumería','Création de parfums • ateliers|Perfume creation • workshops|صناعة العطور • ورشات|Creación de perfumes • talleres')

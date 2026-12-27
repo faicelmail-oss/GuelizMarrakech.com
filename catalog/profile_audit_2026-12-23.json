@@ -5461,6 +5461,71 @@
       "gaps": [
         "Mall tenant page confirms branch; no branch-specific contact or hours verified."
       ]
+    },
+    {
+      "name": "Mi Aïcha Restaurant",
+      "slug": "mi-aicha-restaurant",
+      "sourceUrls": [
+        "https://miaicha.com/",
+        "https://www.annuaire-gratuit.ma/restaurants/mi-aicha-restaurant-s259300.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator and matching independent location; map pin verified through named directory map."
+      ]
+    },
+    {
+      "name": "Le Cercle Billard & Coffee",
+      "slug": "le-cercle-billard-coffee",
+      "sourceUrls": [
+        "https://lecerclemarrakech.com/",
+        "https://morocco.worldplaces.me/places-in-marrakesh/41726771-le-cercle-billard-cafe-marrakech.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator-linked exact map target and independent corroboration."
+      ]
+    },
+    {
+      "name": "Scenti Marrakech",
+      "slug": "scenti-marrakech",
+      "sourceUrls": [
+        "https://scentimarrakech.com/fr/pages/contact",
+        "https://mio.travel/p/scenti"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact entrance unverified; address only."
+      ]
+    },
+    {
+      "name": "YASALAM",
+      "slug": "yasalam",
+      "sourceUrls": [
+        "https://yasalam.ma/pages/our-store",
+        "https://yasalam.store/pages/contact"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Conflicting closing times omitted; address only."
+      ]
+    },
+    {
+      "name": "L’Atelier Architectural",
+      "slug": "l-atelier-architectural",
+      "sourceUrls": [
+        "https://www.latelier-architectural.com/about",
+        "https://www.latelier-architectural.com/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator address and practice description verified; exact entrance not verified."
+      ]
     }
   ]
 }
