@@ -1627,5 +1627,37 @@
     ],
     "source": "Official Carré Eden location and brand locator confirm tenant; shared verified center point, not surveyed storefront.",
     "verifiedDate": "2026-12-27"
+  },
+  "Cabinet dentaire Dr Karim Zihri": {
+    "coordinates": [
+      31.637777,
+      -8.0165165
+    ],
+    "source": "Named Doctopus directions explicitly identify practitioner coordinates 31.637777,-8.0165165; embed rounds same point to 31.63778,-8.01652; official address and telephone match the named directory. Building location, not surveyed entrance.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Laboratoire Al Majd": {
+    "coordinates": [
+      31.6393913,
+      -7.9996313
+    ],
+    "source": "Official laboratory location link https://maps.app.goo.gl/aM7ggNzKAxijc9hf8 resolves to the named laboratory's Google Maps place with explicit !3d31.6393913!4d-7.9996313; exact address from operator. Building-level marker.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Cabinet dentaire Dr Assma Elmoutawakil": {
+    "coordinates": [
+      31.6311074,
+      -8.0054861
+    ],
+    "source": "MyDentistPro named profile with matching exact floor/address supplies both map embed and directions point 31.6311074,-8.0054861; official practice page and SIHA corroborate address and branch phone. Building-level coordinate.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Cabinet dentaire Dr Nada Saadalbichr": {
+    "coordinates": [
+      31.634382,
+      -8.004274
+    ],
+    "source": "Practice website https://www.dentistamarrakech.com/ explicitly embeds named-map center and Apple Maps query identically at 31.634382,-8.004274; second practice website and SIHA confirm Farid, 5th floor, unit 25 and exact phone. Building-level marker.",
+    "verifiedDate": "2026-12-27"
   }
 }

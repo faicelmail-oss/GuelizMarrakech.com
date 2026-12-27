@@ -4459,6 +4459,79 @@
       "gaps": [
         "The mall lists a Casablanca number; used branch-specific Marrakech phone from brand locator. No branch-specific hours."
       ]
+    },
+    {
+      "name": "Cabinet dentaire Dr Karim Zihri",
+      "slug": "cabinet-dentaire-dr-karim-zihri",
+      "sourceUrls": [
+        "https://drzihri.ma/",
+        "https://drzihri.ma/soins/radiographie",
+        "https://drzihri.ma/soins/parodontologie",
+        "https://doctopus.ma/rendez-vous/dentiste/marrakech/cabinet/cabinet-de-chirurgie-dentaire-dr-karim-zihri-bece55"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official website returned HTTP503 directly; search snapshots and multiple professional sources corroborate practice; omit website button until reachable. No emergency or availability claims."
+      ]
+    },
+    {
+      "name": "Laboratoire Al Majd",
+      "slug": "laboratoire-al-majd",
+      "sourceUrls": [
+        "https://laboratoire-marrakech-almajd.com/",
+        "https://laboratoire-marrakech-almajd.com/prelevement.html",
+        "https://laboratoire-marrakech-almajd.com/blog.html",
+        "https://maps.app.goo.gl/aM7ggNzKAxijc9hf8"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No result turnaround, certification, price or clinical outcome claims."
+      ]
+    },
+    {
+      "name": "Cabinet dentaire Dr Assma Elmoutawakil",
+      "slug": "cabinet-dentaire-dr-assma-elmoutawakil",
+      "sourceUrls": [
+        "https://assmadentalclinic.com/",
+        "https://sihamaroc.com/medecin/dental-clinic-dr-assma-elmoutawakil-marrakech",
+        "https://www.donpro.app/ar/cabinets/dental-clinic-dr-assma-elmoutawakil-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Weekday closing 18:00 official, 17:00 directory; no exact opening schedule displayed. No guarantee of urgent treatment or clinical outcome."
+      ]
+    },
+    {
+      "name": "Cabinet dentaire Dr Nada Saadalbichr",
+      "slug": "cabinet-dentaire-dr-nada-saadalbichr",
+      "sourceUrls": [
+        "https://www.dentistamarrakech.com/",
+        "https://cabinetdentairedrnadasaadalbichr.com/contact",
+        "https://sihamaroc.com/medecin/dr-nada-saadalbichr-chirurgien-dentiste-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Two practice sites and SIHA publish conflicting hours; exclude structured hours. No same-day or 24/7 guarantee."
+      ]
+    },
+    {
+      "name": "Cabinet dentaire Dr Salem Benyaich",
+      "slug": "cabinet-dentaire-dr-salem-benyaich",
+      "sourceUrls": [
+        "https://drsalembenyaich.com/",
+        "https://drsalembenyaich.com/contact/",
+        "https://www.telecontact.ma/annonceur/benyaich-salem/9046471/marrakech.php",
+        "https://www.ompic.ma/sites/default/files/COM11VF.pdf#page=184"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official embedded point 31.6484416,-7.9913521 is inconsistent with official Hassan II / Nour 2 address and landmark. Address only; no inferred map pin."
+      ]
     }
   ]
 }

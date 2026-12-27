@@ -49,7 +49,12 @@
     "lacoste-m-avenue",
     "boss-m-avenue",
     "urban-jungle-m-avenue",
-    "diamantine-carre-eden"
+    "diamantine-carre-eden",
+    "cabinet-dentaire-dr-karim-zihri",
+    "laboratoire-al-majd",
+    "cabinet-dentaire-dr-assma-elmoutawakil",
+    "cabinet-dentaire-dr-nada-saadalbichr",
+    "cabinet-dentaire-dr-salem-benyaich"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -845,6 +850,71 @@
         -8.01142
       ],
       "geo": "Official Carré Eden location and brand locator confirm tenant; shared verified center point, not surveyed storefront."
+    },
+    "cabinet-dentaire-dr-karim-zihri": {
+      "sources": [
+        "https://drzihri.ma/",
+        "https://drzihri.ma/soins/radiographie",
+        "https://drzihri.ma/soins/parodontologie",
+        "https://doctopus.ma/rendez-vous/dentiste/marrakech/cabinet/cabinet-de-chirurgie-dentaire-dr-karim-zihri-bece55"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.637777,
+        -8.0165165
+      ],
+      "geo": "Named Doctopus directions explicitly identify practitioner coordinates 31.637777,-8.0165165; embed rounds same point to 31.63778,-8.01652; official address and telephone match the named directory. Building location, not surveyed entrance."
+    },
+    "laboratoire-al-majd": {
+      "sources": [
+        "https://laboratoire-marrakech-almajd.com/",
+        "https://laboratoire-marrakech-almajd.com/prelevement.html",
+        "https://laboratoire-marrakech-almajd.com/blog.html",
+        "https://maps.app.goo.gl/aM7ggNzKAxijc9hf8"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6393913,
+        -7.9996313
+      ],
+      "geo": "Official laboratory location link https://maps.app.goo.gl/aM7ggNzKAxijc9hf8 resolves to the named laboratory's Google Maps place with explicit !3d31.6393913!4d-7.9996313; exact address from operator. Building-level marker."
+    },
+    "cabinet-dentaire-dr-assma-elmoutawakil": {
+      "sources": [
+        "https://assmadentalclinic.com/",
+        "https://sihamaroc.com/medecin/dental-clinic-dr-assma-elmoutawakil-marrakech",
+        "https://www.donpro.app/ar/cabinets/dental-clinic-dr-assma-elmoutawakil-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6311074,
+        -8.0054861
+      ],
+      "geo": "MyDentistPro named profile with matching exact floor/address supplies both map embed and directions point 31.6311074,-8.0054861; official practice page and SIHA corroborate address and branch phone. Building-level coordinate."
+    },
+    "cabinet-dentaire-dr-nada-saadalbichr": {
+      "sources": [
+        "https://www.dentistamarrakech.com/",
+        "https://cabinetdentairedrnadasaadalbichr.com/contact",
+        "https://sihamaroc.com/medecin/dr-nada-saadalbichr-chirurgien-dentiste-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.634382,
+        -8.004274
+      ],
+      "geo": "Practice website https://www.dentistamarrakech.com/ explicitly embeds named-map center and Apple Maps query identically at 31.634382,-8.004274; second practice website and SIHA confirm Farid, 5th floor, unit 25 and exact phone. Building-level marker."
+    },
+    "cabinet-dentaire-dr-salem-benyaich": {
+      "sources": [
+        "https://drsalembenyaich.com/",
+        "https://drsalembenyaich.com/contact/",
+        "https://www.telecontact.ma/annonceur/benyaich-salem/9046471/marrakech.php",
+        "https://www.ompic.ma/sites/default/files/COM11VF.pdf#page=184"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": null
     }
   }
 }
