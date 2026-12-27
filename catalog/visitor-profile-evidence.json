@@ -2764,6 +2764,98 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Exact neighborhood branch and split hours already confirmed; no new material branch-specific facts. Hold.",
       "qualityEvidenceLimited": true
+    },
+    "oliveri-carre-eden": {
+      "sources": [
+        "https://oliveri.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator product categories and store B84/phone verified; no branch-specific stock, prices, hours, delivery or dietary guarantees."
+    },
+    "poste-principale-marrakech": {
+      "sources": [
+        "https://www.barid.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No new current verified branch hours or counter details; preserve existing practical information and prior official agency evidence. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "bluesea-le-printemps": {
+      "sources": [
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/",
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/habitaciones/",
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/services/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official room dimensions and occupancy, parking subject availability, no rate guarantee or unverified facility access."
+    },
+    "longue-vie-hotels-marrakech": {
+      "sources": [
+        "https://longueviehotels.com/fr/home-fr",
+        "https://longueviehotels.com/fr/hebergement",
+        "https://longueviehotels.com/fr/evenements",
+        "https://longueviehotels.com/fr/services-2"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official classic no balcony, comfort and suite dimensions, connecting rooms and meeting capacity. No prices or promise of seats."
+    },
+    "savoy-le-grand-hotel-marrakech": {
+      "sources": [
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/restaurants-bars",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/services-and-facilities",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/official-faq"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator pool counts inconsistent between pages; do not state exact count. Current main room categories and dining names verified, no prices or access guarantees."
+    },
+    "kenzi-rose-garden": {
+      "sources": [
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/equipements",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/restauration"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator explicit central heating/climate season and room categories. No accessibility guarantee, pricing or inclusive terms."
+    },
+    "movenpick-hotel-mansour-eddahbi-marrakech": {
+      "sources": [
+        "https://all.accor.com/hotel/B4P6/index.fr.shtml",
+        "https://all.accor.com/hotel/B4P6/index.en.shtml"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Accor confirms room categories, capacity counts, family facilities and dining. No detailed kids club age promises, no rates."
+    },
+    "buddha-bar-marrakech": {
+      "sources": [
+        "https://www.buddhabar.com/en/restaurants/buddha-bar-marrakech/",
+        "https://www.buddhabar.com/restaurants/buddha-bar-marrakech/",
+        "https://www.buddhabar.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Global local-venue page confirms existing venue details but local operator website inaccessible. Paris/other branch food PDFs must not be attributed to Marrakech. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "babouchka-marrakech": {
+      "sources": [
+        "https://babouchka-marrakech.com/en/",
+        "https://babouchka-marrakech.com/en/events",
+        "https://babouchka-marrakech.com/en/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Current official event calendar and core venue concept verified; existing profile adequate. No prices/artist slots or entry guarantees. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "secret-room-marrakech": {
+      "sources": [
+        "https://secretroommarrakech.com/",
+        "https://secretroommarrakech.com/event/",
+        "https://secretroommarrakech.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator distinct table settings and group sizes 2–5; published opening times conflict 23 or midnight. No guaranteed entry or price."
     }
   }
 }
