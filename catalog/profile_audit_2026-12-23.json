@@ -4256,6 +4256,70 @@
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": []
+    },
+    {
+      "name": "33 Rue Majorelle",
+      "slug": "33-rue-majorelle",
+      "sourceUrls": [
+        "https://33ruemajorelle.com/",
+        "https://33ruemajorelle.com/collections/33-rue-majorelle",
+        "https://33ruemajorelle.com/policies/terms-of-service",
+        "https://mapcarta.com/fr/N14341920003"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "Norya ayroN Guéliz",
+      "slug": "norya-ayron-gueliz",
+      "sourceUrls": [
+        "https://www.norya-ayron.com/fr/norya-ayron-boutiques/",
+        "https://www.norya-ayron.com/fr/contact-us/",
+        "https://www.norya-ayron.com/fr/home/",
+        "https://el-fenn.com/a-walking-guide-to-gueliz-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Exact map point not confirmed"
+      ]
+    },
+    {
+      "name": "Gontran Cherrier M Avenue",
+      "slug": "gontran-cherrier-m-avenue",
+      "sourceUrls": [
+        "https://gontrancherriermarrakech.com/",
+        "https://gontrancherriermarrakech.com/en/menu/",
+        "https://m-avenue.ma/cafes-et-restaurants/gontran-cherrier/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "L’Atelier du Clean M Avenue",
+      "slug": "latelier-du-clean-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/experience-m-avenue-/latelier-du-clean/",
+        "https://m-avenue.ma/plan/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
+    },
+    {
+      "name": "Longchamp M Avenue",
+      "slug": "longchamp-m-avenue",
+      "sourceUrls": [
+        "https://longchamp.ma/boutiques",
+        "https://www.longchamp.com/ca/fr/shops/ma007",
+        "https://safari.ma/magasins",
+        "https://m-avenue.ma/shopping-lifestyle/longchamp/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": []
     }
   ]
 }

@@ -1515,5 +1515,37 @@
     ],
     "source": "Accor official hotel property coordinates, shared with restaurant property; not precise restaurant entrance.",
     "verifiedDate": "2026-12-27"
+  },
+  "33 Rue Majorelle": {
+    "coordinates": [
+      31.64105,
+      -8.0018
+    ],
+    "source": "Named OSM node 14341920003 opposite Jardin Majorelle, consistent with official street address.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Gontran Cherrier M Avenue": {
+    "coordinates": [
+      31.6222866,
+      -8.0167539
+    ],
+    "source": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance.",
+    "verifiedDate": "2026-12-27"
+  },
+  "L’Atelier du Clean M Avenue": {
+    "coordinates": [
+      31.6222866,
+      -8.0167539
+    ],
+    "source": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance.",
+    "verifiedDate": "2026-12-27"
+  },
+  "Longchamp M Avenue": {
+    "coordinates": [
+      31.6222866,
+      -8.0167539
+    ],
+    "source": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance.",
+    "verifiedDate": "2026-12-27"
   }
 }

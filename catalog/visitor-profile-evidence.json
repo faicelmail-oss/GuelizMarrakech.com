@@ -34,7 +34,12 @@
     "alcott-carre-eden",
     "safe-bag-box-amani",
     "amani-hotel-suites-spa",
-    "marcelona"
+    "marcelona",
+    "33-rue-majorelle",
+    "norya-ayron-gueliz",
+    "gontran-cherrier-m-avenue",
+    "latelier-du-clean-m-avenue",
+    "longchamp-m-avenue"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -635,6 +640,70 @@
         -8.0157307
       ],
       "geo": "Accor official hotel property coordinates, shared with restaurant property; not precise restaurant entrance."
+    },
+    "33-rue-majorelle": {
+      "sources": [
+        "https://33ruemajorelle.com/",
+        "https://33ruemajorelle.com/collections/33-rue-majorelle",
+        "https://33ruemajorelle.com/policies/terms-of-service",
+        "https://mapcarta.com/fr/N14341920003"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.64105,
+        -8.0018
+      ],
+      "geo": "Named OSM node 14341920003 opposite Jardin Majorelle, consistent with official street address."
+    },
+    "norya-ayron-gueliz": {
+      "sources": [
+        "https://www.norya-ayron.com/fr/norya-ayron-boutiques/",
+        "https://www.norya-ayron.com/fr/contact-us/",
+        "https://www.norya-ayron.com/fr/home/",
+        "https://el-fenn.com/a-walking-guide-to-gueliz-marrakech/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": null
+    },
+    "gontran-cherrier-m-avenue": {
+      "sources": [
+        "https://gontrancherriermarrakech.com/",
+        "https://gontrancherriermarrakech.com/en/menu/",
+        "https://m-avenue.ma/cafes-et-restaurants/gontran-cherrier/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
+    },
+    "latelier-du-clean-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/experience-m-avenue-/latelier-du-clean/",
+        "https://m-avenue.ma/plan/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
+    },
+    "longchamp-m-avenue": {
+      "sources": [
+        "https://longchamp.ma/boutiques",
+        "https://www.longchamp.com/ca/fr/shops/ma007",
+        "https://safari.ma/magasins",
+        "https://m-avenue.ma/shopping-lifestyle/longchamp/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue tenant, shared mapped complex position; not a surveyed shop entrance."
     }
   }
 }
