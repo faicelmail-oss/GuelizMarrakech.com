@@ -1675,12 +1675,14 @@
         "https://www.lecolisee.ma/contact",
         "https://www.lecolisee.ma/programme",
         "https://cdr.fondationhiba.ma/repertoire/detail-fiche-lieux-culturel/?id=324",
-        "https://maps.app.goo.gl/jjXZGCHgrHwfpQjE9"
+        "https://maps.app.goo.gl/jjXZGCHgrHwfpQjE9",
+        "https://www.lecolisee.ma/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official site repeats conflicting online ticketing modes in page HTML; current booking availability not verified. Box office 30 min before film confirmed consistently. Official exact named map shortlink matches website geo to 4 m. Do not promise roof opening, accessibility, parking or specific films. Published ordinary ticket prices may change and festivals differ."
+        "Official site repeats conflicting online ticketing modes in page HTML; current booking availability not verified. Box office 30 min before film confirmed consistently. Official exact named map shortlink matches website geo to 4 m. Do not promise roof opening, accessibility, parking or specific films. Published ordinary ticket prices may change and festivals differ.",
+        "No price copying, current program and ticket mode depend on screening, accessibility/parking unverified."
       ]
     },
     {
@@ -1694,9 +1696,10 @@
         "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/cantine-mouton-noir?to=place.ChIJh-FBae_vrw0R5Q3SU6UoyGU"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official restaurant confirms no bookings, alcohol-free beverage offer, exact hours despite third-party discrepancies. Menu currently linked from official site is labelled spring 2026, do not claim current prices or guaranteed availability. One dish on menu features wine marinade: no halal or alcohol-free ingredients guarantee. Named coordinates match two independent directions within 1 m and Waze named address."
+        "Official restaurant confirms no bookings, alcohol-free beverage offer, exact hours despite third-party discrepancies. Menu currently linked from official site is labelled spring 2026, do not claim current prices or guaranteed availability. One dish on menu features wine marinade: no halal or alcohol-free ingredients guarantee. Named coordinates match two independent directions within 1 m and Waze named address.",
+        "Existing profile covers lack of reservations, timings, food examples and story; currently linked menu inaccessible. No speculative extra details."
       ]
     },
     {
@@ -1707,12 +1710,14 @@
         "https://lilybilly.ma/en/contact-us/",
         "https://lilybilly.ma/en/",
         "https://lilybilly.ma/a-propos/",
-        "https://maps.app.goo.gl/V1qLiQSWRHRjc7eL6"
+        "https://maps.app.goo.gl/V1qLiQSWRHRjc7eL6",
+        "https://lilybilly.ma/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official contact and FAQ in recent French/English versions state Mon–Thu 09–22, Fri–Sun 08–23; other pages still list daily 08–22 and older data daily 09–22. No structured hours; state conflict and check. Official named map link exact pin, difference from site embedded geo about 20 m; choose named map. Vegetarian dishes and child menu documented, no broad vegan/halal claim, no unconfirmed terrace."
+        "Official contact and FAQ in recent French/English versions state Mon–Thu 09–22, Fri–Sun 08–23; other pages still list daily 08–22 and older data daily 09–22. No structured hours; state conflict and check. Official named map link exact pin, difference from site embedded geo about 20 m; choose named map. Vegetarian dishes and child menu documented, no broad vegan/halal claim, no unconfirmed terrace.",
+        "Hours conflicting, avoid prices, guarantees and marketing claims."
       ]
     },
     {
@@ -1727,9 +1732,10 @@
         "https://maps.app.goo.gl/7CiwbgxiUnMtghgD7"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official hotel self-classification 3 stars; exact named Google map pin, not embedded viewport. Current room page lists four types (single, double, twin, triple); older source describes suites, not included. Common-area free Wi-Fi explicitly, no claim in-room. No verified current check-in/out, parking, rates, opening pool hours or accessible room classification."
+        "Official hotel self-classification 3 stars; exact named Google map pin, not embedded viewport. Current room page lists four types (single, double, twin, triple); older source describes suites, not included. Common-area free Wi-Fi explicitly, no claim in-room. No verified current check-in/out, parking, rates, opening pool hours or accessible room classification.",
+        "No unverified exact room sizes, availability, tour or transfer claims."
       ]
     },
     {
@@ -1746,9 +1752,10 @@
         "https://www.openstreetmap.org/node/10012224721"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "3 stars listed by regional hotel trade association ARIH and hotel distribution partners; hotel website does not clearly state stars. Official page says 36 rooms and two suites, no bed count used because ambiguous. Verified OSM named node, exact street and number corroborated official, not Google embed centre. No current check-in/out, parking, pool seasonal hours, all-room balcony promises or precise prices. Breakfast and Wi-Fi supported by current booking provider."
+        "3 stars listed by regional hotel trade association ARIH and hotel distribution partners; hotel website does not clearly state stars. Official page says 36 rooms and two suites, no bed count used because ambiguous. Verified OSM named node, exact street and number corroborated official, not Google embed centre. No current check-in/out, parking, pool seasonal hours, all-room balcony promises or precise prices. Breakfast and Wi-Fi supported by current booking provider.",
+        "No rates, guarantees of occupancy or requested services."
       ]
     },
     {
@@ -1764,9 +1771,10 @@
         "https://www.openstreetmap.org/node/1833032059"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official hotel claims 3 stars and 166 rooms/suites on accommodation page, ignore animated placeholder counter 0. Official address #147 street matches named OSM node, not other OSM hotel polygon on different boulevard. Old OSM telephone not used. No verified precise check-in/out, parking, spa fees, pool access times, breakfast inclusion or room balcony claim."
+        "Official hotel claims 3 stars and 166 rooms/suites on accommodation page, ignore animated placeholder counter 0. Official address #147 street matches named OSM node, not other OSM hotel polygon on different boulevard. Old OSM telephone not used. No verified precise check-in/out, parking, spa fees, pool access times, breakfast inclusion or room balcony claim.",
+        "Room categories and general facilities, no rates or guarantees."
       ]
     },
     {
@@ -1781,9 +1789,10 @@
         "https://jonglezpublishing.com/wp-content/uploads/2026/05/Extrait-SO-Marrakech_FR-1.pdf#page=12"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official indexed website 9–12 /14:30–19 Mon–Sat; Dec21 arts press reports for upcoming exhibition 10–13 /15:30–20, so no structured hours. Website direct crawl sometimes challenge; search index and independent recent publication corroborate gallery, dates and contact. Latest exhibition press plus public repost of gallery invitation corroborates dates and title. Exact map search by address only; no verified coordinates. No claim of artist attendance or vernissage hour, admission cost or available individual works."
+        "Official indexed website 9–12 /14:30–19 Mon–Sat; Dec21 arts press reports for upcoming exhibition 10–13 /15:30–20, so no structured hours. Website direct crawl sometimes challenge; search index and independent recent publication corroborate gallery, dates and contact. Latest exhibition press plus public repost of gallery invitation corroborates dates and title. Exact map search by address only; no verified coordinates. No claim of artist attendance or vernissage hour, admission cost or available individual works.",
+        "Evergreen artists and gallery opening hours; no guarantee of current work or special-event timings."
       ]
     },
     {
@@ -1797,9 +1806,10 @@
         "https://maps.app.goo.gl/krKPegbR7AP8bukn6"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official branch-specific hours (split and Saturday 10:30) take precedence over generic footer hours. Direct WhatsApp from showroom listing, general email. Official shortlink currently 429; exact pin not resolved; street address retained. Original art and prints both sold; no claims that all works original or inventory always available. Installation only verified Casablanca in FAQ; no claim Marrakech installation or precise delivery/pricing."
+        "Official branch-specific hours (split and Saturday 10:30) take precedence over generic footer hours. Direct WhatsApp from showroom listing, general email. Official shortlink currently 429; exact pin not resolved; street address retained. Original art and prints both sold; no claims that all works original or inventory always available. Installation only verified Casablanca in FAQ; no claim Marrakech installation or precise delivery/pricing.",
+        "Branch-specific schedule verified, no prices or inventory claims."
       ]
     },
     {
@@ -1813,9 +1823,10 @@
         "https://www.waze.com/live-map/directions/ma/mraksh-aasfy/mraksh/visit-marrakech-morocco-%28conseil-regional-du-tourisme-de-marrakech%29?to=place.ChIJVTz4pbXvrw0R5VKYfbbiED0"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official tourism board contact address and telephone and help hours verified; professional MICE source confirms Immeuble Jnane Atlas opposite Harti. This is organizational office, not a walk-in visitor desk or travel agency. Contact before in-person visits. Waze named listing but exact coordinates unconfirmed."
+        "Official tourism board contact address and telephone and help hours verified; professional MICE source confirms Immeuble Jnane Atlas opposite Harti. This is organizational office, not a walk-in visitor desk or travel agency. Contact before in-person visits. Waze named listing but exact coordinates unconfirmed.",
+        "Promotional tourism body is separate from Guéliz Marrakech; no implied affiliation or ability to guarantee support."
       ]
     },
     {
@@ -1829,9 +1840,10 @@
         "https://www.openstreetmap.org/node/1833032835"
       ],
       "status": "audited",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Hotel's directly verified booking engine returns 200, valid named property code, public phone/email and precise directions. OSM node updated Mar2026 matches address and phone, 11m from official point. .com homepage currently returns empty; .ma domain returns 503; direct official booking engine is best visitor URL. 3 stars shown by booking provider and Google, not claimed by hotel itself. Booking engine says check-out before midday; Google reports 11:30; use official wording, verify exact time with hotel. Restaurant currently listed by booking providers, cached homepage older; confirm service. No claimed precise room count, parking, current rates or meal inclusion."
+        "Hotel's directly verified booking engine returns 200, valid named property code, public phone/email and precise directions. OSM node updated Mar2026 matches address and phone, 11m from official point. .com homepage currently returns empty; .ma domain returns 503; direct official booking engine is best visitor URL. 3 stars shown by booking provider and Google, not claimed by hotel itself. Booking engine says check-out before midday; Google reports 11:30; use official wording, verify exact time with hotel. Restaurant currently listed by booking providers, cached homepage older; confirm service. No claimed precise room count, parking, current rates or meal inclusion.",
+        "Direct site has no readable text and booking engine unavailable; existing profile covers booking information from earlier verified sources. No new claims."
       ]
     },
     {

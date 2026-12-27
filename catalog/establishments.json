@@ -5938,14 +5938,83 @@
         "Los colegios y grupos pueden consultar mediante la web. Confirma accesibilidad y aparcamiento directamente con el cine."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Ouvert en 1953, le cinéma Le Colisée est une des salles historiques du Guéliz. Il conserve son écran unique, un balcon et un toit ouvrant qui permet…",
-      "Opened in 1953, Le Colisée is a historic Guéliz cinema with a single screen, balcony and retractable roof that permits occasional open-air screenings when…",
-      "افتتحت سينما لو كوليزي سنة 1953 وهي من القاعات التاريخية في جيليز. وتحتفظ بشاشتها الواحدة وشرفتها وسقفها القابل للفتح، الذي يتيح بعض العروض في الهواء الطلق…",
-      "Inaugurado en 1953, Le Colisée es un cine histórico de Guéliz, con pantalla única, palco y techo retráctil para algunas proyecciones al aire libre cuando…"
+      "Ouvert en 1953, Le Colisée est une salle de cinéma historique de Guéliz sur le boulevard Mohamed Zerktouni. Son architecture conserve un balcon et un toit…",
+      "Opened in 1953, Le Colisée is a historic cinema on Boulevard Mohamed Zerktouni in Guéliz. Its architecture retains a balcony and retractable roof; the…",
+      "افتتح سينما الكوليزي سنة 1953 بشارع محمد الزرقطوني في جليز، وهي قاعة تاريخية تحتفظ بشرفة وسقف قابل للفتح. تتسع قاعتها الوحيدة لـ750 مقعدًا وتستقبل الأفلام…",
+      "Inaugurado en 1953, Le Colisée es un cine histórico en boulevard Mohamed Zerktouni, Guéliz. Su arquitectura conserva balcón y techo retráctil; la sala…"
     ],
-    "reference": "https://www.lecolisee.ma/infos-pratiques"
+    "reference": "https://www.lecolisee.ma/infos-pratiques",
+    "editorialProfile": {
+      "about": [
+        "Ouvert en 1953, Le Colisée est une salle de cinéma historique de Guéliz sur le boulevard Mohamed Zerktouni. Son architecture conserve un balcon et un toit ouvrant ; la salle unique de 750 places accueille des sorties, événements et séances dans différentes versions linguistiques.",
+        "Opened in 1953, Le Colisée is a historic cinema on Boulevard Mohamed Zerktouni in Guéliz. Its architecture retains a balcony and retractable roof; the 750-seat single-screen theater hosts releases, events and screenings in different language versions.",
+        "افتتح سينما الكوليزي سنة 1953 بشارع محمد الزرقطوني في جليز، وهي قاعة تاريخية تحتفظ بشرفة وسقف قابل للفتح. تتسع قاعتها الوحيدة لـ750 مقعدًا وتستقبل الأفلام والفعاليات وعروضًا بنسخ لغوية مختلفة.",
+        "Inaugurado en 1953, Le Colisée es un cine histórico en boulevard Mohamed Zerktouni, Guéliz. Su arquitectura conserva balcón y techo retráctil; la sala única de 750 localidades acoge estrenos, eventos y sesiones en distintas versiones lingüísticas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Séances et billetterie",
+            "Screenings and tickets",
+            "العروض والتذاكر",
+            "Sesiones y entradas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Programme et versions",
+                "Program and language versions",
+                "البرنامج والنسخ اللغوية",
+                "Programa y versiones"
+              ],
+              "text": [
+                "Consultez la séance précise pour connaître la version du film : française, originale sous-titrée ou arabe selon la programmation. Les séances avec ouverture du toit sont ponctuelles ; elles dépendent notamment du programme et des conditions du jour.",
+                "Check the selected screening for its film version: French, subtitled original-language or Arabic depending on the schedule. Roof-open screenings are occasional and depend on programming and conditions on the day.",
+                "تحقق من العرض المحدد لمعرفة نسخة الفيلم: الفرنسية أو الأصلية المترجمة أو العربية بحسب البرنامج. عروض السقف المفتوح تكون في مناسبات معينة وتعتمد على البرنامج وظروف اليوم.",
+                "Consulte la sesión concreta para conocer la versión de la película: francés, versión original subtitulada o árabe según la programación. Las sesiones con techo abierto son puntuales y dependen del programa y las condiciones del día."
+              ]
+            },
+            {
+              "title": [
+                "Billets et placement",
+                "Tickets and seating",
+                "التذاكر والمقاعد",
+                "Entradas y asientos"
+              ],
+              "text": [
+                "La caisse ouvre 30 minutes avant chaque séance. Le cinéma distingue l’achat au guichet, la réservation en ligne avec paiement au guichet et l’achat en ligne ; le mode disponible est indiqué par la séance. Des places à l’orchestre et au balcon sont proposées selon disponibilité.",
+                "The box office opens 30 minutes before each screening. The cinema distinguishes counter purchases, online reservations paid at the counter, and online purchases; the mode available is shown for the screening. Stalls and balcony seating are offered according to availability.",
+                "يفتح شباك التذاكر قبل كل عرض بـ30 دقيقة. تميز السينما بين الشراء بالشباك والحجز عبر الإنترنت مع الدفع بالشباك والشراء عبر الإنترنت؛ طريقة كل عرض تظهر في البرنامج. تتوفر مقاعد القاعة والشرفة حسب المتوفر.",
+                "La taquilla abre 30 minutos antes de cada sesión. El cine distingue compra en taquilla, reserva en línea con pago en taquilla y compra en línea; la modalidad disponible se indica en la sesión. Hay localidades de platea y balcón según disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Groupes et accès",
+                "Groups and access",
+                "المجموعات والولوج",
+                "Grupos y acceso"
+              ],
+              "text": [
+                "Le cinéma propose un contact pour les écoles et groupes et présente des informations sur son abonnement. Les conditions particulières d’accessibilité et de stationnement ne sont pas détaillées sur la page pratique ; contactez la salle avant la visite si ces éléments sont importants.",
+                "The cinema provides a contact for schools and groups and information about its subscription. Detailed accessibility and parking arrangements are not published on the practical page; contact the venue before visiting if these matter to your plans.",
+                "توفر السينما تواصلًا خاصًا بالمدارس والمجموعات ومعلومات عن الاشتراك. لا تتضمن صفحة المعلومات العملية تفاصيل الولوج والوقوف؛ اتصل بالقاعة قبل الزيارة إذا كانت هذه الأمور مهمة لك.",
+                "El cine facilita un contacto para escuelas y grupos e información sobre su abono. Las condiciones detalladas de accesibilidad y aparcamiento no se publican en la página práctica; contacte antes de acudir si son relevantes para su visita."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Ouvert en 1953, Le Colisée est une salle de cinéma historique de Guéliz sur le boulevard Mohamed Zerktouni. Son architecture conserve un balcon et un toit ouvrant ; la salle unique de 750 places accueille des sorties, événements et séances dans différentes versions linguistiques.",
+      "Opened in 1953, Le Colisée is a historic cinema on Boulevard Mohamed Zerktouni in Guéliz. Its architecture retains a balcony and retractable roof; the 750-seat single-screen theater hosts releases, events and screenings in different language versions.",
+      "افتتح سينما الكوليزي سنة 1953 بشارع محمد الزرقطوني في جليز، وهي قاعة تاريخية تحتفظ بشرفة وسقف قابل للفتح. تتسع قاعتها الوحيدة لـ750 مقعدًا وتستقبل الأفلام والفعاليات وعروضًا بنسخ لغوية مختلفة.",
+      "Inaugurado en 1953, Le Colisée es un cine histórico en boulevard Mohamed Zerktouni, Guéliz. Su arquitectura conserva balcón y techo retráctil; la sala única de 750 localidades acoge estrenos, eventos y sesiones en distintas versiones lingüísticas."
+    ]
   },
   {
     "name": "Cantine Mouton Noir",
@@ -6051,14 +6120,83 @@
         "Las páginas del local dan horarios ligeramente distintos; las páginas de contacto recientes indican 9–22 h de lunes a jueves y 8–23 h de viernes a domingo. Para brunch o grupos, confirma y reserva por teléfono."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Lily Billy est un café-restaurant installé au centre d’affaires Opéra, rue Loubnane. La carte couvre les différents moments de la journée…",
-      "Lily Billy is a café and restaurant at the Opéra business centre on Rue Loubnane. Its menu spans Moroccan and Parisian-style breakfast, brunch with eggs…",
-      "ليلي بيلي مقهى ومطعم في مركز الأعمال أوبرا بشارع لبنان. تشمل قائمته مختلف أوقات اليوم: فطور مغربي أو باريسي وبرانش مع بيض بنديكت وخبز محمص وسلطات وبرغر…",
-      "Lily Billy es una cafetería-restaurante en el centro de negocios Opéra, en la calle Loubnane. Su carta abarca desayuno marroquí o parisino, brunch con…"
+      "Lily Billy est un café-restaurant du centre d’affaires Opéra, rue Loubnane. Il combine petit-déjeuner et brunch avec une carte plus large de déjeuner et…",
+      "Lily Billy is a café and restaurant at the Opéra business center on Rue Loubnane. It combines breakfast and brunch with a broader lunch and dinner menu…",
+      "ليلي بيلي مقهى ومطعم بمركز أعمال أوبيرا بزنقة لبنان. يجمع الإفطار والبرانش مع قائمة أوسع للغداء والعشاء تستلهم المطبخ المغربي والفرنسي والعالمي.",
+      "Lily Billy es una cafetería y restaurante en el centro de negocios Opéra, rue Loubnane. Combina desayuno y brunch con una carta más amplia de almuerzo y…"
     ],
-    "reference": "https://lilybilly.ma/en/contact-us/"
+    "reference": "https://lilybilly.ma/en/contact-us/",
+    "editorialProfile": {
+      "about": [
+        "Lily Billy est un café-restaurant du centre d’affaires Opéra, rue Loubnane. Il combine petit-déjeuner et brunch avec une carte plus large de déjeuner et dîner, inspirée de la cuisine marocaine, française et internationale.",
+        "Lily Billy is a café and restaurant at the Opéra business center on Rue Loubnane. It combines breakfast and brunch with a broader lunch and dinner menu drawing on Moroccan, French and international cooking.",
+        "ليلي بيلي مقهى ومطعم بمركز أعمال أوبيرا بزنقة لبنان. يجمع الإفطار والبرانش مع قائمة أوسع للغداء والعشاء تستلهم المطبخ المغربي والفرنسي والعالمي.",
+        "Lily Billy es una cafetería y restaurante en el centro de negocios Opéra, rue Loubnane. Combina desayuno y brunch con una carta más amplia de almuerzo y cena de inspiración marroquí, francesa e internacional."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Brunch et repas",
+            "Brunch and dining",
+            "البرانش والوجبات",
+            "Brunch y comidas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Petits-déjeuners et brunch",
+                "Breakfast and brunch",
+                "الإفطار والبرانش",
+                "Desayuno y brunch"
+              ],
+              "text": [
+                "Le brunch comprend des déclinaisons d’œufs bénédicte, pancakes, pain perdu et préparations à base de msemen ou amlou. Les petits-déjeuners marocains et d’inspiration parisienne sont proposés à côté de choix à la carte.",
+                "Brunch includes eggs Benedict variations, pancakes, French toast and dishes featuring msemen or amlou. Moroccan and Parisian-inspired breakfasts sit alongside à la carte choices.",
+                "يشمل البرانش أنواعًا من بيض بنديكت والبانكيك والبريوش المحمص وأطباقًا بالمسمن أو أملو. وتوجد وجبات فطور مغربية وباريسية الطابع إلى جانب الاختيارات الفردية.",
+                "El brunch incluye variantes de huevos benedictinos, tortitas, tostadas francesas y platos con msemen o amlou. Hay desayunos marroquíes y de inspiración parisina junto a opciones a la carta."
+              ]
+            },
+            {
+              "title": [
+                "Déjeuner et choix alimentaires",
+                "Lunch and dietary choices",
+                "الغداء والخيارات الغذائية",
+                "Almuerzo y opciones alimentarias"
+              ],
+              "text": [
+                "Les repas de journée et du soir comprennent brochettes, burgers, plats de bistrot et salades. Le restaurant signale des propositions végétariennes et des boissons à base de lait végétal, ainsi qu’un menu enfant pour les plus jeunes.",
+                "Daytime and evening meals include skewers, burgers, bistro dishes and salads. The restaurant identifies vegetarian dishes and plant-milk drinks, plus a children's menu for younger diners.",
+                "تشمل وجبات النهار والمساء الأسياخ والبرغر وأطباق البيسترو والسلطات. يذكر المطعم خيارات نباتية ومشروبات بحليب نباتي وقائمة للأطفال.",
+                "Las comidas de día y noche incluyen brochetas, hamburguesas, platos de bistró y ensaladas. El restaurante indica opciones vegetarianas y bebidas con leche vegetal, además de menú infantil."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et réservation",
+                "Hours and reservations",
+                "التوقيت والحجز",
+                "Horario y reservas"
+              ],
+              "text": [
+                "Les informations publiées par le restaurant ne concordent pas complètement : les contacts récents indiquent 9 h–22 h du lundi au jeudi et 8 h–23 h vendredi–dimanche. Confirmez le service de brunch ou une réservation de groupe directement auprès du restaurant.",
+                "Published information is not entirely consistent: recent contact pages list 9 AM–10 PM Monday–Thursday and 8 AM–11 PM Friday–Sunday. Confirm brunch hours or a group reservation directly with the venue.",
+                "لا تتطابق المعلومات المنشورة بالكامل؛ تذكر صفحات التواصل الحديثة 09:00–22:00 من الاثنين إلى الخميس و08:00–23:00 من الجمعة إلى الأحد. تحقق من توقيت البرانش أو حجز مجموعة مباشرة لدى المطعم.",
+                "La información publicada no coincide del todo: las páginas de contacto recientes indican 09:00–22:00 de lunes a jueves y 08:00–23:00 viernes a domingo. Confirme horario de brunch o reserva de grupo directamente."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Lily Billy est un café-restaurant du centre d’affaires Opéra, rue Loubnane. Il combine petit-déjeuner et brunch avec une carte plus large de déjeuner et dîner, inspirée de la cuisine marocaine, française et internationale.",
+      "Lily Billy is a café and restaurant at the Opéra business center on Rue Loubnane. It combines breakfast and brunch with a broader lunch and dinner menu drawing on Moroccan, French and international cooking.",
+      "ليلي بيلي مقهى ومطعم بمركز أعمال أوبيرا بزنقة لبنان. يجمع الإفطار والبرانش مع قائمة أوسع للغداء والعشاء تستلهم المطبخ المغربي والفرنسي والعالمي.",
+      "Lily Billy es una cafetería y restaurante en el centro de negocios Opéra, rue Loubnane. Combina desayuno y brunch con una carta más amplia de almuerzo y cena de inspiración marroquí, francesa e internacional."
+    ]
   },
   {
     "name": "Hotel Alkabir",
@@ -6111,14 +6249,83 @@
         "Recepción abierta 24 horas. Hay traslados y excursiones bajo petición; confirma costes, horarios y condiciones antes de la estancia."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "L’Hotel Alkabir est un hôtel trois étoiles situé sur le boulevard Mohamed Zerktouni. Il propose des chambres simples, doubles, à lits jumeaux et triples,…",
-      "Hotel Alkabir is a three-star hotel on Boulevard Mohamed Zerktouni, offering air-conditioned single, double, twin and triple rooms served by a lift. An…",
-      "فندق الكبير منشأة ثلاث نجوم تقع في شارع محمد الزرقطوني. يوفر غرفاً فردية ومزدوجة وغرفاً بسريرين منفصلين وثلاثية، مكيفة ومخدومة بمصعد. يضم تراساً مع مسبح…",
-      "Hotel Alkabir es un hotel de tres estrellas en el bulevar Mohamed Zerktouni. Ofrece habitaciones individuales, dobles, con camas separadas y triples,…"
+      "Alkabir est un hôtel trois étoiles du boulevard Mohamed Zerktouni. Ses chambres simples, doubles, à lits jumeaux et triples sont adaptées à différentes…",
+      "Alkabir is a three-star hotel on Boulevard Mohamed Zerktouni. Single, double, twin and triple rooms accommodate different city-stay arrangements. The…",
+      "الكبير فندق ثلاث نجوم بشارع محمد الزرقطوني. يوفر غرفًا فردية ومزدوجة وتوأم وثلاثية لترتيبات إقامة مختلفة داخل المدينة، إضافة إلى مسبح خارجي وفضاءات مشتركة.",
+      "Alkabir es un hotel de tres estrellas en boulevard Mohamed Zerktouni. Las habitaciones individuales, dobles, twin y triples permiten distintas…"
     ],
-    "reference": "https://www.alkabirhotel.com/contact"
+    "reference": "https://www.alkabirhotel.com/contact",
+    "editorialProfile": {
+      "about": [
+        "Alkabir est un hôtel trois étoiles du boulevard Mohamed Zerktouni. Ses chambres simples, doubles, à lits jumeaux et triples sont adaptées à différentes configurations de séjour en ville. L’établissement dispose aussi d’une piscine extérieure et d’espaces communs.",
+        "Alkabir is a three-star hotel on Boulevard Mohamed Zerktouni. Single, double, twin and triple rooms accommodate different city-stay arrangements. The property also features an outdoor pool and shared spaces.",
+        "الكبير فندق ثلاث نجوم بشارع محمد الزرقطوني. يوفر غرفًا فردية ومزدوجة وتوأم وثلاثية لترتيبات إقامة مختلفة داخل المدينة، إضافة إلى مسبح خارجي وفضاءات مشتركة.",
+        "Alkabir es un hotel de tres estrellas en boulevard Mohamed Zerktouni. Las habitaciones individuales, dobles, twin y triples permiten distintas configuraciones de estancia urbana, con piscina exterior y zonas comunes."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Hébergement et équipements",
+            "Accommodation and facilities",
+            "الإقامة والمرافق",
+            "Alojamiento e instalaciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Quatre types de chambres",
+                "Four room types",
+                "أربع فئات للغرف",
+                "Cuatro tipos de habitación"
+              ],
+              "text": [
+                "Les chambres simples s’adressent à une personne, les doubles ou twins à deux et les triples à trois. Elles sont annoncées climatisées et desservies par ascenseur. Des configurations communicantes peuvent être demandées selon disponibilité.",
+                "Single rooms are designed for one person, double or twin rooms for two, and triple rooms for three. They are listed as air-conditioned and served by an elevator. Connecting configurations can be requested subject to availability.",
+                "الغرف الفردية لشخص واحد والمزدوجة أو التوأم لشخصين والثلاثية لثلاثة. يعلن عن تكييف الغرف ومصعد. يمكن طلب غرف متصلة حسب المتوفر.",
+                "Las individuales se destinan a una persona, las dobles o twin a dos y las triples a tres. Se anuncian climatizadas y con ascensor. Pueden solicitarse habitaciones comunicadas según disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Piscine et espaces communs",
+                "Pool and common areas",
+                "المسبح والفضاءات المشتركة",
+                "Piscina y zonas comunes"
+              ],
+              "text": [
+                "La piscine extérieure est entourée d’une terrasse ; le restaurant propose notamment le petit-déjeuner. L’hôtel annonce le Wi-Fi dans ses espaces communs. Pour une connexion en chambre, confirmez les conditions et équipements de la catégorie réservée.",
+                "The outdoor pool has an adjoining terrace; the restaurant offers breakfast among its services. The hotel advertises Wi-Fi in common areas. For in-room connectivity, confirm availability and equipment for the booked category.",
+                "يحيط بالمسبح الخارجي تراس؛ يقدم المطعم الإفطار ضمن خدماته. يعلن الفندق توفر واي فاي بالمناطق المشتركة. للاتصال داخل الغرفة تحقق من شروط وتجهيزات الفئة المحجوزة.",
+                "La piscina exterior tiene terraza; el restaurante ofrece desayuno entre sus servicios. El hotel anuncia Wi-Fi en zonas comunes. Para conexión en la habitación, confirme disponibilidad y equipamiento de la categoría reservada."
+              ]
+            },
+            {
+              "title": [
+                "Accueil",
+                "Reception",
+                "الاستقبال",
+                "Recepción"
+              ],
+              "text": [
+                "La réception accueille les clients 24 h/24. Précisez l’heure d’arrivée et le nombre d’occupants à la réservation. Les transferts et excursions annoncés sont à demander directement à l’établissement, avec des conditions propres à chaque séjour.",
+                "Reception is listed as open 24 hours. State arrival time and occupancy when booking. Advertised transfers and excursions are arranged directly with the hotel and depend on the stay's conditions.",
+                "يعلن الاستقبال العمل على مدار الساعة. حدد وقت الوصول وعدد النزلاء عند الحجز. تُطلب خدمات النقل والرحلات المعلنة مباشرة لدى الفندق وفق شروط كل إقامة.",
+                "La recepción se anuncia abierta 24 horas. Indique hora de llegada y número de ocupantes al reservar. Los traslados y excursiones anunciados se consultan directamente con el hotel según las condiciones de la estancia."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Alkabir est un hôtel trois étoiles du boulevard Mohamed Zerktouni. Ses chambres simples, doubles, à lits jumeaux et triples sont adaptées à différentes configurations de séjour en ville. L’établissement dispose aussi d’une piscine extérieure et d’espaces communs.",
+      "Alkabir is a three-star hotel on Boulevard Mohamed Zerktouni. Single, double, twin and triple rooms accommodate different city-stay arrangements. The property also features an outdoor pool and shared spaces.",
+      "الكبير فندق ثلاث نجوم بشارع محمد الزرقطوني. يوفر غرفًا فردية ومزدوجة وتوأم وثلاثية لترتيبات إقامة مختلفة داخل المدينة، إضافة إلى مسبح خارجي وفضاءات مشتركة.",
+      "Alkabir es un hotel de tres estrellas en boulevard Mohamed Zerktouni. Las habitaciones individuales, dobles, twin y triples permiten distintas configuraciones de estancia urbana, con piscina exterior y zonas comunes."
+    ]
   },
   {
     "name": "Hôtel Le Caspien",
@@ -6171,14 +6378,83 @@
         "Recepción 24 horas; servicio de habitaciones anunciado de 11 a medianoche. Se ofrecen lavandería, alquiler de coches y cuidado infantil bajo petición; confirma condiciones."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Caspien, classé trois étoiles par l’Association régionale de l’industrie hôtelière Marrakech-Safi, est un hôtel de ville du 12 rue Loubnane. Il compte 36…",
-      "Le Caspien, listed as three-star by Marrakech-Safi’s regional hotel industry association, is a city hotel at 12 Rue Loubnane. It has 36 rooms and two…",
-      "لو كاسبيان فندق حضري في رقم 12 بشارع لبنان، تصنفه الجمعية الجهوية للصناعة الفندقية بمراكش آسفي ضمن ثلاث نجوم. يضم 36 غرفة وجناحين، ويعرض الموقع غرفاً فردية…",
-      "Le Caspien, clasificado con tres estrellas por la asociación regional de la industria hotelera de Marrakech-Safi, es un hotel urbano en el número 12 de la…"
+      "Le Caspien est un hôtel de ville du 12 rue Loubnane, près de Carré Eden. Il présente 36 chambres et deux suites dans une décoration d’inspiration…",
+      "Le Caspien is a city hotel at 12 Rue Loubnane, near Carré Eden. It lists 36 rooms and two suites in Moroccan-inspired decor and houses two dining venues,…",
+      "لو كاسبيان فندق حضري في 12 زنقة لبنان قرب كاري إيدن. يعلن عن 36 غرفة وجناحين بديكور مغربي الطابع، ويضم مطعمين أحدهما إسباني.",
+      "Le Caspien es un hotel urbano en 12 rue Loubnane, cerca de Carré Eden. Presenta 36 habitaciones y dos suites con decoración marroquí y alberga dos…"
     ],
-    "reference": "https://www.lecaspien-hotel.com/fr/contact"
+    "reference": "https://www.lecaspien-hotel.com/fr/contact",
+    "editorialProfile": {
+      "about": [
+        "Le Caspien est un hôtel de ville du 12 rue Loubnane, près de Carré Eden. Il présente 36 chambres et deux suites dans une décoration d’inspiration marocaine, et abrite deux restaurants dont une table espagnole.",
+        "Le Caspien is a city hotel at 12 Rue Loubnane, near Carré Eden. It lists 36 rooms and two suites in Moroccan-inspired decor and houses two dining venues, including a Spanish restaurant.",
+        "لو كاسبيان فندق حضري في 12 زنقة لبنان قرب كاري إيدن. يعلن عن 36 غرفة وجناحين بديكور مغربي الطابع، ويضم مطعمين أحدهما إسباني.",
+        "Le Caspien es un hotel urbano en 12 rue Loubnane, cerca de Carré Eden. Presenta 36 habitaciones y dos suites con decoración marroquí y alberga dos restaurantes, uno español."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et restauration",
+            "Accommodation and dining",
+            "الغرف والمطاعم",
+            "Habitaciones y restauración"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chambres et suites",
+                "Rooms and suites",
+                "الغرف والأجنحة",
+                "Habitaciones y suites"
+              ],
+              "text": [
+                "Les chambres doubles ou à lits jumeaux sont prévues pour deux personnes, avec climatisation et salle de bains privative. Les suites Junior disposent d’une chambre, d’un salon de style marocain et d’une terrasse selon l’hôtel, et peuvent accueillir une troisième personne selon la catégorie.",
+                "Double or twin rooms accommodate two guests and feature air conditioning and private bathrooms. Junior suites are described as having a bedroom, Moroccan-style lounge and terrace, and may accommodate a third guest depending on category.",
+                "الغرف المزدوجة أو التوأم لشخصين بالتكييف وحمام خاص. يصف الفندق أجنحة جونيور بغرفة نوم وصالون مغربي وتراس، وقد تستقبل شخصًا ثالثًا حسب الفئة.",
+                "Las habitaciones dobles o twin se destinan a dos personas, con aire acondicionado y baño privado. Las Junior suites se describen con dormitorio, salón de estilo marroquí y terraza, y pueden alojar a una tercera persona según categoría."
+              ]
+            },
+            {
+              "title": [
+                "La Saveur et Taberna 12",
+                "La Saveur and Taberna 12",
+                "لا سافور وتابيرنا 12",
+                "La Saveur y Taberna 12"
+              ],
+              "text": [
+                "La Saveur propose des influences marocaines et internationales, tandis que Taberna 12 est consacrée à la cuisine espagnole, notamment tapas et paella. Les services de chaque restaurant et les formules de pension sont à vérifier pour le séjour réservé.",
+                "La Saveur draws on Moroccan and international cooking, while Taberna 12 specializes in Spanish food, including tapas and paella. Confirm dining hours and meal-plan arrangements for your stay.",
+                "يقدم لا سافور أطباقًا بتأثيرات مغربية وعالمية، فيما يختص تابيرنا 12 بالمطبخ الإسباني مثل التاباس والباييا. تحقق من خدمات المطعمين ونظام الوجبات المشمول في الحجز.",
+                "La Saveur se inspira en la cocina marroquí e internacional, mientras que Taberna 12 se especializa en cocina española, como tapas y paella. Confirme servicios y régimen de comidas para la estancia reservada."
+              ]
+            },
+            {
+              "title": [
+                "Accueil et services",
+                "Reception and facilities",
+                "الاستقبال والخدمات",
+                "Recepción y servicios"
+              ],
+              "text": [
+                "La réception est annoncée ouverte 24 h/24 et l’hôtel indique deux ascenseurs. Le service en chambre fonctionne de 11 h à minuit selon l’établissement. Des prestations telles que blanchisserie et garde d’enfants doivent être confirmées sur demande.",
+                "Reception is advertised as open 24 hours, and the hotel lists two elevators. Room service runs from 11 AM to midnight according to the hotel. Request confirmation for services such as laundry or childcare.",
+                "يُعلن عن استقبال على مدار الساعة ومصعدين بالفندق. يذكر الفندق خدمة الغرف من 11:00 إلى منتصف الليل. يجب تأكيد خدمات مثل الغسيل ورعاية الأطفال عند الطلب.",
+                "La recepción se anuncia abierta 24 horas y el hotel indica dos ascensores. El servicio de habitaciones funciona de 11:00 a medianoche según el establecimiento. Confirme bajo petición servicios como lavandería o cuidado infantil."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Caspien est un hôtel de ville du 12 rue Loubnane, près de Carré Eden. Il présente 36 chambres et deux suites dans une décoration d’inspiration marocaine, et abrite deux restaurants dont une table espagnole.",
+      "Le Caspien is a city hotel at 12 Rue Loubnane, near Carré Eden. It lists 36 rooms and two suites in Moroccan-inspired decor and houses two dining venues, including a Spanish restaurant.",
+      "لو كاسبيان فندق حضري في 12 زنقة لبنان قرب كاري إيدن. يعلن عن 36 غرفة وجناحين بديكور مغربي الطابع، ويضم مطعمين أحدهما إسباني.",
+      "Le Caspien es un hotel urbano en 12 rue Loubnane, cerca de Carré Eden. Presenta 36 habitaciones y dos suites con decoración marroquí y alberga dos restaurantes, uno español."
+    ]
   },
   {
     "name": "Hôtel Oudaya & Spa",
@@ -6231,14 +6507,83 @@
         "La sala de reuniones anunciada admite hasta 40 personas, con proyector, pantalla, sonido, pizarra de papel, Wi-Fi y catering bajo petición. Solicita presupuesto para tu fecha."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Situé au 147 rue Mohammed El Beqal, l’Hôtel Oudaya & Spa annonce un classement trois étoiles et 166 chambres et suites climatisées. Les catégories doubles,…",
-      "At 147 Rue Mohammed El Beqal, Hotel Oudaya & Spa advertises a three-star classification and 166 air-conditioned rooms and suites. Double, twin, triple and…",
-      "يقع فندق وسبا أوداية في رقم 147 بشارع محمد البقال، ويعلن تصنيف ثلاث نجوم و166 غرفة وجناحاً مكيفاً. تشمل الفئات غرفاً مزدوجة وبسريرين وثلاثية وعائلية، مع…",
-      "En el número 147 de la calle Mohammed El Beqal, Hotel Oudaya & Spa anuncia tres estrellas y 166 habitaciones y suites climatizadas. Las categorías dobles,…"
+      "Hôtel Oudaya & Spa est un hôtel trois étoiles au 147 rue Mohammed El Beqal. Il annonce 166 chambres et suites climatisées, une piscine, un spa et des…",
+      "Hôtel Oudaya & Spa is a three-star hotel at 147 Rue Mohammed El Beqal. It lists 166 air-conditioned rooms and suites, a pool, spa, dining and meeting…",
+      "فندق وسبا أوداية فندق ثلاث نجوم في 147 زنقة محمد البقال. يعلن عن 166 غرفة وجناحًا بالتكييف ومسبح وسبا وخدمات الأكل والاجتماعات بالحي التجاري لجليز.",
+      "Hôtel Oudaya & Spa es un hotel de tres estrellas en 147 rue Mohammed El Beqal. Anuncia 166 habitaciones y suites climatizadas, piscina, spa, restauración…"
     ],
-    "reference": "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/"
+    "reference": "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/",
+    "editorialProfile": {
+      "about": [
+        "Hôtel Oudaya & Spa est un hôtel trois étoiles au 147 rue Mohammed El Beqal. Il annonce 166 chambres et suites climatisées, une piscine, un spa et des services de restauration et de réunion, dans le quartier commerçant de Guéliz.",
+        "Hôtel Oudaya & Spa is a three-star hotel at 147 Rue Mohammed El Beqal. It lists 166 air-conditioned rooms and suites, a pool, spa, dining and meeting services in Guéliz's commercial neighborhood.",
+        "فندق وسبا أوداية فندق ثلاث نجوم في 147 زنقة محمد البقال. يعلن عن 166 غرفة وجناحًا بالتكييف ومسبح وسبا وخدمات الأكل والاجتماعات بالحي التجاري لجليز.",
+        "Hôtel Oudaya & Spa es un hotel de tres estrellas en 147 rue Mohammed El Beqal. Anuncia 166 habitaciones y suites climatizadas, piscina, spa, restauración y reuniones en el barrio comercial de Guéliz."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et services",
+            "Accommodation and facilities",
+            "الغرف والخدمات",
+            "Habitaciones y servicios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Six catégories de chambres",
+                "Six room categories",
+                "ست فئات للغرف",
+                "Seis categorías de habitación"
+              ],
+              "text": [
+                "Les catégories publiées comprennent double, double supérieure, lits jumeaux, jumeaux supérieure, triple et familiale. Pour un séjour à plusieurs, indiquez le nombre de personnes et la configuration souhaitée des lits.",
+                "Published room categories include double, superior double, twin, superior twin, triple and family rooms. For a group or family stay, specify occupancy and preferred bed configuration.",
+                "تشمل الفئات المعلنة الغرف المزدوجة والمزدوجة الممتازة والتوأم والتوأم الممتازة والثلاثية والعائلية. للإقامة مع مجموعة أو عائلة حدد عدد الأشخاص وترتيب الأسرّة المطلوب.",
+                "Las categorías publicadas incluyen doble, doble superior, twin, twin superior, triple y familiar. Para una estancia de grupo o familia, indique ocupación y configuración de camas deseada."
+              ]
+            },
+            {
+              "title": [
+                "Piscine, spa et restaurant",
+                "Pool, spa and dining",
+                "المسبح والسبا والمطعم",
+                "Piscina, spa y restauración"
+              ],
+              "text": [
+                "L’hôtel dispose d’une piscine extérieure, d’un hammam et de prestations de massage et soins. Il présente également un restaurant près de la piscine, un buffet de petit-déjeuner et le service en chambre. Vérifiez les accès compris dans le séjour.",
+                "The hotel offers an outdoor pool, hammam, massage and wellness treatments, along with a poolside restaurant, breakfast buffet and room service. Check which access and meals are included in your stay.",
+                "يضم الفندق مسبحًا خارجيًا وحمامًا وخدمات تدليك وعناية، إلى جانب مطعم قرب المسبح وبوفيه إفطار وخدمة الغرف. تحقق من المرافق والوجبات المشمولة في الإقامة.",
+                "El hotel dispone de piscina exterior, hammam, masajes y tratamientos, además de restaurante junto a la piscina, desayuno buffet y servicio de habitaciones. Compruebe qué accesos y comidas incluye la estancia."
+              ]
+            },
+            {
+              "title": [
+                "Réunions professionnelles",
+                "Business meetings",
+                "الاجتماعات المهنية",
+                "Reuniones profesionales"
+              ],
+              "text": [
+                "L’établissement annonce une salle de réunion pour quarante personnes au maximum, avec écran, projecteur, sonorisation, tableau et Wi-Fi. Pour une réunion, précisez la configuration, les dates et les besoins en restauration lors de la demande.",
+                "The hotel advertises a meeting room for up to 40 people, with screen, projector, sound system, flipchart and Wi-Fi. For a meeting, specify layout, dates and catering needs when requesting a quote.",
+                "يعلن الفندق عن قاعة اجتماعات لغاية 40 شخصًا مع شاشة وجهاز عرض ونظام صوتي ولوح وواي فاي. للاجتماع حدد ترتيب القاعة والتواريخ واحتياجات الأكل عند طلب عرض السعر.",
+                "El establecimiento anuncia una sala de reuniones para hasta 40 personas, con pantalla, proyector, sonido, rotafolio y Wi-Fi. Para una reunión, indique distribución, fechas y necesidades de restauración al solicitar presupuesto."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Hôtel Oudaya & Spa est un hôtel trois étoiles au 147 rue Mohammed El Beqal. Il annonce 166 chambres et suites climatisées, une piscine, un spa et des services de restauration et de réunion, dans le quartier commerçant de Guéliz.",
+      "Hôtel Oudaya & Spa is a three-star hotel at 147 Rue Mohammed El Beqal. It lists 166 air-conditioned rooms and suites, a pool, spa, dining and meeting services in Guéliz's commercial neighborhood.",
+      "فندق وسبا أوداية فندق ثلاث نجوم في 147 زنقة محمد البقال. يعلن عن 166 غرفة وجناحًا بالتكييف ومسبح وسبا وخدمات الأكل والاجتماعات بالحي التجاري لجليز.",
+      "Hôtel Oudaya & Spa es un hotel de tres estrellas en 147 rue Mohammed El Beqal. Anuncia 166 habitaciones y suites climatizadas, piscina, spa, restauración y reuniones en el barrio comercial de Guéliz."
+    ]
   },
   {
     "name": "Galerie Tindouf",
@@ -6279,14 +6624,83 @@
         "Para adquirir una obra, contacta con la galería y confirma disponibilidad, procedencia y condiciones."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Fondée en 2007, la Galerie Tindouf présente au 22 boulevard Mohammed VI des œuvres d’art moderne et contemporain, ainsi que des objets d’art et pièces de…",
-      "Founded in 2007, Galerie Tindouf at 22 Boulevard Mohammed VI presents modern and contemporary works, alongside art objects and collectible pieces. Its…",
-      "تأسس رواق تندوف سنة 2007 في رقم 22 بشارع محمد السادس، ويعرض أعمالاً فنية حديثة ومعاصرة وقطعاً فنية قابلة للاقتناء. ومن الفنانين المغاربة والدوليين الذين…",
-      "Fundada en 2007, Galerie Tindouf, en el número 22 del bulevar Mohammed VI, presenta obras modernas y contemporáneas, objetos de arte y piezas de colección.…"
+      "Fondée en 2007, la Galerie Tindouf occupe le 22 boulevard Mohammed VI à Guéliz. Sous la direction artistique de Boubker Temli, elle présente des œuvres…",
+      "Founded in 2007, Galerie Tindouf is at 22 Boulevard Mohammed VI in Guéliz. Curated by Boubker Temli, it presents modern and contemporary works, art…",
+      "تأسست غاليري تندوف سنة 2007 وتقع في 22 شارع محمد السادس بجليز. بإشراف بوبكر تملي تعرض أعمالًا حديثة ومعاصرة وتحفًا فنية وقطعًا قابلة للاقتناء من أجيال…",
+      "Fundada en 2007, Galerie Tindouf se encuentra en 22 boulevard Mohammed VI, Guéliz. Bajo la curaduría de Boubker Temli, presenta obras modernas y…"
     ],
-    "reference": "https://galerietindouf.com/artists"
+    "reference": "https://galerietindouf.com/artists",
+    "editorialProfile": {
+      "about": [
+        "Fondée en 2007, la Galerie Tindouf occupe le 22 boulevard Mohammed VI à Guéliz. Sous la direction artistique de Boubker Temli, elle présente des œuvres modernes et contemporaines, des objets d’art et des pièces de collection issus de plusieurs générations d’artistes.",
+        "Founded in 2007, Galerie Tindouf is at 22 Boulevard Mohammed VI in Guéliz. Curated by Boubker Temli, it presents modern and contemporary works, art objects and collectible pieces by several generations of artists.",
+        "تأسست غاليري تندوف سنة 2007 وتقع في 22 شارع محمد السادس بجليز. بإشراف بوبكر تملي تعرض أعمالًا حديثة ومعاصرة وتحفًا فنية وقطعًا قابلة للاقتناء من أجيال مختلفة من الفنانين.",
+        "Fundada en 2007, Galerie Tindouf se encuentra en 22 boulevard Mohammed VI, Guéliz. Bajo la curaduría de Boubker Temli, presenta obras modernas y contemporáneas, objetos de arte y piezas de colección de varias generaciones de artistas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Artistes et visites",
+            "Artists and visits",
+            "الفنانون والزيارة",
+            "Artistas y visitas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Création moderne et contemporaine",
+                "Modern and contemporary art",
+                "الفن الحديث والمعاصر",
+                "Arte moderno y contemporáneo"
+              ],
+              "text": [
+                "Le site de la galerie présente notamment des artistes tels que Lalla Essaydi, Tahar Ben Jelloun, Claudio Bravo et Abdelmalek Berhiss. Une présence dans les archives ne signifie pas que les œuvres de chaque artiste sont exposées en permanence.",
+                "The gallery website features artists including Lalla Essaydi, Tahar Ben Jelloun, Claudio Bravo and Abdelmalek Berhiss. Inclusion in the archive does not mean every artist's work is on permanent display.",
+                "يعرض موقع الغاليري فنانين من بينهم للا السعدي والطاهر بن جلون وكلاوديو برافو وعبد المالك برهيس. الوجود في الأرشيف لا يعني عرض أعمال كل فنان بشكل دائم.",
+                "La web de la galería presenta a artistas como Lalla Essaydi, Tahar Ben Jelloun, Claudio Bravo y Abdelmalek Berhiss. La presencia en el archivo no significa que todas sus obras estén en exposición permanente."
+              ]
+            },
+            {
+              "title": [
+                "Expositions et acquisition",
+                "Exhibitions and collecting",
+                "المعارض والاقتناء",
+                "Exposiciones y adquisición"
+              ],
+              "text": [
+                "Outre les expositions de peinture et de photographie, la maison présente des objets d’art et pièces de collection. Pour une acquisition, demandez la disponibilité, les dimensions, le support et les renseignements de provenance de l’œuvre précise.",
+                "Alongside painting and photography exhibitions, the gallery presents art objects and collectible pieces. For an acquisition, ask about availability, dimensions, materials and provenance details for the specific work.",
+                "إلى جانب معارض الرسم والتصوير تعرض الدار تحفًا وقطعًا للاقتناء. لاقتناء عمل اسأل عن توفره والمقاسات والخامة ومعلومات الأصل الخاصة به.",
+                "Además de exposiciones de pintura y fotografía, la galería presenta objetos de arte y piezas de colección. Para adquirir una obra, consulte disponibilidad, dimensiones, soporte y procedencia."
+              ]
+            },
+            {
+              "title": [
+                "Horaires",
+                "Hours",
+                "التوقيت",
+                "Horario"
+              ],
+              "text": [
+                "La galerie annonce une ouverture du lundi au samedi de 9 h à midi et de 14 h 30 à 19 h. Les dates d’exposition peuvent avoir des horaires particuliers ; confirmez la programmation en cours avant de vous déplacer.",
+                "The gallery lists hours Monday–Saturday 9 AM–noon and 2:30–7 PM. Individual exhibitions may have special hours; confirm the current program before going.",
+                "تعلن الغاليري فتحها من الاثنين إلى السبت 09:00–12:00 و14:30–19:00. قد تكون للمعارض مواقيت خاصة؛ تحقق من البرنامج الحالي قبل التنقل.",
+                "La galería anuncia horario de lunes a sábado 09:00–12:00 y 14:30–19:00. Algunas exposiciones pueden tener horarios especiales; confirme la programación actual antes de acudir."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Fondée en 2007, la Galerie Tindouf occupe le 22 boulevard Mohammed VI à Guéliz. Sous la direction artistique de Boubker Temli, elle présente des œuvres modernes et contemporaines, des objets d’art et des pièces de collection issus de plusieurs générations d’artistes.",
+      "Founded in 2007, Galerie Tindouf is at 22 Boulevard Mohammed VI in Guéliz. Curated by Boubker Temli, it presents modern and contemporary works, art objects and collectible pieces by several generations of artists.",
+      "تأسست غاليري تندوف سنة 2007 وتقع في 22 شارع محمد السادس بجليز. بإشراف بوبكر تملي تعرض أعمالًا حديثة ومعاصرة وتحفًا فنية وقطعًا قابلة للاقتناء من أجيال مختلفة من الفنانين.",
+      "Fundada en 2007, Galerie Tindouf se encuentra en 22 boulevard Mohammed VI, Guéliz. Bajo la curaduría de Boubker Temli, presenta obras modernas y contemporáneas, objetos de arte y piezas de colección de varias generaciones de artistas."
+    ]
   },
   {
     "name": "Massinart Marrakech",
@@ -6333,14 +6747,83 @@
         "El horario de Marrakech es específico: lunes solo por la tarde y horario partido de martes a sábado. Su WhatsApp es distinto del servicio de atención central."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Massinart possède un showroom au 23 boulevard Abdelkrim Khattabi, en face de la bibliothèque universitaire. Spécialisée dans la décoration murale,…",
-      "Massinart has a showroom at 23 Boulevard Abdelkrim Khattabi, opposite the university library. Its wall-art range includes canvas prints and original works…",
-      "تتوفر ماسين آرت على صالة عرض في رقم 23 بشارع عبد الكريم الخطابي أمام المكتبة الجامعية. تتخصص العلامة في الديكور الجداري، وتقدم مطبوعات على القماش وأعمالاً…",
-      "Massinart tiene un showroom en el número 23 del bulevar Abdelkrim Khattabi, frente a la biblioteca universitaria. Especializada en decoración mural, ofrece…"
+      "Le showroom Massinart de Marrakech se trouve au 23 boulevard Abdelkrim Khattabi. Il présente des créations murales pour intérieurs privés et…",
+      "Massinart's Marrakech showroom is at 23 Boulevard Abdelkrim Khattabi. It presents wall art for homes and professional spaces, including canvas prints and…",
+      "تقع صالة عرض ماسينارت مراكش في 23 شارع عبد الكريم الخطابي. تعرض أعمالًا جدارية للمنازل والفضاءات المهنية، منها مطبوعات على القماش وأعمال أصلية. تجمع بين…",
+      "El showroom de Massinart Marrakech está en 23 boulevard Abdelkrim Khattabi. Presenta arte mural para viviendas y espacios profesionales, incluidas…"
     ],
-    "reference": "https://massinart.ma/blogs/astuces-decoration-maroc/visitez-notre-showroom-massinart-a-marrakech"
+    "reference": "https://massinart.ma/blogs/astuces-decoration-maroc/visitez-notre-showroom-massinart-a-marrakech",
+    "editorialProfile": {
+      "about": [
+        "Le showroom Massinart de Marrakech se trouve au 23 boulevard Abdelkrim Khattabi. Il présente des créations murales pour intérieurs privés et professionnels, dont reproductions imprimées sur toile et œuvres originales. Le showroom associe exposition physique et catalogue numérique.",
+        "Massinart's Marrakech showroom is at 23 Boulevard Abdelkrim Khattabi. It presents wall art for homes and professional spaces, including canvas prints and original works. The showroom combines a physical display with a digital catalog.",
+        "تقع صالة عرض ماسينارت مراكش في 23 شارع عبد الكريم الخطابي. تعرض أعمالًا جدارية للمنازل والفضاءات المهنية، منها مطبوعات على القماش وأعمال أصلية. تجمع بين العرض داخل المحل والكتالوج الرقمي.",
+        "El showroom de Massinart Marrakech está en 23 boulevard Abdelkrim Khattabi. Presenta arte mural para viviendas y espacios profesionales, incluidas impresiones sobre lienzo y obras originales. Combina una exposición física y catálogo digital."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Collections et décoration",
+            "Collections and decor",
+            "المجموعات والديكور",
+            "Colecciones y decoración"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Tableaux et finitions",
+                "Wall art and finishes",
+                "اللوحات والتشطيب",
+                "Cuadros y acabados"
+              ],
+              "text": [
+                "Les créations peuvent être recherchées par thème, format et finition. La marque distingue les œuvres originales des impressions décoratives ; demandez le support et le type exact de l’œuvre souhaitée avant de choisir.",
+                "The catalog can be browsed by theme, size and finish. The brand distinguishes original artworks from decorative prints; ask about the exact work type and material before selecting.",
+                "يمكن البحث عن الأعمال حسب الموضوع والمقاس والتشطيب. تميز العلامة الأعمال الأصلية عن المطبوعات الزخرفية؛ اسأل عن نوع العمل والخامة قبل الاختيار.",
+                "El catálogo permite buscar por tema, tamaño y acabado. La marca distingue obras originales e impresiones decorativas; consulte el tipo exacto de obra y soporte antes de elegir."
+              ]
+            },
+            {
+              "title": [
+                "Projets d’aménagement",
+                "Interior projects",
+                "مشاريع الديكور",
+                "Proyectos de decoración"
+              ],
+              "text": [
+                "Un écran de consultation permet de parcourir davantage de références que celles présentées sur les murs. Pour un intérieur, une photo et les dimensions du mur peuvent aider à préciser le format, la palette et les associations de tableaux.",
+                "A digital display lets visitors browse more designs than those physically on the walls. For an interior project, photos and wall dimensions can help define size, palette and combinations of pieces.",
+                "تتيح شاشة الاستشارة تصفح خيارات أكثر من المعروضة على الجدران. لمشروع داخلي تساعد صور الجدار ومقاساته في تحديد الحجم والألوان وتنسيق اللوحات.",
+                "Una pantalla de consulta permite explorar más referencias que las expuestas físicamente. Para un proyecto de interiorismo, las fotos y medidas de pared ayudan a definir tamaño, gama cromática y combinaciones de cuadros."
+              ]
+            },
+            {
+              "title": [
+                "Horaires du showroom",
+                "Showroom hours",
+                "توقيت صالة العرض",
+                "Horario del showroom"
+              ],
+              "text": [
+                "Lundi 14 h 30–18 h 30 ; mardi–vendredi 10 h–13 h 30 et 15 h–18 h 30 ; samedi 10 h 30–13 h 30 et 15 h–18 h 30. Fermé dimanche. Le contact WhatsApp du showroom est distinct du service client central.",
+                "Monday 2:30–6:30 PM; Tuesday–Friday 10 AM–1:30 PM and 3–6:30 PM; Saturday 10:30 AM–1:30 PM and 3–6:30 PM. Closed Sunday. The showroom WhatsApp is separate from central customer support.",
+                "الاثنين 14:30–18:30؛ الثلاثاء إلى الجمعة 10:00–13:30 و15:00–18:30؛ السبت 10:30–13:30 و15:00–18:30. الأحد مغلق. واتساب صالة العرض مستقل عن خدمة الزبناء المركزية.",
+                "Lunes 14:30–18:30; martes a viernes 10:00–13:30 y 15:00–18:30; sábado 10:30–13:30 y 15:00–18:30. Cerrado domingo. El WhatsApp del showroom es distinto de atención al cliente central."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le showroom Massinart de Marrakech se trouve au 23 boulevard Abdelkrim Khattabi. Il présente des créations murales pour intérieurs privés et professionnels, dont reproductions imprimées sur toile et œuvres originales. Le showroom associe exposition physique et catalogue numérique.",
+      "Massinart's Marrakech showroom is at 23 Boulevard Abdelkrim Khattabi. It presents wall art for homes and professional spaces, including canvas prints and original works. The showroom combines a physical display with a digital catalog.",
+      "تقع صالة عرض ماسينارت مراكش في 23 شارع عبد الكريم الخطابي. تعرض أعمالًا جدارية للمنازل والفضاءات المهنية، منها مطبوعات على القماش وأعمال أصلية. تجمع بين العرض داخل المحل والكتالوج الرقمي.",
+      "El showroom de Massinart Marrakech está en 23 boulevard Abdelkrim Khattabi. Presenta arte mural para viviendas y espacios profesionales, incluidas impresiones sobre lienzo y obras originales. Combina una exposición física y catálogo digital."
+    ]
   },
   {
     "name": "Conseil Régional du Tourisme Marrakech-Safi",
@@ -6387,14 +6870,83 @@
         "La dirección corresponde a las oficinas del CRT en 42 Rue Cadi Ayad. El horario de contacto publicado es de lunes a viernes de 9 a 16 h; llama antes de acudir personalmente."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Conseil Régional du Tourisme Marrakech-Safi (CRT) assure la promotion de la destination et édite le portail officiel Visit Marrakech. Ses bureaux se…",
-      "The Marrakech-Safi Regional Tourism Council (CRT) promotes the destination and operates the official Visit Marrakech portal. Its offices are at 42 Rue Cadi…",
-      "يتولى المجلس الجهوي للسياحة بمراكش آسفي الترويج للوجهة ويشرف على بوابة Visit Marrakech الرسمية. تقع مكاتبه في رقم 42 بشارع القاضي عياض في جيليز. يقدم المجلس…",
-      "El Consejo Regional de Turismo de Marrakech-Safi (CRT) promociona el destino y gestiona el portal oficial Visit Marrakech. Sus oficinas están en el número…"
+      "Le Conseil régional du tourisme Marrakech-Safi (CRT) est l’organisme de promotion touristique de la destination qui gère le portail Visit Marrakech. Son…",
+      "The Marrakech-Safi Regional Tourism Council (CRT) is the destination promotion organization operating Visit Marrakech. Its Guéliz office is at 42 Rue Cadi…",
+      "المجلس الجهوي للسياحة مراكش آسفي هو هيئة الترويج السياحي للوجهة التي تدير منصة فيزيت مراكش. يقع مكتبه بجليز في 42 زنقة القاضي عياض الشقة 4، ويوجه أنشطته…",
+      "El Consejo Regional de Turismo Marrakech-Safi (CRT) es el organismo de promoción del destino que gestiona Visit Marrakech. Su oficina de Guéliz está en 42…"
     ],
-    "reference": "https://pro.visitmarrakech.com/qui-sommes-nous/contactez-nous/"
+    "reference": "https://pro.visitmarrakech.com/qui-sommes-nous/contactez-nous/",
+    "editorialProfile": {
+      "about": [
+        "Le Conseil régional du tourisme Marrakech-Safi (CRT) est l’organisme de promotion touristique de la destination qui gère le portail Visit Marrakech. Son bureau de Guéliz est au 42 rue Cadi Ayad, appartement 4 ; ses activités s’adressent à la fois aux visiteurs et aux professionnels de la région.",
+        "The Marrakech-Safi Regional Tourism Council (CRT) is the destination promotion organization operating Visit Marrakech. Its Guéliz office is at 42 Rue Cadi Ayad, apartment 4, and its services address both visitors and tourism professionals in the region.",
+        "المجلس الجهوي للسياحة مراكش آسفي هو هيئة الترويج السياحي للوجهة التي تدير منصة فيزيت مراكش. يقع مكتبه بجليز في 42 زنقة القاضي عياض الشقة 4، ويوجه أنشطته للزوار والمهنيين بالجهة.",
+        "El Consejo Regional de Turismo Marrakech-Safi (CRT) es el organismo de promoción del destino que gestiona Visit Marrakech. Su oficina de Guéliz está en 42 rue Cadi Ayad, apartamento 4, y atiende tanto a visitantes como a profesionales de la región."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Informations et services",
+            "Information and services",
+            "المعلومات والخدمات",
+            "Información y servicios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Informations aux visiteurs",
+                "Visitor information",
+                "معلومات الزوار",
+                "Información para visitantes"
+              ],
+              "text": [
+                "Le portail propose des cartes et plans, informations pratiques sur les transports, idées de visites, agenda et publications touristiques. Pour une question spécifique à la région, le CRT dispose d’un contact téléphonique et d’un formulaire officiel.",
+                "The portal offers maps, practical transportation information, ideas for visiting the region, event listings and tourism publications. For a regional inquiry, the CRT provides phone and official contact-form options.",
+                "توفر المنصة خرائط ومعلومات عملية عن النقل وأفكار الزيارات والأجندة والمنشورات السياحية. للاستفسارات المتعلقة بالجهة يقدم المجلس الهاتف واستمارة التواصل الرسمية.",
+                "El portal ofrece planos, información práctica de transporte, ideas de visita, agenda y publicaciones turísticas. Para consultas regionales, el CRT dispone de teléfono y formulario oficial de contacto."
+              ]
+            },
+            {
+              "title": [
+                "Professionnels et événements",
+                "Professionals and events",
+                "المهنيون والفعاليات",
+                "Profesionales y eventos"
+              ],
+              "text": [
+                "Le CRT dispose d’un espace professionnel et d’un service MICE pour le tourisme d’affaires, les congrès et événements. Les structures recevant du public peuvent également demander des brochures en nombre en précisant leur organisme, les titres et les quantités.",
+                "The CRT operates a professional area and MICE service for business tourism, conventions and events. Organizations serving the public can also request bulk brochures by specifying their organization, publication titles and quantities.",
+                "يتوفر المجلس على فضاء مهني وخدمة لسياحة الأعمال والمؤتمرات والفعاليات. ويمكن للمؤسسات المستقبلة للجمهور طلب كميات من المطويات مع تحديد الجهة والعناوين والكميات المطلوبة.",
+                "El CRT cuenta con un área profesional y servicio MICE para turismo de negocios, congresos y eventos. Las organizaciones que atienden al público pueden solicitar folletos en cantidad indicando entidad, títulos y cantidades."
+              ]
+            },
+            {
+              "title": [
+                "Accès au bureau",
+                "Office access",
+                "موقع المكتب",
+                "Acceso a la oficina"
+              ],
+              "text": [
+                "Le bureau est situé au 42 rue Cadi Ayad, appartement 4. Les horaires de contact publiés sont du lundi au vendredi de 9 h à 16 h. Pour une visite au bureau, précisez votre demande et confirmez les modalités d’accueil au préalable.",
+                "The office is at 42 Rue Cadi Ayad, apartment 4. Published contact hours are Monday–Friday 9 AM–4 PM. For an office visit, specify your request and confirm reception arrangements beforehand.",
+                "يقع المكتب في 42 زنقة القاضي عياض الشقة 4. توقيت التواصل المعلن من الاثنين إلى الجمعة 09:00–16:00. للزيارة حدد طلبك وتحقق من ترتيبات الاستقبال مسبقًا.",
+                "La oficina está en 42 rue Cadi Ayad, apartamento 4. El horario de contacto publicado es lunes a viernes de 09:00 a 16:00. Para una visita, indique su consulta y confirme previamente las condiciones de atención."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Conseil régional du tourisme Marrakech-Safi (CRT) est l’organisme de promotion touristique de la destination qui gère le portail Visit Marrakech. Son bureau de Guéliz est au 42 rue Cadi Ayad, appartement 4 ; ses activités s’adressent à la fois aux visiteurs et aux professionnels de la région.",
+      "The Marrakech-Safi Regional Tourism Council (CRT) is the destination promotion organization operating Visit Marrakech. Its Guéliz office is at 42 Rue Cadi Ayad, apartment 4, and its services address both visitors and tourism professionals in the region.",
+      "المجلس الجهوي للسياحة مراكش آسفي هو هيئة الترويج السياحي للوجهة التي تدير منصة فيزيت مراكش. يقع مكتبه بجليز في 42 زنقة القاضي عياض الشقة 4، ويوجه أنشطته للزوار والمهنيين بالجهة.",
+      "El Consejo Regional de Turismo Marrakech-Safi (CRT) es el organismo de promoción del destino que gestiona Visit Marrakech. Su oficina de Guéliz está en 42 rue Cadi Ayad, apartamento 4, y atiende tanto a visitantes como a profesionales de la región."
+    ]
   },
   {
     "name": "Hôtel Toulousain",

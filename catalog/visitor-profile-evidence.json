@@ -3683,6 +3683,88 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No outdated dated exhibitions, availability or prices."
+    },
+    "hotel-toulousain": {
+      "sources": [
+        "https://www.hoteltoulousain.com/",
+        "https://book.octorate.com/octobook/site/reservation/index.xhtml?codice=994682"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Direct site has no readable text and booking engine unavailable; existing profile covers booking information from earlier verified sources. No new claims.",
+      "qualityEvidenceLimited": true
+    },
+    "conseil-regional-du-tourisme-marrakech-safi": {
+      "sources": [
+        "https://www.visitmarrakech.com/fr/nous-contacter",
+        "https://pro.visitmarrakech.com/qui-sommes-nous/contactez-nous/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Promotional tourism body is separate from Guéliz Marrakech; no implied affiliation or ability to guarantee support."
+    },
+    "massinart-marrakech": {
+      "sources": [
+        "https://massinart.ma/pages/nos-points-de-vente",
+        "https://massinart.ma/blogs/astuces-decoration-maroc/visitez-notre-showroom-massinart-a-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch-specific schedule verified, no prices or inventory claims."
+    },
+    "galerie-tindouf": {
+      "sources": [
+        "https://galerietindouf.com/",
+        "https://galerietindouf.com/artists"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Evergreen artists and gallery opening hours; no guarantee of current work or special-event timings."
+    },
+    "hotel-oudaya-spa": {
+      "sources": [
+        "https://www.oudayahotel-spa.com/",
+        "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Room categories and general facilities, no rates or guarantees."
+    },
+    "hotel-le-caspien": {
+      "sources": [
+        "https://www.lecaspien-hotel.com/fr",
+        "https://www.lecaspien-hotel.com/fr/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No rates, guarantees of occupancy or requested services."
+    },
+    "hotel-alkabir": {
+      "sources": [
+        "https://www.alkabirhotel.com/",
+        "https://www.alkabirhotel.com/contact"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No unverified exact room sizes, availability, tour or transfer claims."
+    },
+    "lily-billy": {
+      "sources": [
+        "https://lilybilly.ma/",
+        "https://lilybilly.ma/en/contact-us/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Hours conflicting, avoid prices, guarantees and marketing claims."
+    },
+    "cantine-mouton-noir": {
+      "sources": [
+        "https://moutonnoirmarrakech.ma/",
+        "https://moutonnoirmarrakech.ma/wp-content/uploads/2026/08/menu-printemps-2026.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers lack of reservations, timings, food examples and story; currently linked menu inaccessible. No speculative extra details.",
+      "qualityEvidenceLimited": true
+    },
+    "cinema-le-colisee": {
+      "sources": [
+        "https://www.lecolisee.ma/",
+        "https://www.lecolisee.ma/infos-pratiques"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No price copying, current program and ticket mode depend on screening, accessibility/parking unverified."
     }
   }
 }
