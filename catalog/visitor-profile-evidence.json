@@ -152,7 +152,10 @@
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Public roster and individual record differ on current duty period and phone. No routine opening hours or additional stable services established. Do not hardcode duty hours.",
+      "qualityEvidenceLimited": true
     },
     "pharmacie-du-gueliz": {
       "sources": [
@@ -210,10 +213,13 @@
     "clinique-gueliz": {
       "sources": [
         "https://clinique-gueliz.ma/",
-        "https://clinique-gueliz.ma/contacts/"
+        "https://clinique-gueliz.ma/contacts/",
+        "https://clinique-gueliz.ma/services/"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No waiting times, guarantee of specialist availability, fee or medical advice."
     },
     "clinique-ibn-tofail": {
       "sources": [
@@ -243,18 +249,28 @@
     },
     "davinci-dental-clinic": {
       "sources": [
-        "https://davincidental.ma/en/"
+        "https://davincidental.ma/en/",
+        "https://davincidental.ma/",
+        "https://davincidental.ma/specialites/",
+        "https://davincidental.ma/clinique/",
+        "https://davincidental.ma/radiologie/"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Contact page labels emergency call 24/7 but clinic normal hours differ; no guarantee of out-of-hours treatment."
     },
     "marrakech-dental-clinic": {
       "sources": [
         "https://www.marrakechdentalclinic.com/fr/",
-        "https://www.marrakechdentalclinic.com/fr/contact/53"
+        "https://www.marrakechdentalclinic.com/fr/contact/53",
+        "https://www.marrakechdentalclinic.com/",
+        "https://www.marrakechdentalclinic.com/fr/nos-specialites/44"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Same-day appointment is stated as aim, not guarantee; no prices or clinical advice."
     },
     "cabinet-dentaire-dr-hafca-moqadem": {
       "sources": [
@@ -4089,6 +4105,146 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No claims of project availability or licensing beyond own published portfolio."
+    },
+    "marroccia-beauty-salon": {
+      "sources": [
+        "https://marrocciabeautysalon.com/",
+        "https://marrocciabeautysalon.com/fr/coiffure-coloration-balayage-marrakech/",
+        "https://marrocciabeautysalon.com/fr/maquillage-mariee-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Home page hours 10–22; old About page 11–22:30 conflicts, so omit duplicated hours from narrative."
+    },
+    "metamorfose-marrakech": {
+      "sources": [
+        "https://www.metamorfosemarrakech.com/fr/hair-salon/",
+        "https://www.metamorfosemarrakech.com/nail-salon/",
+        "https://www.metamorfosemarrakech.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No price, treatment outcome or guaranteed mobile service."
+    },
+    "orelia-spa-beauty": {
+      "sources": [
+        "https://oreliaspamarrakech.com/",
+        "https://oreliaspamarrakech.com/le-spa/",
+        "https://oreliaspamarrakech.com/carte-des-soins/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Avoid volatile payment/deposit terms and outcome claims."
+    },
+    "zine-o-zine-salon-spa-marrakech": {
+      "sources": [
+        "https://zineozine.com/a-propos/",
+        "https://zineozine.com/nos-soins/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No treatments claims, prices or package promises."
+    },
+    "salon-chris": {
+      "sources": [
+        "https://www.chris.ma/",
+        "https://www.chris.ma/contact",
+        "https://www.chris.ma/coiffeur-coloriste-marrakech",
+        "https://www.chris.ma/salon-manucure-pedicure-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No claims of results, seasonal hours or prices."
+    },
+    "baan-thai-institut": {
+      "sources": [
+        "https://baanthai.ma/marrakech/",
+        "https://baanthai.ma/marrakech/massages-thailandais/",
+        "https://baanthai.ma/en/marrakesh/packages/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No health claims or prices; fifth floor confirmed on official site."
+    },
+    "some-slowconcept": {
+      "sources": [
+        "https://www.madein.city/marrakech/fr/places/some-concept-coffee-shop-xvrz05wfucdhjilnnn3oxit7/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Third-party confirms café and shop address, but primary source for current hours, offerings and workshops not established; hold.",
+      "qualityEvidenceLimited": true
+    },
+    "guy-hoquet": {
+      "sources": [
+        "https://maroc-marrakech.guy-hoquet.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not replicate inventory, rent, estimates or legal promises."
+    },
+    "celestia-invest": {
+      "sources": [
+        "https://www.celestiainvest.com/about-us",
+        "https://www.celestiainvest.com/contact-us",
+        "https://www.celestiainvest.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Office in Guéliz and registered office in Targa distinct. No property prices or tax/legal advice."
+    },
+    "carrefour-market-gourmet-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/carrefour/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/",
+        "https://carreedenshoppingcenter.ma/a-propos-de-nous/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No product availability, promotions or prices."
+    },
+    "carre-eden-shopping-center": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/",
+        "https://carreedenshoppingcenter.ma/a-propos-de-nous/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/",
+        "https://carreedenshoppingcenter.ma/parking/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Avoid claims of exact shop inventory and parking rates."
+    },
+    "marrakech-plaza": {
+      "sources": [
+        "https://www.defacto.com/en-ma/stores/marrakesh-gueliz-plaza-str-7843",
+        "https://risma.com/wp-content/uploads/2021/12/Note_dinformation_visee_par_lAMMC_1.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile adequately distinguishes mixed-use complex and individual store hours. No primary contemporary center-wide store directory.",
+      "qualityEvidenceLimited": true
+    },
+    "marche-couvert-central": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/",
+        "https://www.routard.com/fr/guide/afrique/maroc/marrakech/gueliz/marche-couvert-de-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Evidence confirms relocated market exists, but present exact access during proposed redevelopment is uncertain; do not imply reopening or add hours.",
+      "qualityEvidenceLimited": true
+    },
+    "la-trattoria": {
+      "sources": [
+        "https://www.latrattoriamarrakech.com/fr/",
+        "https://www.latrattoriamarrakech.com/fr/nos-menus/",
+        "https://www.latrattoriamarrakech.com/2026/06/la-trattoria-marrakech-50-years-of-italian-soul-in-the-heart-of-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No menu prices or seating guarantee."
+    },
+    "sahbi-sahbi": {
+      "sources": [
+        "https://www.sahbisahbi.com/",
+        "https://www.sahbisahbi.com/en/",
+        "https://www.studioko.fr/fr/project/63/8"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official site search confirms concept and hours; avoid invented dish availability or menu."
+    },
+    "amandine-el-beqal": {
+      "sources": [
+        "https://www.amandinemarrakech.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official site confirms shops, pastry/tea room, hours and phone. No detailed pastries or prices published."
     }
   }
 }
