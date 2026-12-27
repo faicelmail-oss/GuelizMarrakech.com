@@ -1198,7 +1198,9 @@
         31.6298452,
         -8.0166507
       ],
-      "geo": "Official FITLAB named Google map embed matches independent named map coordinates in Marocindex directions."
+      "geo": "Official FITLAB named Google map embed matches independent named map coordinates in Marocindex directions.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No live class timetable, opening schedule, membership/access conditions, coach qualifications or medical claims."
     },
     "elevate-cycle": {
       "sources": [
@@ -1212,7 +1214,9 @@
         31.6331192,
         -8.0149357
       ],
-      "geo": "Official site LocalBusiness latitude/longitude matches named My Guide venue at 191 Rue Mohammed el Beqal."
+      "geo": "Official site LocalBusiness latitude/longitude matches named My Guide venue at 191 Rue Mohammed el Beqal.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No current daily class time, fitness/medical outcome, prices, subscription terms, first-ride requirements."
     },
     "dandara-m-avenue": {
       "sources": [
@@ -1225,53 +1229,74 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "M Avenue official tenant listing and franchise operator NDJS location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront."
+      "geo": "M Avenue official tenant listing and franchise operator NDJS location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No listing-specific inventory/details. Hold expanded draft.",
+      "qualityEvidenceLimited": true
     },
     "envie-shoes-m-avenue": {
       "sources": [
         "https://m-avenue.ma/en/shopping-lifestyle/envie-shoes/",
         "https://fr.linkedin.com/posts/vogue-retail-group_vogueretailgroup-envie-retailmorocco-activity-7417949259095785472-PvVS",
-        "https://www.vogueretailshop.ma/nos-magasins/"
+        "https://www.vogueretailshop.ma/nos-magasins/",
+        "https://www.linkedin.com/posts/othmane-hanafi-16263b31_newopening-mavenue-leasing-activity-7414996637187502080-1VmK"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant page and Vogue Retail Group opening corroborate branch. Shared verified M Avenue complex location, not surveyed entrance."
+      "geo": "Official M Avenue tenant page and Vogue Retail Group opening corroborate branch. Shared verified M Avenue complex location, not surveyed entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No local shoe sizes, fitting service, stock, contact or official specific hours. Hold expanded draft.",
+      "qualityEvidenceLimited": true
     },
     "la-rotonde-marrakech": {
       "sources": [
         "https://larotondemarrakech.com/",
         "https://brasserielarotondemarrakech.com/",
         "https://ousortir.ma/lieu/la-rotonde-marrakech/",
-        "https://maps.app.goo.gl/xJTQRGmcUk4YD3af7"
+        "https://maps.app.goo.gl/xJTQRGmcUk4YD3af7",
+        "https://www.brasserielarotondemarrakech.com/",
+        "https://lumentables.com/restaurants/marrakech/la-rotonde?lang=fr",
+        "https://www.larotondemarrakech.com/carte.html"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6314968,
         -8.0168636
       ],
-      "geo": "Operator's maps.app.goo.gl link resolves to named La Rotonde Marrakech Google Place (explicit 3d/4d coordinates); agrees with OuSortir listing."
+      "geo": "Operator's maps.app.goo.gl link resolves to named La Rotonde Marrakech Google Place (explicit 3d/4d coordinates); agrees with OuSortir listing.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No alcoholic cocktail, weekend hours, dietary guarantee or extensive menu claims. Separate domains conflict."
     },
     "librairie-al-assil": {
       "sources": [
         "https://librairiealassil.ma/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7/",
-        "https://www.findglocal.com/MA/Marrakesh/1752563074800728/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%8A%D9%84"
+        "https://www.findglocal.com/MA/Marrakesh/1752563074800728/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%8A%D9%84",
+        "https://librairiealassil.ma/",
+        "https://librairiealassil.ma/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/",
+        "https://www.telecontact.ma/annonceur/librairie-alassil/3176458/marrakech.php"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official exact street and building corroborated; no surveyed pin relied on."
+      "geo": "Official exact street and building corroborated; no surveyed pin relied on.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No official current physical hours, stock, ISBN request SLA, delivery or imported books guarantee."
     },
     "elmalhi-fleurs": {
       "sources": [
         "https://www.elmalhifleursmarrakech.com/",
         "https://www.elmalhifleursmarrakech.com/contact/",
-        "https://www.globuya.com/MA/Marrakesh/106618288232699/El-malhi-fleur"
+        "https://www.globuya.com/MA/Marrakesh/106618288232699/El-malhi-fleur",
+        "https://elmalhifleursmarrakech.com/",
+        "https://www.elmalhifleursmarrakech.com/boutique/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official flower market address corroborated by public business page; route origin coordinates not a confirmed storefront pin."
+      "geo": "Official flower market address corroborated by public business page; route origin coordinates not a confirmed storefront pin.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No delivery/promptness/personalized fulfillment promise; address and hours discrepancy needs direct confirmation."
     },
     "women-secret-m-avenue": {
       "sources": [
@@ -1284,20 +1309,27 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront."
+      "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch-specific fittings, maternity, swim stock, hours or contact. No expanded draft.",
+      "qualityEvidenceLimited": true
     },
     "gerard-darel-m-avenue": {
       "sources": [
         "https://m-avenue.ma/shopping-lifestyle/gerard-darel/",
         "https://variations.ma/",
-        "https://annoncelegale.flasheconomie.com/variations-sarl-au/"
+        "https://annoncelegale.flasheconomie.com/variations-sarl-au/",
+        "https://variations.ma/collection/collection-automne-hiver-2023-2024/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront."
+      "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "L76 from older operator post not necessarily unchanged; no local fitting/tailoring, stock or product coverage beyond tenant. Hold expanded draft.",
+      "qualityEvidenceLimited": true
     },
     "united-colors-of-benetton-kids-m-avenue": {
       "sources": [
@@ -1309,85 +1341,115 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront."
+      "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Need kids-only local format evidence and actual branch assortment/hours/contact. No generic catalogue extrapolation.",
+      "qualityEvidenceLimited": true
     },
     "studio-23-barbershop-gueliz": {
       "sources": [
         "https://www.studio23marrakech.com/contact",
         "https://ayra-app.com/salon/studio-23-barbershop-gueliz/",
-        "https://linktr.ee/studio23marrakech"
+        "https://linktr.ee/studio23marrakech",
+        "https://www.studio23marrakech.com/",
+        "https://www.studio23marrakech.com/nos-prix",
+        "https://linktr.ee/Studio23marrakech"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official Guéliz branch and matching phone; independent directory gives precise Plus Code. No surveyed lat/lon due source map unavailable."
+      "geo": "Official Guéliz branch and matching phone; independent directory gives precise Plus Code. No surveyed lat/lon due source map unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No exact street verified from direct official text; keep existing identity, no dental whitening, hotel/on-site service, commercial or hours promise.",
+      "qualityEvidenceLimited": true
     },
     "nouamane-barbershop-gueliz": {
       "sources": [
         "https://barbershopgueliz.com/",
         "https://klip.ma/fr/shop/nouamane-barbershop-marrakech",
-        "https://www.google.com/maps/search/?api=1&query=Nouamane+Barbershop+Marrakech&query_place_id=ChIJ0bQ2Vvbvrw0RfZL2_d9TATk"
+        "https://www.google.com/maps/search/?api=1&query=Nouamane+Barbershop+Marrakech&query_place_id=ChIJ0bQ2Vvbvrw0RfZL2_d9TATk",
+        "https://coiffeur.ma/salon/nouamane-coiffure-marrakech"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6356738,
         -8.0116776
       ],
-      "geo": "Official linked Google place Nouamane and corroborated contact, independent Klip exact directions coordinates (named point)."
+      "geo": "Official linked Google place Nouamane and corroborated contact, independent Klip exact directions coordinates (named point).",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Merge/alias if separate data records exist, do not create another. No treatment results, price."
     },
     "hba-studio": {
       "sources": [
         "https://hbastudio.ma/contact-architecte-marrakech/",
         "https://hbastudio.ma/studio-architecture-marrakech/",
-        "https://www.telecontact.ma/annonceur/hba-studio/9051324/marrakech.php"
+        "https://www.telecontact.ma/annonceur/hba-studio/9051324/marrakech.php",
+        "https://hbastudio.ma/services-architecture-marrakech/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official building/floor and matching professional registry. No verified point."
+      "geo": "Official building/floor and matching professional registry. No verified point.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No delivery, permit approval, timeframe, fees, engineering or completed project guarantees."
     },
     "archimath": {
       "sources": [
         "https://archimath.com/",
         "https://www.findinmarrakech.com/architectes/archimath",
-        "https://www.goafricaonline.com/ma/589351-archimath-architectes-marrakech-maroc"
+        "https://www.goafricaonline.com/ma/589351-archimath-architectes-marrakech-maroc",
+        "https://archimath.com/cmg-hotel/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official 7 rue Liberté address and exact contacts corroborated, distinctly named practice from AtelierKEL at same street address; no surveyed pin."
+      "geo": "Official 7 rue Liberté address and exact contacts corroborated, distinctly named practice from AtelierKEL at same street address; no surveyed pin.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No contracts, authorization or exclusive project credit, hours or project completion beyond official named realizations. Specific historic project URL returned 404; not exposed as direct visitor link."
     },
     "cafe-chez-rania": {
       "sources": [
         "https://sam.ma/restaurant/chez-rania-marrakech",
         "https://www.tripadvisor.fr/Restaurant_Review-g293734-d8833698-Reviews-Chez_rania-Marrakech_Marrakech_Safi.html",
         "https://mapcarta.com/fr/N14203640201",
-        "https://restaurantguru.com/Chez-Rania-Marrakesh"
+        "https://restaurantguru.com/Chez-Rania-Marrakesh",
+        "https://sam.ma/restaurant/chez-rania-marrakech/menu",
+        "https://lumentables.com/restaurants/marrakech/chez-rania"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.63759,
         -8.01292
       ],
-      "geo": "Named OpenStreetMap node 14203640201 via Mapcarta; recent restaurant sources confirm exact street and phone."
+      "geo": "Named OpenStreetMap node 14203640201 via Mapcarta; recent restaurant sources confirm exact street and phone.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No official menu or social content retrieved; don't treat SAM as official. Hold elaborate editorial draft.",
+      "qualityEvidenceLimited": true
     },
     "dai-marrakech": {
       "sources": [
         "https://www.dairestaurants.com/",
         "https://www.dairestaurants.com/contact",
         "https://www.dairestaurants.com/fr/menu",
-        "https://www.tripadvisor.com/Restaurant_Review-g293734-d28673523-Reviews-Dai_Marrakech-Marrakech_Marrakech_Safi.html"
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d28673523-Reviews-Dai_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://www.dairestaurants.com/fr/contact",
+        "https://www.dairestaurants.com/reservation"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Exact address supported by operator and independent restaurant listing."
+      "geo": "Exact address supported by operator and independent restaurant listing.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Lunch widget differs from published evening hours; no music schedule, alcohol or dietary claims inferred."
     },
     "walida-kitchen": {
       "sources": [
         "https://walidakitchen.com/fr/index.html",
         "https://walidakitchen.com/en/legal-notice.html",
-        "https://sam.ma/restaurant/walida-kitchen-marrakech"
+        "https://sam.ma/restaurant/walida-kitchen-marrakech",
+        "https://walidakitchen.com/en/menu.html"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Operator and SAM independently corroborate 4 rue Rahal Ben Ahmed and phone."
+      "geo": "Operator and SAM independently corroborate 4 rue Rahal Ben Ahmed and phone.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No breakfast or Sunday guarantee, no dietary certification, prices or entire menu."
     },
     "flou-by-shadia-gueliz": {
       "sources": [
@@ -1400,21 +1462,26 @@
         31.6366,
         -8.0158
       ],
-      "geo": "Official branch directions coordinates, phone and building identity corroborated."
+      "geo": "Official branch directions coordinates, phone and building identity corroborated.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No stock/availability, hours, specific pricing."
     },
     "atelier-44-gueliz": {
       "sources": [
         "https://www.atelier44-marrakech.com/boutiques",
         "https://www.best-shopping-marrakech.com/shop/atelier-44/",
         "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/atelier-44-marrakech-gueliz?to=place.ChIJ2XFvd8Tvrw0RZMop5RuEVw0",
-        "https://ousortir.ma/lieu/atelier-44/"
+        "https://ousortir.ma/lieu/atelier-44/",
+        "https://www.atelier44-marrakech.com/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6351334,
         -8.0108367
       ],
-      "geo": "Independent named map destination and exact address corroborated."
+      "geo": "Independent named map destination and exact address corroborated.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Beauty institute mentioned in older/third-party coverage, not current official offering; omit pending verification."
     },
     "m-pat-coiffure-gueliz": {
       "sources": [
@@ -1425,7 +1492,9 @@
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Operator and listing corroborate Rue Errouda, landmark and schedule."
+      "geo": "Operator and listing corroborate Rue Errouda, landmark and schedule.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No extension/appointment stock promises, use branch hours over mismatching directories."
     },
     "the-quick-laundry-marrakech": {
       "sources": [
