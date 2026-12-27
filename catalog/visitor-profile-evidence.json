@@ -79,7 +79,12 @@
     "elmalhi-fleurs",
     "women-secret-m-avenue",
     "gerard-darel-m-avenue",
-    "united-colors-of-benetton-kids-m-avenue"
+    "united-colors-of-benetton-kids-m-avenue",
+    "studio-23-barbershop-gueliz",
+    "nouamane-barbershop-gueliz",
+    "hba-studio",
+    "archimath",
+    "cafe-chez-rania"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1260,6 +1265,63 @@
         -8.0167539
       ],
       "geo": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront."
+    },
+    "studio-23-barbershop-gueliz": {
+      "sources": [
+        "https://www.studio23marrakech.com/contact",
+        "https://ayra-app.com/salon/studio-23-barbershop-gueliz/",
+        "https://linktr.ee/studio23marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official Guéliz branch and matching phone; independent directory gives precise Plus Code. No surveyed lat/lon due source map unavailable."
+    },
+    "nouamane-barbershop-gueliz": {
+      "sources": [
+        "https://barbershopgueliz.com/",
+        "https://klip.ma/fr/shop/nouamane-barbershop-marrakech",
+        "https://www.google.com/maps/search/?api=1&query=Nouamane+Barbershop+Marrakech&query_place_id=ChIJ0bQ2Vvbvrw0RfZL2_d9TATk"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6356738,
+        -8.0116776
+      ],
+      "geo": "Official linked Google place Nouamane and corroborated contact, independent Klip exact directions coordinates (named point)."
+    },
+    "hba-studio": {
+      "sources": [
+        "https://hbastudio.ma/contact-architecte-marrakech/",
+        "https://hbastudio.ma/studio-architecture-marrakech/",
+        "https://www.telecontact.ma/annonceur/hba-studio/9051324/marrakech.php"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official building/floor and matching professional registry. No verified point."
+    },
+    "archimath": {
+      "sources": [
+        "https://archimath.com/",
+        "https://www.findinmarrakech.com/architectes/archimath",
+        "https://www.goafricaonline.com/ma/589351-archimath-architectes-marrakech-maroc"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Official 7 rue Liberté address and exact contacts corroborated, distinctly named practice from AtelierKEL at same street address; no surveyed pin."
+    },
+    "cafe-chez-rania": {
+      "sources": [
+        "https://sam.ma/restaurant/chez-rania-marrakech",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d8833698-Reviews-Chez_rania-Marrakech_Marrakech_Safi.html",
+        "https://mapcarta.com/fr/N14203640201",
+        "https://restaurantguru.com/Chez-Rania-Marrakesh"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63759,
+        -8.01292
+      ],
+      "geo": "Named OpenStreetMap node 14203640201 via Mapcarta; recent restaurant sources confirm exact street and phone."
     }
   }
 }

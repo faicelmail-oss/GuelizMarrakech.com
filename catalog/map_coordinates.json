@@ -1827,5 +1827,21 @@
     ],
     "source": "Official M Avenue tenant and operator location corroboration; shared verified M Avenue complex coordinate, not surveyed storefront.",
     "verifiedDate": "2026-12-27"
+  },
+  "Nouamane Barbershop Guéliz": {
+    "coordinates": [
+      31.6356738,
+      -8.0116776
+    ],
+    "source": "Official linked Google place Nouamane and corroborated contact, independent Klip exact directions coordinates (named point).",
+    "verifiedDate": "2026-12-27"
+  },
+  "Café Chez Rania": {
+    "coordinates": [
+      31.63759,
+      -8.01292
+    ],
+    "source": "Named OpenStreetMap node 14203640201 via Mapcarta; recent restaurant sources confirm exact street and phone.",
+    "verifiedDate": "2026-12-27"
   }
 }
