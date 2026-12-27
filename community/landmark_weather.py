@@ -6,7 +6,7 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.parse import urlsplit
 URL='https://aviationweather.gov/api/data/metar?ids=GMMX&format=json'
 SOURCE='https://aviationweather.gov/data/metar/?id=GMMX'
-REFRESH=300
+REFRESH=600
 MAX_AGE=7200
 SCHEMA="""CREATE TABLE IF NOT EXISTS landmark_weather_cache (id integer PRIMARY KEY CHECK(id=1), payload text NOT NULL, attempted bigint NOT NULL, checked bigint NOT NULL);"""
 class Invalid(ValueError): pass
@@ -68,7 +68,7 @@ def install(app,db):
    with db() as c:
     row=c.execute('SELECT payload,attempted,checked FROM landmark_weather_cache WHERE id=1').fetchone()
     if row and now-row['attempted']<REFRESH:return jsonify(result(row,now))
-    # Across workers, only one upstream request per five minutes. Do not block concurrent page loads.
+    # Across workers, only one upstream request per ten minutes. Do not block concurrent page loads.
     lock=c.execute('SELECT pg_try_advisory_xact_lock(903784) AS acquired').fetchone()
     if not lock['acquired']:return jsonify(result(row,now))
     row=c.execute('SELECT payload,attempted,checked FROM landmark_weather_cache WHERE id=1').fetchone()
