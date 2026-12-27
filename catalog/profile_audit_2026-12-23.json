@@ -3258,9 +3258,10 @@
         "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/235th-barber-street-marrakech?to=place.ChIJpcECQ4Dvrw0RzgJwezu9lxw"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No unsupported celebrity endorsements, prices, accessibility, or claims of walk-in availability."
+        "No unsupported celebrity endorsements, prices, accessibility, or claims of walk-in availability.",
+        "Existing profile already covers verified salon, services and schedule. No reliable specific service durations or prices; celebrity imagery omitted."
       ]
     },
     {
@@ -3272,9 +3273,10 @@
         "https://the-white-factory.com/contact/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service."
+        "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service.",
+        "Existing branch-specific facts sufficiently cover self-service; machine capacities, payment and pricing not confirmed in primary text. Do not copy customer testimonials as operational facts."
       ]
     },
     {
@@ -3288,9 +3290,10 @@
         "https://www.tripadvisor.co.uk/ShowTopic-g293730-i9195-k14716814-o10-Laundry_services_across_Morocco-Morocco.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service."
+        "No current branch-specific machine price, payment type, accessibility, cycle time, free parking or on-site staffing guarantees. Operator publishes group self-service availability and contact; no promise of immediate home service.",
+        "Existing branch-specific facts sufficiently cover self-service; machine capacities, payment and pricing not confirmed in primary text. Do not copy customer testimonials as operational facts."
       ]
     },
     {
@@ -3302,12 +3305,18 @@
         "https://www.montecristo-marrakech.com/en/live-bar-marrakesh/",
         "https://www.montecristo-marrakech.com/en/skyy-club-marrakesh/",
         "https://mapcarta.com/N1724623330",
-        "https://marocindex.com/en/marrakech/restaurant/montecristo"
+        "https://marocindex.com/en/marrakech/restaurant/montecristo",
+        "https://www.montecristo-marrakech.com/restaurant-diner-spectacle-marrakech/",
+        "https://www.montecristo-marrakech.com/barlive/",
+        "https://www.montecristo-marrakech.com/boite-de-nuit-marrakech/",
+        "https://www.montecristo-marrakech.com/skyy-club-marrakech/",
+        "https://www.montecristo-marrakech.com/reservation/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No inferred door charge, dress code, guaranteed admission, setlist, or ticket availability. Distinct club spaces within same venue not separate businesses."
+        "No inferred door charge, dress code, guaranteed admission, setlist, or ticket availability. Distinct club spaces within same venue not separate businesses.",
+        "Program and minimum spend depend on date and club; do not make guarantees."
       ]
     },
     {
@@ -3321,9 +3330,10 @@
         "https://mapcarta.com/N6322847706"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Operator contact confirmed by tourism board convention bureau. Hours conflict and direct website currently returns technical challenge in shell while search indexes operator page; detailed timetable deliberately not shown as confirmed weekly hours. No price, availability, access, or reservation guarantee."
+        "Operator contact confirmed by tourism board convention bureau. Hours conflict and direct website currently returns technical challenge in shell while search indexes operator page; detailed timetable deliberately not shown as confirmed weekly hours. No price, availability, access, or reservation guarantee.",
+        "Existing profile already covers cocktail approach, restaurant and workshop; current operator site did not yield enough extra information to justify expansion."
       ]
     },
     {
@@ -3337,9 +3347,10 @@
         "https://www.visitmarrakech.com/en/listing/sofitel/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official hotel reservation line used, not claimed independent lounge phone. No guarantee of particular performers, admission, drink prices, seating or access to hotel guest amenities."
+        "Official hotel reservation line used, not claimed independent lounge phone. No guarantee of particular performers, admission, drink prices, seating or access to hotel guest amenities.",
+        "Specific daily acts and admission terms vary; no promise of programming."
       ]
     },
     {
@@ -3351,12 +3362,14 @@
         "https://www.visitmarrakech.com/en/restaurants/the-lotus-club",
         "https://mapcarta.com/N5882990385",
         "https://marocindex.com/en/marrakech/restaurant/the-lotus-club",
-        "https://www.lelotusclub.com/fr/"
+        "https://www.lelotusclub.com/fr/",
+        "https://www.lelotusclub.com/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No exact artist lineup, price, door policy, dress code, or wheelchair claims. Venue pin matches official tourism board, no claim of entrance location."
+        "No exact artist lineup, price, door policy, dress code, or wheelchair claims. Venue pin matches official tourism board, no claim of entrance location.",
+        "Existing profile covers dining, show and request flow. Current menu details not independently retrievable; no additional claims or filler."
       ]
     },
     {
@@ -3369,9 +3382,10 @@
         "https://www.visitmarrakech.com/en/listing/sofitel/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official Accor 5-star classification, facilities and count. No prices or promise of spa access, pool day-pass, availability, or complimentary high-speed Wi-Fi. Not duplicate with separate So Lounge venue."
+        "Official Accor 5-star classification, facilities and count. No prices or promise of spa access, pool day-pass, availability, or complimentary high-speed Wi-Fi. Not duplicate with separate So Lounge venue.",
+        "Room availability, event configuration, service charges and spa access depend on booking."
       ]
     },
     {
@@ -3381,12 +3395,14 @@
         "https://www.pointbar-restaurant.com/",
         "https://www.visitmarrakech.com/en/listing/dot-bar/",
         "https://visitmarrakech.com/en/articles/watch-the-world-cup-at-pointbar-gueliz-marrakech",
-        "https://mapcarta.com/N3353787898"
+        "https://mapcarta.com/N3353787898",
+        "https://www.pointbar-restaurant.com/menu"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No live band claim; DJ confirmed. No current prices, table availability, exact event schedule, or access guarantees."
+        "No live band claim; DJ confirmed. No current prices, table availability, exact event schedule, or access guarantees.",
+        "Menu examples are illustrative, no prices or inventory guarantees."
       ]
     },
     {
@@ -3401,9 +3417,10 @@
         "https://maps.app.goo.gl/m17RFr7DiJAzParP6"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No guessed prices or guaranteed table. Operator gives dinner time both 19:30 and 20:00; only venue schedule used. NYE distinct event pending promotional asset review."
+        "No guessed prices or guaranteed table. Operator gives dinner time both 19:30 and 20:00; only venue schedule used. NYE distinct event pending promotional asset review.",
+        "No fixed menu prices, event schedules, or guaranteed seating claims."
       ]
     },
     {

@@ -2856,6 +2856,96 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Operator distinct table settings and group sizes 2–5; published opening times conflict 23 or midnight. No guaranteed entry or price."
+    },
+    "le-palace-marrakech": {
+      "sources": [
+        "https://le-palacemarrakech.com/",
+        "https://le-palacemarrakech.com/restaurant"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No fixed menu prices, event schedules, or guaranteed seating claims."
+    },
+    "pointbar-marrakech": {
+      "sources": [
+        "https://www.pointbar-restaurant.com/",
+        "https://www.pointbar-restaurant.com/menu"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Menu examples are illustrative, no prices or inventory guarantees."
+    },
+    "sofitel-marrakech-palais-imperial-spa": {
+      "sources": [
+        "https://all.accor.com/hotel/3569/index.en.shtml",
+        "https://all.accor.com/hotel/3569/index.fr.shtml"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Room availability, event configuration, service charges and spa access depend on booking."
+    },
+    "the-lotus-club": {
+      "sources": [
+        "https://www.lelotusclub.com/",
+        "https://www.lelotusclub.com/fr/",
+        "https://www.lelotusclub.com/nightlife-experience-in-marrakech/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile covers dining, show and request flow. Current menu details not independently retrievable; no additional claims or filler.",
+      "qualityEvidenceLimited": true
+    },
+    "so-lounge-marrakech": {
+      "sources": [
+        "https://sofitel.accor.com/en/hotels/3569/R007.restaurant.html",
+        "https://sofitel.accor.com/fr/hotels/3569/R007.restaurant.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Specific daily acts and admission terms vary; no promise of programming."
+    },
+    "barometre-marrakech": {
+      "sources": [
+        "https://www.lebarometre.net/",
+        "https://lebarometre.net/reservations/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile already covers cocktail approach, restaurant and workshop; current operator site did not yield enough extra information to justify expansion.",
+      "qualityEvidenceLimited": true
+    },
+    "montecristo-marrakech": {
+      "sources": [
+        "https://www.montecristo-marrakech.com/",
+        "https://www.montecristo-marrakech.com/restaurant-diner-spectacle-marrakech/",
+        "https://www.montecristo-marrakech.com/barlive/",
+        "https://www.montecristo-marrakech.com/boite-de-nuit-marrakech/",
+        "https://www.montecristo-marrakech.com/skyy-club-marrakech/",
+        "https://www.montecristo-marrakech.com/reservation/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Program and minimum spend depend on date and club; do not make guarantees."
+    },
+    "the-white-factory-moulay-rachid": {
+      "sources": [
+        "https://the-white-factory.com/",
+        "https://the-white-factory.com/about/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific facts sufficiently cover self-service; machine capacities, payment and pricing not confirmed in primary text. Do not copy customer testimonials as operational facts.",
+      "qualityEvidenceLimited": true
+    },
+    "the-white-factory-abdelkrim-el-khattabi": {
+      "sources": [
+        "https://the-white-factory.com/",
+        "https://the-white-factory.com/about/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific facts sufficiently cover self-service; machine capacities, payment and pricing not confirmed in primary text. Do not copy customer testimonials as operational facts.",
+      "qualityEvidenceLimited": true
+    },
+    "235th-barber-street-marrakech": {
+      "sources": [
+        "https://www.235thbarberstreetma.com/",
+        "https://www.235thbarberstreetma.com/services-store-Wv6vw/p/service-avanc-9cf75-khrne"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile already covers verified salon, services and schedule. No reliable specific service durations or prices; celebrity imagery omitted.",
+      "qualityEvidenceLimited": true
     }
   }
 }
