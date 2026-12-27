@@ -28749,7 +28749,62 @@
     ],
     "discoveryCuisines": [
       "fusion"
-    ]
+    ],
+    "profileDescriptions": [
+      "Bazz’art est le restaurant de cuisine internationale du Novotel Marrakech Hivernage, distinct du lounge-bar du même hôtel. Il dispose d'une salle et d'une terrasse ; les menus de l'établissement incluent des options pour enfants, végétariennes et légères.",
+      "Bazz’art is the international restaurant at Novotel Marrakech Hivernage, separate from the hotel's lounge bar. It has indoor dining and a terrace; the restaurant lists children's, vegetarian and light menu choices.",
+      "بازارت هو مطعم المأكولات العالمية في فندق نوفوتيل مراكش بالحي الشتوي، وهو مستقل عن اللاونج بار بالفندق نفسه. يوفر قاعة وشرفة، وتضم قوائمه خيارات للأطفال ونباتية وخفيفة.",
+      "Bazz’art es el restaurante internacional del Novotel Marrakech Hivernage, distinto del lounge bar del mismo hotel. Tiene comedor interior y terraza; la carta incluye opciones infantiles, vegetarianas y ligeras."
+    ],
+    "editorialProfile": {
+      "about": [
+        "Bazz’art est le restaurant de cuisine internationale du Novotel Marrakech Hivernage, distinct du lounge-bar du même hôtel. Il dispose d'une salle et d'une terrasse ; les menus de l'établissement incluent des options pour enfants, végétariennes et légères.",
+        "Bazz’art is the international restaurant at Novotel Marrakech Hivernage, separate from the hotel's lounge bar. It has indoor dining and a terrace; the restaurant lists children's, vegetarian and light menu choices.",
+        "بازارت هو مطعم المأكولات العالمية في فندق نوفوتيل مراكش بالحي الشتوي، وهو مستقل عن اللاونج بار بالفندق نفسه. يوفر قاعة وشرفة، وتضم قوائمه خيارات للأطفال ونباتية وخفيفة.",
+        "Bazz’art es el restaurante internacional del Novotel Marrakech Hivernage, distinto del lounge bar del mismo hotel. Tiene comedor interior y terraza; la carta incluye opciones infantiles, vegetarianas y ligeras."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Informations pratiques",
+            "Dining information",
+            "معلومات عملية",
+            "Información práctica"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Cuisine internationale",
+                "International cuisine",
+                "المطبخ العالمي",
+                "Cocina internacional"
+              ],
+              "text": [
+                "Menus enfants, végétariens et légers proposés par l’établissement.",
+                "Children’s, vegetarian and light meal options listed by the restaurant.",
+                "قوائم للأطفال وخيارات نباتية وخفيفة.",
+                "Opciones infantiles, vegetarianas y ligeras anunciadas por el restaurante."
+              ]
+            },
+            {
+              "title": [
+                "Espaces",
+                "Dining areas",
+                "فضاءات الجلوس",
+                "Espacios"
+              ],
+              "text": [
+                "Salle intérieure et terrasse du restaurant.",
+                "Indoor dining room and restaurant terrace.",
+                "قاعة المطعم الداخلية والشرفة.",
+                "Comedor interior y terraza del restaurante."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Cabinet dentaire Dr Hafça Moqadem",
