@@ -60,3 +60,7 @@
 .business-verified-badge{display:inline-flex;align-items:center;color:#24574e;background:#e6f0e9;border:1px solid #d5e6da;font-size:12px;font-weight:750;border-radius:4px;padding:4px 8px;line-height:1.35;margin:5px 0}.member-row .member-status{margin-inline-start:8px}
 
 .member-page .member-button,.business-qa-top .member-button,.business-qa-form .member-button{margin:0}.member-page .member-nav-link svg{max-width:21px;max-height:21px}.member-page .member-nav-link{min-width:0}.member-page .member-actions{align-items:center}
+
+.business-member-page .member-content{max-width:760px;margin:0 auto;width:100%}.business-member-page .member-guest{max-width:640px;margin:auto}
+
+body:has(.business-member-page) header [data-action=account]{display:none}

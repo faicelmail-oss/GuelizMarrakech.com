@@ -23,22 +23,26 @@ def build(OUT,ORIGIN,read,write,indexed):
             template=options[0]
         source=read(template)
         for i,k in enumerate(slugs):
-            route=base+slugs[k];title=labels[i]
+            route=base+slugs[k];title=labels[i] if k!="business" else {"fr":"Espace professionnel","en":"Business workspace","ar":"فضاء المهنيين","es":"Espacio profesional"}[lang]
             nav=''.join(f'<a href="{html.escape(base+slugs[key])}" class="member-nav-link"'+(' aria-current="page"' if key==k else '')+'>'+icon(key)+f'<span>{html.escape(labels[n])}</span></a>' for n,key in enumerate(slugs))
             pane=f'<main id="main" class="wrap member-page" data-account-page="{k}"><div class="member-title"><h1>{html.escape(title)}</h1></div><div class="member-layout"><aside class="member-side"><nav class="member-nav" aria-label="{html.escape(labels[0])}">{nav}</nav></aside><section class="member-content" id="member-content" aria-live="polite"><div class="member-loading" aria-hidden="true"><span></span><span></span><span></span></div></section></div></main>'
+            if k=='business':
+                pane=f'<main id="main" class="wrap member-page business-member-page" data-account-page="business"><div class="member-title"><h1>{html.escape(title)}</h1></div><section class="member-content" id="member-content" aria-live="polite"><div class="member-loading" aria-hidden="true"><span></span><span></span><span></span></div></section></main>'
             s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:pane,source,count=1,flags=re.S)
             s=re.sub(r'<title>.*?</title>',lambda _:f'<title>{html.escape(title)} | Guéliz Marrakech</title>',s,count=1,flags=re.S)
             s=re.sub(r'<meta name="(?:description|robots)"[^>]*>','',s,flags=re.I)
             s=re.sub(r'<meta (?:property|name)="(?:og:|twitter:)[^"]*"[^>]*>','',s,flags=re.I)
             s=re.sub(r'<script type="application/ld\+json">.*?</script>','',s,flags=re.S)
             s=re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>','',s,flags=re.I)
-            s=s.replace('</head>',f'<meta name="robots" content="noindex,nofollow,noarchive"><link rel="canonical" href="{ORIGIN}{route}"><link rel="stylesheet" href="/assets/account-portal.css?v=2"><link rel="stylesheet" href="/assets/review-experience.css?v=9"></head>',1)
+            s=s.replace('</head>',f'<meta name="robots" content="noindex,nofollow,noarchive"><link rel="canonical" href="{ORIGIN}{route}"><link rel="stylesheet" href="/assets/account-portal.css?v=3"><link rel="stylesheet" href="/assets/review-experience.css?v=9"></head>',1)
             # Localized language switch links on private pages lead to equivalent account route, not a contact page.
             for other,paths in routes.items():
                 contact=CONTACT[other]
                 s=s.replace(f'href="{contact}" hreflang="{other}"',f'href="{paths[k]}" hreflang="{other}"')
             s=s.replace('</head>','<link rel="stylesheet" href="/assets/community-impact.css?v=1"></head>',1)
-            s=s.replace('</body>','<script src="/assets/review-experience.js?v=impact1" defer></script><script src="/assets/community-impact.js?v=1" defer></script><script src="/assets/account-portal.js?v=6" defer></script></body>',1)
+            s=s.replace('</body>','<script src="/assets/review-experience.js?v=impact1" defer></script><script src="/assets/community-impact.js?v=1" defer></script><script src="/assets/account-portal.js?v=7" defer></script></body>',1)
+            if k=='business':
+                s=re.sub(r'(/assets/community\.js)(?:\?[^"\']*)?',r'\1?v=business7',s)
             write(route,s)
             assert 'noindex,nofollow,noarchive' in s and 'data-account-page' in s
     print('Generated 20 private account pages, excluded from the public sitemap.')

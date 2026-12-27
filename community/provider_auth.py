@@ -4,7 +4,7 @@ Social accounts are identified by provider subject, never silently linked on ema
 OAuth authorization code, state, Google OIDC nonce & PKCE handled by Authlib.
 """
 import os, re, secrets, time, hashlib, hmac
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlencode
 from flask import request, session, jsonify, redirect
 from werkzeug.security import generate_password_hash, check_password_hash
 
@@ -29,6 +29,18 @@ CREATE INDEX IF NOT EXISTS email_password_reset_expiry ON email_password_reset(e
 """
 LANG_HOME = {'fr':'/', 'en':'/en/', 'ar':'/ar/', 'es':'/es/'}
 
+
+BUSINESS_HOME={'fr':'/compte/entreprises/','en':'/en/account/businesses/','ar':'/ar/hisabi/moassasati/','es':'/es/cuenta/negocios/'}
+def business_return(data,lang):
+ if data.get('business_context') is not True:return None
+ path=BUSINESS_HOME.get(lang,BUSINESS_HOME['fr'])
+ slug=data.get('business_claim','')
+ if isinstance(slug,str) and re.fullmatch(r'[a-z0-9-]{1,160}',slug):
+  params={'claim':slug}
+  profile=data.get('business_profile_path','')
+  if isinstance(profile,str) and re.fullmatch(r'/[a-z0-9/-]{1,240}/',profile) and '//' not in profile and profile.endswith('/'+slug+'/'):params['return']=profile
+  path+='?'+urlencode(params)
+ return path
 
 def email_valid(value):
  return bool(len(value)<=254 and re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+', value))
@@ -67,7 +79,10 @@ def install(app, *, db, rate, fail, csrf, login_member, new_recovery,
    exists=c.execute('SELECT id FROM member WHERE email=%s',(email,)).fetchone()
    if exists: return fail('unavailable',409)
    c.execute("INSERT INTO pending_email_signup VALUES(%s,%s,%s,%s,%s,now()+interval '15 minutes')",(ticket_hash,email,name,generate_password_hash(pw),digest(ticket+code)))
-  try: send_verification(email,code,data.get('lang','en'))
+  try:
+   target=business_return(data,data.get('lang','en'))
+   if target:send_verification(email,code,data.get('lang','en'),business_path=target)
+   else:send_verification(email,code,data.get('lang','en'))
   except Exception:
    with db() as c: c.execute('DELETE FROM pending_email_signup WHERE ticket_hash=%s',(ticket_hash,))
    return fail('delivery_unavailable',503)
@@ -120,7 +135,10 @@ def install(app, *, db, rate, fail, csrf, login_member, new_recovery,
    c.execute('DELETE FROM email_password_reset WHERE expires<now()')
    if row:c.execute("INSERT INTO email_password_reset(member_id,token_hash,expires) VALUES(%s,%s,now()+interval '15 minutes') ON CONFLICT(member_id) DO UPDATE SET token_hash=EXCLUDED.token_hash,expires=EXCLUDED.expires",(row['id'],digest(token)))
   if row:
-   try:send_verification(email,token,data.get('lang','en'),'reset')
+   try:
+    target=business_return(data,data.get('lang','en'))
+    if target:send_verification(email,token,data.get('lang','en'),'reset',business_path=target)
+    else:send_verification(email,token,data.get('lang','en'),'reset')
    except Exception:
     with db() as c:c.execute('DELETE FROM email_password_reset WHERE token_hash=%s',(digest(token),))
   # Identical response whether or not an account exists.
@@ -161,7 +179,7 @@ def install(app, *, db, rate, fail, csrf, login_member, new_recovery,
   active=member(); purpose=data.get('purpose','login')
   if purpose not in ('login','reauth'):return fail('invalid')
   if (purpose=='reauth' and not active) or (purpose=='login' and active):return fail('invalid',409)
-  session['social_flow']={'provider':provider,'started':int(time.time()),'lang':lang,'purpose':purpose,'uid':active['id'] if active else None}
+  session['social_flow']={'provider':provider,'started':int(time.time()),'lang':lang,'purpose':purpose,'uid':active['id'] if active else None,'business_path':business_return(data,lang) if purpose=='login' else None}
   # Never derive redirect URI from reverse-proxy Host headers.
   callback=site+'/api/auth/'+provider+'/callback'
   client=oauth.create_client(provider)
@@ -177,7 +195,10 @@ def install(app, *, db, rate, fail, csrf, login_member, new_recovery,
   flow=session.pop('social_flow',{}); home=LANG_HOME.get(flow.get('lang'),'/')
   # Error detail never contains tokens or exception messages.
   def back(error=None):
-   resp=redirect(site+home+'?community=account'+('&auth_error='+error if error else ''))
+   target=flow.get('business_path')
+   if target and target.split('?')[0] in BUSINESS_HOME.values():
+    resp=redirect(site+target+(('&' if '?' in target else '?')+'auth_error='+error if error else ''))
+   else:resp=redirect(site+home+'?community=account'+('&auth_error='+error if error else ''))
    resp.headers['Referrer-Policy']='no-referrer'
    return resp
   if flow.get('provider')!=provider or time.time()-flow.get('started',0)>600:return back('expired')
