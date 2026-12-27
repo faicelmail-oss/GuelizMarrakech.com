@@ -4821,6 +4821,74 @@
       "gaps": [
         "Two operator pages differ on closing hour; omit schedule. No menu prices or booking promises."
       ]
+    },
+    {
+      "name": "Librairie Al Assil",
+      "slug": "librairie-al-assil",
+      "sourceUrls": [
+        "https://librairiealassil.ma/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7/",
+        "https://www.findglocal.com/MA/Marrakesh/1752563074800728/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%8A%D9%84"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No confirmed precise coordinates or authoritative current store hours; no stock or delivery claims."
+      ]
+    },
+    {
+      "name": "Elmalhi Fleurs",
+      "slug": "elmalhi-fleurs",
+      "sourceUrls": [
+        "https://www.elmalhifleursmarrakech.com/",
+        "https://www.elmalhifleursmarrakech.com/contact/",
+        "https://www.globuya.com/MA/Marrakesh/106618288232699/El-malhi-fleur"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official footer and homepage hours conflict. Omit timings, price, delivery or availability commitments."
+      ]
+    },
+    {
+      "name": "Women'secret M Avenue",
+      "slug": "women-secret-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/shopping-lifestyle/womensecret/",
+        "https://www.vogueretailshop.ma/nos-magasins/",
+        "https://www.linkedin.com/posts/othmane-hanafi-16263b31_newopening-mavenue-leasing-activity-7414996637187502080-1VmK"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No specific branch phone or individual hours confirmed; no stock, prices or policies."
+      ]
+    },
+    {
+      "name": "Gerard Darel M Avenue",
+      "slug": "gerard-darel-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/shopping-lifestyle/gerard-darel/",
+        "https://variations.ma/",
+        "https://annoncelegale.flasheconomie.com/variations-sarl-au/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No store-specific hours confirmed; omit catalog stock, brands beyond Gerard Darel, prices and commercial terms."
+      ]
+    },
+    {
+      "name": "United Colors of Benetton Kids M Avenue",
+      "slug": "united-colors-of-benetton-kids-m-avenue",
+      "sourceUrls": [
+        "https://ma.benetton.com/nos-boutiques/",
+        "https://m-avenue.ma/en/shopping-lifestyle/benetton/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official branch explicitly kids concept; use this specificity rather than generic mall brand categories; no stock, price or policies."
+      ]
     }
   ]
 }
