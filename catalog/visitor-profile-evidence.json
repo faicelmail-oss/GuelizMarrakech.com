@@ -182,7 +182,10 @@
         "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Association confirms location; no routine hours or current guaranteed duty period. Existing live roster guidance retained.",
+      "qualityEvidenceLimited": true
     },
     "pharmacie-el-filali": {
       "sources": [
@@ -3532,6 +3535,79 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Branch-specific hours differ across locales, no prices or stock claims."
+    },
+    "ben-rahal-art": {
+      "sources": [
+        "https://www.benrahalart.com/",
+        "https://www.benrahalart.com/about-us/",
+        "https://www.benrahalart.com/contact/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No authenticity, provenance, inventory or shipping guarantees for individual pieces."
+    },
+    "orange-carre-eden": {
+      "sources": [
+        "https://www.orange.ma/Agences-Orange/Agence-Orange-Carre-EDEN"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch-specific services confirmed; no tariff, activation or fiber availability guarantees."
+    },
+    "electroplanet-gueliz": {
+      "sources": [
+        "https://www.electroplanet.ma/magasins/gueliz"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No stock, installment, free delivery/installation or warranty promises, conditions depend on purchase."
+    },
+    "uno-carre-eden": {
+      "sources": [
+        "https://uno.ma/apple-marrakech-carre-eden-uno",
+        "https://uno.ma/showroom"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch information and product categories confirmed; no current authorized repair scope or inventory.",
+      "qualityEvidenceLimited": true
+    },
+    "napa-chapter-one": {
+      "sources": [
+        "https://lumentables.com/restaurants/marrakech/napa-chapter-one"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct source confirming hours, current menu or programming. Existing profile adequate, do not pad.",
+      "qualityEvidenceLimited": true
+    },
+    "nespresso-carre-eden": {
+      "sources": [
+        "https://www.nespresso.com/ma/fr/shopfinder"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing location and machine system differentiation sufficient; no branch-specific stock or recycling claim.",
+      "qualityEvidenceLimited": true
+    },
+    "marwa-carre-eden": {
+      "sources": [
+        "https://www.marwa.com/nos-magasins"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch location and conflicting hours documented. No stock or program guarantees.",
+      "qualityEvidenceLimited": true
+    },
+    "h-m-carre-eden": {
+      "sources": [
+        "https://www.hm.com/ma/store-locator/morocco/marrakesh/carre-eden-shopping-center-marakesh/",
+        "https://carreedenshoppingcenter.ma/hm/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing branch-specific departments and hours sufficient, no catalogue-wide stock claim.",
+      "qualityEvidenceLimited": true
+    },
+    "plus61-marrakech": {
+      "sources": [
+        "https://plus61.com/visit",
+        "https://plus61.com/menu/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No dine-in menu item claims based on inaccessible linked PDFs; takeaway examples and seasonal variation only. No event promise."
     }
   }
 }

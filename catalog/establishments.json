@@ -7061,14 +7061,83 @@
         "Las cartas de almuerzo y cena están en francés e inglés. Hay platos elaborados con verduras; comunica alergias o necesidades dietéticas antes de pedir."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Plus61 est un restaurant contemporain au 96 rue Mohammed El Beqal, face au cinéma Le Colisée. D'inspiration australienne, il combine les influences…",
-      "Plus61 is a contemporary restaurant at 96 Rue Mohammed El Beqal, opposite Le Colisée cinema. Australian-inspired cooking brings Mediterranean and Middle…",
-      "بلوس 61 مطعم معاصر في الرقم 96 من شارع محمد البقال مقابل سينما لو كوليزي. يقدم مطبخاً مستوحى من أستراليا يجمع تأثيرات المتوسط والشرق الأوسط مع المنتجات…",
-      "Plus61 es un restaurante contemporáneo en el número 96 de Mohammed El Beqal, frente al cine Le Colisée. De inspiración australiana, combina influencias…"
+      "Plus61 est un restaurant contemporain au 96 rue Mohammed El Beqal, en face du cinéma Le Colisée. D’inspiration australienne, il combine dans sa cuisine…",
+      "Plus61 is a contemporary restaurant at 96 Rue Mohammed El Beqal opposite Le Colisée cinema. Its Australian-inspired cooking draws on Mediterranean and…",
+      "بلوس 61 مطعم معاصر في 96 زنقة محمد البقال مقابل سينما الكوليزي. يستلهم من المطبخ الأسترالي مع تأثيرات متوسطية وشرق أوسطية، وتتغير قائمته حسب الموسم.",
+      "Plus61 es un restaurante contemporáneo en 96 rue Mohammed El Beqal, frente al cine Le Colisée. Su cocina de inspiración australiana incorpora influencias…"
     ],
-    "reference": "https://plus61.com/visit"
+    "reference": "https://plus61.com/visit",
+    "editorialProfile": {
+      "about": [
+        "Plus61 est un restaurant contemporain au 96 rue Mohammed El Beqal, en face du cinéma Le Colisée. D’inspiration australienne, il combine dans sa cuisine des influences méditerranéennes et moyen-orientales, avec une carte évoluant au fil des saisons.",
+        "Plus61 is a contemporary restaurant at 96 Rue Mohammed El Beqal opposite Le Colisée cinema. Its Australian-inspired cooking draws on Mediterranean and Middle Eastern influences, with a menu that changes according to the season.",
+        "بلوس 61 مطعم معاصر في 96 زنقة محمد البقال مقابل سينما الكوليزي. يستلهم من المطبخ الأسترالي مع تأثيرات متوسطية وشرق أوسطية، وتتغير قائمته حسب الموسم.",
+        "Plus61 es un restaurante contemporáneo en 96 rue Mohammed El Beqal, frente al cine Le Colisée. Su cocina de inspiración australiana incorpora influencias mediterráneas y de Oriente Medio, con una carta que cambia según la temporada."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et service",
+            "Cuisine and service",
+            "المطبخ والخدمة",
+            "Cocina y servicio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Influences et produits",
+                "Food and influences",
+                "الأطباق والتأثيرات",
+                "Cocina e influencias"
+              ],
+              "text": [
+                "Les menus privilégient les légumes de saison, les poissons, les viandes et des assaisonnements inspirés de plusieurs cuisines. Les menus du déjeuner et du dîner sont distincts et changent avec les arrivages ; la carte actuelle permet de vérifier les plats et choix alimentaires.",
+                "The menus emphasize seasonal vegetables, fish, meat and seasonings inspired by several cuisines. Lunch and dinner menus are separate and change with availability; consult the current menu for dishes and dietary choices.",
+                "تركز القوائم على الخضر الموسمية والأسماك واللحوم وتتبيلات مستوحاة من مطابخ مختلفة. تختلف قائمة الغداء عن العشاء وتتغير حسب المتوفر؛ تحقق من الأطباق والخيارات الغذائية في القائمة الحالية.",
+                "Los menús destacan verduras de temporada, pescado, carne y condimentos de distintas cocinas. Las cartas de almuerzo y cena son diferentes y cambian con la disponibilidad; consulte el menú actual para platos y opciones alimentarias."
+              ]
+            },
+            {
+              "title": [
+                "Déjeuner, dîner et emporter",
+                "Lunch, dinner and takeout",
+                "الغداء والعشاء والأخذ خارجًا",
+                "Almuerzo, cena y para llevar"
+              ],
+              "text": [
+                "Le restaurant annonce habituellement un déjeuner de midi à 16 h et un dîner de 18 h 30 à 22 h 30, du lundi au samedi. Une carte à emporter est présentée séparément, de midi à 16 h ; elle comprend des options de salades, plats végétaux et sandwichs.",
+                "Regular service is listed Monday–Saturday, noon–4 PM for lunch and 6:30–10:30 PM for dinner. A separate takeout menu is offered noon–4 PM, with choices such as salads, vegetable dishes and sandwiches.",
+                "التوقيت المعتاد المعلن من الاثنين إلى السبت: الغداء من الظهر إلى 16:00 والعشاء من 18:30 إلى 22:30. توجد قائمة مستقلة للأخذ خارجًا من الظهر إلى 16:00، تشمل السلطات والأطباق النباتية والسندويتشات.",
+                "El horario habitual anunciado es de lunes a sábado, almuerzo de 12:00 a 16:00 y cena de 18:30 a 22:30. La carta para llevar es independiente, de 12:00 a 16:00, con ensaladas, platos vegetales y bocadillos."
+              ]
+            },
+            {
+              "title": [
+                "Groupes et réservation",
+                "Groups and reservations",
+                "المجموعات والحجز",
+                "Grupos y reservas"
+              ],
+              "text": [
+                "Les groupes de six personnes ou plus sont invités à écrire au restaurant pour vérifier les disponibilités. L’établissement demande un acompte avec un lien envoyé par e-mail pour les groupes de cette taille. L’adresse est distincte du bar Napa voisin.",
+                "Groups of six or more are asked to email the restaurant to check availability. A deposit is required via a link sent by email for groups of that size. The venue is separate from the neighboring Napa bar.",
+                "يُطلب من مجموعات ستة أشخاص أو أكثر مراسلة المطعم للتحقق من التوفر. يطلب المطعم تسبيقًا لهذه المجموعات عبر رابط يرسل بالبريد الإلكتروني. وهو مستقل عن بار نابا المجاور.",
+                "A grupos de seis o más personas se les pide escribir al restaurante para comprobar disponibilidad. Se requiere un depósito mediante enlace enviado por correo electrónico para esos grupos. El local es independiente del bar Napa vecino."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Plus61 est un restaurant contemporain au 96 rue Mohammed El Beqal, en face du cinéma Le Colisée. D’inspiration australienne, il combine dans sa cuisine des influences méditerranéennes et moyen-orientales, avec une carte évoluant au fil des saisons.",
+      "Plus61 is a contemporary restaurant at 96 Rue Mohammed El Beqal opposite Le Colisée cinema. Its Australian-inspired cooking draws on Mediterranean and Middle Eastern influences, with a menu that changes according to the season.",
+      "بلوس 61 مطعم معاصر في 96 زنقة محمد البقال مقابل سينما الكوليزي. يستلهم من المطبخ الأسترالي مع تأثيرات متوسطية وشرق أوسطية، وتتغير قائمته حسب الموسم.",
+      "Plus61 es un restaurante contemporáneo en 96 rue Mohammed El Beqal, frente al cine Le Colisée. Su cocina de inspiración australiana incorpora influencias mediterráneas y de Oriente Medio, con una carta que cambia según la temporada."
+    ]
   },
   {
     "name": "Pharmacie Centrale Guéliz",
@@ -7377,14 +7446,83 @@
         "Compara modelos en el catálogo oficial y confirma existencias, dimensiones, garantía y posibles cargos antes de comprar."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Electroplanet Guéliz se trouve avenue Abdelkrim El Khattabi, près du repère Acima indiqué sur sa fiche officielle. Le magasin vend des équipements pour la…",
-      "Electroplanet Guéliz is on Avenue Abdelkrim El Khattabi near the Acima landmark used in its official address. The store sells home and office equipment,…",
-      "يقع إلكتروبلانيت كيليز بشارع عبد الكريم الخطابي قرب معلم أسيما المذكور في العنوان الرسمي. يبيع تجهيزات المنزل والمكتب من الأجهزة المنزلية الكبيرة والصغيرة…",
-      "Electroplanet Guéliz está en la avenida Abdelkrim El Khattabi, cerca de la referencia Acima que figura en su ficha oficial. Vende equipamiento doméstico y…"
+      "Electroplanet Guéliz est un magasin d’électroménager et de multimédia sur l’avenue Abdelkrim El Khattabi. Son offre couvre plusieurs besoins d’équipement…",
+      "Electroplanet Guéliz is a home appliance and electronics store on Avenue Abdelkrim El Khattabi. Its range covers home equipment from kitchen appliances to…",
+      "إلكتروبلانيت جليز متجر للأجهزة المنزلية والإلكترونيات بشارع عبد الكريم الخطابي. تشمل تشكيلته تجهيزات المنزل من أجهزة المطبخ إلى السمعي البصري، إضافة إلى…",
+      "Electroplanet Guéliz es una tienda de electrodomésticos y electrónica en avenida Abdelkrim El Khattabi. Su gama cubre equipamiento doméstico, desde cocina…"
     ],
-    "reference": "https://www.asus.com/africa-fr/content/ou-acheter/"
+    "reference": "https://www.asus.com/africa-fr/content/ou-acheter/",
+    "editorialProfile": {
+      "about": [
+        "Electroplanet Guéliz est un magasin d’électroménager et de multimédia sur l’avenue Abdelkrim El Khattabi. Son offre couvre plusieurs besoins d’équipement de la maison, de la cuisine à l’audiovisuel, ainsi que l’informatique et la téléphonie.",
+        "Electroplanet Guéliz is a home appliance and electronics store on Avenue Abdelkrim El Khattabi. Its range covers home equipment from kitchen appliances to audiovisual products, as well as computers and mobile devices.",
+        "إلكتروبلانيت جليز متجر للأجهزة المنزلية والإلكترونيات بشارع عبد الكريم الخطابي. تشمل تشكيلته تجهيزات المنزل من أجهزة المطبخ إلى السمعي البصري، إضافة إلى الحواسيب والهواتف.",
+        "Electroplanet Guéliz es una tienda de electrodomésticos y electrónica en avenida Abdelkrim El Khattabi. Su gama cubre equipamiento doméstico, desde cocina hasta audiovisual, informática y telefonía."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Équipement et services",
+            "Equipment and services",
+            "التجهيزات والخدمات",
+            "Equipamiento y servicios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Maison et cuisine",
+                "Home and kitchen",
+                "المنزل والمطبخ",
+                "Hogar y cocina"
+              ],
+              "text": [
+                "Les catégories du réseau comprennent réfrigérateurs, machines à laver, appareils de cuisson, aspirateurs et petit électroménager. Avant un achat encombrant, retenez les dimensions disponibles à domicile et comparez les caractéristiques de l’appareil avec le conseiller.",
+                "The retailer's product categories include refrigerators, washing machines, cooking appliances, vacuum cleaners and small household appliances. For large equipment, note the space available at home and compare appliance specifications with the adviser.",
+                "تشمل فئات المنتجات الثلاجات والغسالات وأجهزة الطهي والمكانس والأجهزة المنزلية الصغيرة. قبل شراء جهاز كبير، حدد المساحة المتوفرة في المنزل وقارن المواصفات مع المستشار.",
+                "Las categorías incluyen frigoríficos, lavadoras, aparatos de cocina, aspiradoras y pequeños electrodomésticos. Para equipos grandes, mida el espacio disponible en casa y compare las especificaciones con el asesor."
+              ]
+            },
+            {
+              "title": [
+                "Multimédia et assistance",
+                "Electronics and support",
+                "الإلكترونيات والمساعدة",
+                "Electrónica y asistencia"
+              ],
+              "text": [
+                "Le magasin couvre également téléviseurs, audio, informatique, téléphonie et accessoires. Le réseau annonce un service après-vente et des solutions de livraison et d’installation ; leurs conditions dépendent de l’équipement et de la commande.",
+                "The store also covers televisions, audio, computers, mobile phones and accessories. The retailer advertises after-sales service and delivery and installation solutions; conditions depend on the equipment and order.",
+                "يغطي المتجر أجهزة التلفاز والصوت والحواسيب والهواتف والإكسسوارات. تعلن العلامة عن خدمة بعد البيع وحلول التوصيل والتركيب؛ تعتمد الشروط على الجهاز والطلب.",
+                "La tienda abarca televisores, audio, informática, telefonía y accesorios. El distribuidor anuncia servicio posventa y opciones de entrega e instalación; las condiciones dependen del equipo y pedido."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et parking",
+                "Hours and parking",
+                "التوقيت وموقف السيارات",
+                "Horario y aparcamiento"
+              ],
+              "text": [
+                "Le magasin de Guéliz annonce une ouverture quotidienne de 9 h à 22 h et un parking souterrain gratuit. Il est distinct des autres magasins de Marrakech, notamment Targa et Marjane Menara.",
+                "The Guéliz store advertises daily hours of 9 AM–10 PM and free underground parking. It is separate from other Marrakech branches, including Targa and Marjane Menara.",
+                "يعلن متجر جليز فتحه يوميًا من 09:00 إلى 22:00 وموقفًا تحت أرضي مجانيًا. وهو مستقل عن فروع أخرى بمراكش مثل تاركة ومرجان المنارة.",
+                "La tienda de Guéliz anuncia horario diario de 09:00 a 22:00 y aparcamiento subterráneo gratuito. Es distinta de otras sucursales de Marrakech, como Targa y Marjane Menara."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Electroplanet Guéliz est un magasin d’électroménager et de multimédia sur l’avenue Abdelkrim El Khattabi. Son offre couvre plusieurs besoins d’équipement de la maison, de la cuisine à l’audiovisuel, ainsi que l’informatique et la téléphonie.",
+      "Electroplanet Guéliz is a home appliance and electronics store on Avenue Abdelkrim El Khattabi. Its range covers home equipment from kitchen appliances to audiovisual products, as well as computers and mobile devices.",
+      "إلكتروبلانيت جليز متجر للأجهزة المنزلية والإلكترونيات بشارع عبد الكريم الخطابي. تشمل تشكيلته تجهيزات المنزل من أجهزة المطبخ إلى السمعي البصري، إضافة إلى الحواسيب والهواتف.",
+      "Electroplanet Guéliz es una tienda de electrodomésticos y electrónica en avenida Abdelkrim El Khattabi. Su gama cubre equipamiento doméstico, desde cocina hasta audiovisual, informática y telefonía."
+    ]
   },
   {
     "name": "Orange Carré Eden",
@@ -7420,14 +7558,83 @@
         "Orange anuncia de 10 a 19:30 h para la oficina, mientras el centro publica un horario más amplio. Confirma el día y la hora si vas tarde."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "L’agence Orange de Carré Eden, au local B10 du rez-de-chaussée, est un point de service de l’opérateur téléphonique. On peut notamment y demander un échange…",
-      "The Orange branch in unit B10 on the ground floor of Carré Eden provides the telecom operator’s customer services. Its listed services include SIM…",
-      "تقع وكالة أورنج في المحل B10 بالطابق الأرضي من كاري إيدن، وتوفر خدمات المشغل لزبنائه. تشمل الخدمات المعلنة تبديل بطاقة SIM وأداء الفواتير والاستفسار عن عروض…",
-      "La oficina Orange del local B10, en la planta baja de Carré Eden, presta servicios de atención al cliente del operador. Entre ellos figuran el cambio de…"
+      "L’agence Orange de Carré Eden est au local B10, au rez-de-chaussée du centre commercial. Elle reçoit les clients du réseau mobile et internet pour des…",
+      "The Orange agency at Carré Eden is in unit B10 on the shopping center's ground floor. It assists mobile and internet customers with service requests,…",
+      "وكالة أورنج بكاري إيدن في المحل B10 بالطابق الأرضي للمركز التجاري. تستقبل زبناء شبكة الهاتف والإنترنت للخدمات والاستفسار عن الفواتير والاشتراكات.",
+      "La agencia Orange de Carré Eden está en el local B10 de la planta baja del centro comercial. Atiende a clientes de telefonía móvil e internet para…"
     ],
-    "reference": "https://www.orange.ma/Offres-services/Orange-Care/Experts-Orange"
+    "reference": "https://www.orange.ma/Offres-services/Orange-Care/Experts-Orange",
+    "editorialProfile": {
+      "about": [
+        "L’agence Orange de Carré Eden est au local B10, au rez-de-chaussée du centre commercial. Elle reçoit les clients du réseau mobile et internet pour des opérations de service, des questions de facturation et des demandes liées aux abonnements.",
+        "The Orange agency at Carré Eden is in unit B10 on the shopping center's ground floor. It assists mobile and internet customers with service requests, billing questions and subscription inquiries.",
+        "وكالة أورنج بكاري إيدن في المحل B10 بالطابق الأرضي للمركز التجاري. تستقبل زبناء شبكة الهاتف والإنترنت للخدمات والاستفسار عن الفواتير والاشتراكات.",
+        "La agencia Orange de Carré Eden está en el local B10 de la planta baja del centro comercial. Atiende a clientes de telefonía móvil e internet para gestiones, facturación y consultas de suscripción."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Services de l’agence",
+            "Branch services",
+            "خدمات الوكالة",
+            "Servicios de la agencia"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Téléphone et factures",
+                "Mobile service and billing",
+                "الهاتف والفواتير",
+                "Telefonía y facturación"
+              ],
+              "text": [
+                "L’agence indique proposer le remplacement de carte SIM, le paiement de factures et des services de fidélisation. Pour une opération liée à votre ligne, vérifiez les justificatifs demandés et les conditions propres à votre abonnement.",
+                "The agency lists SIM replacement, bill payments and loyalty services. For a request involving your line, check required documents and the terms of your subscription.",
+                "تذكر الوكالة خدمات تبديل شريحة الهاتف وأداء الفواتير والوفاء. للعملية المتعلقة بخطك، تحقق من الوثائق المطلوبة وشروط اشتراكك.",
+                "La agencia indica sustitución de tarjeta SIM, pago de facturas y servicios de fidelización. Para una gestión de su línea, consulte los documentos requeridos y las condiciones del contrato."
+              ]
+            },
+            {
+              "title": [
+                "Internet et entreprises",
+                "Internet and business",
+                "الإنترنت والمقاولات",
+                "Internet y empresas"
+              ],
+              "text": [
+                "La fiche de l’agence distingue ADSL, fibre et solutions entreprises. Pour une nouvelle connexion, l’éligibilité dépend notamment de l’adresse du local ou du logement. L’agence dispose aussi d’un espace de démonstration.",
+                "The branch listing distinguishes ADSL, fiber and business solutions. Eligibility for a new connection depends in part on the address of the property or business. A demonstration area is also listed.",
+                "تميز صفحة الوكالة بين ADSL والألياف البصرية وحلول المقاولات. يعتمد توفر اتصال جديد جزئيًا على عنوان السكن أو المحل. وتذكر كذلك فضاءً للعرض.",
+                "La ficha de la agencia distingue ADSL, fibra y soluciones para empresas. La elegibilidad de una nueva conexión depende en parte de la dirección del domicilio o local. También indica una zona de demostración."
+              ]
+            },
+            {
+              "title": [
+                "Accès et horaires",
+                "Location and hours",
+                "الموقع والتوقيت",
+                "Ubicación y horario"
+              ],
+              "text": [
+                "Local B10, rez-de-chaussée de Carré Eden. Orange indique 10 h–19 h 30 pour l’agence, distinctement des horaires généraux du centre. Le téléphone publié est le +212 525 06 55 25.",
+                "Unit B10 on the ground floor of Carré Eden. Orange lists 10 AM–7:30 PM for the agency, distinct from general mall hours. The published contact number is +212 525 06 55 25.",
+                "المحل B10 بالطابق الأرضي لكاري إيدن. يحدد أورنج للوكالة توقيت 10:00–19:30 مستقلًا عن التوقيت العام للمركز. الرقم المعلن +212 525 06 55 25.",
+                "Local B10, planta baja de Carré Eden. Orange indica 10:00–19:30 para la agencia, distinto del horario general del centro. El teléfono publicado es +212 525 06 55 25."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’agence Orange de Carré Eden est au local B10, au rez-de-chaussée du centre commercial. Elle reçoit les clients du réseau mobile et internet pour des opérations de service, des questions de facturation et des demandes liées aux abonnements.",
+      "The Orange agency at Carré Eden is in unit B10 on the shopping center's ground floor. It assists mobile and internet customers with service requests, billing questions and subscription inquiries.",
+      "وكالة أورنج بكاري إيدن في المحل B10 بالطابق الأرضي للمركز التجاري. تستقبل زبناء شبكة الهاتف والإنترنت للخدمات والاستفسار عن الفواتير والاشتراكات.",
+      "La agencia Orange de Carré Eden está en el local B10 de la planta baja del centro comercial. Atiende a clientes de telefonía móvil e internet para gestiones, facturación y consultas de suscripción."
+    ]
   },
   {
     "name": "Ben Rahal Art",
@@ -7469,14 +7676,83 @@
         "Según la web, abre de lunes a sábado de 9 a 13 h y de 15 a 19 h. Si compras para llevar al extranjero, confirma envío, documentación y trámites aplicables."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Ben Rahal Art, au 28 rue de la Liberté, est une galerie-boutique familiale qui se consacre depuis plus de soixante ans, selon la maison, à la sélection de…",
-      "Ben Rahal Art at 28 Rue de la Liberté is a family-run gallery shop specialising in vintage and antique Moroccan rugs and textiles, with more than sixty…",
-      "بن رحال آرت في 28 شارع الحرية متجر ورواق عائلي متخصص في اختيار الزرابي والمنسوجات المغربية القديمة منذ أكثر من ستين سنة بحسب المؤسسة. تضم المجموعة قطعاً…",
-      "Ben Rahal Art, en el número 28 de la calle de la Liberté, es una galería-tienda familiar dedicada a la selección de alfombras y textiles marroquíes antiguos…"
+      "Ben Rahal Art est une galerie familiale de tapis et textiles marocains au 28 rue de la Liberté. Active depuis plus de soixante ans, la maison rassemble…",
+      "Ben Rahal Art is a family-run Moroccan rug and textile gallery at 28 Rue de la Liberté. Active for more than sixty years, the gallery focuses on vintage…",
+      "بن رحال آرت غاليري عائلية للزرابي والمنسوجات المغربية في 28 زنقة الحرية. تنشط منذ أكثر من ستين سنة وتعرض خصوصًا قطعًا عتيقة وقديمة من القرن العشرين وفترات…",
+      "Ben Rahal Art es una galería familiar de alfombras y textiles marroquíes en 28 rue de la Liberté. Activa desde hace más de sesenta años, se centra en…"
     ],
-    "reference": "https://www.benrahalart.com/contact/"
+    "reference": "https://www.benrahalart.com/contact/",
+    "editorialProfile": {
+      "about": [
+        "Ben Rahal Art est une galerie familiale de tapis et textiles marocains au 28 rue de la Liberté. Active depuis plus de soixante ans, la maison rassemble surtout des pièces anciennes et vintage du XXe siècle et d’époques antérieures, avec un intérêt particulier pour les traditions de tissage amazighes.",
+        "Ben Rahal Art is a family-run Moroccan rug and textile gallery at 28 Rue de la Liberté. Active for more than sixty years, the gallery focuses on vintage and antique pieces from the twentieth century and earlier, with particular attention to Amazigh weaving traditions.",
+        "بن رحال آرت غاليري عائلية للزرابي والمنسوجات المغربية في 28 زنقة الحرية. تنشط منذ أكثر من ستين سنة وتعرض خصوصًا قطعًا عتيقة وقديمة من القرن العشرين وفترات أسبق، مع اهتمام بتقاليد النسيج الأمازيغي.",
+        "Ben Rahal Art es una galería familiar de alfombras y textiles marroquíes en 28 rue de la Liberté. Activa desde hace más de sesenta años, se centra en piezas antiguas y vintage del siglo XX y anteriores, con especial atención a las tradiciones textiles amaziges."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Tapis et collection",
+            "Rugs and collection",
+            "الزرابي والمجموعة",
+            "Alfombras y colección"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Origines et techniques",
+                "Origins and weaving",
+                "الأصول والنسيج",
+                "Orígenes y tejido"
+              ],
+              "text": [
+                "La collection couvre plusieurs régions du Maroc, notamment le Haut et le Moyen Atlas. Elle distingue les kilims tissés à plat et les tapis à poils noués, avec des pièces attribuées à des traditions comme Beni Ouarain, Azilal ou Boujad.",
+                "The collection spans several Moroccan regions, including the High and Middle Atlas. It includes flatwoven kilims and knotted pile rugs, with pieces associated with weaving traditions such as Beni Ouarain, Azilal and Boujad.",
+                "تغطي المجموعة مناطق مغربية مختلفة منها الأطلس الكبير والمتوسط. وتشمل زرابي الكليم المنسوجة بشكل مسطح وزرابي الوبر المعقود، وقطعًا تنسب إلى تقاليد بني وراين وأزيلال وبوجعد.",
+                "La colección abarca varias regiones de Marruecos, incluidos el Alto y Medio Atlas. Incluye kilims de tejido plano y alfombras de pelo anudado, con piezas atribuidas a tradiciones como Beni Ouarain, Azilal o Boujad."
+              ]
+            },
+            {
+              "title": [
+                "Choisir une pièce",
+                "Selecting a piece",
+                "اختيار القطعة",
+                "Elegir una pieza"
+              ],
+              "text": [
+                "Pour les pièces du catalogue, les dimensions, matières et origines attribuées peuvent faciliter le choix. L’âge, la provenance, l’état et les restaurations éventuelles doivent être examinés pour chaque tapis, surtout dans le cas d’une pièce ancienne.",
+                "For catalog pieces, listed dimensions, materials and attributed origins can help with selection. Age, provenance, condition and possible restorations need to be considered for each rug, especially an antique piece.",
+                "بالنسبة لقطع الكتالوج، تساعد المقاسات والمواد والأصول المنسوبة في الاختيار. يُنظر في عمر كل زربية ومصدرها وحالتها وترميماتها المحتملة، خصوصًا القطع العتيقة.",
+                "Las dimensiones, materiales y procedencias atribuidas del catálogo ayudan a elegir. La edad, procedencia, estado y posibles restauraciones deben examinarse para cada alfombra, especialmente si es antigua."
+              ]
+            },
+            {
+              "title": [
+                "Visiter la galerie",
+                "Gallery visits",
+                "زيارة الغاليري",
+                "Visita a la galería"
+              ],
+              "text": [
+                "La galerie annonce une ouverture du lundi au samedi de 9 h à 13 h et de 15 h à 19 h. Pour un projet de décoration ou d’acquisition, indiquez les dimensions recherchées et le type de tissage, puis demandez les informations relatives à la pièce précise.",
+                "The gallery lists hours Monday–Saturday 9 AM–1 PM and 3–7 PM. For an interior project or acquisition, specify desired dimensions and weaving type, and request details for the particular item.",
+                "تعلن الغاليري فتحها من الاثنين إلى السبت 09:00–13:00 و15:00–19:00. لمشروع ديكور أو اقتناء حدد المقاسات ونوع النسيج المطلوب، واطلب تفاصيل القطعة المحددة.",
+                "La galería anuncia horario de lunes a sábado 09:00–13:00 y 15:00–19:00. Para un proyecto de decoración o adquisición, indique medidas y tipo de tejido y solicite información sobre la pieza concreta."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Ben Rahal Art est une galerie familiale de tapis et textiles marocains au 28 rue de la Liberté. Active depuis plus de soixante ans, la maison rassemble surtout des pièces anciennes et vintage du XXe siècle et d’époques antérieures, avec un intérêt particulier pour les traditions de tissage amazighes.",
+      "Ben Rahal Art is a family-run Moroccan rug and textile gallery at 28 Rue de la Liberté. Active for more than sixty years, the gallery focuses on vintage and antique pieces from the twentieth century and earlier, with particular attention to Amazigh weaving traditions.",
+      "بن رحال آرت غاليري عائلية للزرابي والمنسوجات المغربية في 28 زنقة الحرية. تنشط منذ أكثر من ستين سنة وتعرض خصوصًا قطعًا عتيقة وقديمة من القرن العشرين وفترات أسبق، مع اهتمام بتقاليد النسيج الأمازيغي.",
+      "Ben Rahal Art es una galería familiar de alfombras y textiles marroquíes en 28 rue de la Liberté. Activa desde hace más de sesenta años, se centra en piezas antiguas y vintage del siglo XX y anteriores, con especial atención a las tradiciones textiles amaziges."
+    ]
   },
   {
     "name": "Kounouz Plaza",
