@@ -8,6 +8,8 @@ TOKEN_HASH="d11e54d61f97e095390d74b440d594b7ec905e0a1fa81aa5bfd56660321e48a6"
 APPROVAL_HASH="450d83d3294cf83cd1f62a965cd4ea9e6fd86d6eb5d2f2a8fa1826807aafa8fd"
 EXPIRES=1798551356
 PREVIEW='/owner/demo-preview/'+SLUG+'/'
+LANGS=('fr','en','ar','es')
+def preview(lang):return '/owner/demo-preview/'+(lang if lang in LANGS else 'en')+'/'+SLUG+'/'
 RECORD={'name':NAME,'type':'bistrot','address':'Guéliz, Marrakech — fictional demonstration address','hours':'Monday 12:00-22:00, Tuesday 12:00-22:00, Wednesday 12:00-22:00, Thursday 12:00-22:00, Friday 12:00-23:00, Saturday 12:00-23:00, Sunday 12:00-22:00','profileDescriptions':['Bistrot contemporain fictif, conçu uniquement pour une démonstration privée.','A contemporary bistro with a seasonal menu, lunch and dinner service, and a relaxed dining room. Fictional demonstration only.','مطعم تجريبي غير حقيقي، للعرض الخاص فقط.','Bistró ficticio, únicamente para una demostración privada.'],'profileServices':['Cuisine de bistrot • Déjeuner • Dîner','Bistro cuisine • Lunch • Dinner','مطبخ بيسترو • غداء • عشاء','Cocina de bistró • Almuerzo • Cena']}
 def active():return time.time()<EXPIRES and session.get('private_business_demo')==TOKEN_HASH
 def grant(token):
@@ -34,11 +36,12 @@ def install(app, db):
  def demo_entry(token):
   if not grant(token):abort(404)
   session['private_business_demo']=TOKEN_HASH
-  return redirect(PREVIEW,303)
- @app.get(PREVIEW)
- def demo_page():
-  if not active():abort(404)
-  return Path(__file__).with_name('demo_profile.html').read_text(encoding='utf-8'),200,{'Content-Type':'text/html; charset=utf-8'}
+  return redirect(preview(request.args.get('lang','en')),303)
+ @app.get(PREVIEW,defaults={'lang':'en'})
+ @app.get('/owner/demo-preview/<lang>/'+SLUG+'/')
+ def demo_page(lang):
+  if not active() or lang not in LANGS:abort(404)
+  return Path(__file__).with_name('demo_profile_'+lang+'.html').read_text(encoding='utf-8'),200,{'Content-Type':'text/html; charset=utf-8'}
  @app.route('/owner/demo-approval',methods=['GET','POST'])
  def demo_approval():
   # Separate high-entropy test capability. This cannot affect a real listing

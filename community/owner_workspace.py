@@ -7,7 +7,7 @@ from datetime import date
 from urllib.parse import urlsplit,urlencode
 from flask import abort,request,jsonify,render_template_string
 from photo_storage import optimize,store_business,PhotoError
-from private_business_demo import SLUG as DEMO_SLUG, PREVIEW as DEMO_PREVIEW, active as demo_active
+from private_business_demo import SLUG as DEMO_SLUG, preview as demo_preview, active as demo_active
 
 SCHEMA="""
 CREATE TABLE IF NOT EXISTS owner_structured_proposals (
@@ -163,9 +163,9 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         return lang if lang in LANGS else 'fr'
     public=PUBLIC
     def profile_url(slug,lang):
-        return public+DEMO_PREVIEW if slug==DEMO_SLUG else public+LEGACY[lang]+slug+'/'
+        return public+demo_preview(lang) if slug==DEMO_SLUG else public+LEGACY[lang]+slug+'/'
     def claim_url(slug,lang):
-        return '/owner/'+slug+'?'+urlencode({'lang':lang,'return':DEMO_PREVIEW if slug==DEMO_SLUG else LEGACY[lang]+slug+'/','site':public})
+        return '/owner/'+slug+'?'+urlencode({'lang':lang,'return':demo_preview(lang) if slug==DEMO_SLUG else LEGACY[lang]+slug+'/','site':public})
     def workspace_url(slug,lang):
         return '/owner/workspace?'+urlencode({'lang':lang,'place':slug})
     def business(slug,lang):
