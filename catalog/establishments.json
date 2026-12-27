@@ -18815,16 +18815,16 @@
     "address": "Résidence Miraflores, 1 rue du Lieutenant Lamure, Guéliz, Marrakech 40000, Maroc",
     "phone": "+212 524 43 96 21",
     "profileDescriptions": [
-      "The Quick Laundry est un pressing et une blanchisserie installés à la résidence Miraflores. L’établissement prend en charge les vêtements du quotidien, les pièces délicates et le linge de maison, notamment les rideaux et les couettes. Le service comprend aussi le repassage et les retouches textiles.",
-      "The Quick Laundry is a dry cleaner and laundry in the Miraflores building. It handles everyday clothing, delicate garments and household textiles such as curtains and duvets. Ironing and garment alterations are also part of its services.",
-      "ذا كويك لوندري هي مصبنة ومغسلة في إقامة ميرافلوريس بجليز. تتولى تنظيف الملابس اليومية والقطع الحساسة والمنسوجات المنزلية، مثل الستائر والأغطية، إلى جانب الكي وتعديلات الملابس.",
-      "The Quick Laundry es una tintorería y lavandería en la residencia Miraflores. Se ocupa de prendas cotidianas, tejidos delicados y textiles del hogar, como cortinas y edredones. También ofrece planchado y arreglos de prendas."
+      "The Quick Laundry est un pressing et une blanchisserie qui traite les vêtements du quotidien comme le linge de maison. Une offre distincte s’adresse également aux professionnels.",
+      "The Quick Laundry is a staffed dry cleaner and laundry for everyday clothing and household textiles, with a separate service for businesses.",
+      "ذا كويك لوندري مصبنة تقدم خدمات التنظيف الجاف وغسل الملابس والمنسوجات المنزلية، إلى جانب عرض خاص بالمهنيين.",
+      "The Quick Laundry es una tintorería y lavandería para prendas de uso diario y textiles del hogar, con una oferta diferenciada para profesionales."
     ],
     "profileMeta": [
-      "The Quick Laundry est un pressing et une blanchisserie installés à la résidence Miraflores. L’établissement prend en charge les vêtements du quotidien, les pièces délicates et le linge de maison, notamment les rideaux et les couettes. Le service comprend aussi le repassage et les retouches textiles.",
-      "The Quick Laundry is a dry cleaner and laundry in the Miraflores building. It handles everyday clothing, delicate garments and household textiles such as curtains and duvets. Ironing and garment alterations are also part of its services.",
-      "ذا كويك لوندري هي مصبنة ومغسلة في إقامة ميرافلوريس بجليز. تتولى تنظيف الملابس اليومية والقطع الحساسة والمنسوجات المنزلية، مثل الستائر والأغطية، إلى جانب الكي وتعديلات الملابس.",
-      "The Quick Laundry es una tintorería y lavandería en la residencia Miraflores. Se ocupa de prendas cotidianas, tejidos delicados y textiles del hogar, como cortinas y edredones. También ofrece planchado y arreglos de prendas."
+      "The Quick Laundry est un pressing et une blanchisserie qui traite les vêtements du quotidien comme le linge de maison. Une offre distincte s’adresse.",
+      "The Quick Laundry is a staffed dry cleaner and laundry for everyday clothing and household textiles, with a separate service for businesses.",
+      "ذا كويك لوندري مصبنة تقدم خدمات التنظيف الجاف وغسل الملابس والمنسوجات المنزلية، إلى جانب عرض خاص بالمهنيين.",
+      "The Quick Laundry es una tintorería y lavandería para prendas de uso diario y textiles del hogar, con una oferta diferenciada para profesionales."
     ],
     "profileServices": [
       "Nettoyage à sec • Lavage • Repassage • Linge de maison • Retouches",
@@ -18848,7 +18848,97 @@
     ],
     "reference": "https://www.quicklaundry.ma/contact/",
     "profileReviewed": "2026-12-27",
-    "website": "https://www.quicklaundry.ma/"
+    "website": "https://www.quicklaundry.ma/",
+    "editorialProfile": {
+      "about": [
+        "The Quick Laundry est un pressing et une blanchisserie qui traite les vêtements du quotidien comme le linge de maison. Une offre distincte s’adresse également aux professionnels.",
+        "The Quick Laundry is a staffed dry cleaner and laundry for everyday clothing and household textiles, with a separate service for businesses.",
+        "ذا كويك لوندري مصبنة تقدم خدمات التنظيف الجاف وغسل الملابس والمنسوجات المنزلية، إلى جانب عرض خاص بالمهنيين.",
+        "The Quick Laundry es una tintorería y lavandería para prendas de uso diario y textiles del hogar, con una oferta diferenciada para profesionales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Entretien du linge",
+            "Laundry services",
+            "العناية بالملابس والمنسوجات",
+            "Cuidado textil"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Vêtements et tissus",
+                "Clothing and textiles",
+                "الملابس والأقمشة",
+                "Prendas y tejidos"
+              ],
+              "text": [
+                "Lavage, nettoyage à sec et repassage sont les trois modes d’entretien proposés. Les rideaux et couettes font également partie des textiles traités.",
+                "Washing, dry cleaning and ironing are separate care options. Curtains and duvets are among the household textiles handled.",
+                "تشمل الخيارات الغسل والتنظيف الجاف والكي، كما تتم العناية بالمنسوجات المنزلية مثل الستائر والأغطية.",
+                "Lavado, limpieza en seco y planchado son servicios diferenciados. También se incluyen textiles del hogar como cortinas y edredones."
+              ],
+              "link": {
+                "url": "https://www.quicklaundry.ma/nos-services/",
+                "label": [
+                  "Voir les services",
+                  "View services",
+                  "عرض الخدمات",
+                  "Ver servicios"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Retouches",
+                "Alterations",
+                "تعديلات الملابس",
+                "Arreglos"
+              ],
+              "text": [
+                "Les soins du vêtement comprennent aussi des demandes de retouches et petites réparations, à examiner selon la pièce.",
+                "Garment care also includes alteration and basic repair inquiries, depending on the item.",
+                "تتضمن العناية بالملابس أيضاً إمكانية طلب التعديلات والإصلاحات البسيطة حسب القطعة.",
+                "El cuidado de prendas también contempla consultas sobre arreglos y pequeñas reparaciones, según la pieza."
+              ],
+              "link": {
+                "url": "https://www.quicklaundry.ma/soins/",
+                "label": [
+                  "Les soins",
+                  "Garment care",
+                  "العناية بالملابس",
+                  "Cuidado de prendas"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Hôtellerie et restauration",
+                "Hospitality laundry",
+                "الفنادق والمطاعم",
+                "Hostelería y restauración"
+              ],
+              "text": [
+                "Un service distinct pour les professionnels traite les besoins en linge et textiles d’activité.",
+                "A separate professional service addresses business linen and textile needs.",
+                "هناك خدمة مستقلة للمهنيين لتلبية احتياجات الغسيل والمنسوجات المرتبطة بنشاطهم.",
+                "Un servicio separado para profesionales atiende las necesidades de ropa blanca y textiles de negocios."
+              ],
+              "link": {
+                "url": "https://www.quicklaundry.ma/professionnels/",
+                "label": [
+                  "Service professionnel",
+                  "Business service",
+                  "خدمة المهنيين",
+                  "Servicio profesional"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Pressing Palacio Marrakech",
@@ -18897,16 +18987,16 @@
     "address": "Rue Ibn Toumart, Guéliz, Marrakech 40000, Maroc",
     "phone": "+212 672 40 36 45",
     "profileDescriptions": [
-      "GSI est une entreprise d’informatique de Guéliz qui accompagne les particuliers et les professionnels. Elle propose notamment la vente et la réparation de matériel informatique, le dépannage des ordinateurs, les réseaux et la maintenance des équipements. Son activité inclut également les consommables d’impression et la téléphonie d’entreprise.",
-      "GSI is an IT business in Guéliz serving individuals and companies. Its work includes computer equipment sales and repairs, troubleshooting, network setup and equipment maintenance. It also supplies printer consumables and professional telephony solutions.",
-      "جي إس آي شركة معلوماتية بجليز تخدم الأفراد والمهنيين. تشمل خدماتها بيع وإصلاح معدات الحاسوب، معالجة الأعطال والشبكات وصيانة التجهيزات، إلى جانب مستلزمات الطابعات وحلول الهاتف المهني.",
-      "GSI es una empresa de informática en Guéliz que atiende a particulares y profesionales. Sus servicios incluyen venta y reparación de equipos informáticos, asistencia técnica, redes y mantenimiento, además de consumibles de impresión y telefonía empresarial."
+      "GSI est une entreprise informatique locale qui intervient autant sur le matériel des particuliers que sur les équipements et réseaux professionnels. Elle distingue réparation, installation et maintenance dans son offre.",
+      "GSI is a local IT business serving personal computers and business equipment. Its services distinguish repairs, installations and ongoing maintenance.",
+      "جي إس آي شركة معلوماتية محلية تخدم الحواسيب الشخصية وتجهيزات الشركات، وتفرق بين الإصلاح والتركيب والصيانة.",
+      "GSI es una empresa informática local que atiende ordenadores personales y equipos de empresas, diferenciando reparación, instalación y mantenimiento."
     ],
     "profileMeta": [
-      "GSI est une entreprise d’informatique de Guéliz qui accompagne les particuliers et les professionnels. Elle propose notamment la vente et la réparation de matériel informatique, le dépannage des ordinateurs, les réseaux et la maintenance des équipements. Son activité inclut également les consommables d’impression et la téléphonie d’entreprise.",
-      "GSI is an IT business in Guéliz serving individuals and companies. Its work includes computer equipment sales and repairs, troubleshooting, network setup and equipment maintenance. It also supplies printer consumables and professional telephony solutions.",
-      "جي إس آي شركة معلوماتية بجليز تخدم الأفراد والمهنيين. تشمل خدماتها بيع وإصلاح معدات الحاسوب، معالجة الأعطال والشبكات وصيانة التجهيزات، إلى جانب مستلزمات الطابعات وحلول الهاتف المهني.",
-      "GSI es una empresa de informática en Guéliz que atiende a particulares y profesionales. Sus servicios incluyen venta y reparación de equipos informáticos, asistencia técnica, redes y mantenimiento, además de consumibles de impresión y telefonía empresarial."
+      "GSI est une entreprise informatique locale qui intervient autant sur le matériel des particuliers que sur les équipements et réseaux professionnels. Elle.",
+      "GSI is a local IT business serving personal computers and business equipment. Its services distinguish repairs, installations and ongoing maintenance.",
+      "جي إس آي شركة معلوماتية محلية تخدم الحواسيب الشخصية وتجهيزات الشركات، وتفرق بين الإصلاح والتركيب والصيانة.",
+      "GSI es una empresa informática local que atiende ordenadores personales y equipos de empresas, diferenciando reparación, instalación y mantenimiento."
     ],
     "profileServices": [
       "Matériel informatique • Réparation d’ordinateurs • Maintenance • Réseaux • Consommables",
@@ -18937,7 +19027,88 @@
     "closedDays": [
       "Sunday"
     ],
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "GSI est une entreprise informatique locale qui intervient autant sur le matériel des particuliers que sur les équipements et réseaux professionnels. Elle distingue réparation, installation et maintenance dans son offre.",
+        "GSI is a local IT business serving personal computers and business equipment. Its services distinguish repairs, installations and ongoing maintenance.",
+        "جي إس آي شركة معلوماتية محلية تخدم الحواسيب الشخصية وتجهيزات الشركات، وتفرق بين الإصلاح والتركيب والصيانة.",
+        "GSI es una empresa informática local que atiende ordenadores personales y equipos de empresas, diferenciando reparación, instalación y mantenimiento."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les besoins informatiques",
+            "IT services",
+            "الخدمات المعلوماتية",
+            "Servicios informáticos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Matériel et panne",
+                "Hardware and repairs",
+                "الأجهزة والأعطاب",
+                "Equipos y averías"
+              ],
+              "text": [
+                "Diagnostic et réparation d’ordinateurs, vente de matériel et consommables d’imprimante couvrent les besoins ponctuels.",
+                "Computer diagnostics and repairs, hardware sales and printer consumables cover one-off equipment needs.",
+                "تشمل الاحتياجات الفردية تشخيص وإصلاح الحواسيب وبيع المعدات ومستلزمات الطابعات.",
+                "Diagnóstico y reparación de ordenadores, venta de equipos y consumibles de impresión cubren necesidades puntuales."
+              ]
+            },
+            {
+              "title": [
+                "Réseaux professionnels",
+                "Business networks",
+                "شبكات الشركات",
+                "Redes profesionales"
+              ],
+              "text": [
+                "L’intégration de réseaux, le câblage et le Wi-Fi constituent un service distinct, aux côtés de la téléphonie professionnelle.",
+                "Network integration, cabling and Wi-Fi form a separate service area, alongside business telephony.",
+                "يشكل تركيب الشبكات والكوابل والواي فاي مجالاً مستقلاً، إلى جانب حلول الهاتف المهني.",
+                "La integración de redes, el cableado y el Wi-Fi constituyen un servicio diferenciado, junto con telefonía profesional."
+              ],
+              "link": {
+                "url": "https://www.gsi-info.com/reseau-informatique-wifi-marrakech/",
+                "label": [
+                  "Réseaux et Wi-Fi",
+                  "Network and Wi-Fi",
+                  "الشبكات والواي فاي",
+                  "Redes y Wi-Fi"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Entretien informatique",
+                "IT maintenance",
+                "الصيانة المعلوماتية",
+                "Mantenimiento informático"
+              ],
+              "text": [
+                "La maintenance préventive et corrective concerne notamment les équipements utilisés par les entreprises.",
+                "Preventive and corrective maintenance addresses equipment used by businesses.",
+                "تغطي الصيانة الوقائية والتصحيحية بشكل خاص المعدات المستخدمة لدى الشركات.",
+                "El mantenimiento preventivo y correctivo se dirige, entre otros, a los equipos que utilizan las empresas."
+              ],
+              "link": {
+                "url": "https://www.gsi-info.com/maintenance-informatique-marrakech/",
+                "label": [
+                  "Maintenance",
+                  "Maintenance",
+                  "الصيانة",
+                  "Mantenimiento"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Le Bistrot d’Amaia",
@@ -18945,16 +19116,16 @@
     "address": "84 avenue Hassan II, Guéliz, Marrakech 40000, Maroc",
     "phone": "+212 600 66 56 16",
     "profileDescriptions": [
-      "Le Bistrot d’Amaia retrouve les classiques d’un bistrot français sur l’avenue Hassan II, à proximité de la Grande Poste. La cuisine du chef Abdy comprend des plats traditionnels de brasserie réinterprétés, comme la blanquette de veau et la salade de chèvre chaud. Le restaurant associe salle de restauration et bar à vins.",
-      "Le Bistrot d’Amaia brings French bistro cooking to Avenue Hassan II near the central post office. Chef Abdy’s kitchen serves traditional brasserie dishes with a contemporary approach, including veal blanquette and warm goat cheese salad. A wine bar complements the restaurant.",
-      "بيسترو دامايـا في شارع الحسن الثاني قرب البريد المركزي بجليز، يقدم أطباق البيسترو الفرنسي بلمسة عصرية تحت إشراف الشيف عبدي، مثل لحم العجل بصلصة بيضاء وسلطة جبن الماعز الدافئ. يضم أيضاً باراً للنبيذ.",
-      "Le Bistrot d’Amaia ofrece cocina de bistró francés en la avenida Hassan II, cerca de la oficina central de correos. El chef Abdy reinterpreta platos tradicionales de brasserie, como la blanqueta de ternera y la ensalada de queso de cabra caliente. El restaurante cuenta además con una barra de vinos."
+      "Le Bistrot d’Amaia est un bistrot français et bar à vins de Guéliz, avec le chef Abdy aux commandes de la cuisine.",
+      "Le Bistrot d’Amaia is a French bistro and wine bar in Gueliz, with Chef Abdy leading the kitchen.",
+      "لو بيسترو دامايا مطعم بيسترو فرنسي وبار نبيذ في جليز، يتولى الشيف عبدي إدارة المطبخ.",
+      "Le Bistrot d’Amaia es un bistró francés y bar de vinos en Guéliz, con el chef Abdy al frente de la cocina."
     ],
     "profileMeta": [
-      "Le Bistrot d’Amaia retrouve les classiques d’un bistrot français sur l’avenue Hassan II, à proximité de la Grande Poste. La cuisine du chef Abdy comprend des plats traditionnels de brasserie réinterprétés, comme la blanquette de veau et la salade de chèvre chaud. Le restaurant associe salle de restauration et bar à vins.",
-      "Le Bistrot d’Amaia brings French bistro cooking to Avenue Hassan II near the central post office. Chef Abdy’s kitchen serves traditional brasserie dishes with a contemporary approach, including veal blanquette and warm goat cheese salad. A wine bar complements the restaurant.",
-      "بيسترو دامايـا في شارع الحسن الثاني قرب البريد المركزي بجليز، يقدم أطباق البيسترو الفرنسي بلمسة عصرية تحت إشراف الشيف عبدي، مثل لحم العجل بصلصة بيضاء وسلطة جبن الماعز الدافئ. يضم أيضاً باراً للنبيذ.",
-      "Le Bistrot d’Amaia ofrece cocina de bistró francés en la avenida Hassan II, cerca de la oficina central de correos. El chef Abdy reinterpreta platos tradicionales de brasserie, como la blanqueta de ternera y la ensalada de queso de cabra caliente. El restaurante cuenta además con una barra de vinos."
+      "Le Bistrot d’Amaia est un bistrot français et bar à vins de Guéliz, avec le chef Abdy aux commandes de la cuisine.",
+      "Le Bistrot d’Amaia is a French bistro and wine bar in Gueliz, with Chef Abdy leading the kitchen.",
+      "لو بيسترو دامايا مطعم بيسترو فرنسي وبار نبيذ في جليز، يتولى الشيف عبدي إدارة المطبخ.",
+      "Le Bistrot d’Amaia es un bistró francés y bar de vinos en Guéliz, con el chef Abdy al frente de la cocina."
     ],
     "profileServices": [
       "Cuisine de bistrot • Cuisine française • Déjeuner et dîner • Bar à vins",
@@ -18980,7 +19151,74 @@
     "profileReviewed": "2026-12-27",
     "website": "https://bistrot-amaia-restaurant-marrakech.com/",
     "email": "bistrotamaia@gmail.com",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "Le Bistrot d’Amaia est un bistrot français et bar à vins de Guéliz, avec le chef Abdy aux commandes de la cuisine.",
+        "Le Bistrot d’Amaia is a French bistro and wine bar in Gueliz, with Chef Abdy leading the kitchen.",
+        "لو بيسترو دامايا مطعم بيسترو فرنسي وبار نبيذ في جليز، يتولى الشيف عبدي إدارة المطبخ.",
+        "Le Bistrot d’Amaia es un bistró francés y bar de vinos en Guéliz, con el chef Abdy al frente de la cocina."
+      ],
+      "sections": [
+        {
+          "title": [
+            "À table ou autour d’un verre",
+            "Dining or sharing",
+            "على المائدة أو مع المشروبات",
+            "Comer o compartir"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cuisine de bistrot",
+                "Bistro cooking",
+                "مطبخ البيسترو",
+                "Cocina de bistró"
+              ],
+              "text": [
+                "La carte mêle classiques français, poissons et accents locaux, avec une formule déjeuner en semaine.",
+                "The menu combines French classics, fish and local touches, with a weekday lunch format.",
+                "تجمع القائمة بين الأطباق الفرنسية الكلاسيكية والأسماك ولمسات محلية، مع صيغة غداء خاصة بأيام الأسبوع.",
+                "La carta combina clásicos franceses, pescados y toques locales, con una fórmula de almuerzo entre semana."
+              ],
+              "link": {
+                "url": "https://bistrot-amaia-restaurant-marrakech.com/index.php/menu-2/",
+                "label": [
+                  "Carte des plats",
+                  "Food menu",
+                  "قائمة الأطباق",
+                  "Carta de comida"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Tapas et vins",
+                "Tapas and wine",
+                "تاباس ونبيذ",
+                "Tapas y vinos"
+              ],
+              "text": [
+                "Une carte de petites assiettes et de planches accompagne l’offre de bar à vins ; elle se distingue du repas complet à la carte.",
+                "A separate menu of small plates and sharing boards complements the wine bar, rather than duplicating the full dinner menu.",
+                "تتوفر قائمة منفصلة للأطباق الصغيرة وألواح المشاركة إلى جانب بار النبيذ، وهي مختلفة عن قائمة الوجبات الكاملة.",
+                "Una carta separada de pequeñas porciones y tablas para compartir complementa el bar de vinos, distinta del menú completo."
+              ],
+              "link": {
+                "url": "https://bistrot-amaia-restaurant-marrakech.com/index.php/menu-4/",
+                "label": [
+                  "Carte des tapas",
+                  "Tapas menu",
+                  "قائمة التاباس",
+                  "Carta de tapas"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "La Collégiale Marrakech",
@@ -18988,16 +19226,16 @@
     "address": "78 avenue Hassan II, Guéliz, Marrakech 40000, Maroc",
     "phone": "+212 776 84 88 18",
     "profileDescriptions": [
-      "La Collégiale est une table de cuisine contemporaine franco-asiatique située avenue Hassan II, près de la Grande Poste. Le chef franco-thaïlandais Paul Dufour associe des techniques de cuisine française à des influences asiatiques. Le restaurant propose une carte, une formule déjeuner et un menu dégustation dans une salle de taille intimiste.",
-      "La Collégiale is a contemporary French-Asian restaurant on Avenue Hassan II near the central post office. French-Thai chef Paul Dufour combines French cooking techniques with Asian influences. Guests can choose from an à la carte menu, a lunch menu or a tasting menu in a smaller dining room.",
-      "لا كوليجيال مطعم معاصر يجمع المطبخ الفرنسي والآسيوي في شارع الحسن الثاني قرب البريد المركزي. يجمع الشيف الفرنسي التايلاندي بول دوفور بين تقنيات المطبخ الفرنسي ونكهات آسيا. يقدم المطعم قائمة أطباق منفردة وقائمة غداء وقائمة تذوق في قاعة صغيرة نسبياً.",
-      "La Collégiale es un restaurante contemporáneo francoasiático situado en la avenida Hassan II, cerca de la oficina central de correos. El chef francotailandés Paul Dufour combina técnicas francesas con influencias asiáticas. El restaurante ofrece carta, menú de almuerzo y menú degustación en una sala de tamaño reducido."
+      "La Collégiale propose une cuisine contemporaine franco-asiatique. Le chef Paul Dufour, franco-thaïlandais, associe techniques françaises, saveurs thaïlandaises et produits régionaux dans une salle de 56 couverts.",
+      "La Collégiale serves contemporary French-Asian cooking. French-Thai chef Paul Dufour brings French technique, Thai flavors and regional ingredients together in a 56-seat dining room.",
+      "يقدم لا كوليجيال مطبخاً معاصراً يمزج بين التأثيرين الفرنسي والآسيوي. يجمع الشيف الفرنسي التايلاندي بول دوفور بين التقنيات الفرنسية والنكهات التايلاندية والمنتجات المحلية في قاعة تضم 56 مقعداً.",
+      "La Collégiale ofrece cocina contemporánea francoasiática. El chef francotailandés Paul Dufour combina técnica francesa, sabores tailandeses y productos regionales en un comedor de 56 plazas."
     ],
     "profileMeta": [
-      "La Collégiale est une table de cuisine contemporaine franco-asiatique située avenue Hassan II, près de la Grande Poste. Le chef franco-thaïlandais Paul Dufour associe des techniques de cuisine française à des influences asiatiques. Le restaurant propose une carte, une formule déjeuner et un menu dégustation dans une salle de taille intimiste.",
-      "La Collégiale is a contemporary French-Asian restaurant on Avenue Hassan II near the central post office. French-Thai chef Paul Dufour combines French cooking techniques with Asian influences. Guests can choose from an à la carte menu, a lunch menu or a tasting menu in a smaller dining room.",
-      "لا كوليجيال مطعم معاصر يجمع المطبخ الفرنسي والآسيوي في شارع الحسن الثاني قرب البريد المركزي. يجمع الشيف الفرنسي التايلاندي بول دوفور بين تقنيات المطبخ الفرنسي ونكهات آسيا. يقدم المطعم قائمة أطباق منفردة وقائمة غداء وقائمة تذوق في قاعة صغيرة نسبياً.",
-      "La Collégiale es un restaurante contemporáneo francoasiático situado en la avenida Hassan II, cerca de la oficina central de correos. El chef francotailandés Paul Dufour combina técnicas francesas con influencias asiáticas. El restaurante ofrece carta, menú de almuerzo y menú degustación en una sala de tamaño reducido."
+      "La Collégiale propose une cuisine contemporaine franco-asiatique. Le chef Paul Dufour, franco-thaïlandais, associe techniques françaises, saveurs.",
+      "La Collégiale serves contemporary French-Asian cooking. French-Thai chef Paul Dufour brings French technique, Thai flavors and regional ingredients.",
+      "يقدم لا كوليجيال مطبخاً معاصراً يمزج بين التأثيرين الفرنسي والآسيوي. يجمع الشيف الفرنسي التايلاندي بول دوفور بين التقنيات الفرنسية والنكهات التايلاندية.",
+      "La Collégiale ofrece cocina contemporánea francoasiática. El chef francotailandés Paul Dufour combina técnica francesa, sabores tailandeses y productos."
     ],
     "profileServices": [
       "Cuisine franco-asiatique • Carte • Menu déjeuner • Menu dégustation",
@@ -19023,7 +19261,115 @@
     "profileReviewed": "2026-12-27",
     "website": "https://lacollegialemarrakech.com/",
     "email": "contact@lacollegialemarrakech.com",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "La Collégiale propose une cuisine contemporaine franco-asiatique. Le chef Paul Dufour, franco-thaïlandais, associe techniques françaises, saveurs thaïlandaises et produits régionaux dans une salle de 56 couverts.",
+        "La Collégiale serves contemporary French-Asian cooking. French-Thai chef Paul Dufour brings French technique, Thai flavors and regional ingredients together in a 56-seat dining room.",
+        "يقدم لا كوليجيال مطبخاً معاصراً يمزج بين التأثيرين الفرنسي والآسيوي. يجمع الشيف الفرنسي التايلاندي بول دوفور بين التقنيات الفرنسية والنكهات التايلاندية والمنتجات المحلية في قاعة تضم 56 مقعداً.",
+        "La Collégiale ofrece cocina contemporánea francoasiática. El chef francotailandés Paul Dufour combina técnica francesa, sabores tailandeses y productos regionales en un comedor de 56 plazas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Choisir son menu",
+            "Choose a menu",
+            "اختيار القائمة",
+            "Elegir el menú"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "À la carte",
+                "À la carte",
+                "الطلب حسب القائمة",
+                "A la carta"
+              ],
+              "text": [
+                "La carte de novembre 2026 propose notamment des associations de truite de l’Atlas et de yuzu, ou de bœuf maturé et basilic thaï.",
+                "The November 2026 menu features combinations such as Atlas trout with yuzu, or aged beef with Thai basil.",
+                "تتضمن قائمة نوفمبر 2026 أطباقاً تجمع، مثلاً، سمك التروتة من الأطلس واليوزو، أو اللحم المعتق والريحان التايلاندي.",
+                "La carta de noviembre de 2026 incluye combinaciones como trucha del Atlas con yuzu o ternera madurada con albahaca tailandesa."
+              ],
+              "link": {
+                "url": "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-All-.pdf",
+                "label": [
+                  "Voir la carte",
+                  "View menu",
+                  "عرض القائمة",
+                  "Ver carta"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Menus dégustation",
+                "Tasting menus",
+                "قوائم التذوق",
+                "Menús degustación"
+              ],
+              "text": [
+                "Deux menus de dégustation structurés autour du bœuf de l’Atlas en trois temps et du homard bleu en cinq temps.",
+                "Two tasting formats feature a three-course Atlas beef menu and a five-course blue lobster menu.",
+                "صيغتان للتذوق: قائمة من ثلاثة أطباق بلحم الأطلس وقائمة من خمسة أطباق بالكركند الأزرق.",
+                "Dos formatos de degustación: menú de ternera del Atlas en tres tiempos y de bogavante azul en cinco tiempos."
+              ],
+              "link": {
+                "url": "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-5-Temps.pdf",
+                "label": [
+                  "Menu en cinq temps",
+                  "Five-course menu",
+                  "قائمة خمس مراحل",
+                  "Menú de cinco tiempos"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Déjeuner et boissons",
+                "Lunch and drinks",
+                "الغداء والمشروبات",
+                "Almuerzo y bebidas"
+              ],
+              "text": [
+                "Le déjeuner dispose de sa propre formule en deux ou trois plats. La carte des boissons comprend également des cocktails sans alcool.",
+                "Lunch has its own two- or three-course format. The drinks menu also includes mocktails.",
+                "للغداء قائمة خاصة من طبقين أو ثلاثة، وتشمل قائمة المشروبات أيضاً كوكتيلات بدون كحول.",
+                "El almuerzo cuenta con una fórmula propia de dos o tres platos. La carta de bebidas incluye también cócteles sin alcohol."
+              ],
+              "link": {
+                "url": "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-All-2.pdf",
+                "label": [
+                  "Menu déjeuner",
+                  "Lunch menu",
+                  "قائمة الغداء",
+                  "Menú de almuerzo"
+                ],
+                "badge": [
+                  "PDF",
+                  "PDF",
+                  "PDF",
+                  "PDF"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "NK Nails Bar Lounge",
@@ -19039,16 +19385,16 @@
     ],
     "officialHours": true,
     "profileDescriptions": [
-      "Ce centre de beauté de l’avenue Mohammed V est particulièrement axé sur les ongles, avec manucure, pédicure, gel, BIAB et nail art. Il réunit également coiffure, soins du visage, cils et épilation, au premier étage de la résidence Nacarat.",
-      "This beauty salon on Avenue Mohammed V focuses on nail care, from manicures and pedicures to gel, BIAB and nail art. Hair services, facials, lash treatments and waxing are also offered at its first-floor location in Résidence Nacarat.",
-      "مركز للعناية بالجمال بشارع محمد الخامس، متخصص خصوصاً في العناية بالأظافر واليدين والقدمين، بما فيها الجل وتقنية BIAB وتزيين الأظافر. توجد أيضاً خدمات تصفيف الشعر والعناية بالوجه والرموش وإزالة الشعر في الطابق الأول من إقامة ناكارات.",
-      "Este centro de belleza de la avenida Mohammed V se especializa en el cuidado de las uñas, con manicura, pedicura, gel, BIAB y nail art. También ofrece peluquería, tratamientos faciales, pestañas y depilación en la primera planta de Résidence Nacarat."
+      "NK Nails Bar Lounge est avant tout une onglerie, complétée par des prestations de beauté permettant de réunir plusieurs soins lors d’une même visite.",
+      "NK Nails Bar Lounge centers on nail care, with additional beauty services for clients combining treatments in one visit.",
+      "يتمحور إن كاي نيلز بار لاونج حول العناية بالأظافر، إلى جانب خدمات تجميل أخرى يمكن الجمع بينها خلال زيارة واحدة.",
+      "NK Nails Bar Lounge se centra en el cuidado de uñas, con servicios estéticos complementarios para quienes desean combinar tratamientos."
     ],
     "profileMeta": [
-      "Ce centre de beauté de l’avenue Mohammed V est particulièrement axé sur les ongles, avec manucure, pédicure, gel, BIAB et nail art. Il réunit également coiffure, soins du visage, cils et épilation, au premier étage de la résidence Nacarat.",
-      "This beauty salon on Avenue Mohammed V focuses on nail care, from manicures and pedicures to gel, BIAB and nail art. Hair services, facials, lash treatments and waxing are also offered at its first-floor location in Résidence Nacarat.",
-      "مركز للعناية بالجمال بشارع محمد الخامس، متخصص خصوصاً في العناية بالأظافر واليدين والقدمين، بما فيها الجل وتقنية BIAB وتزيين الأظافر. توجد أيضاً خدمات تصفيف الشعر والعناية بالوجه والرموش وإزالة الشعر في الطابق الأول من إقامة ناكارات.",
-      "Este centro de belleza de la avenida Mohammed V se especializa en el cuidado de las uñas, con manicura, pedicura, gel, BIAB y nail art. También ofrece peluquería, tratamientos faciales, pestañas y depilación en la primera planta de Résidence Nacarat."
+      "NK Nails Bar Lounge est avant tout une onglerie, complétée par des prestations de beauté permettant de réunir plusieurs soins lors d’une même visite.",
+      "NK Nails Bar Lounge centers on nail care, with additional beauty services for clients combining treatments in one visit.",
+      "يتمحور إن كاي نيلز بار لاونج حول العناية بالأظافر، إلى جانب خدمات تجميل أخرى يمكن الجمع بينها خلال زيارة واحدة.",
+      "NK Nails Bar Lounge se centra en el cuidado de uñas, con servicios estéticos complementarios para quienes desean combinar tratamientos."
     ],
     "profileServices": [
       "Manucure et pédicure • Gel et BIAB • Coiffure • Soins visage • Cils et épilation",
@@ -19072,7 +19418,74 @@
     ],
     "reference": "https://www.nknailsbar.com/contactez-nous/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "NK Nails Bar Lounge est avant tout une onglerie, complétée par des prestations de beauté permettant de réunir plusieurs soins lors d’une même visite.",
+        "NK Nails Bar Lounge centers on nail care, with additional beauty services for clients combining treatments in one visit.",
+        "يتمحور إن كاي نيلز بار لاونج حول العناية بالأظافر، إلى جانب خدمات تجميل أخرى يمكن الجمع بينها خلال زيارة واحدة.",
+        "NK Nails Bar Lounge se centra en el cuidado de uñas, con servicios estéticos complementarios para quienes desean combinar tratamientos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Mains, pieds et beauté",
+            "Nail and beauty care",
+            "العناية باليدين والقدمين والتجميل",
+            "Manos, pies y belleza"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Ongles naturels ou extensions",
+                "Natural nails or extensions",
+                "الأظافر الطبيعية أو التركيب",
+                "Uñas naturales o extensiones"
+              ],
+              "text": [
+                "La carte distingue vernis semi-permanent, renforcement BIAB, extensions en gel et Gel-X. La décoration des ongles fait l’objet d’une prestation séparée.",
+                "The menu distinguishes semi-permanent polish, BIAB overlays, gel and Gel-X extensions. Nail art is a separate choice.",
+                "تفرق القائمة بين الطلاء شبه الدائم وتقوية الأظافر بتقنية BIAB وتركيب الجل وGel-X، وتتوفر زخرفة الأظافر كخدمة مستقلة.",
+                "La carta distingue esmalte semipermanente, refuerzo BIAB y extensiones de gel y Gel-X. El nail art es otra opción."
+              ],
+              "link": {
+                "url": "https://www.nknailsbar.com/salon-onglerie-marrakech/",
+                "label": [
+                  "Voir l’onglerie",
+                  "Nail services",
+                  "خدمات الأظافر",
+                  "Ver servicios de uñas"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Pédicure et autres soins",
+                "Pedicure and other beauty services",
+                "العناية بالقدمين وخدمات أخرى",
+                "Pedicura y otros cuidados"
+              ],
+              "text": [
+                "La pédicure classique ou de type spa côtoie les prestations de coiffure, de soins du visage, de cils et d’épilation.",
+                "Classic and spa pedicures sit alongside hair services, facials, lash care and waxing.",
+                "تتوفر العناية التقليدية بالقدمين أو بأسلوب السبا، إلى جانب تصفيف الشعر والعناية بالوجه والرموش وإزالة الشعر.",
+                "La pedicura clásica o spa se combina con peluquería, tratamientos faciales, pestañas y depilación."
+              ],
+              "link": {
+                "url": "https://www.nknailsbar.com/menu-nk-nails-bar-lounge-prices/",
+                "label": [
+                  "Carte des soins",
+                  "Beauty menu",
+                  "قائمة العناية",
+                  "Carta de tratamientos"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "French Vibe Marrakech",
@@ -19084,16 +19497,16 @@
     "hours": "Monday 10:30-22:00, Tuesday 10:30-22:00, Wednesday 10:30-22:00, Thursday 10:30-22:00, Friday 10:30-22:00, Saturday 10:30-22:00, Sunday 10:30-22:00",
     "officialHours": true,
     "profileDescriptions": [
-      "French Vibe est un salon de coiffure et institut de beauté exclusivement féminin de l’avenue Yacoub El Mansour. Coiffure, coloration, onglerie et soins esthétiques y sont réunis, avec un espace privé à l’abri des regards pour les clientes qui le souhaitent.",
-      "French Vibe is a women-only hair and beauty salon on Avenue Yacoub El Mansour. Haircuts, coloring, nail care and beauty treatments are available in a setting that includes a private area for clients who prefer greater privacy.",
-      "فرنش فايب صالون نسائي لتصفيف الشعر والتجميل في شارع يعقوب المنصور بجليز، يضم خدمات قص الشعر وصباغته والعناية بالأظافر والوجه، مع فضاء خاص يحفظ خصوصية الزبونات.",
-      "French Vibe es un centro de peluquería y estética exclusivo para mujeres en la avenida Yacoub El Mansour. Ofrece cortes, coloración, manicura y tratamientos estéticos, con un espacio reservado para quienes prefieren mayor privacidad."
+      "French Vibe est un salon de coiffure et de beauté entièrement féminin. Il dispose d’un espace privé sans vis-à-vis, pensé pour les femmes qui souhaitent se faire coiffer à l’abri des regards.",
+      "French Vibe is a women-only hair and beauty salon, with a private space screened from outside view for clients who prefer privacy.",
+      "فرنش فايب صالون نسائي بالكامل، يوفر فضاءً خاصاً بعيداً عن الأنظار لمن ترغب في تصفيف شعرها بخصوصية.",
+      "French Vibe es un salón de peluquería y belleza exclusivamente femenino, con un espacio privado protegido de las miradas exteriores."
     ],
     "profileMeta": [
-      "French Vibe est un salon de coiffure et institut de beauté exclusivement féminin de l’avenue Yacoub El Mansour. Coiffure, coloration, onglerie et soins esthétiques y sont réunis, avec un espace privé à l’abri des regards pour les clientes qui le souhaitent.",
-      "French Vibe is a women-only hair and beauty salon on Avenue Yacoub El Mansour. Haircuts, coloring, nail care and beauty treatments are available in a setting that includes a private area for clients who prefer greater privacy.",
-      "فرنش فايب صالون نسائي لتصفيف الشعر والتجميل في شارع يعقوب المنصور بجليز، يضم خدمات قص الشعر وصباغته والعناية بالأظافر والوجه، مع فضاء خاص يحفظ خصوصية الزبونات.",
-      "French Vibe es un centro de peluquería y estética exclusivo para mujeres en la avenida Yacoub El Mansour. Ofrece cortes, coloración, manicura y tratamientos estéticos, con un espacio reservado para quienes prefieren mayor privacidad."
+      "French Vibe est un salon de coiffure et de beauté entièrement féminin. Il dispose d’un espace privé sans vis-à-vis, pensé pour les femmes qui souhaitent.",
+      "French Vibe is a women-only hair and beauty salon, with a private space screened from outside view for clients who prefer privacy.",
+      "فرنش فايب صالون نسائي بالكامل، يوفر فضاءً خاصاً بعيداً عن الأنظار لمن ترغب في تصفيف شعرها بخصوصية.",
+      "French Vibe es un salón de peluquería y belleza exclusivamente femenino, con un espacio privado protegido de las miradas exteriores."
     ],
     "profileServices": [
       "Coiffure femme • Coloration et balayage • Onglerie • Cils et sourcils • Épilation",
@@ -19116,7 +19529,79 @@
       ]
     ],
     "reference": "https://frenchvibemarrakech.com/contact",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "French Vibe est un salon de coiffure et de beauté entièrement féminin. Il dispose d’un espace privé sans vis-à-vis, pensé pour les femmes qui souhaitent se faire coiffer à l’abri des regards.",
+        "French Vibe is a women-only hair and beauty salon, with a private space screened from outside view for clients who prefer privacy.",
+        "فرنش فايب صالون نسائي بالكامل، يوفر فضاءً خاصاً بعيداً عن الأنظار لمن ترغب في تصفيف شعرها بخصوصية.",
+        "French Vibe es un salón de peluquería y belleza exclusivamente femenino, con un espacio privado protegido de las miradas exteriores."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les prestations",
+            "Beauty services",
+            "خدمات التجميل",
+            "Servicios de belleza"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cheveux",
+                "Hair",
+                "الشعر",
+                "Cabello"
+              ],
+              "text": [
+                "Coupe, brushing, coloration, balayage et lissage brésilien font partie de la carte capillaire.",
+                "Haircuts, blow-drys, color, balayage and Brazilian straightening feature on the hair menu.",
+                "تضم قائمة الشعر القص والسيشوار والصباغة والبلاياج والتنعيم البرازيلي.",
+                "Corte, secado, color, balayage y alisado brasileño forman parte de la carta capilar."
+              ],
+              "link": {
+                "url": "https://frenchvibemarrakech.com/coiffure",
+                "label": [
+                  "Voir la coiffure",
+                  "Hair services",
+                  "خدمات الشعر",
+                  "Ver peluquería"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Onglerie et esthétique",
+                "Nails and beauty",
+                "الأظافر والتجميل",
+                "Uñas y estética"
+              ],
+              "text": [
+                "Manucure, pédicure, BIAB et Gel-X sont complétés par l’épilation, les soins du visage et les prestations cils et sourcils.",
+                "Manicure, pedicure, BIAB and Gel-X are complemented by waxing, facials, lash and brow services.",
+                "إلى جانب العناية بالأظافر وتقنيات BIAB وGel-X، تتوفر إزالة الشعر والعناية بالوجه والرموش والحواجب.",
+                "Manicura, pedicura, BIAB y Gel-X se complementan con depilación, tratamientos faciales, pestañas y cejas."
+              ]
+            },
+            {
+              "title": [
+                "Massages et détente",
+                "Massage and relaxation",
+                "التدليك والاسترخاء",
+                "Masajes y relajación"
+              ],
+              "text": [
+                "Massages de détente et soins esthétiques de type spa complètent les prestations de coiffure et d’onglerie.",
+                "Relaxation massages and spa-style beauty care complement the hair and nail services.",
+                "تكمل جلسات التدليك للاسترخاء والعناية التجميلية خدمات تصفيف الشعر والأظافر.",
+                "Los masajes relajantes y cuidados estéticos de tipo spa complementan los servicios de peluquería y uñas."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Ouadia Hair Marrakech",
@@ -19126,16 +19611,16 @@
     "phone": "+212 619 10 12 26",
     "whatsapp": "+212 619 10 12 26",
     "profileDescriptions": [
-      "Ouadia Hair, rue Tariq Bnou Ziad, se consacre principalement à la coiffure et aux techniques de coloration. Le salon travaille les coupes, brushings, balayages et ombrés, ainsi que les lissages, soins capillaires et extensions.",
-      "Ouadia Hair on Rue Tariq Bnou Ziad specializes in hair styling and color techniques. Its services include cuts, blowouts, balayage, ombré, smoothing treatments, hair care and extensions.",
-      "أواديا هير صالون للشعر في زنقة طارق بن زياد بجليز، يركز على القص والتصفيف وتقنيات الصباغة مثل البالياج والأومبري، إضافة إلى التمليس والعناية بالشعر وتركيب الوصلات.",
-      "Ouadia Hair, en la rue Tariq Bnou Ziad, se centra en la peluquería y las técnicas de coloración. Ofrece cortes, secado, balayage, ombré, alisados, tratamientos capilares y extensiones."
+      "Ouadia Hair se consacre à la coiffure et à la couleur. Le balayage fait partie de ses spécialités, à côté des coupes et de l’entretien des extensions.",
+      "Ouadia Hair focuses on hair styling and color, with balayage as a specialty alongside cutting and extension care.",
+      "يتخصص أواديا هير في تصفيف الشعر وصباغته، مع اهتمام خاص بالبلاياج إلى جانب القص والعناية بوصلات الشعر.",
+      "Ouadia Hair se centra en peluquería y color, con especialidad en balayage, además de cortes y mantenimiento de extensiones."
     ],
     "profileMeta": [
-      "Ouadia Hair, rue Tariq Bnou Ziad, se consacre principalement à la coiffure et aux techniques de coloration. Le salon travaille les coupes, brushings, balayages et ombrés, ainsi que les lissages, soins capillaires et extensions.",
-      "Ouadia Hair on Rue Tariq Bnou Ziad specializes in hair styling and color techniques. Its services include cuts, blowouts, balayage, ombré, smoothing treatments, hair care and extensions.",
-      "أواديا هير صالون للشعر في زنقة طارق بن زياد بجليز، يركز على القص والتصفيف وتقنيات الصباغة مثل البالياج والأومبري، إضافة إلى التمليس والعناية بالشعر وتركيب الوصلات.",
-      "Ouadia Hair, en la rue Tariq Bnou Ziad, se centra en la peluquería y las técnicas de coloración. Ofrece cortes, secado, balayage, ombré, alisados, tratamientos capilares y extensiones."
+      "Ouadia Hair se consacre à la coiffure et à la couleur. Le balayage fait partie de ses spécialités, à côté des coupes et de l’entretien des extensions.",
+      "Ouadia Hair focuses on hair styling and color, with balayage as a specialty alongside cutting and extension care.",
+      "يتخصص أواديا هير في تصفيف الشعر وصباغته، مع اهتمام خاص بالبلاياج إلى جانب القص والعناية بوصلات الشعر.",
+      "Ouadia Hair se centra en peluquería y color, con especialidad en balayage, además de cortes y mantenimiento de extensiones."
     ],
     "profileServices": [
       "Coupe et brushing • Coloration • Balayage et ombré • Lissage • Extensions",
@@ -19158,7 +19643,82 @@
       ]
     ],
     "reference": "https://ouadiahairmarrakech.com/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Ouadia Hair se consacre à la coiffure et à la couleur. Le balayage fait partie de ses spécialités, à côté des coupes et de l’entretien des extensions.",
+        "Ouadia Hair focuses on hair styling and color, with balayage as a specialty alongside cutting and extension care.",
+        "يتخصص أواديا هير في تصفيف الشعر وصباغته، مع اهتمام خاص بالبلاياج إلى جانب القص والعناية بوصلات الشعر.",
+        "Ouadia Hair se centra en peluquería y color, con especialidad en balayage, además de cortes y mantenimiento de extensiones."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Coiffure et couleur",
+            "Hair and color",
+            "تصفيف وصباغة الشعر",
+            "Peluquería y color"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Balayage et nuances",
+                "Highlights and tones",
+                "البلاياج وتدرجات اللون",
+                "Balayage y matices"
+              ],
+              "text": [
+                "Coloration des racines, ombré, balayage et patine permettent de distinguer entretien de couleur et changement plus marqué.",
+                "Root color, ombré, balayage and toner distinguish color maintenance from a more substantial change.",
+                "تتوفر صباغة الجذور والأومبري والبلاياج وتصحيح درجات اللون، سواء لتجديد اللون أو تغييره بشكل أكبر.",
+                "Color de raíces, ombré, balayage y matización permiten distinguir entre mantenimiento y cambios de color."
+              ],
+              "link": {
+                "url": "https://ouadiahairmarrakech.com/balayage",
+                "label": [
+                  "Découvrir le balayage",
+                  "Explore balayage",
+                  "اكتشف البلاياج",
+                  "Ver balayage"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Coupe, soin et extensions",
+                "Cut, care and extensions",
+                "القص والعناية والوصلات",
+                "Corte, cuidado y extensiones"
+              ],
+              "text": [
+                "Le salon distingue coupe et brushing, soin capillaire, lissage et pose ou dépose d’extensions.",
+                "Haircuts and blow-drys, conditioning treatments, straightening, and fitting or removing extensions are separate services.",
+                "تشمل الخدمات القص والسيشوار والعناية بالشعر والتنعيم وتركيب الوصلات وإزالتها، كل منها خدمة مستقلة.",
+                "Corte y secado, tratamientos capilares, alisado y colocación o retirada de extensiones son servicios diferenciados."
+              ],
+              "link": {
+                "url": "https://ouadiahairmarrakech.com/services",
+                "label": [
+                  "Voir les services",
+                  "View services",
+                  "عرض الخدمات",
+                  "Ver servicios"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "hours": "Monday 10:30-23:00, Tuesday 10:30-23:00, Wednesday 10:30-23:00, Thursday 10:30-23:00, Friday 10:30-23:00, Saturday 10:30-23:00",
+    "officialHours": true,
+    "hoursNote": [
+      "Du lundi au samedi : 10 h 30–23 h. Dimanche sur rendez-vous.",
+      "Monday–Saturday: 10:30 AM–11 PM. Sunday by appointment.",
+      "الاثنين–السبت: 10:30 صباحاً–11 مساءً. الأحد بموعد مسبق.",
+      "Lunes–sábado: 10:30–23:00. Domingo con cita previa."
+    ]
   },
   {
     "name": "Beauty Bar Concept",
@@ -19170,16 +19730,16 @@
     "hours": "Monday 10:00-23:30, Tuesday 10:00-23:30, Wednesday 10:00-23:30, Thursday 10:00-23:30, Friday 10:00-23:30, Saturday 10:00-23:30, Sunday 10:00-23:30",
     "officialHours": true,
     "profileDescriptions": [
-      "Beauty Bar Concept est un institut de beauté installé au Marrakech Plaza, place du 16 Novembre. Outre la coiffure et la coloration, il propose manucure, pédicure, soins du visage, maquillage et prestations pour les mariées.",
-      "Beauty Bar Concept is a hair and beauty salon at Marrakech Plaza on Place du 16 Novembre. Its services span hair styling, color, manicure, pedicure, facials, makeup and bridal styling.",
-      "بيوتي بار كونسبت معهد للتجميل في مراكش بلازا بساحة 16 نونبر. يجمع بين تصفيف الشعر وصباغته والعناية بالأظافر والقدمين والوجه، إضافة إلى المكياج وتصفيف شعر العرائس.",
-      "Beauty Bar Concept es un centro de belleza situado en Marrakech Plaza, en la plaza del 16 de Noviembre. Ofrece peluquería, coloración, manicura, pedicura, cuidados faciales, maquillaje y servicios para novias."
+      "Beauty Bar Concept rassemble coiffure, esthétique et soins de détente dans un même salon, avec une offre adaptée aussi aux préparatifs d’un événement.",
+      "Beauty Bar Concept brings hair styling, beauty services and relaxation treatments together, including bridal preparation.",
+      "يجمع بيوتي بار كونسبت بين تصفيف الشعر وخدمات التجميل والعناية والاسترخاء، بما في ذلك التحضير للمناسبات والأعراس.",
+      "Beauty Bar Concept reúne peluquería, estética y tratamientos de relajación, con opciones para preparativos de boda."
     ],
     "profileMeta": [
-      "Beauty Bar Concept est un institut de beauté installé au Marrakech Plaza, place du 16 Novembre. Outre la coiffure et la coloration, il propose manucure, pédicure, soins du visage, maquillage et prestations pour les mariées.",
-      "Beauty Bar Concept is a hair and beauty salon at Marrakech Plaza on Place du 16 Novembre. Its services span hair styling, color, manicure, pedicure, facials, makeup and bridal styling.",
-      "بيوتي بار كونسبت معهد للتجميل في مراكش بلازا بساحة 16 نونبر. يجمع بين تصفيف الشعر وصباغته والعناية بالأظافر والقدمين والوجه، إضافة إلى المكياج وتصفيف شعر العرائس.",
-      "Beauty Bar Concept es un centro de belleza situado en Marrakech Plaza, en la plaza del 16 de Noviembre. Ofrece peluquería, coloración, manicura, pedicura, cuidados faciales, maquillaje y servicios para novias."
+      "Beauty Bar Concept rassemble coiffure, esthétique et soins de détente dans un même salon, avec une offre adaptée aussi aux préparatifs d’un événement.",
+      "Beauty Bar Concept brings hair styling, beauty services and relaxation treatments together, including bridal preparation.",
+      "يجمع بيوتي بار كونسبت بين تصفيف الشعر وخدمات التجميل والعناية والاسترخاء، بما في ذلك التحضير للمناسبات والأعراس.",
+      "Beauty Bar Concept reúne peluquería, estética y tratamientos de relajación, con opciones para preparativos de boda."
     ],
     "profileServices": [
       "Coiffure et coloration • Onglerie • Soins du visage • Maquillage • Coiffure mariée",
@@ -19202,7 +19762,79 @@
       ]
     ],
     "reference": "https://beautybarconcepts.com/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Beauty Bar Concept rassemble coiffure, esthétique et soins de détente dans un même salon, avec une offre adaptée aussi aux préparatifs d’un événement.",
+        "Beauty Bar Concept brings hair styling, beauty services and relaxation treatments together, including bridal preparation.",
+        "يجمع بيوتي بار كونسبت بين تصفيف الشعر وخدمات التجميل والعناية والاسترخاء، بما في ذلك التحضير للمناسبات والأعراس.",
+        "Beauty Bar Concept reúne peluquería, estética y tratamientos de relajación, con opciones para preparativos de boda."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Prestations",
+            "Services",
+            "الخدمات",
+            "Servicios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Coiffure",
+                "Hair",
+                "الشعر",
+                "Peluquería"
+              ],
+              "text": [
+                "Coupes, coiffage, coloration et soins capillaires constituent les principales prestations de coiffure.",
+                "Haircuts, styling, color and haircare form the core hair services.",
+                "تشمل خدمات الشعر القص والتصفيف والصباغة والعناية بالشعر.",
+                "Cortes, peinados, coloración y cuidados capilares son las principales opciones."
+              ]
+            },
+            {
+              "title": [
+                "Ongles et regard",
+                "Nails and brows",
+                "الأظافر والرموش والحواجب",
+                "Uñas y mirada"
+              ],
+              "text": [
+                "La carte distingue manucure, pédicure, cils et sourcils, ainsi que maquillage permanent.",
+                "The salon separates manicure, pedicure, lashes and brows, and permanent makeup.",
+                "تشمل قائمة الخدمات العناية بأظافر اليدين والقدمين والرموش والحواجب والمكياج الدائم.",
+                "La carta distingue manicura, pedicura, pestañas y cejas, además de maquillaje permanente."
+              ]
+            },
+            {
+              "title": [
+                "Visage et détente",
+                "Facials and relaxation",
+                "العناية بالوجه والاسترخاء",
+                "Rostro y relajación"
+              ],
+              "text": [
+                "Soins du visage, épilation et massages sont également proposés, ainsi que des prestations de maquillage pour la mariée.",
+                "Facials, hair removal and massage are separate options, alongside bridal makeup services.",
+                "تتوفر أيضاً العناية بالوجه وإزالة الشعر والتدليك، إلى جانب مكياج العروس.",
+                "También figuran tratamientos faciales, depilación, masajes y maquillaje de novia."
+              ],
+              "link": {
+                "url": "https://beautybarconcepts.com/services",
+                "label": [
+                  "Voir les prestations",
+                  "Explore services",
+                  "عرض الخدمات",
+                  "Ver servicios"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "La Bottega Marrakech",
@@ -19210,16 +19842,16 @@
     "address": "Magasin 7, rue Imam Ali, face à l’église des Saints-Martyrs, Hivernage, Marrakech 40000, Maroc",
     "phone": "+212 808 60 26 01",
     "profileDescriptions": [
-      "Face à l’église des Saints-Martyrs, La Bottega associe restaurant italien et épicerie fine. Sa carte privilégie les classiques italiens, notamment les pâtes, raviolis, antipasti et pizzas à la coupe. Le restaurant dispose d’une petite salle et d’une terrasse.",
-      "Across from the Saints-Martyrs church, La Bottega combines an Italian restaurant with a specialty grocery. Its menu centers on Italian classics including pasta, ravioli, antipasti and pizza by the slice. There is a small dining room and outdoor terrace.",
-      "تقع لا بوتيغا مقابل كنيسة الشهداء القديسين بالحيفرناج، وتجمع بين مطعم إيطالي ومتجر للمنتجات الغذائية المختارة. تقدم أطباق المعكرونة والرافيولي والمقبلات والبيتزا بالقطعة، وتضم قاعة صغيرة وتراساً.",
-      "Frente a la iglesia de los Santos Mártires, La Bottega combina un restaurante italiano con una tienda gourmet. La carta gira en torno a clásicos como pasta, raviolis, antipasti y pizza al corte. Tiene un pequeño comedor y una terraza."
+      "La Bottega associe un restaurant italien à une épicerie fine consacrée aux produits de cuisine italienne. Le restaurant dispose d’une salle intérieure et d’une terrasse.",
+      "La Bottega combines an Italian restaurant with a specialty grocery focused on Italian food products. The restaurant has indoor and terrace dining.",
+      "يجمع لا بوتيغا بين مطعم إيطالي ومتجر للمواد الغذائية الإيطالية المختارة. ويضم المطعم قاعة داخلية وتراساً.",
+      "La Bottega combina un restaurante italiano con una tienda gourmet dedicada a productos italianos. El restaurante cuenta con comedor interior y terraza."
     ],
     "profileMeta": [
-      "Face à l’église des Saints-Martyrs, La Bottega associe restaurant italien et épicerie fine. Sa carte privilégie les classiques italiens, notamment les pâtes, raviolis, antipasti et pizzas à la coupe. Le restaurant dispose d’une petite salle et d’une terrasse.",
-      "Across from the Saints-Martyrs church, La Bottega combines an Italian restaurant with a specialty grocery. Its menu centers on Italian classics including pasta, ravioli, antipasti and pizza by the slice. There is a small dining room and outdoor terrace.",
-      "تقع لا بوتيغا مقابل كنيسة الشهداء القديسين بالحيفرناج، وتجمع بين مطعم إيطالي ومتجر للمنتجات الغذائية المختارة. تقدم أطباق المعكرونة والرافيولي والمقبلات والبيتزا بالقطعة، وتضم قاعة صغيرة وتراساً.",
-      "Frente a la iglesia de los Santos Mártires, La Bottega combina un restaurante italiano con una tienda gourmet. La carta gira en torno a clásicos como pasta, raviolis, antipasti y pizza al corte. Tiene un pequeño comedor y una terraza."
+      "La Bottega associe un restaurant italien à une épicerie fine consacrée aux produits de cuisine italienne. Le restaurant dispose d’une salle intérieure et.",
+      "La Bottega combines an Italian restaurant with a specialty grocery focused on Italian food products. The restaurant has indoor and terrace dining.",
+      "يجمع لا بوتيغا بين مطعم إيطالي ومتجر للمواد الغذائية الإيطالية المختارة. ويضم المطعم قاعة داخلية وتراساً.",
+      "La Bottega combina un restaurante italiano con una tienda gourmet dedicada a productos italianos. El restaurante cuenta con comedor interior y terraza."
     ],
     "profileServices": [
       "Cuisine italienne • Pâtes et antipasti • Pizza à la coupe • Épicerie fine • Terrasse",
@@ -19243,7 +19875,56 @@
     ],
     "reference": "https://labottega.ma/a-propos/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "La Bottega associe un restaurant italien à une épicerie fine consacrée aux produits de cuisine italienne. Le restaurant dispose d’une salle intérieure et d’une terrasse.",
+        "La Bottega combines an Italian restaurant with a specialty grocery focused on Italian food products. The restaurant has indoor and terrace dining.",
+        "يجمع لا بوتيغا بين مطعم إيطالي ومتجر للمواد الغذائية الإيطالية المختارة. ويضم المطعم قاعة داخلية وتراساً.",
+        "La Bottega combina un restaurante italiano con una tienda gourmet dedicada a productos italianos. El restaurante cuenta con comedor interior y terraza."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cuisine et épicerie",
+            "Restaurant and grocery",
+            "المطعم ومتجر المواد الغذائية",
+            "Restaurante y tienda gourmet"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "La carte",
+                "The menu",
+                "قائمة الطعام",
+                "La carta"
+              ],
+              "text": [
+                "Antipasti, pizzas et pâtes côtoient des plats de viande et de poisson.",
+                "Antipasti, pizza and pasta sit alongside meat and seafood dishes.",
+                "تضم القائمة مقبلات إيطالية وبيتزا ومعكرونة وأطباق اللحوم والأسماك.",
+                "Antipasti, pizzas y pastas conviven con platos de carne y pescado."
+              ]
+            },
+            {
+              "title": [
+                "Épicerie italienne",
+                "Italian grocery",
+                "المنتجات الغذائية الإيطالية",
+                "Tienda de alimentación italiana"
+              ],
+              "text": [
+                "La boutique permet d’acheter des produits alimentaires italiens séparément de la restauration sur place.",
+                "The specialty grocery offers Italian food products for purchase separately from dining.",
+                "يتيح المتجر شراء منتجات غذائية إيطالية بشكل منفصل عن تناول الوجبات في المطعم.",
+                "La tienda gourmet ofrece productos de alimentación italianos cuya compra es independiente de las comidas en el restaurante."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Pâtisserie GATÔ",

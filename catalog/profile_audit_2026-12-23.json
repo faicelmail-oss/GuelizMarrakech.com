@@ -5042,12 +5042,13 @@
         "https://www.quicklaundry.ma/nos-services/",
         "https://www.quicklaundry.ma/soins/",
         "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/the-quick-laundry-pressing-and-blanchisserie?to=place.ChIJRavgOBrvrw0RmRmZhlr3QUw",
-        "https://yandex.com/maps/org/the_quick_laundry_marrakech/67874681347/"
+        "https://yandex.com/maps/org/the_quick_laundry_marrakech/67874681347/",
+        "https://www.quicklaundry.ma/professionnels/"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Hours not confirmed. No commercial conditions or delivery promises."
+        "Website has unrelated logistics-template content on /a-propos/; disregard it. No current opening schedule or branch phone from accessible official text, no self-service claim, delivery promises, turnaround or prices."
       ]
     },
     {
@@ -5061,7 +5062,7 @@
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "No confirmed website or hours; official Instagram linked from 2026 local article."
+        "No operator website verified; hours only third-party, no service pricing, turnaround, delivery, stain removal guarantees or environmental claim. No source-backed full service menu."
       ]
     },
     {
@@ -5071,12 +5072,13 @@
         "https://www.gsi-info.com/contact/",
         "https://www.gsi-info.com/reparation-ordinateur-marrakech/",
         "https://www.gsi-info.com/services/",
-        "https://lebulletinofficiel.com/wp-content/uploads/2024/08/BOAL_5832.pdf#page=255"
+        "https://lebulletinofficiel.com/wp-content/uploads/2024/08/BOAL_5832.pdf#page=255",
+        "https://www.gsi-info.com/"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "No exact street number or precise coordinates; operator's customer-facing address is distinct from registered office. No assumed founding date."
+        "No turnaround, hardware inventory, on-site coverage guarantees or repair success claims. Avoid commercial CCTV promotion."
       ]
     },
     {
@@ -5086,12 +5088,16 @@
         "https://bistrot-amaia-restaurant-marrakech.com/",
         "https://bistrot-amaia-restaurant-marrakech.com/index.php/contact/",
         "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/2197824-le-bistrot-d-amaia.html",
-        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html"
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/about-3/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/menu-2/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/menu-4/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/services/"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Conflicting opening times; no exact hours or map pin."
+        "Official footer includes template placeholder email; only real bistrotamaia@gmail.com should be used. No routine opening schedule, recurring live entertainment, dietary assurances or specific prices."
       ]
     },
     {
@@ -5102,12 +5108,16 @@
         "https://lacollegialemarrakech.com/contact/",
         "https://lacollegialemarrakech.com/le-restaurant/",
         "https://www.kerix.net/fr/annuaire-entreprise/restaurant-la-collegiale",
-        "https://sam.ma/en/restaurant/la-collegiale-marrakech"
+        "https://sam.ma/en/restaurant/la-collegiale-marrakech",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-All-.pdf",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-5-Temps.pdf",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-All-2.pdf",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-Boisson.pdf"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "No verified exact opening hours or coordinate; no menu pricing claims."
+        "Do not infer alcohol ban, halal/vegan, allergy accommodation, exact schedule or guaranteed menus. No Michelin claims."
       ]
     },
     {
@@ -5116,12 +5126,14 @@
       "sourceUrls": [
         "https://www.nknailsbar.com/contactez-nous/",
         "https://www.nknailsbar.com/",
-        "https://coiffeur.ma/salon/nk-nails-bar-lounge-beauty-center-marrakech"
+        "https://coiffeur.ma/salon/nk-nails-bar-lounge-beauty-center-marrakech",
+        "https://www.nknailsbar.com/salon-onglerie-marrakech/",
+        "https://www.nknailsbar.com/menu-nk-nails-bar-lounge-prices/"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Exact entrance coordinates not independently verified. Official schedule preferred to third-party Sunday conflict."
+        "Operator old services page says all services only for women; independent newer listing says only non-nail services restricted. Avoid gender access claim until direct clarification. No accessibility lift verification, result/medical/hygiene guarantees."
       ]
     },
     {
@@ -5130,12 +5142,14 @@
       "sourceUrls": [
         "https://frenchvibemarrakech.com/contact",
         "https://frenchvibemarrakech.com/a-propos",
-        "https://coiffeur.ma/salon/french-vibe-marrakech"
+        "https://coiffeur.ma/salon/french-vibe-marrakech",
+        "https://frenchvibemarrakech.com/",
+        "https://frenchvibemarrakech.com/en/faq"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Street number not published; marker from official map center."
+        "No medical/health results, no promises about treatment outcomes; avoid endorsing purported halal polish."
       ]
     },
     {
@@ -5144,12 +5158,14 @@
       "sourceUrls": [
         "https://ouadiahairmarrakech.com/",
         "https://ouadiahairmarrakech.com/contact",
-        "https://coiffeur.ma/salon/ouadia-hair-marrakech"
+        "https://coiffeur.ma/salon/ouadia-hair-marrakech",
+        "https://ouadiahairmarrakech.com/services",
+        "https://ouadiahairmarrakech.com/balayage"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Conflicting opening times between operator pages and third parties, withheld. No building number published."
+        "Do not use third-party midnight/01:00 schedule, guaranteed results, products efficacy or appointment durations/prices."
       ]
     },
     {
@@ -5163,7 +5179,7 @@
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Exact individual unit entrance not verified."
+        "No treatment results, qualification, hygiene guarantee, pricing or free consultation claims. No exact floor confirmed."
       ]
     },
     {
@@ -5173,12 +5189,15 @@
         "https://labottega.ma/a-propos/",
         "https://labottega.ma/notre-menu/",
         "https://www.bestrestaurantsmarrakech.com/fr/restaurant-marrakech/la-bottega-restaurant-marrakech-restaurants-maroc.html",
-        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html"
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html",
+        "https://labottega.ma/menucats/main-courses/",
+        "https://labottega.ma/reservation/"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Operator site responds HTTP503, no public website button. Hours and email conflict, withheld. Exact coordinate unverified."
+        "No alcohol claim: older reviews conflict and proximity to religious site is not proof; no halal, gluten-free or stock/availability claim.",
+        "Official menu URL returned 503 at verification; menu link withheld and unconfirmed specific dietary/pork claim omitted."
       ]
     },
     {

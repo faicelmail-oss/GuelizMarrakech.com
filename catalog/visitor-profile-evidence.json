@@ -1433,14 +1433,17 @@
         "https://www.quicklaundry.ma/nos-services/",
         "https://www.quicklaundry.ma/soins/",
         "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/the-quick-laundry-pressing-and-blanchisserie?to=place.ChIJRavgOBrvrw0RmRmZhlr3QUw",
-        "https://yandex.com/maps/org/the_quick_laundry_marrakech/67874681347/"
+        "https://yandex.com/maps/org/the_quick_laundry_marrakech/67874681347/",
+        "https://www.quicklaundry.ma/professionnels/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.636812,
         -8.019499
       ],
-      "geo": "Operator current site, named Waze and Yandex listing; do not duplicate historic 5asec address."
+      "geo": "Operator current site, named Waze and Yandex listing; do not duplicate historic 5asec address.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Website has unrelated logistics-template content on /a-propos/; disregard it. No current opening schedule or branch phone from accessible official text, no self-service claim, delivery promises, turnaround or prices."
     },
     "pressing-palacio-marrakech": {
       "sources": [
@@ -1453,18 +1456,24 @@
         31.633564,
         -8.014824
       ],
-      "geo": "2026 local reporting plus professional directory, same named phone on Yandex."
+      "geo": "2026 local reporting plus professional directory, same named phone on Yandex.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No operator website verified; hours only third-party, no service pricing, turnaround, delivery, stain removal guarantees or environmental claim. No source-backed full service menu.",
+      "qualityEvidenceLimited": true
     },
     "gsi-informatique-marrakech": {
       "sources": [
         "https://www.gsi-info.com/contact/",
         "https://www.gsi-info.com/reparation-ordinateur-marrakech/",
         "https://www.gsi-info.com/services/",
-        "https://lebulletinofficiel.com/wp-content/uploads/2024/08/BOAL_5832.pdf#page=255"
+        "https://lebulletinofficiel.com/wp-content/uploads/2024/08/BOAL_5832.pdf#page=255",
+        "https://www.gsi-info.com/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official operator lists Rue Ibn Toumart and linked named business map; registry corroborates GSI business identity but registered office elsewhere."
+      "geo": "Official operator lists Rue Ibn Toumart and linked named business map; registry corroborates GSI business identity but registered office elsewhere.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No turnaround, hardware inventory, on-site coverage guarantees or repair success claims. Avoid commercial CCTV promotion."
     },
     "la-collegiale-marrakech": {
       "sources": [
@@ -1472,58 +1481,82 @@
         "https://lacollegialemarrakech.com/contact/",
         "https://lacollegialemarrakech.com/le-restaurant/",
         "https://www.kerix.net/fr/annuaire-entreprise/restaurant-la-collegiale",
-        "https://sam.ma/en/restaurant/la-collegiale-marrakech"
+        "https://sam.ma/en/restaurant/la-collegiale-marrakech",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-All-.pdf",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-5-Temps.pdf",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-All-2.pdf",
+        "https://lacollegialemarrakech.com/wp-content/uploads/2026/11/La-Collegiale-Menu-Boisson.pdf"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official address and professional directory corroborate 78 Hassan II, current menu confirmed on operator site."
+      "geo": "Official address and professional directory corroborate 78 Hassan II, current menu confirmed on operator site.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not infer alcohol ban, halal/vegan, allergy accommodation, exact schedule or guaranteed menus. No Michelin claims."
     },
     "le-bistrot-damaia": {
       "sources": [
         "https://bistrot-amaia-restaurant-marrakech.com/",
         "https://bistrot-amaia-restaurant-marrakech.com/index.php/contact/",
         "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/2197824-le-bistrot-d-amaia.html",
-        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html"
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d27138195-Reviews-Le_Bistrot_D_amaia-Marrakech_Marrakech_Safi.html",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/about-3/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/menu-2/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/menu-4/",
+        "https://bistrot-amaia-restaurant-marrakech.com/index.php/services/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Operator, Petit Futé and Tripadvisor confirm address and name; third-party map pin geographically inconsistent."
+      "geo": "Operator, Petit Futé and Tripadvisor confirm address and name; third-party map pin geographically inconsistent.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official footer includes template placeholder email; only real bistrotamaia@gmail.com should be used. No routine opening schedule, recurring live entertainment, dietary assurances or specific prices."
     },
     "nk-nails-bar-lounge": {
       "sources": [
         "https://www.nknailsbar.com/contactez-nous/",
         "https://www.nknailsbar.com/",
-        "https://coiffeur.ma/salon/nk-nails-bar-lounge-beauty-center-marrakech"
+        "https://coiffeur.ma/salon/nk-nails-bar-lounge-beauty-center-marrakech",
+        "https://www.nknailsbar.com/salon-onglerie-marrakech/",
+        "https://www.nknailsbar.com/menu-nk-nails-bar-lounge-prices/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Official address and telephone corroborated. No named exact coordinate in operator map link."
+      "geo": "Official address and telephone corroborated. No named exact coordinate in operator map link.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator old services page says all services only for women; independent newer listing says only non-nail services restricted. Avoid gender access claim until direct clarification. No accessibility lift verification, result/medical/hygiene guarantees."
     },
     "french-vibe-marrakech": {
       "sources": [
         "https://frenchvibemarrakech.com/contact",
         "https://frenchvibemarrakech.com/a-propos",
-        "https://coiffeur.ma/salon/french-vibe-marrakech"
+        "https://coiffeur.ma/salon/french-vibe-marrakech",
+        "https://frenchvibemarrakech.com/",
+        "https://frenchvibemarrakech.com/en/faq"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6376209,
         -8.0100333
       ],
-      "geo": "Operator's map embed center matches independently listed local plus code JXQQ+2X; location marker, not surveyed entrance."
+      "geo": "Operator's map embed center matches independently listed local plus code JXQQ+2X; location marker, not surveyed entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No medical/health results, no promises about treatment outcomes; avoid endorsing purported halal polish."
     },
     "ouadia-hair-marrakech": {
       "sources": [
         "https://ouadiahairmarrakech.com/",
         "https://ouadiahairmarrakech.com/contact",
-        "https://coiffeur.ma/salon/ouadia-hair-marrakech"
+        "https://coiffeur.ma/salon/ouadia-hair-marrakech",
+        "https://ouadiahairmarrakech.com/services",
+        "https://ouadiahairmarrakech.com/balayage"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6339054,
         -8.0098043
       ],
-      "geo": "Named operator contact page LocalBusiness coordinates and corroborated Rue Tariq Bnou Ziad address."
+      "geo": "Named operator contact page LocalBusiness coordinates and corroborated Rue Tariq Bnou Ziad address.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not use third-party midnight/01:00 schedule, guaranteed results, products efficacy or appointment durations/prices."
     },
     "beauty-bar-concept": {
       "sources": [
@@ -1536,18 +1569,24 @@
         31.633312,
         -8.007359
       ],
-      "geo": "Operator names Marrakech Plaza, corroborated by professional listing. Verified shared building marker."
+      "geo": "Operator names Marrakech Plaza, corroborated by professional listing. Verified shared building marker.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No treatment results, qualification, hygiene guarantee, pricing or free consultation claims. No exact floor confirmed."
     },
     "la-bottega-marrakech": {
       "sources": [
         "https://labottega.ma/a-propos/",
         "https://labottega.ma/notre-menu/",
         "https://www.bestrestaurantsmarrakech.com/fr/restaurant-marrakech/la-bottega-restaurant-marrakech-restaurants-maroc.html",
-        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html"
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html",
+        "https://labottega.ma/menucats/main-courses/",
+        "https://labottega.ma/reservation/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Operator indexed address, corroborated by restaurant guide and independent claimed listing. In Hivernage within wider Guéliz area."
+      "geo": "Operator indexed address, corroborated by restaurant guide and independent claimed listing. In Hivernage within wider Guéliz area.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No alcohol claim: older reviews conflict and proximity to religious site is not proof; no halal, gluten-free or stock/availability claim. Official menu URL returned 503 at verification; menu link withheld and unconfirmed specific dietary/pork claim omitted."
     },
     "patisserie-gato": {
       "sources": [
