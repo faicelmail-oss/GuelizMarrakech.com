@@ -237,28 +237,39 @@
     "cabinet-dentaire-dr-hafca-moqadem": {
       "sources": [
         "https://esthetiquedentairemarrakech.com/contact.php/",
-        "https://esthetiquedentairemarrakech.com/en/soins/urgences-dentaires/"
+        "https://esthetiquedentairemarrakech.com/en/soins/urgences-dentaires/",
+        "https://esthetiquedentairemarrakech.com/",
+        "https://esthetiquedentairemarrakech.com/le-cabinet/",
+        "https://esthetiquedentairemarrakech.com/soins/",
+        "https://esthetiquedentairemarrakech.com/contact/",
+        "https://esthetiquedentairemarrakech.com/rendez-vous/"
       ],
       "reviewed": "2026-12-26",
       "coords": [
         31.633391,
         -8.0166118
       ],
-      "geo": "https://esthetiquedentairemarrakech.com/contact.php/ explicit provider link to named Moqadem dental clinic, coordinates 31.633391,-8.0166118"
+      "geo": "https://esthetiquedentairemarrakech.com/contact.php/ explicit provider link to named Moqadem dental clinic, coordinates 31.633391,-8.0166118",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official current address, appointment request pending confirmation and language scope; existing landline not repeated absent current contact confirmation. No treatment claims/prices."
     },
     "dr-solution-clinic": {
       "sources": [
         "https://drsolutionclinic.com/fr/",
         "https://drsolutionclinic.com/contact/",
         "https://drsolutionclinic.com/legal-notice/",
-        "https://mapcarta.com/N14323933411"
+        "https://mapcarta.com/N14323933411",
+        "https://drsolutionclinic.com/",
+        "https://drsolutionclinic.com/fr/urgence-dentaire-marrakech/"
       ],
       "reviewed": "2026-12-26",
       "coords": [
         31.63904,
         -8.00555
       ],
-      "geo": "https://mapcarta.com/N14323933411 (OpenStreetMap node 14323933411, name, same phone and email, matching road and operator)."
+      "geo": "https://mapcarta.com/N14323933411 (OpenStreetMap node 14323933411, name, same phone and email, matching road and operator).",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official weekday/Saturday hours. After-hours messages accepted, no immediate care guarantee; no treatment advice, accreditation or pricing."
     },
     "urgence-dentaire-marrakech": {
       "sources": [
@@ -267,26 +278,37 @@
       ],
       "reviewed": "2026-12-26",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "24-hour phone response is not guarantee dentist immediately available. First-floor access confirmed; multilingual assistance may use translation, not necessarily native staff in each language."
     },
     "clinique-plaza-marrakech": {
       "sources": [
         "https://www.clinique-plaza-marrakech.com/soins/urgence-marrakech/",
-        "https://www.clinique-plaza-marrakech.com/consultation-en-ligne/"
+        "https://www.clinique-plaza-marrakech.com/consultation-en-ligne/",
+        "https://www.clinique-plaza-marrakech.com/",
+        "https://www.clinique-plaza-marrakech.com/soins/centre-de-dialyse/"
       ],
       "reviewed": "2026-12-26",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official operator 24h emergency/CT/radiology; dialysis and specialist appointments separate. No specialist availability, medical advice or quality guarantees."
     },
     "clinique-averroes-marrakech": {
       "sources": [
         "https://cliniqueaverroes.com/urgences-marrakech/",
         "https://cliniqueaverroes.com/contact/",
-        "https://cliniqueaverroes.com/notre-histoire/"
+        "https://cliniqueaverroes.com/notre-histoire/",
+        "https://cliniqueaverroes.com/",
+        "https://cliniqueaverroes.com/specialites-medicales/",
+        "https://cliniqueaverroes.com/centre-de-radiologie/"
       ],
       "reviewed": "2026-12-26",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator confirms emergency scope and departments; radiology page has placeholder number in FAQ but real contact separately, do not use placeholder; no outcome/availability/language claims."
     },
     "pharmacie-sheraton": {
       "sources": [
@@ -302,37 +324,50 @@
         31.619831,
         -8.01045
       ],
-      "geo": "Syndicat pharmacy page directions link: https://www.google.com/maps/dir/?api=1&destination=31.619831%2C-8.01045. Named pharmacy and address, phone matching multiple directories."
+      "geo": "Syndicat pharmacy page directions link: https://www.google.com/maps/dir/?api=1&destination=31.619831%2C-8.01045. Named pharmacy and address, phone matching multiple directories.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Association confirms phone and night shift currently 26 Dec–1 Jan; current shift belongs in dynamic duty schedule, not permanent profile. Routine hours unconfirmed."
     },
     "globalcash-gueliz": {
       "sources": [
         "https://www.globalcash.ma/",
-        "https://globalcash.fr/fr/content/28-nos-agences-a-marrakech"
+        "https://globalcash.fr/fr/content/28-nos-agences-a-marrakech",
+        "https://globalcash.ma/"
       ],
       "reviewed": "2026-12-26",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator currency list and travel allowance service, no rate claim or regulatory/eligibility advice. Availability subject to confirmation."
     },
     "safe-bag-box-gueliz": {
       "sources": [
         "https://safebagbox.com/fr/consigne-bagages-marrakech-gueliz/",
-        "https://safebagbox.com/contact/"
+        "https://safebagbox.com/contact/",
+        "https://safebagbox.com/fr/faq/",
+        "https://safebagbox.com/fr/tarifs/"
       ],
       "reviewed": "2026-12-26",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Retain dimensions and access conditions, remove volatile prices; no safety/insurance promises or unverified coordinates."
     },
     "mc-consigne-gueliz": {
       "sources": [
         "https://www.mcconsigne.com/marrakech/gueliz",
-        "https://www.mcconsigne.com/marrakech"
+        "https://www.mcconsigne.com/marrakech",
+        "https://www.mcconsigne.com/faq",
+        "https://www.mcconsigne.com/tarifs"
       ],
       "reviewed": "2026-12-26",
       "coords": [
         31.6334422,
         -8.0102583
       ],
-      "geo": "Building-level location, not the fourth-floor office: official same-building M.I.A Clinic at 223 avenue Mohammed V, Résidence Nacarat, its linked pin 31.6334422,-8.0102583 https://miaclinicmarrakech.com/contact/; corroborating same-building practitioner direction 31.6333831,-8.0101546 https://osteolib.eu/Ost%C3%A9opathes/Marrakech/BENNIS_Hafssa/20317 (~12m)."
+      "geo": "Building-level location, not the fourth-floor office: official same-building M.I.A Clinic at 223 avenue Mohammed V, Résidence Nacarat, its linked pin 31.6334422,-8.0102583 https://miaclinicmarrakech.com/contact/; corroborating same-building practitioner direction 31.6333831,-8.0101546 https://osteolib.eu/Ost%C3%A9opathes/Marrakech/BENNIS_Hafssa/20317 (~12m).",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official operator confirms cash at drop-off, no prepayment, access arranged during operating hours. No insurance guarantee, charges or logistics promises."
     },
     "orange-marrakech-oncf": {
       "sources": [
@@ -345,7 +380,9 @@
         31.63043,
         -8.01767
       ],
-      "geo": "Existing verified station building marker from Starbucks Gare de Marrakech, shared position for railway station gallery; not individual unit https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech."
+      "geo": "Existing verified station building marker from Starbucks Gare de Marrakech, shared position for railway station gallery; not individual unit https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official agency page confirms SIM exchange, bill payment, ADSL/fiber, business services; no specified operating days, prepaid availability or ID requirements; no pricing."
     },
     "ofrenchy-marrakech": {
       "sources": [
@@ -361,7 +398,9 @@
         31.634038,
         -8.013766
       ],
-      "geo": "Owner-managed Tripadvisor address JXMP+JF9 (decoded center), corroborated by public Marocindex Waze direction 31.6339974,-8.0137741 4.5m away and official Rue de la Liberté. Building-level marker. https://www.tripadvisor.fr/Restaurant_Review-g293734-d28826123-Reviews-O_Frenchy_Marrakech_Restaurant_Lounge-Marrakech_Marrakech_Safi.html ; https://marocindex.com/en/marrakech/restaurant/o-frenchy"
+      "geo": "Owner-managed Tripadvisor address JXMP+JF9 (decoded center), corroborated by public Marocindex Waze direction 31.6339974,-8.0137741 4.5m away and official Rue de la Liberté. Building-level marker. https://www.tripadvisor.fr/Restaurant_Review-g293734-d28826123-Reviews-O_Frenchy_Marrakech_Restaurant_Lounge-Marrakech_Marrakech_Safi.html ; https://marocindex.com/en/marrakech/restaurant/o-frenchy",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Current operator menu index verified through web search, raw GET 406 so no additional clickable direct menu link; no prices or stale holiday offers."
     },
     "le-luxor-marrakech": {
       "sources": [

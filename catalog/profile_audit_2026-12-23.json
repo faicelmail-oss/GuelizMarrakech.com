@@ -6133,6 +6133,160 @@
       "gaps": [
         "Related O'Frenchy branding in PDF, don't conflate venues. No exact prices, nightly program or dietary claims; use operator menu page if uncertain."
       ]
+    },
+    {
+      "name": "Orange Marrakech ONCF",
+      "slug": "orange-marrakech-oncf",
+      "sourceUrls": [
+        "https://www.orange.ma/Agences-Orange/Agence-Orange-Marrakech-ONCF",
+        "https://www.orange.ma/Offres-services/Orange-Care/Transfert-des-donnees"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official agency page confirms SIM exchange, bill payment, ADSL/fiber, business services; no specified operating days, prepaid availability or ID requirements; no pricing."
+      ]
+    },
+    {
+      "name": "MC Consigne Guéliz",
+      "slug": "mc-consigne-gueliz",
+      "sourceUrls": [
+        "https://www.mcconsigne.com/marrakech/gueliz",
+        "https://www.mcconsigne.com/faq",
+        "https://www.mcconsigne.com/tarifs"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official operator confirms cash at drop-off, no prepayment, access arranged during operating hours. No insurance guarantee, charges or logistics promises."
+      ]
+    },
+    {
+      "name": "Safe Bag Box Guéliz",
+      "slug": "safe-bag-box-gueliz",
+      "sourceUrls": [
+        "https://safebagbox.com/fr/consigne-bagages-marrakech-gueliz/",
+        "https://safebagbox.com/fr/faq/",
+        "https://safebagbox.com/fr/tarifs/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Retain dimensions and access conditions, remove volatile prices; no safety/insurance promises or unverified coordinates."
+      ]
+    },
+    {
+      "name": "GlobalCash Guéliz",
+      "slug": "globalcash-gueliz",
+      "sourceUrls": [
+        "https://www.globalcash.ma/",
+        "https://globalcash.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator currency list and travel allowance service, no rate claim or regulatory/eligibility advice. Availability subject to confirmation."
+      ]
+    },
+    {
+      "name": "Pharmacie Sheraton",
+      "slug": "pharmacie-sheraton",
+      "sourceUrls": [
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech/pharmacie/pharmacie-sheraton",
+        "https://www.syndicat-pharmaciens-marrakech.com/pharmacies-de-garde-marrakech-nuit/grand-gueliz"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Association confirms phone and night shift currently 26 Dec–1 Jan; current shift belongs in dynamic duty schedule, not permanent profile. Routine hours unconfirmed."
+      ]
+    },
+    {
+      "name": "Clinique Averroès Marrakech",
+      "slug": "clinique-averroes-marrakech",
+      "sourceUrls": [
+        "https://cliniqueaverroes.com/",
+        "https://cliniqueaverroes.com/urgences-marrakech/",
+        "https://cliniqueaverroes.com/specialites-medicales/",
+        "https://cliniqueaverroes.com/centre-de-radiologie/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator confirms emergency scope and departments; radiology page has placeholder number in FAQ but real contact separately, do not use placeholder; no outcome/availability/language claims."
+      ]
+    },
+    {
+      "name": "Clinique Plaza Marrakech",
+      "slug": "clinique-plaza-marrakech",
+      "sourceUrls": [
+        "https://www.clinique-plaza-marrakech.com/",
+        "https://www.clinique-plaza-marrakech.com/soins/urgence-marrakech/",
+        "https://www.clinique-plaza-marrakech.com/soins/centre-de-dialyse/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official operator 24h emergency/CT/radiology; dialysis and specialist appointments separate. No specialist availability, medical advice or quality guarantees."
+      ]
+    },
+    {
+      "name": "Urgence Dentaire Marrakech",
+      "slug": "urgence-dentaire-marrakech",
+      "sourceUrls": [
+        "https://sosdentairemarrakech.com/fr/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "24-hour phone response is not guarantee dentist immediately available. First-floor access confirmed; multilingual assistance may use translation, not necessarily native staff in each language."
+      ]
+    },
+    {
+      "name": "Dr Solution Clinic",
+      "slug": "dr-solution-clinic",
+      "sourceUrls": [
+        "https://drsolutionclinic.com/",
+        "https://drsolutionclinic.com/fr/",
+        "https://drsolutionclinic.com/fr/urgence-dentaire-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official weekday/Saturday hours. After-hours messages accepted, no immediate care guarantee; no treatment advice, accreditation or pricing."
+      ]
+    },
+    {
+      "name": "Cabinet dentaire Dr Hafça Moqadem",
+      "slug": "cabinet-dentaire-dr-hafca-moqadem",
+      "sourceUrls": [
+        "https://esthetiquedentairemarrakech.com/",
+        "https://esthetiquedentairemarrakech.com/contact.php/",
+        "https://esthetiquedentairemarrakech.com/le-cabinet/",
+        "https://esthetiquedentairemarrakech.com/soins/",
+        "https://esthetiquedentairemarrakech.com/contact/",
+        "https://esthetiquedentairemarrakech.com/rendez-vous/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official current address, appointment request pending confirmation and language scope; existing landline not repeated absent current contact confirmation. No treatment claims/prices."
+      ]
+    },
+    {
+      "name": "O’Frenchy Marrakech",
+      "slug": "ofrenchy-marrakech",
+      "sourceUrls": [
+        "https://ofrenchy-marrakech.com/",
+        "https://ofrenchy-marrakech.com/contact/",
+        "https://ofrenchy-marrakech.com/menus/",
+        "https://ofrenchy-marrakech.com/reservation/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Current operator menu index verified through web search, raw GET 406 so no additional clickable direct menu link; no prices or stale holiday offers."
+      ]
     }
   ]
 }
