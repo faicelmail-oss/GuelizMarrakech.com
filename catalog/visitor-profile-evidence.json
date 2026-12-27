@@ -2667,6 +2667,103 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Official current linked French PDF inspected visually: breakfast 8–12, continuous 12–22:30, distinct brunch and child's menu; no price or day-specific guarantee."
+    },
+    "grand-plaza-marrakech": {
+      "sources": [
+        "https://grandplazamarrakech.com/",
+        "https://grandplazamarrakech.com/en/all-items-2/",
+        "https://grandplazamarrakech.com/en/to_book/triple-deluxe-theatre-view/",
+        "https://grandplazamarrakech.com/en/seminars/",
+        "https://grandplazamarrakech.com/our-offers/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official room catalog lists 20 m² and 25 m² different double categories, triple 30–40 m², family 65 m² executive 60 m². No generic room occupancy promises. Bowling hours conflict retained in own profile."
+    },
+    "cinema-leila-alaoui": {
+      "sources": [
+        "https://cinemaleilaalaoui.com/",
+        "https://cinemaleilaalaoui.com/tarifs/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official cultural history, quarterly films, ticket policies; remove exact ticket prices, no dated program in permanent profile."
+    },
+    "institut-francais-de-marrakech": {
+      "sources": [
+        "https://if-maroc.org/marrakech/",
+        "https://if-maroc.org/marrakech/contact-acces/",
+        "https://if-maroc.org/marrakech/mediatheques/",
+        "https://if-maroc.org/marrakech/certifications/",
+        "https://if-maroc.org/marrakech/cours/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Adult and youth library hours and membership documentation confirmed; reception/courses separate, no prices or dates."
+    },
+    "meydene-marrakech": {
+      "sources": [
+        "https://meydene.com/",
+        "https://m-avenue.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Five-stage immersive visit, 402-seat theater per prior venue directory, gallery distinct; no outdated event schedules or ticket price."
+    },
+    "m-avenue-marrakech": {
+      "sources": [
+        "https://m-avenue.ma/",
+        "https://m-avenue.ma/infos-pratiques/",
+        "https://m-avenue.ma/plan/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official current minimum hours for stores, dining, services; individual exceptions. Parking quantity, floor and accessible places, no price."
+    },
+    "king-jouet-carre-eden": {
+      "sources": [
+        "https://king-jouet.ma/nosmagasins/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "National catalog and Carré Eden branch confirmed, but no additional local stock, services or hours beyond existing. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "kidzo-menara-mall": {
+      "sources": [
+        "https://www.menaramall.com/entertainment",
+        "https://www.menaramall.com/services"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator confirms 7D effects, ice rink, VR and ages 1–4 crèche. No promise of child safety/availability; rules require direct confirmation."
+    },
+    "menara-mall": {
+      "sources": [
+        "https://www.menaramall.com/",
+        "https://www.menaramall.com/services",
+        "https://www.menaramall.com/entertainment",
+        "https://www.menaramall.com/shops/carrefour-market"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Published distinct hours for gallery, food court/Kidzo and supermarket; no changing store counts or stock."
+    },
+    "hertz-marrakech-gare-oncf": {
+      "sources": [
+        "https://www.hertz.ma/agences-location-voiture-maroc/marrakech-gare"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Direct station pickup, contact and procedure already verified in existing profile; no fixed branch hours or new stable branch-specific details. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "avis-marrakech-centre-ville": {
+      "sources": [
+        "https://www.avis.ma/location-voiture-maroc/agences-centre-ville/location-voiture-marrakech"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Current agency confirmed, chain-wide extras subject to availability; existing practical info covers pickup and conditions. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "sixt-marrakech-gare": {
+      "sources": [
+        "https://www.sixt.ma/location-voiture/maroc/marrakech/marrakech-centre/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Exact neighborhood branch and split hours already confirmed; no new material branch-specific facts. Hold.",
+      "qualityEvidenceLimited": true
     }
   }
 }

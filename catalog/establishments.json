@@ -12260,17 +12260,125 @@
         "Cada tienda puede tener horarios y ofertas distintos. El marcador indica la ubicación del complejo en la avenida Mohammed VI."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Menara Mall est un centre commercial de l’Hivernage, sur l’avenue Mohammed VI. Il rassemble des enseignes de mode, de beauté et de technologie, un supermarché, des restaurants, un es",
-      "Menara Mall is a shopping and leisure center on Avenue Mohammed VI in Hivernage. It brings together fashion, beauty and technology stores, a supermarket, dining outlets, indoor famil",
-      "مينارا مول مركز للتسوق والترفيه بالحي الشتوي على شارع محمد السادس، يضم متاجر للأزياء والتجميل والتكنولوجيا وسوبرماركت ومطاعم وفضاء للترفيه العائلي وسوقاً داخلياً للمنتجات الحرفية الم",
-      "Menara Mall es un centro comercial y de ocio de Hivernage, en la avenida Mohammed VI. Reúne tiendas de moda, belleza y tecnología, un supermercado, establecimientos de restauración, "
+      "Menara Mall est un centre commercial couvert de l’Hivernage, sur le boulevard Mohammed VI. Il regroupe boutiques, Carrefour Market, restaurants et cafés,…",
+      "Menara Mall is an indoor shopping center on Boulevard Mohammed VI in Hivernage. It brings together stores, Carrefour Market, restaurants and cafés, Kidzo…",
+      "منارة مول مركز تجاري مغطى بالحي الشتوي في شارع محمد السادس. يجمع المتاجر وكارفور ماركت والمطاعم والمقاهي وفضاء كيدزو العائلي وسوق المدينة المخصص خصوصًا…",
+      "Menara Mall es un centro comercial cubierto en bulevar Mohammed VI, Hivernage. Reúne tiendas, Carrefour Market, restaurantes y cafeterías, la zona…"
     ],
     "reference": "https://www.menaramall.com/contact",
     "email": "info@menaramall.com",
     "hours": "Monday 10:00-22:00, Tuesday 10:00-22:00, Wednesday 10:00-22:00, Thursday 10:00-22:00, Friday 10:00-22:00, Saturday 10:00-22:00, Sunday 10:00-22:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "Menara Mall est un centre commercial couvert de l’Hivernage, sur le boulevard Mohammed VI. Il regroupe boutiques, Carrefour Market, restaurants et cafés, l’espace familial Kidzo, et Le Souk Al Madinah, consacré notamment à l’artisanat marocain.",
+        "Menara Mall is an indoor shopping center on Boulevard Mohammed VI in Hivernage. It brings together stores, Carrefour Market, restaurants and cafés, Kidzo family entertainment and Le Souk Al Madinah, a crafts-oriented shopping area.",
+        "منارة مول مركز تجاري مغطى بالحي الشتوي في شارع محمد السادس. يجمع المتاجر وكارفور ماركت والمطاعم والمقاهي وفضاء كيدزو العائلي وسوق المدينة المخصص خصوصًا للصناعة التقليدية المغربية.",
+        "Menara Mall es un centro comercial cubierto en bulevar Mohammed VI, Hivernage. Reúne tiendas, Carrefour Market, restaurantes y cafeterías, la zona familiar Kidzo y Le Souk Al Madinah, centrado en artesanía marroquí."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Espaces du centre",
+            "Mall areas",
+            "فضاءات المركز",
+            "Zonas del centro"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Boutiques et supermarché",
+                "Shops and supermarket",
+                "المتاجر والسوبرماركت",
+                "Tiendas y supermercado"
+              ],
+              "text": [
+                "Mode, chaussures, parfums, produits de beauté, high-tech, jouets et services. Carrefour Market est au rez-de-chaussée, avec des horaires distincts de ceux de la galerie.",
+                "Fashion, footwear, fragrances, beauty, tech, toys and services. Carrefour Market is on the ground floor with different hours from the shopping gallery.",
+                "أزياء وأحذية وعطور ومنتجات تجميل وتقنيات وألعاب وخدمات. يوجد كارفور ماركت في الطابق الأرضي بتوقيت مستقل عن الرواق التجاري.",
+                "Moda, calzado, fragancias, belleza, tecnología, juguetes y servicios. Carrefour Market está en planta baja, con horario distinto al de la galería."
+              ]
+            },
+            {
+              "title": [
+                "Restauration et loisirs",
+                "Dining and leisure",
+                "المطاعم والترفيه",
+                "Restauración y ocio"
+              ],
+              "text": [
+                "Food Court, restaurants, cafés et terrasses ; Kidzo propose notamment patinoire, cinéma 7D et réalité virtuelle. Le Souk Al Madinah présente des enseignes d’artisanat, cadeaux et produits marocains.",
+                "Food court, restaurants, cafés and terraces; Kidzo includes an ice rink, 7D cinema and virtual reality. Le Souk Al Madinah features craft shops, gifts and Moroccan products.",
+                "فضاء المطاعم ومطاعم ومقاهٍ وشرفات؛ يضم كيدزو حلبة تزلج وسينما 7D وواقعًا افتراضيًا. يضم سوق المدينة محلات للصناعة التقليدية والهدايا والمنتجات المغربية.",
+                "Food court, restaurantes, cafeterías y terrazas; Kidzo incluye patinaje, cine 7D y realidad virtual. Le Souk Al Madinah reúne artesanía, regalos y productos marroquíes."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Horaires du centre",
+            "Mall opening hours",
+            "توقيت المركز",
+            "Horario del centro"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Galerie marchande",
+                "Shopping gallery",
+                "الرواق التجاري",
+                "Galería comercial"
+              ],
+              "text": [
+                "Tous les jours de 10 h à 22 h.",
+                "Daily 10 AM–10 PM.",
+                "يوميًا 10:00–22:00.",
+                "Todos los días 10:00–22:00."
+              ]
+            },
+            {
+              "title": [
+                "Carrefour Market",
+                "Carrefour Market",
+                "كارفور ماركت",
+                "Carrefour Market"
+              ],
+              "text": [
+                "Tous les jours de 9 h à 23 h.",
+                "Daily 9 AM–11 PM.",
+                "يوميًا 9:00–23:00.",
+                "Todos los días 9:00–23:00."
+              ]
+            },
+            {
+              "title": [
+                "Food Court et Kidzo",
+                "Food court and Kidzo",
+                "فضاء المطاعم وكيدزو",
+                "Food court y Kidzo"
+              ],
+              "text": [
+                "Dimanche–jeudi 10 h–minuit ; vendredi et samedi 10 h–1 h du matin. Certaines activités et enseignes suivent un horaire propre.",
+                "Sun–Thu 10 AM–midnight; Fri–Sat 10 AM–1 AM. Some activities and merchants follow separate schedules.",
+                "الأحد–الخميس 10:00–منتصف الليل؛ الجمعة والسبت 10:00–1:00. لبعض الأنشطة والمحلات توقيت مستقل.",
+                "Domingo–jueves 10:00–00:00; viernes y sábado 10:00–1:00. Algunas actividades y comercios tienen horario propio."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Menara Mall est un centre commercial couvert de l’Hivernage, sur le boulevard Mohammed VI. Il regroupe boutiques, Carrefour Market, restaurants et cafés, l’espace familial Kidzo, et Le Souk Al Madinah, consacré notamment à l’artisanat marocain.",
+      "Menara Mall is an indoor shopping center on Boulevard Mohammed VI in Hivernage. It brings together stores, Carrefour Market, restaurants and cafés, Kidzo family entertainment and Le Souk Al Madinah, a crafts-oriented shopping area.",
+      "منارة مول مركز تجاري مغطى بالحي الشتوي في شارع محمد السادس. يجمع المتاجر وكارفور ماركت والمطاعم والمقاهي وفضاء كيدزو العائلي وسوق المدينة المخصص خصوصًا للصناعة التقليدية المغربية.",
+      "Menara Mall es un centro comercial cubierto en bulevar Mohammed VI, Hivernage. Reúne tiendas, Carrefour Market, restaurantes y cafeterías, la zona familiar Kidzo y Le Souk Al Madinah, centrado en artesanía marroquí."
+    ]
   },
   {
     "name": "Kidzo Menara Mall",
@@ -12310,17 +12418,111 @@
         "Contacta con el centro para consultar precios por actividad o grupo. El marcador se refiere al edificio, no a la entrada interior."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Kidzo est l’espace de loisirs pour les familles à l’intérieur de Menara Mall. Le centre présente une patinoire, un cinéma à effets sensoriels, des jeux en réalité virtuelle et une pe",
-      "Kidzo is the family entertainment area inside Menara Mall. The operator lists ice skating, a sensory effects cinema, virtual-reality games and a small childcare space for younger chi",
-      "كيدزو فضاء للترفيه العائلي داخل مينارا مول. يعلن المشغّل عن حلبة للتزلج على الجليد وسينما بتأثيرات حسية وألعاب واقع افتراضي وفضاء حضانة للصغار.",
-      "Kidzo es el espacio de ocio familiar de Menara Mall. El centro anuncia pista de patinaje sobre hielo, cine con efectos sensoriales, juegos de realidad virtual y una pequeña zona infa"
+      "Kidzo est l’espace de loisirs pour enfants et familles du Menara Mall. Les attractions annoncées incluent patinoire, cinéma à effets sensoriels, jeux de…",
+      "Kidzo is the family and children's entertainment area inside Menara Mall. Its advertised attractions include ice skating, sensory-effects cinema,…",
+      "كيدزو فضاء ترفيه للأطفال والعائلات داخل منارة مول. تشمل الأنشطة المعلنة حلبة التزلج وسينما المؤثرات الحسية وألعاب الواقع الافتراضي وفضاء الحضانة الصغيرة…",
+      "Kidzo es la zona de ocio infantil y familiar de Menara Mall. Las atracciones anunciadas incluyen pista de patinaje, cine con efectos sensoriales, realidad…"
     ],
     "reference": "https://www.menaramall.com/contact",
     "email": "info@menaramall.com",
     "hours": "Monday 10:00-00:00, Tuesday 10:00-00:00, Wednesday 10:00-00:00, Thursday 10:00-00:00, Friday 10:00-01:00, Saturday 10:00-01:00, Sunday 10:00-00:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "Kidzo est l’espace de loisirs pour enfants et familles du Menara Mall. Les attractions annoncées incluent patinoire, cinéma à effets sensoriels, jeux de réalité virtuelle et Petite Crèche pour les plus jeunes.",
+        "Kidzo is the family and children's entertainment area inside Menara Mall. Its advertised attractions include ice skating, sensory-effects cinema, virtual-reality games and a small childcare space for younger children.",
+        "كيدزو فضاء ترفيه للأطفال والعائلات داخل منارة مول. تشمل الأنشطة المعلنة حلبة التزلج وسينما المؤثرات الحسية وألعاب الواقع الافتراضي وفضاء الحضانة الصغيرة للصغار.",
+        "Kidzo es la zona de ocio infantil y familiar de Menara Mall. Las atracciones anunciadas incluyen pista de patinaje, cine con efectos sensoriales, realidad virtual y guardería para los más pequeños."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Activités",
+            "Activities",
+            "الأنشطة",
+            "Actividades"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Patinoire et cinéma 7D",
+                "Ice rink and 7D cinema",
+                "حلبة التزلج وسينما 7D",
+                "Pista de hielo y cine 7D"
+              ],
+              "text": [
+                "Patinoire et cinéma dont les séances combinent mouvement des sièges, lumière, vent et autres effets. Demandez les restrictions propres à ces activités avant de prendre un billet.",
+                "An ice rink and a cinema combining moving seats, light, wind and other effects. Ask about activity-specific restrictions before getting tickets.",
+                "حلبة تزلج وسينما تجمع حركة المقاعد والضوء والرياح ومؤثرات أخرى. استفسر عن القيود الخاصة بكل نشاط قبل شراء التذكرة.",
+                "Pista de hielo y cine que combina movimiento de asientos, luces, viento y otros efectos. Consulta las restricciones específicas antes de comprar entradas."
+              ]
+            },
+            {
+              "title": [
+                "Réalité virtuelle",
+                "Virtual reality",
+                "الواقع الافتراضي",
+                "Realidad virtual"
+              ],
+              "text": [
+                "Expériences de course, exploration, aventures spatiales et autres scénarios interactifs. L’âge minimal et les restrictions éventuelles dépendent de l’attraction.",
+                "Racing, exploration, space adventures and other interactive scenarios. Minimum age and other restrictions vary by attraction.",
+                "تجارب السباق والاستكشاف والمغامرات الفضائية وسيناريوهات تفاعلية أخرى. يختلف الحد الأدنى للعمر والقيود حسب النشاط.",
+                "Experiencias de carreras, exploración, aventuras espaciales y otros escenarios interactivos. La edad mínima y otras restricciones varían por atracción."
+              ]
+            },
+            {
+              "title": [
+                "Petite Crèche",
+                "Petite Crèche",
+                "الحضانة الصغيرة",
+                "Petite Crèche"
+              ],
+              "text": [
+                "L’espace est annoncé pour les enfants de 1 à 4 ans avec activités ludiques et éducatives. Confirmez préalablement les modalités d’encadrement, de présence des parents, d’inscription et de disponibilité.",
+                "The small childcare area is advertised for ages 1–4 with play and educational activities. Confirm supervision, parent attendance, registration and availability in advance.",
+                "يُعلن عن الفضاء للأطفال من سنة إلى أربع سنوات مع ألعاب وأنشطة تعليمية. تأكد مسبقًا من شروط التأطير وحضور الوالدين والتسجيل والتوافر.",
+                "El espacio se anuncia para niños de 1–4 años con juegos y actividades educativas. Confirma previamente supervisión, presencia de padres, inscripción y disponibilidad."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Horaires et groupes",
+            "Hours and groups",
+            "التوقيت والمجموعات",
+            "Horario y grupos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Horaires du secteur",
+                "Area opening hours",
+                "توقيت الفضاء",
+                "Horario de la zona"
+              ],
+              "text": [
+                "Dimanche–jeudi 10 h–minuit ; vendredi et samedi 10 h–1 h du matin selon le centre. Les attractions individuelles peuvent avoir des horaires spécifiques ; les tarifs et les accès de groupe sont à confirmer.",
+                "Sun–Thu 10 AM–midnight; Fri–Sat 10 AM–1 AM according to the mall. Individual attractions may have their own hours; confirm group admission and rates directly.",
+                "الأحد–الخميس 10:00–منتصف الليل؛ الجمعة والسبت 10:00–1:00 حسب المركز. قد يكون لكل نشاط توقيت خاص؛ أكد شروط دخول المجموعات والأسعار مباشرة.",
+                "Domingo–jueves 10:00–00:00; viernes y sábado 10:00–1:00 según el centro. Cada atracción puede tener su propio horario; confirma directamente las condiciones y tarifas de grupos."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Kidzo est l’espace de loisirs pour enfants et familles du Menara Mall. Les attractions annoncées incluent patinoire, cinéma à effets sensoriels, jeux de réalité virtuelle et Petite Crèche pour les plus jeunes.",
+      "Kidzo is the family and children's entertainment area inside Menara Mall. Its advertised attractions include ice skating, sensory-effects cinema, virtual-reality games and a small childcare space for younger children.",
+      "كيدزو فضاء ترفيه للأطفال والعائلات داخل منارة مول. تشمل الأنشطة المعلنة حلبة التزلج وسينما المؤثرات الحسية وألعاب الواقع الافتراضي وفضاء الحضانة الصغيرة للصغار.",
+      "Kidzo es la zona de ocio infantil y familiar de Menara Mall. Las atracciones anunciadas incluyen pista de patinaje, cine con efectos sensoriales, realidad virtual y guardería para los más pequeños."
+    ]
   },
   {
     "name": "King Jouet Carré Eden",
@@ -12408,15 +12610,132 @@
         "Cada tienda, restaurante o espacio tiene sus propios horarios y condiciones. El mapa identifica el paseo comercial, no un local concreto."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "M Avenue est une promenade commerçante à ciel ouvert de l’Hivernage. Sur l’avenue de la Ménara, elle associe mode, design, restaurants et services à des espaces culturels, notamment ",
-      "M Avenue is an open-air shopping promenade in Hivernage. On Avenue de la Ménara, it combines fashion, design, dining and services with cultural spaces including Meydene.",
-      "إم أفنيو ممشى تجاري مفتوح بالحي الشتوي على شارع المنارة، يجمع الأزياء والتصميم والمطاعم والخدمات بفضاءات ثقافية، من بينها ميدين.",
-      "M Avenue es un paseo comercial al aire libre de Hivernage, en la avenida de la Ménara. Integra moda, diseño, gastronomía y servicios con espacios culturales como Meydene."
+      "M Avenue est une promenade commerciale à ciel ouvert sur l’avenue de la Ménara, dans l’Hivernage. Elle réunit boutiques de mode, bijoux, décoration,…",
+      "M Avenue is an open-air shopping promenade on Avenue de la Ménara in Hivernage. It brings together fashion, jewelry, home decor, beauty, services,…",
+      "إم أفنيو ممشى تجاري مفتوح في شارع المنارة بالحي الشتوي. يجمع متاجر الأزياء والحلي والديكور والجمال والخدمات والمطاعم والفضاءات الثقافية حول ميدين.",
+      "M Avenue es un paseo comercial al aire libre en avenida de la Menara, Hivernage. Reúne tiendas de moda, joyería, decoración, belleza, servicios,…"
     ],
     "reference": "https://m-avenue.ma/que-faire-a-marrakech-en-une-journee-a-m-avenue-shopping-culture-et-bonnes-tables/",
-    "email": "contact@m-avenue.ma"
+    "email": "contact@m-avenue.ma",
+    "editorialProfile": {
+      "about": [
+        "M Avenue est une promenade commerciale à ciel ouvert sur l’avenue de la Ménara, dans l’Hivernage. Elle réunit boutiques de mode, bijoux, décoration, beauté, services, restaurants et espaces artistiques autour de Meydene.",
+        "M Avenue is an open-air shopping promenade on Avenue de la Ménara in Hivernage. It brings together fashion, jewelry, home decor, beauty, services, restaurants and cultural venues around Meydene.",
+        "إم أفنيو ممشى تجاري مفتوح في شارع المنارة بالحي الشتوي. يجمع متاجر الأزياء والحلي والديكور والجمال والخدمات والمطاعم والفضاءات الثقافية حول ميدين.",
+        "M Avenue es un paseo comercial al aire libre en avenida de la Menara, Hivernage. Reúne tiendas de moda, joyería, decoración, belleza, servicios, restaurantes y espacios culturales en torno a Meydene."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Commerces et loisirs",
+            "Shopping and leisure",
+            "التسوق والترفيه",
+            "Comercios y ocio"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Mode, beauté et maison",
+                "Fashion, beauty and home",
+                "الأزياء والجمال والمنزل",
+                "Moda, belleza y hogar"
+              ],
+              "text": [
+                "Les commerces se répartissent le long de la promenade : marques internationales et locales, créateurs, optique, joaillerie, produits de beauté, décoration et services de proximité.",
+                "Stores are spread along the promenade, with international and local labels, designers, optical shops, jewelry, beauty products, decor and neighborhood services.",
+                "تتوزع المتاجر على امتداد الممشى وتشمل علامات محلية وعالمية ومصممين وبصريات وحليًا ومنتجات الجمال والديكور وخدمات القرب.",
+                "Los comercios se distribuyen a lo largo del paseo: marcas locales e internacionales, diseñadores, óptica, joyería, belleza, decoración y servicios de proximidad."
+              ]
+            },
+            {
+              "title": [
+                "Culture et restauration",
+                "Culture and dining",
+                "الثقافة والمطاعم",
+                "Cultura y restauración"
+              ],
+              "text": [
+                "Restaurants, cafés et terrasses proposent différentes cuisines. Meydene réunit un théâtre, une galerie d’art et un parcours immersif ; les billets se prennent selon la programmation propre au lieu.",
+                "Restaurants, cafés and terraces offer varying cuisines. Meydene includes a theater, art gallery and immersive experience; admission follows that venue’s own program.",
+                "تقدم المطاعم والمقاهي والشرفات مطابخ متنوعة. يضم ميدين مسرحًا ومعرضًا فنيًا ومسارًا غامرًا؛ تُحدد التذاكر حسب برنامج المكان.",
+                "Restaurantes, cafeterías y terrazas ofrecen distintas cocinas. Meydene reúne teatro, galería y recorrido inmersivo con entradas según su propia programación."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Horaires et accès",
+            "Hours and access",
+            "التوقيت والوصول",
+            "Horario y acceso"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Boutiques et services",
+                "Shops and services",
+                "المتاجر والخدمات",
+                "Tiendas y servicios"
+              ],
+              "text": [
+                "Boutiques : 10 h–21 h au minimum, chaque jour. Services de proximité : 8 h–23 h au minimum selon le site. Les horaires propres aux établissements peuvent varier.",
+                "Shops: 10 AM–9 PM minimum daily. Local services: 8 AM–11 PM minimum according to the operator. Individual establishments may have different hours.",
+                "المتاجر: 10:00–21:00 على الأقل يوميًا. خدمات القرب: 8:00–23:00 على الأقل حسب المشغل. قد تختلف ساعات كل محل.",
+                "Tiendas: 10:00–21:00 como mínimo diario. Servicios de proximidad: 8:00–23:00 como mínimo según el operador. Los establecimientos pueden tener horarios propios."
+              ]
+            },
+            {
+              "title": [
+                "Restaurants et cafés",
+                "Restaurants and cafés",
+                "المطاعم والمقاهي",
+                "Restaurantes y cafeterías"
+              ],
+              "text": [
+                "Dimanche–jeudi : 11 h–23 h au minimum ; vendredi et samedi : 11 h–minuit au minimum. Les cuisines et terrasses suivent leurs propres horaires.",
+                "Sun–Thu: 11 AM–11 PM minimum; Fri–Sat: 11 AM–midnight minimum. Kitchen and terrace hours vary by venue.",
+                "الأحد–الخميس: 11:00–23:00 على الأقل؛ الجمعة والسبت: 11:00–منتصف الليل على الأقل. للمطابخ والشرفات توقيت خاص بكل مكان.",
+                "Domingo–jueves: 11:00–23:00 como mínimo; viernes y sábado: 11:00–00:00 como mínimo. Cocinas y terrazas tienen sus propios horarios."
+              ]
+            },
+            {
+              "title": [
+                "Parking",
+                "Parking",
+                "موقف السيارات",
+                "Aparcamiento"
+              ],
+              "text": [
+                "Parking au niveau −1, 460 places annoncées réparties en cinq zones de couleur, avec places réservées aux personnes à mobilité réduite près des entrées. Le plan du centre aide à repérer les enseignes.",
+                "Level −1 parking, advertised as 460 spaces across five color-coded zones, with designated accessible spaces near entrances. The site map helps locate stores.",
+                "موقف في المستوى −1 يضم 460 مكانًا معلنًا موزعة على خمس مناطق ملونة، مع أماكن للأشخاص ذوي الحركة المحدودة قرب المداخل. يساعد مخطط المركز في تحديد المتاجر.",
+                "Aparcamiento en nivel −1, con 460 plazas anunciadas en cinco zonas de colores y plazas accesibles cerca de las entradas. El plano ayuda a localizar tiendas."
+              ],
+              "link": {
+                "url": "https://m-avenue.ma/plan/",
+                "label": [
+                  "Plan de M Avenue",
+                  "M Avenue map",
+                  "مخطط إم أفنيو",
+                  "Plano de M Avenue"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "M Avenue est une promenade commerciale à ciel ouvert sur l’avenue de la Ménara, dans l’Hivernage. Elle réunit boutiques de mode, bijoux, décoration, beauté, services, restaurants et espaces artistiques autour de Meydene.",
+      "M Avenue is an open-air shopping promenade on Avenue de la Ménara in Hivernage. It brings together fashion, jewelry, home decor, beauty, services, restaurants and cultural venues around Meydene.",
+      "إم أفنيو ممشى تجاري مفتوح في شارع المنارة بالحي الشتوي. يجمع متاجر الأزياء والحلي والديكور والجمال والخدمات والمطاعم والفضاءات الثقافية حول ميدين.",
+      "M Avenue es un paseo comercial al aire libre en avenida de la Menara, Hivernage. Reúne tiendas de moda, joyería, decoración, belleza, servicios, restaurantes y espacios culturales en torno a Meydene."
+    ]
   },
   {
     "name": "Meydene Marrakech",
@@ -12456,14 +12775,108 @@
         "Los horarios del vestíbulo y del recorrido pueden diferir de los del teatro. Comprueba el horario exacto y las condiciones de acceso antes de acudir."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Meydene est un centre culturel installé au sein de M Avenue dans l’Hivernage. Il propose un parcours immersif consacré à Marrakech, des expositions et un théâtre accueillant spectacl",
-      "Meydene is a cultural center within M Avenue in Hivernage. It offers an immersive journey through Marrakech, exhibitions and a theater presenting performances and artistic gatherings",
-      "ميدين مركز ثقافي داخل إم أفنيو بالحي الشتوي، يقدم مساراً غامراً عن مراكش ومعارض ومسرحاً يحتضن عروضاً ولقاءات فنية.",
-      "Meydene es un centro cultural ubicado en M Avenue, en Hivernage. Ofrece un recorrido inmersivo por Marrakech, exposiciones y un teatro con espectáculos y encuentros artísticos."
+      "Meydene est un centre culturel de M Avenue qui explore Marrakech par les images, les sons, les objets et le spectacle vivant. Son parcours immersif, sa…",
+      "Meydene is a cultural center at M Avenue that explores Marrakech through images, sound, objects and live performance. Its immersive experience, L’Expo…",
+      "ميدين مركز ثقافي في إم أفنيو يستكشف مراكش بالصور والأصوات والأشياء والفنون الحية. يقدم مسارًا غامرًا ومعرض L’Expo ومسرحًا يقارب 402 مقعدًا، وهي أنشطة مستقلة.",
+      "Meydene es un centro cultural de M Avenue que explora Marrakech mediante imágenes, sonidos, objetos y espectáculos en vivo. Su recorrido inmersivo,…"
     ],
-    "reference": "https://m-avenue.ma/meydene-a-m-avenue-le-rendez-vous-culturel-immersif-de-marrakech/"
+    "reference": "https://m-avenue.ma/meydene-a-m-avenue-le-rendez-vous-culturel-immersif-de-marrakech/",
+    "editorialProfile": {
+      "about": [
+        "Meydene est un centre culturel de M Avenue qui explore Marrakech par les images, les sons, les objets et le spectacle vivant. Son parcours immersif, sa galerie L’Expo et son théâtre d’environ 402 places proposent des activités distinctes.",
+        "Meydene is a cultural center at M Avenue that explores Marrakech through images, sound, objects and live performance. Its immersive experience, L’Expo gallery and approximately 402-seat theater are separate attractions.",
+        "ميدين مركز ثقافي في إم أفنيو يستكشف مراكش بالصور والأصوات والأشياء والفنون الحية. يقدم مسارًا غامرًا ومعرض L’Expo ومسرحًا يقارب 402 مقعدًا، وهي أنشطة مستقلة.",
+        "Meydene es un centro cultural de M Avenue que explora Marrakech mediante imágenes, sonidos, objetos y espectáculos en vivo. Su recorrido inmersivo, galería L’Expo y teatro de unas 402 plazas son actividades distintas."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Le parcours immersif",
+            "The immersive experience",
+            "المسار التفاعلي الغامر",
+            "Recorrido inmersivo"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Je suis Marrakech et Paysages et Ruelles",
+                "Je suis Marrakech and Paysages et Ruelles",
+                "أنا مراكش والمناظر والأزقة",
+                "Je suis Marrakech y Paysages et Ruelles"
+              ],
+              "text": [
+                "La première étape fait entendre des habitants racontant leur quotidien à travers des dispositifs numériques ; la deuxième évoque les paysages et les ruelles au moyen d’images et d’effets 3D.",
+                "The first stage introduces city residents sharing their daily lives through digital displays; the second evokes landscapes and streets with imagery and 3D effects.",
+                "تقدم المرحلة الأولى سكان المدينة وهم يروون حياتهم اليومية عبر شاشات رقمية؛ وتستحضر الثانية المناظر والأزقة بالصور والمؤثرات ثلاثية الأبعاد.",
+                "La primera etapa presenta a habitantes que cuentan su vida cotidiana en pantallas digitales; la segunda evoca paisajes y callejuelas mediante imágenes y efectos 3D."
+              ]
+            },
+            {
+              "title": [
+                "Salle des Merveilles et Île aux Histoires",
+                "Salle des Merveilles and Île aux Histoires",
+                "قاعة العجائب وجزيرة الحكايات",
+                "Salle des Merveilles e Île aux Histoires"
+              ],
+              "text": [
+                "Une Rihla sensorielle précède l’exposition d’objets liés aux traditions et à la vie quotidienne marrakchie. Le parcours se termine par un espace souvenir et photo.",
+                "A multisensory Rihla precedes a display of objects associated with local traditions and daily life. The route ends with a souvenir and photo area.",
+                "تسبق الرحلة الحسية عرض أشياء مرتبطة بالتقاليد والحياة اليومية المراكشية. ينتهي المسار بفضاء التذكار والصور.",
+                "Una Rihla sensorial precede una exposición de objetos asociados a las tradiciones y vida cotidiana. El recorrido termina en un espacio de recuerdo y fotos."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Théâtre, galerie et visite",
+            "Theater, gallery and visit",
+            "المسرح والمعرض والزيارة",
+            "Teatro, galería y visita"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Théâtre et L’Expo",
+                "Theater and L’Expo",
+                "المسرح ومعرض L’Expo",
+                "Teatro y L’Expo"
+              ],
+              "text": [
+                "Le théâtre accueille concerts, humour, spectacles et rencontres selon la programmation. Dans le lobby, L’Expo expose des artistes marocains et internationaux, avec des disciplines telles que photographie, peinture et sculpture.",
+                "The theater hosts concerts, comedy, performances and encounters depending on the schedule. In the lobby, L’Expo presents Moroccan and international artists across photography, painting and sculpture.",
+                "يستضيف المسرح الحفلات والفكاهة والعروض واللقاءات حسب البرنامج. في البهو، يعرض L’Expo أعمال فنانين مغاربة وعالميين في التصوير والرسم والنحت.",
+                "El teatro acoge conciertos, humor, espectáculos y encuentros según programación. En el vestíbulo, L’Expo presenta artistas marroquíes e internacionales de fotografía, pintura y escultura."
+              ]
+            },
+            {
+              "title": [
+                "Billets et horaires",
+                "Tickets and hours",
+                "التذاكر والتوقيت",
+                "Entradas y horarios"
+              ],
+              "text": [
+                "Le parcours est annoncé de 10 h à 22 h chaque jour. Les spectacles ont leur propre calendrier et billetterie. Le restaurant Le Douar, sur place, est une adresse distincte.",
+                "The immersive experience is listed daily from 10 AM to 10 PM. Performances have separate schedules and tickets. The on-site Le Douar restaurant is a distinct venue.",
+                "يُعلن عن المسار يوميًا 10:00–22:00. للعروض برنامج وتذاكر مستقلة. مطعم الدوار في الموقع عنوان منفصل.",
+                "El recorrido se anuncia diariamente de 10:00 a 22:00. Los espectáculos tienen su propio calendario y entradas. Le Douar, dentro del complejo, es un restaurante independiente."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Meydene est un centre culturel de M Avenue qui explore Marrakech par les images, les sons, les objets et le spectacle vivant. Son parcours immersif, sa galerie L’Expo et son théâtre d’environ 402 places proposent des activités distinctes.",
+      "Meydene is a cultural center at M Avenue that explores Marrakech through images, sound, objects and live performance. Its immersive experience, L’Expo gallery and approximately 402-seat theater are separate attractions.",
+      "ميدين مركز ثقافي في إم أفنيو يستكشف مراكش بالصور والأصوات والأشياء والفنون الحية. يقدم مسارًا غامرًا ومعرض L’Expo ومسرحًا يقارب 402 مقعدًا، وهي أنشطة مستقلة.",
+      "Meydene es un centro cultural de M Avenue que explora Marrakech mediante imágenes, sonidos, objetos y espectáculos en vivo. Su recorrido inmersivo, galería L’Expo y teatro de unas 402 plazas son actividades distintas."
+    ]
   },
   {
     "name": "Institut français de Marrakech",
@@ -12503,17 +12916,143 @@
         "La agenda cultural anuncia espectáculos, exposiciones y encuentros. El cine Leila Alaoui está en el mismo recinto y publica sus proyecciones por separado."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "L’Institut français de Marrakech se trouve route de Targa, près du lycée Victor Hugo au Jbel Guéliz. Il réunit cours de français, certifications linguistiques, médiathèque et program",
-      "The Institut français de Marrakech is on Route de Targa near Lycée Victor Hugo in Jbel Guéliz. It combines French language classes, certification, a media library and cultural progra",
-      "يقع المعهد الفرنسي بمراكش بطريق تاركة قرب ثانوية فيكتور هيغو بجبل جليز، ويجمع دروس اللغة الفرنسية والشهادات اللغوية والمكتبة والأنشطة الثقافية لفئات عمرية مختلفة.",
-      "El Institut français de Marrakech se encuentra en la Route de Targa, cerca del Lycée Victor Hugo en Jbel Guéliz. Ofrece cursos de francés, certificaciones lingüísticas, mediateca y p"
+      "L’Institut français de Marrakech, sur la route de Targa à Jbel Guéliz, réunit un centre de langue, des services de certification, une médiathèque pour…",
+      "The Institut français de Marrakech on Route de Targa in Jbel Guéliz combines a language center, certification services, media library for adults and…",
+      "يجمع المعهد الفرنسي بمراكش في طريق تاركة بجبل جليز مركزًا لتعليم اللغة وخدمات الشهادات ومكتبة وسائط للكبار والأطفال وبرنامجًا ثقافيًا. توجد سينما ليلى…",
+      "El Institut français de Marrakech, en Route de Targa, Jbel Guéliz, reúne centro de idiomas, certificaciones, mediateca para adultos y niños y programación…"
     ],
     "reference": "https://if-maroc.org/marrakech/mediatheques/",
     "email": "info.marrakech@ifmaroc.com",
     "hours": "Monday 09:00-17:30, Tuesday 09:00-19:00, Wednesday 09:00-19:00, Thursday 09:00-19:00, Friday 09:00-19:00, Saturday 09:00-19:00",
-    "officialHours": true
+    "officialHours": true,
+    "editorialProfile": {
+      "about": [
+        "L’Institut français de Marrakech, sur la route de Targa à Jbel Guéliz, réunit un centre de langue, des services de certification, une médiathèque pour adultes et enfants et une programmation culturelle. Le Cinéma Leila Alaoui est situé sur le même campus.",
+        "The Institut français de Marrakech on Route de Targa in Jbel Guéliz combines a language center, certification services, media library for adults and children, and a cultural program. Cinéma Leila Alaoui is on the same campus.",
+        "يجمع المعهد الفرنسي بمراكش في طريق تاركة بجبل جليز مركزًا لتعليم اللغة وخدمات الشهادات ومكتبة وسائط للكبار والأطفال وبرنامجًا ثقافيًا. توجد سينما ليلى العلوي داخل الحرم نفسه.",
+        "El Institut français de Marrakech, en Route de Targa, Jbel Guéliz, reúne centro de idiomas, certificaciones, mediateca para adultos y niños y programación cultural. Cinéma Leila Alaoui está en el mismo recinto."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Cours et certifications",
+            "Courses and examinations",
+            "الدروس والشهادات",
+            "Cursos y certificaciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cours de français",
+                "French courses",
+                "دروس اللغة الفرنسية",
+                "Cursos de francés"
+              ],
+              "text": [
+                "Des cours collectifs, particuliers et ateliers sont proposés pour différents niveaux et âges : jeunes enfants, adolescents, étudiants et adultes. Les inscriptions sont organisées par sessions.",
+                "Group classes, individual lessons and workshops are offered for different levels and ages, from young children to teenagers, students and adults. Enrollment is organized by session.",
+                "تُقدم دروس جماعية وفردية وورشات لمستويات وأعمار مختلفة من الأطفال الصغار إلى المراهقين والطلبة والبالغين. يُنظم التسجيل حسب الدورات.",
+                "Se ofrecen clases colectivas, particulares y talleres para distintos niveles y edades, desde niños pequeños hasta adolescentes, estudiantes y adultos. La inscripción se organiza por sesiones."
+              ]
+            },
+            {
+              "title": [
+                "Examens",
+                "Examinations",
+                "الامتحانات",
+                "Exámenes"
+              ],
+              "text": [
+                "Le centre propose notamment DELF, DALF, TCF et TEF, avec des préparations selon la session. Les dates, modalités et niveaux dépendent du type d’examen. Pour TCF ou TEF, l’inscription s’effectue en ligne selon l’Institut.",
+                "The institute offers DELF, DALF, TCF and TEF examinations, with preparation depending on the session. Dates and requirements vary by examination; TCF and TEF registration is online according to the Institut.",
+                "يوفر المعهد امتحانات DELF وDALF وTCF وTEF والتحضير بحسب الدورة. تختلف التواريخ والشروط والمستويات حسب الامتحان؛ يتم تسجيل TCF وTEF عبر الإنترنت بحسب المعهد.",
+                "El instituto ofrece exámenes DELF, DALF, TCF y TEF y preparación según la sesión. Las fechas y requisitos varían; la inscripción a TCF y TEF se realiza en línea según el Institut."
+              ],
+              "link": {
+                "url": "https://if-maroc.org/marrakech/certifications/",
+                "label": [
+                  "Certifications",
+                  "Examinations",
+                  "الشهادات",
+                  "Certificaciones"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Médiathèque",
+            "Media library",
+            "مكتبة الوسائط",
+            "Mediateca"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Adultes",
+                "Adults",
+                "الكبار",
+                "Adultos"
+              ],
+              "text": [
+                "Romans francophones, poésie, théâtre et documentaires, espaces de travail et de lecture. Horaires annoncés : mardi et vendredi 12 h–19 h ; mercredi et samedi 10 h–19 h ; jeudi 12 h–21 h.",
+                "French-language novels, poetry, plays and nonfiction, plus work and reading areas. Published hours: Tue/Fri noon–7 PM; Wed/Sat 10 AM–7 PM; Thu noon–9 PM.",
+                "روايات باللغة الفرنسية وشعر ومسرح وكتب وثائقية، مع فضاءات للعمل والقراءة. التوقيت المعلن: الثلاثاء والجمعة 12:00–19:00؛ الأربعاء والسبت 10:00–19:00؛ الخميس 12:00–21:00.",
+                "Novelas francófonas, poesía, teatro y no ficción, con espacios de trabajo y lectura. Horario anunciado: martes y viernes 12:00–19:00; miércoles y sábado 10:00–19:00; jueves 12:00–21:00."
+              ]
+            },
+            {
+              "title": [
+                "Jeunesse",
+                "Children and youth",
+                "الأطفال واليافعون",
+                "Infantil y juvenil"
+              ],
+              "text": [
+                "Albums, livres documentaires, BD, romans et coin conte. Horaires jeunesse : mardi–vendredi 15 h 30–18 h 30 ; samedi 10 h–18 h.",
+                "Picture books, nonfiction, comics, novels and a storytelling area. Youth library hours: Tue–Fri 3:30–6:30 PM; Sat 10 AM–6 PM.",
+                "كتب مصورة ووثائقية وقصص مصورة وروايات وركن الحكايات. توقيت قسم الشباب: الثلاثاء–الجمعة 15:30–18:30؛ السبت 10:00–18:00.",
+                "Álbumes, libros divulgativos, cómics, novelas y rincón de cuentos. Horario infantil: martes–viernes 15:30–18:30; sábado 10:00–18:00."
+              ]
+            },
+            {
+              "title": [
+                "Adhésion",
+                "Membership",
+                "الاشتراك",
+                "Afiliación"
+              ],
+              "text": [
+                "L’adhésion permet notamment l’emprunt de documents. L’Institut indique une pièce d’identité, une photo d’identité et, pour les réductions, un justificatif de situation. Les horaires d’accueil et de médiathèque sont distincts.",
+                "Membership includes borrowing privileges. The Institut lists ID, an ID photograph and proof of eligibility for reduced rates. Reception and library schedules differ.",
+                "يتيح الاشتراك استعارة الوثائق. يذكر المعهد بطاقة الهوية وصورة شخصية وإثبات الأهلية للتخفيضات. يختلف توقيت الاستقبال عن المكتبة.",
+                "La afiliación permite el préstamo de documentos. El Institut indica identificación, fotografía y justificante para tarifas reducidas. Los horarios de recepción y mediateca son distintos."
+              ],
+              "link": {
+                "url": "https://if-maroc.org/marrakech/mediatheques/",
+                "label": [
+                  "Médiathèque",
+                  "Media library",
+                  "مكتبة الوسائط",
+                  "Mediateca"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "L’Institut français de Marrakech, sur la route de Targa à Jbel Guéliz, réunit un centre de langue, des services de certification, une médiathèque pour adultes et enfants et une programmation culturelle. Le Cinéma Leila Alaoui est situé sur le même campus.",
+      "The Institut français de Marrakech on Route de Targa in Jbel Guéliz combines a language center, certification services, media library for adults and children, and a cultural program. Cinéma Leila Alaoui is on the same campus.",
+      "يجمع المعهد الفرنسي بمراكش في طريق تاركة بجبل جليز مركزًا لتعليم اللغة وخدمات الشهادات ومكتبة وسائط للكبار والأطفال وبرنامجًا ثقافيًا. توجد سينما ليلى العلوي داخل الحرم نفسه.",
+      "El Institut français de Marrakech, en Route de Targa, Jbel Guéliz, reúne centro de idiomas, certificaciones, mediateca para adultos y niños y programación cultural. Cinéma Leila Alaoui está en el mismo recinto."
+    ]
   },
   {
     "name": "Cinéma Leila Alaoui",
@@ -12553,15 +13092,109 @@
         "Las entradas se pueden comprar en taquilla; el cine advierte que puede denegar el acceso una vez iniciada la película. Llega antes de la sesión."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Au sein de l’Institut français à Marrakech, le cinéma Leila Alaoui consacre sa programmation au cinéma d’auteur et à la découverte de films du Maroc et d’ailleurs. Il présente notamm",
-      "Inside the Institut français campus, Cinéma Leila Alaoui focuses on independent and international cinema. Its program includes dramas, documentaries, animation and selected screening",
-      "داخل المعهد الفرنسي بمراكش، تخصص سينما ليلى علوي برنامجها للأفلام الفنية والمستقلة من المغرب ودول أخرى، بما في ذلك الدراما والأفلام الوثائقية والتحريك وعروض تتخللها لقاءات سينمائية.",
-      "En el recinto del Institut français de Marrakech, el cine Leila Alaoui se dedica al cine de autor e internacional. Programa dramas, documentales, animación y determinadas proyeccione"
+      "Le Cinéma Leila Alaoui, installé à l’Institut français de Marrakech, est une salle consacrée au cinéma d’art et d’essai, aux documentaires et aux films…",
+      "Located at the Institut français campus, Cinéma Leila Alaoui focuses on independent cinema, documentaries and French and international films. It is named…",
+      "توجد سينما ليلى العلوي داخل المعهد الفرنسي بمراكش، وهي قاعة للسينما الفنية والمستقلة والوثائقيات والأفلام الفرنسية والعالمية. تحمل اسم المصورة وفنانة…",
+      "Ubicado en el Institut français de Marrakech, Cinéma Leila Alaoui se dedica al cine independiente, documental y a películas francesas e internacionales.…"
     ],
     "reference": "https://cinemaleilaalaoui.com/contact",
-    "email": "info.marrakech@ifmaroc.com"
+    "email": "info.marrakech@ifmaroc.com",
+    "editorialProfile": {
+      "about": [
+        "Le Cinéma Leila Alaoui, installé à l’Institut français de Marrakech, est une salle consacrée au cinéma d’art et d’essai, aux documentaires et aux films français et internationaux. Il porte le nom de la photographe et vidéaste Leila Alaoui, dont l’œuvre abordait les identités et les réalités sociales.",
+        "Located at the Institut français campus, Cinéma Leila Alaoui focuses on independent cinema, documentaries and French and international films. It is named for photographer and video artist Leila Alaoui, whose work explored identity and social realities.",
+        "توجد سينما ليلى العلوي داخل المعهد الفرنسي بمراكش، وهي قاعة للسينما الفنية والمستقلة والوثائقيات والأفلام الفرنسية والعالمية. تحمل اسم المصورة وفنانة الفيديو ليلى العلوي التي تناولت أعمالها الهوية والواقع الاجتماعي.",
+        "Ubicado en el Institut français de Marrakech, Cinéma Leila Alaoui se dedica al cine independiente, documental y a películas francesas e internacionales. Lleva el nombre de la fotógrafa y videoartista Leila Alaoui, cuya obra exploraba la identidad y las realidades sociales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Programmation et séances",
+            "Program and screenings",
+            "البرمجة والعروض",
+            "Programación y proyecciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Films et rencontres",
+                "Films and discussions",
+                "الأفلام واللقاءات",
+                "Películas y encuentros"
+              ],
+              "text": [
+                "Films d’auteur, documentaires, animation et séances accompagnées de rencontres avec des réalisateurs ou invités, selon le programme. La programmation est organisée par trimestre avec des dates propres à chaque film.",
+                "Auteur films, documentaries, animation and selected screenings with filmmaker or guest discussions, depending on the program. Quarterly listings provide dates for each film.",
+                "أفلام المؤلف والوثائقيات والرسوم المتحركة وعروض تتخللها لقاءات مع مخرجين أو ضيوف حسب البرنامج. تُنشر البرمجة الفصلية مع تواريخ كل فيلم.",
+                "Cine de autor, documentales, animación y determinadas sesiones con encuentros con directores o invitados, según el programa. La programación trimestral indica las fechas de cada película."
+              ]
+            },
+            {
+              "title": [
+                "Version et public",
+                "Language and audience",
+                "اللغة والجمهور",
+                "Idioma y público"
+              ],
+              "text": [
+                "Les fiches de film précisent, selon la séance, la version, la durée et les indications de public. Vérifiez la présence de sous-titres et l’horaire de la projection.",
+                "Film listings provide language version, running time and audience indications when available. Check subtitles and the screening time for the specific film.",
+                "توضح بطاقات الأفلام نسخة اللغة والمدة والفئة العمرية عند توفرها. تحقق من الترجمة وتوقيت العرض للفيلم المحدد.",
+                "Las fichas indican versión lingüística, duración y público recomendado cuando están disponibles. Comprueba los subtítulos y la hora de la proyección."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Billetterie et accès",
+            "Tickets and access",
+            "التذاكر والوصول",
+            "Entradas y acceso"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Places et réductions",
+                "Tickets and reduced admission",
+                "التذاكر والتخفيضات",
+                "Entradas y descuentos"
+              ],
+              "text": [
+                "Des tarifs réduits sont proposés notamment aux moins de 26 ans et aux adhérents, selon les conditions de la salle. Les places s’achètent au guichet ; l’entrée peut être refusée après le début du film.",
+                "Reduced admission is offered for eligible under-26s and members under the cinema's terms. Tickets are sold at the box office; late admission may be refused once a film has begun.",
+                "تتوفر تخفيضات لمن هم دون 26 سنة والأعضاء وفق شروط القاعة. تباع التذاكر في الشباك؛ قد يُرفض الدخول بعد بداية الفيلم.",
+                "Se ofrecen tarifas reducidas para menores de 26 años y miembros que cumplan las condiciones. Las entradas se compran en taquilla; puede denegarse la entrada una vez iniciada la película."
+              ]
+            },
+            {
+              "title": [
+                "Sur le campus de l’Institut",
+                "At the Institut campus",
+                "داخل المعهد الفرنسي",
+                "En el campus del Institut"
+              ],
+              "text": [
+                "Route de Targa, Jbel Guéliz, sur le campus proche du lycée Victor Hugo. La salle est distincte du Colisée. Renseignements : +212 524 44 69 30.",
+                "Route de Targa, Jbel Guéliz, on the campus near Lycée Victor Hugo. The cinema is separate from Le Colisée. Information: +212 524 44 69 30.",
+                "طريق تاركة، جبل جليز، داخل المعهد قرب ثانوية فيكتور هوغو. القاعة منفصلة عن سينما الكوليزي. الاستفسار: ‎+212 524 44 69 30.",
+                "Route de Targa, Jbel Guéliz, en el campus próximo al Lycée Victor Hugo. Es una sala distinta de Le Colisée. Información: +212 524 44 69 30."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Cinéma Leila Alaoui, installé à l’Institut français de Marrakech, est une salle consacrée au cinéma d’art et d’essai, aux documentaires et aux films français et internationaux. Il porte le nom de la photographe et vidéaste Leila Alaoui, dont l’œuvre abordait les identités et les réalités sociales.",
+      "Located at the Institut français campus, Cinéma Leila Alaoui focuses on independent cinema, documentaries and French and international films. It is named for photographer and video artist Leila Alaoui, whose work explored identity and social realities.",
+      "توجد سينما ليلى العلوي داخل المعهد الفرنسي بمراكش، وهي قاعة للسينما الفنية والمستقلة والوثائقيات والأفلام الفرنسية والعالمية. تحمل اسم المصورة وفنانة الفيديو ليلى العلوي التي تناولت أعمالها الهوية والواقع الاجتماعي.",
+      "Ubicado en el Institut français de Marrakech, Cinéma Leila Alaoui se dedica al cine independiente, documental y a películas francesas e internacionales. Lleva el nombre de la fotógrafa y videoartista Leila Alaoui, cuya obra exploraba la identidad y las realidades sociales."
+    ]
   },
   {
     "name": "Grand Plaza Marrakech",
@@ -12601,15 +13234,109 @@
         "El hotel anuncia aparcamiento subterráneo para huéspedes. Está frente a la estación; consulta las condiciones de aparcamiento y acceso antes de llegar."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le Grand Plaza Marrakech est un hôtel situé face à la gare et au Théâtre Royal. Il propose des chambres et suites, une piscine, un spa, des restaurants, un bowling et des espaces de ",
-      "Grand Plaza Marrakech is a hotel opposite the train station and Royal Theater. It offers guest rooms and suites, a pool, wellness facilities, dining, bowling and meeting space.",
-      "غراند بلازا مراكش فندق مقابل محطة القطار والمسرح الملكي. يوفر غرفاً وأجنحة ومسبحاً وفضاء للعناية والاسترخاء ومطاعم وبولينغ وقاعات للاجتماعات.",
-      "Grand Plaza Marrakech es un hotel frente a la estación de tren y el Teatro Real. Dispone de habitaciones y suites, piscina, spa, restaurantes, bolera y espacios para reuniones."
+      "Grand Plaza Marrakech se trouve à l’angle des avenues Mohammed VI et Hassan II, face à la gare et au Théâtre Royal. L’hôtel propose chambres doubles,…",
+      "Grand Plaza Marrakech is at the corner of Avenues Mohammed VI and Hassan II, opposite the railway station and Royal Theater. The hotel offers double and…",
+      "يقع غراند بلازا مراكش عند زاوية شارعي محمد السادس والحسن الثاني، مقابل محطة القطار والمسرح الملكي. يوفر غرفًا مزدوجة وثلاثية وأجنحة عائلية ومسبحًا ومطاعم…",
+      "Grand Plaza Marrakech se encuentra en la esquina de avenidas Mohammed VI y Hassan II, frente a la estación y el Teatro Real. Ofrece habitaciones dobles y…"
     ],
     "reference": "https://grandplazamarrakech.com/en/contact-us/",
-    "email": "reservation@grandplazamarrakech.com"
+    "email": "reservation@grandplazamarrakech.com",
+    "editorialProfile": {
+      "about": [
+        "Grand Plaza Marrakech se trouve à l’angle des avenues Mohammed VI et Hassan II, face à la gare et au Théâtre Royal. L’hôtel propose chambres doubles, triples et suites familiales, piscine, restauration, spa, bowling et espaces de réunion.",
+        "Grand Plaza Marrakech is at the corner of Avenues Mohammed VI and Hassan II, opposite the railway station and Royal Theater. The hotel offers double and triple rooms, family suites, a pool, dining, spa, bowling and meeting facilities.",
+        "يقع غراند بلازا مراكش عند زاوية شارعي محمد السادس والحسن الثاني، مقابل محطة القطار والمسرح الملكي. يوفر غرفًا مزدوجة وثلاثية وأجنحة عائلية ومسبحًا ومطاعم وسبا وبولينغ وقاعات اجتماعات.",
+        "Grand Plaza Marrakech se encuentra en la esquina de avenidas Mohammed VI y Hassan II, frente a la estación y el Teatro Real. Ofrece habitaciones dobles y triples, suites familiares, piscina, restauración, spa, bolera y salas de reuniones."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et suites",
+            "Rooms and suites",
+            "الغرف والأجنحة",
+            "Habitaciones y suites"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Doubles et triples",
+                "Double and triple rooms",
+                "الغرف المزدوجة والثلاثية",
+                "Habitaciones dobles y triples"
+              ],
+              "text": [
+                "La chambre double standard est présentée à 20 m² ; la triple standard à 30 m² avec trois lits simples. Les catégories supérieures et Deluxe ont des surfaces et vues différentes ; la triple Deluxe Théâtre est annoncée à 40 m².",
+                "The standard double is listed at 20 m²; the standard triple at 30 m² with three twin beds. Superior and Deluxe categories vary in size and view; the Theater View Deluxe Triple is listed at 40 m².",
+                "تُعرض الغرفة المزدوجة العادية بمساحة 20 م² والثلاثية العادية 30 م² بثلاثة أسرّة منفصلة. تختلف المساحة والإطلالة في الفئات الممتازة وديلوكس؛ الغرفة الثلاثية ديلوكس المطلة على المسرح 40 م².",
+                "La doble estándar se anuncia con 20 m²; la triple estándar con 30 m² y tres camas individuales. Las categorías superiores y Deluxe varían en tamaño y vistas; la triple Deluxe con vistas al teatro se anuncia con 40 m²."
+              ]
+            },
+            {
+              "title": [
+                "Suites familiale et Executive",
+                "Family and Executive suites",
+                "الجناح العائلي والتنفيذي",
+                "Suites familiar y Executive"
+              ],
+              "text": [
+                "Suite familiale de 65 m² avec lit king-size et deux lits simples ; suite Executive de 60 m² avec lit king-size et balcon. Vérifiez la catégorie et le couchage lors de la réservation.",
+                "A 65 m² Family Suite includes a king-size bed and two twin beds; a 60 m² Executive Suite has a king-size bed and balcony. Confirm the category and bedding before booking.",
+                "جناح عائلي 65 م² بسرير كبير وسريرين منفصلين؛ جناح تنفيذي 60 م² بسرير كبير وشرفة. أكد الفئة وترتيب الأسرّة عند الحجز.",
+                "Suite familiar de 65 m² con cama king y dos individuales; suite Executive de 60 m² con cama king y balcón. Confirma la categoría y las camas al reservar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Services et activités",
+            "Facilities and activities",
+            "الخدمات والأنشطة",
+            "Servicios y actividades"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Restauration et loisirs",
+                "Dining and leisure",
+                "المطاعم والترفيه",
+                "Restauración y ocio"
+              ],
+              "text": [
+                "Le complexe comprend piscine, spa avec hammam et soins, espace fitness, six pistes de bowling et Café de la Gare. Le bowling et le café disposent de leurs propres conditions d’accès.",
+                "The complex includes a pool, spa with hammam and treatments, fitness area, six bowling lanes and Café de la Gare. The bowling alley and café have their own access arrangements.",
+                "يضم المجمع مسبحًا وسبا مع حمام وعلاجات وقاعة رياضة وستة مسارات بولينغ وكافيه دو لا غار. لصالة البولينغ والمقهى شروط ولوج خاصة.",
+                "El complejo incluye piscina, spa con hammam y tratamientos, gimnasio, seis pistas de bolos y Café de la Gare. La bolera y la cafetería tienen sus propias condiciones de acceso."
+              ]
+            },
+            {
+              "title": [
+                "Réunions et accès",
+                "Meetings and access",
+                "الاجتماعات والوصول",
+                "Reuniones y acceso"
+              ],
+              "text": [
+                "Deux salles de réunion totalisant environ 300 m², avec audiovisuel et restauration selon configuration. Parking souterrain annoncé pour les résidents. L’hôtel indique une réception 24 h/24.",
+                "Two meeting rooms totaling around 300 m², with audiovisual equipment and catering depending on setup. Underground guest parking is advertised, as is 24-hour reception.",
+                "قاعتا اجتماعات بمساحة إجمالية تقارب 300 م² مع تجهيزات سمعية بصرية وطعام حسب الترتيب. يُعلن عن موقف تحت أرضي للمقيمين واستقبال على مدار الساعة.",
+                "Dos salas de reunión que suman unos 300 m², con equipos audiovisuales y restauración según montaje. Se anuncia aparcamiento subterráneo para huéspedes y recepción 24 horas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Grand Plaza Marrakech se trouve à l’angle des avenues Mohammed VI et Hassan II, face à la gare et au Théâtre Royal. L’hôtel propose chambres doubles, triples et suites familiales, piscine, restauration, spa, bowling et espaces de réunion.",
+      "Grand Plaza Marrakech is at the corner of Avenues Mohammed VI and Hassan II, opposite the railway station and Royal Theater. The hotel offers double and triple rooms, family suites, a pool, dining, spa, bowling and meeting facilities.",
+      "يقع غراند بلازا مراكش عند زاوية شارعي محمد السادس والحسن الثاني، مقابل محطة القطار والمسرح الملكي. يوفر غرفًا مزدوجة وثلاثية وأجنحة عائلية ومسبحًا ومطاعم وسبا وبولينغ وقاعات اجتماعات.",
+      "Grand Plaza Marrakech se encuentra en la esquina de avenidas Mohammed VI y Hassan II, frente a la estación y el Teatro Real. Ofrece habitaciones dobles y triples, suites familiares, piscina, restauración, spa, bolera y salas de reuniones."
+    ]
   },
   {
     "name": "Café de la Gare Marrakech",
