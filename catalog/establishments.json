@@ -20314,39 +20314,43 @@
     "hours": "Monday 12:00-15:00, Monday 19:00-00:00; Tuesday 12:00-15:00, Tuesday 19:00-00:00; Wednesday 12:00-15:00, Wednesday 19:00-00:00; Thursday 12:00-15:00, Thursday 19:00-00:00; Friday 12:00-15:00, Friday 19:00-00:00; Saturday 12:00-15:00, Saturday 19:00-00:00; Sunday 12:00-15:00, Sunday 19:00-00:00",
     "officialHours": true,
     "profileDescriptions": [
-      "Spicy Asian Kitchen réunit des influences thaïlandaises, japonaises et vietnamiennes dans un restaurant de la rue Mohammed El Beqal. La carte mêle plats au wok, currys, sushis, soupes et salades.",
-      "Spicy Asian Kitchen brings Thai, Japanese and Vietnamese dishes together at its restaurant on Rue Mohammed El Beqal. The menu features wok dishes, curries, sushi, soups and salads, a useful alternative for visitors looking for a different style of cuisine in Marrakech.",
-      "يجمع مطعم سبايسي آسيان كيتشن بين المطبخ التايلاندي والياباني والفيتنامي في زنقة محمد البقال. تضم القائمة أطباق الووك والكاري والسوشي والشوربات والسلطات، وهو خيار لمن يرغب في تنويع تجربته الغذائية في مراكش.",
-      "Spicy Asian Kitchen reúne influencias tailandesas, japonesas y vietnamitas en su restaurante de la rue Mohammed El Beqal. La carta incluye platos al wok, curris, sushi, sopas y ensaladas, una alternativa para quienes buscan variar de cocina en Marrakech."
+      "Spicy Asian Kitchen réunit trois traditions culinaires asiatiques dans un restaurant de Guéliz. La cuisine ouverte fait partie du cadre : les convives peuvent observer la préparation des plats au wok. Le menu explore notamment les currys et les nouilles thaïlandais, les soupes et le bò bún vietnamiens, ainsi que des spécialités japonaises.",
+      "Spicy Asian Kitchen brings Thai, Japanese and Vietnamese cooking together in Gueliz. Its open kitchen is part of the dining room, where guests can watch chefs working the wok. Thai curries and noodles, Vietnamese soups and bò bún, and Japanese specialties make up its varied approach to Asian cuisine.",
+      "يجمع سبايسي آسيان كيتشن بين المطبخ التايلاندي والياباني والفيتنامي في جليز. يشكل المطبخ المفتوح جزءاً من فضاء المطعم، حيث يمكن للضيوف مشاهدة الطهي على الووك. تشمل الأطباق الكاري والنودلز التايلاندية، والشوربات والبو بون الفيتنامي، وتخصصات المطبخ الياباني.",
+      "Spicy Asian Kitchen reúne la cocina tailandesa, japonesa y vietnamita en Guéliz. La cocina abierta forma parte del comedor y permite observar cómo se preparan los platos al wok. Su propuesta incluye curris y fideos tailandeses, sopas y bò bún vietnamitas, además de especialidades japonesas."
     ],
     "profileMeta": [
-      "Spicy Asian Kitchen réunit des influences thaïlandaises, japonaises et vietnamiennes dans un restaurant de la rue Mohammed El Beqal. La carte mêle plats au.",
-      "Spicy Asian Kitchen brings Thai, Japanese and Vietnamese dishes together at its restaurant on Rue Mohammed El Beqal. The menu features wok dishes, curries,.",
-      "يجمع مطعم سبايسي آسيان كيتشن بين المطبخ التايلاندي والياباني والفيتنامي في زنقة محمد البقال. تضم القائمة أطباق الووك والكاري والسوشي والشوربات والسلطات، وهو.",
-      "Spicy Asian Kitchen reúne influencias tailandesas, japonesas y vietnamitas en su restaurante de la rue Mohammed El Beqal. La carta incluye platos al wok,."
+      "Spicy Asian Kitchen réunit trois traditions culinaires asiatiques dans un restaurant de Guéliz.",
+      "Spicy Asian Kitchen brings Thai, Japanese and Vietnamese cooking together in Gueliz.",
+      "يجمع سبايسي آسيان كيتشن بين المطبخ التايلاندي والياباني والفيتنامي في جليز.",
+      "Spicy Asian Kitchen reúne la cocina tailandesa, japonesa y vietnamita en Guéliz."
     ],
     "profileServices": [
-      "Cuisine thaïlandaise • Cuisine japonaise • Cuisine vietnamienne • Wok et sushi",
-      "Thai cuisine • Japanese cuisine • Vietnamese cuisine • Wok and sushi",
-      "مطبخ تايلاندي • مطبخ ياباني • مطبخ فيتنامي • ووك وسوشي",
-      "Cocina tailandesa • Cocina japonesa • Cocina vietnamita • Wok y sushi"
+      "Cuisine ouverte et wok • Currys et nouilles thaïlandais • Bouillons et bo bun • Carte sushi • Réservation de table",
+      "Open kitchen and wok • Thai curries and noodles • Broths and bo bun • Sushi menu • Table reservations",
+      "مطبخ مفتوح وطهي بالووك • كاري ونودلز تايلاندية • مرق وبو بون • قائمة السوشي • حجز طاولة",
+      "Cocina abierta y wok • Curris y fideos tailandeses • Caldos y bo bun • Carta de sushi • Reservas"
     ],
     "decisionFacts": [
       [
-        "91 rue Mohammed El Beqal.",
-        "Service de midi 12 h–15 h et du soir 19 h–minuit, tous les jours."
+        "Carte principale et carte sushi distinctes.",
+        "Déjeuner tous les jours de 12 h à 15 h, dîner de 19 h à minuit.",
+        "Réservation de table : nombre de convives, horaire et demandes particulières, notamment allergies."
       ],
       [
-        "91 Rue Mohammed El Beqal.",
-        "Daily lunch 12–3 PM and dinner 7 PM–midnight."
+        "Separate main and sushi menus.",
+        "Daily lunch noon–3 PM; dinner 7 PM–midnight.",
+        "Table reservations: party size, time and special requests, including allergies."
       ],
       [
-        "91 زنقة محمد البقال.",
-        "خدمة الغداء من 12 إلى 3 بعد الظهر والعشاء من 7 مساءً إلى منتصف الليل يومياً."
+        "قائمتان منفصلتان للأطباق الرئيسية والسوشي.",
+        "الغداء يومياً من الثانية عشرة إلى الثالثة، والعشاء من السابعة مساءً إلى منتصف الليل.",
+        "حجز طاولة: عدد الضيوف والتوقيت والطلبات الخاصة، بما في ذلك الحساسية."
       ],
       [
-        "91 rue Mohammed El Beqal.",
-        "Almuerzo de 12:00 a 15:00 y cena de 19:00 a medianoche, a diario."
+        "Carta principal y carta de sushi separadas.",
+        "Almuerzo diario de 12:00 a 15:00; cena de 19:00 a medianoche.",
+        "Reservas: número de comensales, hora y peticiones especiales, incluidas alergias."
       ]
     ],
     "profileReviewed": "2026-12-27"
@@ -20361,39 +20365,47 @@
     "email": "contact@guelizsevenstays.com",
     "mapUnverified": true,
     "profileDescriptions": [
-      "Guéliz Édition propose sept appartements de séjour dans une résidence de la rue Zellaqa. Les logements disposent d’espaces de vie et de cuisines, avec différentes configurations.",
-      "Guéliz Édition offers seven furnished vacation apartments in a Rue Zellaqa residence, with living areas, kitchens and varied layouts.",
-      "تقدم جليز إديشن سبع شقق للإقامة في بناية بزنقة الزلاقة، تضم مساحات للجلوس ومطابخ بتصاميم مختلفة.",
-      "Guéliz Édition ofrece siete apartamentos vacacionales en una residencia de la rue Zellaqa, con zonas de estar, cocinas y distintas distribuciones."
+      "Guéliz Édition est une résidence de sept appartements meublés pour des séjours de quatre à six personnes. Chaque logement dispose d’un salon et d’une cuisine équipée, avec des configurations différentes de chambres et salles d’eau. Les appartements se répartissent entre le rez-de-chaussée et les étages ; certaines unités ont un balcon ou une terrasse privative sur le toit.",
+      "Guéliz Édition is a seven-apartment vacation residence for groups of four to six guests. Each furnished unit has a living room and an equipped kitchen, with different bedroom and bathroom layouts. Apartments occupy different floors, including ground-level units, and selected units feature balconies or a private rooftop terrace.",
+      "جليز إديشن إقامة تضم سبع شقق مفروشة للعطلات، تتسع كل منها لأربعة إلى ستة ضيوف. تتوفر في كل شقة غرفة للجلوس ومطبخ مجهز، مع اختلاف تصاميم غرف النوم والحمامات. تتوزع الشقق بين الطابق الأرضي والطوابق العليا، وتضم بعض الوحدات شرفات أو تراساً خاصاً على السطح.",
+      "Guéliz Édition es una residencia de siete apartamentos vacacionales para grupos de cuatro a seis huéspedes. Cada alojamiento amueblado dispone de salón y cocina equipada, con diferentes distribuciones de dormitorios y baños. Los apartamentos se reparten entre la planta baja y pisos superiores; algunos disponen de balcones o terraza privada en la azotea."
     ],
     "profileMeta": [
-      "Guéliz Édition propose sept appartements de séjour dans une résidence de la rue Zellaqa. Les logements disposent d’espaces de vie et de cuisines, avec.",
-      "Guéliz Édition offers seven furnished vacation apartments in a Rue Zellaqa residence, with living areas, kitchens and varied layouts.",
-      "تقدم جليز إديشن سبع شقق للإقامة في بناية بزنقة الزلاقة، تضم مساحات للجلوس ومطابخ بتصاميم مختلفة.",
-      "Guéliz Édition ofrece siete apartamentos vacacionales en una residencia de la rue Zellaqa, con zonas de estar, cocinas y distintas distribuciones."
+      "Guéliz Édition est une résidence de sept appartements meublés pour des séjours de quatre à six personnes.",
+      "Guéliz Édition is a seven-apartment vacation residence for groups of four to six guests.",
+      "جليز إديشن إقامة تضم سبع شقق مفروشة للعطلات، تتسع كل منها لأربعة إلى ستة ضيوف.",
+      "Guéliz Édition es una residencia de siete apartamentos vacacionales para grupos de cuatro a seis huéspedes."
     ],
     "profileServices": [
-      "Appartements meublés • Cuisine équipée • Séjours en famille ou en groupe",
-      "Furnished apartments • Kitchen facilities • Family and group stays",
-      "شقق مفروشة • مطابخ مجهزة • إقامة عائلية أو جماعية",
-      "Apartamentos amueblados • Cocina equipada • Estancias en familia o grupo"
+      "Appartements pour 4–6 personnes • Cuisine et séjour • Balcons ou terrasse selon logement • Ménage en option",
+      "Apartments for 4–6 guests • Kitchen and living space • Balcony or terrace depending on unit • Optional housekeeping",
+      "شقق لأربعة إلى ستة أشخاص • مطبخ ومساحة جلوس • شرفة أو سطح حسب الوحدة • تنظيف اختياري",
+      "Apartamentos para 4–6 personas • Cocina y salón • Balcón o terraza según alojamiento • Limpieza opcional"
     ],
     "decisionFacts": [
       [
-        "Rue Zellaqa, Guéliz.",
-        "Sept logements proposés, avec configurations différentes."
+        "Diamant : deux chambres doubles, une salle d’eau ; Perle : deux chambres doubles et deux salles d’eau.",
+        "Topaze : jusqu’à six personnes ; deux chambres et deux balcons.",
+        "Arrivée de 15 h à 23 h ; départ avant 10 h.",
+        "Wi-Fi et climatisation dans les sept appartements."
       ],
       [
-        "Rue Zellaqa, Gueliz.",
-        "Seven apartments with varied layouts."
+        "Diamant: two double bedrooms and one bathroom; Perle: two double bedrooms and two bathrooms.",
+        "Topaze: up to six guests, two bedrooms and two balconies.",
+        "Check-in 3–11 PM; checkout by 10 AM.",
+        "Wi-Fi and air conditioning in all seven apartments."
       ],
       [
-        "زنقة الزلاقة، جليز.",
-        "سبع شقق بتصاميم مختلفة."
+        "ديامان: غرفتا نوم مزدوجتان وحمام واحد؛ بيرل: غرفتان وحمامان.",
+        "توباز: حتى ستة أشخاص، غرفتا نوم وشرفتان.",
+        "تسجيل الوصول من الثالثة بعد الظهر إلى الحادية عشرة مساءً؛ المغادرة بحلول العاشرة صباحاً.",
+        "تتوفر خدمة الواي فاي والتكييف في الشقق السبع."
       ],
       [
-        "Rue Zellaqa, Guéliz.",
-        "Siete alojamientos con distribuciones distintas."
+        "Diamant: dos dormitorios dobles y un baño; Perle: dos dormitorios dobles y dos baños.",
+        "Topaze: hasta seis huéspedes, dos dormitorios y dos balcones.",
+        "Entrada de 15:00 a 23:00; salida hasta las 10:00.",
+        "Wi-Fi y aire acondicionado en los siete apartamentos."
       ]
     ],
     "profileReviewed": "2026-12-27"
@@ -20410,43 +20422,47 @@
     "officialHours": true,
     "mapUnverified": true,
     "profileDescriptions": [
-      "Ani Design présente du mobilier contemporain dans un showroom du Centre Hadja Latifa. La sélection couvre notamment les tables, les assises et les meubles de chambre, avec un accompagnement possible pour un projet de décoration. Avant de se déplacer pour une pièce en particulier, mieux vaut vérifier si le modèle est exposé.",
-      "Ani Design showcases contemporary furniture at its Centre Hadja Latifa showroom. The range includes tables, seating and bedroom furniture, with interior design assistance also available. Check whether a particular model is on display before making a special trip.",
-      "يعرض آني ديزاين أثاثاً عصرياً في صالة عرض بمركز الحاجة لطيفة. تشمل المجموعة الطاولات والمقاعد وأثاث غرف النوم، مع إمكانية المساعدة في مشاريع الديكور. يُنصح بالتأكد من وجود النموذج المطلوب في صالة العرض قبل التوجه إليها.",
-      "Ani Design presenta mobiliario contemporáneo en un showroom del Centro Hadja Latifa. Su selección incluye mesas, asientos y muebles de dormitorio, además de asesoramiento para proyectos de decoración. Conviene verificar si el modelo deseado está expuesto antes de desplazarse."
+      "Le showroom d’Ani Design est au cinquième étage du Centre Hadja Latifa. Il présente surtout de petits et moyens meubles contemporains pour le salon, la salle à manger et la chambre : tables basses ou gigognes, tables de repas, assises, coiffeuses et chevets. L’intérêt d’une visite est de comparer physiquement les proportions, finitions et textures. Le mobilier peut aussi s’inscrire dans un projet de décoration associant éclairage, textiles et accessoires, un service distinct de l’achat de meubles.",
+      "Ani Design’s showroom occupies the fifth floor of Centre Hadja Latifa. Its contemporary furniture focuses on living, dining and bedroom pieces, including coffee and nesting tables, dining tables, seating, dressing tables and nightstands. Visiting lets customers compare proportions, finishes and textures in person. Interior design projects can also bring furniture together with lighting, textiles and accessories as a separate service.",
+      "تقع صالة عرض آني ديزاين في الطابق الخامس من مركز الحاجة لطيفة. تركز على الأثاث العصري للصالون وغرفة الطعام والنوم، من طاولات القهوة والطاولات المتداخلة إلى طاولات الطعام والمقاعد وطاولات الزينة والطاولات الجانبية. تمنح الزيارة فرصة لمقارنة الأحجام والتشطيبات والخامات على أرض الواقع. كما يقدم المعرض خدمة مستقلة للتصميم الداخلي تجمع الأثاث بالإضاءة والمنسوجات والإكسسوارات.",
+      "El showroom de Ani Design se sitúa en la quinta planta del Centro Hadja Latifa. Su mobiliario contemporáneo se centra en el salón, comedor y dormitorio: mesas de centro y auxiliares, mesas de comedor, asientos, tocadores y mesillas. La visita permite comparar en persona proporciones, acabados y texturas. Su servicio de decoración interior es independiente de la compra de muebles e integra iluminación, textiles y complementos."
     ],
     "profileMeta": [
-      "Ani Design présente du mobilier contemporain dans un showroom du Centre Hadja Latifa. La sélection couvre notamment les tables, les assises et les meubles de.",
-      "Ani Design showcases contemporary furniture at its Centre Hadja Latifa showroom. The range includes tables, seating and bedroom furniture, with interior.",
-      "يعرض آني ديزاين أثاثاً عصرياً في صالة عرض بمركز الحاجة لطيفة. تشمل المجموعة الطاولات والمقاعد وأثاث غرف النوم، مع إمكانية المساعدة في مشاريع الديكور. يُنصح.",
-      "Ani Design presenta mobiliario contemporáneo en un showroom del Centro Hadja Latifa. Su selección incluye mesas, asientos y muebles de dormitorio, además de."
+      "Le showroom d’Ani Design est au cinquième étage du Centre Hadja Latifa.",
+      "Ani Design’s showroom occupies the fifth floor of Centre Hadja Latifa.",
+      "تقع صالة عرض آني ديزاين في الطابق الخامس من مركز الحاجة لطيفة.",
+      "El showroom de Ani Design se sitúa en la quinta planta del Centro Hadja Latifa."
     ],
     "profileServices": [
-      "Mobilier contemporain • Tables et assises • Mobilier de chambre • Décoration intérieure",
-      "Contemporary furniture • Tables and seating • Bedroom furniture • Interior design",
-      "أثاث عصري • طاولات ومقاعد • أثاث غرف النوم • ديكور داخلي",
-      "Mobiliario contemporáneo • Mesas y asientos • Muebles de dormitorio • Decoración interior"
+      "Tables de salon et de repas • Chaises et assises • Coiffeuses et chevets • Décoration intérieure • Projets pour professionnels",
+      "Living and dining tables • Chairs and seating • Dressing tables and nightstands • Interior design • Commercial projects",
+      "طاولات الصالون والطعام • كراسي ومقاعد • طاولات زينة وطاولات جانبية • تصميم داخلي • مشاريع مهنية",
+      "Mesas de salón y comedor • Sillas y asientos • Tocadores y mesillas • Decoración interior • Proyectos profesionales"
     ],
     "decisionFacts": [
       [
-        "5e étage, bureau 33, Centre Hadja Latifa.",
-        "Du lundi au samedi, 10 h–19 h ; fermé dimanche.",
-        "Vérifier la présence en showroom du modèle souhaité."
+        "Showroom et bureau au 5e étage, bureau 33 ; visite libre pendant les horaires annoncés.",
+        "Le mobilier du catalogue n’est pas nécessairement exposé dans le showroom.",
+        "Le service de décoration constitue une prestation à part : il peut couvrir la sélection coordonnée de mobilier, luminaires, textiles et accessoires.",
+        "Le showroom accueille aussi les demandes d’hôtellerie, de restauration et de commerces."
       ],
       [
-        "Fifth floor, office 33, Centre Hadja Latifa.",
-        "Monday–Saturday, 10 AM–7 PM; closed Sunday.",
-        "Check whether the chosen piece is on display."
+        "Showroom and office on the fifth floor, office 33; visits are welcome during published hours.",
+        "Not every catalog piece is necessarily on display.",
+        "Interior design is a separate service covering coordinated furniture, lighting, textiles and accessories.",
+        "The showroom also handles project inquiries from hotels, restaurants and retailers."
       ],
       [
-        "الطابق الخامس، المكتب 33، مركز الحاجة لطيفة.",
-        "الاثنين إلى السبت، 10 صباحاً–7 مساءً؛ مغلق الأحد.",
-        "تحقق من وجود القطعة المطلوبة في صالة العرض."
+        "صالة العرض والمكتب في الطابق الخامس، مكتب 33؛ الزيارة متاحة خلال المواعيد المعلنة.",
+        "ليس كل الأثاث المعروض في الدليل موجوداً بالضرورة في صالة العرض.",
+        "التصميم الداخلي خدمة مستقلة يمكن أن تشمل تنسيق الأثاث والإضاءة والمنسوجات والإكسسوارات.",
+        "يستقبل المعرض كذلك طلبات مشاريع الفنادق والمطاعم والمتاجر."
       ],
       [
-        "Quinta planta, oficina 33, Centro Hadja Latifa.",
-        "De lunes a sábado, 10:00–19:00; cerrado el domingo.",
-        "Compruebe que el modelo deseado esté expuesto."
+        "Showroom y oficina en la quinta planta, oficina 33; admite visitas durante el horario publicado.",
+        "No todos los muebles del catálogo están necesariamente expuestos.",
+        "La decoración es un servicio independiente que puede integrar mobiliario, iluminación, textiles y complementos.",
+        "El showroom atiende también consultas de proyectos de hoteles, restaurantes y comercios."
       ]
     ],
     "profileReviewed": "2026-12-27"
@@ -20463,43 +20479,47 @@
     "officialHours": true,
     "mapUnverified": true,
     "profileDescriptions": [
-      "Oriion Studio est un espace de production audiovisuelle au centre d’affaires Al Majid, sur l’avenue Mohammed V. On peut y préparer un enregistrement de podcast, un shooting photo, une vidéo ou louer un plateau pour un projet. Le studio propose aussi des prestations créatives liées à l’image et au contenu.",
-      "Oriion Studio is an audiovisual production space in the Al Majid business center on Avenue Mohammed V. It supports podcast recording, photo shoots, video projects and studio rentals. Its creative services also include visual content production.",
-      "أوريون ستوديو فضاء للإنتاج السمعي البصري بمركز الأعمال المجيد في شارع محمد الخامس. يتيح التحضير لتسجيل البودكاست والتصوير الفوتوغرافي والفيديو أو استئجار استوديو لمشروع. يقدم أيضاً خدمات إبداعية مرتبطة بإنتاج المحتوى البصري.",
-      "Oriion Studio es un espacio de producción audiovisual en el centro de negocios Al Majid, avenida Mohammed V. Permite preparar grabaciones de pódcast, sesiones fotográficas, vídeos o alquilar un plató para un proyecto. También ofrece servicios creativos de producción de contenido visual."
+      "Oriion Studio réunit photographie, vidéo et production audio dans un espace professionnel de Guéliz. Sa particularité est de disposer de plusieurs décors pour des formats différents : face-à-face, entretien collectif ou portrait. Les enregistrements de podcast peuvent être filmés avec plusieurs caméras et faire intervenir un opérateur ; les prestations vont de la captation aux travaux de montage. Le plateau peut aussi être réservé pour une production photo ou vidéo, tandis que l’équipe intervient sur des projets de contenus de marque.",
+      "Oriion Studio combines photography, video and audio production in a professional space in Gueliz. Multiple sets accommodate different formats, including one-on-one interviews, group conversations and portraits. Podcast recordings can use multiple cameras and an operator, with services ranging from recording to editing. The studio can also be rented for photo or video production and provides branded content services.",
+      "يجمع أوريون ستوديو بين التصوير الفوتوغرافي والفيديو والإنتاج الصوتي في فضاء مهني بجليز. يتوفر على عدة ديكورات لحوارات ثنائية أو جماعية وجلسات تصوير شخصي. يمكن تصوير البودكاست بعدة كاميرات وبمساعدة تقني، وتشمل الخدمات التسجيل والمونتاج. ويمكن كذلك حجز فضاء الاستوديو للتصوير الفوتوغرافي أو الفيديو وإنتاج محتوى العلامات التجارية.",
+      "Oriion Studio reúne fotografía, vídeo y producción de audio en un espacio profesional de Guéliz. Cuenta con distintos decorados para entrevistas individuales, conversaciones en grupo y retratos. Los pódcast pueden grabarse con varias cámaras y un operador, con servicios que van de la grabación a la edición. También se puede reservar el plató para producciones fotográficas o audiovisuales."
     ],
     "profileMeta": [
-      "Oriion Studio est un espace de production audiovisuelle au centre d’affaires Al Majid, sur l’avenue Mohammed V. On peut y préparer un enregistrement de.",
-      "Oriion Studio is an audiovisual production space in the Al Majid business center on Avenue Mohammed V. It supports podcast recording, photo shoots, video.",
-      "أوريون ستوديو فضاء للإنتاج السمعي البصري بمركز الأعمال المجيد في شارع محمد الخامس. يتيح التحضير لتسجيل البودكاست والتصوير الفوتوغرافي والفيديو أو استئجار.",
-      "Oriion Studio es un espacio de producción audiovisual en el centro de negocios Al Majid, avenida Mohammed V. Permite preparar grabaciones de pódcast,."
+      "Oriion Studio réunit photographie, vidéo et production audio dans un espace professionnel de Guéliz.",
+      "Oriion Studio combines photography, video and audio production in a professional space in Gueliz.",
+      "يجمع أوريون ستوديو بين التصوير الفوتوغرافي والفيديو والإنتاج الصوتي في فضاء مهني بجليز.",
+      "Oriion Studio reúne fotografía, vídeo y producción de audio en un espacio profesional de Guéliz."
     ],
     "profileServices": [
-      "Enregistrement de podcasts • Photographie • Production vidéo • Location de studio",
-      "Podcast recording • Photography • Video production • Studio rental",
-      "تسجيل البودكاست • تصوير فوتوغرافي • إنتاج فيديو • تأجير الاستوديو",
-      "Grabación de pódcast • Fotografía • Producción de vídeo • Alquiler de estudio"
+      "Podcasts audio et vidéo • Portraits et photographie produit • Captation multicaméra • Montage • Location de plateau",
+      "Audio and video podcasts • Portraits and product photography • Multicamera filming • Editing • Studio rental",
+      "بودكاست صوتي ومرئي • تصوير شخصي ومنتجات • تصوير متعدد الكاميرات • مونتاج • تأجير الاستوديو",
+      "Pódcast de audio y vídeo • Retratos y fotografía de productos • Grabación multicámara • Edición • Alquiler de plató"
     ],
     "decisionFacts": [
       [
-        "Centre d’affaires Al Majid, avenue Mohammed V.",
-        "Du lundi au samedi, 9 h–19 h.",
-        "Contacter le studio avant de venir pour confirmer un créneau."
+        "Les décors de podcast sont conçus pour différentes configurations d’entretien.",
+        "Certaines configurations prévoient jusqu’à quatre personnes au micro et trois caméras.",
+        "Les prestations peuvent comprendre les rushs et pistes audio, ou le montage selon la formule retenue.",
+        "La location du plateau pour sa propre production et une séance avec opérateur correspondent à des besoins différents."
       ],
       [
-        "Al Majid business center, Avenue Mohammed V.",
-        "Monday–Saturday, 9 AM–7 PM.",
-        "Contact the studio in advance to confirm a time slot."
+        "Podcast sets support different interview formats.",
+        "Some setups accommodate up to four microphone participants and three cameras.",
+        "Services may include raw video and audio files or editing, depending on the package.",
+        "Renting the studio for your own production differs from recording with an operator."
       ],
       [
-        "مركز الأعمال المجيد، شارع محمد الخامس.",
-        "الاثنين إلى السبت، 9 صباحاً–7 مساءً.",
-        "تواصل مع الاستوديو قبل الزيارة للتأكد من الموعد."
+        "ديكورات البودكاست مناسبة لأشكال مختلفة من المقابلات.",
+        "تستوعب بعض الإعدادات حتى أربعة مشاركين بالميكروفون وثلاث كاميرات.",
+        "قد تشمل الخدمة ملفات الفيديو والصوت الأصلية أو المونتاج حسب الصيغة المختارة.",
+        "يختلف تأجير الاستوديو لإنتاجك الخاص عن جلسة التسجيل بمساعدة تقني."
       ],
       [
-        "Centro de negocios Al Majid, avenida Mohammed V.",
-        "De lunes a sábado, 9:00–19:00.",
-        "Contacte con el estudio antes de acudir para confirmar un horario."
+        "Los decorados de pódcast se adaptan a distintos formatos de entrevista.",
+        "Algunas configuraciones admiten hasta cuatro participantes con micrófono y tres cámaras.",
+        "Según el servicio, se pueden incluir archivos originales de vídeo y audio o edición.",
+        "Alquilar el plató para una producción propia es distinto de contratar una grabación con operador."
       ]
     ],
     "profileReviewed": "2026-12-27"
@@ -20514,39 +20534,43 @@
     "email": "csbarchi@gmail.com",
     "mapUnverified": true,
     "profileDescriptions": [
-      "Le cabinet CSB Architecture, dirigé par Soad Belkeziz, se trouve à Marrakech Plaza. Son portfolio rassemble des projets résidentiels, des équipements publics et des opérations d’aménagement.",
-      "CSB Architecture, led by Soad Belkeziz, is based at Marrakech Plaza. The practice’s portfolio spans residential buildings, public facilities and development projects.",
-      "يقع مكتب سي إس بي للهندسة المعمارية، الذي تديره المهندسة سعاد بلقزيز، في مراكش بلازا. تضم أعمال المكتب مشاريع سكنية ومرافق عمومية وعمليات تهيئة.",
-      "CSB Architecture, dirigido por Soad Belkeziz, tiene su sede en Marrakech Plaza. Su cartera incluye proyectos residenciales, equipamientos públicos y actuaciones de ordenación."
+      "Le cabinet de Soad Belkeziz, fondé à Marrakech en 1986, se situe à la rencontre de l’architecture, de l’urbanisme et du paysage. Son travail ne se limite pas à la villa individuelle : son portfolio comprend des ensembles résidentiels, des projets d’équipements publics et des études d’aménagement. La spécialisation de sa fondatrice dans les tissus urbains anciens et le patrimoine se retrouve aussi dans ses travaux sur la médina de Marrakech, la restauration de la fontaine Chreb ou Chouf et ses publications sur l’histoire de la ville.",
+      "Soad Belkeziz founded this architecture practice in Marrakech in 1986, working across building design, urban planning and landscape. Its portfolio goes beyond private villas to residential developments, public facilities and planning studies. The founder’s work with historic urban fabric and heritage also includes studies of Marrakech's medina, restoration work at the Chreb ou Chouf fountain and publications about the city's history.",
+      "أسست سعاد بلقزيز هذا المكتب في مراكش سنة 1986، ويجمع نشاطه بين الهندسة المعمارية والتخطيط الحضري وتنسيق المشهد. ولا يقتصر على تصميم الفيلات الخاصة، إذ تضم أعماله مجمعات سكنية ومرافق عمومية ودراسات تهيئة. ويظهر اهتمام مؤسسته بالنسيج الحضري القديم والتراث في دراساتها للمدينة العتيقة بمراكش ومشاركتها في ترميم نافورة شرب وشوف ومنشوراتها حول تاريخ المدينة.",
+      "Soad Belkeziz fundó este estudio en Marrakech en 1986, combinando arquitectura, urbanismo y paisaje. Su cartera va más allá de las villas privadas e incluye conjuntos residenciales, equipamientos públicos y estudios de ordenación. El interés de su fundadora por el tejido urbano histórico y el patrimonio también se refleja en sus trabajos sobre la medina de Marrakech, la restauración de la fuente Chreb ou Chouf y publicaciones sobre la historia de la ciudad."
     ],
     "profileMeta": [
-      "Le cabinet CSB Architecture, dirigé par Soad Belkeziz, se trouve à Marrakech Plaza. Son portfolio rassemble des projets résidentiels, des équipements publics.",
-      "CSB Architecture, led by Soad Belkeziz, is based at Marrakech Plaza. The practice’s portfolio spans residential buildings, public facilities and development.",
-      "يقع مكتب سي إس بي للهندسة المعمارية، الذي تديره المهندسة سعاد بلقزيز، في مراكش بلازا. تضم أعمال المكتب مشاريع سكنية ومرافق عمومية وعمليات تهيئة.",
-      "CSB Architecture, dirigido por Soad Belkeziz, tiene su sede en Marrakech Plaza. Su cartera incluye proyectos residenciales, equipamientos públicos y."
+      "Le cabinet de Soad Belkeziz, fondé à Marrakech en 1986, se situe à la rencontre de l’architecture, de l’urbanisme et du paysage.",
+      "Soad Belkeziz founded this architecture practice in Marrakech in 1986, working across building design, urban planning and landscape.",
+      "أسست سعاد بلقزيز هذا المكتب في مراكش سنة 1986، ويجمع نشاطه بين الهندسة المعمارية والتخطيط الحضري وتنسيق المشهد.",
+      "Soad Belkeziz fundó este estudio en Marrakech en 1986, combinando arquitectura, urbanismo y paisaje."
     ],
     "profileServices": [
-      "Architecture • Projets résidentiels • Équipements publics • Aménagement",
-      "Architecture • Residential projects • Public facilities • Development planning",
-      "هندسة معمارية • مشاريع سكنية • مرافق عمومية • تهيئة",
-      "Arquitectura • Proyectos residenciales • Equipamientos públicos • Ordenación"
+      "Architecture résidentielle • Ensembles immobiliers • Équipements publics • Urbanisme et paysage • Patrimoine et réhabilitation",
+      "Residential architecture • Multi-building developments • Public facilities • Urban planning and landscape • Heritage and rehabilitation",
+      "هندسة معمارية سكنية • مجمعات عقارية • مرافق عمومية • تخطيط حضري ومشهد • تراث وتأهيل",
+      "Arquitectura residencial • Conjuntos inmobiliarios • Equipamientos públicos • Urbanismo y paisaje • Patrimonio y rehabilitación"
     ],
     "decisionFacts": [
       [
-        "Marrakech Plaza, immeuble D1/11, mezzanine n° 2.",
-        "Contacter le cabinet pour un rendez-vous."
+        "Villas et ensembles résidentiels à Marrakech et dans ses environs.",
+        "Projets présentés en concours : piscine semi-olympique à Marrakech et hôpital à Safi.",
+        "Domaines d’intervention : architecture, études urbaines, paysage et patrimoine."
       ],
       [
-        "Marrakech Plaza, building D1/11, mezzanine No. 2.",
-        "Contact the office to arrange a meeting."
+        "Villa and residential development projects in and around Marrakech.",
+        "Design competition entries include a semi-Olympic pool in Marrakech and a hospital in Safi.",
+        "Practice areas: building design, urban studies, landscape and heritage."
       ],
       [
-        "مراكش بلازا، عمارة D1/11، الطابق النصفي رقم 2.",
-        "تواصل مع المكتب لتحديد موعد."
+        "مشاريع فيلات ومجمعات سكنية في مراكش ومحيطها.",
+        "مقترحات قدمت في مسابقات التصميم، منها مسبح شبه أولمبي بمراكش ومستشفى بآسفي.",
+        "مجالات العمل: تصميم المباني والدراسات الحضرية والمناظر الطبيعية والتراث."
       ],
       [
-        "Marrakech Plaza, edificio D1/11, entreplanta n.º 2.",
-        "Contacte con el estudio para concertar una cita."
+        "Proyectos de villas y conjuntos residenciales en Marrakech y sus alrededores.",
+        "Propuestas presentadas a concursos de diseño: piscina semiolímpica en Marrakech y hospital en Safi.",
+        "Áreas de actividad: arquitectura, estudios urbanos, paisaje y patrimonio."
       ]
     ],
     "profileReviewed": "2026-12-27"

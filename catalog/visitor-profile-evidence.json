@@ -1838,53 +1838,79 @@
       "sources": [
         "https://www.spicyasiankitchen.com/",
         "https://www.spicyasiankitchen.com/fr",
-        "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31"
+        "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d13820698-Reviews-SPICY_Asian_Kitchen-Marrakech_Marrakech_Safi.html"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6390708,
         -8.0168498
       ],
-      "geo": "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31"
+      "geo": "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No verified current prices, allergy handling guarantees, vegetarian coverage or accessibility; no review claims."
     },
     "gueliz-edition": {
       "sources": [
         "https://www.guelizedition.com/",
+        "https://www.guelizedition.com/appartements-marrakech-gueliz",
+        "https://www.guelizedition.com/appartement-diamant-marrakech",
+        "https://www.guelizedition.com/appartement-perle-marrakech",
+        "https://www.guelizedition.com/appartement-topaze-marrakech",
+        "https://www.guelizedition.com/services-appart-hotel-marrakech",
         "https://www.guelizedition.com/contact",
         "https://www.booking.com/hotel/ma/gueliz-seven-stays.html"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, exact unit entrance, verified star classification or guarantees; no pool/hot tub/parking claim unless tied to specific units."
     },
     "ani-design": {
       "sources": [
         "https://anidesign.ma/visit",
         "https://anidesign.ma/questions-frequentes",
-        "https://anidesign.ma/"
+        "https://anidesign.ma/",
+        "https://anidesign.ma/services/custom",
+        "https://anidesign.ma/services/trade"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No copied stock, prices, financing, delivery terms or guarantee of availability. Exact entrance pin unavailable."
     },
     "oriion-studio": {
       "sources": [
         "https://oriionstudio.com/contact/",
         "https://oriionstudio.com/",
-        "https://oriionstudio.com/cgv/"
+        "https://oriionstudio.com/cgv/",
+        "https://oriionstudio.com/services/oprah-podcast/",
+        "https://oriionstudio.com/services-agency/",
+        "https://oriionstudio.com/location-de-studio/",
+        "https://oriionstudio.com/galerie/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No equipment guarantees across all packages or pricing, no map pin, no 24-hour response promise."
     },
     "csb-architecture": {
       "sources": [
         "https://csbarchitecture.ma/contact/",
-        "https://csbarchitecture.ma/"
+        "https://csbarchitecture.ma/",
+        "https://csbarchitecture.ma/about/",
+        "https://csbarchitecture.ma/villa/",
+        "https://csbarchitecture.ma/grand-projets-publiques/",
+        "https://idterritoires.ma/wp-content/uploads/2022/10/DOSSIER-DE-PRESSE-06-2022_compressed.pdf#page=7"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": "Address only; exact verified entrance unavailable."
+      "geo": "Address only; exact verified entrance unavailable.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No license/current registration assertion, pricing or claimed project completion unless verified, no hours."
     }
   }
 }

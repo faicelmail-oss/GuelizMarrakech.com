@@ -5533,12 +5533,13 @@
       "sourceUrls": [
         "https://www.spicyasiankitchen.com/",
         "https://www.spicyasiankitchen.com/fr",
-        "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31"
+        "https://www.google.com/maps/place/Spicy+-+Asian+Kitchen/@31.6390708,-8.0168498,973m/data=!3m2!1e3!4b1!4m6!3m5!1s0xdafee90619dce1b:0xd7a8418b7313433a!8m2!3d31.6390708!4d-8.0168498!16s%2Fg%2F11f3m9ng31",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d13820698-Reviews-SPICY_Asian_Kitchen-Marrakech_Marrakech_Safi.html"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Five names and their provider identities absent from 396. Spicy address and precise Google Maps point directly linked from https://www.spicyasiankitchen.com/fr. Split daily lunch and dinner hours as official published. If hours parser cannot support split shifts, omit hours field, retain decision facts."
+        "No verified current prices, allergy handling guarantees, vegetarian coverage or accessibility; no review claims."
       ]
     },
     {
@@ -5546,13 +5547,18 @@
       "slug": "gueliz-edition",
       "sourceUrls": [
         "https://www.guelizedition.com/",
+        "https://www.guelizedition.com/appartements-marrakech-gueliz",
+        "https://www.guelizedition.com/appartement-diamant-marrakech",
+        "https://www.guelizedition.com/appartement-perle-marrakech",
+        "https://www.guelizedition.com/appartement-topaze-marrakech",
+        "https://www.guelizedition.com/services-appart-hotel-marrakech",
         "https://www.guelizedition.com/contact",
         "https://www.booking.com/hotel/ma/gueliz-seven-stays.html"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Guéliz Édition provider website and contact independently corroborated by current https://www.booking.com/hotel/ma/gueliz-seven-stays.html. Name and address confirmed; no specific pin/amenity promises."
+        "No prices, exact unit entrance, verified star classification or guarantees; no pool/hot tub/parking claim unless tied to specific units."
       ]
     },
     {
@@ -5561,12 +5567,14 @@
       "sourceUrls": [
         "https://anidesign.ma/visit",
         "https://anidesign.ma/questions-frequentes",
-        "https://anidesign.ma/"
+        "https://anidesign.ma/",
+        "https://anidesign.ma/services/custom",
+        "https://anidesign.ma/services/trade"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Ani Design official physical showroom https://anidesign.ma/visit and https://anidesign.ma/questions-frequentes. Google link is address query, not exact coordinate."
+        "No copied stock, prices, financing, delivery terms or guarantee of availability. Exact entrance pin unavailable."
       ]
     },
     {
@@ -5575,12 +5583,16 @@
       "sourceUrls": [
         "https://oriionstudio.com/contact/",
         "https://oriionstudio.com/",
-        "https://oriionstudio.com/cgv/"
+        "https://oriionstudio.com/cgv/",
+        "https://oriionstudio.com/services/oprah-podcast/",
+        "https://oriionstudio.com/services-agency/",
+        "https://oriionstudio.com/location-de-studio/",
+        "https://oriionstudio.com/galerie/"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "Oriion studio official published contact and premises https://oriionstudio.com/contact/ and legal https://oriionstudio.com/cgv/. Shares Al Majid building with existing Le Meurice Immobilier but different service and office. No exact entrance pin."
+        "No equipment guarantees across all packages or pricing, no map pin, no 24-hour response promise."
       ]
     },
     {
@@ -5588,12 +5600,16 @@
       "slug": "csb-architecture",
       "sourceUrls": [
         "https://csbarchitecture.ma/contact/",
-        "https://csbarchitecture.ma/"
+        "https://csbarchitecture.ma/",
+        "https://csbarchitecture.ma/about/",
+        "https://csbarchitecture.ma/villa/",
+        "https://csbarchitecture.ma/grand-projets-publiques/",
+        "https://idterritoires.ma/wp-content/uploads/2022/10/DOSSIER-DE-PRESSE-06-2022_compressed.pdf#page=7"
       ],
       "status": "audited",
       "reviewed": "2026-12-27",
       "gaps": [
-        "CSB Architecture primary https://csbarchitecture.ma/contact/ corroborates branch and direct business contact. Portfolio at https://csbarchitecture.ma/ spans architecture and planning, not property brokerage. No office hours or exact unit pin published."
+        "No license/current registration assertion, pricing or claimed project completion unless verified, no hours."
       ]
     }
   ]
