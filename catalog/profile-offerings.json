@@ -526,13 +526,7 @@
                 "كالزوني",
                 "Calzone"
               ],
-              "price": 90,
-              "detail": [
-                "Choix de jambon halal ou porc",
-                "Choice of halal or pork ham",
-                "اختيار جامبون حلال أو لحم الخنزير",
-                "Elección de jamón halal o de cerdo"
-              ]
+              "price": 90
             },
             {
               "name": [
@@ -631,22 +625,7 @@
           ]
         }
       ],
-      "questions": [
-        [
-          [
-            "La carte de Catanzaro est-elle entièrement halal ?",
-            "Is the entire Catanzaro menu halal?",
-            "هل قائمة كاتانزارو حلال بالكامل؟",
-            "¿Toda la carta de Catanzaro es halal?"
-          ],
-          [
-            "La carte propose certains plats avec un choix de jambon halal ou de porc ; d’autres contiennent du porc. Ne pas supposer que toute la cuisine est halal. Confirmer les ingrédients et la préparation.",
-            "Some dishes offer a choice of halal or pork ham; others contain pork. Do not assume the whole kitchen is halal; confirm ingredients and preparation.",
-            "تتيح بعض الأطباق الاختيار بين الجامبون الحلال ولحم الخنزير، وتحتوي أطباق أخرى على الخنزير. لا تفترض أن المطبخ كله حلال؛ تحقق من المكونات والتحضير.",
-            "Algunos platos ofrecen elegir jamón halal o de cerdo; otros llevan cerdo. No asumir que toda la cocina es halal; confirmar ingredientes y preparación."
-          ]
-        ]
-      ]
+      "questions": []
     },
     "nola-by-ari": {
       "kind": "menu",

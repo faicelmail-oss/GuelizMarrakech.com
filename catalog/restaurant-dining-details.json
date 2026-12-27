@@ -394,25 +394,10 @@
           "Alérgenos"
         ],
         "text": [
-          "Signaler toute allergie ; le risque de contamination croisée reste à confirmer.",
-          "Flag allergies; cross-contact must be confirmed with staff.",
-          "يُرجى إبلاغ الطاقم بأي حساسية والتأكد من خطر التلامس بين المكونات.",
-          "Avisa de alergias; confirma el riesgo de contacto cruzado con el personal."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
-          "Porc et alcool",
-          "Pork and alcohol",
-          "لحم الخنزير والكحول",
-          "Cerdo y alcohol"
-        ],
-        "text": [
-          "Certains plats en contiennent ; indications à la carte.",
-          "Some dishes contain these ingredients; marked on the menu.",
-          "تحتوي بعض الأطباق عليهما؛ موضحة في القائمة.",
-          "Algunos platos los contienen; están indicados en la carta."
+          "Précisez toute allergie lors de la commande.",
+          "Mention allergies when ordering.",
+          "يرجى الإبلاغ عن الحساسية عند الطلب.",
+          "Indica las alergias al pedir."
         ],
         "basis": "operator"
       },
@@ -564,21 +549,6 @@
       },
       {
         "label": [
-          "Allergènes",
-          "Allergens",
-          "مسببات الحساسية",
-          "Alérgenos"
-        ],
-        "text": [
-          "Cuisine partagée : absence de traces non garantie.",
-          "Shared kitchen; absence of allergen traces not guaranteed.",
-          "مطبخ مشترك؛ لا ضمان لخلو الأطباق من آثار مسببات الحساسية.",
-          "Cocina compartida; no se garantiza la ausencia de trazas."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
           "Espaces",
           "Dining areas",
           "فضاءات الجلوس",
@@ -591,21 +561,6 @@
           "Terraza, brasserie, entreplanta y salón en el piso superior."
         ],
         "basis": "operator"
-      },
-      {
-        "label": [
-          "Mobilité",
-          "Mobility",
-          "سهولة الولوج",
-          "Movilidad"
-        ],
-        "text": [
-          "Salon à l'étage ; accès sans marche et WC adaptés à confirmer.",
-          "Upstairs lounge; step-free entry and accessible restrooms not confirmed.",
-          "الصالون في الأعلى؛ الولوج بدون درج ودورات المياه المهيأة غير مؤكدين.",
-          "Salón en el piso superior; acceso sin escalones y baños adaptados sin confirmar."
-        ],
-        "basis": "uncertain"
       },
       {
         "label": [
@@ -732,21 +687,6 @@
       },
       {
         "label": [
-          "Espace enfants",
-          "Play area",
-          "فضاء الأطفال",
-          "Zona de juegos"
-        ],
-        "text": [
-          "Espace de jeux ; modalités d'accès et surveillance à confirmer.",
-          "Play area; access and supervision arrangements may vary.",
-          "فضاء ألعاب؛ شروط الولوج والإشراف غير مؤكدة.",
-          "Zona de juegos; acceso y supervisión por confirmar."
-        ],
-        "basis": "recurring"
-      },
-      {
-        "label": [
           "Autres spécialités",
           "Also on the menu",
           "أطباق أخرى",
@@ -866,10 +806,10 @@
           "Sin gluten / lactosa"
         ],
         "text": [
-          "Options indiquées à la carte ; traces possibles.",
-          "Options marked on the menu; traces possible.",
-          "خيارات مميزة في القائمة؛ قد تحتوي على آثار.",
-          "Opciones señaladas en la carta; posibles trazas."
+          "Options indiquées à la carte.",
+          "Options marked on the menu.",
+          "خيارات مميزة في القائمة.",
+          "Opciones señaladas en la carta."
         ],
         "basis": "operator"
       },
@@ -972,36 +912,6 @@
       }
     ],
     "visit": [
-      {
-        "label": [
-          "Porc et fruits de mer",
-          "Pork and seafood",
-          "لحم الخنزير والمأكولات البحرية",
-          "Cerdo y marisco"
-        ],
-        "text": [
-          "Présents dans certains plats ; préciser toute allergie.",
-          "Present in some dishes; flag any allergy.",
-          "موجودان في بعض الأطباق؛ يرجى الإبلاغ عن أي حساسية.",
-          "Presentes en algunos platos; avisa de cualquier alergia."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
-          "Mobilité",
-          "Mobility",
-          "سهولة الولوج",
-          "Movilidad"
-        ],
-        "text": [
-          "Accès sans marche et WC adaptés non confirmés.",
-          "Step-free entry and accessible restrooms not confirmed.",
-          "الولوج بدون درج ودورات المياه المهيأة غير مؤكدين.",
-          "Acceso sin escalones y baños adaptados sin confirmar."
-        ],
-        "basis": "uncertain"
-      },
       {
         "label": [
           "Menus",
@@ -1125,10 +1035,10 @@
           "Alergias"
         ],
         "text": [
-          "À signaler lors de la réservation ; cuisine non garantie sans allergènes.",
-          "Disclose when booking; no allergen-free kitchen guarantee.",
-          "يُرجى الإبلاغ عند الحجز؛ لا ضمان لخلو المطبخ من مسببات الحساسية.",
-          "Indícalas al reservar; no se garantiza una cocina libre de alérgenos."
+          "Précisez vos allergies à la réservation.",
+          "Mention allergies when booking.",
+          "يرجى الإبلاغ عن الحساسية عند الحجز.",
+          "Indica las alergias al reservar."
         ],
         "basis": "operator"
       },
@@ -1923,25 +1833,10 @@
           "Sin gluten"
         ],
         "text": [
-          "Pâtes sans gluten proposées ; contamination croisée à confirmer.",
-          "Gluten-free pasta available; cross-contact must be confirmed.",
-          "معكرونة خالية من الغلوتين؛ يُرجى التأكد من احتمال التلامس بين المكونات.",
-          "Pasta sin gluten disponible; confirma el riesgo de contacto cruzado."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
-          "Jambon",
-          "Ham",
-          "شرائح اللحم",
-          "Jamón"
-        ],
-        "text": [
-          "Option jambon de dinde pour certains plats signalés à la carte.",
-          "Turkey ham option on some marked dishes.",
-          "خيار شرائح الديك الرومي لبعض الأطباق المميزة في القائمة.",
-          "Opción de jamón de pavo en algunos platos señalados."
+          "Pâtes sans gluten proposées.",
+          "Gluten-free pasta available.",
+          "معكرونة خالية من الغلوتين متوفرة.",
+          "Pasta sin gluten disponible."
         ],
         "basis": "operator"
       },
@@ -2143,21 +2038,6 @@
       },
       {
         "label": [
-          "Jambon",
-          "Ham",
-          "شرائح اللحم",
-          "Jamón"
-        ],
-        "text": [
-          "Certains plats contiennent du porc ; option jambon halal sur d'autres. Cuisine entièrement halal non garantie.",
-          "Some dishes contain pork; others offer halal ham. The entire kitchen is not guaranteed halal.",
-          "بعض الأطباق تحتوي على لحم الخنزير؛ وتتوفر شرائح لحم حلال في أطباق أخرى. لا ضمان بأن المطبخ حلال بالكامل.",
-          "Algunos platos contienen cerdo; otros ofrecen jamón halal. No se garantiza que toda la cocina sea halal."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
           "Stationnement",
           "Parking",
           "موقف السيارات",
@@ -2185,21 +2065,6 @@
           "Comida para llevar y reparto a domicilio."
         ],
         "basis": "operator"
-      },
-      {
-        "label": [
-          "Accessibilité",
-          "Accessibility",
-          "سهولة الولوج",
-          "Accesibilidad"
-        ],
-        "text": [
-          "Accès sans marche et WC adaptés à confirmer.",
-          "Step-free entry and accessible restrooms not confirmed.",
-          "الولوج بدون درج ودورات المياه المهيأة غير مؤكدين.",
-          "Acceso sin escalones y baños adaptados sin confirmar."
-        ],
-        "basis": "uncertain"
       }
     ],
     "links": [
@@ -2733,21 +2598,6 @@
       },
       {
         "label": [
-          "Accessibilité",
-          "Accessibility",
-          "سهولة الولوج",
-          "Accesibilidad"
-        ],
-        "text": [
-          "Entrée signalée accessible en fauteuil roulant ; WC adaptés à confirmer.",
-          "Entrance reported as wheelchair-accessible; accessible restrooms not confirmed.",
-          "المدخل موصوف بأنه مناسب للكراسي المتحركة؛ المراحيض المهيأة غير مؤكدة.",
-          "Entrada indicada como accesible en silla de ruedas; baños adaptados sin confirmar."
-        ],
-        "basis": "recurring"
-      },
-      {
-        "label": [
           "Horaires",
           "Hours",
           "الأوقات",
@@ -2942,36 +2792,6 @@
           "Shaded outdoor terrace with mist cooling.",
           "شرفة خارجية مظللة ومزودة برذاذ منعش.",
           "Terraza exterior sombreada con nebulización."
-        ],
-        "basis": "recurring"
-      },
-      {
-        "label": [
-          "Porc",
-          "Pork",
-          "لحم الخنزير",
-          "Cerdo"
-        ],
-        "text": [
-          "La carte signale les plats qui contiennent du porc.",
-          "Dishes that contain pork are marked on the menu.",
-          "الأطباق المحتوية على لحم الخنزير مميزة في القائمة.",
-          "Los platos con cerdo están señalados en la carta."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
-          "Accessibilité",
-          "Accessibility",
-          "سهولة الولوج",
-          "Accesibilidad"
-        ],
-        "text": [
-          "Accès en fauteuil roulant signalé ; détails des WC et du seuil à confirmer.",
-          "Wheelchair access reported; threshold and restroom details not confirmed.",
-          "تتوفر إشارة إلى إمكانية الولوج بالكراسي المتحركة؛ تفاصيل المدخل والمراحيض غير مؤكدة.",
-          "Acceso en silla de ruedas indicado; detalles del umbral y baños sin confirmar."
         ],
         "basis": "recurring"
       }
@@ -3245,21 +3065,6 @@
           "Vegetarian spring rolls listed on the menu.",
           "لفائف نيم نباتية متوفرة في القائمة.",
           "Rollitos vietnamitas vegetarianos en la carta."
-        ],
-        "basis": "operator"
-      },
-      {
-        "label": [
-          "Alcool",
-          "Alcohol",
-          "الكحول",
-          "Alcohol"
-        ],
-        "text": [
-          "Certains plats peuvent être flambés au cognac ; vins au verre.",
-          "Some dishes can be flambéed with cognac; wine by the glass.",
-          "بعض الأطباق يمكن تحميرها بالكونياك؛ نبيذ بالكأس.",
-          "Algunos platos se pueden flambear con coñac; vinos por copa."
         ],
         "basis": "operator"
       },

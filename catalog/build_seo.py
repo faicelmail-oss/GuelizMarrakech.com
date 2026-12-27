@@ -599,6 +599,8 @@ for u in indexed:
   pubhtml='<section class="business-publications information-section" data-owner-publications="'+place_id+'" hidden></section>'
   s=s.replace('<section id="reviews"',pubhtml+qhtml+'<section id="reviews"',1)
   s=s.replace('<a href="#reviews">','<a href="#business-questions">'+question_title+'</a><a href="#reviews">',1)
+  from profile_contribution_order import reorder_profile_contributions
+  s=reorder_profile_contributions(s)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/account-portal.css?v=2"></head>',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/community-impact.css?v=1"></head>',1)
   s=s.replace('</body>','<script defer src="/assets/community-impact.js?v=1"></script><script defer src="/assets/business-qa.js?v=2"></script></body>',1)
@@ -684,6 +686,11 @@ for u in indexed:
  a=Audit();html_page=read(u);a.feed(html_page);audit[u]=a
  if u in mapping.values():
   assert 'class="side-info"' in html_page and 'data-action="review"' in html_page and 'data-action="save"' in html_page and '/assets/review-experience.js' in html_page,('Profile is missing the current contribution layout',u)
+  if 'class="profile-correction"' in html_page:
+   action_order=[html_page.index(x) for x in ('id="reviews"','id="business-questions"','class="profile-correction"')]
+   assert action_order==sorted(action_order),('Contribution order',u)
+   for recommendation in ('id="local-connections"','class="information-section related"'):
+    if recommendation in html_page:assert html_page.index(recommendation)>action_order[-1],('Recommendations before member actions',u,recommendation)
  assert a.canonical==[ORIGIN+u] and a.h1==1 and a.title.strip() and len(a.desc)==1 and a.desc[0].strip(),('SEO metadata',u)
  assert set(a.alts)==set(LANG+['x-default']),('Invalid hreflang',u)
  assert 'noindex' not in ' '.join(a.robots).lower(),('Noindex canonical page',u)
