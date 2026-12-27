@@ -4608,6 +4608,75 @@
       "gaps": [
         "No current branch hours or direct local number. No product stock, price, materials specification or merchant commercial policies."
       ]
+    },
+    {
+      "name": "Celio Carré Eden",
+      "slug": "celio-carre-eden",
+      "sourceUrls": [
+        "https://celio-maroc.com/magasins",
+        "https://carreedenshoppingcenter.ma/celio/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No product stock or prices."
+      ]
+    },
+    {
+      "name": "Birkenstock Carré Eden",
+      "slug": "birkenstock-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/birkenstock/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/",
+        "https://www.findglocal.com/MA/Rabat/100379395549752/Birkenstock-Morocco"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No exact storefront GPS or stock/price claims."
+      ]
+    },
+    {
+      "name": "Time Road Carré Eden",
+      "slug": "time-road-carre-eden",
+      "sourceUrls": [
+        "https://carreedenshoppingcenter.ma/time-road/",
+        "https://carreedenshoppingcenter.ma/accessoires/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Mall publishes Casablanca-area contact; direct branch telephone not independently verified, omitted. No exact brand inventory."
+      ]
+    },
+    {
+      "name": "Pandora Carré Eden",
+      "slug": "pandora-carre-eden",
+      "sourceUrls": [
+        "https://www.pandorashop.ma/en/store-locator",
+        "https://carreedenshoppingcenter.ma/pandora/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Brand locator displays apparently seasonal split hours; current branch hours not verified, omitted. Direct phone omitted."
+      ]
+    },
+    {
+      "name": "Pandora M Avenue",
+      "slug": "pandora-m-avenue",
+      "sourceUrls": [
+        "https://www.pandorashop.ma/en/store-locator",
+        "https://m-avenue.ma/shopping-lifestyle/pandora/",
+        "https://www.sf1group.com/en/news/opening-of-a-new-pandora-store-in-marrakesh-morocco"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No verified current branch hours or direct phone. No collection inventory or prices."
+      ]
     }
   ]
 }

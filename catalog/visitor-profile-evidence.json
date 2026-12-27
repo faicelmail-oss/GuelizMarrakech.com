@@ -59,7 +59,12 @@
     "laboratoire-el-ghouat",
     "laboratoire-yacoub-el-mansour",
     "cabinet-dentaire-dr-meriem-aboud",
-    "mauboussin-m-avenue"
+    "mauboussin-m-avenue",
+    "celio-carre-eden",
+    "birkenstock-carre-eden",
+    "time-road-carre-eden",
+    "pandora-carre-eden",
+    "pandora-m-avenue"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -988,6 +993,70 @@
         -8.0167539
       ],
       "geo": "Official Mauboussin Morocco boutique locator and M Avenue tenant listing confirm exact complex. Shared verified M Avenue map point; no surveyed store entrance."
+    },
+    "celio-carre-eden": {
+      "sources": [
+        "https://celio-maroc.com/magasins",
+        "https://carreedenshoppingcenter.ma/celio/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+    },
+    "birkenstock-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/birkenstock/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/",
+        "https://www.findglocal.com/MA/Rabat/100379395549752/Birkenstock-Morocco"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+    },
+    "time-road-carre-eden": {
+      "sources": [
+        "https://carreedenshoppingcenter.ma/time-road/",
+        "https://carreedenshoppingcenter.ma/accessoires/",
+        "https://carreedenshoppingcenter.ma/contactez-nous/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+    },
+    "pandora-carre-eden": {
+      "sources": [
+        "https://www.pandorashop.ma/en/store-locator",
+        "https://carreedenshoppingcenter.ma/pandora/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.63497,
+        -8.01142
+      ],
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+    },
+    "pandora-m-avenue": {
+      "sources": [
+        "https://www.pandorashop.ma/en/store-locator",
+        "https://m-avenue.ma/shopping-lifestyle/pandora/",
+        "https://www.sf1group.com/en/news/opening-of-a-new-pandora-store-in-marrakesh-morocco"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
     }
   }
 }
