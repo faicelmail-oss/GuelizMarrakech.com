@@ -4532,6 +4532,82 @@
       "gaps": [
         "Official embedded point 31.6484416,-7.9913521 is inconsistent with official Hassan II / Nour 2 address and landmark. Address only; no inferred map pin."
       ]
+    },
+    {
+      "name": "Hamza Optic Guéliz",
+      "slug": "hamza-optic-gueliz",
+      "sourceUrls": [
+        "https://opticienmarrakech.com/contacts/",
+        "https://opticienmarrakech.com/our-services/",
+        "https://siha.ma/opticiens/marrakech/hamza-optic/",
+        "https://maps.app.goo.gl/wLDP4Jftvex8hckJ8",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/opticien-marrakech-or-hamza-optic?to=place.ChIJMVrSIYvvrw0RdxO5PGb2h2E"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Hours internally conflicting, omitted. Shared brand contact; no eye diagnosis or medical treatment promised."
+      ]
+    },
+    {
+      "name": "Laboratoire El Ghouat",
+      "slug": "laboratoire-el-ghouat",
+      "sourceUrls": [
+        "https://ma.linkedin.com/company/laboratoire-des-analyses-m%C3%A9dicales-el-ghouat",
+        "https://siha.ma/laboratoires/marrakech/laboratoire-danalyses-medicales-el-ghouat/",
+        "https://sosdoc.ma/fr/directory/marrakech/laboratory"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "24-hour hours only third-party, withheld; no exact named map point, no emergency or turnaround claims."
+      ]
+    },
+    {
+      "name": "Laboratoire Yacoub El Mansour",
+      "slug": "laboratoire-yacoub-el-mansour",
+      "sourceUrls": [
+        "https://www.laboyacoubmansour.com/",
+        "https://www.laboyacoubmansour.com/services/",
+        "https://www.laboyacoubmansour.com/prelevement-a-domicile-marrakech/",
+        "https://siha.ma/laboratoires/marrakech/laboratoire-danalyses-medicales-yacoub-el-mansour/",
+        "https://www.cpbmaroc.ma/?p=909"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No result deadline, certification, pharmacy hours or 24h laboratory claim. Separate business from El Ghouat."
+      ]
+    },
+    {
+      "name": "Cabinet dentaire Dr Meriem Aboud",
+      "slug": "cabinet-dentaire-dr-meriem-aboud",
+      "sourceUrls": [
+        "https://drmeriemaboud.com/",
+        "https://www.marocmedecin.com/dentiste/meriem-aboud-1000009459",
+        "https://sihamaroc.com/medecin/imp-1190c83f307a",
+        "https://allodentiste.ma/dentistes/marrakech/gueliz/dr-meriem-aboud-am-dental-care/",
+        "https://www.goafricaonline.com/ma/717897-cabinet-dentaire-dr-meriem-aboud"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official and SIHA hours agree; GoAfrica midnight error rejected. No promise of immediate or 24h care, no clinical outcomes."
+      ]
+    },
+    {
+      "name": "Mauboussin M Avenue",
+      "slug": "mauboussin-m-avenue",
+      "sourceUrls": [
+        "https://mauboussin.ma/nos-boutiques/",
+        "https://m-avenue.ma/shopping-lifestyle/mauboussin/",
+        "https://mauboussin.ma/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No current branch hours or direct local number. No product stock, price, materials specification or merchant commercial policies."
+      ]
     }
   ]
 }

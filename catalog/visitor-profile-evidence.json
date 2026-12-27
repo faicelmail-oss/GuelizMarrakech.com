@@ -54,7 +54,12 @@
     "laboratoire-al-majd",
     "cabinet-dentaire-dr-assma-elmoutawakil",
     "cabinet-dentaire-dr-nada-saadalbichr",
-    "cabinet-dentaire-dr-salem-benyaich"
+    "cabinet-dentaire-dr-salem-benyaich",
+    "hamza-optic-gueliz",
+    "laboratoire-el-ghouat",
+    "laboratoire-yacoub-el-mansour",
+    "cabinet-dentaire-dr-meriem-aboud",
+    "mauboussin-m-avenue"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -915,6 +920,74 @@
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": null
+    },
+    "hamza-optic-gueliz": {
+      "sources": [
+        "https://opticienmarrakech.com/contacts/",
+        "https://opticienmarrakech.com/our-services/",
+        "https://siha.ma/opticiens/marrakech/hamza-optic/",
+        "https://maps.app.goo.gl/wLDP4Jftvex8hckJ8",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/opticien-marrakech-or-hamza-optic?to=place.ChIJMVrSIYvvrw0RdxO5PGb2h2E"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6345033,
+        -8.0039919
+      ],
+      "geo": "Official Guéliz branch location shortlink https://maps.app.goo.gl/wLDP4Jftvex8hckJ8 resolves directly to named Hamza Optic map point 31.6345033,-8.0039919, same place identifier as named Waze and corroborated SIHA address."
+    },
+    "laboratoire-el-ghouat": {
+      "sources": [
+        "https://ma.linkedin.com/company/laboratoire-des-analyses-m%C3%A9dicales-el-ghouat",
+        "https://siha.ma/laboratoires/marrakech/laboratoire-danalyses-medicales-el-ghouat/",
+        "https://sosdoc.ma/fr/directory/marrakech/laboratory"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": null
+    },
+    "laboratoire-yacoub-el-mansour": {
+      "sources": [
+        "https://www.laboyacoubmansour.com/",
+        "https://www.laboyacoubmansour.com/services/",
+        "https://www.laboyacoubmansour.com/prelevement-a-domicile-marrakech/",
+        "https://siha.ma/laboratoires/marrakech/laboratoire-danalyses-medicales-yacoub-el-mansour/",
+        "https://www.cpbmaroc.ma/?p=909"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6388688,
+        -8.0050935
+      ],
+      "geo": "Official laboratory homepage Localisation link explicitly identifies named place with !3d31.6388688!4d-8.0050935 (not map center -8.0076684). Its exact 31 avenue address and phone corroborated by CPB 2026 and Siha. Rejected unrelated Brooklyn short URL in header."
+    },
+    "cabinet-dentaire-dr-meriem-aboud": {
+      "sources": [
+        "https://drmeriemaboud.com/",
+        "https://www.marocmedecin.com/dentiste/meriem-aboud-1000009459",
+        "https://sihamaroc.com/medecin/imp-1190c83f307a",
+        "https://allodentiste.ma/dentistes/marrakech/gueliz/dr-meriem-aboud-am-dental-care/",
+        "https://www.goafricaonline.com/ma/717897-cabinet-dentaire-dr-meriem-aboud"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6350144,
+        -8.0138964
+      ],
+      "geo": "Named AlloDentiste practitioner page exact 48 rue Yougoslavie links Google directions and Waze to same 31.6350144,-8.0138964; named GoAfrica directions 31.6348754,-8.0140764 about 22m away on same street. Official site confirms address/phone. Building-level marker."
+    },
+    "mauboussin-m-avenue": {
+      "sources": [
+        "https://mauboussin.ma/nos-boutiques/",
+        "https://m-avenue.ma/shopping-lifestyle/mauboussin/",
+        "https://mauboussin.ma/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official Mauboussin Morocco boutique locator and M Avenue tenant listing confirm exact complex. Shared verified M Avenue map point; no surveyed store entrance."
     }
   }
 }
