@@ -3724,12 +3724,14 @@
         "https://cafedelagaremarrakech.com/",
         "https://cafedelagaremarrakech.com/cafe-de-la-gare/",
         "https://visitmarrakech.com/en/articles/cafe-de-la-gare-a-new-elegant-address-in-the-heart-of-marrakech",
-        "https://grandplazamarrakech.com/en/contact-us/"
+        "https://grandplazamarrakech.com/en/contact-us/",
+        "https://cafedelagaremarrakech.com/wp-content/uploads/2026/01/MENU-FR.pdf"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Sunday breakfast and current complete opening hours not specified on footer; no guessed schedule."
+        "Sunday breakfast and current complete opening hours not specified on footer; no guessed schedule.",
+        "Official current linked French PDF inspected visually: breakfast 8–12, continuous 12–22:30, distinct brunch and child's menu; no price or day-specific guarantee."
       ]
     },
     {
@@ -3741,9 +3743,10 @@
         "https://grandplazamarrakech.com/wp-content/uploads/2025/02/BOWLING-FLYER_compressed.pdf"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No current general admission price/hours asserted; older hotel resident promotion not treated as current. Direct phone from official flyer."
+        "No current general admission price/hours asserted; older hotel resident promotion not treated as current. Direct phone from official flyer.",
+        "Operator French hours 12–23 vs English 14–01 conflict; no fixed hours claim. Six lanes, onsite food, events and direct bowling contact."
       ]
     },
     {
@@ -3755,9 +3758,10 @@
         "https://www.menaramall.com/contact"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No verified direct branch phone. No product stock or prices claimed."
+        "No verified direct branch phone. No product stock or prices claimed.",
+        "Supermarket and daily 9–23 verified; current profile good, no new branch-specific service/inventory facts. Hold."
       ]
     },
     {
@@ -3769,9 +3773,10 @@
         "https://www.menaramall.com/contact"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official mall lists no direct phone or floor, stock and prices not claimed."
+        "Official mall lists no direct phone or floor, stock and prices not claimed.",
+        "Official mall confirms toy/educational/board games and 10–22; existing profile covers all stable facts; no stock or products invented. Hold."
       ]
     },
     {
@@ -3782,9 +3787,10 @@
         "https://all.accor.com/hotel/2034/index.en.shtml"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No unverified hotel star classification, dynamic rates, or parking guarantee."
+        "No unverified hotel star classification, dynamic rates, or parking guarantee.",
+        "Accor confirms four room categories 17 m² two guests, hotel services and languages; no current parking fees or accessibility claims."
       ]
     },
     {
@@ -3794,12 +3800,17 @@
         "https://2ciels.com/en/hotel/",
         "https://2ciels.com/en/contact/",
         "https://2ciels.com/en/room/charme-room-1/",
-        "https://2ciels.com/fr/restauration/"
+        "https://2ciels.com/fr/restauration/",
+        "https://2ciels.com/fr/hotel/",
+        "https://2ciels.com/fr/room/charme-room-1/",
+        "https://2ciels.com/fr/room/deluxe-room-2/",
+        "https://2ciels.com/fr/room/prestige-suite-4/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No star classification or room rate asserted."
+        "No star classification or room rate asserted.",
+        "Official room categories and views; no guaranteed room, pool access or treatment availability."
       ]
     },
     {
@@ -3809,12 +3820,15 @@
         "https://patrondelamer.com/",
         "https://patrondelamer.com/contact/",
         "https://patrondelamer.com/en/restaurant/",
-        "https://2ciels.com/fr/restauration/"
+        "https://2ciels.com/fr/restauration/",
+        "https://patrondelamer.com/restaurant-espagnol-a-marrakech/",
+        "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_PATRON_DE_LA_MER.pdf"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Regular opening hours published by operator; no specific music or dinner-show date assumed."
+        "Regular opening hours published by operator; no specific music or dinner-show date assumed.",
+        "Menu indicates paella preparation 20–30m; check availability, no prices or entertainment guarantees. Distinguish Lola."
       ]
     },
     {
@@ -3823,12 +3837,15 @@
       "sourceUrls": [
         "https://patrondelamer.com/rooftop-marrakech/",
         "https://2ciels.com/fr/restauration/",
-        "https://2ciels.com/en/contact/"
+        "https://2ciels.com/en/contact/",
+        "https://patrondelamer.com/en/rooftop-marrakesh/",
+        "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_LOLA_SKYLOUNGE.pdf"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No independently published complete lounge hours, no event date or price asserted. Phone from operator’s lounge page."
+        "No independently published complete lounge hours, no event date or price asserted. Phone from operator’s lounge page.",
+        "Official rooftop and menu, no exact current performer or visitor pool access promise. Old menu still linked/accessible verify."
       ]
     },
     {
@@ -3838,12 +3855,14 @@
         "https://europcar.ma/agence/RAKC01",
         "https://www.europcar.com/en-jo/places/car-rental-morocco/marrakech/marrakech",
         "https://www.openstreetmap.org/node/2197609706",
-        "https://mapcarta.com/N2197609706"
+        "https://mapcarta.com/N2197609706",
+        "https://europcar.ma/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Global website lists other hours; local Morocco branch explicitly shows split schedule and Sunday morning. No price or availability guarantee."
+        "Global website lists other hours; local Morocco branch explicitly shows split schedule and Sunday morning. No price or availability guarantee.",
+        "Branch hours and location already covered; general terms behind verification page, no verified branch-specific new details; no pricing, conditions inferred or reservation offers. Hold."
       ]
     },
     {
@@ -3855,12 +3874,17 @@
         "https://www.polycliniquelesnarcisses.com/nos-centres-polyclinique-les-narcisses-a-marrakech/",
         "https://www.openstreetmap.org/way/339711680",
         "https://mapcarta.com/W339711680",
-        "https://rdvmedical.ma/vitrines/polyclinique-les-narcisses"
+        "https://rdvmedical.ma/vitrines/polyclinique-les-narcisses",
+        "https://www.polycliniquelesnarcisses.com/clinique-a-marrakech/",
+        "https://www.polycliniquelesnarcisses.com/urgences-marrakech/",
+        "https://www.polycliniquelesnarcisses.com/departments/centre-radiologie-marrakech/",
+        "https://www.polycliniquelesnarcisses.com/departments/clinique-ophtalmo-marrakech/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No clinical outcomes, prices, insurance acceptance, department-specific schedule, emergency response guarantees or advice asserted. Official contact number verified."
+        "No clinical outcomes, prices, insurance acceptance, department-specific schedule, emergency response guarantees or advice asserted. Official contact number verified.",
+        "Operator visitor hours 11–14 and 18–20, not consultation hours. Official emergency and diagnostic scope, no guarantee of specific practitioner availability or outcomes."
       ]
     },
     {

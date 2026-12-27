@@ -12649,16 +12649,105 @@
         "La carta oficial está disponible en línea; comprueba los precios actuales, alérgenos y disponibilidad con el café."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Café de la Gare est le café-restaurant du complexe Grand Plaza, en face de la gare ferroviaire. Il sert du café, des petits-déjeuners, des brunchs et une cuisine aux influences médit",
-      "Café de la Gare is the café and restaurant at Grand Plaza opposite Marrakech train station. It offers coffee, breakfast, brunch and food with Mediterranean and Moroccan influences.",
-      "كافيه دو لا غار مقهى ومطعم داخل مجمع غراند بلازا مقابل محطة القطار. يقدم القهوة والفطور والبرانش وأطباقاً بتأثيرات متوسطية ومغربية.",
-      "Café de la Gare es el café-restaurante del complejo Grand Plaza, frente a la estación de tren. Sirve café, desayunos, brunch y cocina de inspiración mediterránea y marroquí."
+      "Le Café de la Gare, avenue Hassan II, est un café-restaurant du complexe Grand Plaza, face à la gare de Marrakech. Il propose viennoiseries,…",
+      "Café de la Gare on Avenue Hassan II is a café and restaurant at the Grand Plaza complex opposite Marrakech railway station. It serves pastries, breakfast…",
+      "كافيه دو لا غار في شارع الحسن الثاني مقهى ومطعم ضمن مجمع غراند بلازا مقابل محطة القطار. يقدم المخبوزات والفطور والبرانش ثم وجبات مستمرة من الظهر، مع قاعة…",
+      "Café de la Gare, en avenida Hassan II, es una cafetería-restaurante del complejo Grand Plaza frente a la estación de Marrakech. Sirve bollería, desayunos…"
     ],
     "reference": "https://cafedelagaremarrakech.com/cafe-de-la-gare/",
     "menu": "https://cafedelagaremarrakech.com/wp-content/uploads/2026/09/MENU-MOBILE-FR-.pdf",
-    "email": "contact@cafedelagaremarrakech.com"
+    "email": "contact@cafedelagaremarrakech.com",
+    "editorialProfile": {
+      "about": [
+        "Le Café de la Gare, avenue Hassan II, est un café-restaurant du complexe Grand Plaza, face à la gare de Marrakech. Il propose viennoiseries, petits-déjeuners et brunchs, puis une carte de restauration continue à partir de midi, avec salle et terrasse.",
+        "Café de la Gare on Avenue Hassan II is a café and restaurant at the Grand Plaza complex opposite Marrakech railway station. It serves pastries, breakfast and brunch, followed by continuous meal service from noon, with indoor and terrace seating.",
+        "كافيه دو لا غار في شارع الحسن الثاني مقهى ومطعم ضمن مجمع غراند بلازا مقابل محطة القطار. يقدم المخبوزات والفطور والبرانش ثم وجبات مستمرة من الظهر، مع قاعة وشرفة.",
+        "Café de la Gare, en avenida Hassan II, es una cafetería-restaurante del complejo Grand Plaza frente a la estación de Marrakech. Sirve bollería, desayunos y brunch, y después comidas continuas desde mediodía, con sala y terraza."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Petit-déjeuner et brunch",
+            "Breakfast and brunch",
+            "الفطور والبرانش",
+            "Desayuno y brunch"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Petit-déjeuner",
+                "Breakfast",
+                "الفطور",
+                "Desayuno"
+              ],
+              "text": [
+                "Viennoiseries, œufs (dont shakshuka et khlii), crêpes marocaines et toast à l’avocat. La carte officielle indique petit-déjeuner de 8 h à midi ; les horaires particuliers peuvent varier.",
+                "Pastries, eggs including shakshuka and khlii, Moroccan pancakes and avocado toast. The official menu lists breakfast from 8 AM to noon; individual day schedules may differ.",
+                "مخبوزات وبيض بما فيه الشكشوكة والخليع وفطائر مغربية وتوست الأفوكادو. تحدد القائمة الرسمية الفطور من 8:00 إلى الظهر مع احتمال اختلاف التوقيت حسب اليوم.",
+                "Bollería, huevos incluidos shakshuka y khlii, tortitas marroquíes y tostada de aguacate. La carta oficial indica desayuno de 8:00 a 12:00; el horario puede variar según el día."
+              ]
+            },
+            {
+              "title": [
+                "Formules brunch et boissons",
+                "Brunch and drinks",
+                "صيغ البرانش والمشروبات",
+                "Brunch y bebidas"
+              ],
+              "text": [
+                "Brunchs inspirés du petit-déjeuner marocain, formules avec viennoiseries ou œufs, granola et autres assiettes. Le café propose espresso, cappuccino, matcha, boissons froides et jus pressés.",
+                "Brunch options inspired by Moroccan breakfast, pastry or egg-based combinations, granola and other plates. Drinks include espresso, cappuccino, matcha, iced drinks and pressed juices.",
+                "برانش مستوحى من الفطور المغربي وصيغ بالمخبوزات أو البيض والغرانولا وأطباق أخرى. تشمل المشروبات الإسبريسو والكابتشينو والماتشا والمشروبات الباردة والعصائر الطازجة.",
+                "Brunch inspirado en el desayuno marroquí, fórmulas con bollería o huevos, granola y otros platos. Bebidas como espresso, cappuccino, matcha, bebidas frías y zumos exprimidos."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Déjeuner, dîner et desserts",
+            "Lunch, dinner and desserts",
+            "الغداء والعشاء والحلويات",
+            "Almuerzo, cena y postres"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Service continu",
+                "All-day meal service",
+                "خدمة الطعام المستمرة",
+                "Servicio continuo"
+              ],
+              "text": [
+                "La carte annonce un service de 12 h à 22 h 30 avec sandwiches, salades, grillades, pâtes, tajines et couscous le vendredi. Un menu enfant et des desserts sont également proposés.",
+                "The menu lists continuous service from noon to 10:30 PM, with sandwiches, salads, grilled dishes, pasta, tagines and Friday couscous. Children's options and desserts are also offered.",
+                "تعلن القائمة خدمة مستمرة من 12:00 إلى 22:30 مع السندويشات والسلطات والمشاوي والمعكرونة والطواجن وكسكس الجمعة، إضافة إلى خيارات الأطفال والحلويات.",
+                "La carta anuncia servicio continuo de 12:00 a 22:30 con bocadillos, ensaladas, parrilladas, pasta, tajines y cuscús los viernes, además de opciones infantiles y postres."
+              ],
+              "link": {
+                "url": "https://cafedelagaremarrakech.com/wp-content/uploads/2026/01/MENU-FR.pdf",
+                "label": [
+                  "Carte officielle (PDF)",
+                  "Official menu (PDF)",
+                  "القائمة الرسمية (PDF)",
+                  "Carta oficial (PDF)"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Café de la Gare, avenue Hassan II, est un café-restaurant du complexe Grand Plaza, face à la gare de Marrakech. Il propose viennoiseries, petits-déjeuners et brunchs, puis une carte de restauration continue à partir de midi, avec salle et terrasse.",
+      "Café de la Gare on Avenue Hassan II is a café and restaurant at the Grand Plaza complex opposite Marrakech railway station. It serves pastries, breakfast and brunch, followed by continuous meal service from noon, with indoor and terrace seating.",
+      "كافيه دو لا غار في شارع الحسن الثاني مقهى ومطعم ضمن مجمع غراند بلازا مقابل محطة القطار. يقدم المخبوزات والفطور والبرانش ثم وجبات مستمرة من الظهر، مع قاعة وشرفة.",
+      "Café de la Gare, en avenida Hassan II, es una cafetería-restaurante del complejo Grand Plaza frente a la estación de Marrakech. Sirve bollería, desayunos y brunch, y después comidas continuas desde mediodía, con sala y terraza."
+    ]
   },
   {
     "name": "Bowling Marrakech Grand Plaza",
@@ -12694,14 +12783,69 @@
         "El hotel anuncia restauración en el local. Confirma los horarios y precios actuales, especialmente durante vacaciones."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Le bowling du Grand Plaza Marrakech propose six pistes et un service de restauration sur place, au sein du complexe hôtelier face à la gare.",
-      "The bowling venue at Grand Plaza Marrakech features six lanes and on-site food service, in the hotel complex across from the railway station.",
-      "يوفر بولينغ غراند بلازا مراكش ست حارات للعب وخدمة الطعام داخل المجمع الفندقي المقابل لمحطة القطار.",
-      "La bolera de Grand Plaza Marrakech dispone de seis pistas y servicio de restauración dentro del complejo hotelero frente a la estación."
+      "Le bowling du Grand Plaza Marrakech se trouve dans le complexe hôtelier face à la gare. Six pistes, restauration sur place et organisation de réceptions…",
+      "Grand Plaza Marrakech's bowling alley is located in the hotel complex opposite the railway station. Six lanes, onsite food service and private event…",
+      "توجد صالة البولينغ التابعة لغراند بلازا مراكش داخل المجمع الفندقي مقابل محطة القطار. تضم ستة مسارات وخدمة طعام في الموقع وتنظيم مناسبات خاصة، وهي نشاط…",
+      "La bolera del Grand Plaza Marrakech se encuentra en el complejo hotelero frente a la estación. Seis pistas, restauración en el local y organización de…"
     ],
-    "reference": "https://grandplazamarrakech.com/en/our-offers/"
+    "reference": "https://grandplazamarrakech.com/en/our-offers/",
+    "editorialProfile": {
+      "about": [
+        "Le bowling du Grand Plaza Marrakech se trouve dans le complexe hôtelier face à la gare. Six pistes, restauration sur place et organisation de réceptions privées en font une activité distincte des services d’hébergement.",
+        "Grand Plaza Marrakech's bowling alley is located in the hotel complex opposite the railway station. Six lanes, onsite food service and private event arrangements make it a separate leisure venue from the hotel's accommodations.",
+        "توجد صالة البولينغ التابعة لغراند بلازا مراكش داخل المجمع الفندقي مقابل محطة القطار. تضم ستة مسارات وخدمة طعام في الموقع وتنظيم مناسبات خاصة، وهي نشاط منفصل عن الإقامة الفندقية.",
+        "La bolera del Grand Plaza Marrakech se encuentra en el complejo hotelero frente a la estación. Seis pistas, restauración en el local y organización de eventos privados constituyen una actividad de ocio independiente del alojamiento."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Jeu et événements",
+            "Bowling and events",
+            "اللعب والمناسبات",
+            "Juego y eventos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Six pistes",
+                "Six lanes",
+                "ستة مسارات",
+                "Seis pistas"
+              ],
+              "text": [
+                "Parties de bowling et restauration sur place. L’hôtel propose également l’organisation d’anniversaires et d’activités de groupe ou team building ; la réservation dépend des pistes disponibles.",
+                "Bowling games and on-site food service. The hotel also offers birthday and group or team-building events; booking depends on lane availability.",
+                "ألعاب البولينغ وخدمة الطعام في الموقع. يقدم الفندق كذلك تنظيم أعياد الميلاد والأنشطة الجماعية وبناء الفرق؛ يتوقف الحجز على توافر المسارات.",
+                "Partidas de bolos y restauración en el local. El hotel también ofrece cumpleaños y actividades de grupo o team building; la reserva depende de la disponibilidad de pistas."
+              ]
+            },
+            {
+              "title": [
+                "Horaires et contact",
+                "Hours and contact",
+                "التوقيت والتواصل",
+                "Horario y contacto"
+              ],
+              "text": [
+                "Les versions française et anglaise du site de l’hôtel donnent des horaires différents. Pour confirmer l’ouverture et une réservation, contactez le bowling : +212 664 34 67 67 ou bowling@grandplazamarrakech.com.",
+                "The French and English hotel pages show different opening hours. Confirm opening and bookings directly with the bowling alley at +212 664 34 67 67 or bowling@grandplazamarrakech.com.",
+                "تعرض النسختان الفرنسية والإنجليزية من موقع الفندق توقيتين مختلفين. لتأكيد الافتتاح والحجز اتصل بصالة البولينغ على ‎+212 664 34 67 67 أو bowling@grandplazamarrakech.com.",
+                "Las páginas francesa e inglesa del hotel muestran horarios distintos. Confirma apertura y reservas directamente con la bolera: +212 664 34 67 67 o bowling@grandplazamarrakech.com."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le bowling du Grand Plaza Marrakech se trouve dans le complexe hôtelier face à la gare. Six pistes, restauration sur place et organisation de réceptions privées en font une activité distincte des services d’hébergement.",
+      "Grand Plaza Marrakech's bowling alley is located in the hotel complex opposite the railway station. Six lanes, onsite food service and private event arrangements make it a separate leisure venue from the hotel's accommodations.",
+      "توجد صالة البولينغ التابعة لغراند بلازا مراكش داخل المجمع الفندقي مقابل محطة القطار. تضم ستة مسارات وخدمة طعام في الموقع وتنظيم مناسبات خاصة، وهي نشاط منفصل عن الإقامة الفندقية.",
+      "La bolera del Grand Plaza Marrakech se encuentra en el complejo hotelero frente a la estación. Seis pistas, restauración en el local y organización de eventos privados constituyen una actividad de ocio independiente del alojamiento."
+    ]
   },
   {
     "name": "Carrefour Market Menara Mall",
@@ -12831,12 +12975,12 @@
         "La web oficial admite mascotas con suplemento. Confirma condiciones, costes y disponibilidad de aparcamiento antes de llegar."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "L’ibis Marrakech Centre Gare est un hôtel économique de 109 chambres, à proximité immédiate de la gare ferroviaire. Il propose des chambres climatisées, une piscine extérieure, un re",
-      "Ibis Marrakech Centre Gare is a 109-room economy hotel immediately next to the railway station, offering air-conditioned rooms, an outdoor pool, a restaurant and a bar.",
-      "إيبيس مراكش سنتر غار فندق اقتصادي يضم 109 غرف بجوار محطة القطار، ويوفر غرفاً مكيفة ومسبحاً خارجياً ومطعماً وباراً.",
-      "Ibis Marrakech Centre Gare es un hotel económico de 109 habitaciones junto a la estación de ferrocarril, con habitaciones climatizadas, piscina exterior, restaurante y bar."
+      "Ibis Marrakech Centre Gare est un hôtel économique de 109 chambres sur l’avenue Hassan II, juste à côté de la gare ONCF. Il réunit chambres climatisées,…",
+      "Ibis Marrakech Centre Gare is a 109-room economy hotel on Avenue Hassan II beside the ONCF railway station. It offers air-conditioned rooms, a garden with…",
+      "إيبيس مراكش سنتر غار فندق اقتصادي يضم 109 غرف في شارع الحسن الثاني بجانب محطة القطار. يوفر غرفًا مكيفة وحديقة بمسبح خارجي ومطعمًا وبارًا، في موقع عملي…",
+      "Ibis Marrakech Centre Gare es un hotel económico de 109 habitaciones en avenida Hassan II junto a la estación ONCF. Ofrece habitaciones climatizadas,…"
     ],
     "reference": "https://all.accor.com/hotel/2034/index.en.shtml",
     "email": "H2034@accor.com",
@@ -12845,6 +12989,100 @@
       "wifi",
       "breakfast",
       "parking"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Ibis Marrakech Centre Gare est un hôtel économique de 109 chambres sur l’avenue Hassan II, juste à côté de la gare ONCF. Il réunit chambres climatisées, jardin avec piscine extérieure, restaurant et bar ; une adresse particulièrement pratique pour un séjour en train.",
+        "Ibis Marrakech Centre Gare is a 109-room economy hotel on Avenue Hassan II beside the ONCF railway station. It offers air-conditioned rooms, a garden with an outdoor pool, restaurant and bar, making it practical for stays involving rail travel.",
+        "إيبيس مراكش سنتر غار فندق اقتصادي يضم 109 غرف في شارع الحسن الثاني بجانب محطة القطار. يوفر غرفًا مكيفة وحديقة بمسبح خارجي ومطعمًا وبارًا، في موقع عملي للمسافرين بالقطار.",
+        "Ibis Marrakech Centre Gare es un hotel económico de 109 habitaciones en avenida Hassan II junto a la estación ONCF. Ofrece habitaciones climatizadas, jardín con piscina exterior, restaurante y bar, en una ubicación práctica para quienes viajan en tren."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et séjour",
+            "Rooms and stay",
+            "الغرف والإقامة",
+            "Habitaciones y estancia"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Standard et Sweet Room",
+                "Standard and Sweet Room",
+                "الغرفة العادية وسويت روم",
+                "Standard y Sweet Room"
+              ],
+              "text": [
+                "Quatre catégories annoncées : Standard ou Sweet Room by Ibis avec lit double ou deux lits simples. Elles sont présentées à partir de 17 m² pour deux personnes, avec bureau et salle de bains privative.",
+                "Four room categories are listed: Standard or Sweet Room by Ibis with double or twin beds. They start at 17 m² for two guests, with a work desk and private bathroom.",
+                "أربع فئات معلنة: عادية أو Sweet Room by Ibis بسرير مزدوج أو سريرين منفصلين. تبدأ المساحة من 17 م² لشخصين مع مكتب وحمام خاص.",
+                "Se anuncian cuatro categorías: Standard o Sweet Room by Ibis con cama doble o dos individuales. Desde 17 m² para dos personas, con escritorio y baño privado."
+              ]
+            },
+            {
+              "title": [
+                "Arrivée et animaux",
+                "Check-in and pets",
+                "الوصول والحيوانات الأليفة",
+                "Entrada y mascotas"
+              ],
+              "text": [
+                "Arrivée à partir de 14 h, départ à midi. Les animaux sont acceptés moyennant supplément selon Accor ; parking sur place annoncé, avec conditions à confirmer.",
+                "Check-in from 2 PM, check-out by noon. Accor lists pets allowed for an additional charge; on-site parking is advertised, with terms to confirm.",
+                "تسجيل الوصول من 14:00 والمغادرة عند الظهر. بحسب أكور تُقبل الحيوانات الأليفة بمقابل إضافي؛ يُعلن عن موقف بالموقع مع تأكيد الشروط.",
+                "Entrada desde las 14:00, salida a las 12:00. Accor anuncia mascotas permitidas con suplemento; aparcamiento en el establecimiento, sujeto a condiciones."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et services",
+            "Dining and services",
+            "المطعم والخدمات",
+            "Restauración y servicios"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Ibis Kitchen et bar",
+                "Ibis Kitchen and bar",
+                "إيبيس كيتشن والبار",
+                "Ibis Kitchen y bar"
+              ],
+              "text": [
+                "Restaurant Ibis Kitchen avec plats internationaux et marocains, petit-déjeuner buffet proposé selon la formule réservée. Accor annonce un bar 24 h/24 et des options pour enfants et végétariens.",
+                "Ibis Kitchen serves international and Moroccan dishes; buffet breakfast is offered according to the booked rate. Accor lists a 24-hour bar, children's and vegetarian options.",
+                "يقدم مطعم إيبيس كيتشن أطباقًا عالمية ومغربية، مع بوفيه الفطور حسب عرض الحجز. تعلن أكور عن بار يعمل 24 ساعة وخيارات للأطفال والنباتيين.",
+                "Ibis Kitchen ofrece cocina internacional y marroquí; desayuno bufé según la tarifa reservada. Accor anuncia bar 24 horas y opciones infantiles y vegetarianas."
+              ]
+            },
+            {
+              "title": [
+                "Langues et accès",
+                "Languages and access",
+                "اللغات والوصول",
+                "Idiomas y acceso"
+              ],
+              "text": [
+                "Français, arabe et anglais sont les langues annoncées par l’hôtel. Le bâtiment se situe sur la place de la gare ; l’accès précis peut dépendre de l’itinéraire depuis les quais.",
+                "French, Arabic and English are the staff languages listed by the hotel. The building is on the station square; exact access depends on the route from the train platforms.",
+                "اللغات المعلنة لدى الفندق هي الفرنسية والعربية والإنجليزية. يقع المبنى بساحة المحطة؛ يعتمد مسار الولوج على الطريق من أرصفة القطار.",
+                "El hotel anuncia francés, árabe e inglés como idiomas del personal. El edificio está en la plaza de la estación; el acceso exacto depende del recorrido desde los andenes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Ibis Marrakech Centre Gare est un hôtel économique de 109 chambres sur l’avenue Hassan II, juste à côté de la gare ONCF. Il réunit chambres climatisées, jardin avec piscine extérieure, restaurant et bar ; une adresse particulièrement pratique pour un séjour en train.",
+      "Ibis Marrakech Centre Gare is a 109-room economy hotel on Avenue Hassan II beside the ONCF railway station. It offers air-conditioned rooms, a garden with an outdoor pool, restaurant and bar, making it practical for stays involving rail travel.",
+      "إيبيس مراكش سنتر غار فندق اقتصادي يضم 109 غرف في شارع الحسن الثاني بجانب محطة القطار. يوفر غرفًا مكيفة وحديقة بمسبح خارجي ومطعمًا وبارًا، في موقع عملي للمسافرين بالقطار.",
+      "Ibis Marrakech Centre Gare es un hotel económico de 109 habitaciones en avenida Hassan II junto a la estación ONCF. Ofrece habitaciones climatizadas, jardín con piscina exterior, restaurante y bar, en una ubicación práctica para quienes viajan en tren."
     ]
   },
   {
@@ -12885,18 +13123,126 @@
         "El hotel se encuentra en la esquina de Rue Oued El Makhazine y Rue Imam Chafai, frente al club de tenis y cerca de los jardines El Harti."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "2Ciels est un boutique-hôtel et spa face au Royal Tennis Club, à la lisière de Guéliz et de l’Hivernage. L’établissement mêle décoration Art déco, artisanat marocain, chambres et sui",
-      "2Ciels is a boutique hotel and spa opposite the Royal Tennis Club, on the edge of Guéliz and Hivernage. The property combines Art Deco-inspired interiors and Moroccan craftsmanship w",
-      "تو سْييلز فندق بوتيك وسبا مقابل النادي الملكي للتنس، على حدود جليز والحي الشتوي. يجمع ديكور آرت ديكو والحرف المغربية مع الغرف والأجنحة والمطاعم وفضاءات الاسترخاء.",
-      "2Ciels es un hotel boutique y spa frente al Royal Tennis Club, entre Guéliz e Hivernage. Combina interiores de inspiración art déco y artesanía marroquí con habitaciones, suites, res"
+      "2Ciels est un boutique-hôtel de 85 chambres et suites, à l’angle des rues Oued El Makhazine et Imam Chafai, face au Royal Tennis Club. Son style Art déco…",
+      "2Ciels is an 85-room and suite boutique hotel at the corner of Rue Oued El Makhazine and Rue Imam Chafai, opposite the Royal Tennis Club. Its Art Deco…",
+      "تو سييل فندق بوتيك يضم 85 غرفة وجناحًا عند زاوية زنقتي واد المخازن والإمام الشافعي مقابل نادي التنس الملكي. يمزج طراز آرت ديكو فيه المواد المحلية والحرف…",
+      "2Ciels es un hotel boutique de 85 habitaciones y suites, en la esquina de calles Oued El Makhazine e Imam Chafai, frente al Royal Tennis Club. Su estilo…"
     ],
     "reference": "https://2ciels.com/en/contact/",
     "email": "info@2ciels.com",
     "discoveryFeatures": [
       "pool",
       "wifi"
+    ],
+    "editorialProfile": {
+      "about": [
+        "2Ciels est un boutique-hôtel de 85 chambres et suites, à l’angle des rues Oued El Makhazine et Imam Chafai, face au Royal Tennis Club. Son style Art déco associe matériaux locaux, artisanat marocain, chambres avec balcons selon la catégorie et espaces de restauration et de détente.",
+        "2Ciels is an 85-room and suite boutique hotel at the corner of Rue Oued El Makhazine and Rue Imam Chafai, opposite the Royal Tennis Club. Its Art Deco style combines local materials, Moroccan craftsmanship, balcony room categories and dining and relaxation areas.",
+        "تو سييل فندق بوتيك يضم 85 غرفة وجناحًا عند زاوية زنقتي واد المخازن والإمام الشافعي مقابل نادي التنس الملكي. يمزج طراز آرت ديكو فيه المواد المحلية والحرف المغربية وغرفًا بشرفات حسب الفئة وفضاءات الطعام والراحة.",
+        "2Ciels es un hotel boutique de 85 habitaciones y suites, en la esquina de calles Oued El Makhazine e Imam Chafai, frente al Royal Tennis Club. Su estilo art déco combina materiales locales, artesanía marroquí, categorías con balcón y espacios de restauración y descanso."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et suites",
+            "Rooms and suites",
+            "الغرف والأجنحة",
+            "Habitaciones y suites"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Chambre Charme",
+                "Charme Room",
+                "غرفة شارم",
+                "Habitación Charme"
+              ],
+              "text": [
+                "Grand balcon et espace salon, avec vues sur les jardins El Harti ou la piscine selon l’orientation.",
+                "A large balcony and sitting area overlooking the El Harti gardens or pool, depending on orientation.",
+                "شرفة كبيرة وفضاء جلوس بإطلالة على حدائق الحارثي أو المسبح حسب الاتجاه.",
+                "Balcón grande y zona de estar, con vistas a los jardines El Harti o la piscina según orientación."
+              ]
+            },
+            {
+              "title": [
+                "Chambre Deluxe",
+                "Deluxe Room",
+                "غرفة ديلوكس",
+                "Habitación Deluxe"
+              ],
+              "text": [
+                "La catégorie Deluxe est présentée avec balcon, espace salon, vue piscine et salle de bains avec douche effet pluie.",
+                "The Deluxe category is described with a balcony, sitting area, pool view and bathroom with rain shower.",
+                "تُعرض فئة ديلوكس مع شرفة وفضاء جلوس وإطلالة على المسبح وحمام بدش مطري.",
+                "La categoría Deluxe se describe con balcón, zona de estar, vistas a la piscina y baño con ducha efecto lluvia."
+              ]
+            },
+            {
+              "title": [
+                "Suite Prestige",
+                "Prestige Suite",
+                "جناح بريستيج",
+                "Suite Prestige"
+              ],
+              "text": [
+                "La suite Prestige comporte un salon, un lit king-size et un balcon avec vue sur les jardins et l’Atlas. Confirmez la catégorie et l’orientation lors de la réservation.",
+                "The Prestige Suite features a sitting room, king-size bed and balcony overlooking the gardens and Atlas Mountains. Confirm the category and orientation when booking.",
+                "يضم جناح بريستيج صالونًا وسريرًا كبيرًا وشرفة بإطلالة على الحدائق والأطلس. أكد الفئة والاتجاه عند الحجز.",
+                "La suite Prestige dispone de salón, cama king y balcón con vistas a los jardines y el Atlas. Confirma la categoría y orientación al reservar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et détente",
+            "Dining and relaxation",
+            "المطاعم والراحة",
+            "Restauración y descanso"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Patrón de la Mer et Lola",
+                "Patrón de la Mer and Lola",
+                "باترون دي لا مير ولولا",
+                "Patrón de la Mer y Lola"
+              ],
+              "text": [
+                "Patrón de la Mer sert poissons, fruits de mer et cuisine espagnole ; Lola Sky Lounge propose tapas et cocktails sur le toit. Il s’agit de deux espaces avec cartes et réservations distinctes.",
+                "Patrón de la Mer serves fish, seafood and Spanish cuisine; Lola Sky Lounge offers tapas and cocktails on the roof. The spaces have separate menus and reservations.",
+                "يقدم باترون دي لا مير الأسماك وفواكه البحر والمطبخ الإسباني؛ ويقدم لولا سكاي لاونج المقبلات والكوكتيلات على السطح. لكل فضاء قائمته وحجوزاته.",
+                "Patrón de la Mer sirve pescado, marisco y cocina española; Lola Sky Lounge ofrece tapas y cócteles en la azotea. Son espacios con cartas y reservas independientes."
+              ]
+            },
+            {
+              "title": [
+                "Spa et mezzanine",
+                "Spa and mezzanine lounge",
+                "السبا والميزانين",
+                "Spa y entreplanta"
+              ],
+              "text": [
+                "L’hôtel dispose d’un spa et d’un Mezzanine Lounge pour la lecture, les rencontres ou la détente. L’accès et la disponibilité des soins ou de la piscine sont à organiser auprès de l’hôtel.",
+                "The hotel has a spa and Mezzanine Lounge for reading, meetings or relaxation. Arrange pool access and treatment availability with the hotel.",
+                "يتوفر الفندق على سبا وصالون ميزانين للقراءة واللقاءات أو الراحة. تُنسق إمكانية الولوج إلى المسبح وتوافر العلاجات مع الفندق.",
+                "El hotel dispone de spa y Mezzanine Lounge para lectura, reuniones o descanso. Coordina con el hotel el acceso a la piscina y la disponibilidad de tratamientos."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "2Ciels est un boutique-hôtel de 85 chambres et suites, à l’angle des rues Oued El Makhazine et Imam Chafai, face au Royal Tennis Club. Son style Art déco associe matériaux locaux, artisanat marocain, chambres avec balcons selon la catégorie et espaces de restauration et de détente.",
+      "2Ciels is an 85-room and suite boutique hotel at the corner of Rue Oued El Makhazine and Rue Imam Chafai, opposite the Royal Tennis Club. Its Art Deco style combines local materials, Moroccan craftsmanship, balcony room categories and dining and relaxation areas.",
+      "تو سييل فندق بوتيك يضم 85 غرفة وجناحًا عند زاوية زنقتي واد المخازن والإمام الشافعي مقابل نادي التنس الملكي. يمزج طراز آرت ديكو فيه المواد المحلية والحرف المغربية وغرفًا بشرفات حسب الفئة وفضاءات الطعام والراحة.",
+      "2Ciels es un hotel boutique de 85 habitaciones y suites, en la esquina de calles Oued El Makhazine e Imam Chafai, frente al Royal Tennis Club. Su estilo art déco combina materiales locales, artesanía marroquí, categorías con balcón y espacios de restauración y descanso."
     ]
   },
   {
@@ -12937,12 +13283,12 @@
         "La página de contacto indica de 7 a 2 entre semana y de 8 a 2 los fines de semana y festivos; confirma horario de cocina y actuaciones para tu fecha."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Patrón de la Mer est un restaurant espagnol et méditerranéen au sein de l’hôtel 2Ciels, face au club de tennis. Sa carte privilégie poissons et fruits de mer, paellas, plats de riz e",
-      "Patrón de la Mer is a Spanish and Mediterranean restaurant at 2Ciels hotel, opposite the tennis club. The menu focuses on fish, seafood, paellas, rice dishes and Spanish specialties.",
-      "باترون دو لا مير مطعم إسباني ومتوسطي داخل فندق تو سْييلز مقابل نادي التنس. تركز قائمته على الأسماك والمأكولات البحرية والباييّا وأطباق الأرز والتخصصات الإسبانية.",
-      "Patrón de la Mer es un restaurante español y mediterráneo en el hotel 2Ciels, frente al club de tenis, con una carta centrada en pescado, marisco, paellas, arroces y especialidades e"
+      "Patrón de la Mer est un restaurant espagnol et méditerranéen au sein du 2Ciels, face au Royal Tennis Club. Poissons, fruits de mer et riz d’inspiration…",
+      "Patrón de la Mer is a Spanish and Mediterranean restaurant at 2Ciels, opposite the Royal Tennis Club. Fish, seafood and Spanish-style rice dishes form the…",
+      "باترون دي لا مير مطعم إسباني ومتوسطي في فندق تو سييل مقابل نادي التنس الملكي. ترتكز قائمته على الأسماك وفواكه البحر وأطباق الأرز الإسبانية مع بار…",
+      "Patrón de la Mer es un restaurante español y mediterráneo en 2Ciels, frente al Royal Tennis Club. El pescado, marisco y arroces españoles centran su…"
     ],
     "reference": "https://patrondelamer.com/contact/",
     "menu": "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_PATRON_DE_LA_MER.pdf",
@@ -12956,6 +13302,109 @@
     ],
     "discoveryCuisines": [
       "mediterranean"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Patrón de la Mer est un restaurant espagnol et méditerranéen au sein du 2Ciels, face au Royal Tennis Club. Poissons, fruits de mer et riz d’inspiration espagnole sont au cœur de son offre, complétée par un gastro-bar et une terrasse près de la piscine.",
+        "Patrón de la Mer is a Spanish and Mediterranean restaurant at 2Ciels, opposite the Royal Tennis Club. Fish, seafood and Spanish-style rice dishes form the core of its menu, alongside a gastro bar and poolside terrace.",
+        "باترون دي لا مير مطعم إسباني ومتوسطي في فندق تو سييل مقابل نادي التنس الملكي. ترتكز قائمته على الأسماك وفواكه البحر وأطباق الأرز الإسبانية مع بار للمأكولات وشرفة قرب المسبح.",
+        "Patrón de la Mer es un restaurante español y mediterráneo en 2Ciels, frente al Royal Tennis Club. El pescado, marisco y arroces españoles centran su carta, junto a un gastrobar y terraza cerca de la piscina."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Poissons et cuisine espagnole",
+            "Seafood and Spanish cooking",
+            "الأسماك والمطبخ الإسباني",
+            "Pescado y cocina española"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Paellas et riz",
+                "Paella and rice dishes",
+                "الباييلا وأطباق الأرز",
+                "Paellas y arroces"
+              ],
+              "text": [
+                "La carte comporte plusieurs paellas et riz aux fruits de mer. La préparation des paellas à la minute peut demander 20 à 30 minutes selon l’indication du menu.",
+                "The menu includes several paella and seafood rice dishes. Made-to-order paellas can take 20–30 minutes, according to the menu.",
+                "تضم القائمة عدة أنواع من الباييلا وأرز فواكه البحر. قد يستغرق تحضير الباييلا عند الطلب 20 إلى 30 دقيقة بحسب القائمة.",
+                "La carta incluye varias paellas y arroces de marisco. Las paellas preparadas al momento pueden tardar entre 20 y 30 minutos, según la carta."
+              ]
+            },
+            {
+              "title": [
+                "Poissons du jour et autres plats",
+                "Daily fish and other dishes",
+                "أسماك اليوم وأطباق أخرى",
+                "Pescado del día y otros platos"
+              ],
+              "text": [
+                "Selon les arrivages, poissons entiers à la braise ou autres préparations comme la cuisson en croûte de sel ; la carte propose aussi des viandes et des plats marocains. Demandez les modalités lorsque le poisson est vendu au poids.",
+                "Depending on daily supply, whole fish grilled over charcoal or prepared in other styles such as salt crust; the menu also offers meat and Moroccan dishes. Ask about the terms for fish sold by weight.",
+                "حسب الوارد اليومي، تتوفر أسماك كاملة مشوية على الجمر أو بطرق أخرى مثل قشرة الملح؛ تضم القائمة كذلك اللحوم وأطباقًا مغربية. استفسر عن الشروط عندما يباع السمك بالوزن.",
+                "Según las llegadas del día, pescados enteros a la brasa u otras preparaciones como la sal; también hay carnes y platos marroquíes. Consulta las condiciones para pescado vendido por peso."
+              ],
+              "link": {
+                "url": "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_PATRON_DE_LA_MER.pdf",
+                "label": [
+                  "Carte officielle (PDF)",
+                  "Official menu (PDF)",
+                  "القائمة الرسمية (PDF)",
+                  "Carta oficial (PDF)"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Espaces et réservations",
+            "Dining areas and reservations",
+            "الفضاءات والحجوزات",
+            "Espacios y reservas"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Terrasse, lounge et groupes",
+                "Terrace, lounge and groups",
+                "الشرفة واللاونج والمجموعات",
+                "Terraza, lounge y grupos"
+              ],
+              "text": [
+                "Terrasse au bord de la piscine, gastro-bar et salon mezzanine privé. Le restaurant annonce également des soirées musicales et des possibilités de repas pour groupes. Lola Sky Lounge se trouve sur le rooftop, avec une carte distincte.",
+                "Poolside terrace, gastro bar and private mezzanine lounge. The restaurant also advertises music evenings and group dining options. Lola Sky Lounge is on the rooftop with a separate menu.",
+                "شرفة قرب المسبح وبار للمأكولات وصالون خاص في الميزانين. يعلن المطعم عن أمسيات موسيقية وإمكانية استقبال المجموعات. يقع لولا سكاي لاونج على السطح بقائمة منفصلة.",
+                "Terraza junto a la piscina, gastrobar y salón privado en entreplanta. El restaurante anuncia noches musicales y comidas para grupos. Lola Sky Lounge está en la azotea, con carta independiente."
+              ]
+            },
+            {
+              "title": [
+                "Service",
+                "Service",
+                "الخدمة",
+                "Servicio"
+              ],
+              "text": [
+                "La page contact annonce 7 h–2 h en semaine et 8 h–2 h le week-end et les jours fériés. Les heures de cuisine et le programme des animations sont à vérifier pour la date choisie.",
+                "The contact page lists 7 AM–2 AM on weekdays and 8 AM–2 AM on weekends and holidays. Confirm kitchen hours and entertainment for the chosen date.",
+                "تعلن صفحة التواصل توقيت 7:00–2:00 أيام الأسبوع و8:00–2:00 في نهاية الأسبوع والعطل. تأكد من توقيت المطبخ وبرنامج العروض للتاريخ المختار.",
+                "La página de contacto indica 7:00–2:00 entre semana y 8:00–2:00 fines de semana y festivos. Confirma el horario de cocina y entretenimiento para la fecha elegida."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Patrón de la Mer est un restaurant espagnol et méditerranéen au sein du 2Ciels, face au Royal Tennis Club. Poissons, fruits de mer et riz d’inspiration espagnole sont au cœur de son offre, complétée par un gastro-bar et une terrasse près de la piscine.",
+      "Patrón de la Mer is a Spanish and Mediterranean restaurant at 2Ciels, opposite the Royal Tennis Club. Fish, seafood and Spanish-style rice dishes form the core of its menu, alongside a gastro bar and poolside terrace.",
+      "باترون دي لا مير مطعم إسباني ومتوسطي في فندق تو سييل مقابل نادي التنس الملكي. ترتكز قائمته على الأسماك وفواكه البحر وأطباق الأرز الإسبانية مع بار للمأكولات وشرفة قرب المسبح.",
+      "Patrón de la Mer es un restaurante español y mediterráneo en 2Ciels, frente al Royal Tennis Club. El pescado, marisco y arroces españoles centran su carta, junto a un gastrobar y terraza cerca de la piscina."
     ]
   },
   {
@@ -12992,12 +13441,12 @@
         "La web anuncia música en directo, sin garantizar un espectáculo concreto. Consulta actuaciones, horario y reservas para la fecha deseada."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Lola Sky Lounge occupe le toit de l’hôtel 2Ciels. Ce bar-restaurant à ciel ouvert propose des tapas, des petites assiettes, des cocktails et une vue panoramique vers Marrakech et l’A",
-      "Lola Sky Lounge occupies the rooftop of 2Ciels hotel. This open-air bar and lounge offers tapas, small plates, cocktails and panoramic views toward Marrakech and the Atlas Mountains.",
-      "لولا سكاي لاونج يقع على سطح فندق تو سْييلز. يقدم البار والمطعم المفتوح التاباس والأطباق الصغيرة والكوكتيلات وإطلالة بانورامية نحو مراكش وجبال الأطلس.",
-      "Lola Sky Lounge ocupa la azotea del hotel 2Ciels. Este bar-restaurante al aire libre ofrece tapas, platos pequeños, cócteles y vistas panorámicas hacia Marrakech y el Atlas."
+      "Lola Sky Lounge occupe le rooftop de l’hôtel 2Ciels, face au quartier El Harti. Ce bar-restaurant à ciel ouvert combine tapas d’inspiration espagnole,…",
+      "Lola Sky Lounge occupies the rooftop of 2Ciels hotel by El Harti. The open-air bar and restaurant combines Spanish-inspired tapas, cocktails and music,…",
+      "يقع لولا سكاي لاونج على سطح فندق تو سييل قرب الحارثي. يجمع هذا البار والمطعم المفتوح مقبلات مستوحاة من المطبخ الإسباني والكوكتيلات والموسيقى، مع فضاءات…",
+      "Lola Sky Lounge ocupa la azotea del hotel 2Ciels junto a El Harti. El bar-restaurante al aire libre combina tapas de inspiración española, cócteles y…"
     ],
     "reference": "https://2ciels.com/fr/restauration/",
     "discoveryFeatures": [
@@ -13005,6 +13454,84 @@
       "terrace",
       "cocktail_bar",
       "live_music"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Lola Sky Lounge occupe le rooftop de l’hôtel 2Ciels, face au quartier El Harti. Ce bar-restaurant à ciel ouvert combine tapas d’inspiration espagnole, cocktails et musique, avec des espaces autour de la piscine et du solarium.",
+        "Lola Sky Lounge occupies the rooftop of 2Ciels hotel by El Harti. The open-air bar and restaurant combines Spanish-inspired tapas, cocktails and music, with seating areas around the pool and solarium.",
+        "يقع لولا سكاي لاونج على سطح فندق تو سييل قرب الحارثي. يجمع هذا البار والمطعم المفتوح مقبلات مستوحاة من المطبخ الإسباني والكوكتيلات والموسيقى، مع فضاءات حول المسبح ومنطقة التشمس.",
+        "Lola Sky Lounge ocupa la azotea del hotel 2Ciels junto a El Harti. El bar-restaurante al aire libre combina tapas de inspiración española, cócteles y música, con espacios junto a la piscina y solárium."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Carte du rooftop",
+            "Rooftop menu",
+            "قائمة السطح",
+            "Carta de la azotea"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Tapas et plats légers",
+                "Tapas and lighter dishes",
+                "المقبلات والأطباق الخفيفة",
+                "Tapas y platos ligeros"
+              ],
+              "text": [
+                "Patatas bravas, calamars, croquettes de fruits de mer et aubergines croustillantes au miel d’agrumes illustrent la carte tapas. Les boissons comprennent cocktails et créations sans alcool.",
+                "Patatas bravas, squid, seafood croquettes and crispy eggplant with citrus honey illustrate the tapas menu. Drinks include cocktails and nonalcoholic creations.",
+                "من أمثلة المقبلات بطاطس برافاس والكالامار وكروكيت فواكه البحر والباذنجان المقرمش بعسل الحمضيات. تضم المشروبات كوكتيلات وابتكارات دون كحول.",
+                "Patatas bravas, calamares, croquetas de marisco y berenjena crujiente con miel de cítricos ilustran la carta de tapas. Las bebidas incluyen cócteles y creaciones sin alcohol."
+              ],
+              "link": {
+                "url": "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_LOLA_SKYLOUNGE.pdf",
+                "label": [
+                  "Carte officielle (PDF)",
+                  "Official menu (PDF)",
+                  "القائمة الرسمية (PDF)",
+                  "Carta oficial (PDF)"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Terrasse et musique",
+                "Terrace and music",
+                "الشرفة والموسيقى",
+                "Terraza y música"
+              ],
+              "text": [
+                "Le rooftop dispose d’espaces de bar, piscine et solarium, avec vues sur Marrakech et l’Atlas. La musique live dépend de la programmation ; l’accès à la piscine n’est pas assimilé à une réservation de table.",
+                "The rooftop has bar, pool and solarium areas overlooking Marrakech and the Atlas Mountains. Live music depends on the program; a table reservation does not establish access to the pool.",
+                "يضم السطح بارًا ومسبحًا ومنطقة تشمس بإطلالة على مراكش والأطلس. تعتمد الموسيقى الحية على البرنامج؛ ولا يعني حجز طاولة الولوج إلى المسبح.",
+                "La azotea dispone de bar, piscina y solárium con vistas a Marrakech y al Atlas. La música en directo depende de la programación; reservar una mesa no implica acceso a la piscina."
+              ]
+            },
+            {
+              "title": [
+                "Accès au 2Ciels",
+                "Access at 2Ciels",
+                "الولوج في فندق تو سييل",
+                "Acceso en 2Ciels"
+              ],
+              "text": [
+                "Le rooftop est distinct du restaurant de poissons Patrón de la Mer au même hôtel. Confirmez la table, les horaires et les conditions d’accès auprès de l’équipe.",
+                "The rooftop is separate from the seafood restaurant Patrón de la Mer at the same hotel. Confirm table availability, hours and access arrangements with the venue.",
+                "السطح منفصل عن مطعم السمك باترون دي لا مير في الفندق نفسه. أكد الطاولة والتوقيت وشروط الولوج مع الفريق.",
+                "La azotea es distinta del restaurante de pescado Patrón de la Mer, en el mismo hotel. Confirma la mesa, horario y condiciones de acceso con el local."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Lola Sky Lounge occupe le rooftop de l’hôtel 2Ciels, face au quartier El Harti. Ce bar-restaurant à ciel ouvert combine tapas d’inspiration espagnole, cocktails et musique, avec des espaces autour de la piscine et du solarium.",
+      "Lola Sky Lounge occupies the rooftop of 2Ciels hotel by El Harti. The open-air bar and restaurant combines Spanish-inspired tapas, cocktails and music, with seating areas around the pool and solarium.",
+      "يقع لولا سكاي لاونج على سطح فندق تو سييل قرب الحارثي. يجمع هذا البار والمطعم المفتوح مقبلات مستوحاة من المطبخ الإسباني والكوكتيلات والموسيقى، مع فضاءات حول المسبح ومنطقة التشمس.",
+      "Lola Sky Lounge ocupa la azotea del hotel 2Ciels junto a El Harti. El bar-restaurante al aire libre combina tapas de inspiración española, cócteles y música, con espacios junto a la piscina y solárium."
     ]
   },
   {
@@ -13091,12 +13618,12 @@
         "El centro está en el 112 de la ruta de Targa, barrio OLM Camp El Ghoul; el marcador indica el edificio, no una entrada concreta."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Polyclinique au 112 route de Targa, quartier OLM Camp El Ghoul. Urgences 24 h/24, consultations, hospitalisation, chirurgie, imagerie médicale et ophtalmologie.",
-      "Polyclinic at 112 Route de Targa in OLM Camp El Ghoul. Twenty-four-hour emergency department, consultations, inpatient care, surgery, medical imaging, and ophthalmology.",
-      "مصحة متعددة التخصصات في 112 طريق تاركة بحي كامب الغول. تضم قسم مستعجلات على مدار الساعة والاستشارات والاستشفاء والجراحة والتصوير الطبي وطب العيون.",
-      "Policlínica en el 112 de la ruta de Targa, barrio OLM Camp El Ghoul. Urgencias 24 horas, consultas, hospitalización, cirugía, imagen médica y oftalmología."
+      "Polyclinique médico-chirurgicale située au 112 route de Targa, quartier OLM Camp El Ghoul. Les Narcisses regroupe urgences, hospitalisation, chirurgie,…",
+      "A medical and surgical polyclinic at 112 Route de Targa, OLM Camp El Ghoul. Les Narcisses brings together emergency care, inpatient care, surgery,…",
+      "مصحة متعددة التخصصات الطبية والجراحية في 112 طريق تاركة، حي OLM كامب الغول. تضم النرجس المستعجلات والاستشفاء والجراحة والاستشارات التخصصية والتصوير الطبي…",
+      "Policlínica médico-quirúrgica en 112 Route de Targa, barrio OLM Camp El Ghoul. Les Narcisses reúne urgencias, hospitalización, cirugía, consultas…"
     ],
     "reference": "https://www.polycliniquelesnarcisses.com/contact/",
     "visitorLinks": [
@@ -13120,11 +13647,99 @@
       }
     ],
     "profileDescriptions": [
-      "Polyclinique au 112 route de Targa, quartier OLM Camp El Ghoul. Urgences 24 h/24, consultations, hospitalisation, chirurgie, imagerie médicale et ophtalmologie.",
-      "Polyclinic at 112 Route de Targa in OLM Camp El Ghoul. Twenty-four-hour emergency department, consultations, inpatient care, surgery, medical imaging, and ophthalmology.",
-      "مصحة متعددة التخصصات في 112 طريق تاركة بحي كامب الغول. تضم قسم مستعجلات على مدار الساعة والاستشارات والاستشفاء والجراحة والتصوير الطبي وطب العيون.",
-      "Policlínica en el 112 de la ruta de Targa, barrio OLM Camp El Ghoul. Urgencias 24 horas, consultas, hospitalización, cirugía, imagen médica y oftalmología."
-    ]
+      "Polyclinique médico-chirurgicale située au 112 route de Targa, quartier OLM Camp El Ghoul. Les Narcisses regroupe urgences, hospitalisation, chirurgie, consultations spécialisées, radiologie et un centre d’ophtalmologie.",
+      "A medical and surgical polyclinic at 112 Route de Targa, OLM Camp El Ghoul. Les Narcisses brings together emergency care, inpatient care, surgery, specialist consultations, diagnostic imaging and an ophthalmology center.",
+      "مصحة متعددة التخصصات الطبية والجراحية في 112 طريق تاركة، حي OLM كامب الغول. تضم النرجس المستعجلات والاستشفاء والجراحة والاستشارات التخصصية والتصوير الطبي ومركزًا لطب العيون.",
+      "Policlínica médico-quirúrgica en 112 Route de Targa, barrio OLM Camp El Ghoul. Les Narcisses reúne urgencias, hospitalización, cirugía, consultas especializadas, diagnóstico por imagen y un centro de oftalmología."
+    ],
+    "editorialProfile": {
+      "about": [
+        "Polyclinique médico-chirurgicale située au 112 route de Targa, quartier OLM Camp El Ghoul. Les Narcisses regroupe urgences, hospitalisation, chirurgie, consultations spécialisées, radiologie et un centre d’ophtalmologie.",
+        "A medical and surgical polyclinic at 112 Route de Targa, OLM Camp El Ghoul. Les Narcisses brings together emergency care, inpatient care, surgery, specialist consultations, diagnostic imaging and an ophthalmology center.",
+        "مصحة متعددة التخصصات الطبية والجراحية في 112 طريق تاركة، حي OLM كامب الغول. تضم النرجس المستعجلات والاستشفاء والجراحة والاستشارات التخصصية والتصوير الطبي ومركزًا لطب العيون.",
+        "Policlínica médico-quirúrgica en 112 Route de Targa, barrio OLM Camp El Ghoul. Les Narcisses reúne urgencias, hospitalización, cirugía, consultas especializadas, diagnóstico por imagen y un centro de oftalmología."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Services médicaux",
+            "Medical departments",
+            "الأقسام الطبية",
+            "Servicios médicos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Urgences et réanimation",
+                "Emergency and intensive care",
+                "المستعجلات والإنعاش",
+                "Urgencias y cuidados intensivos"
+              ],
+              "text": [
+                "Service d’urgence ouvert 24 h/24 et 7 j/7, selon la clinique, relié aux unités d’hospitalisation et aux spécialistes de garde. Les consultations non urgentes font l’objet de rendez-vous.",
+                "A 24-hour emergency department, according to the clinic, connected to inpatient units and on-call specialists. Nonurgent specialist visits are arranged by appointment.",
+                "قسم مستعجلات يعمل على مدار الساعة طوال الأسبوع حسب المصحة، مرتبط بأقسام الاستشفاء والأخصائيين المداومين. الاستشارات غير المستعجلة بموعد.",
+                "Servicio de urgencias abierto las 24 horas todos los días, según la clínica, conectado con hospitalización y especialistas de guardia. Las consultas no urgentes se organizan con cita."
+              ]
+            },
+            {
+              "title": [
+                "Spécialités",
+                "Specialties",
+                "التخصصات",
+                "Especialidades"
+              ],
+              "text": [
+                "Cardiologie, gynécologie-obstétrique, pédiatrie, gastro-entérologie, urologie, néphrologie, chirurgie orthopédique et autres spécialités médico-chirurgicales sont annoncées.",
+                "Listed departments include cardiology, obstetrics and gynecology, pediatrics, gastroenterology, urology, nephrology, orthopedic surgery and other medical and surgical specialties.",
+                "تشمل الأقسام المعلن عنها طب القلب والنساء والتوليد والأطفال والجهاز الهضمي والمسالك البولية والكلى وجراحة العظام وتخصصات طبية وجراحية أخرى.",
+                "Entre las especialidades anunciadas figuran cardiología, ginecología y obstetricia, pediatría, gastroenterología, urología, nefrología, cirugía ortopédica y otras especialidades médico-quirúrgicas."
+              ]
+            },
+            {
+              "title": [
+                "Imagerie et ophtalmologie",
+                "Imaging and ophthalmology",
+                "التصوير وطب العيون",
+                "Imagen y oftalmología"
+              ],
+              "text": [
+                "Le centre de radiologie présente scanner, IRM, échographie et radiographie. Le centre ophtalmologique annonce notamment des examens OCT ; les rendez-vous et besoins d’examen sont à préciser auprès des services concernés.",
+                "The radiology center lists CT, MRI, ultrasound and X-ray. The ophthalmology center lists OCT examinations; contact the relevant department to arrange appointments and confirm examination requirements.",
+                "يعلن مركز الأشعة عن السكانير والرنين المغناطيسي والإيكوغرافيا والأشعة. يعلن مركز طب العيون عن فحوص OCT؛ تواصل مع القسم المعني لترتيب الموعد والتأكد من متطلبات الفحص.",
+                "El centro de radiología anuncia TAC, resonancia, ecografía y radiografía. El centro oftalmológico ofrece exámenes OCT; contacta con el servicio correspondiente para concertar cita y confirmar requisitos."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Visite et contact",
+            "Visiting and contact",
+            "الزيارة والتواصل",
+            "Visita y contacto"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Horaires des visites",
+                "Visiting hours",
+                "أوقات الزيارة",
+                "Horario de visitas"
+              ],
+              "text": [
+                "La clinique indique des visites de 11 h à 14 h et de 18 h à 20 h. Il ne s’agit pas des horaires de consultation ; les conditions varient selon le service. Standard : +212 524 44 75 75.",
+                "The clinic lists visiting hours of 11 AM–2 PM and 6–8 PM. These are not consultation hours; conditions vary by department. Main number: +212 524 44 75 75.",
+                "تعلن المصحة عن أوقات الزيارة 11:00–14:00 و18:00–20:00. ليست هذه ساعات الاستشارات؛ تختلف الشروط حسب القسم. الهاتف الرئيسي: ‎+212 524 44 75 75.",
+                "La clínica indica visitas de 11:00 a 14:00 y de 18:00 a 20:00. No son horarios de consultas; las condiciones dependen del servicio. Central: +212 524 44 75 75."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Royal Tennis Club de Marrakech",

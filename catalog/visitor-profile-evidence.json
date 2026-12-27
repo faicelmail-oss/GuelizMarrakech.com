@@ -214,10 +214,16 @@
     "polyclinique-les-narcisses": {
       "sources": [
         "https://www.polycliniquelesnarcisses.com/urgences-marrakech/",
-        "https://www.polycliniquelesnarcisses.com/contact/"
+        "https://www.polycliniquelesnarcisses.com/contact/",
+        "https://www.polycliniquelesnarcisses.com/",
+        "https://www.polycliniquelesnarcisses.com/clinique-a-marrakech/",
+        "https://www.polycliniquelesnarcisses.com/departments/centre-radiologie-marrakech/",
+        "https://www.polycliniquelesnarcisses.com/departments/clinique-ophtalmo-marrakech/"
       ],
       "reviewed": "2026-12-26",
-      "updated": true
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator visitor hours 11–14 and 18–20, not consultation hours. Official emergency and diagnostic scope, no guarantee of specific practitioner availability or outcomes."
     },
     "davinci-dental-clinic": {
       "sources": [
@@ -2582,6 +2588,85 @@
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Tournament contact is not club membership contact; federation list from 2023 insufficient for contemporary membership details. Current tournament belongs in agenda. Existing facility and padel info adequate; hold.",
       "qualityEvidenceLimited": true
+    },
+    "europcar-marrakech-gueliz": {
+      "sources": [
+        "https://europcar.ma/agence/RAKC01",
+        "https://europcar.ma/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Branch hours and location already covered; general terms behind verification page, no verified branch-specific new details; no pricing, conditions inferred or reservation offers. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "lola-sky-lounge-marrakech": {
+      "sources": [
+        "https://patrondelamer.com/rooftop-marrakech/",
+        "https://patrondelamer.com/en/rooftop-marrakesh/",
+        "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_LOLA_SKYLOUNGE.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official rooftop and menu, no exact current performer or visitor pool access promise. Old menu still linked/accessible verify."
+    },
+    "patron-de-la-mer-marrakech": {
+      "sources": [
+        "https://patrondelamer.com/",
+        "https://patrondelamer.com/restaurant-espagnol-a-marrakech/",
+        "https://patrondelamer.com/contact/",
+        "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_PATRON_DE_LA_MER.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Menu indicates paella preparation 20–30m; check availability, no prices or entertainment guarantees. Distinguish Lola."
+    },
+    "2ciels-luxury-boutique-hotel-spa": {
+      "sources": [
+        "https://2ciels.com/fr/hotel/",
+        "https://2ciels.com/fr/room/charme-room-1/",
+        "https://2ciels.com/fr/room/deluxe-room-2/",
+        "https://2ciels.com/fr/room/prestige-suite-4/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official room categories and views; no guaranteed room, pool access or treatment availability."
+    },
+    "ibis-marrakech-centre-gare": {
+      "sources": [
+        "https://all.accor.com/hotel/2034/index.fr.shtml"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Accor confirms four room categories 17 m² two guests, hotel services and languages; no current parking fees or accessibility claims."
+    },
+    "monjouet-menara-mall": {
+      "sources": [
+        "https://www.menaramall.com/shops/monjouet"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official mall confirms toy/educational/board games and 10–22; existing profile covers all stable facts; no stock or products invented. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "carrefour-market-menara-mall": {
+      "sources": [
+        "https://www.menaramall.com/shops/carrefour-market",
+        "https://www.menaramall.com/services"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Supermarket and daily 9–23 verified; current profile good, no new branch-specific service/inventory facts. Hold.",
+      "qualityEvidenceLimited": true
+    },
+    "bowling-marrakech-grand-plaza": {
+      "sources": [
+        "https://grandplazamarrakech.com/our-offers/",
+        "https://grandplazamarrakech.com/en/our-offers/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator French hours 12–23 vs English 14–01 conflict; no fixed hours claim. Six lanes, onsite food, events and direct bowling contact."
+    },
+    "cafe-de-la-gare-marrakech": {
+      "sources": [
+        "https://cafedelagaremarrakech.com/",
+        "https://cafedelagaremarrakech.com/cafe-de-la-gare/",
+        "https://cafedelagaremarrakech.com/wp-content/uploads/2026/01/MENU-FR.pdf"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official current linked French PDF inspected visually: breakfast 8–12, continuous 12–22:30, distinct brunch and child's menu; no price or day-specific guarantee."
     }
   }
 }
