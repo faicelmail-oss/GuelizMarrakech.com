@@ -330,7 +330,7 @@ html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-famil
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}[hidden]{display:none!important}
 </style></head>
 <body><header class="ow-mast ow-wrap"><a class="ow-brand" href="{{public}}{{home}}" aria-label="Guéliz Marrakech"><img src="/assets/gueliz-icon.svg" alt=""><span><strong>guéliz</strong><small>Marrakech</small></span></a><a class="ow-back" href="{{public}}{{home}}">{{t.back}}</a></header>
-<main class="ow-main ow-wrap"><div class="ow-intro"><h1>{{t.title}}</h1><p>{{t.lead}}</p></div>
+<main class="ow-main ow-wrap"><div class="ow-intro"><h1>{{t.title}}</h1><p>{{t.lead}}</p><a href="/owner/help?lang={{lang}}">{{ {"fr":"Questions fréquentes sur la gestion d’une fiche","en":"Business owner FAQ","ar":"الأسئلة الشائعة للمهنيين","es":"Preguntas frecuentes para profesionales"}[lang] }}</a></div>
 {% if not m %}<div class="ow-empty"><p>{{t.sign_in}}</p><a class="ow-button" href="{{public}}{{business_account}}?action=signin">{{t.title}}</a></div>
 {% else %}<div class="ow-grid"><aside class="ow-sidebar" aria-label="{{t.businesses}}"><h2>{{t.businesses}}</h2>
 {% for b in own %}<a class="ow-business" href="{{b.workspace_url}}" {% if b.slug==selected %}aria-current="page"{% endif %}>{{b.name}}</a>{% else %}<p class="ow-note">{{t.no_business}}</p>{% endfor %}

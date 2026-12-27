@@ -183,7 +183,379 @@ fieldset.claim-section{border:0;border-bottom:1px solid var(--line);margin:0;pad
 .claim-optional-proof summary{cursor:pointer;font-weight:700;font-size:.95rem;padding:10px 0}
 @media(max-width:600px){.claim-receipt-inner{padding:19px 20px 20px}.claim-receipt-summary{flex-wrap:wrap}.claim-receipt{max-height:calc(100dvh - 24px);width:calc(100vw - 24px)}}
 
+
+.faq-main{max-width:880px;margin:auto;padding:40px clamp(20px,4vw,48px) 65px}
+.faq-main h1{font-size:clamp(2rem,4vw,3rem);line-height:1.15;letter-spacing:-.04em;margin:0 0 15px}
+.faq-intro{font-size:1.03rem;color:#59635b;max-width:650px;margin:0 0 32px}
+.faq-section{margin:28px 0}
+.faq-section h2{font-size:1.25rem;margin:0 0 12px;color:#17201f}
+.faq-section details{border-bottom:1px solid #dfe1dc;padding:0}
+.faq-section details:first-of-type{border-top:1px solid #dfe1dc}
+.faq-section summary{cursor:pointer;list-style:none;padding:17px 30px 17px 0;position:relative;font-size:1rem;font-weight:720;line-height:1.45}
+html[dir=rtl] .faq-section summary{padding:17px 0 17px 30px}
+.faq-section summary::-webkit-details-marker{display:none}
+.faq-section summary::after{content:'+';position:absolute;inset-inline-end:7px;top:15px;font-size:1.3rem;font-weight:500}
+.faq-section details[open] summary::after{content:'−'}
+.faq-section details p{padding:0 0 17px;margin:0;color:#46514e;white-space:normal;line-height:1.7}
+.faq-langs{display:flex;gap:12px;flex-wrap:wrap;font-size:.86rem}
+.faq-langs a{color:#17201f;text-decoration:underline;text-underline-offset:3px}
+.faq-langs a[aria-current=page]{font-weight:750;text-decoration:none}
+.faq-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-top:1px solid #dfe1dc;padding-top:24px;margin-top:35px}
+.faq-actions a:not(.claim-primary){color:#17201f;text-decoration:underline;text-underline-offset:3px}
+.claim-faq-link{font-size:.92rem;font-weight:650;text-decoration:underline;text-underline-offset:3px;margin:12px 0 0;display:inline-block}
+.claim-info-required{border-inline-start:3px solid #ae761a;background:#fff8e9;padding:14px 18px;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+
 """
+FAQ_COPY={
+  "fr": {
+    "title": "Aide aux professionnels",
+    "intro": "Tout savoir sur la demande de gestion d’une fiche, la vérification de votre rôle et les possibilités de votre espace professionnel.",
+    "link": "Questions fréquentes sur la gestion d’une fiche",
+    "browse": "Accéder à mon espace professionnel",
+    "privacy": "Politique de confidentialité",
+    "support": "Besoin d’aide ? Écrivez-nous",
+    "sections": [
+      [
+        "Demander la gestion d’une fiche",
+        [
+          [
+            "Comment demander la gestion de mon établissement ?",
+            "Ouvrez la fiche de votre établissement et sélectionnez l’option permettant de demander sa gestion. Connectez-vous ou créez un compte, puis indiquez votre nom, votre fonction et vos coordonnées professionnelles. Envoyez votre demande et suivez son état dans votre espace professionnel."
+          ],
+          [
+            "Qui peut demander la gestion d’une fiche ?",
+            "Les propriétaires, copropriétaires, représentants légaux, gérants et personnes expressément autorisées par l’établissement. Un client, un ancien employé ou un prestataire non mandaté ne peut pas obtenir cet accès."
+          ],
+          [
+            "La demande est-elle gratuite ?",
+            "Oui. La demande, la vérification et les fonctionnalités de gestion actuellement disponibles sont gratuites. Aucun paiement ne peut garantir une approbation."
+          ],
+          [
+            "Puis-je gérer plusieurs établissements ?",
+            "Oui, si vous êtes habilité à représenter chacun d’eux. Une demande distincte est nécessaire pour chaque fiche. Une seule personne dispose de l’accès de gestion vérifié par établissement à la fois."
+          ]
+        ]
+      ],
+      [
+        "Vérification et sécurité",
+        [
+          [
+            "Comment vérifiez-vous mon droit de représenter l’établissement ?",
+            "Nous vérifions votre lien avec l’établissement en utilisant un canal professionnel identifié de manière indépendante : téléphone, e-mail, site officiel ou compte professionnel public. Il ne suffit pas de connaître son adresse ou d’avoir un compte utilisateur vérifié. Notre équipe doit obtenir une confirmation de votre rôle par une source fiable."
+          ],
+          [
+            "Quels justificatifs dois-je envoyer ?",
+            "Aucun document n’est demandé au dépôt de la demande. Les liens officiels et les renseignements permettant de vous identifier professionnellement sont utiles. Si le premier contrôle ne suffit pas, nous pourrons vous demander une confirmation complémentaire de votre autorisation. Ne transmettez pas de CIN, passeport, coordonnées bancaires, mots de passe ni documents confidentiels. Il n’existe pas de dépôt de pièces d’identité dans ce parcours."
+          ],
+          [
+            "Mon établissement n’a pas de site internet ni d’adresse e-mail professionnelle. Que faire ?",
+            "Un site ou une adresse e-mail de domaine professionnel n’est pas obligatoire. Indiquez un téléphone professionnel public, un compte social officiel ou un autre moyen de vérifier votre autorisation. Si aucun canal indépendant ne permet de confirmer votre rôle, la demande reste en attente ou peut être refusée."
+          ],
+          [
+            "La vérification peut-elle être effectuée en personne ?",
+            "Non. Les demandes de gestion sont traitées entièrement à distance. Aucun rendez-vous sur place ni déplacement dans votre établissement n’est nécessaire. Un éventuel échange commercial ou partenariat est distinct de la vérification et ne permet pas de contourner celle-ci."
+          ],
+          [
+            "Combien de temps faut-il et comment suivre la demande ?",
+            "Nous examinons les demandes individuellement. Le délai dépend des vérifications et des informations disponibles ; aucun délai fixe n’est garanti. Consultez le statut dans votre espace professionnel. Vous pouvez ajouter des informations ou retirer une demande en attente."
+          ],
+          [
+            "La fiche est déjà gérée par quelqu’un d’autre. Que faire ?",
+            "Soumettez votre demande ou contactez le support pour signaler le conflit. Nous ne transférons pas automatiquement un accès existant. Le droit de représentation doit être vérifié avant toute décision, et un accès obtenu de manière abusive peut être retiré."
+          ],
+          [
+            "Que faire si ma demande est refusée ?",
+            "Contactez le support en précisant la fiche et la référence de votre demande. Nous pourrons examiner les éléments complémentaires. Une demande n’est pas approuvée tant que votre habilitation n’est pas suffisamment établie."
+          ]
+        ]
+      ],
+      [
+        "Une fois votre rôle vérifié",
+        [
+          [
+            "Quels sont les avantages de l’espace professionnel ?",
+            "Vous pouvez proposer des modifications des coordonnées, horaires, description, services et autres informations de votre fiche, soumettre des photos que vous avez le droit de publier, préparer des publications et répondre aux avis et questions de la communauté lorsque ces fonctions sont disponibles. Les contributions et changements publics font l’objet d’une modération."
+          ],
+          [
+            "Puis-je supprimer des avis négatifs ou modifier les contributions des clients ?",
+            "Non. Vous pouvez répondre aux avis et signaler un contenu si vous estimez qu’il enfreint les règles. Un avis défavorable ne constitue pas à lui seul un motif de suppression."
+          ],
+          [
+            "Qui voit mes données professionnelles ?",
+            "Les coordonnées et informations fournies pour la vérification restent accessibles à l’équipe habilitée, et ne sont pas ajoutées automatiquement à la fiche publique. Vous pouvez demander l’accès à vos données, leur rectification ou exercer vos droits en écrivant à legal@guelizmarrakech.com. Consultez la politique de confidentialité."
+          ],
+          [
+            "Je ne représente plus l’établissement. Que dois-je faire ?",
+            "Renoncez à la gestion de la fiche depuis votre espace professionnel. Pour une contestation ou un accès non autorisé, contactez support@guelizmarrakech.com. L’accès peut être retiré lorsque l’autorisation n’est plus valable."
+          ]
+        ]
+      ]
+    ]
+  },
+  "en": {
+    "title": "Business owner help",
+    "intro": "Everything you need to know about requesting profile management, verifying your role and using your business workspace.",
+    "link": "Frequently asked questions about managing a profile",
+    "browse": "Go to my business workspace",
+    "privacy": "Privacy policy",
+    "support": "Need help? Email us",
+    "sections": [
+      [
+        "Requesting profile management",
+        [
+          [
+            "How do I request access to my business profile?",
+            "Open your establishment’s profile and select the option to request management access. Sign in or create an account, enter your name, role and business contact details, and submit your request. Track its status in your business workspace."
+          ],
+          [
+            "Who can request access?",
+            "Owners, co-owners, legal representatives, managers and people expressly authorized by the business. Customers, former employees and unauthorized service providers cannot obtain management access."
+          ],
+          [
+            "Is claiming a profile free?",
+            "Yes. Requesting and verifying access, and the management features currently available, are free. Payment cannot guarantee approval."
+          ],
+          [
+            "Can I manage more than one establishment?",
+            "Yes, if you are authorized to represent each one. Submit a separate request for each profile. Only one verified management account can hold access to an establishment at a time."
+          ]
+        ]
+      ],
+      [
+        "Verification and security",
+        [
+          [
+            "How do you verify my authority to represent a business?",
+            "We verify your relationship using an independently identified business channel, such as a published phone number, email, official website or public professional account. Knowing the business address or having a verified user account is not enough. Our team must obtain reliable confirmation of your role."
+          ],
+          [
+            "What documents do I need to upload?",
+            "No documents are required when submitting a request. Official links and professional details that help verify your role are useful. If the first check is insufficient, we may request additional confirmation of your authorization. Do not send an ID card, passport, bank details, passwords or confidential documents. This process has no identity-document upload."
+          ],
+          [
+            "What if my business has no website or company-domain email?",
+            "A website or company-domain email is not required. Provide a published business phone number, official social account or another route to confirm your authority. If we cannot independently verify your role, the request remains pending or may be declined."
+          ],
+          [
+            "Can verification be done in person?",
+            "No. Profile management requests are handled entirely remotely. No visit to your establishment or in-person meeting is required. Any separate commercial or partnership discussion does not replace verification."
+          ],
+          [
+            "How long does verification take, and how can I track it?",
+            "Requests are reviewed individually. Timing depends on available evidence and the checks required; there is no guaranteed fixed turnaround. Check the status in your business workspace. You can add information or withdraw a pending request."
+          ],
+          [
+            "Someone else already manages the profile. What can I do?",
+            "Submit your request or contact support to report the conflict. We do not automatically transfer existing access. Authority must be independently verified before a decision, and improperly obtained access may be revoked."
+          ],
+          [
+            "What if my request is declined?",
+            "Contact support with the establishment and your request reference. We can review additional information. Access is not granted until your authority is sufficiently established."
+          ]
+        ]
+      ],
+      [
+        "After your role is verified",
+        [
+          [
+            "What can I do in the business workspace?",
+            "Propose changes to contact information, opening hours, descriptions, services and other listing information; submit photos you have rights to publish; prepare business updates; and respond to reviews and community questions where these features are available. Public changes and contributions are moderated."
+          ],
+          [
+            "Can I delete negative reviews or edit customer contributions?",
+            "No. You can reply to reviews and report content you believe breaks the rules. A negative review alone is not grounds for removal."
+          ],
+          [
+            "Who can see my business verification details?",
+            "The contact details and information you submit for verification are accessible to authorized staff and are not automatically added to the public profile. For access, correction or other privacy rights, email legal@guelizmarrakech.com. See our privacy policy."
+          ],
+          [
+            "I no longer represent the business. What should I do?",
+            "Relinquish management access from your business workspace. To report disputed or unauthorized access, contact support@guelizmarrakech.com. Access may be revoked when your authorization is no longer valid."
+          ]
+        ]
+      ]
+    ]
+  },
+  "ar": {
+    "title": "مساعدة المهنيين",
+    "intro": "كل ما تحتاج إلى معرفته عن طلب إدارة صفحة المؤسسة والتحقق من صفتك واستخدام فضاء المهنيين.",
+    "link": "الأسئلة الشائعة حول إدارة صفحة المؤسسة",
+    "browse": "الدخول إلى فضاء المهنيين",
+    "privacy": "سياسة الخصوصية",
+    "support": "هل تحتاج إلى المساعدة؟ راسلنا",
+    "sections": [
+      [
+        "طلب إدارة الصفحة",
+        [
+          [
+            "كيف أطلب إدارة صفحة مؤسستي؟",
+            "افتح صفحة المؤسسة واختر طلب إدارتها. سجّل الدخول أو أنشئ حساباً، ثم أدخل اسمك وصفتك وبيانات الاتصال المهنية وأرسل الطلب. يمكنك متابعة حالته من فضاء المهنيين."
+          ],
+          [
+            "من يحق له طلب إدارة الصفحة؟",
+            "المالكون والشركاء والممثلون القانونيون والمسيرون والأشخاص الذين فوضتهم المؤسسة صراحة. لا يمكن للزبائن أو الموظفين السابقين أو مقدمي الخدمات غير المفوضين الحصول على صلاحية الإدارة."
+          ],
+          [
+            "هل طلب الإدارة مجاني؟",
+            "نعم. طلب الإدارة والتحقق والخصائص المتاحة حالياً في فضاء المهنيين مجانية. لا يضمن دفع أي مبلغ قبول الطلب."
+          ],
+          [
+            "هل يمكنني إدارة عدة مؤسسات؟",
+            "نعم، إذا كنت مخولاً بتمثيل كل مؤسسة. يجب تقديم طلب مستقل لكل صفحة، ولا يتاح الوصول الإداري المتحقق منه إلا لحساب واحد لكل مؤسسة في الوقت نفسه."
+          ]
+        ]
+      ],
+      [
+        "التحقق والحماية",
+        [
+          [
+            "كيف تتحققون من صلاحية تمثيلي للمؤسسة؟",
+            "نتحقق من علاقتك بالمؤسسة عبر وسيلة اتصال مهنية نحددها بصورة مستقلة، مثل رقم هاتف منشور أو بريد إلكتروني أو موقع رسمي أو حساب مهني عام. معرفة عنوان المؤسسة أو امتلاك حساب مؤكد لا يكفيان. يجب أن يتأكد فريقنا من صفتك من مصدر موثوق."
+          ],
+          [
+            "ما الوثائق التي يجب علي رفعها؟",
+            "لا نطلب أي وثائق عند تقديم الطلب. تساعد الروابط الرسمية والبيانات المهنية على التحقق من صفتك. إذا لم يكن التحقق الأول كافياً، قد نطلب تأكيداً إضافياً لتفويضك. لا ترسل بطاقة التعريف الوطنية أو جواز السفر أو المعلومات البنكية أو كلمات المرور أو وثائق سرية. لا توجد خاصية لرفع وثائق الهوية في هذا المسار."
+          ],
+          [
+            "ماذا لو لم يكن للمؤسسة موقع إلكتروني أو بريد مهني خاص؟",
+            "لا يشترط توفر موقع أو بريد إلكتروني بنطاق خاص بالمؤسسة. قدم رقم هاتف مهني منشوراً أو حساباً اجتماعياً رسمياً أو وسيلة أخرى يمكن من خلالها التحقق من تفويضك. إذا تعذر التحقق المستقل، يبقى الطلب معلقاً أو قد يُرفض."
+          ],
+          [
+            "هل يمكن إجراء التحقق حضورياً؟",
+            "لا. تعالج طلبات إدارة الصفحات عن بعد بالكامل، ولا تتطلب زيارة المؤسسة أو لقاء حضورياً. أي نقاش تجاري أو شراكة محتملة منفصل عن التحقق ولا يحل محله."
+          ],
+          [
+            "كم يستغرق التحقق وكيف أتابع طلبي؟",
+            "يدرس كل طلب على حدة. تختلف المدة باختلاف المعلومات المتاحة والتحقق المطلوب، ولا نضمن أجلاً ثابتاً. تابع حالة طلبك من فضاء المهنيين، حيث يمكنك إضافة معلومات أو سحب الطلب قيد الانتظار."
+          ],
+          [
+            "ماذا أفعل إذا كانت الصفحة تحت إدارة شخص آخر؟",
+            "قدم طلبك أو تواصل مع الدعم للإبلاغ عن النزاع. لا ننقل صلاحية الإدارة تلقائياً؛ يجب التحقق بشكل مستقل من الحق في التمثيل قبل اتخاذ القرار. يمكن إلغاء الصلاحية التي تم الحصول عليها دون تفويض."
+          ],
+          [
+            "ماذا لو رُفض طلبي؟",
+            "راسل الدعم مع تحديد المؤسسة ومرجع الطلب. يمكن مراجعة معلومات إضافية، ولا تُمنح صلاحية الإدارة قبل التحقق الكافي من تفويضك."
+          ]
+        ]
+      ],
+      [
+        "بعد التحقق من صفتك",
+        [
+          [
+            "ما الذي يمكنني القيام به في فضاء المهنيين؟",
+            "يمكنك اقتراح تحديث بيانات الاتصال ومواعيد العمل والوصف والخدمات وغيرها من معلومات الصفحة، واقتراح نشر صور تملك حقوق استخدامها وإعداد منشورات المؤسسة والرد على تقييمات وأسئلة الأعضاء حيث تتوفر هذه الخصائص. تخضع التعديلات والمساهمات العامة للمراجعة."
+          ],
+          [
+            "هل يمكنني حذف التقييمات السلبية أو تعديل مساهمات الزبائن؟",
+            "لا. يمكنك الرد على التقييمات والإبلاغ عن محتوى ترى أنه يخالف القواعد. التقييم السلبي وحده ليس سبباً لحذفه."
+          ],
+          [
+            "من يمكنه الاطلاع على بيانات التحقق؟",
+            "تتاح بيانات الاتصال والمعلومات المقدمة للتحقق للفريق المخول ولا تضاف تلقائياً إلى الصفحة العامة. لطلب الاطلاع على بياناتك أو تصحيحها أو ممارسة حقوقك، راسل legal@guelizmarrakech.com واطلع على سياسة الخصوصية."
+          ],
+          [
+            "لم أعد أمثل المؤسسة، ماذا أفعل؟",
+            "تنازل عن صلاحية إدارة الصفحة من فضاء المهنيين. للإبلاغ عن نزاع أو وصول غير مصرح به، راسل support@guelizmarrakech.com. يمكن إلغاء الصلاحية عند انتهاء التفويض."
+          ]
+        ]
+      ]
+    ]
+  },
+  "es": {
+    "title": "Ayuda para profesionales",
+    "intro": "Todo lo que necesitas saber sobre la solicitud de gestión de una ficha, la verificación de tu función y tu espacio profesional.",
+    "link": "Preguntas frecuentes sobre la gestión de fichas",
+    "browse": "Acceder a mi espacio profesional",
+    "privacy": "Política de privacidad",
+    "support": "¿Necesitas ayuda? Escríbenos",
+    "sections": [
+      [
+        "Solicitar la gestión de una ficha",
+        [
+          [
+            "¿Cómo solicito acceso a la ficha de mi establecimiento?",
+            "Abre la ficha de tu establecimiento y selecciona la opción para solicitar su gestión. Inicia sesión o crea una cuenta, indica tu nombre, función y datos de contacto profesionales y envía la solicitud. Puedes consultar su estado en el espacio profesional."
+          ],
+          [
+            "¿Quién puede solicitar acceso?",
+            "Los propietarios, copropietarios, representantes legales, gerentes y personas expresamente autorizadas por el establecimiento. Los clientes, antiguos empleados y proveedores sin autorización no pueden obtener acceso de gestión."
+          ],
+          [
+            "¿Es gratuito solicitar la gestión de una ficha?",
+            "Sí. La solicitud, la verificación y las funciones de gestión disponibles actualmente son gratuitas. Ningún pago garantiza la aprobación."
+          ],
+          [
+            "¿Puedo gestionar varios establecimientos?",
+            "Sí, si tienes autorización para representar a cada uno. Presenta una solicitud independiente para cada ficha. Solo una cuenta de gestión verificada puede tener acceso a cada establecimiento a la vez."
+          ]
+        ]
+      ],
+      [
+        "Verificación y seguridad",
+        [
+          [
+            "¿Cómo verificáis mi autorización para representar al establecimiento?",
+            "Comprobamos tu vínculo mediante un canal profesional identificado de forma independiente, como un teléfono publicado, correo electrónico, sitio oficial o cuenta profesional pública. Conocer la dirección o disponer de una cuenta de usuario verificada no es suficiente. Nuestro equipo debe obtener una confirmación fiable de tu función."
+          ],
+          [
+            "¿Qué documentos debo subir?",
+            "No se exigen documentos al presentar la solicitud. Los enlaces oficiales y los datos para comprobar tu función son útiles. Si la primera comprobación no basta, podremos solicitar una confirmación adicional de tu autorización. No envíes documentos de identidad, pasaportes, datos bancarios, contraseñas ni documentos confidenciales. Este proceso no dispone de carga de documentos de identidad."
+          ],
+          [
+            "¿Y si mi establecimiento no tiene sitio web o correo con dominio propio?",
+            "No es obligatorio tener sitio web ni correo de dominio propio. Indica un teléfono profesional publicado, una cuenta social oficial u otra vía para confirmar tu autorización. Si no podemos verificar tu función de manera independiente, la solicitud seguirá pendiente o podrá ser rechazada."
+          ],
+          [
+            "¿Se puede realizar la verificación en persona?",
+            "No. Las solicitudes se tramitan íntegramente a distancia. No es necesario visitar el establecimiento ni concertar una reunión presencial. Una eventual conversación comercial o colaboración es independiente y no sustituye la verificación."
+          ],
+          [
+            "¿Cuánto tarda y cómo consulto el estado?",
+            "Las solicitudes se revisan individualmente. El plazo depende de la información disponible y las comprobaciones necesarias; no garantizamos un plazo fijo. Consulta el estado en tu espacio profesional, donde puedes añadir información o retirar una solicitud pendiente."
+          ],
+          [
+            "Otra persona ya gestiona la ficha. ¿Qué hago?",
+            "Presenta tu solicitud o contacta con soporte para informar del conflicto. No transferimos automáticamente el acceso existente. La autorización debe verificarse de forma independiente antes de decidir y se puede revocar un acceso obtenido indebidamente."
+          ],
+          [
+            "¿Qué hago si rechazan mi solicitud?",
+            "Contacta con soporte indicando el establecimiento y tu referencia. Podemos revisar información adicional. No se concede acceso hasta que tu autorización quede suficientemente acreditada."
+          ]
+        ]
+      ],
+      [
+        "Una vez verificada tu función",
+        [
+          [
+            "¿Qué puedo hacer en el espacio profesional?",
+            "Proponer cambios en los datos de contacto, horarios, descripción, servicios y otra información de la ficha; enviar fotos que tengas derecho a publicar; preparar publicaciones del establecimiento y responder a opiniones y preguntas de la comunidad cuando estas funciones estén disponibles. Los cambios y aportaciones públicas se someten a moderación."
+          ],
+          [
+            "¿Puedo eliminar opiniones negativas o editar aportaciones de clientes?",
+            "No. Puedes responder a opiniones y denunciar contenido que consideres contrario a las reglas. Una opinión negativa por sí sola no justifica su eliminación."
+          ],
+          [
+            "¿Quién puede ver mis datos de verificación?",
+            "Los datos de contacto y la información aportada para verificar tu función son accesibles al equipo autorizado y no se añaden automáticamente a la ficha pública. Para acceder a tus datos, rectificarlos o ejercer tus derechos, escribe a legal@guelizmarrakech.com. Consulta la política de privacidad."
+          ],
+          [
+            "Ya no represento al establecimiento. ¿Qué debo hacer?",
+            "Renuncia al acceso de gestión desde tu espacio profesional. Si existe un conflicto o acceso no autorizado, contacta con support@guelizmarrakech.com. El acceso puede revocarse cuando la autorización ya no sea válida."
+          ]
+        ]
+      ]
+    ]
+  }
+}
+FAQ_PRIVACY={'fr':'/confidentialite/','en':'/en/privacy/','ar':'/ar/khususiyya/','es':'/es/privacidad/'}
+FAQ_BUSINESS={'fr':'/compte/entreprises/','en':'/en/account/businesses/','ar':'/ar/hisabi/moassasati/','es':'/es/cuenta/negocios/'}
+FAQ_HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="same-origin"><title>{{f.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css"><style>{{style|safe}}</style></head>
+<body><header class="claim-mast claim-shell"><a class="claim-brand" href="{{home}}" aria-label="Guéliz Marrakech"><img src="/assets/gueliz-icon.svg" alt=""><span><strong>guéliz</strong><small>Marrakech</small></span></a><nav class="faq-langs" aria-label="Languages">{% for k,name in languages %}<a href="/owner/help?lang={{k}}" lang="{{k}}" {% if k==lang %}aria-current="page"{% endif %}>{{name}}</a>{% endfor %}</nav></header>
+<main class="faq-main" id="main"><h1>{{f.title}}</h1><p class="faq-intro">{{f.intro}}</p>
+{% for title,items in f.sections %}<section class="faq-section"><h2>{{title}}</h2>{% for question,answer in items %}<details><summary>{{question}}</summary><p>{{answer}}</p></details>{% endfor %}</section>{% endfor %}
+<div class="faq-actions"><a class="claim-primary" href="{{business}}">{{f.browse}}</a><a href="{{privacy}}">{{f.privacy}}</a><a href="mailto:support@guelizmarrakech.com">{{f.support}}</a></div></main></body></html>"""
+
 RECEIPT_COPY={
   "fr": {
     "label": "Demande de gestion de fiche",
@@ -297,13 +669,13 @@ RECEIPT_COPY={
 HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="same-origin"><title>{{f.title}} | Guéliz Marrakech</title><link rel="icon" type="image/svg+xml" href="/assets/gueliz-icon.svg"><link rel="stylesheet" href="/assets/editorial.css"><style>{{style|safe}}</style></head>
 <body><header class="claim-mast claim-shell"><a class="claim-brand" href="{{public}}{{home}}" aria-label="Guéliz Marrakech"><img src="/assets/gueliz-icon.svg" alt=""><span><strong>guéliz</strong><small>Marrakech</small></span></a><a class="claim-account" href="{{account_path}}">{{workspace_label}}</a></header>
 <main class="claim-main" id="main"><a class="claim-back" href="{{back}}">{{f.back}}</a>
-<div class="claim-intro"><h1>{{f.title}}</h1><p class="claim-name">{{name}}</p><p class="claim-lead">{{f.lead}}</p></div>
+<div class="claim-intro"><h1>{{f.title}}</h1><p class="claim-name">{{name}}</p><p class="claim-lead">{{f.lead}}</p><a class="claim-faq-link" href="/owner/help?lang={{lang}}">{{faq.link}}</a></div>
 {% if error %}<p role="alert" class="claim-error">{{error}}</p>{% endif %}
 {% if not m %}<section class="claim-section"><h2>{{t.login}}</h2><p class="claim-note">{{account_help}}</p><p><a class="claim-primary owner-account-link" href="{{account_path}}">{{account_label}}</a></p></section>
 {% elif not enabled %}<p>{{t.closed}}</p>
 {% elif active %}
-{% if active.status=='pending' %}<section class="claim-section"><span class="claim-status">{{receipt.status}}</span><p class="claim-note">{{receipt.pending}}</p><button class="claim-receipt-view" type="button" id="claim-receipt-view">{{receipt.view}}</button></section>
-<dialog id="claim-receipt" class="claim-receipt" aria-labelledby="claim-receipt-title" aria-describedby="claim-receipt-lead" data-auto="{{ 'yes' if show_receipt else 'no' }}">
+{% if active.status=='pending' %}<section class="claim-section"><span class="claim-status">{{receipt.status}}</span>{% if info_request %}<div class="claim-info-required"><strong>{{info_label}}</strong><p>{{info_request}}</p></div>{% else %}<p class="claim-note">{{receipt.pending}}</p>{% endif %}{% if not info_request %}<button class="claim-receipt-view" type="button" id="claim-receipt-view">{{receipt.view}}</button>{% endif %}</section>
+{% if not info_request %}<dialog id="claim-receipt" class="claim-receipt" aria-labelledby="claim-receipt-title" aria-describedby="claim-receipt-lead" data-auto="{{ 'yes' if show_receipt else 'no' }}">
 <div class="claim-receipt-inner">
 <p class="claim-receipt-label">GUÉLIZ MARRAKECH · {{receipt.label}}</p>
 <div class="claim-receipt-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></div>
@@ -315,10 +687,10 @@ HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% end
 <p class="claim-receipt-track">{{receipt.track}}</p>
 <button type="button" id="claim-receipt-close" class="claim-primary" autofocus>{{receipt.close}}</button>
 </div></dialog>
-<script>(function(){const d=document.getElementById('claim-receipt'),v=document.getElementById('claim-receipt-view'),c=document.getElementById('claim-receipt-close');if(!d||!v||!c)return;function open(){if(d.open)return;if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');}function close(){if(typeof d.close==='function')d.close();else d.removeAttribute('open');v.focus();}v.addEventListener('click',open);c.addEventListener('click',close);if(d.dataset.auto==='yes')open();})();</script>
+<script>(function(){const d=document.getElementById('claim-receipt'),v=document.getElementById('claim-receipt-view'),c=document.getElementById('claim-receipt-close');if(!d||!v||!c)return;function open(){if(d.open)return;if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');}function close(){if(typeof d.close==='function')d.close();else d.removeAttribute('open');v.focus();}v.addEventListener('click',open);c.addEventListener('click',close);if(d.dataset.auto==='yes')open();})();</script>{% endif %}
 {% if active.first_name %}<section class="claim-section"><h2>{{f.details}}</h2><p class="claim-note">{{f.contact_note}}</p><dl class="claim-data"><div><dt>{{f.first}}</dt><dd>{{active.first_name}}</dd></div><div><dt>{{f.last}}</dt><dd>{{active.last_name}}</dd></div><div><dt>{{f.role}}</dt><dd>{{role_labels.get(active.role_code,active.role)}}{% if active.role_detail %} · {{active.role_detail}}{% endif %}</dd></div><div><dt>{{f.email}}</dt><dd dir="auto">{{active.email}}</dd></div><div><dt>{{f.phone}}</dt><dd dir="ltr">{{active.phone}}</dd></div></dl></section>
 {% else %}<section class="claim-section"><h2>{{f.legacy}}</h2><p class="claim-note">{{f.legacy_note}}</p></section>{% endif %}
-<details class="claim-optional-proof"{% if error %} open{% endif %}><summary>{{receipt.extra}}</summary><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="proof"><input type="hidden" name="claim_id" value="{{active.id}}"><section class="claim-section"><h2>{{f.verification}}</h2><div class="claim-grid">{% if active.first_name %}<label class="claim-field">{{f.website}}<input type="url" name="website" dir="ltr" maxlength="500" value="{{draft.get('website',active.website)}}"></label><label class="claim-field">{{f.business_page}}<input type="url" name="business_page" dir="ltr" maxlength="500" value="{{draft.get('business_page',active.business_page)}}"></label>{% endif %}<label class="claim-field span">{{f.evidence}}<textarea name="proof" maxlength="1500">{{draft.get('proof',active.proof)}}</textarea></label></div><p class="claim-note">{{f.evidence_help}}</p><button class="claim-primary">{{t.saveproof}}</button></section></form></details>
+<details class="claim-optional-proof"{% if error or info_request %} open{% endif %}><summary>{{receipt.extra}}</summary><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="proof"><input type="hidden" name="claim_id" value="{{active.id}}"><section class="claim-section"><h2>{{f.verification}}</h2><div class="claim-grid">{% if active.first_name %}<label class="claim-field">{{f.website}}<input type="url" name="website" dir="ltr" maxlength="500" value="{{draft.get('website',active.website)}}"></label><label class="claim-field">{{f.business_page}}<input type="url" name="business_page" dir="ltr" maxlength="500" value="{{draft.get('business_page',active.business_page)}}"></label>{% endif %}<label class="claim-field span">{{f.evidence}}<textarea name="proof" maxlength="1500">{{draft.get('proof',active.proof)}}</textarea></label></div><p class="claim-note">{{f.evidence_help}}</p><button class="claim-primary">{{t.saveproof}}</button></section></form></details>
 {% elif active.status=='approved' %}<section class="claim-section"><span class="claim-status approved">{{f.approved}}</span><p class="claim-note">{{t.approved}}</p><p><a class="claim-primary owner-workspace-link" href="/owner/workspace?lang={{lang}}&amp;place={{slug}}">{{workspace_label}}</a></p></section>{% endif %}
 <form method="post" class="claim-section"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="action" value="withdraw"><input type="hidden" name="claim_id" value="{{active.id}}"><label class="claim-consent"><input type="checkbox" name="confirm" value="yes" required>{{t.confirmwithdraw}}</label><button class="claim-secondary">{{t.revoke if active.status=='approved' else t.withdraw}}</button></form>
 {% else %}
@@ -343,7 +715,7 @@ HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% end
 </main></body></html>"""
 
 MOD_HTML = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Business verification · Guéliz Marrakech</title><style>{{style}}main{max-width:1000px}</style></head><body><main><header>guéliz <small>Marrakech</small></header><h1>Business verification</h1><p><a href="/moderation">Return to moderation</a></p><p>Never grant management access based solely on a username or submission. Independently confirm control of the published business website or account using the challenge, or verify through an independently sourced official business contact. Do not disclose private claim information to other users. Evidence links below are untrusted text, not opened automatically.</p>
-<h2>Pending claims ({{pending|length}})</h2>{% for c in pending %}<article class="row"><h3>{{places.get(c.place,c.place)}} · request {{c.id}}</h3><p>Account ID: {{c.member_id}} · Role: {{c.role}}{% if c.first_name %}<br>Claimant name (private): {{c.first_name}} {{c.last_name}}<br>Role details: {{c.role_detail}}<br>Submitted work email: {{c.email}}<br>Submitted work phone: {{c.phone}}<br>Public website supplied: {{c.website}}<br>Public business page supplied: {{c.business_page}}{% else %}<br>Legacy submitted contact: {{c.contact}}{% endif %}<br>Challenge: {{c.challenge}}<br>Evidence supplied: {{c.proof}}<br><strong>Submitted contact and links are not verified; independently confirm the official public business contact or website before approving.</strong></p>{% if c.place in taken %}<p class="error">Another owner already holds verified access. Revoke that access only after checking independently.</p>{% endif %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="claim"><input type="hidden" name="id" value="{{c.id}}"><label>Verification method (required to approve)<select name="method"><option value="">Select</option><option value="official_web_challenge">Challenge on independently confirmed official website or business account</option><option value="official_contact">Independent verification through published official business contact</option></select></label><label>Private verification record / reason (at least 15 characters to approve)<textarea name="note" maxlength="1000"></textarea></label><label><input type="checkbox" name="verified" value="yes">I independently verified this claimant’s authority using the selected method.</label><button name="status" value="approved" {% if c.place in taken %}disabled{% endif %}>Approve role</button> <button name="status" value="rejected">Reject request</button></form></article>{% else %}<p>No pending claims.</p>{% endfor %}
+<h2>Pending claims ({{pending|length}})</h2>{% for c in pending %}<article class="row"><h3>{{places.get(c.place,c.place)}} · request {{c.id}}</h3><p>Account ID: {{c.member_id}} · Role: {{c.role}}{% if c.first_name %}<br>Claimant name (private): {{c.first_name}} {{c.last_name}}<br>Role details: {{c.role_detail}}<br>Submitted work email: {{c.email}}<br>Submitted work phone: {{c.phone}}<br>Public website supplied: {{c.website}}<br>Public business page supplied: {{c.business_page}}{% else %}<br>Legacy submitted contact: {{c.contact}}{% endif %}{% if c.decision_note.startswith("INFO_REQUEST: ") %}<br><strong>Awaiting additional information:</strong> {{c.decision_note[14:]}}{% endif %}<br>Challenge (private; use only if needed): {{c.challenge}}<br>Evidence supplied: {{c.proof}}<br><strong>Submitted contact and links are not verified; independently confirm the official public business contact or website before approving.</strong></p>{% if c.place in taken %}<p class="error">Another owner already holds verified access. Revoke that access only after checking independently.</p>{% endif %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="claim"><input type="hidden" name="id" value="{{c.id}}"><label>Verification method (required to approve)<select name="method"><option value="">Select</option><option value="official_web_challenge">Challenge on independently confirmed official website or business account</option><option value="official_contact">Independent verification through published official business contact</option></select></label><fieldset style="border:1px solid #dfe3dd;padding:12px;margin:14px 0"><legend>Approval evidence — required only to approve</legend><p>First identify an authoritative business source independently, then verify the claimant’s role through that channel. An email address, screenshot, submitted website link, selfie or mere knowledge of the business does not establish authority.</p><label>Independently confirmed public source URL<input type="url" name="verification_source" maxlength="400" placeholder="https://..."></label><label>Private verification record (min. 40 characters; no ID numbers, passwords or sensitive documents)<textarea name="note" maxlength="500" placeholder="Which official channel was checked? Who confirmed the claimant’s authority and how?"></textarea></label><label><input type="checkbox" name="source_checked" value="yes">I located the source independently and confirmed that it represents this exact establishment.</label><label><input type="checkbox" name="authority_checked" value="yes">I verified the claimant’s current role and authorization, not merely their access to a communication channel.</label><label><input type="checkbox" name="verified" value="yes">The evidence supports approval and no ownership conflict remains unresolved.</label></fieldset><label>Message to applicant — only if more details are required (visible in their private request)<textarea name="applicant_message" maxlength="800" placeholder="Please confirm how we can verify your authorization. Do not request confidential documents."></textarea></label><button name="status" value="approved" {% if c.place in taken %}disabled{% endif %}>Approve role</button> <button name="status" value="request_info">Request more information</button> <button name="status" value="rejected">Reject request</button></form></article>{% else %}<p>No pending claims.</p>{% endfor %}
 <h2>Verified access ({{approved|length}})</h2>{% for c in approved %}<article class="row"><strong>{{places.get(c.place,c.place)}} · account ID {{c.member_id}}</strong><p>{{c.decision_note}}</p><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="claim"><input type="hidden" name="id" value="{{c.id}}"><label>Revocation reason<input name="note" minlength="10" maxlength="1000" required></label><button name="status" value="revoked">Revoke access</button></form></article>{% else %}<p>No verified owners.</p>{% endfor %}
 <h2>Owner proposals ({{proposals|length}})</h2><p>Accepting a proposal makes it ready for manual review and catalogue publication. It does not change the public profile. Mark as published only after the actual source edit is live and checked.</p>{% for p in proposals %}<article class="row"><strong>{{places.get(p.place,p.place)}} · {{p.kind}} · {{p.status}}</strong><p>{{p.body}}</p><form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="kind" value="proposal"><input type="hidden" name="id" value="{{p.id}}"><label>Private review note<input name="note" maxlength="1000"></label>{% if p.status=='pending' %}<button name="status" value="accepted">Accept for publication</button>{% elif p.status=='accepted' %}<label><input type="checkbox" name="published" value="yes">I checked this exact update on the live public profile.</label><button name="status" value="published">Mark published</button>{% endif %} <button name="status" value="rejected">Reject proposal</button></form></article>{% else %}<p>No outstanding owner proposals.</p>{% endfor %}</main></body></html>"""
 
@@ -367,6 +739,12 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
         # and submitted proposals cannot race or outlive revoked privileges.
         c.execute('SELECT pg_advisory_xact_lock(903783)')
 
+    @app.get('/owner/help')
+    def owner_help():
+        lang=request.args.get('lang','fr')
+        if lang not in FAQ_COPY:lang='fr'
+        return private(render_template_string(FAQ_HTML,lang=lang,f=FAQ_COPY[lang],style=CLAIM_STYLE,home=HOME[lang],business=FAQ_BUSINESS[lang],privacy=FAQ_PRIVACY[lang],languages=[('fr','Français'),('en','English'),('ar','العربية'),('es','Español')]))
+
     @app.route('/owner/<slug>', methods=['GET','POST'])
     def owner_profile(slug):
         if slug not in places:abort(404)
@@ -384,18 +762,21 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
             active=None;previous=[];proposals=[]
             if m:
                 with db() as c:
-                    active=c.execute("SELECT q.id,q.status,q.challenge,q.proof,q.role,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.member_id=%s AND q.place=%s AND q.status IN ('pending','approved')",(m['id'],slug)).fetchone()
+                    active=c.execute("SELECT q.id,q.status,q.challenge,q.proof,q.role,q.decision_note,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.member_id=%s AND q.place=%s AND q.status IN ('pending','approved')",(m['id'],slug)).fetchone()
                     previous=c.execute("SELECT status,updated FROM owner_claims WHERE member_id=%s AND place=%s AND status NOT IN ('pending','approved') ORDER BY updated DESC LIMIT 20",(m['id'],slug)).fetchall()
                     proposals=c.execute("SELECT p.kind,p.body,p.status FROM owner_proposals p JOIN owner_claims q ON q.id=p.claim_id WHERE q.member_id=%s AND q.place=%s ORDER BY p.created DESC LIMIT 100",(m['id'],slug)).fetchall()
+            info_request=''
+            if active and active['status']=='pending' and str(active.get('decision_note','')).startswith('INFO_REQUEST: '):
+                info_request=active['decision_note'][len('INFO_REQUEST: '):]
             show_receipt=False
-            if m and active and active['status']=='pending' and request.method=='GET' and not error:
+            if m and active and active['status']=='pending' and request.method=='GET' and not error and not info_request:
                 receipt_id=str(active['id'])
                 seen=session.get('owner_receipts_seen',[])
                 if not isinstance(seen,list):seen=[]
                 if receipt_id not in seen:
                     session['owner_receipts_seen']=(seen+[receipt_id])[-20:]
                     show_receipt=True
-            return private(render_template_string(HTML,receipt=RECEIPT_COPY[lang],show_receipt=show_receipt,lang=lang,t=t,f=FORM_COPY[lang],role_labels=dict(zip(ROLE_CODES,FORM_COPY[lang]['roles'])),draft=draft or {},public=PUBLIC,home=HOME[lang],slug=slug,workspace_label={"fr":"Ouvrir mon espace professionnel","en":"Open my business workspace","ar":"فتح فضاء المهنيين","es":"Abrir mi espacio profesional"}[lang],style=CLAIM_STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=PUBLIC+{"fr":"/compte/entreprises/","en":"/en/account/businesses/","ar":"/ar/hisabi/moassasati/","es":"/es/cuenta/negocios/"}[lang]+("?"+urlencode({"claim":slug,"return":path}) if not m else ""),account_help={"fr":"Accédez à votre espace professionnel pour déposer et suivre votre demande.","en":"Sign in to your business workspace to submit and track your request.","ar":"سجّل الدخول إلى فضاء المهنيين لتقديم طلبك ومتابعته.","es":"Accede a tu espacio profesional para presentar y consultar tu solicitud."}[lang],account_label={"fr":"Se connecter ou créer un compte","en":"Sign in or create an account","ar":"تسجيل الدخول أو إنشاء حساب","es":"Iniciar sesión o crear una cuenta"}[lang],m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
+            return private(render_template_string(HTML,receipt=RECEIPT_COPY[lang],faq=FAQ_COPY[lang],info_request=info_request,info_label={'fr':'Informations complémentaires requises','en':'Additional information required','ar':'معلومات إضافية مطلوبة','es':'Información adicional requerida'}[lang],show_receipt=show_receipt,lang=lang,t=t,f=FORM_COPY[lang],role_labels=dict(zip(ROLE_CODES,FORM_COPY[lang]['roles'])),draft=draft or {},public=PUBLIC,home=HOME[lang],slug=slug,workspace_label={"fr":"Ouvrir mon espace professionnel","en":"Open my business workspace","ar":"فتح فضاء المهنيين","es":"Abrir mi espacio profesional"}[lang],style=CLAIM_STYLE,name=places[slug],csrf=csrf(),back=public+path,account_path=PUBLIC+{"fr":"/compte/entreprises/","en":"/en/account/businesses/","ar":"/ar/hisabi/moassasati/","es":"/es/cuenta/negocios/"}[lang]+("?"+urlencode({"claim":slug,"return":path}) if not m else ""),account_help={"fr":"Accédez à votre espace professionnel pour déposer et suivre votre demande.","en":"Sign in to your business workspace to submit and track your request.","ar":"سجّل الدخول إلى فضاء المهنيين لتقديم طلبك ومتابعته.","es":"Accede a tu espacio profesional para presentar y consultar tu solicitud."}[lang],account_label={"fr":"Se connecter ou créer un compte","en":"Sign in or create an account","ar":"تسجيل الدخول أو إنشاء حساب","es":"Iniciar sesión o crear una cuenta"}[lang],m=m,enabled=enabled,mode=mode,active=active,previous=previous,proposals=proposals,kinds=KINDS,kind_labels=dict(zip(KINDS,t['kinds'])),status_labels=dict(zip(STATUS,t['statuses'])),error=error),code)
         if request.method=='GET':return page()
         guard()
         if not m:abort(401)
@@ -431,7 +812,7 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
                             website=claim_link(request.form.get('website',links['website']))
                             business_page=claim_link(request.form.get('business_page',links['business_page']))
                     except InvalidClaim:return page(FORM_COPY[lang]['invalid'],400,draft)
-                    c.execute("UPDATE owner_claims SET proof=%s,updated=now() WHERE id=%s",(proof,ident))
+                    c.execute("UPDATE owner_claims SET proof=%s,decision_note=CASE WHEN decision_note LIKE 'INFO_REQUEST: %%' THEN '' ELSE decision_note END,updated=now() WHERE id=%s",(proof,ident))
                     if links:c.execute("UPDATE owner_claim_details SET website=%s,business_page=%s WHERE claim_id=%s",(website,business_page,ident))
                 elif action=='withdraw':
                     if request.form.get('confirm')!='yes':abort(400)
@@ -452,7 +833,7 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
         if not is_moderator():abort(403)
         if request.method=='GET':
             with db() as c:
-                pending=c.execute("SELECT q.id,q.place,q.member_id,q.role,q.contact,q.proof,q.challenge,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.status='pending' ORDER BY q.created LIMIT 200").fetchall()
+                pending=c.execute("SELECT q.id,q.place,q.member_id,q.role,q.contact,q.proof,q.challenge,q.decision_note,d.first_name,d.last_name,d.role_code,d.role_detail,d.email,d.phone,d.website,d.business_page FROM owner_claims q LEFT JOIN owner_claim_details d ON d.claim_id=q.id WHERE q.status='pending' ORDER BY q.created LIMIT 200").fetchall()
                 approved=c.execute("SELECT id,place,member_id,decision_note FROM owner_claims WHERE status='approved' ORDER BY updated DESC LIMIT 500").fetchall()
                 taken={r['place'] for r in c.execute("SELECT place FROM owner_claims WHERE status='approved'").fetchall()}
                 proposals=c.execute("SELECT p.id,p.kind,p.body,p.status,q.place FROM owner_proposals p JOIN owner_claims q ON q.id=p.claim_id WHERE p.status IN ('pending','accepted') AND q.status='approved' ORDER BY p.created LIMIT 200").fetchall()
@@ -468,14 +849,25 @@ def install(app, db, places, csrf, rate, member, is_moderator, site, enabled, mo
                 if not row:abort(404)
                 if status=='approved':
                     method=request.form.get('method')
-                    if row['status']!='pending' or method not in ('official_web_challenge','official_contact') or request.form.get('verified')!='yes' or len(note)<15:abort(400)
+                    if row['status']!='pending' or method not in ('official_web_challenge','official_contact') or request.form.get('verified')!='yes' or request.form.get('source_checked')!='yes' or request.form.get('authority_checked')!='yes' or not 40<=len(note)<=500:abort(400)
+                    try:source=claim_link(request.form.get('verification_source',''))
+                    except InvalidClaim:abort(400)
+                    if not source or len(source)>400:abort(400)
                     if row['place'] not in places:abort(409)
                     claimant=c.execute('SELECT verified FROM member WHERE id=%s',(row['member_id'],)).fetchone()
                     if not claimant or not claimant['verified']:abort(409)
                     if c.execute("SELECT id FROM owner_claims WHERE place=%s AND status='approved'",(row['place'],)).fetchone():abort(409)
-                    note=method+': '+note
+                    note=method+' | Independently identified source: '+source+' | '+note
+                elif status=='request_info':
+                    if row['status']!='pending':abort(409)
+                    try:message=claim_text(request.form.get('applicant_message',''),15,800,True)
+                    except InvalidClaim:abort(400)
+                    c.execute("UPDATE owner_claims SET decision_note=%s,updated=now() WHERE id=%s",('INFO_REQUEST: '+message,int(ident)))
+                    c.execute("INSERT INTO moderation_audit(target,kind,status) VALUES(%s,%s,%s)",(ident,'owner_claim_info_requested','pending'))
+                    return redirect('/moderation/owners',303)
                 elif status=='rejected':
                     if row['status']!='pending':abort(409)
+                    if len(note)<15:abort(400)
                 elif status=='revoked':
                     if row['status']!='approved' or len(note)<10:abort(400)
                     c.execute("UPDATE owner_proposals SET status='withdrawn',updated=now() WHERE claim_id=%s AND status IN ('pending','accepted')",(int(ident),))
