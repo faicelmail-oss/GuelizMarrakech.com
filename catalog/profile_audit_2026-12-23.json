@@ -6835,6 +6835,73 @@
       "gaps": [
         "No first-party hour schedule, store inventory or services guarantees."
       ]
+    },
+    {
+      "name": "APIA Marrakech Guéliz",
+      "slug": "apia-marrakech-gueliz",
+      "sourceUrls": [
+        "https://apia.ma/pages/magasins",
+        "https://apia.ma/",
+        "https://apia.ma/pages/qui-sommes-nous-1",
+        "https://marocindex.com/marrakech/parfumerie-et-cosmetiques/apia-marrakech-100-bio-argan-oil-huile-d-argan-bio-100",
+        "https://www.waze.com/fr/live-map/directions/ma/mraksh-aasfy/mraksh/apia-marrakech-%28-100percent-bio-argan-oil%2C-huile-dargan-bio-100percent-%29?to=place.ChIJaYf5qJDurw0RgZOWTQ0jfnM",
+        "https://www.petitfute.com/v48159-marrakech/c1074-beaute-bien-etre/c448-cosmetiques/1697443-apia.html"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-28",
+      "gaps": [
+        "Official hours differ from Waze/Petit Futé; omit hours rather than claim certainty. No inventory or health-related product claims."
+      ]
+    },
+    {
+      "name": "inwi Guéliz Acima",
+      "slug": "inwi-gueliz-acima",
+      "sourceUrls": [
+        "https://inwi.ma/fr/inwi-wafasalaf/agences",
+        "https://inwi.ma/fr/particuliers/assistance/nos-agences",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/boutique-inwi?to=place.ChIJ70Yy8pDurw0R93L3G-zsXjM",
+        "https://mapstr.com/place/EDWNiZg3Kjg",
+        "https://www.telecontact.ma/annonceur/inwi-ag-marrakech-gueliz/3260655/marrakech.php",
+        "https://inwi.ma/fr/portabilite",
+        "https://inwi.ma/fr/identification-ligne",
+        "https://inwi.ma/fr/nous-contacter"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-28",
+      "gaps": [
+        "Official general branch hours corroborated by Waze branch. No branch-specific availability or direct phone verified; no financing terms or eligibility promises."
+      ]
+    },
+    {
+      "name": "Showroom Bosch Home Marrakech",
+      "slug": "showroom-bosch-home-marrakech",
+      "sourceUrls": [
+        "https://www.bosch-home.ma/experience-bosch/nos-magasins",
+        "https://www.bosch-home.ma/ou-acheter",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/showroom-bosch-electromenagers-marrakech?to=place.ChIJNX6CLJLurw0R3-GwvVXdet8",
+        "https://ma.near-place.com/showroom-bosch-home-marrakech-182-boulevard-abdelkrim-al-khattabi-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-28",
+      "gaps": [
+        "Official branch current hours used; other listings differ. No repair dropoff, model availability, demonstration or installation guarantees."
+      ]
+    },
+    {
+      "name": "Samsung Brandshop Marrakech Plaza",
+      "slug": "samsung-brandshop-marrakech-plaza",
+      "sourceUrls": [
+        "https://bluestore.ma/magasins",
+        "https://www.samsung.com/n_africa/support/apps-services/o-se-trouve-le-magasin-de-vente-au-dtail-samsung-le-plus-proche-au-maroc/",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakesh-safi/marrakesh/samsung-experience-store-plazza?to=place.ChIJ-SO2eJ_vrw0RHRZEN-YAB2M",
+        "https://bluestore.ma/",
+        "https://bluestore.ma/commande"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-28",
+      "gaps": [
+        "Samsung corporate hours predate current Waze schedule; omit pending resolution. Immeuble B from current Bluestore store locator (older checkout page conflicts). No repair authorization or stock claims."
+      ]
     }
   ]
 }
