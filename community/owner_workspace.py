@@ -5,7 +5,8 @@ requests to submitted links. Keep owner_claims status authoritative.
 import json,re,secrets,ipaddress
 from datetime import date
 from urllib.parse import urlsplit,urlencode
-from flask import abort,request,jsonify,render_template_string
+from flask import abort,request,jsonify,render_template_string,redirect
+from owner_notifications import PREF, OPTIONS
 from photo_storage import optimize,store_business,PhotoError
 from private_business_demo import SLUG as DEMO_SLUG, preview as demo_preview, active as demo_active
 
@@ -272,12 +273,25 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         except PhotoError as e:return fail(e.code,e.status)
         return private_json({'ok':True,'status':'pending','count':len(images)},201)
 
-    @app.get('/owner/workspace')
+    @app.route('/owner/workspace',methods=['GET','POST'])
     def owner_workspace_page():
         lang=locale();t=COPY[lang];m=current_member()
         own,claims=list_for(m,lang) if m else ([],[])
         selected=request.args.get('place','')
+        if request.method=='POST':
+            if not m or not selected or selected not in {x['slug'] for x in own}:abort(403)
+            if request.headers.get('Origin') not in {BACKEND,site} or not secrets.compare_digest(request.form.get('csrf',''),csrf()):abort(403)
+            choice=request.form.get('communication_lang')
+            if choice not in LANGS:abort(400)
+            if not rate('owner-write:'+str(m['id']),20):abort(429)
+            with db() as c:
+                c.execute('SELECT pg_advisory_xact_lock(903783)')
+                claim=approved_owner(c,m['id'],selected,lock=True)
+                if not claim:abort(403)
+                c.execute('UPDATE owner_claims SET communication_lang=%s WHERE id=%s',(choice,claim['id']))
+            return redirect(workspace_url(selected,lang)+'&pref=saved',303)
         detail=None
+        preferred=lang
         if own:
             if selected and selected not in {x['slug'] for x in own}:abort(403)
             selected=selected or own[0]['slug']
@@ -286,12 +300,13 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
                 claim=approved_owner(c,m['id'],selected)
                 if not claim:abort(403)
                 detail=detail_for(c,claim,selected,lang)
+                preferred=c.execute("SELECT COALESCE(communication_lang,lang) lang FROM owner_claims WHERE id=%s",(claim['id'],)).fetchone()['lang']
         elif selected and m and selected not in {x['slug'] for x in claims}:abort(403)
         contact=dict(zip(('address','phone','email'),t['contact']))
         links=dict(zip(('website','menu','instagram','whatsapp','booking'),t['links']))
         labels=dict(zip(KINDS,t['kinds']))
         fields={**contact,**links,'hours':labels['hours'],'services':labels['services']}
-        page=render_template_string(HTML,lang=lang,t=t,engagement=ENGAGEMENT[lang],pub_label=PUB_LABEL[lang],photocopy=PHOTO_COPY[lang],public=public,home=HOME[lang],account=ACCOUNT[lang],business_account=BUSINESS_ACCOUNT[lang],csrf=csrf(),m=m,own=own,claims=claims,selected=selected,detail=detail,fields=fields,kind_labels=labels,status_labels=dict(zip(STATUS,t['status'])),contact=contact,links=links,kinds=KINDS,days=DAYS,lang_options=zip(LANGS,('Français','English','العربية','Español')),day_labels=dict(zip(DAYS,t['days'])),modes=dict(zip(('open','closed','unknown','24h'),t['modes'])),enabled=enabled)
+        page=render_template_string(HTML,lang=lang,t=t,pref=PREF[lang],language_options=OPTIONS,preferred=preferred,pref_saved=request.args.get("pref")=="saved",engagement=ENGAGEMENT[lang],pub_label=PUB_LABEL[lang],photocopy=PHOTO_COPY[lang],public=public,home=HOME[lang],account=ACCOUNT[lang],business_account=BUSINESS_ACCOUNT[lang],csrf=csrf(),m=m,own=own,claims=claims,selected=selected,detail=detail,fields=fields,kind_labels=labels,status_labels=dict(zip(STATUS,t['status'])),contact=contact,links=links,kinds=KINDS,days=DAYS,lang_options=zip(LANGS,('Français','English','العربية','Español')),day_labels=dict(zip(DAYS,t['days'])),modes=dict(zip(('open','closed','unknown','24h'),t['modes'])),enabled=enabled)
         return page,200,{'Cache-Control':'no-store, private','X-Robots-Tag':'noindex,nofollow','Referrer-Policy':'same-origin'}
 
 HTML=r"""<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head>
@@ -337,6 +352,7 @@ html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-famil
 {% if claims %}<h2>{{t.requests}}</h2>{% for c in claims %}<div class="ow-claim"><a href="{{c.manage_url}}">{{c.name}}</a><span class="ow-status {{c.status}}">{{status_labels[c.status]}}</span></div>{% endfor %}{% endif %}
 <p class="ow-note"><a class="ow-textlink" href="{{public}}{{business_account}}">{{t.businesses}}</a></p></aside>
 <div class="ow-content">{% if detail %}<header><h2>{{detail.business.name}}</h2><a class="ow-textlink" href="{{detail.business.profile_url}}">{{t.view}}</a></header>
+<section class="ow-block"><h2>{{pref[4]}}</h2><form method="post" class="ow-form"><input type="hidden" name="csrf" value="{{csrf}}"><label>{{pref[0]}}<select name="communication_lang" required>{% for k,label in language_options %}<option value="{{k}}" {% if k==preferred %}selected{% endif %}>{{label}}</option>{% endfor %}</select></label><p class="ow-note">{{pref[1]}}</p>{% if pref_saved %}<p role="status">{{pref[3]}}</p>{% endif %}<button class="ow-button" type="submit">{{pref[2]}}</button></form></section>
 <nav class="ow-engagement" aria-label="{{engagement[0]}} / {{engagement[1]}}"><a href="/owner/engagement?lang={{lang}}&amp;place={{selected}}&amp;tab=reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16v12H9l-5 4V5ZM8 9h8M8 13h5"/></svg><span><strong>{{engagement[0]}}</strong><small>{{engagement[2]}}</small></span></a><a href="/owner/engagement?lang={{lang}}&amp;place={{selected}}&amp;tab=questions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.8c-1 .4-1 1-1 2.2M12 17v.1"/></svg><span><strong>{{engagement[1]}}</strong><small>{{engagement[3]}}</small></span></a></nav>
 <section class="ow-block"><h2>{{pub_label[0]}}</h2><p class="ow-note">{{pub_label[1]}}</p><a class="ow-button" href="/owner/publications?lang={{lang}}&amp;place={{selected}}">{{pub_label[0]}}</a></section><section class="ow-block"><h2>{{photocopy[0]}}</h2><p class="ow-note">{{photocopy[1]}}</p>
 {% if enabled %}<form id="ow-photos" class="ow-form" data-photo-upload data-token="{{csrf}}" data-success="{{photocopy[5]}}" data-error="{{photocopy[6]}}" action="/api/owner/businesses/{{selected}}/photos" method="post" enctype="multipart/form-data"><label>{{photocopy[0]}}<input type="file" name="photos" accept="image/*" multiple required></label><label><input type="checkbox" name="rights" value="yes" required>{{photocopy[2]}}</label><button class="ow-button" type="submit">{{photocopy[3]}}</button><p class="photo-upload-message" role="status"></p></form>{% endif %}
@@ -369,3 +385,4 @@ f.addEventListener('submit',async e=>{e.preventDefault();const button=f.querySel
 })();
 </script>{% endif %}
 <script defer src="/assets/photo-upload.js?v=1"></script></body></html>"""
+

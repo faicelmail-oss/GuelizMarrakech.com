@@ -59,6 +59,7 @@ from review_details import SCHEMA as REVIEW_DETAILS_SCHEMA, payload as review_pa
 from provider_auth import SCHEMA as PROVIDER_SCHEMA, enabled_methods, install as install_provider_auth
 from owner_review_replies import SCHEMA as OWNER_REVIEW_REPLY_SCHEMA, install as install_owner_review_replies, public_replies, member_replies
 from owner_claim import SCHEMA as OWNER_SCHEMA, install as install_owner_claims
+from owner_notifications import SCHEMA as OWNER_NOTIFICATION_SCHEMA, install_worker as install_owner_notification_worker
 from photo_storage import SCHEMA as PHOTO_ATTRIBUTION_SCHEMA, optimize as optimize_photo, ensure_budget as photo_budget, store_business, PhotoError, PUBLIC_PHOTO_CONDITION
 from photo_orientation import SCHEMA as PHOTO_ORIENTATION_SCHEMA, MODEL_VERSION as ORIENTATION_VERSION, isolated_hint, confirmed_angle
 from owner_workspace import SCHEMA as OWNER_WORKSPACE_SCHEMA, install as install_owner_workspace
@@ -79,6 +80,7 @@ with db() as c:
  c.execute(REVIEW_PHOTOS_SCHEMA)
  c.execute(PROVIDER_SCHEMA)
  c.execute(OWNER_SCHEMA)
+ c.execute(OWNER_NOTIFICATION_SCHEMA)
  c.execute(PHOTO_ATTRIBUTION_SCHEMA)
  c.execute(PHOTO_ORIENTATION_SCHEMA)
  c.execute(OWNER_REVIEW_REPLY_SCHEMA)
@@ -520,7 +522,8 @@ def mod_photo(pid):
 
 # Owner verification and private, moderated owner proposals.
 install_member_contributions(app, db, protected, fail, rate, PLACES)
-install_owner_claims(app, db, PLACES, csrf, rate, member, is_moderator, SITE, REGISTRATION, MODE)
+install_owner_claims(app, db, PLACES, csrf, rate, member, is_moderator, SITE, REGISTRATION, MODE, EMAIL_FROM)
+install_owner_notification_worker(app, db, PLACES, EMAIL_KEY, EMAIL_FROM)
 install_owner_workspace(app, db, PLACES,
     {**{slug(x['name']):x for x in json.loads((ROOT/'catalog/establishments.json').read_text())},DEMO_SLUG:DEMO_RECORD},
     csrf, rate, member, SITE, REGISTRATION)
@@ -606,4 +609,5 @@ def administration_presentation(response):
   # moderation page and form action instead of breaking access.
   app.logger.exception('Administration presentation template failed')
  return response
+
 
