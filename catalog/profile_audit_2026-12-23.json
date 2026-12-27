@@ -4037,12 +4037,14 @@
         "https://m-avenue.ma/en/shopping-lifestyle/atelier-44/",
         "https://m-avenue.ma/en/plan/",
         "https://www.golfdumaroc.com/bien-%C3%AAtre/nouvelle-adresse-pour-l-atelier-44-marrakech.html",
-        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech"
+        "https://visitmarrakech.com/en/shopping/m-avenue-marrakech",
+        "https://www.atelier44-marrakech.com/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "No verified direct branch phone, opening hours, product inventory or appointments."
+        "No verified direct branch phone, opening hours, product inventory or appointments.",
+        "Official brand confirms both outlets and womenswear/accessories; M Avenue confirms skincare and advice. No store-level stock, hours or precise brand inventory inferred."
       ]
     },
     {
@@ -4053,12 +4055,15 @@
         "https://arihmarrakechsafi.com/hotel/le-meridien-nfis/",
         "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/rooms/",
         "https://www.marriott.com/fr/hotels/rakmd-le-meridien-nfis/experiences/",
-        "https://api.openstreetmap.org/api/0.6/node/1634467260.json"
+        "https://api.openstreetmap.org/api/0.6/node/1634467260.json",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/dining/",
+        "https://www.marriott.com/fr/hotels/rakmd-le-meridien-nfis/rooms/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Classification five stars in operator site and regional hotel association. No assumed rates, access for non-guests or government certificate; accessibility caveat included."
+        "Classification five stars in operator site and regional hotel association. No assumed rates, access for non-guests or government certificate; accessibility caveat included.",
+        "French and English accessibility pages differ (French lists no accessible rooms, general property lists accessible facilities); no guarantee, direct contact. Four dining outlets plus bar. Avoid rates."
       ]
     },
     {
@@ -4074,9 +4079,10 @@
         "https://api.openstreetmap.org/api/0.6/node/954684004.json"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Four-star classification corroborated by ARIH and hotel. No expired day-pass price; no capacity inferred from room bed count. Operator phone used; other number listed by association."
+        "Four-star classification corroborated by ARIH and hotel. No expired day-pass price; no capacity inferred from room bed count. Operator phone used; other number listed by association.",
+        "Official room counts/configurations and meeting maximum 150, no claims day pass or availability."
       ]
     },
     {
@@ -4092,9 +4098,10 @@
         "https://api.openstreetmap.org/api/0.6/node/14071646901.json"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "ARIH explicitly identifies maison d'hôtes; no hotel star classification, room count or public pool access assumed. Official site's unrelated directions link to a different region excluded; internal official business coordinates agree with OSM named point."
+        "ARIH explicitly identifies maison d'hôtes; no hotel star classification, room count or public pool access assumed. Official site's unrelated directions link to a different region excluded; internal official business coordinates agree with OSM named point.",
+        "Guesthouse category based on regional association. No exact rates, course duration or guarantee of availability."
       ]
     },
     {
@@ -4108,9 +4115,10 @@
         "https://mapcarta.com/32115142"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "ARIH lists four-star classification, same reservation number as operator. No rates, day-pass availability, public spa access or airport-transfer prices inferred."
+        "ARIH lists four-star classification, same reservation number as operator. No rates, day-pass availability, public spa access or airport-transfer prices inferred.",
+        "Operator lists four accommodation sizes/capacity, spa, dining and reservation hours. Existing Marhaba capacity based on prior operator meeting source; no rates or room availability guarantees."
       ]
     },
     {
@@ -4122,12 +4130,15 @@
         "https://www.fourseasons.com/marrakech/services-and-amenities/",
         "https://www.fourseasons.com/marrakech/services-and-amenities/family/",
         "https://www.fourseasons.com/marrakech/meetings-and-events/meetings/",
-        "https://api.openstreetmap.org/api/0.6/way/253315643/full.json"
+        "https://api.openstreetmap.org/api/0.6/way/253315643/full.json",
+        "https://www.fourseasons.com/marrakech/dining/",
+        "https://www.fourseasons.com/marrakech/meetings-and-events/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Five-star classification advertised by Four Seasons; no independent government certificate, current room count, public pool access or general prices inferred."
+        "Five-star classification advertised by Four Seasons; no independent government certificate, current room count, public pool access or general prices inferred.",
+        "Current dining page includes Zest and updated Inara; no visitor pool access guarantee, prices, or transit times. Preserve room/family verified details."
       ]
     },
     {
@@ -4140,9 +4151,10 @@
         "https://api.openstreetmap.org/api/0.6/way/320221167/full.json"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "ARIH four-star; official GPS, accessible room count and shuttle conditions. No guessed public pool access, room rates or exact occupancy."
+        "ARIH four-star; official GPS, accessible room count and shuttle conditions. No guessed public pool access, room rates or exact occupancy.",
+        "Accor confirms 27 m² superior max 3, 112 rooms, five connecting, one mobility-adapted room, breakfast 8–11 and languages. Room-level accessibility labels broad; confirm specific needs."
       ]
     },
     {
@@ -4153,12 +4165,17 @@
         "https://arihmarrakechsafi.com/hotel/el-andalous/",
         "https://www.elandalous-marrakech.com/en/hotel-services/",
         "https://secure2.e-gdscloud.com/elandalousloungespahotel/shoppingcart/hoteldetails.aspx?hotelid=15",
-        "https://api.openstreetmap.org/api/0.6/way/324752496/full.json"
+        "https://api.openstreetmap.org/api/0.6/way/324752496/full.json",
+        "https://www.elandalous-marrakech.com/chambres/",
+        "https://www.elandalous-marrakech.com/hotel-services/",
+        "https://www.elandalous-marrakech.com/conferences/",
+        "https://www.elandalous-marrakech.com/mariage/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Four-star ARIH. Operator schedules may vary; no promise of non-resident access. Official named map link verified against footprint; exact hotel entrance not surveyed."
+        "Four-star ARIH. Operator schedules may vary; no promise of non-resident access. Official named map link verified against footprint; exact hotel entrance not surveyed.",
+        "Operator distinguishes wedding capacity 500 from conference up to 600; layout matters. No prices or promotion. Existing family amenities preserved."
       ]
     },
     {
@@ -4170,12 +4187,14 @@
         "https://www.hotelmeriem-marrakech.com/EN/contact-and-map.html",
         "https://www.hotelmeriem-marrakech.com/EN/services.html",
         "https://www.hotelmeriem-marrakech.com/EN/rooms.html",
-        "https://api.openstreetmap.org/api/0.6/node/13360558793.json"
+        "https://api.openstreetmap.org/api/0.6/node/13360558793.json",
+        "https://www.hotelmeriem-marrakech.com/chambres.html"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Regional hotel association lists Meriem among 4-star hotels; operator rooms page contradicts number of suites (7/8), omit precise count; parking conditions conflict, no free parking claim; avoid stale offer."
+        "Regional hotel association lists Meriem among 4-star hotels; operator rooms page contradicts number of suites (7/8), omit precise count; parking conditions conflict, no free parking claim; avoid stale offer.",
+        "Operator categories double, triple, quadruple, suite. Different room suite counts between pages; omit inventory count. Parking contradictory; confirm directly."
       ]
     },
     {
@@ -4187,9 +4206,10 @@
         "https://arihmarrakechsafi.com/hotel/novotel-marrakech/"
       ],
       "status": "audited",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "gaps": [
-        "Official Accor restaurant listing confirms international menus and hours. Shared hotel property map point, no prices or menu specifics inferred. No mixing with separate lounge bar."
+        "Official Accor restaurant listing confirms international menus and hours. Shared hotel property map point, no prices or menu specifics inferred. No mixing with separate lounge bar.",
+        "Existing profile distinguishes restaurant and lounge bar, published hours and menus; no new verified specific regular menu evidence. Hold without padding."
       ]
     },
     {

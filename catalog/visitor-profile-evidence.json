@@ -2397,6 +2397,100 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "Lunch advertised as coming soon, no confirmed lunch. Opening time 18/19 conflicts. No exact group floor capacities beyond official garden/rooftop, no copied template prices or menu."
+    },
+    "bazzart-restaurant-marrakech": {
+      "sources": [
+        "https://all.accor.com/hotel/6218/index.en.shtml",
+        "https://all.accor.com/hotel/6218/index.fr.shtml"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Existing profile distinguishes restaurant and lounge bar, published hours and menus; no new verified specific regular menu evidence. Hold without padding.",
+      "qualityEvidenceLimited": true
+    },
+    "hotel-meriem": {
+      "sources": [
+        "https://www.hotelmeriem-marrakech.com/EN/hotel.html",
+        "https://www.hotelmeriem-marrakech.com/EN/rooms.html",
+        "https://www.hotelmeriem-marrakech.com/EN/services.html",
+        "https://www.hotelmeriem-marrakech.com/chambres.html"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator categories double, triple, quadruple, suite. Different room suite counts between pages; omit inventory count. Parking contradictory; confirm directly."
+    },
+    "hotel-el-andalous-lounge-spa": {
+      "sources": [
+        "https://www.elandalous-marrakech.com/",
+        "https://www.elandalous-marrakech.com/chambres/",
+        "https://www.elandalous-marrakech.com/hotel-services/",
+        "https://www.elandalous-marrakech.com/conferences/",
+        "https://www.elandalous-marrakech.com/mariage/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator distinguishes wedding capacity 500 from conference up to 600; layout matters. No prices or promotion. Existing family amenities preserved."
+    },
+    "novotel-marrakech-hivernage": {
+      "sources": [
+        "https://all.accor.com/hotel/6218/index.en.shtml",
+        "https://all.accor.com/hotel/6218/index.fr.shtml"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Accor confirms 27 m² superior max 3, 112 rooms, five connecting, one mobility-adapted room, breakfast 8–11 and languages. Room-level accessibility labels broad; confirm specific needs."
+    },
+    "four-seasons-resort-marrakech": {
+      "sources": [
+        "https://www.fourseasons.com/marrakech/accommodations/",
+        "https://www.fourseasons.com/marrakech/services-and-amenities/family/",
+        "https://www.fourseasons.com/marrakech/services-and-amenities/",
+        "https://www.fourseasons.com/marrakech/dining/",
+        "https://www.fourseasons.com/marrakech/meetings-and-events/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Current dining page includes Zest and updated Inara; no visitor pool access guarantee, prices, or transit times. Preserve room/family verified details."
+    },
+    "dellarosa-boutique-hotel-spa": {
+      "sources": [
+        "https://www.dellarosa-marrakech.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Operator lists four accommodation sizes/capacity, spa, dining and reservation hours. Existing Marhaba capacity based on prior operator meeting source; no rates or room availability guarantees."
+    },
+    "dar-rhizlane": {
+      "sources": [
+        "https://www.dar-rhizlane.com/en",
+        "https://www.dar-rhizlane.com/en/hebergement",
+        "https://www.dar-rhizlane.com/en/cookingclasses"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Guesthouse category based on regional association. No exact rates, course duration or guarantee of availability."
+    },
+    "kennedy-hospitality-resort-marrakech": {
+      "sources": [
+        "https://www.kennedyhospitalityresort.com/en/",
+        "https://www.kennedyhospitalityresort.com/en/rooms",
+        "https://www.kennedyhospitalityresort.com/en/rooms/bungalow",
+        "https://www.kennedyhospitalityresort.com/en/meetings",
+        "https://www.kennedyhospitalityresort.com/en/spa"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official room counts/configurations and meeting maximum 150, no claims day pass or availability."
+    },
+    "le-meridien-nfis-marrakech": {
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/dining/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/rooms/",
+        "https://www.marriott.com/fr/hotels/rakmd-le-meridien-nfis/rooms/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "French and English accessibility pages differ (French lists no accessible rooms, general property lists accessible facilities); no guarantee, direct contact. Four dining outlets plus bar. Avoid rates."
+    },
+    "atelier-44-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/shopping-lifestyle/atelier-44/",
+        "https://www.atelier44-marrakech.com/"
+      ],
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official brand confirms both outlets and womenswear/accessories; M Avenue confirms skincare and advice. No store-level stock, hours or precise brand inventory inferred."
     }
   }
 }

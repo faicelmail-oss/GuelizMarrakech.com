@@ -13671,14 +13671,83 @@
         "El marcador corresponde a M Avenue; consulta el plano oficial para localizar la entrada exacta."
       ]
     ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Atelier 44 est un concept store de M Avenue qui associe l’univers de la mode et le conseil beauté. La fiche officielle du centre présente une sélection de produits de soin de la peau",
-      "Atelier 44 is a concept store at M Avenue combining fashion with beauty advice. The mall's official directory describes a curated skincare selection and personal advice; local report",
-      "أتيليه 44 متجر مفاهيم في إم أفنيو يجمع الموضة والاستشارة في مجال الجمال. يصف دليل المجمع مجموعة مختارة من منتجات العناية بالبشرة والإرشاد الشخصي، كما وثقت الصحافة المحلية افتتاح هذا ",
-      "Atelier 44 es una tienda conceptual de M Avenue que combina moda y asesoramiento de belleza. El directorio oficial del centro describe una selección de productos de cuidado facial y "
+      "Atelier 44 est un concept store de M Avenue fondé par Ouafae Berdi et Meriem. Il réunit le vestiaire féminin de créateurs marocains, des accessoires et un…",
+      "Atelier 44 is a concept store at M Avenue founded by Ouafae Berdi and Meriem. It brings together women’s fashion by Moroccan designers, accessories and…",
+      "أتيلييه 44 متجر مفاهيم في إم أفنيو أسسته وفاء بردي ومريم. يجمع أزياء نسائية لمصممين مغاربة وإكسسوارات وعالم الجمال؛ هذا الفرع منفصل عن العنوان الأصلي…",
+      "Atelier 44 es una tienda conceptual en M Avenue fundada por Ouafae Berdi y Meriem. Reúne moda femenina de diseñadores marroquíes, accesorios y belleza;…"
     ],
-    "reference": "https://m-avenue.ma/en/plan/"
+    "reference": "https://m-avenue.ma/en/plan/",
+    "editorialProfile": {
+      "about": [
+        "Atelier 44 est un concept store de M Avenue fondé par Ouafae Berdi et Meriem. Il réunit le vestiaire féminin de créateurs marocains, des accessoires et un univers de beauté ; cette boutique est distincte de l’adresse historique de la rue Tarik Ibn Ziad.",
+        "Atelier 44 is a concept store at M Avenue founded by Ouafae Berdi and Meriem. It brings together women’s fashion by Moroccan designers, accessories and beauty, and is separate from the original Rue Tarik Ibn Ziad address.",
+        "أتيلييه 44 متجر مفاهيم في إم أفنيو أسسته وفاء بردي ومريم. يجمع أزياء نسائية لمصممين مغاربة وإكسسوارات وعالم الجمال؛ هذا الفرع منفصل عن العنوان الأصلي بزنقة طارق بن زياد.",
+        "Atelier 44 es una tienda conceptual en M Avenue fundada por Ouafae Berdi y Meriem. Reúne moda femenina de diseñadores marroquíes, accesorios y belleza; este local es distinto de la dirección original de calle Tarik Ibn Ziad."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Mode, accessoires et beauté",
+            "Fashion, accessories and beauty",
+            "الأزياء والإكسسوارات والجمال",
+            "Moda, accesorios y belleza"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Mode marocaine contemporaine",
+                "Contemporary Moroccan fashion",
+                "أزياء مغربية معاصرة",
+                "Moda marroquí contemporánea"
+              ],
+              "text": [
+                "La sélection Atelier 44 réunit notamment caftans revisités, vêtements de créateurs et pièces aux détails brodés. Les collections évoluent d’une saison à l’autre ; la disponibilité dépend du magasin.",
+                "Atelier 44's selection includes contemporary caftans, designer clothing and pieces with embroidered details. Collections change seasonally; availability depends on the store.",
+                "تضم اختيارات أتيلييه 44 قفاطين معاصرة وملابس مصممين وقطعًا بتفاصيل مطرزة. تتغير التشكيلات موسميًا؛ التوافر حسب المتجر.",
+                "La selección de Atelier 44 incluye caftanes contemporáneos, ropa de diseñadores y prendas con bordados. Las colecciones cambian por temporada; la disponibilidad depende de la tienda."
+              ]
+            },
+            {
+              "title": [
+                "Accessoires",
+                "Accessories",
+                "الإكسسوارات",
+                "Accesorios"
+              ],
+              "text": [
+                "Sacs, pochettes et bijoux accompagnent le vestiaire, avec une sélection attentive aux matières et au travail des artisans.",
+                "Bags, clutches and jewelry complement the clothing selection, with a focus on fabrics and artisan craftsmanship.",
+                "تكمل الحقائب والمحافظ والحلي تشكيلة الملابس مع الاهتمام بالخامات وعمل الحرفيين.",
+                "Bolsos, carteras de mano y joyas complementan la ropa, con atención a los materiales y al trabajo artesanal."
+              ]
+            },
+            {
+              "title": [
+                "Beauté",
+                "Beauty",
+                "الجمال",
+                "Belleza"
+              ],
+              "text": [
+                "Le centre M Avenue présente ce magasin comme un espace de conseil en beauté et de soins de la peau, avec une sélection de produits spécialisés. Les prestations exactes de ce point de vente sont à confirmer.",
+                "M Avenue describes this store as a beauty and skincare advice space featuring selected specialist products. Confirm the exact services available at this location.",
+                "يصف مركز إم أفنيو هذا المتجر بأنه فضاء للاستشارة في الجمال والعناية بالبشرة مع منتجات مختارة ومتخصصة. يُستفسر عن الخدمات المتوفرة في هذا الفرع.",
+                "M Avenue presenta este local como espacio de asesoramiento de belleza y cuidado facial con productos especializados. Confirma los servicios concretos disponibles en esta tienda."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Atelier 44 est un concept store de M Avenue fondé par Ouafae Berdi et Meriem. Il réunit le vestiaire féminin de créateurs marocains, des accessoires et un univers de beauté ; cette boutique est distincte de l’adresse historique de la rue Tarik Ibn Ziad.",
+      "Atelier 44 is a concept store at M Avenue founded by Ouafae Berdi and Meriem. It brings together women’s fashion by Moroccan designers, accessories and beauty, and is separate from the original Rue Tarik Ibn Ziad address.",
+      "أتيلييه 44 متجر مفاهيم في إم أفنيو أسسته وفاء بردي ومريم. يجمع أزياء نسائية لمصممين مغاربة وإكسسوارات وعالم الجمال؛ هذا الفرع منفصل عن العنوان الأصلي بزنقة طارق بن زياد.",
+      "Atelier 44 es una tienda conceptual en M Avenue fundada por Ouafae Berdi y Meriem. Reúne moda femenina de diseñadores marroquíes, accesorios y belleza; este local es distinto de la dirección original de calle Tarik Ibn Ziad."
+    ]
   },
   {
     "name": "Le Méridien N’Fis Marrakech",
@@ -13718,18 +13787,112 @@
         "Hay espacios de reunión con audiovisuales y catering a medida; solicitar capacidad y tarifas. La edición francesa indica que no hay habitaciones accesibles; consultar necesidades concretas directamente."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Sur l’avenue Mohammed VI, Le Méridien N’Fis s’étend autour de jardins andalous à l’Hivernage. L’hôtel propose des chambres et suites, des piscines, un spa, des courts de tennis extér",
-      "On Avenue Mohammed VI in Hivernage, Le Méridien N’Fis offers rooms and suites around Andalusian gardens, outdoor pools, tennis courts, spa facilities and several distinct dining spac",
-      "يقع لو ميريديان نفيس على شارع محمد السادس بالحي الشتوي، وتحيط به حدائق أندلسية. يضم غرفاً وأجنحة ومسابح وملاعب تنس خارجية وسبا ومطاعم متنوعة. كما أن قربه من منارة مول وقصر المؤتمرات ",
-      "En la avenida Mohammed VI, en Hivernage, Le Méridien N’Fis dispone de habitaciones y suites entre jardines andalusíes, piscinas exteriores, pistas de tenis, spa y varias opciones gas"
+      "Le Méridien N’Fis se trouve près de Menara Mall, autour de jardins d’inspiration andalouse. L’hôtel propose chambres, suites et villas, plusieurs…",
+      "Le Méridien N’Fis is near Menara Mall, set around Andalusian-inspired gardens. The hotel provides rooms, suites and villas, several restaurants, pools, a…",
+      "يقع لو ميريديان نفيس قرب منارة مول حول حدائق أندلسية الطابع. يوفر الفندق غرفًا وأجنحة وفيلات وعدة مطاعم ومسابح وسبا وقاعة رياضة وملاعب تنس خارجية.",
+      "Le Méridien N’Fis se encuentra cerca de Menara Mall, rodeado de jardines de inspiración andalusí. El hotel ofrece habitaciones, suites y villas,…"
     ],
     "reference": "https://arihmarrakechsafi.com/hotel/le-meridien-nfis/",
     "discoveryFeatures": [
       "pool",
       "meeting_room",
       "family"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Le Méridien N’Fis se trouve près de Menara Mall, autour de jardins d’inspiration andalouse. L’hôtel propose chambres, suites et villas, plusieurs restaurants, piscines, spa, salle de sport et courts de tennis extérieurs.",
+        "Le Méridien N’Fis is near Menara Mall, set around Andalusian-inspired gardens. The hotel provides rooms, suites and villas, several restaurants, pools, a spa, fitness center and outdoor tennis courts.",
+        "يقع لو ميريديان نفيس قرب منارة مول حول حدائق أندلسية الطابع. يوفر الفندق غرفًا وأجنحة وفيلات وعدة مطاعم ومسابح وسبا وقاعة رياضة وملاعب تنس خارجية.",
+        "Le Méridien N’Fis se encuentra cerca de Menara Mall, rodeado de jardines de inspiración andalusí. El hotel ofrece habitaciones, suites y villas, restaurantes, piscinas, spa, gimnasio y pistas de tenis exteriores."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et séjour",
+            "Rooms and stay",
+            "الغرف والإقامة",
+            "Habitaciones y estancia"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Catégories et familles",
+                "Room categories and families",
+                "الفئات والعائلات",
+                "Categorías y familias"
+              ],
+              "text": [
+                "Chambres standard avec lit king-size ou lits simples, suite Ambassador à une chambre, suite présidentielle et villa à deux chambres. Des suites communicantes sont annoncées ; vérifiez la disposition exacte avant réservation.",
+                "Standard king or twin rooms, one-bedroom Ambassador Suite, two-bedroom Presidential Suite and two-bedroom villas. Interconnecting suites are listed; confirm the exact configuration before booking.",
+                "غرف عادية بسرير كبير أو أسرّة منفصلة، جناح أمباسادور بغرفة واحدة، وجناح رئاسي وفيلا بغرفتين. تُعلن أجنحة متصلة؛ تأكد من الترتيب الفعلي قبل الحجز.",
+                "Habitaciones estándar con cama king o individuales, suite Ambassador de un dormitorio, suite presidencial y villa de dos dormitorios. Se anuncian suites comunicadas; confirma la distribución exacta antes de reservar."
+              ]
+            },
+            {
+              "title": [
+                "Arrivée et accessibilité",
+                "Arrival and accessibility",
+                "الوصول وإمكانية الولوج",
+                "Entrada y accesibilidad"
+              ],
+              "text": [
+                "Arrivée à partir de 15 h, départ à midi. Les informations d’accessibilité des chambres divergent entre les pages Marriott ; contactez le +212 524 33 94 00 pour vérifier le type de chambre et les équipements nécessaires. L’hôtel annonce parking gratuit sur place et absence de navette aéroport.",
+                "Check-in from 3 PM, check-out by noon. Marriott’s room-accessibility information differs between pages; call +212 524 33 94 00 to verify the room type and facilities you need. The hotel lists complimentary on-site parking and no airport shuttle.",
+                "تسجيل الوصول من 15:00 والمغادرة عند الظهر. تختلف معلومات الولوج للغرف بين صفحات ماريوت؛ اتصل على ‎+212 524 33 94 00 للتأكد من الفئة والتجهيزات اللازمة. يُعلن عن موقف مجاني بالموقع وعدم توفر خدمة نقل المطار.",
+                "Entrada desde las 15:00, salida a las 12:00. Los datos de accesibilidad de las habitaciones difieren entre páginas de Marriott; llama al +212 524 33 94 00 para confirmar la categoría y equipamiento. El hotel anuncia aparcamiento gratuito y no dispone de traslado al aeropuerto."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et événements",
+            "Dining and events",
+            "المطاعم والمناسبات",
+            "Restauración y eventos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Quatre restaurants et un bar",
+                "Four restaurants and a bar",
+                "أربعة مطاعم وبار",
+                "Cuatro restaurantes y un bar"
+              ],
+              "text": [
+                "Le Palmier sert des grillades près de la piscine, Le Jasmin une cuisine méditerranéenne avec vue sur les jardins, Le Panoramique des repas internationaux et le petit-déjeuner buffet, Le Riad une table marocaine le soir. LM Bar propose boissons et encas.",
+                "Le Palmier serves poolside grills, Le Jasmin Mediterranean food overlooking the gardens, Le Panoramique international meals and buffet breakfast, and Le Riad Moroccan dinner. LM Bar serves drinks and snacks.",
+                "يقدم لو بالمير المشاوي قرب المسبح، ولو جاسمين المطبخ المتوسطي المطل على الحدائق، ولو بانوراميك وجبات عالمية وبوفيه الفطور، ولو رياض العشاء المغربي. يقدم إل إم بار المشروبات والوجبات الخفيفة.",
+                "Le Palmier sirve parrilladas junto a la piscina, Le Jasmin cocina mediterránea con vistas al jardín, Le Panoramique platos internacionales y desayuno bufé, y Le Riad cenas marroquíes. LM Bar ofrece bebidas y aperitivos."
+              ]
+            },
+            {
+              "title": [
+                "Événements et accueil",
+                "Events and guest services",
+                "المناسبات والاستقبال",
+                "Eventos y atención al huésped"
+              ],
+              "text": [
+                "Salles d’événements avec équipements audiovisuels et restauration sur demande. Langues annoncées par Marriott : français, arabe et anglais.",
+                "Event spaces offer audiovisual equipment and catering by request. Staff languages listed by Marriott: French, Arabic and English.",
+                "فضاءات للمناسبات بتجهيزات سمعية بصرية وخدمات الطعام عند الطلب. اللغات المعلنة لدى ماريوت: الفرنسية والعربية والإنجليزية.",
+                "Espacios para eventos con equipos audiovisuales y restauración bajo petición. Idiomas anunciados por Marriott: francés, árabe e inglés."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Méridien N’Fis se trouve près de Menara Mall, autour de jardins d’inspiration andalouse. L’hôtel propose chambres, suites et villas, plusieurs restaurants, piscines, spa, salle de sport et courts de tennis extérieurs.",
+      "Le Méridien N’Fis is near Menara Mall, set around Andalusian-inspired gardens. The hotel provides rooms, suites and villas, several restaurants, pools, a spa, fitness center and outdoor tennis courts.",
+      "يقع لو ميريديان نفيس قرب منارة مول حول حدائق أندلسية الطابع. يوفر الفندق غرفًا وأجنحة وفيلات وعدة مطاعم ومسابح وسبا وقاعة رياضة وملاعب تنس خارجية.",
+      "Le Méridien N’Fis se encuentra cerca de Menara Mall, rodeado de jardines de inspiración andalusí. El hotel ofrece habitaciones, suites y villas, restaurantes, piscinas, spa, gimnasio y pistas de tenis exteriores."
     ]
   },
   {
@@ -13766,12 +13929,12 @@
         "Se anuncia una sala modulable para un máximo de 150 personas, abierta a un patio. Confirmar la capacidad según montaje."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Au milieu d’un jardin de trois hectares, ce complexe hôtelier de l’Hivernage propose plusieurs formats d’hébergement : chambres, duplex, bungalows et suites. On y trouve aussi une pi",
-      "Kennedy Hospitality Resort is set in a three-hectare garden in Hivernage. Its accommodation includes standard rooms, duplexes, bungalows and suites, with an outdoor pool and spa on t",
-      "يقع منتجع كينيدي في الحي الشتوي وسط حديقة تمتد على ثلاثة هكتارات، ويوفر غرفاً عادية ودوبلكس وبنغلات وأجنحة. يضم مسبحاً خارجياً وسبا وقاعة للاجتماعات، كما توفر البنغلات مساحة جلوس إضا",
-      "El Kennedy Hospitality Resort se encuentra en Hivernage, dentro de un jardín de tres hectáreas. Ofrece habitaciones, dúplex, bungalós y suites, además de piscina exterior, spa y sala"
+      "Kennedy Hospitality Resort est un hôtel de l’Hivernage à l’architecture Art déco entouré de jardins. Il propose des chambres, suites, bungalows et duplex,…",
+      "Kennedy Hospitality Resort is an Art Deco-style hotel in Hivernage set among gardens. It offers rooms, suites, bungalows and duplexes, along with a pool,…",
+      "كينيدي هوسبيتاليتي ريزورت فندق بطراز آرت ديكو في الحي الشتوي وسط الحدائق. يوفر غرفًا وأجنحة وبنغلات ودوبلكس، مع مسبح وسبا وفضاء للاجتماعات.",
+      "Kennedy Hospitality Resort es un hotel de estilo art déco en Hivernage rodeado de jardines. Ofrece habitaciones, suites, bungalós y dúplex, además de…"
     ],
     "reference": "https://arihmarrakechsafi.com/hotel/kennedy-hospitality-resort-marrakech/",
     "email": "info@kennedyresort.com",
@@ -13779,6 +13942,100 @@
       "pool",
       "meeting_room",
       "family"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Kennedy Hospitality Resort est un hôtel de l’Hivernage à l’architecture Art déco entouré de jardins. Il propose des chambres, suites, bungalows et duplex, ainsi que piscine, spa et espace de réunion.",
+        "Kennedy Hospitality Resort is an Art Deco-style hotel in Hivernage set among gardens. It offers rooms, suites, bungalows and duplexes, along with a pool, spa and meeting space.",
+        "كينيدي هوسبيتاليتي ريزورت فندق بطراز آرت ديكو في الحي الشتوي وسط الحدائق. يوفر غرفًا وأجنحة وبنغلات ودوبلكس، مع مسبح وسبا وفضاء للاجتماعات.",
+        "Kennedy Hospitality Resort es un hotel de estilo art déco en Hivernage rodeado de jardines. Ofrece habitaciones, suites, bungalós y dúplex, además de piscina, spa y espacio para reuniones."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Hébergement",
+            "Accommodations",
+            "الإقامة",
+            "Alojamiento"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Chambres et suites",
+                "Rooms and suites",
+                "الغرف والأجنحة",
+                "Habitaciones y suites"
+              ],
+              "text": [
+                "L’hôtel annonce 187 chambres, 35 bungalows, 16 duplex et quatre suites. Les chambres standard disposent selon leur catégorie d’un balcon et d’une vue sur le jardin ou la piscine.",
+                "The hotel lists 187 rooms, 35 bungalows, 16 duplexes and four suites. Standard room categories include balcony and garden or pool views depending on the selected room.",
+                "يعلن الفندق عن 187 غرفة و35 بنغلو و16 دوبلكس وأربعة أجنحة. تتوفر بحسب الفئة غرف عادية بشرفة وإطلالة على الحديقة أو المسبح.",
+                "El hotel anuncia 187 habitaciones, 35 bungalós, 16 dúplex y cuatro suites. Según la categoría, las habitaciones estándar disponen de balcón y vistas al jardín o piscina."
+              ]
+            },
+            {
+              "title": [
+                "Bungalows et duplex",
+                "Bungalows and duplexes",
+                "البنغلات والدوبلكس",
+                "Bungalós y dúplex"
+              ],
+              "text": [
+                "Les bungalows ouvrent sur le jardin et disposent d’une chambre avec lit double et d’un salon avec deux canapés-lits. Les duplex proposent une disposition sur deux niveaux.",
+                "Bungalows open onto the garden and feature a bedroom with a double bed and a living area with two sofa beds. Duplexes offer a two-level layout.",
+                "تفتح البنغلات على الحديقة وتضم غرفة بسرير مزدوج وصالونًا به أريكتان سرير. توفر الدوبلكس توزيعًا على مستويين.",
+                "Los bungalós dan al jardín y cuentan con dormitorio de cama doble y salón con dos sofás cama. Los dúplex ofrecen distribución en dos niveles."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Spa et réunions",
+            "Spa and meetings",
+            "السبا والاجتماعات",
+            "Spa y reuniones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Farah Spa",
+                "Farah Spa",
+                "سبا فرح",
+                "Farah Spa"
+              ],
+              "text": [
+                "Le spa propose hammam, sauna, massages et enveloppements corporels. Les modalités d’accès à la piscine pour les visiteurs extérieurs doivent être confirmées auprès de l’hôtel.",
+                "The spa lists hammam, sauna, massages and body wraps. Nonresident access to the pool must be confirmed with the hotel.",
+                "يقدم السبا حمامًا وساونا ومساجًا ولفائف للجسم. يجب التأكد من شروط ولوج المسبح للزوار غير المقيمين لدى الفندق.",
+                "El spa ofrece hammam, sauna, masajes y envolturas corporales. El acceso a la piscina para visitantes no alojados debe confirmarse con el hotel."
+              ]
+            },
+            {
+              "title": [
+                "Réunions et réceptions",
+                "Meetings and events",
+                "الاجتماعات والمناسبات",
+                "Reuniones y eventos"
+              ],
+              "text": [
+                "Une salle modulable ouverte sur un patio est annoncée jusqu’à 150 personnes ; la capacité selon le montage et les prestations sont à demander à l’hôtel.",
+                "A flexible meeting venue opening onto a patio is listed for up to 150 people; request capacity for the layout and required services.",
+                "يُعلن عن قاعة مرنة تفتح على فناء وتتسع حتى 150 شخصًا؛ يُستفسر من الفندق عن السعة حسب الترتيب والخدمات المطلوبة.",
+                "Se anuncia una sala modulable con acceso al patio para hasta 150 personas; consulta la capacidad según montaje y servicios necesarios."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Kennedy Hospitality Resort est un hôtel de l’Hivernage à l’architecture Art déco entouré de jardins. Il propose des chambres, suites, bungalows et duplex, ainsi que piscine, spa et espace de réunion.",
+      "Kennedy Hospitality Resort is an Art Deco-style hotel in Hivernage set among gardens. It offers rooms, suites, bungalows and duplexes, along with a pool, spa and meeting space.",
+      "كينيدي هوسبيتاليتي ريزورت فندق بطراز آرت ديكو في الحي الشتوي وسط الحدائق. يوفر غرفًا وأجنحة وبنغلات ودوبلكس، مع مسبح وسبا وفضاء للاجتماعات.",
+      "Kennedy Hospitality Resort es un hotel de estilo art déco en Hivernage rodeado de jardines. Ofrece habitaciones, suites, bungalós y dúplex, además de piscina, spa y espacio para reuniones."
     ]
   },
   {
@@ -13815,12 +14072,12 @@
         "Ofrece clases de cocina marroquí bajo petición, con platos como tajín, cuscús o pastela según el programa. Confirmar horario y precio."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Dar Rhizlane est une maison d’hôtes de l’Hivernage aménagée dans une demeure entourée de jardins. Les chambres et suites individualisées donnent selon leur catégorie sur les jardins,",
-      "Dar Rhizlane is a garden guesthouse on Avenue du Président Kennedy. Individually styled rooms and suites look onto the garden, pool or terraces according to category. The property al",
-      "دار غزلان (دار ريزلان) إقامة للضيافة في الحي الشتوي على شارع الرئيس كينيدي، داخل منزل تحيط به الحدائق. تتميز الغرف والأجنحة بتصاميم مختلفة وتطل حسب الفئة على الحديقة أو المسبح أو الشرفات. يقدم ال",
-      "Dar Rhizlane es una casa de huéspedes con jardines en la avenida del Presidente Kennedy. Sus habitaciones y suites, de estilos individuales, dan al jardín, la piscina o las terrazas "
+      "Dar Rhizlane est une maison d’hôtes de l’Hivernage organisée autour d’un jardin d’inspiration andalouse, avec chambres, suites et piscine. Sa restauration…",
+      "Dar Rhizlane is a Hivernage guesthouse set around an Andalusian-inspired garden, with rooms, suites and a pool. Its dining combines Moroccan cuisine,…",
+      "دار رزلان دار ضيافة في الحي الشتوي حول حديقة أندلسية الطابع، تضم غرفًا وأجنحة ومسبحًا. تجمع مطاعمها بين المطبخ المغربي والتخصصات الإيطالية الموسمية وأطباق…",
+      "Dar Rhizlane es una casa de huéspedes de Hivernage en torno a un jardín de inspiración andalusí, con habitaciones, suites y piscina. Su restauración…"
     ],
     "reference": "https://arihmarrakechsafi.com/hotel/dar-rhizlane/",
     "email": "contact@rhizlane.com",
@@ -13828,6 +14085,100 @@
       "pool",
       "breakfast",
       "airport_transfer"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Dar Rhizlane est une maison d’hôtes de l’Hivernage organisée autour d’un jardin d’inspiration andalouse, avec chambres, suites et piscine. Sa restauration associe cuisine marocaine, spécialités italiennes de saison et plats internationaux près de la piscine.",
+        "Dar Rhizlane is a Hivernage guesthouse set around an Andalusian-inspired garden, with rooms, suites and a pool. Its dining combines Moroccan cuisine, seasonal Italian specialties and international dishes by the pool.",
+        "دار رزلان دار ضيافة في الحي الشتوي حول حديقة أندلسية الطابع، تضم غرفًا وأجنحة ومسبحًا. تجمع مطاعمها بين المطبخ المغربي والتخصصات الإيطالية الموسمية وأطباق عالمية قرب المسبح.",
+        "Dar Rhizlane es una casa de huéspedes de Hivernage en torno a un jardín de inspiración andalusí, con habitaciones, suites y piscina. Su restauración combina cocina marroquí, especialidades italianas de temporada y platos internacionales junto a la piscina."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et suites",
+            "Rooms and suites",
+            "الغرف والأجنحة",
+            "Habitaciones y suites"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Seraglio et suites Orient",
+                "Seraglio and Orient suites",
+                "سيراغليو وأجنحة أورينت",
+                "Seraglio y suites Orient"
+              ],
+              "text": [
+                "Les chambres Seraglio se trouvent dans l’aile gauche de la maison. Les suites Orient et Favorite proposent des configurations avec espace salon distinct ; les aménagements diffèrent selon la suite.",
+                "Seraglio rooms are in the left wing of the house. Orient and Favorite suites offer layouts with a separate living area; amenities vary by suite.",
+                "تقع غرف سيراغليو في الجناح الأيسر من الدار. توفر أجنحة أورينت وفافوريت ترتيبات بصالون منفصل؛ تختلف التجهيزات حسب الجناح.",
+                "Las habitaciones Seraglio están en el ala izquierda de la casa. Las suites Orient y Favorite ofrecen configuraciones con sala de estar independiente; el equipamiento varía."
+              ]
+            },
+            {
+              "title": [
+                "Suite White et petit-déjeuner",
+                "White Suite and breakfast",
+                "الجناح الأبيض والفطور",
+                "Suite White y desayuno"
+              ],
+              "text": [
+                "La suite White donne sur le jardin andalou et la piscine. Le petit-déjeuner continental est annoncé comme inclus dans le tarif des chambres ; vérifiez les conditions de l’offre choisie.",
+                "The White Suite overlooks the Andalusian garden and pool. Continental breakfast is listed as included in room rates; confirm the terms of the selected offer.",
+                "يطل الجناح الأبيض على الحديقة الأندلسية والمسبح. يُعلن عن الفطور الكونتيننتال ضمن سعر الغرف؛ تأكد من شروط العرض المختار.",
+                "La suite White tiene vistas al jardín andalusí y a la piscina. Se anuncia desayuno continental incluido en la tarifa de habitación; confirma las condiciones de la oferta elegida."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Gastronomie et bien-être",
+            "Dining and wellness",
+            "الطعام والراحة",
+            "Gastronomía y bienestar"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Cours de cuisine",
+                "Cooking classes",
+                "دروس الطبخ",
+                "Clases de cocina"
+              ],
+              "text": [
+                "Des ateliers sur demande sont proposés dans la cuisine professionnelle de la maison. Ils peuvent porter sur des recettes telles que tajine, couscous ou pastilla, suivies d’une dégustation des plats préparés.",
+                "Cooking workshops are offered on request in the guesthouse’s professional kitchen. They can focus on dishes such as tagine, couscous or pastilla, followed by tasting the prepared dishes.",
+                "تُقدم ورشات طبخ عند الطلب داخل المطبخ المهني لدار الضيافة. قد تشمل وصفات مثل الطاجين أو الكسكس أو البسطيلة يليها تذوق الأطباق المحضرة.",
+                "Se ofrecen talleres bajo petición en la cocina profesional de la casa. Pueden centrarse en platos como tajín, cuscús o pastela, seguidos de la degustación de lo preparado."
+              ]
+            },
+            {
+              "title": [
+                "Spa et restauration",
+                "Spa and dining",
+                "السبا والمطعم",
+                "Spa y restauración"
+              ],
+              "text": [
+                "La maison propose un spa, des espaces de restauration et une terrasse près du jardin. Réservation des soins et des tables directement auprès de Dar Rhizlane.",
+                "The guesthouse has a spa, dining spaces and a terrace near the garden. Arrange spa treatments and tables directly with Dar Rhizlane.",
+                "توفر الدار سبا وفضاءات لتناول الطعام وشرفة قرب الحديقة. يتم حجز العلاجات والطاولات مباشرة لدى دار رزلان.",
+                "La casa dispone de spa, espacios de restauración y terraza junto al jardín. Reserva tratamientos y mesas directamente con Dar Rhizlane."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Dar Rhizlane est une maison d’hôtes de l’Hivernage organisée autour d’un jardin d’inspiration andalouse, avec chambres, suites et piscine. Sa restauration associe cuisine marocaine, spécialités italiennes de saison et plats internationaux près de la piscine.",
+      "Dar Rhizlane is a Hivernage guesthouse set around an Andalusian-inspired garden, with rooms, suites and a pool. Its dining combines Moroccan cuisine, seasonal Italian specialties and international dishes by the pool.",
+      "دار رزلان دار ضيافة في الحي الشتوي حول حديقة أندلسية الطابع، تضم غرفًا وأجنحة ومسبحًا. تجمع مطاعمها بين المطبخ المغربي والتخصصات الإيطالية الموسمية وأطباق عالمية قرب المسبح.",
+      "Dar Rhizlane es una casa de huéspedes de Hivernage en torno a un jardín de inspiración andalusí, con habitaciones, suites y piscina. Su restauración combina cocina marroquí, especialidades italianas de temporada y platos internacionales junto a la piscina."
     ]
   },
   {
@@ -13864,12 +14215,12 @@
         "El operador anuncia restaurante Organza, otros espacios gastronómicos y terraza en la azotea. Confirmar horarios y condiciones de acceso al spa o la azotea antes de desplazarse."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Situé avenue Moulay El Hassan, entre le centre commerçant de Guéliz et l’Hivernage, Dellarosa propose des chambres et suites, une piscine, un spa avec hammam et jacuzzi, des restaura",
-      "On Avenue Moulay El Hassan, Dellarosa provides a base between Guéliz’s shops and Hivernage. The hotel offers rooms and suites, a pool, spa with hammam and hot tub, dining venues and ",
-      "يقع ديلاروزا في شارع مولاي الحسن بين المنطقة التجارية لجليز والحي الشتوي. يضم غرفاً وأجنحة ومسبحاً وسبا مع حمام وجاكوزي ومطاعم وشرفة علوية. وتتوفر قاعة اجتماعات بمساحة 64 متراً مربعا",
-      "En la avenida Moulay El Hassan, Dellarosa está entre el centro comercial de Guéliz y Hivernage. Ofrece habitaciones y suites, piscina, spa con hammam y jacuzzi, espacios de restaurac"
+      "Dellarosa est un boutique-hôtel de l’Hivernage, sur l’avenue Moulay El Hassan, avec des chambres et suites de tailles variées. Son offre comprend piscine,…",
+      "Dellarosa is a boutique hotel on Avenue Moulay El Hassan in Hivernage, with rooms and suites of varying sizes. It offers a pool, spa, dining, terraces and…",
+      "ديلاروزا فندق بوتيك بالحي الشتوي في شارع مولاي الحسن، يوفر غرفًا وأجنحة بمساحات مختلفة، ومسبحًا وسبا ومطاعم وشرفات وفضاءات للاجتماعات.",
+      "Dellarosa es un hotel boutique en avenida Moulay El Hassan, Hivernage, con habitaciones y suites de distintos tamaños. Cuenta con piscina, spa,…"
     ],
     "reference": "https://arihmarrakechsafi.com/hotel/dellarosa-boutique-hotel/",
     "email": "info@dellarosa-marrakech.com",
@@ -13877,6 +14228,114 @@
       "pool",
       "meeting_room",
       "airport_transfer"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Dellarosa est un boutique-hôtel de l’Hivernage, sur l’avenue Moulay El Hassan, avec des chambres et suites de tailles variées. Son offre comprend piscine, spa, restauration, terrasses et espaces pour les réunions.",
+        "Dellarosa is a boutique hotel on Avenue Moulay El Hassan in Hivernage, with rooms and suites of varying sizes. It offers a pool, spa, dining, terraces and meeting facilities.",
+        "ديلاروزا فندق بوتيك بالحي الشتوي في شارع مولاي الحسن، يوفر غرفًا وأجنحة بمساحات مختلفة، ومسبحًا وسبا ومطاعم وشرفات وفضاءات للاجتماعات.",
+        "Dellarosa es un hotel boutique en avenida Moulay El Hassan, Hivernage, con habitaciones y suites de distintos tamaños. Cuenta con piscina, spa, restauración, terrazas y espacios para reuniones."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Catégories de chambres",
+            "Room categories",
+            "فئات الغرف",
+            "Categorías de habitaciones"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Privilège",
+                "Privilege Room",
+                "غرفة بريفيليج",
+                "Habitación Privilege"
+              ],
+              "text": [
+                "25 m², annoncée pour deux adultes.",
+                "25 m², listed for two adults.",
+                "25 م²، معلنة لشخصين بالغين.",
+                "25 m², anunciada para dos adultos."
+              ]
+            },
+            {
+              "title": [
+                "Suite Junior et Master",
+                "Junior and Master Suites",
+                "جناح جونيور وماستر",
+                "Suites Junior y Master"
+              ],
+              "text": [
+                "Junior : 45 m² pour deux adultes et deux enfants. Master : 55 m² pour deux adultes.",
+                "Junior: 45 m² for two adults and two children. Master: 55 m² for two adults.",
+                "جونيور: 45 م² لشخصين بالغين وطفلين. ماستر: 55 م² لشخصين بالغين.",
+                "Junior: 45 m² para dos adultos y dos niños. Master: 55 m² para dos adultos."
+              ]
+            },
+            {
+              "title": [
+                "Suite Signature",
+                "Signature Suite",
+                "جناح سيغنتشر",
+                "Suite Signature"
+              ],
+              "text": [
+                "80 m², annoncée pour quatre adultes ou deux adultes et deux enfants. Confirmez la configuration avant de réserver.",
+                "80 m², listed for four adults or two adults and two children. Confirm the bed arrangement before booking.",
+                "80 م²، معلنة لأربعة بالغين أو بالغين وطفلين. تأكد من ترتيب الأسرّة قبل الحجز.",
+                "80 m², anunciada para cuatro adultos o dos adultos y dos niños. Confirma la distribución de camas antes de reservar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restaurants, spa et séminaires",
+            "Dining, spa and meetings",
+            "المطاعم والسبا والاجتماعات",
+            "Restauración, spa y reuniones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Organza et Zaafran",
+                "Organza and Zaafran",
+                "أورغانزا وزعفران",
+                "Organza y Zaafran"
+              ],
+              "text": [
+                "Organza restaurant propose une cuisine internationale ; Zaafran Lounge est le bar de l’hôtel. La piscine dispose d’un pool house ; hammam, jacuzzi, massages et salle de sport sont annoncés.",
+                "Organza serves international cuisine; Zaafran Lounge is the hotel's bar. A pool house, hammam, hot tub, massages and fitness room are listed.",
+                "يقدم مطعم أورغانزا أطباقًا عالمية؛ وزعفران لاونج بار الفندق. تتوفر فضاءات قرب المسبح وحمام وجاكوزي ومساج وقاعة رياضة.",
+                "Organza sirve cocina internacional; Zaafran Lounge es el bar del hotel. Se anuncian zona de piscina, hammam, jacuzzi, masajes y gimnasio."
+              ]
+            },
+            {
+              "title": [
+                "Salon Marhaba",
+                "Marhaba meeting room",
+                "قاعة مرحبا",
+                "Salón Marhaba"
+              ],
+              "text": [
+                "Salle de 64 m² annoncée pour 40 personnes en théâtre ou 25 en U, avec projecteur, microphones et terrasse pour les pauses. Réservations : 9 h–18 h.",
+                "A 64 m² meeting room listed for 40 in theater style or 25 U-shaped, with projector, microphones and terrace for breaks. Reservations office: 9 AM–6 PM.",
+                "قاعة بمساحة 64 م² تتسع لـ40 شخصًا بترتيب المسرح أو 25 بشكل U، مع جهاز عرض وميكروفونات وشرفة للاستراحة. مكتب الحجز: 9:00–18:00.",
+                "Sala de 64 m² anunciada para 40 personas en teatro o 25 en U, con proyector, micrófonos y terraza para descansos. Oficina de reservas: 9:00–18:00."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Dellarosa est un boutique-hôtel de l’Hivernage, sur l’avenue Moulay El Hassan, avec des chambres et suites de tailles variées. Son offre comprend piscine, spa, restauration, terrasses et espaces pour les réunions.",
+      "Dellarosa is a boutique hotel on Avenue Moulay El Hassan in Hivernage, with rooms and suites of varying sizes. It offers a pool, spa, dining, terraces and meeting facilities.",
+      "ديلاروزا فندق بوتيك بالحي الشتوي في شارع مولاي الحسن، يوفر غرفًا وأجنحة بمساحات مختلفة، ومسبحًا وسبا ومطاعم وشرفات وفضاءات للاجتماعات.",
+      "Dellarosa es un hotel boutique en avenida Moulay El Hassan, Hivernage, con habitaciones y suites de distintos tamaños. Cuenta con piscina, spa, restauración, terrazas y espacios para reuniones."
     ]
   },
   {
@@ -13913,12 +14372,12 @@
         "Entrada a las 15:00 y salida a las 12:00. Hay espacios interiores y exteriores para reuniones y recepciones; solicitar capacidad y tarifas. El marcador representa el recinto y no una entrada exacta."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Face au secteur de la Ménara, ce resort cinq étoiles de l’Hivernage associe chambres avec terrasse ou jardin, suites et villas, dont certaines avec piscine privative. Deux espaces de",
-      "In Hivernage by Boulevard de la Menara, the five-star Four Seasons offers rooms with private outdoor space, suites and villas, including selected private-pool options. The resort pro",
-      "يقع منتجع فور سيزونز ذي الخمس نجوم في الحي الشتوي قرب شارع المنارة. يوفر غرفاً مع فضاء خارجي خاص وأجنحة وفيلات، بعضها بمسبح خاص. يضم مسبحين منفصلين للعائلات والبالغين وسبا ومطاعم وأن",
-      "En Hivernage, junto al bulevar de la Menara, Four Seasons ofrece habitaciones con espacio exterior privado, suites y villas, algunas con piscina propia. El establecimiento de cinco e"
+      "Le Four Seasons Resort Marrakech se déploie près des jardins de la Ménara, au sein de jardins inspirés de l’architecture des riads. Il réunit chambres,…",
+      "Near the Menara gardens, Four Seasons Resort Marrakech is set among gardens and buildings inspired by traditional riads. It offers rooms, suites and…",
+      "يقع منتجع فور سيزونز مراكش قرب حدائق المنارة وسط حدائق ومبانٍ مستوحاة من الرياض التقليدي. يوفر غرفًا وأجنحة وفيلات، بعضها بمسابح خاصة، وفضاءات منفصلة…",
+      "Cerca de los jardines de la Menara, Four Seasons Resort Marrakech se distribuye entre jardines y edificios inspirados en los riads. Ofrece habitaciones,…"
     ],
     "reference": "https://www.fourseasons.com/marrakech/accommodations/",
     "discoveryFeatures": [
@@ -13926,6 +14385,114 @@
       "family",
       "meeting_room",
       "wifi"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Le Four Seasons Resort Marrakech se déploie près des jardins de la Ménara, au sein de jardins inspirés de l’architecture des riads. Il réunit chambres, suites et villas, dont certaines avec piscine privative, des espaces distincts pour les familles et les adultes, ainsi que plusieurs restaurants et un spa.",
+        "Near the Menara gardens, Four Seasons Resort Marrakech is set among gardens and buildings inspired by traditional riads. It offers rooms, suites and villas, including selected private-pool options, separate family and adult areas, several restaurants and a spa.",
+        "يقع منتجع فور سيزونز مراكش قرب حدائق المنارة وسط حدائق ومبانٍ مستوحاة من الرياض التقليدي. يوفر غرفًا وأجنحة وفيلات، بعضها بمسابح خاصة، وفضاءات منفصلة للعائلات والبالغين وعدة مطاعم وسبا.",
+        "Cerca de los jardines de la Menara, Four Seasons Resort Marrakech se distribuye entre jardines y edificios inspirados en los riads. Ofrece habitaciones, suites y villas, algunas con piscina privada, zonas diferenciadas para familias y adultos, restaurantes y spa."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Hébergement et familles",
+            "Accommodations and families",
+            "الإقامة والعائلات",
+            "Alojamiento y familias"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Chambres, suites et villas",
+                "Rooms, suites and villas",
+                "الغرف والأجنحة والفيلات",
+                "Habitaciones, suites y villas"
+              ],
+              "text": [
+                "Certaines chambres de 42 m² accueillent trois adultes ou deux adultes et un enfant. La villa royale à quatre chambres (452 m²) est annoncée pour huit adultes ou quatre adultes et quatre enfants. Les hébergements diffèrent par la terrasse, le jardin et les possibilités de piscine privée.",
+                "Selected 42 m² rooms accommodate three adults or two adults and one child. The four-bedroom Royal Villa (452 m²) is listed for eight adults or four adults and four children. Categories differ in terrace, garden and private-pool options.",
+                "تتسع بعض الغرف بمساحة 42 م² لثلاثة بالغين أو بالغين وطفل. تُعرض الفيلا الملكية ذات أربع غرف ومساحة 452 م² لثمانية بالغين أو أربعة بالغين وأربعة أطفال. تختلف الفئات من حيث الشرفة والحديقة والمسبح الخاص.",
+                "Algunas habitaciones de 42 m² admiten tres adultos o dos adultos y un niño. La Royal Villa de cuatro dormitorios (452 m²) se anuncia para ocho adultos o cuatro adultos y cuatro niños. Las categorías varían en terraza, jardín y piscina privada."
+              ]
+            },
+            {
+              "title": [
+                "Enfants et adolescents",
+                "Children and teens",
+                "الأطفال والمراهقون",
+                "Niños y adolescentes"
+              ],
+              "text": [
+                "Le Kids Club accueille les 4–12 ans (9 h–17 h), le Young Adult Centre les 13–17 ans (10 h–19 h) selon le programme publié. Piscine familiale et piscine adultes séparées ; garde d’enfants sur demande.",
+                "The published program lists Kids Club for ages 4–12 (9 AM–5 PM) and Young Adult Centre for ages 13–17 (10 AM–7 PM). Separate family and adults-only pools; babysitting by request.",
+                "يتضمن البرنامج المعلن ناديًا للأطفال من 4 إلى 12 سنة (9:00–17:00) ومركزًا للمراهقين من 13 إلى 17 سنة (10:00–19:00). مسبح للعائلات وآخر للبالغين؛ رعاية الأطفال عند الطلب.",
+                "El programa publicado incluye club infantil de 4–12 años (9:00–17:00) y centro juvenil de 13–17 (10:00–19:00). Piscinas separadas para familias y adultos; cuidado infantil bajo petición."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et événements",
+            "Dining and events",
+            "المطاعم والمناسبات",
+            "Restauración y eventos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Quattro, Inara, Azzera et Zest",
+                "Quattro, Inara, Azzera and Zest",
+                "كواترو وإنارا وأزيرا وزيست",
+                "Quattro, Inara, Azzera y Zest"
+              ],
+              "text": [
+                "Quattro propose petit-déjeuner et cuisine méditerranéenne le soir ; Inara est consacré à la cuisine marocaine ; Azzera au déjeuner près de la piscine adulte ; Zest aux cocktails et bouchées asiatiques sur le rooftop.",
+                "Quattro serves breakfast and Mediterranean dinner; Inara focuses on Moroccan cuisine; Azzera on lunch by the adults-only pool; and rooftop Zest on cocktails and Asian bites.",
+                "يقدم كواترو الفطور والمطبخ المتوسطي مساءً؛ وإنارا المطبخ المغربي؛ وأزيرا الغداء قرب مسبح البالغين؛ وزيست على السطح مشروبات ومقبلات آسيوية.",
+                "Quattro sirve desayuno y cenas mediterráneas; Inara se centra en cocina marroquí; Azzera en almuerzos junto a la piscina de adultos; y Zest en cócteles y bocados asiáticos en la azotea."
+              ]
+            },
+            {
+              "title": [
+                "Séminaires, réceptions et spa",
+                "Events and spa",
+                "المؤتمرات والحفلات والسبا",
+                "Eventos y spa"
+              ],
+              "text": [
+                "Centre de conférences indépendant, salles et jardins pour les réceptions, avec restauration sur demande. Le spa propose hammam et soins de bien-être. Les modalités d’accès aux installations varient pour les visiteurs extérieurs.",
+                "A separate conference center, indoor rooms and gardens are available for events with catering by request. The spa offers hammam and wellness treatments. Facility access conditions vary for nonresident visitors.",
+                "مركز مؤتمرات مستقل وقاعات وحدائق للمناسبات مع خدمات الطعام عند الطلب. يوفر السبا حمامًا وعلاجات الاسترخاء. تختلف شروط الولوج للزوار من خارج المنتجع.",
+                "Centro de conferencias independiente, salas y jardines para eventos con restauración bajo petición. El spa ofrece hammam y tratamientos de bienestar. Las condiciones de acceso varían para visitantes no alojados."
+              ]
+            },
+            {
+              "title": [
+                "Arrivée et départ",
+                "Check-in and check-out",
+                "الوصول والمغادرة",
+                "Entrada y salida"
+              ],
+              "text": [
+                "Arrivée à partir de 15 h, départ à midi. Le repère sur la carte correspond au domaine du resort ; l’entrée doit être précisée auprès de l’hôtel.",
+                "Check-in from 3 PM, check-out by noon. The map marker represents the resort grounds; confirm the entrance with the hotel.",
+                "تسجيل الوصول من 15:00 والمغادرة عند الظهر. تشير الخريطة إلى موقع المنتجع؛ تأكد من المدخل لدى الفندق.",
+                "Entrada desde las 15:00, salida a las 12:00. El marcador representa el recinto del resort; confirma la entrada con el hotel."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Four Seasons Resort Marrakech se déploie près des jardins de la Ménara, au sein de jardins inspirés de l’architecture des riads. Il réunit chambres, suites et villas, dont certaines avec piscine privative, des espaces distincts pour les familles et les adultes, ainsi que plusieurs restaurants et un spa.",
+      "Near the Menara gardens, Four Seasons Resort Marrakech is set among gardens and buildings inspired by traditional riads. It offers rooms, suites and villas, including selected private-pool options, separate family and adult areas, several restaurants and a spa.",
+      "يقع منتجع فور سيزونز مراكش قرب حدائق المنارة وسط حدائق ومبانٍ مستوحاة من الرياض التقليدي. يوفر غرفًا وأجنحة وفيلات، بعضها بمسابح خاصة، وفضاءات منفصلة للعائلات والبالغين وعدة مطاعم وسبا.",
+      "Cerca de los jardines de la Menara, Four Seasons Resort Marrakech se distribuye entre jardines y edificios inspirados en los riads. Ofrece habitaciones, suites y villas, algunas con piscina privada, zonas diferenciadas para familias y adultos, restaurantes y spa."
     ]
   },
   {
@@ -13962,12 +14529,12 @@
         "Accor distingue el restaurante Bazz’art de los bares Comptoir Nomade y Bazz’art Lounge Bar; los horarios gastronómicos son distintos de recepción."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "À l’Hivernage, le Novotel compte 112 chambres, dont cinq communicantes et une adaptée aux personnes à mobilité réduite selon Accor. Il dispose d’une piscine extérieure, d’un bassin e",
-      "Novotel Marrakech Hivernage has 112 rooms, including five connecting rooms and one accessible room according to Accor. Amenities include an outdoor pool and children’s pool, a fitnes",
-      "يضم نوفوتيل مراكش بالحي الشتوي 112 غرفة، منها خمس غرف متصلة وغرفة واحدة مهيأة لذوي الحركة المحدودة حسب أكور. يوفر مسبحاً خارجياً وحوضاً للأطفال وقاعة رياضة ومطعم بازارت، مع أرائك قاب",
-      "Novotel Marrakech Hivernage cuenta con 112 habitaciones, cinco comunicadas y una adaptada para personas con movilidad reducida según Accor. Dispone de piscina exterior y una infantil"
+      "Le Novotel Hivernage est un hôtel de 112 chambres dans la rue Haroun Errachid. Il dispose de chambres avec vue sur la ville ou la piscine, d’un espace…",
+      "Novotel Marrakech Hivernage is a 112-room hotel on Rue Haroun Errachid. It has city- and pool-view room categories, an outdoor pool area with a children's…",
+      "نوفوتيل الحي الشتوي فندق يضم 112 غرفة في زنقة هارون الرشيد. يوفر فئات غرف بإطلالة على المدينة أو المسبح، ومسبحًا خارجيًا وحوضًا للأطفال وقاعة رياضة ومطعم…",
+      "Novotel Marrakech Hivernage es un hotel de 112 habitaciones en calle Haroun Errachid. Dispone de categorías con vistas a la ciudad o la piscina, zona de…"
     ],
     "reference": "https://arihmarrakechsafi.com/hotel/novotel-marrakech/",
     "email": "h6218@accor.com",
@@ -13978,6 +14545,100 @@
       "airport_transfer",
       "wifi",
       "breakfast"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Le Novotel Hivernage est un hôtel de 112 chambres dans la rue Haroun Errachid. Il dispose de chambres avec vue sur la ville ou la piscine, d’un espace extérieur avec bassin pour enfants, d’une salle de sport et du restaurant Bazz’art.",
+        "Novotel Marrakech Hivernage is a 112-room hotel on Rue Haroun Errachid. It has city- and pool-view room categories, an outdoor pool area with a children's pool, a fitness room and Bazz’art restaurant.",
+        "نوفوتيل الحي الشتوي فندق يضم 112 غرفة في زنقة هارون الرشيد. يوفر فئات غرف بإطلالة على المدينة أو المسبح، ومسبحًا خارجيًا وحوضًا للأطفال وقاعة رياضة ومطعم بازارت.",
+        "Novotel Marrakech Hivernage es un hotel de 112 habitaciones en calle Haroun Errachid. Dispone de categorías con vistas a la ciudad o la piscina, zona de piscina exterior con piscina infantil, gimnasio y restaurante Bazz’art."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et familles",
+            "Rooms and families",
+            "الغرف والعائلات",
+            "Habitaciones y familias"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Chambres supérieures",
+                "Superior rooms",
+                "الغرف الممتازة",
+                "Habitaciones superiores"
+              ],
+              "text": [
+                "Certaines chambres supérieures de 27 m² disposent d’un lit double et d’un canapé-lit, avec capacité annoncée jusqu’à trois personnes. Des configurations avec lits séparés sont aussi proposées.",
+                "Selected 27 m² superior rooms have a double bed and sofa bed, with a stated maximum of three guests. Twin-bed configurations are also offered.",
+                "تضم بعض الغرف الممتازة بمساحة 27 م² سريرًا مزدوجًا وأريكة سرير، بسعة معلنة تصل إلى ثلاثة أشخاص. تتوفر أيضًا ترتيبات بأسرّة منفصلة.",
+                "Algunas habitaciones superiores de 27 m² tienen cama doble y sofá cama, con capacidad anunciada de hasta tres personas. También hay configuraciones con camas individuales."
+              ]
+            },
+            {
+              "title": [
+                "Familles et accessibilité",
+                "Families and accessibility",
+                "العائلات وإمكانية الولوج",
+                "Familias y accesibilidad"
+              ],
+              "text": [
+                "Accor annonce cinq chambres communicantes et une chambre adaptée à la mobilité réduite. Précisez les besoins de couchage ou d’accessibilité dès la réservation.",
+                "Accor lists five connecting rooms and one room adapted for reduced mobility. Specify bedding and accessibility needs when booking.",
+                "تذكر أكور خمس غرف متصلة وغرفة واحدة مهيأة لذوي الحركة المحدودة. حدد احتياجات الأسرّة أو الولوج عند الحجز.",
+                "Accor anuncia cinco habitaciones comunicadas y una adaptada para movilidad reducida. Indica las necesidades de camas y accesibilidad al reservar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et séjour",
+            "Dining and stay",
+            "المطعم والإقامة",
+            "Restauración y estancia"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Bazz’art et bars",
+                "Bazz’art and bars",
+                "بازارت والحانات",
+                "Bazz’art y bares"
+              ],
+              "text": [
+                "Restaurant Bazz’art, Comptoir Nomade et Bazz’art Lounge Bar sont des espaces distincts. Petit-déjeuner buffet annoncé de 8 h à 11 h.",
+                "Bazz’art restaurant, Comptoir Nomade and Bazz’art Lounge Bar are separate venues. Buffet breakfast is listed from 8 AM to 11 AM.",
+                "مطعم بازارت وكونتوار نوماد وبازارت لاونج بار فضاءات مستقلة. يُعلن عن بوفيه الفطور من 8:00 إلى 11:00.",
+                "Bazz’art, Comptoir Nomade y Bazz’art Lounge Bar son locales distintos. Se anuncia desayuno bufé de 8:00 a 11:00."
+              ]
+            },
+            {
+              "title": [
+                "Arrivée et assistance",
+                "Arrival and assistance",
+                "الوصول والخدمات",
+                "Llegada y asistencia"
+              ],
+              "text": [
+                "Arrivée à partir de 14 h, départ jusqu’à midi. Service de navette aéroport payant et garde d’enfants sur demande ; langues annoncées : français, arabe et anglais.",
+                "Check-in from 2 PM, check-out by noon. Paid airport shuttle and babysitting on request; listed staff languages are French, Arabic and English.",
+                "تسجيل الوصول من 14:00 والمغادرة حتى الظهر. خدمة نقل المطار مؤدى عنها ورعاية الأطفال عند الطلب؛ اللغات المعلنة الفرنسية والعربية والإنجليزية.",
+                "Entrada desde las 14:00, salida hasta las 12:00. Traslado al aeropuerto de pago y cuidado infantil bajo petición; idiomas anunciados: francés, árabe e inglés."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Le Novotel Hivernage est un hôtel de 112 chambres dans la rue Haroun Errachid. Il dispose de chambres avec vue sur la ville ou la piscine, d’un espace extérieur avec bassin pour enfants, d’une salle de sport et du restaurant Bazz’art.",
+      "Novotel Marrakech Hivernage is a 112-room hotel on Rue Haroun Errachid. It has city- and pool-view room categories, an outdoor pool area with a children's pool, a fitness room and Bazz’art restaurant.",
+      "نوفوتيل الحي الشتوي فندق يضم 112 غرفة في زنقة هارون الرشيد. يوفر فئات غرف بإطلالة على المدينة أو المسبح، ومسبحًا خارجيًا وحوضًا للأطفال وقاعة رياضة ومطعم بازارت.",
+      "Novotel Marrakech Hivernage es un hotel de 112 habitaciones en calle Haroun Errachid. Dispone de categorías con vistas a la ciudad o la piscina, zona de piscina exterior con piscina infantil, gimnasio y restaurante Bazz’art."
     ]
   },
   {
@@ -14014,12 +14675,12 @@
         "El hotel anuncia piscina infantil, cochecitos, tronas, menús infantiles y cuidado de niños; confirmar condiciones. Anuncia aparcamiento privado gratuito."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "El Andalous est un hôtel de l’Hivernage autour d’un jardin paysager et de piscines pour adultes et enfants. Il réunit hébergement, espace Andalouçia Spa, restaurants de cuisines diff",
-      "El Andalous is a Hivernage hotel with landscaped grounds, adult and children’s swimming pools, the Andalouçia Spa and several dining venues. Its Al Majliss conference center has spac",
-      "يقع فندق الأندلس في الحي الشتوي وسط حديقة ومسابح للبالغين والأطفال. يجمع الإقامة وسبا أندالوسيا ومطاعم مختلفة ومركز المؤتمرات المجلس الذي يضم قاعات للاجتماعات والحفلات ذات أحجام متنو",
-      "El Andalous es un hotel de Hivernage con jardines, piscinas para adultos y niños, el spa Andalouçia y varios espacios de restauración. El centro de conferencias Al Majliss dispone de"
+      "Hôtel de l’Hivernage à l’architecture d’inspiration arabo-andalouse, El Andalous s’organise autour de jardins et de piscines. Il dispose de chambres et…",
+      "El Andalous is a Hivernage hotel with Andalusian-inspired architecture, gardens and pools. It offers rooms and family apartments, several dining venues, a…",
+      "فندق الأندلس في الحي الشتوي بهندسة مستوحاة من الطراز الأندلسي، تحيط به الحدائق والمسابح. يوفر غرفًا وشققًا عائلية ومطاعم وسبا ومركز المؤتمرات المجلس.",
+      "El Andalous es un hotel de Hivernage de arquitectura inspirada en el estilo andalusí, jardines y piscinas. Dispone de habitaciones y apartamentos…"
     ],
     "reference": "https://arihmarrakechsafi.com/hotel/el-andalous/",
     "email": "contact@elandalous-marrakech.com",
@@ -14029,6 +14690,100 @@
       "meeting_room",
       "wifi",
       "breakfast"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Hôtel de l’Hivernage à l’architecture d’inspiration arabo-andalouse, El Andalous s’organise autour de jardins et de piscines. Il dispose de chambres et d’appartements familiaux, de plusieurs restaurants, d’un spa et du centre de conférences Al Majliss.",
+        "El Andalous is a Hivernage hotel with Andalusian-inspired architecture, gardens and pools. It offers rooms and family apartments, several dining venues, a spa and the Al Majliss conference center.",
+        "فندق الأندلس في الحي الشتوي بهندسة مستوحاة من الطراز الأندلسي، تحيط به الحدائق والمسابح. يوفر غرفًا وشققًا عائلية ومطاعم وسبا ومركز المؤتمرات المجلس.",
+        "El Andalous es un hotel de Hivernage de arquitectura inspirada en el estilo andalusí, jardines y piscinas. Dispone de habitaciones y apartamentos familiares, varios restaurantes, spa y centro de conferencias Al Majliss."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Hébergement et familles",
+            "Accommodations and families",
+            "الإقامة والعائلات",
+            "Alojamiento y familias"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Chambres et appartements",
+                "Rooms and apartments",
+                "الغرف والشقق",
+                "Habitaciones y apartamentos"
+              ],
+              "text": [
+                "Chambres doubles, triples et chambres avec vue piscine. Les appartements Amis et Familial sont annoncés jusqu’à quatre adultes et deux enfants ; vérifier la configuration et les conditions de la catégorie choisie.",
+                "Double, triple and pool-view rooms. The Friends and Family Apartments are listed for up to four adults and two children; confirm the selected category’s bedding and terms.",
+                "غرف مزدوجة وثلاثية وأخرى بإطلالة على المسبح. تُعرض شقق الأصدقاء والعائلات حتى أربعة بالغين وطفلين؛ تأكد من ترتيب الأسرّة وشروط الفئة المختارة.",
+                "Habitaciones dobles, triples y con vistas a la piscina. Los apartamentos para amigos y familias se anuncian para hasta cuatro adultos y dos niños; confirma la distribución y condiciones de la categoría."
+              ]
+            },
+            {
+              "title": [
+                "Enfants et bien-être",
+                "Children and wellness",
+                "الأطفال والراحة",
+                "Niños y bienestar"
+              ],
+              "text": [
+                "Bassin pour enfants, chaises hautes, poussettes et menus enfants annoncés. Le spa Andalouçia propose des soins de bien-être. La garde d’enfants et l’accès au spa sont à organiser avec l’hôtel.",
+                "A children's pool, high chairs, strollers and children's menus are listed. The Andalouçia spa offers wellness treatments. Arrange childcare and spa access with the hotel.",
+                "يعلن الفندق عن حوض للأطفال وكراسٍ مرتفعة وعربات وقوائم للأطفال. يقدم سبا أندالوسيا خدمات الراحة؛ تُنسق رعاية الأطفال والولوج إلى السبا مع الفندق.",
+                "Se anuncian piscina infantil, tronas, cochecitos y menús infantiles. El spa Andalouçia ofrece tratamientos de bienestar. Coordina el cuidado infantil y el acceso al spa con el hotel."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restaurants et événements",
+            "Dining and events",
+            "المطاعم والمناسبات",
+            "Restaurantes y eventos"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Les tables de l’hôtel",
+                "Hotel dining",
+                "مطاعم الفندق",
+                "Restaurantes del hotel"
+              ],
+              "text": [
+                "Cordoba sert petit-déjeuner, déjeuner et dîner. Al Amiria propose une table marocaine le soir (sauf mardi). Jardin Andalous se trouve près des piscines ; La Casa associe restauration et musique.",
+                "Cordoba serves breakfast, lunch and dinner. Al Amiria offers Moroccan dinner except Tuesday. Jardin Andalous is near the pools; La Casa combines dining and music.",
+                "يقدم كوردوبا الفطور والغداء والعشاء. يقدم الأميرة العشاء المغربي عدا الثلاثاء. تقع حديقة الأندلس قرب المسابح؛ يجمع لا كازا بين الطعام والموسيقى.",
+                "Cordoba sirve desayuno, almuerzo y cena. Al Amiria ofrece cenas marroquíes excepto los martes. Jardin Andalous está junto a las piscinas; La Casa combina restauración y música."
+              ]
+            },
+            {
+              "title": [
+                "Al Majliss",
+                "Al Majliss",
+                "المجلس",
+                "Al Majliss"
+              ],
+              "text": [
+                "Le centre dispose de sept salles de réunion et d’une grande salle. Le site indique jusqu’à 600 personnes pour certains montages de conférence et jusqu’à 500 pour les mariages ; la capacité dépend de la disposition retenue.",
+                "The center has seven meeting rooms and a larger hall. The operator lists up to 600 guests for certain conference setups and 500 for weddings; capacity depends on the selected layout.",
+                "يضم المركز سبع قاعات اجتماعات وقاعة كبيرة. يعلن الفندق عن سعة تصل إلى 600 شخص لبعض ترتيبات المؤتمرات و500 للأعراس؛ تختلف السعة حسب الترتيب المختار.",
+                "El centro dispone de siete salas y un salón principal. El hotel anuncia hasta 600 personas en ciertos montajes de conferencia y 500 para bodas; la capacidad depende de la disposición elegida."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Hôtel de l’Hivernage à l’architecture d’inspiration arabo-andalouse, El Andalous s’organise autour de jardins et de piscines. Il dispose de chambres et d’appartements familiaux, de plusieurs restaurants, d’un spa et du centre de conférences Al Majliss.",
+      "El Andalous is a Hivernage hotel with Andalusian-inspired architecture, gardens and pools. It offers rooms and family apartments, several dining venues, a spa and the Al Majliss conference center.",
+      "فندق الأندلس في الحي الشتوي بهندسة مستوحاة من الطراز الأندلسي، تحيط به الحدائق والمسابح. يوفر غرفًا وشققًا عائلية ومطاعم وسبا ومركز المؤتمرات المجلس.",
+      "El Andalous es un hotel de Hivernage de arquitectura inspirada en el estilo andalusí, jardines y piscinas. Dispone de habitaciones y apartamentos familiares, varios restaurantes, spa y centro de conferencias Al Majliss."
     ]
   },
   {
@@ -14065,12 +14820,12 @@
         "Se anuncian salas de reunión y centro de negocios; consultar capacidad, equipo y tarifas. Las páginas oficiales discrepan sobre el aparcamiento: confirmar condiciones antes de llegar en coche."
       ]
     ],
-    "profileReviewed": "2026-12-26",
+    "profileReviewed": "2026-12-27",
     "profileMeta": [
-      "Sur la rue Mohammed El Beqal à Guéliz, le Meriem propose chambres et suites, deux piscines extérieures, une terrasse et des salles de réunion pour événements. L’adresse se situe dans",
-      "On Rue Mohammed El Beqal in Guéliz, Hotel Meriem offers rooms and suites, two outdoor swimming pools, a terrace and meeting spaces for events. The location puts guests in the modern ",
-      "يقع فندق مريم في زنقة محمد البقال بجليز، ويوفر غرفاً وأجنحة ومسبحين خارجيين وشرفة وقاعات للاجتماعات والفعاليات. يوجد في المنطقة العصرية قرب المحلات ومحطة قطار مراكش.",
-      "En la calle Mohammed El Beqal, en Guéliz, el Hotel Meriem ofrece habitaciones y suites, dos piscinas exteriores, terraza y espacios de reuniones para eventos. La ubicación está en el"
+      "Sur la rue Mohammed El Beqal, le Meriem propose un hébergement de ville avec chambres doubles, triples ou familiales et suites. Les deux piscines…",
+      "On Rue Mohammed El Beqal, Hotel Meriem offers city accommodations with double, triple and family rooms as well as suites. Its two outdoor pools, terrace…",
+      "يقع فندق مريم بزنقة محمد البقال، ويوفر غرفًا مزدوجة وثلاثية وعائلية وأجنحة، مع مسبحين خارجيين وشرفة وفضاءات لتناول الطعام.",
+      "En calle Mohammed El Beqal, el Hotel Meriem ofrece alojamiento urbano con habitaciones dobles, triples, familiares y suites. Las dos piscinas exteriores,…"
     ],
     "reference": "https://arihmarrakechsafi.com/categories/hotel-4-etoiles/?city=marrakech",
     "email": "contact@hotelmeriem-marrakech.com",
@@ -14079,6 +14834,100 @@
       "meeting_room",
       "wifi",
       "breakfast"
+    ],
+    "editorialProfile": {
+      "about": [
+        "Sur la rue Mohammed El Beqal, le Meriem propose un hébergement de ville avec chambres doubles, triples ou familiales et suites. Les deux piscines extérieures, la terrasse et les espaces de restauration complètent le séjour.",
+        "On Rue Mohammed El Beqal, Hotel Meriem offers city accommodations with double, triple and family rooms as well as suites. Its two outdoor pools, terrace and dining facilities complement the stay.",
+        "يقع فندق مريم بزنقة محمد البقال، ويوفر غرفًا مزدوجة وثلاثية وعائلية وأجنحة، مع مسبحين خارجيين وشرفة وفضاءات لتناول الطعام.",
+        "En calle Mohammed El Beqal, el Hotel Meriem ofrece alojamiento urbano con habitaciones dobles, triples, familiares y suites. Las dos piscinas exteriores, la terraza y los espacios de restauración completan la estancia."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Chambres et séjour",
+            "Rooms and accommodation",
+            "الغرف والإقامة",
+            "Habitaciones y estancia"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Types de chambres",
+                "Room types",
+                "أنواع الغرف",
+                "Tipos de habitaciones"
+              ],
+              "text": [
+                "Les catégories comprennent des chambres doubles standard et supérieures, des triples et des chambres quadruples. Certaines chambres doubles sont annoncées à 20 m² ; les configurations et vues varient selon le choix.",
+                "Categories include standard and superior double rooms, triples and quadruple rooms. Some double rooms are listed at 20 m²; bed arrangements and views depend on the selected category.",
+                "تضم الفئات غرفًا مزدوجة عادية وممتازة وثلاثية ورباعية. تُعرض بعض الغرف المزدوجة بمساحة 20 م²؛ ويختلف ترتيب الأسرّة والإطلالة حسب الفئة.",
+                "Las categorías incluyen habitaciones dobles estándar y superiores, triples y cuádruples. Algunas dobles se anuncian con 20 m²; la distribución y las vistas dependen de la categoría escogida."
+              ]
+            },
+            {
+              "title": [
+                "Arrivée et départ",
+                "Check-in and check-out",
+                "الوصول والمغادرة",
+                "Entrada y salida"
+              ],
+              "text": [
+                "Arrivée à partir de 14 h ; départ jusqu’à 11 h selon les conditions publiées par l’hôtel. Les modalités de stationnement varient selon les pages, à confirmer avant l’arrivée.",
+                "The hotel lists check-in from 2 PM and check-out by 11 AM. Its parking information is inconsistent across pages, so confirm the arrangements before arrival.",
+                "بحسب شروط الفندق المعلنة، تسجيل الوصول من 14:00 والمغادرة حتى 11:00. تختلف معلومات ركن السيارات بين صفحات الفندق؛ يُرجى التأكد قبل الوصول.",
+                "El hotel indica entrada desde las 14:00 y salida hasta las 11:00. La información de aparcamiento varía entre páginas; conviene confirmar antes de llegar."
+              ]
+            }
+          ]
+        },
+        {
+          "title": [
+            "Restauration et réunions",
+            "Dining and meetings",
+            "المطعم والاجتماعات",
+            "Restauración y reuniones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Piscines et restaurant",
+                "Pools and restaurant",
+                "المسابح والمطعم",
+                "Piscinas y restaurante"
+              ],
+              "text": [
+                "Deux piscines extérieures, terrasse et espace de restauration offrant notamment buffet international et petit-déjeuner. Le site annonce le Wi-Fi dans les espaces communs.",
+                "Two outdoor pools, a terrace and dining facilities including an international buffet and breakfast. The hotel advertises Wi-Fi in common areas.",
+                "مسبحان خارجيان وشرفة وفضاء يقدم البوفيه العالمي والفطور. يعلن الفندق عن واي فاي في المساحات المشتركة.",
+                "Dos piscinas exteriores, terraza y restauración con bufé internacional y desayuno. El hotel anuncia wifi en las zonas comunes."
+              ]
+            },
+            {
+              "title": [
+                "Réunions et réceptions",
+                "Meetings and events",
+                "الاجتماعات والمناسبات",
+                "Reuniones y eventos"
+              ],
+              "text": [
+                "Salles de réception et centre d’affaires pour les demandes professionnelles. La capacité et les équipements dépendent du type de réunion ou d’événement.",
+                "Function rooms and a business center for professional inquiries. Capacity and equipment depend on the meeting or event setup.",
+                "قاعات مناسبات ومركز أعمال للطلبات المهنية. تتوقف السعة والتجهيزات على نوع الاجتماع أو المناسبة.",
+                "Salas de eventos y centro de negocios para consultas profesionales. La capacidad y el equipamiento dependen del tipo de reunión o evento."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "profileDescriptions": [
+      "Sur la rue Mohammed El Beqal, le Meriem propose un hébergement de ville avec chambres doubles, triples ou familiales et suites. Les deux piscines extérieures, la terrasse et les espaces de restauration complètent le séjour.",
+      "On Rue Mohammed El Beqal, Hotel Meriem offers city accommodations with double, triple and family rooms as well as suites. Its two outdoor pools, terrace and dining facilities complement the stay.",
+      "يقع فندق مريم بزنقة محمد البقال، ويوفر غرفًا مزدوجة وثلاثية وعائلية وأجنحة، مع مسبحين خارجيين وشرفة وفضاءات لتناول الطعام.",
+      "En calle Mohammed El Beqal, el Hotel Meriem ofrece alojamiento urbano con habitaciones dobles, triples, familiares y suites. Las dos piscinas exteriores, la terraza y los espacios de restauración completan la estancia."
     ]
   },
   {
