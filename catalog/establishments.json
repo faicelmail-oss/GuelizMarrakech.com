@@ -17166,16 +17166,16 @@
     ],
     "officialHours": true,
     "profileDescriptions": [
-      "Laboratoire de biologie médicale situé boulevard Allal Al Fassi, près du secteur Majorelle. Il réalise des analyses sanguines et des examens de biochimie, hématologie et microbiologie. Les prélèvements au laboratoire sont possibles sans rendez-vous ; des prélèvements à domicile sont organisés sur demande.",
-      "Medical analysis laboratory on Boulevard Allal Al Fassi near Majorelle. It provides blood tests and laboratory testing in biochemistry, hematology and microbiology. On-site sample collection is available without an appointment; home sample collection can be arranged separately.",
-      "مختبر للتحاليل الطبية بشارع علال الفاسي قرب منطقة ماجوريل. ينجز تحاليل الدم والكيمياء الحيوية وعلم الدم والأحياء الدقيقة. يمكن إجراء أخذ العينات في المختبر دون موعد، كما يمكن ترتيب أخذ العينات في المنزل عند الطلب.",
-      "Laboratorio de análisis clínicos en boulevard Allal Al Fassi, cerca de Majorelle. Realiza análisis de sangre y pruebas de bioquímica, hematología y microbiología. La toma de muestras en el centro no requiere cita; la toma a domicilio se organiza por separado."
+      "Al Majd est un laboratoire d’analyses médicales du centre d’affaires Al Baraka, boulevard Allal Al Fassi. Les prélèvements se font au laboratoire ou, sur demande, à domicile ou à l’hôtel.",
+      "Al Majd is a medical testing laboratory in the Al Baraka business center on Boulevard Allal Al Fassi. Sample collection is available at the lab or, by request, at a home or hotel.",
+      "المجد مختبر للتحاليل الطبية بمركز الأعمال البركة بشارع علال الفاسي، مع أخذ العينات بالمختبر أو في المنزل أو الفندق عند الطلب.",
+      "Al Majd es un laboratorio de análisis clínicos en el centro de negocios Al Baraka, en el bulevar Allal Al Fassi. Se realizan extracciones en el centro o, previa solicitud, en domicilios y hoteles."
     ],
     "profileMeta": [
-      "Laboratoire de biologie médicale situé boulevard Allal Al Fassi, près du secteur Majorelle. Il réalise des analyses sanguines et des examens de biochimie, hématologie et microbiologie. Les prélèvements au laboratoire sont possibles sans rendez-vous ; des prélèvements à domicile sont organisés sur demande.",
-      "Medical analysis laboratory on Boulevard Allal Al Fassi near Majorelle. It provides blood tests and laboratory testing in biochemistry, hematology and microbiology. On-site sample collection is available without an appointment; home sample collection can be arranged separately.",
-      "مختبر للتحاليل الطبية بشارع علال الفاسي قرب منطقة ماجوريل. ينجز تحاليل الدم والكيمياء الحيوية وعلم الدم والأحياء الدقيقة. يمكن إجراء أخذ العينات في المختبر دون موعد، كما يمكن ترتيب أخذ العينات في المنزل عند الطلب.",
-      "Laboratorio de análisis clínicos en boulevard Allal Al Fassi, cerca de Majorelle. Realiza análisis de sangre y pruebas de bioquímica, hematología y microbiología. La toma de muestras en el centro no requiere cita; la toma a domicilio se organiza por separado."
+      "Al Majd est un laboratoire d’analyses médicales du centre d’affaires Al Baraka, boulevard Allal Al Fassi. Les prélèvements se font au laboratoire ou, sur…",
+      "Al Majd is a medical testing laboratory in the Al Baraka business center on Boulevard Allal Al Fassi. Sample collection is available at the lab or, by…",
+      "المجد مختبر للتحاليل الطبية بمركز الأعمال البركة بشارع علال الفاسي، مع أخذ العينات بالمختبر أو في المنزل أو الفندق عند الطلب.",
+      "Al Majd es un laboratorio de análisis clínicos en el centro de negocios Al Baraka, en el bulevar Allal Al Fassi. Se realizan extracciones en el centro o…"
     ],
     "profileServices": [
       "Prélèvements • Biochimie • Hématologie • Microbiologie • Analyses hormonales • Prélèvements à domicile sur rendez-vous",
@@ -17198,7 +17198,65 @@
       ]
     ],
     "reference": "https://laboratoire-marrakech-almajd.com/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Al Majd est un laboratoire d’analyses médicales du centre d’affaires Al Baraka, boulevard Allal Al Fassi. Les prélèvements se font au laboratoire ou, sur demande, à domicile ou à l’hôtel.",
+        "Al Majd is a medical testing laboratory in the Al Baraka business center on Boulevard Allal Al Fassi. Sample collection is available at the lab or, by request, at a home or hotel.",
+        "المجد مختبر للتحاليل الطبية بمركز الأعمال البركة بشارع علال الفاسي، مع أخذ العينات بالمختبر أو في المنزل أو الفندق عند الطلب.",
+        "Al Majd es un laboratorio de análisis clínicos en el centro de negocios Al Baraka, en el bulevar Allal Al Fassi. Se realizan extracciones en el centro o, previa solicitud, en domicilios y hoteles."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Examens et prélèvements",
+            "Testing and sampling",
+            "التحاليل وأخذ العينات",
+            "Análisis y extracciones"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Domaines d’analyse",
+                "Test categories",
+                "مجالات التحاليل",
+                "Tipos de análisis"
+              ],
+              "text": [
+                "Biochimie, microbiologie, virologie, immunoanalyses et biologie de la reproduction.",
+                "Biochemistry, microbiology, virology, immunoassays and reproductive biology.",
+                "الكيمياء الحيوية والأحياء الدقيقة والفيروسات والتحاليل المناعية وبيولوجيا الإنجاب.",
+                "Bioquímica, microbiología, virología, inmunoanálisis y biología de la reproducción."
+              ]
+            },
+            {
+              "title": [
+                "Accès et prélèvements hors site",
+                "Walk-in and offsite sampling",
+                "الزيارة وأخذ العينات خارج المختبر",
+                "Acceso y extracciones fuera del centro"
+              ],
+              "text": [
+                "Les prélèvements au laboratoire sont accessibles sans rendez-vous. Pour un prélèvement à domicile ou à l’hôtel, le numéro de réservation est le +212 720 28 21 21.",
+                "On-site sampling is available without an appointment. For home or hotel sample collection, the appointment number is +212 720 28 21 21.",
+                "يمكن أخذ العينات بالمختبر دون موعد. لحجز أخذ العينات في المنزل أو الفندق، الرقم هو ‎+212 720 28 21 21.",
+                "Las extracciones en el laboratorio se realizan sin cita. Para solicitar una extracción a domicilio o en el hotel, el teléfono de citas es +212 720 28 21 21."
+              ],
+              "link": {
+                "url": "https://laboratoire-marrakech-almajd.com/",
+                "label": [
+                  "Contacter le laboratoire",
+                  "Contact laboratory",
+                  "التواصل مع المختبر",
+                  "Contactar con el laboratorio"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Cabinet dentaire Dr Assma Elmoutawakil",
@@ -17208,16 +17266,16 @@
     "phone": "+212 663 31 28 40",
     "email": "elmoutawakil.dental.clinic@gmail.com",
     "profileDescriptions": [
-      "Le cabinet du Dr Assma Elmoutawakil se trouve avenue Mohammed V. Son activité comprend notamment l'orthodontie des enfants et adultes, le suivi dentaire, les traitements par aligneurs et l'implantologie. Les consultations permettent de discuter des options adaptées à chaque situation.",
-      "Dr Assma Elmoutawakil's dental practice is on Avenue Mohammed V. Its services include orthodontics for children and adults, routine dental care, clear aligners and implant dentistry. Patients can discuss suitable treatment options at a consultation.",
-      "تقع عيادة الدكتورة أسماء المتوكل في شارع محمد الخامس. تشمل أنشطتها تقويم أسنان الأطفال والبالغين والعناية الدورية والتقويم الشفاف وزراعة الأسنان. وتتيح الاستشارة مناقشة الخيارات المناسبة لكل حالة.",
-      "La consulta de la Dra. Assma Elmoutawakil está en la avenida Mohammed V. Ofrece ortodoncia infantil y de adultos, cuidados dentales, alineadores transparentes e implantología. En la consulta se pueden valorar las opciones adecuadas para cada caso."
+      "Le cabinet du Dr Assma Elmoutawakil, avenue Mohammed V, propose notamment des soins orthodontiques pour enfants et adultes, ainsi que de l’implantologie et d’autres traitements dentaires.",
+      "Dr. Assma Elmoutawakil’s practice on Avenue Mohammed V offers orthodontic care for children and adults, alongside implants and other dental services.",
+      "تقدم عيادة الدكتورة أسماء المتوكل بشارع محمد الخامس خدمات تقويم أسنان الأطفال والبالغين، إلى جانب زراعة الأسنان وخدمات أخرى.",
+      "La consulta de la Dra. Assma Elmoutawakil, en la avenida Mohammed V, ofrece ortodoncia infantil y de adultos, junto con implantología y otros servicios dentales."
     ],
     "profileMeta": [
-      "Le cabinet du Dr Assma Elmoutawakil se trouve avenue Mohammed V. Son activité comprend notamment l'orthodontie des enfants et adultes, le suivi dentaire, les traitements par aligneurs et l'implantologie. Les consultations permettent de discuter des options adaptées à chaque situation.",
-      "Dr Assma Elmoutawakil's dental practice is on Avenue Mohammed V. Its services include orthodontics for children and adults, routine dental care, clear aligners and implant dentistry. Patients can discuss suitable treatment options at a consultation.",
-      "تقع عيادة الدكتورة أسماء المتوكل في شارع محمد الخامس. تشمل أنشطتها تقويم أسنان الأطفال والبالغين والعناية الدورية والتقويم الشفاف وزراعة الأسنان. وتتيح الاستشارة مناقشة الخيارات المناسبة لكل حالة.",
-      "La consulta de la Dra. Assma Elmoutawakil está en la avenida Mohammed V. Ofrece ortodoncia infantil y de adultos, cuidados dentales, alineadores transparentes e implantología. En la consulta se pueden valorar las opciones adecuadas para cada caso."
+      "Le cabinet du Dr Assma Elmoutawakil, avenue Mohammed V, propose notamment des soins orthodontiques pour enfants et adultes, ainsi que de l’implantologie et…",
+      "Dr. Assma Elmoutawakil’s practice on Avenue Mohammed V offers orthodontic care for children and adults, alongside implants and other dental services.",
+      "تقدم عيادة الدكتورة أسماء المتوكل بشارع محمد الخامس خدمات تقويم أسنان الأطفال والبالغين، إلى جانب زراعة الأسنان وخدمات أخرى.",
+      "La consulta de la Dra. Assma Elmoutawakil, en la avenida Mohammed V, ofrece ortodoncia infantil y de adultos, junto con implantología y otros servicios…"
     ],
     "profileServices": [
       "Orthodontie • Aligneurs • Implantologie • Soins dentaires • Parodontie",
@@ -17240,7 +17298,81 @@
       ]
     ],
     "reference": "https://assmadentalclinic.com/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Le cabinet du Dr Assma Elmoutawakil, avenue Mohammed V, propose notamment des soins orthodontiques pour enfants et adultes, ainsi que de l’implantologie et d’autres traitements dentaires.",
+        "Dr. Assma Elmoutawakil’s practice on Avenue Mohammed V offers orthodontic care for children and adults, alongside implants and other dental services.",
+        "تقدم عيادة الدكتورة أسماء المتوكل بشارع محمد الخامس خدمات تقويم أسنان الأطفال والبالغين، إلى جانب زراعة الأسنان وخدمات أخرى.",
+        "La consulta de la Dra. Assma Elmoutawakil, en la avenida Mohammed V, ofrece ortodoncia infantil y de adultos, junto con implantología y otros servicios dentales."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les soins",
+            "Dental services",
+            "خدمات الأسنان",
+            "Servicios dentales"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Orthodontie",
+                "Orthodontics",
+                "تقويم الأسنان",
+                "Ortodoncia"
+              ],
+              "text": [
+                "Appareils de correction orthodontique visibles ou invisibles et traitements par aligneurs transparents, pour enfants et adultes.",
+                "Visible and invisible orthodontic appliances and clear aligner treatment for children and adults.",
+                "أجهزة التقويم الظاهرة وغير الظاهرة والقوالب الشفافة، للأطفال والبالغين.",
+                "Aparatos de ortodoncia visibles e invisibles y tratamientos con alineadores transparentes para niños y adultos."
+              ]
+            },
+            {
+              "title": [
+                "Autres actes dentaires",
+                "Other dental care",
+                "خدمات أخرى للأسنان",
+                "Otros tratamientos dentales"
+              ],
+              "text": [
+                "Implants, prothèses dentaires et soins des gencives.",
+                "Implants, dental prostheses and gum care.",
+                "زراعة الأسنان والتركيبات والعناية باللثة.",
+                "Implantes, prótesis dentales y atención de las encías."
+              ],
+              "link": {
+                "url": "https://assmadentalclinic.com/",
+                "label": [
+                  "Contacter le cabinet",
+                  "Contact practice",
+                  "التواصل مع العيادة",
+                  "Contactar con la consulta"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Rendez-vous",
+                "Appointments",
+                "المواعيد",
+                "Citas"
+              ],
+              "text": [
+                "Le cabinet est dans la résidence Abderahmane, premier étage, n° 4. Il publie un contact WhatsApp au +212 663 31 28 40 pour les demandes de rendez-vous.",
+                "The practice is in Résidence Abderahmane, first floor, unit 4. Its WhatsApp contact for appointment requests is +212 663 31 28 40.",
+                "تقع العيادة في إقامة عبد الرحمن، الطابق الأول، رقم 4. يمكن إرسال طلبات المواعيد عبر واتساب على الرقم ‎+212 663 31 28 40.",
+                "La consulta está en Résidence Abderahmane, primera planta, n.º 4. Publica el contacto de WhatsApp +212 663 31 28 40 para solicitar citas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "hours": "Monday 10:00-18:00, Tuesday 10:00-18:00, Wednesday 10:00-18:00, Thursday 10:00-18:00, Friday 10:00-18:00, Saturday 10:00-14:00",
+    "officialHours": true
   },
   {
     "name": "Cabinet dentaire Dr Nada Saadalbichr",
@@ -17249,16 +17381,16 @@
     "website": "https://www.dentistamarrakech.com/",
     "phone": "+212 664 00 77 60",
     "profileDescriptions": [
-      "Le cabinet dentaire du Dr Nada Saadalbichr reçoit les patients au centre d'affaires Farid. Son activité comprend les soins conservateurs, les prothèses, l'implantologie, les aligneurs et les soins pour enfants. Le cabinet peut également être contacté pour une douleur ou une demande de consultation urgente.",
-      "Dr Nada Saadalbichr's dental office at Centre d'Affaires Farid provides restorative care, prosthetics, implants, aligners and children's dental care. The practice can also be contacted about dental pain or an urgent appointment.",
-      "عيادة أسنان بمركز الأعمال فريد تقدم العلاجات الترميمية والتعويضات السنية وزراعة الأسنان والتقويم الشفاف وعلاج أسنان الأطفال. ويمكن التواصل معها للاستفسار عن الألم أو طلب موعد مستعجل.",
-      "La consulta de la Dra. Nada Saadalbichr, en el centro de negocios Farid, ofrece odontología conservadora, prótesis, implantes, alineadores y atención infantil. También se puede llamar por dolor dental o para solicitar una cita urgente."
+      "Le cabinet du Dr Nada Saadalbichr au centre d’affaires Farid propose notamment des soins dentaires pour les enfants, des aligneurs orthodontiques et des traitements de restauration dentaire.",
+      "At Centre d’Affaires Farid, Dr. Nada Saadalbichr’s practice provides children’s dentistry, orthodontic aligners and restorative dental care.",
+      "تقدم عيادة الدكتورة ندى سعد البشر بمركز الأعمال فريد خدمات علاج أسنان الأطفال وتقويم الأسنان بالقوالب الشفافة وترميم الأسنان.",
+      "En el centro de negocios Farid, la consulta de la Dra. Nada Saadalbichr ofrece atención infantil, ortodoncia con alineadores y tratamientos de restauración dental."
     ],
     "profileMeta": [
-      "Le cabinet dentaire du Dr Nada Saadalbichr reçoit les patients au centre d'affaires Farid. Son activité comprend les soins conservateurs, les prothèses, l'implantologie, les aligneurs et les soins pour enfants. Le cabinet peut également être contacté pour une douleur ou une demande de consultation urgente.",
-      "Dr Nada Saadalbichr's dental office at Centre d'Affaires Farid provides restorative care, prosthetics, implants, aligners and children's dental care. The practice can also be contacted about dental pain or an urgent appointment.",
-      "عيادة أسنان بمركز الأعمال فريد تقدم العلاجات الترميمية والتعويضات السنية وزراعة الأسنان والتقويم الشفاف وعلاج أسنان الأطفال. ويمكن التواصل معها للاستفسار عن الألم أو طلب موعد مستعجل.",
-      "La consulta de la Dra. Nada Saadalbichr, en el centro de negocios Farid, ofrece odontología conservadora, prótesis, implantes, alineadores y atención infantil. También se puede llamar por dolor dental o para solicitar una cita urgente."
+      "Le cabinet du Dr Nada Saadalbichr au centre d’affaires Farid propose notamment des soins dentaires pour les enfants, des aligneurs orthodontiques et des…",
+      "At Centre d’Affaires Farid, Dr. Nada Saadalbichr’s practice provides children’s dentistry, orthodontic aligners and restorative dental care.",
+      "تقدم عيادة الدكتورة ندى سعد البشر بمركز الأعمال فريد خدمات علاج أسنان الأطفال وتقويم الأسنان بالقوالب الشفافة وترميم الأسنان.",
+      "En el centro de negocios Farid, la consulta de la Dra. Nada Saadalbichr ofrece atención infantil, ortodoncia con alineadores y tratamientos de restauración…"
     ],
     "profileServices": [
       "Soins conservateurs • Prothèses • Implantologie • Aligneurs • Soins pour enfants • Parodontie",
@@ -17281,7 +17413,70 @@
       ]
     ],
     "reference": "https://www.dentistamarrakech.com/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Le cabinet du Dr Nada Saadalbichr au centre d’affaires Farid propose notamment des soins dentaires pour les enfants, des aligneurs orthodontiques et des traitements de restauration dentaire.",
+        "At Centre d’Affaires Farid, Dr. Nada Saadalbichr’s practice provides children’s dentistry, orthodontic aligners and restorative dental care.",
+        "تقدم عيادة الدكتورة ندى سعد البشر بمركز الأعمال فريد خدمات علاج أسنان الأطفال وتقويم الأسنان بالقوالب الشفافة وترميم الأسنان.",
+        "En el centro de negocios Farid, la consulta de la Dra. Nada Saadalbichr ofrece atención infantil, ortodoncia con alineadores y tratamientos de restauración dental."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les soins",
+            "Dental services",
+            "خدمات الأسنان",
+            "Servicios dentales"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Aligneurs et contention",
+                "Aligners and retainers",
+                "القوالب الشفافة وتثبيت التقويم",
+                "Alineadores y retenedores"
+              ],
+              "text": [
+                "Aligneurs orthodontiques transparents et dispositifs de contention.",
+                "Clear orthodontic aligners and retention devices.",
+                "قوالب التقويم الشفافة وأجهزة تثبيت الأسنان بعد التقويم.",
+                "Alineadores transparentes y aparatos de retención."
+              ]
+            },
+            {
+              "title": [
+                "Soins et restauration",
+                "Care and restoration",
+                "العناية والترميم",
+                "Atención y restauración"
+              ],
+              "text": [
+                "Soins des gencives, prothèses et soins dentaires pour enfants. Le formulaire de prise de rendez-vous envoie la demande sur WhatsApp ; le cabinet confirme ensuite la date et l’heure.",
+                "Gum care, prostheses, and children’s dental care. Its online appointment form sends the request via WhatsApp; the practice subsequently confirms the date and time.",
+                "علاج اللثة والتركيبات وعلاج أسنان الأطفال. يرسل نموذج الموعد الطلب عبر واتساب، وتؤكد العيادة التاريخ والوقت لاحقاً.",
+                "Periodoncia, prótesis y atención infantil. El formulario de citas envía la solicitud por WhatsApp; la consulta confirma después la fecha y la hora."
+              ],
+              "link": {
+                "url": "https://www.dentistamarrakech.com/",
+                "label": [
+                  "Contacter le cabinet",
+                  "Contact practice",
+                  "التواصل مع العيادة",
+                  "Contactar con la consulta"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "hours": "Monday 08:30-17:30, Tuesday 08:30-17:30, Wednesday 08:30-17:30, Thursday 08:30-17:30, Friday 08:30-17:30, Saturday 08:30-14:00",
+    "closedDays": [
+      "Sunday"
+    ],
+    "officialHours": true
   },
   {
     "name": "Cabinet dentaire Dr Salem Benyaich",
@@ -17295,16 +17490,16 @@
     ],
     "officialHours": true,
     "profileDescriptions": [
-      "Le cabinet du Dr Salem Benyaich occupe le troisième étage de la résidence Nour 2, avenue Hassan II. Il propose des soins dentaires pour adultes et enfants, des prothèses, des implants, des soins des gencives et de la chirurgie orale. Les rendez-vous se prennent auprès du cabinet.",
-      "Dr Salem Benyaich's dental practice is on the third floor of Résidence Nour 2 on Avenue Hassan II. It provides dental care for adults and children, prosthetics, implants, gum care and oral surgery. Appointments are arranged with the practice.",
-      "تقع عيادة الأسنان في الطابق الثالث من إقامة نور 2 بشارع الحسن الثاني. تقدم خدمات علاج أسنان الكبار والأطفال والتعويضات السنية وزراعة الأسنان وعلاج اللثة وجراحة الفم. تُرتب المواعيد مع العيادة.",
-      "La consulta del Dr. Salem Benyaich ocupa la tercera planta de Résidence Nour 2, en la avenida Hassan II. Ofrece atención dental para adultos y niños, prótesis, implantes, cuidados de las encías y cirugía oral. Las citas se coordinan directamente con la consulta."
+      "Au sein de la résidence Nour 2, le cabinet du Dr Salem Benyaich propose des soins dentaires courants pour adultes et enfants, ainsi que des traitements de restauration et de chirurgie orale.",
+      "Located in Résidence Nour 2, Dr. Salem Benyaich’s practice offers routine dental care for adults and children, as well as restorative and oral surgical services.",
+      "تقدم عيادة الدكتور سالم بنعيش بإقامة نور 2 خدمات العناية بالأسنان للبالغين والأطفال، إلى جانب ترميم الأسنان وجراحة الفم.",
+      "En Résidence Nour 2, la consulta del Dr. Salem Benyaich ofrece atención dental habitual para adultos y niños, así como servicios de restauración y cirugía oral."
     ],
     "profileMeta": [
-      "Le cabinet du Dr Salem Benyaich occupe le troisième étage de la résidence Nour 2, avenue Hassan II. Il propose des soins dentaires pour adultes et enfants, des prothèses, des implants, des soins des gencives et de la chirurgie orale. Les rendez-vous se prennent auprès du cabinet.",
-      "Dr Salem Benyaich's dental practice is on the third floor of Résidence Nour 2 on Avenue Hassan II. It provides dental care for adults and children, prosthetics, implants, gum care and oral surgery. Appointments are arranged with the practice.",
-      "تقع عيادة الأسنان في الطابق الثالث من إقامة نور 2 بشارع الحسن الثاني. تقدم خدمات علاج أسنان الكبار والأطفال والتعويضات السنية وزراعة الأسنان وعلاج اللثة وجراحة الفم. تُرتب المواعيد مع العيادة.",
-      "La consulta del Dr. Salem Benyaich ocupa la tercera planta de Résidence Nour 2, en la avenida Hassan II. Ofrece atención dental para adultos y niños, prótesis, implantes, cuidados de las encías y cirugía oral. Las citas se coordinan directamente con la consulta."
+      "Au sein de la résidence Nour 2, le cabinet du Dr Salem Benyaich propose des soins dentaires courants pour adultes et enfants, ainsi que des traitements de…",
+      "Located in Résidence Nour 2, Dr. Salem Benyaich’s practice offers routine dental care for adults and children, as well as restorative and oral surgical…",
+      "تقدم عيادة الدكتور سالم بنعيش بإقامة نور 2 خدمات العناية بالأسنان للبالغين والأطفال، إلى جانب ترميم الأسنان وجراحة الفم.",
+      "En Résidence Nour 2, la consulta del Dr. Salem Benyaich ofrece atención dental habitual para adultos y niños, así como servicios de restauración y cirugía…"
     ],
     "profileServices": [
       "Soins dentaires • Prothèses • Imagerie dentaire • Implantologie • Soins pour enfants • Parodontie",
@@ -17328,7 +17523,79 @@
     ],
     "reference": "https://drsalembenyaich.com/contact/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "Au sein de la résidence Nour 2, le cabinet du Dr Salem Benyaich propose des soins dentaires courants pour adultes et enfants, ainsi que des traitements de restauration et de chirurgie orale.",
+        "Located in Résidence Nour 2, Dr. Salem Benyaich’s practice offers routine dental care for adults and children, as well as restorative and oral surgical services.",
+        "تقدم عيادة الدكتور سالم بنعيش بإقامة نور 2 خدمات العناية بالأسنان للبالغين والأطفال، إلى جانب ترميم الأسنان وجراحة الفم.",
+        "En Résidence Nour 2, la consulta del Dr. Salem Benyaich ofrece atención dental habitual para adultos y niños, así como servicios de restauración y cirugía oral."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Soins proposés",
+            "Care categories",
+            "خدمات العناية",
+            "Tipos de atención"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Soins courants et suivi",
+                "Routine care and follow-up",
+                "العناية المعتادة والمتابعة",
+                "Atención habitual y seguimiento"
+              ],
+              "text": [
+                "Soins conservateurs, soins dentaires des enfants et traitements des gencives.",
+                "Conservative dental treatment, children’s dentistry and gum care.",
+                "العناية المحافظة على الأسنان وعلاج أسنان الأطفال والعناية باللثة.",
+                "Odontología conservadora, atención dental infantil y cuidado de las encías."
+              ]
+            },
+            {
+              "title": [
+                "Restauration et chirurgie",
+                "Restoration and surgery",
+                "الترميم والجراحة",
+                "Restauración y cirugía"
+              ],
+              "text": [
+                "Prothèses fixes et amovibles, implants, chirurgie orale et radiologie dentaire.",
+                "Fixed and removable prostheses, implants, oral surgery and dental radiology.",
+                "التركيبات الثابتة والمتحركة وزراعة الأسنان وجراحة الفم والتصوير الشعاعي للأسنان.",
+                "Prótesis fijas y removibles, implantes, cirugía oral y radiología dental."
+              ],
+              "link": {
+                "url": "https://drsalembenyaich.com/contact/",
+                "label": [
+                  "Coordonnées du cabinet",
+                  "Practice contact",
+                  "بيانات الاتصال بالعيادة",
+                  "Contacto de la consulta"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Rendez-vous",
+                "Appointments",
+                "المواعيد",
+                "Citas"
+              ],
+              "text": [
+                "Le cabinet se trouve au-dessus du café La Marlette, dans la résidence Nour 2. Un deuxième numéro est le +212 626 30 24 26.",
+                "The practice is above La Marlette café in Résidence Nour 2. A second contact number is +212 626 30 24 26.",
+                "تقع العيادة فوق مقهى لا مارليت بإقامة نور 2. رقم الاتصال الثاني هو ‎+212 626 30 24 26.",
+                "La consulta está encima de la cafetería La Marlette, en Résidence Nour 2. Su segundo teléfono es +212 626 30 24 26."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Hamza Optic Guéliz",
@@ -17425,16 +17692,16 @@
     ],
     "officialHours": true,
     "profileDescriptions": [
-      "Au 31 avenue Yacoub El Mansour, ce laboratoire réalise des analyses biologiques et des prélèvements pour les patients de Guéliz. Il propose également des examens spécialisés, un service de prélèvement à domicile sur demande et un accès aux résultats en ligne.",
-      "At 31 Avenue Yacoub El Mansour, this laboratory provides medical analysis and sample collection for patients in Guéliz. It also offers specialized tests, home collection on request and access to results online.",
-      "يجري مختبر يعقوب المنصور في رقم 31 بالشارع نفسه التحاليل الطبية وأخذ العينات. كما يوفر تحاليل متخصصة وأخذ العينات في المنزل عند الطلب والاطلاع على النتائج عبر الإنترنت.",
-      "En el número 31 de avenue Yacoub El Mansour, este laboratorio realiza análisis clínicos y toma de muestras. También ofrece pruebas especializadas, toma a domicilio previa solicitud y acceso a los resultados en línea."
+      "Le Laboratoire Yacoub El Mansour réalise des analyses de biologie médicale courantes et des examens spécifiques. Son site distingue les prélèvements habituels des examens pour lesquels un contact préalable est recommandé.",
+      "Laboratoire Yacoub El Mansour provides routine medical laboratory testing and selected specialized tests. The laboratory distinguishes routine sampling from tests for which contacting the lab first is recommended.",
+      "يقدم مختبر يعقوب المنصور تحاليل بيولوجية طبية عادية وفحوصات خاصة. ويميز بين أخذ العينات المعتاد والفحوصات التي يُفضل الاتصال بالمختبر قبل إجرائها.",
+      "El Laboratorio Yacoub El Mansour realiza análisis clínicos habituales y pruebas específicas. Distingue las extracciones habituales de aquellas pruebas para las que recomienda contactar previamente."
     ],
     "profileMeta": [
-      "Au 31 avenue Yacoub El Mansour, ce laboratoire réalise des analyses biologiques et des prélèvements pour les patients de Guéliz. Il propose également des examens spécialisés, un service de prélèvement à domicile sur demande et un accès aux résultats en ligne.",
-      "At 31 Avenue Yacoub El Mansour, this laboratory provides medical analysis and sample collection for patients in Guéliz. It also offers specialized tests, home collection on request and access to results online.",
-      "يجري مختبر يعقوب المنصور في رقم 31 بالشارع نفسه التحاليل الطبية وأخذ العينات. كما يوفر تحاليل متخصصة وأخذ العينات في المنزل عند الطلب والاطلاع على النتائج عبر الإنترنت.",
-      "En el número 31 de avenue Yacoub El Mansour, este laboratorio realiza análisis clínicos y toma de muestras. También ofrece pruebas especializadas, toma a domicilio previa solicitud y acceso a los resultados en línea."
+      "Le Laboratoire Yacoub El Mansour réalise des analyses de biologie médicale courantes et des examens spécifiques. Son site distingue les prélèvements…",
+      "Laboratoire Yacoub El Mansour provides routine medical laboratory testing and selected specialized tests. The laboratory distinguishes routine sampling from…",
+      "يقدم مختبر يعقوب المنصور تحاليل بيولوجية طبية عادية وفحوصات خاصة. ويميز بين أخذ العينات المعتاد والفحوصات التي يُفضل الاتصال بالمختبر قبل إجرائها.",
+      "El Laboratorio Yacoub El Mansour realiza análisis clínicos habituales y pruebas específicas. Distingue las extracciones habituales de aquellas pruebas para…"
     ],
     "profileServices": [
       "Analyses médicales • Prélèvements • Examens spécialisés • Résultats en ligne • Prélèvements à domicile sur demande",
@@ -17457,7 +17724,65 @@
       ]
     ],
     "reference": "https://www.laboyacoubmansour.com/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Le Laboratoire Yacoub El Mansour réalise des analyses de biologie médicale courantes et des examens spécifiques. Son site distingue les prélèvements habituels des examens pour lesquels un contact préalable est recommandé.",
+        "Laboratoire Yacoub El Mansour provides routine medical laboratory testing and selected specialized tests. The laboratory distinguishes routine sampling from tests for which contacting the lab first is recommended.",
+        "يقدم مختبر يعقوب المنصور تحاليل بيولوجية طبية عادية وفحوصات خاصة. ويميز بين أخذ العينات المعتاد والفحوصات التي يُفضل الاتصال بالمختبر قبل إجرائها.",
+        "El Laboratorio Yacoub El Mansour realiza análisis clínicos habituales y pruebas específicas. Distingue las extracciones habituales de aquellas pruebas para las que recomienda contactar previamente."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Examens et accès",
+            "Testing and access",
+            "الفحوصات وإمكانية الوصول",
+            "Pruebas y acceso"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Analyses proposées",
+                "Available test categories",
+                "أنواع التحاليل",
+                "Tipos de análisis"
+              ],
+              "text": [
+                "La liste comprend les analyses sanguines, bilans rénaux, hépatiques et thyroïdiens, ainsi que l’ECBU, le spermogramme et un test respiratoire pour H. pylori.",
+                "Listed categories include blood testing, kidney, liver and thyroid panels, urine culture, semen analysis and an H. pylori breath test.",
+                "تشمل القائمة تحاليل الدم ووظائف الكلى والكبد والغدة الدرقية، وزرع البول وتحليل السائل المنوي واختبار التنفس لجرثومة المعدة.",
+                "La lista incluye análisis de sangre, paneles renales, hepáticos y tiroideos, urocultivo, seminograma y prueba de aliento para H. pylori."
+              ],
+              "link": {
+                "url": "https://www.laboyacoubmansour.com/",
+                "label": [
+                  "Site du laboratoire",
+                  "Laboratory website",
+                  "موقع المختبر",
+                  "Web del laboratorio"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Prélèvements et résultats",
+                "Sampling and results",
+                "أخذ العينات والنتائج",
+                "Extracciones y resultados"
+              ],
+              "text": [
+                "Les analyses courantes sont accessibles sans rendez-vous ; contactez le laboratoire avant un examen spécialisé. Le prélèvement à domicile dépend de l’analyse et de l’adresse. Résultats accessibles via le site ; autre numéro : +212 698 99 24 59.",
+                "Routine tests are available without an appointment; contact the lab before specialized testing. Home sample collection depends on the test and address. Results are accessible through the website; additional number: +212 698 99 24 59.",
+                "يمكن إجراء التحاليل العادية دون موعد؛ تواصل مع المختبر قبل الفحوصات الخاصة. يتوقف أخذ العينات في المنزل على نوع التحليل والعنوان. النتائج عبر الموقع؛ رقم إضافي: ‎+212 698 99 24 59.",
+                "Las pruebas habituales se realizan sin cita; contacta con el laboratorio antes de una prueba específica. La extracción a domicilio depende de la prueba y la dirección. Resultados a través de la web; teléfono adicional: +212 698 99 24 59."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Cabinet dentaire Dr Meriem Aboud",
@@ -17766,16 +18091,16 @@
     "hours": "Monday 10:00-22:30, Tuesday 10:00-22:30, Wednesday 10:00-22:30, Thursday 10:00-22:30, Friday 10:00-22:30, Saturday 10:00-22:30, Sunday 11:00-22:30",
     "officialHours": true,
     "profileDescriptions": [
-      "Installé à Guéliz depuis 2007, Hanane Center réunit un hammam marocain, des salles de massage et un salon de beauté et de coiffure. On peut y organiser une parenthèse bien-être sans quitter le quartier, y compris en début de soirée.",
-      "Established in Guéliz in 2007, Hanane Center combines a Moroccan hammam, massage rooms, beauty services and hairdressing. It is convenient for fitting a wellness appointment into an afternoon or evening in the neighborhood.",
-      "افتتح مركز حنان في جليز سنة 2007، ويجمع بين الحمام المغربي وغرف التدليك والعناية بالجمال وتصفيف الشعر. يمكن ترتيب موعد للعناية والاسترخاء خلال النهار أو المساء في الحي.",
-      "Abierto en Guéliz desde 2007, Hanane Center reúne hammam marroquí, salas de masajes, tratamientos de belleza y peluquería. Permite organizar una cita de bienestar durante la tarde o al anochecer sin salir del barrio."
+      "Hanane Center a commencé en 2007 comme salon de beauté de quartier avant d’intégrer hammam et cabines de massage. On y trouve aujourd’hui des soins distincts de détente, d’esthétique et de coiffure.",
+      "Hanane Center began as a neighborhood beauty salon in 2007 before adding a hammam and massage rooms. Today it combines separate relaxation, beauty and hair services.",
+      "بدأ مركز حنان عام 2007 كصالون تجميل للحي ثم أضاف الحمام وغرف التدليك. ويجمع اليوم بين خدمات الاسترخاء والتجميل وتصفيف الشعر.",
+      "Hanane Center comenzó en 2007 como salón de belleza de barrio antes de incorporar hammam y cabinas de masaje. Hoy combina servicios diferenciados de relajación, estética y peluquería."
     ],
     "profileMeta": [
-      "Installé à Guéliz depuis 2007, Hanane Center réunit un hammam marocain, des salles de massage et un salon de beauté et de coiffure. On peut y organiser une parenthèse bien-être sans quitter le quartier, y compris en début de soirée.",
-      "Established in Guéliz in 2007, Hanane Center combines a Moroccan hammam, massage rooms, beauty services and hairdressing. It is convenient for fitting a wellness appointment into an afternoon or evening in the neighborhood.",
-      "افتتح مركز حنان في جليز سنة 2007، ويجمع بين الحمام المغربي وغرف التدليك والعناية بالجمال وتصفيف الشعر. يمكن ترتيب موعد للعناية والاسترخاء خلال النهار أو المساء في الحي.",
-      "Abierto en Guéliz desde 2007, Hanane Center reúne hammam marroquí, salas de masajes, tratamientos de belleza y peluquería. Permite organizar una cita de bienestar durante la tarde o al anochecer sin salir del barrio."
+      "Hanane Center a commencé en 2007 comme salon de beauté de quartier avant d’intégrer hammam et cabines de massage. On y trouve aujourd’hui des soins…",
+      "Hanane Center began as a neighborhood beauty salon in 2007 before adding a hammam and massage rooms. Today it combines separate relaxation, beauty and hair…",
+      "بدأ مركز حنان عام 2007 كصالون تجميل للحي ثم أضاف الحمام وغرف التدليك. ويجمع اليوم بين خدمات الاسترخاء والتجميل وتصفيف الشعر.",
+      "Hanane Center comenzó en 2007 como salón de belleza de barrio antes de incorporar hammam y cabinas de masaje. Hoy combina servicios diferenciados de…"
     ],
     "profileServices": [
       "Hammam • Massage • Soins de beauté • Coiffure",
@@ -17799,7 +18124,65 @@
     ],
     "reference": "https://hananecenter.com/",
     "profileReviewed": "2026-12-27",
-    "mapUnverified": true
+    "mapUnverified": true,
+    "editorialProfile": {
+      "about": [
+        "Hanane Center a commencé en 2007 comme salon de beauté de quartier avant d’intégrer hammam et cabines de massage. On y trouve aujourd’hui des soins distincts de détente, d’esthétique et de coiffure.",
+        "Hanane Center began as a neighborhood beauty salon in 2007 before adding a hammam and massage rooms. Today it combines separate relaxation, beauty and hair services.",
+        "بدأ مركز حنان عام 2007 كصالون تجميل للحي ثم أضاف الحمام وغرف التدليك. ويجمع اليوم بين خدمات الاسترخاء والتجميل وتصفيف الشعر.",
+        "Hanane Center comenzó en 2007 como salón de belleza de barrio antes de incorporar hammam y cabinas de masaje. Hoy combina servicios diferenciados de relajación, estética y peluquería."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les soins",
+            "Spa and beauty services",
+            "خدمات العناية",
+            "Tratamientos"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Hammam marocain",
+                "Moroccan hammam",
+                "الحمام المغربي",
+                "Hammam marroquí"
+              ],
+              "text": [
+                "Le rituel traditionnel associe chaleur, savon noir et gommage au gant kessa. Des enveloppements au ghassoul, au miel ou au chocolat figurent parmi les variantes.",
+                "The traditional ritual combines warmth, black soap and kessa glove exfoliation. Ghassoul, honey and chocolate wraps appear among the variants.",
+                "يجمع الطقس التقليدي بين الدفء والصابون البلدي والتقشير بليفة الكيس، وتضم الخيارات لفائف الغاسول والعسل والشوكولاتة.",
+                "El ritual tradicional combina calor, jabón negro y exfoliación con guante kessa. Entre las variantes figuran envolturas de ghassoul, miel y chocolate."
+              ],
+              "link": {
+                "url": "https://hananecenter.com/hammam-marrakech/",
+                "label": [
+                  "Découvrir le hammam",
+                  "Explore hammam",
+                  "اكتشف الحمام",
+                  "Conocer el hammam"
+                ]
+              }
+            },
+            {
+              "title": [
+                "Massages, beauté et coiffure",
+                "Massage, beauty and hair",
+                "التدليك والتجميل والشعر",
+                "Masajes, estética y peluquería"
+              ],
+              "text": [
+                "Les massages relaxants ou aux pierres chaudes sont distincts du hammam. L’institut propose aussi manucure, pédicure, soins du visage, coupe et coloration.",
+                "Relaxation and hot stone massages are separate from the hammam. The institute also offers manicure, pedicure, facials, haircuts and coloring.",
+                "خدمات التدليك للاسترخاء أو بالحجارة الساخنة منفصلة عن الحمام. ويقدم المركز أيضاً العناية بالأظافر والقدمين والوجه وقص وصباغة الشعر.",
+                "Los masajes relajantes o con piedras calientes son distintos del hammam. El centro también ofrece manicura, pedicura, cuidados faciales, cortes y coloración."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Inside Beauty Marrakech",
@@ -17851,16 +18234,16 @@
     "hours": "Monday 07:30-23:00, Tuesday 07:30-23:00, Wednesday 07:30-23:00, Thursday 07:30-23:00, Friday 07:30-23:00, Saturday 07:30-23:00, Sunday 07:30-23:00",
     "officialHours": true,
     "profileDescriptions": [
-      "Chocolathé est un café de quartier ouvert en 2026, rue Ibn el Benna. La carte associe petits-déjeuners, brunchs et plats de café à une offre de pain, viennoiseries, pâtisseries et glaces. C’est une adresse polyvalente pour une pause dans le secteur des salles de sport.",
-      "Chocolathé opened in 2026 on Rue Ibn el Benna as a neighborhood café. Breakfast, brunch and café meals sit alongside bread, pastries and ice cream, making it a practical stop near the neighborhood’s fitness facilities.",
-      "افتتح مقهى شوكولاتي سنة 2026 بشارع ابن البنا. يجمع بين وجبات الفطور والبرانش وأطباق المقهى وبين الخبز والمعجنات والحلويات والمثلجات، وهو خيار لاستراحة قرب المراكز الرياضية في الحي.",
-      "Chocolathé abrió en 2026 en la rue Ibn el Benna como café de barrio. Combina desayunos, brunch y platos de cafetería con pan, bollería, pasteles y helados, cerca de las instalaciones deportivas de la zona."
+      "Chocolathé est un café de quartier qui réunit brunch, cuisine de repas et comptoir de boulangerie-pâtisserie. Son offre comporte également des glaces et boissons tournées vers les amateurs de sport.",
+      "Chocolathé is a neighborhood café combining brunch, cooked meals and a bakery-pastry counter. Its offering also includes ice cream and drinks aimed at fitness enthusiasts.",
+      "شوكولا تي مقهى حي يجمع بين البرنش والوجبات وركن المخبوزات والحلويات، مع مثلجات ومشروبات موجهة أيضاً لمحبي الرياضة.",
+      "Chocolathé es una cafetería de barrio que reúne brunch, platos de cocina y un mostrador de panadería y pastelería. También ofrece helados y bebidas dirigidos a aficionados al deporte."
     ],
     "profileMeta": [
-      "Chocolathé est un café de quartier ouvert en 2026, rue Ibn el Benna. La carte associe petits-déjeuners, brunchs et plats de café à une offre de pain, viennoiseries, pâtisseries et glaces. C’est une adresse polyvalente pour une pause dans le secteur des salles de sport.",
-      "Chocolathé opened in 2026 on Rue Ibn el Benna as a neighborhood café. Breakfast, brunch and café meals sit alongside bread, pastries and ice cream, making it a practical stop near the neighborhood’s fitness facilities.",
-      "افتتح مقهى شوكولاتي سنة 2026 بشارع ابن البنا. يجمع بين وجبات الفطور والبرانش وأطباق المقهى وبين الخبز والمعجنات والحلويات والمثلجات، وهو خيار لاستراحة قرب المراكز الرياضية في الحي.",
-      "Chocolathé abrió en 2026 en la rue Ibn el Benna como café de barrio. Combina desayunos, brunch y platos de cafetería con pan, bollería, pasteles y helados, cerca de las instalaciones deportivas de la zona."
+      "Chocolathé est un café de quartier qui réunit brunch, cuisine de repas et comptoir de boulangerie-pâtisserie. Son offre comporte également des glaces et…",
+      "Chocolathé is a neighborhood café combining brunch, cooked meals and a bakery-pastry counter. Its offering also includes ice cream and drinks aimed at…",
+      "شوكولا تي مقهى حي يجمع بين البرنش والوجبات وركن المخبوزات والحلويات، مع مثلجات ومشروبات موجهة أيضاً لمحبي الرياضة.",
+      "Chocolathé es una cafetería de barrio que reúne brunch, platos de cocina y un mostrador de panadería y pastelería. También ofrece helados y bebidas…"
     ],
     "profileServices": [
       "Petit-déjeuner • Brunch • Café • Boulangerie • Pâtisserie • Glaces",
@@ -17883,7 +18266,65 @@
       ]
     ],
     "reference": "https://chocolathe.ma/contact",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Chocolathé est un café de quartier qui réunit brunch, cuisine de repas et comptoir de boulangerie-pâtisserie. Son offre comporte également des glaces et boissons tournées vers les amateurs de sport.",
+        "Chocolathé is a neighborhood café combining brunch, cooked meals and a bakery-pastry counter. Its offering also includes ice cream and drinks aimed at fitness enthusiasts.",
+        "شوكولا تي مقهى حي يجمع بين البرنش والوجبات وركن المخبوزات والحلويات، مع مثلجات ومشروبات موجهة أيضاً لمحبي الرياضة.",
+        "Chocolathé es una cafetería de barrio que reúne brunch, platos de cocina y un mostrador de panadería y pastelería. También ofrece helados y bebidas dirigidos a aficionados al deporte."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Choisir sa pause",
+            "Choose your visit",
+            "اختيار الوجبة أو الاستراحة",
+            "Elegir la pausa"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Brunch et plats",
+                "Brunch and meals",
+                "البرنش والوجبات",
+                "Brunch y platos"
+              ],
+              "text": [
+                "La carte distingue les brunchs traditionnels et sportifs, puis les plats du midi et du soir. Le couscous du vendredi comprend une option végétarienne dans la carte publiée.",
+                "The menu distinguishes traditional and fitness-oriented brunches from lunch and dinner dishes. Friday couscous includes a vegetarian option on the published menu.",
+                "تفرق القائمة بين البرنش التقليدي والرياضي وأطباق الغداء والعشاء. ويشمل كسكس الجمعة خياراً نباتياً وفق القائمة المنشورة.",
+                "La carta distingue brunch tradicional y deportivo de los platos de almuerzo y cena. El cuscús de los viernes incluye una opción vegetariana en la carta publicada."
+              ]
+            },
+            {
+              "title": [
+                "Boulangerie et gourmandises",
+                "Bakery and sweets",
+                "المخبوزات والحلويات",
+                "Panadería y dulces"
+              ],
+              "text": [
+                "Les viennoiseries et pâtisseries accompagnent le café, tandis que des glaces enrichies en protéines et des boissons sans alcool offrent d’autres choix.",
+                "French-style pastries accompany coffee, while protein-enriched ice cream and alcohol-free drinks offer other choices.",
+                "ترافق المعجنات والحلويات القهوة، إلى جانب مثلجات معززة بالبروتين ومشروبات بدون كحول.",
+                "La bollería y pastelería acompañan al café, mientras que los helados enriquecidos con proteína y las bebidas sin alcohol ofrecen otras opciones."
+              ],
+              "link": {
+                "url": "https://chocolathe.ma/menu",
+                "label": [
+                  "Voir le menu",
+                  "View menu",
+                  "عرض القائمة",
+                  "Ver carta"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Qafila Society",
@@ -17892,16 +18333,16 @@
     "website": "https://qafilasociety.com/our-locations/qafila-society-marrakech/",
     "phone": "+212 669 54 07 15",
     "profileDescriptions": [
-      "Qafila Society est un espace de coworking au deuxième étage du 13 boulevard Moulay Rachid. Il rassemble des postes partagés, des bureaux privés et des salles de réunion ou de formation, pour les indépendants et les équipes qui travaillent à Marrakech.",
-      "Qafila Society is a coworking space on the second floor of 13 Boulevard Moulay Rachid. Shared desks, private offices and meeting or training rooms make it a practical option for independent professionals and teams based in Marrakech.",
-      "قافلة سوسايتي فضاء للعمل المشترك في الطابق الثاني من 13 شارع مولاي رشيد. يضم مكاتب مشتركة وخاصة وقاعات للاجتماعات والتدريب، للعاملين المستقلين والفرق المهنية في مراكش.",
-      "Qafila Society es un espacio de coworking en la segunda planta del número 13 del bulevar Moulay Rachid. Reúne puestos compartidos, oficinas privadas y salas para reuniones o formación, destinado a profesionales independientes y equipos de Marrakech."
+      "Qafila Society associe coworking et espace de rencontre. Le site de Marrakech réunit plusieurs configurations de travail, du bureau partagé à la salle de réunion.",
+      "Qafila Society combines coworking with community space. Its Marrakech location brings several work formats together, from shared desks to a meeting room.",
+      "يجمع قافلة سوسايتي بين العمل المشترك وفضاء اللقاءات، ويقدم في موقع مراكش عدة خيارات من المكاتب المشتركة إلى قاعة الاجتماعات.",
+      "Qafila Society combina coworking y espacios de encuentro. Su ubicación en Marrakech reúne distintos formatos de trabajo, desde mesas compartidas hasta una sala de reuniones."
     ],
     "profileMeta": [
-      "Qafila Society est un espace de coworking au deuxième étage du 13 boulevard Moulay Rachid. Il rassemble des postes partagés, des bureaux privés et des salles de réunion ou de formation, pour les indépendants et les équipes qui travaillent à Marrakech.",
-      "Qafila Society is a coworking space on the second floor of 13 Boulevard Moulay Rachid. Shared desks, private offices and meeting or training rooms make it a practical option for independent professionals and teams based in Marrakech.",
-      "قافلة سوسايتي فضاء للعمل المشترك في الطابق الثاني من 13 شارع مولاي رشيد. يضم مكاتب مشتركة وخاصة وقاعات للاجتماعات والتدريب، للعاملين المستقلين والفرق المهنية في مراكش.",
-      "Qafila Society es un espacio de coworking en la segunda planta del número 13 del bulevar Moulay Rachid. Reúne puestos compartidos, oficinas privadas y salas para reuniones o formación, destinado a profesionales independientes y equipos de Marrakech."
+      "Qafila Society associe coworking et espace de rencontre. Le site de Marrakech réunit plusieurs configurations de travail, du bureau partagé à la salle de…",
+      "Qafila Society combines coworking with community space. Its Marrakech location brings several work formats together, from shared desks to a meeting room.",
+      "يجمع قافلة سوسايتي بين العمل المشترك وفضاء اللقاءات، ويقدم في موقع مراكش عدة خيارات من المكاتب المشتركة إلى قاعة الاجتماعات.",
+      "Qafila Society combina coworking y espacios de encuentro. Su ubicación en Marrakech reúne distintos formatos de trabajo, desde mesas compartidas hasta una…"
     ],
     "profileServices": [
       "Coworking • Bureaux privés • Réunions • Formations",
@@ -17924,7 +18365,56 @@
       ]
     ],
     "reference": "https://qafilasociety.com/our-locations/qafila-society-marrakech/",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "Qafila Society associe coworking et espace de rencontre. Le site de Marrakech réunit plusieurs configurations de travail, du bureau partagé à la salle de réunion.",
+        "Qafila Society combines coworking with community space. Its Marrakech location brings several work formats together, from shared desks to a meeting room.",
+        "يجمع قافلة سوسايتي بين العمل المشترك وفضاء اللقاءات، ويقدم في موقع مراكش عدة خيارات من المكاتب المشتركة إلى قاعة الاجتماعات.",
+        "Qafila Society combina coworking y espacios de encuentro. Su ubicación en Marrakech reúne distintos formatos de trabajo, desde mesas compartidas hasta una sala de reuniones."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les espaces",
+            "Workspace options",
+            "فضاءات العمل",
+            "Espacios de trabajo"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Travailler seul ou en équipe",
+                "Independent or team work",
+                "العمل الفردي أو الجماعي",
+                "Trabajar solo o en equipo"
+              ],
+              "text": [
+                "Les espaces ouverts sont complétés par des bureaux privés et une salle de réunion, pour des usages plus confidentiels ou collectifs.",
+                "Open work areas are complemented by private offices and a meeting room for more private or collaborative work.",
+                "تكمل المكاتب الخاصة وقاعة الاجتماعات فضاءات العمل المفتوحة لاستخدامات تحتاج خصوصية أو عملاً جماعياً.",
+                "Las zonas abiertas se complementan con despachos privados y una sala de reuniones para usos más reservados o colaborativos."
+              ]
+            },
+            {
+              "title": [
+                "Espaces de rencontre",
+                "Community spaces",
+                "فضاءات اللقاءات",
+                "Espacios de encuentro"
+              ],
+              "text": [
+                "Un coin café et un salon offrent des espaces en dehors du bureau ; le lieu accueille également des rencontres et ateliers créatifs.",
+                "A coffee corner and lounge provide spaces away from the desk. The venue also hosts gatherings and creative workshops.",
+                "يوفر ركن القهوة والصالة فضاءات خارج المكتب، ويستضيف المكان أيضاً لقاءات وورشاً إبداعية.",
+                "Un rincón de café y una zona de descanso ofrecen espacios fuera del escritorio; el lugar también acoge encuentros y talleres creativos."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "OM Studio Marrakech",
@@ -17934,16 +18424,16 @@
     "phone": "+212 700 09 59 65",
     "email": "contact@omyoga.ma",
     "profileDescriptions": [
-      "Au sein du Mövenpick Mansour Eddahbi, OM Studio propose des cours de yoga et de Pilates Reformer. Le programme varie entre des pratiques comme le vinyasa, le yin, le hatha et le yoga chaud. Le studio dispose d’un planning dédié à Marrakech.",
-      "OM Studio at the Mövenpick Mansour Eddahbi offers yoga and Pilates Reformer classes. Its schedule includes styles such as vinyasa, yin, hatha and hot yoga, with a separate timetable for Marrakech.",
-      "يقدم استوديو أوم داخل فندق موفنبيك منصور الذهبي حصص اليوغا والبيلاتس على جهاز ريفورمر. تتنوع الحصص بين فينياسا ويين وهاثا واليوغا الساخنة، مع برنامج خاص باستوديو مراكش.",
-      "OM Studio, dentro del Mövenpick Mansour Eddahbi, ofrece clases de yoga y Pilates Reformer. El programa incluye estilos como vinyasa, yin, hatha y yoga caliente, con un horario propio para Marrakech."
+      "OM Studio Marrakech réunit plusieurs styles de yoga et un espace Pilates Reformer au sein de l’hôtel Mövenpick. Les cours accueillent les pratiquants en français et en anglais.",
+      "OM Studio Marrakech brings multiple yoga styles and a dedicated Reformer Pilates space together inside the Mövenpick hotel. Classes are taught in French and English.",
+      "يجمع أوم ستوديو مراكش بين عدة أنواع من اليوغا وفضاء خاص ببيلاتس الريفورمر داخل فندق موفنبيك، وتقدم الحصص بالفرنسية والإنجليزية.",
+      "OM Studio Marrakech reúne diversos estilos de yoga y un espacio de pilates Reformer dentro del hotel Mövenpick. Las clases se imparten en francés e inglés."
     ],
     "profileMeta": [
-      "Au sein du Mövenpick Mansour Eddahbi, OM Studio propose des cours de yoga et de Pilates Reformer. Le programme varie entre des pratiques comme le vinyasa, le yin, le hatha et le yoga chaud. Le studio dispose d’un planning dédié à Marrakech.",
-      "OM Studio at the Mövenpick Mansour Eddahbi offers yoga and Pilates Reformer classes. Its schedule includes styles such as vinyasa, yin, hatha and hot yoga, with a separate timetable for Marrakech.",
-      "يقدم استوديو أوم داخل فندق موفنبيك منصور الذهبي حصص اليوغا والبيلاتس على جهاز ريفورمر. تتنوع الحصص بين فينياسا ويين وهاثا واليوغا الساخنة، مع برنامج خاص باستوديو مراكش.",
-      "OM Studio, dentro del Mövenpick Mansour Eddahbi, ofrece clases de yoga y Pilates Reformer. El programa incluye estilos como vinyasa, yin, hatha y yoga caliente, con un horario propio para Marrakech."
+      "OM Studio Marrakech réunit plusieurs styles de yoga et un espace Pilates Reformer au sein de l’hôtel Mövenpick. Les cours accueillent les pratiquants en…",
+      "OM Studio Marrakech brings multiple yoga styles and a dedicated Reformer Pilates space together inside the Mövenpick hotel. Classes are taught in French and…",
+      "يجمع أوم ستوديو مراكش بين عدة أنواع من اليوغا وفضاء خاص ببيلاتس الريفورمر داخل فندق موفنبيك، وتقدم الحصص بالفرنسية والإنجليزية.",
+      "OM Studio Marrakech reúne diversos estilos de yoga y un espacio de pilates Reformer dentro del hotel Mövenpick. Las clases se imparten en francés e inglés."
     ],
     "profileServices": [
       "Yoga • Pilates Reformer • Vinyasa • Yin • Hatha",
@@ -17966,7 +18456,90 @@
       ]
     ],
     "reference": "https://omyoga.ma/studio/marrakech",
-    "profileReviewed": "2026-12-27"
+    "profileReviewed": "2026-12-27",
+    "editorialProfile": {
+      "about": [
+        "OM Studio Marrakech réunit plusieurs styles de yoga et un espace Pilates Reformer au sein de l’hôtel Mövenpick. Les cours accueillent les pratiquants en français et en anglais.",
+        "OM Studio Marrakech brings multiple yoga styles and a dedicated Reformer Pilates space together inside the Mövenpick hotel. Classes are taught in French and English.",
+        "يجمع أوم ستوديو مراكش بين عدة أنواع من اليوغا وفضاء خاص ببيلاتس الريفورمر داخل فندق موفنبيك، وتقدم الحصص بالفرنسية والإنجليزية.",
+        "OM Studio Marrakech reúne diversos estilos de yoga y un espacio de pilates Reformer dentro del hotel Mövenpick. Las clases se imparten en francés e inglés."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Les disciplines",
+            "Class styles",
+            "أنواع الحصص",
+            "Disciplinas"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Yoga chaud et autres styles",
+                "Hot yoga and other styles",
+                "اليوغا الساخنة وأنواع أخرى",
+                "Yoga con calor y otros estilos"
+              ],
+              "text": [
+                "Le Bikram et le yoga en salle chauffée côtoient le Vinyasa, le Yin, le Hatha et le yoga aérien.",
+                "Bikram and other heated yoga sessions sit alongside Vinyasa, Yin, Hatha and aerial yoga.",
+                "تتوفر حصص بيكرام واليوغا في قاعة مدفأة إلى جانب فينياسا ويين وهاثا واليوغا الهوائية.",
+                "Bikram y otras sesiones de yoga con calor conviven con Vinyasa, Yin, Hatha y yoga aéreo."
+              ]
+            },
+            {
+              "title": [
+                "Pilates Reformer",
+                "Reformer Pilates",
+                "بيلاتس ريفورمر",
+                "Pilates Reformer"
+              ],
+              "text": [
+                "Les séances sur appareil Reformer se pratiquent en petits groupes semi-privés, distincts des cours de yoga collectif. Le studio de Marrakech gère les réservations via son contact dédié.",
+                "Equipment-based Reformer sessions use small semi-private groups, distinct from group yoga classes. The Marrakech studio handles reservations through its dedicated contact.",
+                "تتم حصص الريفورمر باستخدام الأجهزة ضمن مجموعات صغيرة شبه خاصة، تختلف عن حصص اليوغا الجماعية. وللحجز يتوفر اتصال خاص باستوديو مراكش.",
+                "Las sesiones de Reformer con aparato se realizan en pequeños grupos semiprivados, distintos del yoga colectivo. El estudio de Marrakech gestiona reservas mediante su contacto propio."
+              ],
+              "link": {
+                "url": "https://omyoga.ma/contact/",
+                "label": [
+                  "Contacter le studio",
+                  "Studio contact",
+                  "التواصل مع الاستوديو",
+                  "Contactar con el estudio"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": [
+            "Accès au studio",
+            "Studio access",
+            "الوصول إلى الاستوديو",
+            "Acceso al estudio"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Accès aux cours",
+                "Class access",
+                "حضور الحصص",
+                "Acceso a las clases"
+              ],
+              "text": [
+                "Le studio est situé dans l’hôtel Mövenpick de Marrakech ; les cours ne sont pas réservés aux clients de l’hôtel.",
+                "The studio is inside the Mövenpick Marrakech; classes are not limited to hotel guests.",
+                "يقع الاستوديو داخل فندق موفنبيك مراكش، ولا تقتصر الحصص على نزلاء الفندق.",
+                "El estudio está dentro del Mövenpick de Marrakech; las clases no están reservadas exclusivamente a los huéspedes."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "FITLAB Marrakech",

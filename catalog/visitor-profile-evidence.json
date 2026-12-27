@@ -931,14 +931,18 @@
         "https://drzihri.ma/",
         "https://drzihri.ma/soins/radiographie",
         "https://drzihri.ma/soins/parodontologie",
-        "https://doctopus.ma/rendez-vous/dentiste/marrakech/cabinet/cabinet-de-chirurgie-dentaire-dr-karim-zihri-bece55"
+        "https://doctopus.ma/rendez-vous/dentiste/marrakech/cabinet/cabinet-de-chirurgie-dentaire-dr-karim-zihri-bece55",
+        "https://drzihri.ma/soins/greffe"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.637777,
         -8.0165165
       ],
-      "geo": "Named Doctopus directions explicitly identify practitioner coordinates 31.637777,-8.0165165; embed rounds same point to 31.63778,-8.01652; official address and telephone match the named directory. Building location, not surveyed entrance."
+      "geo": "Named Doctopus directions explicitly identify practitioner coordinates 31.637777,-8.0165165; embed rounds same point to 31.63778,-8.01652; official address and telephone match the named directory. Building location, not surveyed entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct source access, precise hours, emergency, credentials, medical outcomes. Hold.",
+      "qualityEvidenceLimited": true
     },
     "laboratoire-al-majd": {
       "sources": [
@@ -952,7 +956,9 @@
         31.6393913,
         -7.9996313
       ],
-      "geo": "Official laboratory location link https://maps.app.goo.gl/aM7ggNzKAxijc9hf8 resolves to the named laboratory's Google Maps place with explicit !3d31.6393913!4d-7.9996313; exact address from operator. Building-level marker."
+      "geo": "Official laboratory location link https://maps.app.goo.gl/aM7ggNzKAxijc9hf8 resolves to the named laboratory's Google Maps place with explicit !3d31.6393913!4d-7.9996313; exact address from operator. Building-level marker.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Do not claim result speed, confidentiality guarantees, accreditation, 24/7 service from offsite appointment option, or interpret tests."
     },
     "cabinet-dentaire-dr-assma-elmoutawakil": {
       "sources": [
@@ -965,20 +971,25 @@
         31.6311074,
         -8.0054861
       ],
-      "geo": "MyDentistPro named profile with matching exact floor/address supplies both map embed and directions point 31.6311074,-8.0054861; official practice page and SIHA corroborate address and branch phone. Building-level coordinate."
+      "geo": "MyDentistPro named profile with matching exact floor/address supplies both map embed and directions point 31.6311074,-8.0054861; official practice page and SIHA corroborate address and branch phone. Building-level coordinate.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No independent verified specialty credentials, no emergency-hours claim, no medical outcomes, language or Sunday closure inference."
     },
     "cabinet-dentaire-dr-nada-saadalbichr": {
       "sources": [
         "https://www.dentistamarrakech.com/",
         "https://cabinetdentairedrnadasaadalbichr.com/contact",
-        "https://sihamaroc.com/medecin/dr-nada-saadalbichr-chirurgien-dentiste-marrakech"
+        "https://sihamaroc.com/medecin/dr-nada-saadalbichr-chirurgien-dentiste-marrakech",
+        "https://cabinetdentairedrnadasaadalbichr.com/services"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.634382,
         -8.004274
       ],
-      "geo": "Practice website https://www.dentistamarrakech.com/ explicitly embeds named-map center and Apple Maps query identically at 31.634382,-8.004274; second practice website and SIHA confirm Farid, 5th floor, unit 25 and exact phone. Building-level marker."
+      "geo": "Practice website https://www.dentistamarrakech.com/ explicitly embeds named-map center and Apple Maps query identically at 31.634382,-8.004274; second practice website and SIHA confirm Farid, 5th floor, unit 25 and exact phone. Building-level marker.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No diagnosis, results, credential or language; do not present request as confirmed appointment."
     },
     "cabinet-dentaire-dr-salem-benyaich": {
       "sources": [
@@ -989,7 +1000,9 @@
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No emergency/24h, language, qualifications or health outcome claims."
     },
     "hamza-optic-gueliz": {
       "sources": [
@@ -1004,7 +1017,10 @@
         31.6345033,
         -8.0039919
       ],
-      "geo": "Official Guéliz branch location shortlink https://maps.app.goo.gl/wLDP4Jftvex8hckJ8 resolves directly to named Hamza Optic map point 31.6345033,-8.0039919, same place identifier as named Waze and corroborated SIHA address."
+      "geo": "Official Guéliz branch location shortlink https://maps.app.goo.gl/wLDP4Jftvex8hckJ8 resolves directly to named Hamza Optic map point 31.6345033,-8.0039919, same place identifier as named Waze and corroborated SIHA address.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Template references psychology/English offers: ignore. No eye exams as medical diagnosis, no fitting inventory, shared phone not direct branch verified.",
+      "qualityEvidenceLimited": true
     },
     "laboratoire-el-ghouat": {
       "sources": [
@@ -1014,7 +1030,10 @@
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct verified hours, independent primary certification, no diagnosis/claims. Centre Elghouat at 95 rue Al Maria is separate wellness entity, not lab. Hold.",
+      "qualityEvidenceLimited": true
     },
     "laboratoire-yacoub-el-mansour": {
       "sources": [
@@ -1029,7 +1048,9 @@
         31.6388688,
         -8.0050935
       ],
-      "geo": "Official laboratory homepage Localisation link explicitly identifies named place with !3d31.6388688!4d-8.0050935 (not map center -8.0076684). Its exact 31 avenue address and phone corroborated by CPB 2026 and Siha. Rejected unrelated Brooklyn short URL in header."
+      "geo": "Official laboratory homepage Localisation link explicitly identifies named place with !3d31.6388688!4d-8.0050935 (not map center -8.0076684). Its exact 31 avenue address and phone corroborated by CPB 2026 and Siha. Rejected unrelated Brooklyn short URL in header.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No external accreditation claim, results timing/patients, clinical advice, 24-hour facility inference from portal. Services page includes placeholder text; don't quote it."
     },
     "cabinet-dentaire-dr-meriem-aboud": {
       "sources": [
@@ -1037,14 +1058,18 @@
         "https://www.marocmedecin.com/dentiste/meriem-aboud-1000009459",
         "https://sihamaroc.com/medecin/imp-1190c83f307a",
         "https://allodentiste.ma/dentistes/marrakech/gueliz/dr-meriem-aboud-am-dental-care/",
-        "https://www.goafricaonline.com/ma/717897-cabinet-dentaire-dr-meriem-aboud"
+        "https://www.goafricaonline.com/ma/717897-cabinet-dentaire-dr-meriem-aboud",
+        "https://drmeriemaboud.com/contactez-nous/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6350144,
         -8.0138964
       ],
-      "geo": "Named AlloDentiste practitioner page exact 48 rue Yougoslavie links Google directions and Waze to same 31.6350144,-8.0138964; named GoAfrica directions 31.6348754,-8.0140764 about 22m away on same street. Official site confirms address/phone. Building-level marker."
+      "geo": "Named AlloDentiste practitioner page exact 48 rue Yougoslavie links Google directions and Waze to same 31.6350144,-8.0138964; named GoAfrica directions 31.6348754,-8.0140764 about 22m away on same street. Official site confirms address/phone. Building-level marker.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No direct page confirmation or emergency hours, language, outcomes, accreditation, specialty/credentials.",
+      "qualityEvidenceLimited": true
     },
     "mauboussin-m-avenue": {
       "sources": [
@@ -1057,7 +1082,10 @@
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official Mauboussin Morocco boutique locator and M Avenue tenant listing confirm exact complex. Shared verified M Avenue map point; no surveyed store entrance."
+      "geo": "Official Mauboussin Morocco boutique locator and M Avenue tenant listing confirm exact complex. Shared verified M Avenue map point; no surveyed store entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch hours, on-site sizing/repair/engraving, inventory; hold draft.",
+      "qualityEvidenceLimited": true
     },
     "celio-carre-eden": {
       "sources": [
@@ -1070,7 +1098,10 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No store-specific services, fitting, inventory or hours beyond generic mall. Hold.",
+      "qualityEvidenceLimited": true
     },
     "birkenstock-carre-eden": {
       "sources": [
@@ -1083,7 +1114,10 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No exact fitting sizes, models, children’s stock or foot health claim. Hold.",
+      "qualityEvidenceLimited": true
     },
     "time-road-carre-eden": {
       "sources": [
@@ -1096,7 +1130,10 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No repair, battery replacement, warranty, individual stock, direct local contact or current hours beyond generic mall. Hold.",
+      "qualityEvidenceLimited": true
     },
     "pandora-carre-eden": {
       "sources": [
@@ -1108,83 +1145,111 @@
         31.63497,
         -8.01142
       ],
-      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No branch-specific engraving, service or stock; locator hours may be seasonal, no current claims. Hold.",
+      "qualityEvidenceLimited": true
     },
     "pandora-m-avenue": {
       "sources": [
         "https://www.pandorashop.ma/en/store-locator",
         "https://m-avenue.ma/shopping-lifestyle/pandora/",
-        "https://www.sf1group.com/en/news/opening-of-a-new-pandora-store-in-marrakesh-morocco"
+        "https://www.sf1group.com/en/news/opening-of-a-new-pandora-store-in-marrakesh-morocco",
+        "https://letempsmag.ma/?p=36270"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6222866,
         -8.0167539
       ],
-      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance."
+      "geo": "Official tenant/branch listing confirms the shopping complex. Shared verified complex point, not surveyed individual store entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No current engraving appointment or store-specific stock, contacts/hours; store locator direct inaccessible. Hold expanded draft.",
+      "qualityEvidenceLimited": true
     },
     "hanane-center-spa": {
       "sources": [
         "https://hananecenter.com/",
         "https://hananecenter.com/nous-contacter/",
-        "https://www.myguidemarrakech.com/wellness/hanane-center-spa-massage-hammam-marrakech"
+        "https://www.myguidemarrakech.com/wellness/hanane-center-spa-massage-hammam-marrakech",
+        "https://hananecenter.com/hammam-marrakech/",
+        "https://hananecenter.com/a-propos/",
+        "https://hananecenter.com/en/contact/"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
-      "geo": null
+      "geo": null,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No medical claims/skin results, prenatal recommendations, therapeutic-effect claims, treatment guarantee or prices."
     },
     "inside-beauty-marrakech": {
       "sources": [
         "https://www.insidebeauty.info/",
         "https://coiffeur.ma/salon/inside-beauty-marrakech",
         "https://marocindex.com/en/marrakech/hair-salon/inside-beauty-marrakech",
-        "https://finder.ma/fr/biz/inside-beauty-marrakech"
+        "https://finder.ma/fr/biz/inside-beauty-marrakech",
+        "https://www.insidebeauty.info/%C3%A0-propos"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6390395,
         -8.0105148
       ],
-      "geo": "Official address and phone corroborated by Coiffeur.ma and Finder; named Marocindex listing publishes exact directions and structured geocoordinates."
+      "geo": "Official address and phone corroborated by Coiffeur.ma and Finder; named Marocindex listing publishes exact directions and structured geocoordinates.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Direct site access failed, no primary current hours/contact or detailed treatments confirmed; hold rich draft.",
+      "qualityEvidenceLimited": true
     },
     "chocolathe": {
       "sources": [
         "https://chocolathe.ma/contact",
         "https://chocolathe.ma/a-propos",
-        "https://citybook.ma/marrakech/restaurant/chocolathe-restaurant"
+        "https://citybook.ma/marrakech/restaurant/chocolathe-restaurant",
+        "https://chocolathe.ma/menu",
+        "https://chocolathe.ma/notre-univers"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6272812,
         -8.0155274
       ],
-      "geo": "Official address matches Citybook named Google Place URL with explicit place coordinate (not map viewport)."
+      "geo": "Official address matches Citybook named Google Place URL with explicit place coordinate (not map viewport).",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No exclusive/health/nutrient claims, sugar claim, delivery, product origin or availability guarantee."
     },
     "qafila-society": {
       "sources": [
         "https://qafilasociety.com/our-locations/qafila-society-marrakech/",
         "https://qafilasociety.com/our-locations/qafila-society-marrakech/meeting-training-rooms/",
-        "https://workin.space/en/morocco/marrakesh/qafila-society"
+        "https://workin.space/en/morocco/marrakesh/qafila-society",
+        "https://qafilasociety.com/book-a-visit/"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6326204,
         -8.01404
       ],
-      "geo": "Official exact street and floor confirmed by Workin.space listing with LocalBusiness geocoordinates for the same address."
+      "geo": "Official exact street and floor confirmed by Workin.space listing with LocalBusiness geocoordinates for the same address.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No workspace prices, day pass, Wi-Fi speed, private office capacity, lodging availability or opening hours assumed."
     },
     "om-studio-marrakech": {
       "sources": [
         "https://omyoga.ma/studio/marrakech",
         "https://omyoga.ma/contact/",
-        "https://www.leguide-marrakech.com/fr/bien-etre/om-yoga-marrakech"
+        "https://www.leguide-marrakech.com/fr/bien-etre/om-yoga-marrakech",
+        "https://omyoga.ma/nos-cours",
+        "https://omyoga.ma/planning/",
+        "https://omyoga.ma/faq"
       ],
       "reviewed": "2026-12-27",
       "coords": [
         31.6244222,
         -8.0157307
       ],
-      "geo": "Official studio location within Mövenpick; same hotel's verified Accor property coordinates, not internal studio entrance."
+      "geo": "Official studio location within Mövenpick; same hotel's verified Accor property coordinates, not internal studio entrance.",
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Booking flow mixed operator FAQ claims; prefer Marrakech-specific contact path. No rates, medical outcomes, or changing class schedule."
     },
     "fitlab-marrakech": {
       "sources": [
