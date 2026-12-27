@@ -129,7 +129,12 @@
     "gueliz-edition",
     "ani-design",
     "oriion-studio",
-    "csb-architecture"
+    "csb-architecture",
+    "natus-marrakech-gueliz",
+    "galerie-birkemeyer-gueliz",
+    "botanika-marrakech-gueliz",
+    "zara-marrakech",
+    "stradivarius-marrakech-plaza"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -4697,6 +4702,99 @@
       ],
       "qualityReviewed": "2026-12-27",
       "qualityGaps": "No prices, exact current room inventory or guarantees."
+    },
+    "natus-marrakech-gueliz": {
+      "sources": [
+        "https://natusmarrakech.com/pages/boutiques-natus",
+        "https://natusmarrakech.com/collections/visage",
+        "https://natusmarrakech.com/collections/corps",
+        "https://natusmarrakech.com/collections/hammam",
+        "https://natusmarrakech.com/collections/cheveux",
+        "https://marocindex.com/marrakech/parfumerie-et-cosmetiques/natus-marrakech-gueliz"
+      ],
+      "reviewed": "2026-12-27",
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No first-party hours; no health, stock or certification claims.",
+      "coords": [
+        31.6344872,
+        -8.0103539
+      ],
+      "geo": "Named address matches official store locator; Marocindex Waze directions https://waze.com/ul?ll=31.6344872%2C-8.0103539&navigate=yes. Store-level point."
+    },
+    "galerie-birkemeyer-gueliz": {
+      "sources": [
+        "https://www.galerie-birkemeyer.com/",
+        "https://www.galerie-birkemeyer.com/contact/",
+        "https://www.galerie-birkemeyer.com/a-propos/",
+        "https://www.galerie-birkemeyer.com/collections/",
+        "https://mapstr.com/place/Setg6gI732g/galerie-birkemeyer-marrakesh-shopping-magasin-shop-brunch-2shop",
+        "https://mapcarta.com/N5309997321"
+      ],
+      "reviewed": "2026-12-27",
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No prices, brand authenticity guarantees, exact hours or lead times; older directory coordinates conflict and excluded.",
+      "coords": [
+        31.634714,
+        -8.015401
+      ],
+      "geo": "Named Mapstr address 169–171 and website match operator, Apple Maps link; OSM named node 5309997321 ~33m away. Building-level marker."
+    },
+    "botanika-marrakech-gueliz": {
+      "sources": [
+        "https://botanika-marrakech.ma/",
+        "https://botanika-marrakech.ma/2-accueil",
+        "https://botanika-marrakech.com/?lang=fr",
+        "https://botanika-marrakech.myshopify.com/pages/our-stores",
+        "https://marocindex.com/marrakech/parfumerie-et-cosmetiques/botanika-marrakech",
+        "https://www.africabizinfo.com/fr-MA/botanika-marrakech-produits-cosm%C3%A9tiques-05244-58338",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/botanika-marrakech-produits-cosmetiques-nature%2C-bio-a-lhuile-dargan-du-maroc?to=place.ChIJR-STspDtrw0RFvXkaiSZbhw"
+      ],
+      "reviewed": "2026-12-27",
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Hours conflict across third-party sources; omit. Phone matches directory and address; no cosmetic efficacy or medical claims.",
+      "coords": [
+        31.6380802,
+        -8.0143574
+      ],
+      "geo": "Named Marocindex Waze coordinates https://waze.com/ul?ll=31.638080199999997%2C-8.0143574&navigate=yes; same address confirmed on brand store page and Waze."
+    },
+    "zara-marrakech": {
+      "sources": [
+        "https://www.zara.com/ma/fr/stores-locator/zara-marrakech-marrakech-s3627",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/zara?to=place.ChIJLV2fHYzurw0Rx9Vs__mUupo",
+        "https://www.communesmaroc.com/en/ville/marrakech/place/view/zara-marrakech"
+      ],
+      "reviewed": "2026-12-27",
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "Official opening interval 10–22 corroborated by Waze all days; no stock, returns, online pickup or specific local services assumed.",
+      "coords": [
+        31.6332894,
+        -8.0092099
+      ],
+      "geo": "Named Communes Maroc directory map point with same 213 Avenue Mohammed V; Waze identifies same address and brand store locator; official corner Rue Imam Malik."
+    },
+    "stradivarius-marrakech-plaza": {
+      "sources": [
+        "https://www.stradivarius.com/ma/en/store-locator/marrakech.html",
+        "https://neskinvest.com/stradivarius/",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/stradivarius?to=place.ChIJkXmE_4vurw0Rr5h1d2UpVgA",
+        "https://www.stradivarius.com/ma/en/women/accessories-n1882",
+        "https://www.stradivarius.com/ma/en/women/clothing/view-all-n5210",
+        "https://www.stradivarius.com/ma/en/women/shoes-n2016"
+      ],
+      "reviewed": "2026-12-27",
+      "updated": true,
+      "qualityReviewed": "2026-12-27",
+      "qualityGaps": "No first-party hour schedule, store inventory or services guarantees.",
+      "coords": [
+        31.633209228515625,
+        -8.008158683776855
+      ],
+      "geo": "Official Stradivarius Marrakech store locator publishes these named store coordinates; independently matched NESK location and Waze phone."
     }
   }
 }

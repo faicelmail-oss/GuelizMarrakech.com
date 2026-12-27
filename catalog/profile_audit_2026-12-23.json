@@ -6752,6 +6752,89 @@
       "gaps": [
         "Current operator menu index verified through web search, raw GET 406 so no additional clickable direct menu link; no prices or stale holiday offers."
       ]
+    },
+    {
+      "name": "Natus Marrakech Guéliz",
+      "slug": "natus-marrakech-gueliz",
+      "sourceUrls": [
+        "https://natusmarrakech.com/pages/boutiques-natus",
+        "https://natusmarrakech.com/collections/visage",
+        "https://natusmarrakech.com/collections/corps",
+        "https://natusmarrakech.com/collections/hammam",
+        "https://natusmarrakech.com/collections/cheveux",
+        "https://marocindex.com/marrakech/parfumerie-et-cosmetiques/natus-marrakech-gueliz"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No first-party hours; no health, stock or certification claims."
+      ]
+    },
+    {
+      "name": "Galerie Birkemeyer Guéliz",
+      "slug": "galerie-birkemeyer-gueliz",
+      "sourceUrls": [
+        "https://www.galerie-birkemeyer.com/",
+        "https://www.galerie-birkemeyer.com/contact/",
+        "https://www.galerie-birkemeyer.com/a-propos/",
+        "https://www.galerie-birkemeyer.com/collections/",
+        "https://mapstr.com/place/Setg6gI732g/galerie-birkemeyer-marrakesh-shopping-magasin-shop-brunch-2shop",
+        "https://mapcarta.com/N5309997321"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No prices, brand authenticity guarantees, exact hours or lead times; older directory coordinates conflict and excluded."
+      ]
+    },
+    {
+      "name": "Botanika Marrakech Guéliz",
+      "slug": "botanika-marrakech-gueliz",
+      "sourceUrls": [
+        "https://botanika-marrakech.ma/",
+        "https://botanika-marrakech.ma/2-accueil",
+        "https://botanika-marrakech.com/?lang=fr",
+        "https://botanika-marrakech.myshopify.com/pages/our-stores",
+        "https://marocindex.com/marrakech/parfumerie-et-cosmetiques/botanika-marrakech",
+        "https://www.africabizinfo.com/fr-MA/botanika-marrakech-produits-cosm%C3%A9tiques-05244-58338",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/botanika-marrakech-produits-cosmetiques-nature%2C-bio-a-lhuile-dargan-du-maroc?to=place.ChIJR-STspDtrw0RFvXkaiSZbhw"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Hours conflict across third-party sources; omit. Phone matches directory and address; no cosmetic efficacy or medical claims."
+      ]
+    },
+    {
+      "name": "Zara Marrakech",
+      "slug": "zara-marrakech",
+      "sourceUrls": [
+        "https://www.zara.com/ma/fr/stores-locator/zara-marrakech-marrakech-s3627",
+        "https://www.waze.com/fr/live-map/directions/ma/marrakech-safi/marrakech/zara?to=place.ChIJLV2fHYzurw0Rx9Vs__mUupo",
+        "https://www.communesmaroc.com/en/ville/marrakech/place/view/zara-marrakech"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Official opening interval 10–22 corroborated by Waze all days; no stock, returns, online pickup or specific local services assumed."
+      ]
+    },
+    {
+      "name": "Stradivarius Marrakech Plaza",
+      "slug": "stradivarius-marrakech-plaza",
+      "sourceUrls": [
+        "https://www.stradivarius.com/ma/en/store-locator/marrakech.html",
+        "https://neskinvest.com/stradivarius/",
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/stradivarius?to=place.ChIJkXmE_4vurw0Rr5h1d2UpVgA",
+        "https://www.stradivarius.com/ma/en/women/accessories-n1882",
+        "https://www.stradivarius.com/ma/en/women/clothing/view-all-n5210",
+        "https://www.stradivarius.com/ma/en/women/shoes-n2016"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "No first-party hour schedule, store inventory or services guarantees."
+      ]
     }
   ]
 }
