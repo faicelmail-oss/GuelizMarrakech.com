@@ -319,7 +319,7 @@ def category_data(j,items):
  rows=[]
  for d in items:
   stars=hotelinfo.get(d['slug'],{}).get('stars');cuisines,features=row_facets(d)
-  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'kind':d['type'],'cuisines':cuisines,'features':features,'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j],'meals':meal_codes(d['slug'])})
+  rows.append({'n':d['name'],'slug':d['slug'],'type':d['types'][j],'kind':d['type'],'cuisines':cuisines,'features':features,'address':d['address'],'url':new(j,d),'directions':d['mapurl'],'coord':d['coord'],'stars':stars,'summary':d.get('profileServices',['','','',''])[j],'meals':meal_codes(d['slug']),'phone':d.get('phone','') if d['category']=='health' else ''})
  return rows
 def category_filters(j,k,items):
  rows=category_data(j,items);ui=UI[j]
@@ -327,6 +327,9 @@ def category_filters(j,k,items):
  def facet(id,label,vals,extra=False):
   if not vals:return ''
   buttons=''.join('<button class="facet-chip" type="button" aria-pressed="false" data-facet="'+id+'" data-value="'+esc(value)+'"><span class="facet-check" aria-hidden="true"></span>'+esc(name)+'</button>' for value,name in vals)
+  if k=='health' and id=='kind':
+   all_label=['Tous les types','All types','جميع الأنواع','Todos los tipos'][j]
+   buttons=f'<button class="facet-chip" id="health-all-types" type="button" aria-pressed="true"><span class="facet-check" aria-hidden="true"></span>{all_label}</button>'+buttons
   body='<div class="facet-options" role="group" aria-label="'+esc(label)+'">'+buttons+'</div>'
   if extra:return '<details class="facet-more"><summary>'+esc(label)+'</summary>'+body+'</details>'
   return '<div class="facet-row"><span class="facet-label">'+esc(label)+'</span>'+body+'</div>'
@@ -343,7 +346,7 @@ def category_filters(j,k,items):
  present={y for x in rows for y in x['features']}
  if present:fields+=facet('feature',['Services souhaités','Must-have features','الخدمات المطلوبة','Servicios deseados'][j],[(x,FEATURES[x][j]) for x in FEATURES if x in present])
  kinds=dict((x['kind'],x['type']) for x in rows)
- if len(kinds)>1:fields+=facet('kind',['Type d’établissement','Establishment type','نوع المنشأة','Tipo de establecimiento'][j],sorted(kinds.items(),key=lambda x:x[1].casefold()),extra=k in ('restaurant','hotel'))
+ if len(kinds)>1:fields+=facet('kind',['Type d’établissement','Establishment type','نوع المنشأة','Tipo de establecimiento'][j],sorted(((a, f'{v} ({sum(x["kind"]==a for x in rows)})' if k=='health' else v) for a,v in kinds.items()),key=lambda x:x[1].casefold()),extra=k in ('restaurant','hotel'))
  reset=['Réinitialiser','Reset','إعادة ضبط','Restablecer'][j]
  return f'<section class="discovery-filters" aria-label="{title}"><div class="discovery-filter-top"><h2>{title}</h2><button type="button" id="hub-reset-filters">{reset}</button></div><div class="hub-controls">{fields}</div><span aria-live="polite" id="hub-status"></span></section>'
 TRIP_UI=[
@@ -365,7 +368,12 @@ def category_map(j,k,items):
  expand=['Agrandir la carte','Expand map','توسيع الخريطة','Ampliar mapa'][j];collapse=['Réduire la carte','Collapse map','تصغير الخريطة','Reducir mapa'][j]
  icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4M4 16v4h4"/></svg>'
  hotels=[{'n':d['name'],'coord':d['coord']} for d in data if d['category']=='hotel' and d['coord']]
- return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><div class="hub-map-tools"><span id="hub-map-count" class="discovery-sr-only" aria-live="polite">{n} / {len(rows)} · {ui[5]}</span><button type="button" class="hub-map-expand" id="hub-map-expand" aria-expanded="false" aria-controls="hub-map" data-expand="{expand}" data-collapse="{collapse}">{icon}<span>{expand}</span></button></div></div>{trip_controls(j,ls)}<div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"hotels":hotels,"tripUi":TRIP_UI[j],"ui":ui,"category":k})}</script></section>'
+ street_controls=''
+ if k=='health':
+  streets=['Carte des rues','Street map','خريطة الشوارع','Mapa de calles'][j]
+  note=['Option : carte OpenStreetMap détaillée, chargée à la demande. Les distances indiquées sont à vol d’oiseau.','Optional detailed OpenStreetMap, loaded on request. Distances are straight-line estimates.','خريطة OpenStreetMap التفصيلية اختيارية وتُحمّل عند الطلب. المسافات تقديرية بخط مستقيم.','Mapa detallado OpenStreetMap opcional, cargado a petición. Las distancias son estimaciones en línea recta.'][j]
+  street_controls=f'<div class="health-street-control"><button type="button" id="health-street-map" aria-pressed="false">{streets}</button><p id="health-map-note">{note}</p></div>'
+ return f'<section class="hub-map-section" aria-labelledby="hub-map-title"><div class="hub-map-title"><h2 id="hub-map-title">{ui[3]}</h2><div class="hub-map-tools"><span id="hub-map-count" class="discovery-sr-only" aria-live="polite">{n} / {len(rows)} · {ui[5]}</span><button type="button" class="hub-map-expand" id="hub-map-expand" aria-expanded="false" aria-controls="hub-map" data-expand="{expand}" data-collapse="{collapse}">{icon}<span>{expand}</span></button></div></div>{trip_controls(j,ls)}{street_controls}<div class="hub-map-legend"><span><i></i>{esc(C[k][2][j])}</span><span><i class="ref-dot"></i>{ui[6]}</span></div><div id="hub-map" role="region" aria-label="{ui[9]}"></div>'+ (f'<p class="hub-map-note">{ui[7]}</p>' if n<len(rows) else '')+f'<script type="application/json" id="hub-map-data">{js({"rows":rows,"landmarks":ls,"hotels":hotels,"tripUi":TRIP_UI[j],"ui":ui,"category":k,"streetTiles":"https://tile.openstreetmap.org/{z}/{x}/{y}.png" if k=="health" else None})}</script></section>'
 
 ACTION_GLYPHS={
 'map':'M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z M12 7a2 2 0 1 0 0 4 2 2 0 1 0 0-4',
@@ -387,8 +395,13 @@ def category_list(j,k,items):
    if vals:amenities='<ul class="hub-hotel-facts">'+''.join(vals)+'</ul>'
   elif x['summary']:
    amenities='<p class="hub-details">'+esc(x['summary'].replace(' • ',' · '))+'</p>'
+  callbtn='';distbadge=''
+  if k=='health':
+   distbadge='<p class="hub-distance" data-trip-distance hidden></p>'
+   if x.get('phone'):
+    call_label=['Appeler','Call','اتصل','Llamar'][j];phone=re.sub(r'[^+0-9]','',x['phone']);callbtn=f'<a class="hub-call" href="tel:{esc(phone)}">{call_label}</a>'
   locbtn=f'<button class="hub-locate" type="button" data-hub-locate="{esc(x["slug"])}">{action_icon("map")}<span>{ui[3]}</span></button>' if x['coord'] else ''
-  cards.append(f'<article class="hub-entry" data-hub-slug="{esc(x["slug"])}" data-hub-stars="{star or "unconfirmed"}" data-hub-kind="{esc(x["kind"])}" data-hub-cuisines="{esc(" ".join(x["cuisines"]))}" data-hub-features="{esc(" ".join(x["features"]))}" data-hub-search="{esc(x["n"]+" "+x["address"]+" "+x["type"]+" "+x["summary"])}"><div class="result-head"><div><p class="hub-kind">{esc(starstr)}</p><h3><a href="{x["url"]}">{esc(x["n"])}</a></h3></div></div><div><p class="hub-address">{esc(x["address"])}</p>{amenities}</div><div class="hub-actions"><a class="hub-profile" href="{x["url"]}">{ui[0]}</a>{locbtn}<a href="{esc(x["directions"])}" target="_blank" rel="noopener" data-trip-route="{esc(x["slug"])}">{action_icon("walk")}<span>{ui[1]}</span></a><button type="button" data-hub-share="{x["url"]}">{action_icon("share")}<span>{ui[2]}</span></button></div></article>')
+  cards.append(f'<article class="hub-entry" data-hub-slug="{esc(x["slug"])}" data-hub-stars="{star or "unconfirmed"}" data-hub-kind="{esc(x["kind"])}" data-hub-cuisines="{esc(" ".join(x["cuisines"]))}" data-hub-features="{esc(" ".join(x["features"]))}" data-hub-search="{esc(x["n"]+" "+x["address"]+" "+x["type"]+" "+x["summary"])}"><div class="result-head"><div><p class="hub-kind">{esc(starstr)}</p><h3><a href="{x["url"]}">{esc(x["n"])}</a></h3></div></div><div><p class="hub-address">{esc(x["address"])}</p>{distbadge}{amenities}</div><div class="hub-actions"><a class="hub-profile" href="{x["url"]}">{ui[0]}</a>{callbtn}{locbtn}<a href="{esc(x["directions"])}" target="_blank" rel="noopener" data-trip-route="{esc(x["slug"])}">{action_icon("walk")}<span>{ui[1]}</span></a><button type="button" data-hub-share="{x["url"]}">{action_icon("share")}<span>{ui[2]}</span></button></div></article>')
  empty=['Aucun établissement ne correspond à ces critères.','No places match these filters.','لا توجد منشآت تطابق معايير البحث.','Ningún establecimiento coincide con estos filtros.'][j]
  label=C[k][2][j]
  return f'<section class="hub-list"><div class="result-list-head"><h2>{label} <span id="hub-list-count" aria-live="polite">{len(rows)}</span></h2><button type="button" class="trip-sort" id="trip-sort" hidden aria-pressed="false">{TRIP_UI[j][13]}</button></div><p class="hub-empty" id="hub-empty" hidden>{empty}</p><div class="hub-results">{"".join(cards)}</div></section>'
@@ -397,8 +410,8 @@ def cat_graph(j,k,items):
  u=hub(j,k)
  return {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':ORIGIN+'/#website','url':ORIGIN+'/','name':'Guéliz Marrakech','inLanguage':LANG},{'@type':'CollectionPage','@id':ORIGIN+u+'#webpage','url':ORIGIN+u,'name':C[k][1][j],'description':C[k][3][j],'inLanguage':LANG[j],'isPartOf':{'@id':ORIGIN+'/#website'},'breadcrumb':{'@id':ORIGIN+u+'#breadcrumb'},'mainEntity':{'@id':ORIGIN+u+'#list'}},crumbs(j,u,C[k][2][j]),{'@type':'ItemList','@id':ORIGIN+u+'#list','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':x['name'],'url':ORIGIN+new(j,x)} for i,x in enumerate(items)]}]}
 def add_assets(s):
- s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css?v=decision2"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision2"></head>',1)
- return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=credits2" defer></script></body>',1)
+ s=s.replace('</head>','<link rel="stylesheet" href="/assets/leaflet.css"><link rel="stylesheet" href="/assets/category-hubs.css?v=healthgeo1"></head>',1) if '/assets/leaflet.css' not in s else s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision2"></head>',1)
+ return s.replace('</body>','<script src="/assets/leaflet.js" defer></script><script src="/assets/category-hubs.js?v=healthgeo1" defer></script></body>',1)
 # Retain editorial category hero when present; use the current directory wrapper for new categories.
 for j in range(4):
  for k in C:
