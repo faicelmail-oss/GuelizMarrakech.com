@@ -5325,6 +5325,78 @@
       "gaps": [
         "No operator-owned website or branch-specific contact/hours verified. Do not assign mall's generic phone."
       ]
+    },
+    {
+      "name": "Yves Rocher Mohammed V",
+      "slug": "yves-rocher-mohammed-v",
+      "sourceUrls": [
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/yves-rocher?to=place.ChIJl2zoqI7urw0R1elyrGad9t8",
+        "https://coiffeur.ma/salon/yves-rocher-marrakech",
+        "https://www.goafricaonline.com/ma/713898-yves-rocher",
+        "https://www.yves-rocher.ma/nos_magasins#!/l/marrakech/avenue-mohammed-v-157/2817737"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Operator locator hash URL found on named matching listing, but locator cannot be read in search tool. Directory hours are not provider-confirmed. Older phone +212524448262 conflicts and is not published. Plus code JXMQ+Q4 reported by coiffeur.ma; avoid publishing approximate point unless street cross-check."
+      ]
+    },
+    {
+      "name": "Candy House M Avenue",
+      "slug": "candy-house-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/experience-m-avenue-/candy-house/",
+        "https://m-avenue.ma/en/infos-pratiques/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "M Avenue official tenant page publishes email and product categories, not individual phone or timetable. Shared complex point only."
+      ]
+    },
+    {
+      "name": "UNO Menara Mall",
+      "slug": "uno-menara-mall",
+      "sourceUrls": [
+        "https://uno.ma/apple-marrakech-menara-mall-uno",
+        "https://uno.ma/showroom",
+        "https://menaramall.com/shops/uno"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Retailer-specific schedule takes precedence over mall general listing. Email obfuscated; not guessed. Mobile +212664949997 published."
+      ]
+    },
+    {
+      "name": "Alpha Vision Guéliz",
+      "slug": "alpha-vision-gueliz",
+      "sourceUrls": [
+        "https://alphavision.ma/",
+        "https://alphavision.ma/protese-occulaire/",
+        "https://opticienpro.ma/annance/alpha-vision/",
+        "https://www.sgg.gov.ma/Portals/1/BO_AJLA/BOAL_5597.pdf#page=127"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Provider explicitly operates Guéliz branch, but street address not listed. Official legal notice dated 2020 reports shop no.49 boulevard Mohammed Zerktouni; current shop entrance not independently corroborated, so use Guéliz and provider directions/phone, no guessed pin. Do not mix with unrelated audiovisual namesake."
+      ]
+    },
+    {
+      "name": "Galerie des Tanneurs Maison M Avenue",
+      "slug": "galerie-des-tanneurs-maison-m-avenue",
+      "sourceUrls": [
+        "https://m-avenue.ma/en/shopping-lifestyle/galerie-des-tanneurs-maison/",
+        "https://m-avenue.ma/shopping-lifestyle/galerie-des-tanneurs-maison/",
+        "https://www.galeriedestanneurs.com/home/nos-magasins/",
+        "https://m-avenue.ma/en/infos-pratiques/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-27",
+      "gaps": [
+        "Dedicated Maison page describes furniture/decor. Do not reuse central leather store contact or unrelated Guess text of separate M Avenue Galerie des Tanneurs tenant page. No shop-specific telephone/hour published."
+      ]
     }
   ]
 }

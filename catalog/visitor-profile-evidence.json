@@ -109,7 +109,12 @@
     "gm-cafe-gourmet",
     "magimag-m-avenue",
     "faces-m-avenue",
-    "epicure-gourmet-market"
+    "epicure-gourmet-market",
+    "yves-rocher-mohammed-v",
+    "candy-house-m-avenue",
+    "uno-menara-mall",
+    "alpha-vision-gueliz",
+    "galerie-des-tanneurs-maison-m-avenue"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -1648,6 +1653,67 @@
         -8.0167539
       ],
       "geo": "Official M Avenue tenant and current mall plan corroborate independent local editorial profile; shared verified complex point."
+    },
+    "yves-rocher-mohammed-v": {
+      "sources": [
+        "https://www.waze.com/live-map/directions/ma/marrakech-safi/marrakech/yves-rocher?to=place.ChIJl2zoqI7urw0R1elyrGad9t8",
+        "https://coiffeur.ma/salon/yves-rocher-marrakech",
+        "https://www.goafricaonline.com/ma/713898-yves-rocher",
+        "https://www.yves-rocher.ma/nos_magasins#!/l/marrakech/avenue-mohammed-v-157/2817737"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Address only; exact verified entrance unavailable."
+    },
+    "candy-house-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/experience-m-avenue-/candy-house/",
+        "https://m-avenue.ma/en/infos-pratiques/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue tenant, shared verified complex point from parent M Avenue Marrakech (regional tourism board GeoCoordinates corroborated by official address); exact entrance not asserted."
+    },
+    "uno-menara-mall": {
+      "sources": [
+        "https://uno.ma/apple-marrakech-menara-mall-uno",
+        "https://uno.ma/showroom",
+        "https://menaramall.com/shops/uno"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6186366,
+        -8.0092535
+      ],
+      "geo": "Official Menara Mall tenant and duplicate-specific UNO branch page; shared verified Menara Mall ShoppingCenter property pin, no indoor unit or entrance asserted."
+    },
+    "alpha-vision-gueliz": {
+      "sources": [
+        "https://alphavision.ma/",
+        "https://alphavision.ma/protese-occulaire/",
+        "https://opticienpro.ma/annance/alpha-vision/",
+        "https://www.sgg.gov.ma/Portals/1/BO_AJLA/BOAL_5597.pdf#page=127"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": null,
+      "geo": "Address only; exact verified entrance unavailable."
+    },
+    "galerie-des-tanneurs-maison-m-avenue": {
+      "sources": [
+        "https://m-avenue.ma/en/shopping-lifestyle/galerie-des-tanneurs-maison/",
+        "https://m-avenue.ma/shopping-lifestyle/galerie-des-tanneurs-maison/",
+        "https://www.galeriedestanneurs.com/home/nos-magasins/",
+        "https://m-avenue.ma/en/infos-pratiques/"
+      ],
+      "reviewed": "2026-12-27",
+      "coords": [
+        31.6222866,
+        -8.0167539
+      ],
+      "geo": "Official M Avenue dedicated Maison tenant page; shared verified M Avenue complex property pin (regional tourism board), no exact shop entrance asserted."
     }
   }
 }
