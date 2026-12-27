@@ -18,7 +18,7 @@
   }
   async function refresh(){
     if(inflight)return inflight;
-    if(Date.now()-lastAttempt<300000&&lastAttempt)return false;
+    if(Date.now()-lastAttempt<60000&&lastAttempt)return false;
     lastAttempt=Date.now();
     inflight=(async()=>{try{const r=await fetch('/api/weather/marrakech',{credentials:'omit',cache:'no-store',signal:typeof AbortSignal?.timeout==='function'?AbortSignal.timeout(14000):undefined});return r.ok&&accept(await r.json());}catch{return false;}finally{inflight=null;}})();return inflight;
   }
