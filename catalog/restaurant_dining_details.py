@@ -55,7 +55,12 @@ def apply_schema(node,d,j):
  if r.get('cuisine'):node['servesCuisine']=r['cuisine'][j]
  if r.get('reservationUrl'):node['acceptsReservations']=r['reservationUrl']
  if r.get('paymentAccepted'):node['paymentAccepted']=r['paymentAccepted'][j]
- if r.get('sourceKind')!='reported':
+ if r.get('sourceKind')=='reported':
+  # Older pre-rendered profiles may carry a generic menu URL. Historical
+  # examples must never be represented as a verified current menu.
+  node.pop('hasMenu',None)
+  node.pop('menu',None)
+ else:
   menu_sections=[]
   for group in sections(r):
    items=[]
