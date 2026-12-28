@@ -51855,5 +51855,662 @@
         ]
       }
     ]
+  },
+  "1010-lab": {
+    "checked": "2026-12-28",
+    "menuUrl": "",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Café de spécialité, infusions et petite restauration",
+      "Specialty coffee, infusions and light meals",
+      "قهوة مختصة ومنقوع الأعشاب ووجبات خفيفة",
+      "Café de especialidad, infusiones y comidas ligeras"
+    ],
+    "links": [],
+    "sources": [
+      "https://www.lomi.ma/",
+      "https://www.origamimi.com/2026/07/27/le-lieu-healthy-de-lete-1010-lab/",
+      "https://noma.ma/food/1010-lab",
+      "https://el-fenn.com/a-walking-guide-to-gueliz-marrakech/",
+      "https://www.ohmycream.com/blogs/journal/city-guide-adresses-marrakech",
+      "https://lumentables.com/restaurants/marrakech/1010-lab"
+    ],
+    "reviewNotes": "Lomi specialty roaster identifies this exact café as a customer; July 2026 direct founder interview gives specific juice recipes, Lebanese coffee, cookie and lattes, corroborated by El Fenn, Oh My Cream/LRNCE and Noma. Noma and current November LumenTables both match phone/address. No official exact menu or reservations; examples reported, not current menu. Weekly hours retained as independently reported, not operator-confirmed.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Boissons et spécialités présentées en 2026",
+      "Drinks and specialties featured in 2026",
+      "مشروبات وتخصصات عُرضت في 2026",
+      "Bebidas y especialidades presentadas en 2026"
+    ],
+    "visit": [
+      {
+        "label": [
+          "Café de spécialité",
+          "Specialty coffee",
+          "قهوة مختصة",
+          "Café de especialidad"
+        ],
+        "text": [
+          "Café de spécialité fourni par le torréfacteur Lomi et préparations de café libanais.",
+          "Specialty coffee supplied by Lomi roasters and Lebanese coffee preparations.",
+          "قهوة مختصة من محمصة لومي وتحضيرات القهوة اللبنانية.",
+          "Café de especialidad del tostador Lomi y preparaciones libanesas."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Boissons et repas légers",
+          "Drinks and light meals",
+          "مشروبات ووجبات خفيفة",
+          "Bebidas y comidas ligeras"
+        ],
+        "text": [
+          "Jus pressés à froid, infusions maison, douceurs et assiettes de saison.",
+          "Cold-pressed juices, house infusions, sweets and seasonal light plates.",
+          "عصائر معصورة على البارد ومنقوعات المحل وحلويات وأطباق موسمية.",
+          "Zumos prensados en frío, infusiones de la casa, dulces y platos de temporada."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Espace créatif et terrasse",
+          "Creative space and terrace",
+          "فضاء إبداعي وتراس",
+          "Espacio creativo y terraza"
+        ],
+        "text": [
+          "Café aménagé dans une ancienne boutique de tapis, avec terrasse bordée de plantes.",
+          "Café in a former carpet shop, with a plant-lined terrace.",
+          "مقهى في محل سابق للزرابي مع تراس محاط بالنباتات.",
+          "Café en una antigua tienda de alfombras, con terraza rodeada de plantas."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Horaires habituels",
+          "Usual opening hours",
+          "ساعات العمل المعتادة",
+          "Horario habitual"
+        ],
+        "text": [
+          "Du lundi au samedi de 9 h à 19 h.",
+          "Monday through Saturday, 9 AM to 7 PM.",
+          "من الاثنين إلى السبت من التاسعة صباحًا إلى السابعة مساءً.",
+          "De lunes a sábado, de 9 a 19 h."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Jus et infusions",
+          "Juices and infusions",
+          "عصائر ومنقوعات",
+          "Zumos e infusiones"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Electric Kiss",
+              "Electric Kiss",
+              "إلكتريك كيس",
+              "Electric Kiss"
+            ],
+            "description": [
+              "Jus de pomme, carotte, citron et gingembre.",
+              "Apple, carrot, lemon and ginger juice.",
+              "عصير التفاح والجزر والحامض والزنجبيل.",
+              "Zumo de manzana, zanahoria, limón y jengibre."
+            ]
+          },
+          {
+            "name": [
+              "Detox Passion",
+              "Detox Passion",
+              "ديتوكس باشن",
+              "Detox Passion"
+            ],
+            "description": [
+              "Pomme verte, concombre, fenouil, céleri et citron.",
+              "Green apple, cucumber, fennel, celery and lemon.",
+              "تفاح أخضر وخيار وشمر وكرفس وحامض.",
+              "Manzana verde, pepino, hinojo, apio y limón."
+            ]
+          },
+          {
+            "name": [
+              "Rooter in Love",
+              "Rooter in Love",
+              "روتر إن لوف",
+              "Rooter in Love"
+            ],
+            "description": [
+              "Betterave, orange, citron et gingembre.",
+              "Beet, orange, lemon and ginger.",
+              "شمندر وبرتقال وحامض وزنجبيل.",
+              "Remolacha, naranja, limón y jengibre."
+            ]
+          },
+          {
+            "name": [
+              "Time to Thyme",
+              "Time to Thyme",
+              "تايم تو تايم",
+              "Time to Thyme"
+            ],
+            "description": [
+              "Infusion froide au thym, citron, gingembre et miel.",
+              "Cold infusion with thyme, lemon, ginger and honey.",
+              "منقوع بارد بالزعتر والحامض والزنجبيل والعسل.",
+              "Infusión fría de tomillo, limón, jengibre y miel."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cafés et lattes",
+          "Coffee and lattes",
+          "قهوة ولاتيه",
+          "Cafés y lattes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Café libanais",
+              "Lebanese coffee",
+              "قهوة لبنانية",
+              "Café libanés"
+            ],
+            "description": [
+              "Café préparé à la libanaise, nature ou à la cardamome.",
+              "Lebanese-style coffee, plain or with cardamom.",
+              "قهوة على الطريقة اللبنانية سادة أو بالهيل.",
+              "Café al estilo libanés, solo o con cardamomo."
+            ]
+          },
+          {
+            "name": [
+              "Golden latte",
+              "Golden latte",
+              "غولدن لاتيه",
+              "Golden latte"
+            ],
+            "description": [
+              "Boisson de type latte au curcuma.",
+              "Turmeric-style latte drink.",
+              "مشروب لاتيه بالكركم.",
+              "Bebida tipo latte con cúrcuma."
+            ]
+          },
+          {
+            "name": [
+              "Matcha latte",
+              "Matcha latte",
+              "ماتشا لاتيه",
+              "Matcha latte"
+            ],
+            "description": [
+              "Préparation lactée au thé vert en poudre matcha.",
+              "Milky drink with powdered matcha green tea.",
+              "مشروب بالحليب ومسحوق الشاي الأخضر ماتشا.",
+              "Bebida con leche y té verde matcha en polvo."
+            ]
+          },
+          {
+            "name": [
+              "Ube latte",
+              "Ube latte",
+              "أوبي لاتيه",
+              "Ube latte"
+            ],
+            "description": [
+              "Latte à l’igname violette ube.",
+              "Latte flavored with purple ube yam.",
+              "لاتيه بنكهة اليام البنفسجي أوبي.",
+              "Latte con ñame morado ube."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Douceurs",
+          "Sweets",
+          "حلويات",
+          "Dulces"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Cookie minute",
+              "Freshly made cookie",
+              "كوكي يحضر عند الطلب",
+              "Galleta recién hecha"
+            ],
+            "description": [
+              "Cookie préparé à la minute en collaboration avec Cocoya Marrakech.",
+              "Cookie prepared to order in collaboration with Cocoya Marrakech.",
+              "كوكي يحضر عند الطلب بالتعاون مع كوكويا مراكش.",
+              "Galleta preparada al momento en colaboración con Cocoya Marrakech."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "malak-emeraude": {
+    "checked": "2026-12-28",
+    "menuUrl": "",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Marocaine revisitée et internationale",
+      "Contemporary Moroccan and international",
+      "مغربية عصرية وعالمية",
+      "Marroquí contemporánea e internacional"
+    ],
+    "links": [
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://www.malakemeraude.com/reservation/",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://www.malakemeraude.com/",
+      "https://www.malakemeraude.com/la-cuisine/",
+      "https://www.malakemeraude.com/reservation/",
+      "https://www.malakemeraude.com/contact/",
+      "https://atmarrakech.com/wp-content/uploads/2025/10/malak_emeraude_menu_fr_atmarrakech.com_.pdf",
+      "https://marrakechbestof.com/bon-plan/malak-emeraude/",
+      "https://www.malakemeraude.com/restaurant/"
+    ],
+    "reviewNotes": "Official venue, reservation, cuisine and contact pages retrieved. Exact 2025 two-page third-party menu transcription read in indexed PDF source; direct fetch 503; no current menu link or schema. Examples explicitly historical, categories corroborated by operator and pastilla/tagine by recurring guest reports. Terrace and show confirmed by current operator; exact hours not on primary site. Group policy over 15, dress code and phone from direct booking page. No volatile prices, negative or sensitive claims.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Sélection présentée en 2025",
+      "Selection featured in 2025",
+      "مختارات عُرضت في 2025",
+      "Selección presentada en 2025"
+    ],
+    "reservationUrl": "https://www.malakemeraude.com/reservation/",
+    "visit": [
+      {
+        "label": [
+          "Dîner-spectacle",
+          "Dinner show",
+          "عشاء وعروض",
+          "Cena espectáculo"
+        ],
+        "text": [
+          "Restaurant marocain contemporain et international avec programmation artistique en soirée.",
+          "Contemporary Moroccan and international restaurant with evening live performances.",
+          "مطعم مغربي عصري وعالمي مع عروض فنية مسائية.",
+          "Restaurante marroquí contemporáneo e internacional con actuaciones por la noche."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Terrasse panoramique",
+          "Panoramic terrace",
+          "تراس بانورامي",
+          "Terraza panorámica"
+        ],
+        "text": [
+          "Terrasse offrant une vue vers les montagnes de l’Atlas et la ville.",
+          "Terrace overlooking the Atlas Mountains and the city.",
+          "تراس يطل على جبال الأطلس والمدينة.",
+          "Terraza con vistas a las montañas del Atlas y a la ciudad."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Terrasse",
+          "Outdoor terrace",
+          "تراس خارجي",
+          "Terraza exterior"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Réservations de groupe",
+          "Group reservations",
+          "حجوزات المجموعات",
+          "Reservas de grupo"
+        ],
+        "text": [
+          "Les réservations de plus de 15 personnes relèvent des groupes et sont traitées directement par le restaurant.",
+          "Reservations for more than 15 people are treated as group bookings by the restaurant.",
+          "الحجوزات لأكثر من 15 شخصًا تُعامل كحجوزات مجموعات مباشرة لدى المطعم.",
+          "Las reservas de más de 15 personas se tramitan directamente como grupos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Tenue",
+          "Dress code",
+          "اللباس",
+          "Código de vestimenta"
+        ],
+        "text": [
+          "Le restaurant demande une tenue élégante ; les tenues de sport ne sont pas acceptées.",
+          "The restaurant requests elegant attire; sportswear is not accepted.",
+          "يشترط المطعم لباسًا أنيقًا ولا يقبل الملابس الرياضية.",
+          "El restaurante exige vestimenta elegante; no admite ropa deportiva."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Accès",
+          "Access",
+          "الوصول",
+          "Acceso"
+        ],
+        "text": [
+          "Au-dessus du W Club, au croisement des boulevards Mohammed VI et de la Ménara, à côté du Grand Savoy.",
+          "Above W Club, at the intersection of Boulevards Mohammed VI and de la Ménara, beside Grand Savoy.",
+          "فوق نادي W عند تقاطع شارعي محمد السادس والمنارة بجانب غراند سافواي.",
+          "Sobre el W Club, en el cruce de los bulevares Mohammed VI y de la Ménara, junto al Grand Savoy."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Entrées marocaines et créatives",
+          "Moroccan and creative starters",
+          "مقبلات مغربية ومبتكرة",
+          "Entrantes marroquíes y creativos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Chhiwat marocaines",
+              "Moroccan chhiwat",
+              "شهيوات مغربية",
+              "Chhiwat marroquíes"
+            ],
+            "description": [
+              "Assortiment de petites salades marocaines.",
+              "Selection of small Moroccan salads.",
+              "تشكيلة سلطات مغربية صغيرة.",
+              "Surtido de pequeñas ensaladas marroquíes."
+            ]
+          },
+          {
+            "name": [
+              "Pastilla royale",
+              "Royal pastilla",
+              "بسطيلة ملكية",
+              "Pastela real"
+            ],
+            "description": [
+              "Feuilletage marocain au coquelet et aux amandes pralinées.",
+              "Moroccan pastry filled with young chicken and praline almonds.",
+              "بسطيلة مغربية بالديك الصغير واللوز المكرمل.",
+              "Pastela marroquí de pollo joven y almendras praliné."
+            ]
+          },
+          {
+            "name": [
+              "Mhancha aux fruits de mer",
+              "Seafood mhancha",
+              "محنشة بثمار البحر",
+              "Mhancha de mariscos"
+            ],
+            "description": [
+              "Feuilletage enroulé aux fruits de mer, saumon et fromage.",
+              "Coiled pastry filled with seafood, salmon and cheese.",
+              "محنشة بثمار البحر والسلمون والجبن.",
+              "Pastela enrollada con mariscos, salmón y queso."
+            ]
+          },
+          {
+            "name": [
+              "Millefeuille de saumon",
+              "Layered salmon starter",
+              "ميلفاي بالسلمون",
+              "Milhojas de salmón"
+            ],
+            "description": [
+              "Saumon en couches, concombre, tomates cerises et guacamole.",
+              "Layered salmon with cucumber, cherry tomatoes and guacamole.",
+              "طبقات سلمون وخيار وطماطم كرزية وغواكامولي.",
+              "Salmón en capas con pepino, tomates cherry y guacamole."
+            ]
+          },
+          {
+            "name": [
+              "Burrata et gaspacho de mangue",
+              "Burrata with mango gazpacho",
+              "بوراتا وغاسباتشو المانغو",
+              "Burrata con gazpacho de mango"
+            ],
+            "description": [
+              "Burrata crémeuse et gaspacho de mangue à la menthe.",
+              "Creamy burrata with mint-flavored mango gazpacho.",
+              "بوراتا كريمية وغاسباتشو المانغو بالنعناع.",
+              "Burrata cremosa con gazpacho de mango a la menta."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Volailles et spécialités marocaines",
+          "Poultry and Moroccan specialties",
+          "دواجن وتخصصات مغربية",
+          "Aves y especialidades marroquíes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Poulet aux olives msalla",
+              "Chicken with msalla olives",
+              "دجاج بزيتون مسلالة",
+              "Pollo con aceitunas msalla"
+            ],
+            "description": [
+              "Poulet accompagné d’olives marocaines msalla.",
+              "Chicken with Moroccan msalla olives.",
+              "دجاج مع زيتون مسلالة المغربي.",
+              "Pollo con aceitunas marroquíes msalla."
+            ]
+          },
+          {
+            "name": [
+              "Seffa medfouna",
+              "Seffa medfouna",
+              "سفة مدفونة",
+              "Seffa medfouna"
+            ],
+            "description": [
+              "Vermicelles marocains garnis de poulet et d’amandes grillées.",
+              "Moroccan fine noodles with chicken and toasted almonds.",
+              "شعرية مغربية بالدجاج واللوز المحمر.",
+              "Fideos marroquíes con pollo y almendras tostadas."
+            ]
+          },
+          {
+            "name": [
+              "Tanjia marrakchia",
+              "Marrakech tanjia",
+              "طنجية مراكشية",
+              "Tanjia de Marrakech"
+            ],
+            "description": [
+              "Bœuf cuit lentement en jarre de terre avec pommes de terre.",
+              "Beef slow-cooked in a clay pot, served with potatoes.",
+              "لحم بقر مطهو ببطء في جرة فخارية مع البطاطس.",
+              "Ternera cocida lentamente en jarra de barro con patatas."
+            ]
+          },
+          {
+            "name": [
+              "Méchoui",
+              "Mechoui",
+              "مشوي",
+              "Mechoui"
+            ],
+            "description": [
+              "Agneau rôti proposé à partager, légumes sautés.",
+              "Roasted lamb for sharing with sautéed vegetables.",
+              "لحم غنم مشوي للمشاركة مع خضر مقلية.",
+              "Cordero asado para compartir con verduras salteadas."
+            ]
+          },
+          {
+            "name": [
+              "Souris d’agneau mhammer",
+              "Mhammer lamb shank",
+              "موزة الغنم محمرة",
+              "Jarrete de cordero mhammer"
+            ],
+            "description": [
+              "Agneau aux herbes de l’Atlas, gratin de pommes de terre et oignons caramélisés.",
+              "Lamb with Atlas herbs, potato gratin and caramelized onions.",
+              "لحم غنم بأعشاب الأطلس وغراتان البطاطس وبصل مكرمل.",
+              "Cordero con hierbas del Atlas, gratén de patatas y cebolla caramelizada."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Poissons et pâtes",
+          "Fish and pasta",
+          "أسماك ومعكرونة",
+          "Pescados y pasta"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Saumon crémeux à l’ail",
+              "Creamy garlic salmon",
+              "سلمون بالثوم والكريمة",
+              "Salmón cremoso al ajo"
+            ],
+            "description": [
+              "Saumon, épinards et tomates séchées.",
+              "Salmon, spinach and dried tomatoes.",
+              "سلمون وسبانخ وطماطم مجففة.",
+              "Salmón, espinacas y tomates secos."
+            ]
+          },
+          {
+            "name": [
+              "Cassolette de fruits de mer",
+              "Seafood casserole",
+              "كاسوليت بثمار البحر",
+              "Cazuela de mariscos"
+            ],
+            "description": [
+              "Fruits de mer nappés d’une sauce au safran.",
+              "Seafood in saffron sauce.",
+              "ثمار البحر بصلصة الزعفران.",
+              "Mariscos con salsa de azafrán."
+            ]
+          },
+          {
+            "name": [
+              "Bar à la chermoula",
+              "Chermoula sea bass",
+              "قاروص بالشرمولة",
+              "Lubina con chermoula"
+            ],
+            "description": [
+              "Bar en croûte de pommes de terre et chermoula.",
+              "Sea bass with a potato crust and chermoula.",
+              "سمك القاروص بقشرة البطاطس والشرمولة.",
+              "Lubina con costra de patata y chermoula."
+            ]
+          },
+          {
+            "name": [
+              "Linguine fruits de mer",
+              "Seafood linguine",
+              "لينغويني بثمار البحر",
+              "Linguini con mariscos"
+            ],
+            "description": [
+              "Pâtes longues aux fruits de mer.",
+              "Long pasta with seafood.",
+              "معكرونة طويلة بثمار البحر.",
+              "Pasta larga con mariscos."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts",
+          "Desserts",
+          "حلويات",
+          "Postres"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Trio de crèmes brûlées",
+              "Trio of crème brûlée",
+              "ثلاث كريما برولي",
+              "Trío de crèmes brûlées"
+            ],
+            "description": [
+              "Trois crèmes à la surface caramélisée.",
+              "Three custards with caramelized tops.",
+              "ثلاث كريمة بسطح مكرمل.",
+              "Tres cremas con superficie caramelizada."
+            ]
+          },
+          {
+            "name": [
+              "Cœur coulant chocolat noir",
+              "Dark chocolate molten cake",
+              "كيك شوكولاتة سوداء بقلب سائل",
+              "Pastel fundente de chocolate negro"
+            ],
+            "description": [
+              "Chocolat noir au cœur coulant et cerises Amarena.",
+              "Molten dark chocolate dessert with Amarena cherries.",
+              "حلوى الشوكولاتة السوداء بقلب سائل وكرز أمارينا.",
+              "Postre fundente de chocolate negro con cerezas Amarena."
+            ]
+          },
+          {
+            "name": [
+              "Cornes de gazelle",
+              "Moroccan gazelle horns",
+              "كعب الغزال",
+              "Cuernos de gacela"
+            ],
+            "description": [
+              "Pâtisseries marocaines traditionnelles à base de pâte d’amande.",
+              "Traditional Moroccan almond-paste pastries.",
+              "حلويات مغربية تقليدية بعجين اللوز.",
+              "Pastas tradicionales marroquíes de almendra."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
