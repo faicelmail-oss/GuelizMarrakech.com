@@ -16,7 +16,8 @@ def newprofile(d,l):
  title=f'{name} – {ty} | Guéliz Marrakech'
  def row(label,val):return f'<div class="detail-row"><dt>{e(label)}</dt><dd>{val}</dd></div>'
  def ext(url,label):return f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(label)}</a>'
- ct=row(u[10],e(address))+row(u[11],f'<a dir="ltr" href="tel:{re.sub(r"[^+0-9]","",phone)}">{e(phone)}</a>' if phone else u[16])
+ ct=row(u[10],e(address))
+ if phone:ct+=row(u[11],f'<a dir="ltr" href="tel:{re.sub(r"[^+0-9]","",phone)}">{e(phone)}</a>')
  if website:ct+=row(u[12],ext(website,urllib.parse.urlparse(website).netloc.removeprefix('www.')))
  if email:ct+=row('Email',f'<a href="mailto:{e(email)}" dir="ltr">{e(email)}</a>')
  if insta:ct+=row('Instagram',ext(insta,'Instagram'))
@@ -26,11 +27,12 @@ def newprofile(d,l):
  closed_label=['Fermé','Closed','مغلق','Cerrado'][j]
  hours_label=['Horaires publiés par l’établissement','Hours published by the establishment','ساعات العمل المنشورة من المؤسسة','Horario publicado por el establecimiento'][j]
  hours_heading=d.get('hoursLabel',[u[14]]*4)[j]
- htm='<dl class="hours-list">'+''.join(row(DAYS[j][i],f'<span dir="ltr">{e(" / ".join(hrs.get(dy,[]))) if dy in hrs else (closed_label if dy in d.get("closedDays",[]) else u[16])}</span>') for i,dy in enumerate(DAYS[1]))+'</dl>' if hrs else f'<p class="quiet">{u[16]}</p>'
+ htm='<dl class="hours-list">'+''.join(row(DAYS[j][i],f'<span dir="ltr">{e(" / ".join(hrs.get(dy,[]))) if dy in hrs else (closed_label if dy in d.get("closedDays",[]) else u[16])}</span>') for i,dy in enumerate(DAYS[1]) if dy in hrs or dy in d.get('closedDays',[]))+'</dl>' if hrs else ''
  refs=' · '.join([ext(website,u[18])] if website else [])+(' · '+ext(d['reference'],u[34]) if d.get('reference') else '')
  refs=(refs+' · ' if refs else '')+ext(d['maps'],u[19])
  nearby=f' · {u[29]}' if d['nearby'] else ''
- nav=[('about',u[7]),('contact',c[16]),('hours',hours_heading),('reviews',c[7])]
+ has_hours=bool(hrs or d.get('hoursNote'))
+ nav=[('about',u[7]),('contact',c[16])]+([('hours',hours_heading)] if has_hours else [])+[('reviews',c[7])]
  more=sorted([x for x in D if x['group']==group and x!=d],key=lambda x:x['name'])[:4]
  rel=''.join(f'<li><a href="{route(l,x)}">{e(x["name"])}</a><span>{e(x["types"][j])}</span></li>' for x in more)
  description=info(d,j)
@@ -59,6 +61,7 @@ def newprofile(d,l):
   link=['/coworking/','/en/coworking/','/ar/amal-moshtarak/','/es/coworking/'][j]; label=['Comparer les espaces de coworking à Guéliz','Compare Guéliz coworking spaces','مقارنة فضاءات العمل المشترك في كيليز','Comparar espacios de coworking de Guéliz'][j]
   practical+=f'<p><a href="{link}">{e(label)}</a></p>'
  if d.get('hoursNote'):htm=f'<p>{e(d["hoursNote"][j])}</p>'
+ hours_section=f'<section id="hours" class="information-section"><h2>{hours_heading}</h2>{htm}'+(f'<p class="quiet">{hours_label if d.get("officialHours") else u[15]}</p>' if hrs else '')+'</section>' if has_hours else ''
  body=f'''<nav class="crumbs" aria-label="{u[24]}"><a href="{H[l]}">{u[23]}</a> / <a href="{route(l)}">{u[24]}</a> / <span>{e(name)}</span></nav>
  <div class="place-heading" data-place="{d['slug']}"><div><p class="place-type">{e(ty)}{nearby}</p><h1>{e(name)}</h1><p class="place-address">{e(address)}</p><div class="community-stat" id="community-stat" hidden></div></div><div class="contact-actions"><a class="action-main" href="{e(d['maps'])}" target="_blank" rel="noopener">{map_label}</a>{f'<a class="action-secondary" href="tel:{re.sub(r"[^+0-9]","",phone)}">{u[11]}</a>' if phone else ''}{f'<a class="action-secondary" href="{e(website)}" target="_blank" rel="noopener">{c[17]}</a>' if website else ''}</div></div>
  <div class="community-bar">{act('like',c[1])}{act('share',c[2])}{act('review',c[3])}<span class="live-status" id="community-status" role="status"></span></div>
@@ -69,7 +72,7 @@ def newprofile(d,l):
  <section id="reviews" class="information-section"><div class="section-head"><h2>{c[7]}</h2>{act('review',c[3])}</div><div id="review-list"><p class="quiet">{c[9]}</p></div></section>
  <section class="information-section"><div class="section-head"><h2>{c[8]}</h2>{act('photo',c[4])}</div><p id="photo-status" class="quiet">{c[10]}</p></section>
  <section class="information-section source-section"><h2>{u[17]}</h2><p>{refs}</p><p class="quiet">{u[20]}</p></section></div>
- <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section><section id="hours" class="information-section"><h2>{hours_heading}</h2>{htm}<p class="quiet">{(hours_label if d.get('officialHours') else u[15]) if hrs else ''}</p></section></aside></div>
+ <aside class="side-info"><section id="contact" class="information-section"><h2>{c[16]}</h2><dl class="detail-list">{ct}</dl></section>{hours_section}</aside></div>
  <section class="information-section related"><div class="section-head"><h2>{u[21]}</h2><a href="{route(l)}">{u[0]}</a></div><ul>{rel}</ul></section>'''
  def update_ld(m):
   ld=json.loads(m[1]);entity=next(x for x in ld['@graph'] if x.get('@id','').endswith('#place'));entity['description']=description;entity['address']['streetAddress']=address.split(', Marrakech')[0].split(', Marrakesh')[0]

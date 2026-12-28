@@ -78,14 +78,17 @@
         "https://lamomemarrakech.com/fr/contacts/",
         "https://lamomemarrakech.com/en/menu/",
         "https://lamomemarrakech.com/fr/apropos/",
-        "https://lamomemarrakech.com/fr/menu/"
+        "https://lamomemarrakech.com/fr/menu/",
+        "https://visit-marrakech.com/place/la-mome-marrakech/",
+        "https://fr.restaurantguru.com/La-Mome-Marrakech-Marrakesh"
       ],
       "status": "audited",
       "gaps": [
         "Official site confirms opens seven days, dinner starts 18:30; full opening/closing times only indicative. No verified branch email; ignore template placeholder.",
-        "No menu prices or performance guarantees."
+        "No menu prices or performance guarantees.",
+        "Official menu PDF specifies brunch 07:00–16:00; website daily breakfast/lunch/dinner and dinner from 18:30. Exact overall closing times disagree (01:00 vs 02:00), so remove old 08:00–01:00 hours; meal services shown instead."
       ],
-      "reviewed": "2026-12-27"
+      "reviewed": "2026-12-28"
     },
     {
       "name": "L'Ô à la Bouche",
