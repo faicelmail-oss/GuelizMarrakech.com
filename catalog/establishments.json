@@ -12672,14 +12672,14 @@
         "Para el brunch, una mesa en el jardín o un evento concreto, confirma disponibilidad y programación directamente."
       ]
     ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
       "Le Pétanque Social Club occupe un ancien club de pétanque du boulevard El Mansour Eddahbi, réaménagé autour d'un jardin et de salons au caractère Art déco.…",
       "Pétanque Social Club occupies a converted former pétanque club on Boulevard El Mansour Eddahbi, with a garden and Art Deco-style interiors. It combines a…",
       "يقع بيتانك سوشيال كلوب في ناد سابق للكرة الحديدية بشارع المنصور الذهبي، أعيد تأهيله حول حديقة وصالونات بطابع الآرت ديكو. يجمع بين مطعم وبار ومكان للقاءات،…",
       "Pétanque Social Club ocupa un antiguo club de petanca del bulevar El Mansour Eddahbi, reconvertido en un espacio con jardín y salones de estilo art déco.…"
     ],
-    "reference": "https://www.timeout.com/marrakech/restaurants/petanque-social-club"
+    "reference": "https://pscmarrakech.com/"
   },
   {
     "name": "La Truffe Épicerie Fine",
@@ -27638,7 +27638,56 @@
         "باترون دي لا مير مطعم إسباني ومتوسطي في فندق تو سييل مقابل نادي التنس الملكي. ترتكز قائمته على الأسماك وفواكه البحر وأطباق الأرز الإسبانية مع بار للمأكولات وشرفة قرب المسبح.",
         "Patrón de la Mer es un restaurante español y mediterráneo en 2Ciels, frente al Royal Tennis Club. El pescado, marisco y arroces españoles centran su carta, junto a un gastrobar y terraza cerca de la piscina."
       ],
-      "sections": []
+      "sections": [
+        {
+          "title": [
+            "Poissons et cuisine espagnole",
+            "Seafood and Spanish cooking",
+            "الأسماك والمطبخ الإسباني",
+            "Pescado y cocina española"
+          ],
+          "layout": "articles",
+          "rows": [
+            {
+              "title": [
+                "Paellas et riz",
+                "Paella and rice dishes",
+                "الباييلا وأطباق الأرز",
+                "Paellas y arroces"
+              ],
+              "text": [
+                "La carte comporte plusieurs paellas et riz aux fruits de mer. La préparation des paellas à la minute peut demander 20 à 30 minutes selon l’indication du menu.",
+                "The menu includes several paella and seafood rice dishes. Made-to-order paellas can take 20–30 minutes, according to the menu.",
+                "تضم القائمة عدة أنواع من الباييلا وأرز فواكه البحر. قد يستغرق تحضير الباييلا عند الطلب 20 إلى 30 دقيقة بحسب القائمة.",
+                "La carta incluye varias paellas y arroces de marisco. Las paellas preparadas al momento pueden tardar entre 20 y 30 minutos, según la carta."
+              ]
+            },
+            {
+              "title": [
+                "Poissons du jour et autres plats",
+                "Daily fish and other dishes",
+                "أسماك اليوم وأطباق أخرى",
+                "Pescado del día y otros platos"
+              ],
+              "text": [
+                "Selon les arrivages, poissons entiers à la braise ou autres préparations comme la cuisson en croûte de sel ; la carte propose aussi des viandes et des plats marocains. Demandez les modalités lorsque le poisson est vendu au poids.",
+                "Depending on daily supply, whole fish grilled over charcoal or prepared in other styles such as salt crust; the menu also offers meat and Moroccan dishes. Ask about the terms for fish sold by weight.",
+                "حسب الوارد اليومي، تتوفر أسماك كاملة مشوية على الجمر أو بطرق أخرى مثل قشرة الملح؛ تضم القائمة كذلك اللحوم وأطباقًا مغربية. استفسر عن الشروط عندما يباع السمك بالوزن.",
+                "Según las llegadas del día, pescados enteros a la brasa u otras preparaciones como la sal; también hay carnes y platos marroquíes. Consulta las condiciones para pescado vendido por peso."
+              ],
+              "link": {
+                "url": "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_PATRON_DE_LA_MER.pdf",
+                "label": [
+                  "Carte officielle (PDF)",
+                  "Official menu (PDF)",
+                  "القائمة الرسمية (PDF)",
+                  "Carta oficial (PDF)"
+                ]
+              }
+            }
+          ]
+        }
+      ]
     },
     "profileDescriptions": [
       "Patrón de la Mer est un restaurant espagnol et méditerranéen au sein du 2Ciels, face au Royal Tennis Club. Poissons, fruits de mer et riz d’inspiration espagnole sont au cœur de son offre, complétée par un gastro-bar et une terrasse près de la piscine.",
@@ -27681,7 +27730,7 @@
         "La web anuncia música en directo, sin garantizar un espectáculo concreto. Consulta actuaciones, horario y reservas para la fecha deseada."
       ]
     ],
-    "profileReviewed": "2026-12-27",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
       "Lola Sky Lounge occupe le rooftop de l’hôtel 2Ciels, face au quartier El Harti. Ce bar-restaurant à ciel ouvert combine tapas d’inspiration espagnole,…",
       "Lola Sky Lounge occupies the rooftop of 2Ciels hotel by El Harti. The open-air bar and restaurant combines Spanish-inspired tapas, cocktails and music,…",
@@ -27772,7 +27821,8 @@
       "Lola Sky Lounge occupies the rooftop of 2Ciels hotel by El Harti. The open-air bar and restaurant combines Spanish-inspired tapas, cocktails and music, with seating areas around the pool and solarium.",
       "يقع لولا سكاي لاونج على سطح فندق تو سييل قرب الحارثي. يجمع هذا البار والمطعم المفتوح مقبلات مستوحاة من المطبخ الإسباني والكوكتيلات والموسيقى، مع فضاءات حول المسبح ومنطقة التشمس.",
       "Lola Sky Lounge ocupa la azotea del hotel 2Ciels junto a El Harti. El bar-restaurante al aire libre combina tapas de inspiración española, cócteles y música, con espacios junto a la piscina y solárium."
-    ]
+    ],
+    "menu": "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_LOLA_SKYLOUNGE.pdf"
   },
   {
     "name": "Europcar Marrakech Guéliz",

@@ -186,7 +186,9 @@
     "nuit-de-saigon",
     "mesa-brasserie-portugaise",
     "inverse-by-cr7-marrakech",
-    "patron-de-la-mer-marrakech"
+    "patron-de-la-mer-marrakech",
+    "lola-sky-lounge-marrakech",
+    "petanque-social-club"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -2666,11 +2668,14 @@
     "lola-sky-lounge-marrakech": {
       "sources": [
         "https://patrondelamer.com/rooftop-marrakech/",
-        "https://patrondelamer.com/en/rooftop-marrakesh/",
-        "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_LOLA_SKYLOUNGE.pdf"
+        "https://patrondelamer.com/docs_marrakech/cartas_online/CARTA_RESTAURANTE_LOLA_SKYLOUNGE.pdf",
+        "https://patrondelamer.com/reserver-une-table-lola/",
+        "https://2ciels.com/fr/rest/lola-skylounge-1/",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d15617534-Reviews-Lola_Sky_Lounge-Marrakech_Marrakech_Safi.html",
+        "https://majourneys.com/fr/marrakech/restaurants/lola-sky-lounge-marrakech"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Official rooftop and menu, no exact current performer or visitor pool access promise. Old menu still linked/accessible verify."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current-linked 2023 menu labeled; exact rooftop opening hours conflict and omitted; no pool-access guarantee."
     },
     "patron-de-la-mer-marrakech": {
       "sources": [
@@ -3928,11 +3933,14 @@
     "petanque-social-club": {
       "sources": [
         "https://pscmarrakech.com/",
-        "https://www.timeout.com/marrakech/restaurants/petanque-social-club"
+        "https://noma.ma/food/petanque-social-club",
+        "https://tablioapp.com/fr/marrakech/petanque-social-club/",
+        "https://www.theguide.fr/a-table/2045147_petanque-social-club-marrakech-petanque-cocktails-et-jardin",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c110-cuisine-internationale-fusion/2149631-petanque-social-club.html",
+        "https://leguide-marrakech.com/fr/cafes/petanque-social-club"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Official site confirms hours, location and contacts. Existing profile covers cuisine and garden; direct current menu inaccessible.",
-      "qualityEvidenceLimited": true
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Previously served dishes only; no primary current menu or menu structured data. Official opening schedule, contact and garden verified."
     },
     "jeff-de-bruges-marrakech-gueliz": {
       "sources": [

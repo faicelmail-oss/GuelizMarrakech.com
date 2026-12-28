@@ -97,6 +97,13 @@ def render(s,d,j):
  for id in ('selected-dishes','dining-visit'):
   s=remove_id(s,id)
  if r.get('replaceMealService'):s=remove_id(s,'meal-service')
+ # Drop only the known empty-hours placeholder for reviewed venues with conflicting schedules.
+ hide_hours=False
+ if r.get('hideUnknownHours') and not d.get('hours'):
+  old_hours=re.search(r'<section\b[^>]*id="hours"[^>]*>.*?</section>',s,re.S)
+  unknown=['Non confirmés','Not confirmed','غير مؤكدة','Sin confirmar'][j]
+  if old_hours and f'<p class="quiet">{unknown}</p>' in old_hours[0] and '<table' not in old_hours[0] and 'time' not in old_hours[0]:
+   s=s[:old_hours.start()]+s[old_hours.end():];hide_hours=True
  if r.get('replacePractical'):
   s=remove_id(s,'practical')
   if d.get('slug')=='spicy-asian-kitchen':s=remove_id(s,'editorial-profile-2')
@@ -135,6 +142,7 @@ def render(s,d,j):
  def nav(m):
   t=m[0]
   t=re.sub(r'<a href="#(?:selected-dishes|practical|products-menu|visit-questions)">.*?</a>','',t,flags=re.S)
+  if hide_hours:t=re.sub(r'<a href="#hours">.*?</a>','',t,flags=re.S)
   if r.get('replaceMealService'):t=re.sub(r'<a href="#meal-service">.*?</a>','',t,flags=re.S)
   a=re.search(r'<a href="#about">.*?</a>',t,re.S)
   if not a:return t
