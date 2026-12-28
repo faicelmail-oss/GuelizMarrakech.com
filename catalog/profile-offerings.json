@@ -3192,6 +3192,293 @@
           "bundle": true
         }
       ]
+    },
+    "stars-hotel-spa": {
+      "kind": "hotel",
+      "url": "https://www.starshotelmarrakech.com/en/rooms/",
+      "sources": [
+        "https://www.starshotelmarrakech.com/en/rooms/",
+        "https://www.starshotelmarrakech.com/contact/",
+        "https://www.starshotelmarrakech.com/en/rooms/double-with-balcony/index.html",
+        "https://www.starshotelmarrakech.com/en/rooms/double/index.html",
+        "https://www.starshotelmarrakech.com/en/rooms/suite-with-hot-tub/index.html",
+        "https://www.starshotelmarrakech.com/en/rooms/superior-double/index.html",
+        "https://www.starshotelmarrakech.com/en/rooms/triple/index.html"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "rooms": 44
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre double",
+            "Double room",
+            "غرفة مزدوجة",
+            "Habitación doble"
+          ],
+          "beds": [
+            "1 lit double ou 2 lits simples",
+            "1 double bed or twin beds",
+            "سرير مزدوج أو سريران فرديان",
+            "1 cama doble o 2 individuales"
+          ],
+          "m2": 27,
+          "guests": 2,
+          "detail": [
+            "Sans balcon.",
+            "No balcony.",
+            "دون شرفة.",
+            "Sin balcón."
+          ]
+        },
+        {
+          "name": [
+            "Chambre supérieure avec balcon",
+            "Superior room with balcony",
+            "غرفة سوبيريور بشرفة",
+            "Habitación superior con balcón"
+          ],
+          "beds": [
+            "1 lit double ou 2 lits simples",
+            "1 double bed or twin beds",
+            "سرير مزدوج أو سريران فرديان",
+            "1 cama doble o 2 individuales"
+          ],
+          "m2": 27,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Chambre Deluxe avec balcon",
+            "Deluxe room with balcony",
+            "غرفة ديلوكس بشرفة",
+            "Habitación Deluxe con balcón"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 40,
+          "guests": 2,
+          "detail": [
+            "Peignoirs et chaussons.",
+            "Bathrobes and slippers.",
+            "أردية حمام ونعال.",
+            "Albornoces y zapatillas."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple avec balcon",
+            "Triple room with balcony",
+            "غرفة ثلاثية بشرفة",
+            "Habitación triple con balcón"
+          ],
+          "beds": [
+            "3 lits simples",
+            "3 single beds",
+            "ثلاثة أسرّة فردية",
+            "3 camas individuales"
+          ],
+          "m2": 27,
+          "guests": 3
+        },
+        {
+          "name": [
+            "Suite avec jacuzzi privatif",
+            "Suite with private hot tub",
+            "جناح بجاكوزي خاص",
+            "Suite con jacuzzi privado"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 70,
+          "detail": [
+            "Balcon et coin salon; le canapé n’est pas un couchage. Lit supplémentaire pour enfant sur demande.",
+            "Balcony and sitting area; sofa is not a bed. Child extra bed on request.",
+            "شرفة وركن للجلوس؛ الأريكة ليست سريرًا. سرير إضافي لطفل عند الطلب.",
+            "Balcón y zona de estar; el sofá no es cama. Cama extra para un niño bajo petición."
+          ],
+          "adults": 2
+        }
+      ]
+    },
+    "ari-boutique-hotel": {
+      "kind": "hotel",
+      "url": "https://ari-hotel.com/chambres.html",
+      "sources": [
+        "https://ari-hotel.com/chambres.html",
+        "https://ari-hotel.com/chambre-double-deluxe.html",
+        "https://ari-hotel.com/chambre-double-superieure.html",
+        "https://ari-hotel.com/suite-junior-avec-balcon.html",
+        "https://ari-hotel.com/suite-junior.html"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior double room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "m2": 31,
+          "guests": 3,
+          "detail": [
+            "Coin bureau et salle de bains avec douche.",
+            "Desk and bathroom with shower.",
+            "مكتب وحمام بدش.",
+            "Escritorio y baño con ducha."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double Deluxe",
+            "Deluxe double room",
+            "غرفة مزدوجة ديلوكس",
+            "Habitación doble Deluxe"
+          ],
+          "detail": [
+            "Grande baie vitrée sur la ville et coin salon.",
+            "Large city-facing window and sitting area.",
+            "نافذة كبيرة تطل على المدينة وركن للجلوس.",
+            "Gran ventanal hacia la ciudad y zona de estar."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "detail": [
+            "Grandes ouvertures sur la ville, coin bureau et douche.",
+            "Large city-facing windows, desk and shower.",
+            "نوافذ كبيرة على المدينة ومكتب ودش.",
+            "Grandes ventanales hacia la ciudad, escritorio y ducha."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior avec balcon",
+            "Junior Suite with balcony",
+            "جناح جونيور بشرفة",
+            "Suite Junior con balcón"
+          ],
+          "detail": [
+            "Balcon face aux toits de la ville.",
+            "Balcony overlooking the city rooftops.",
+            "شرفة تطل على أسطح المدينة.",
+            "Balcón con vistas a los tejados de la ciudad."
+          ]
+        }
+      ]
+    },
+    "bab-hotel": {
+      "kind": "hotel",
+      "url": "https://www.babhotelmarrakech.ma/rooms",
+      "sources": [
+        "https://www.babhotelmarrakech.ma/rooms",
+        "https://www.babhotelmarrakech.ma/deluxe-room.php",
+        "https://www.babhotelmarrakech.ma/suite-executive-room.php",
+        "https://www.babhotelmarrakech.ma/suite-junior-room.php",
+        "https://www.babhotelmarrakech.ma/suite-senior-room.php"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre Deluxe",
+            "Deluxe room",
+            "غرفة ديلوكس",
+            "Habitación Deluxe"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 33,
+          "detail": [
+            "Balcon, douche ou baignoire.",
+            "Balcony, shower or bathtub.",
+            "شرفة ودش أو حوض استحمام.",
+            "Balcón, ducha o bañera."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 39,
+          "detail": [
+            "Vue Marrakech, machine Nespresso, douche ou baignoire.",
+            "Marrakech view, Nespresso machine, shower or bathtub.",
+            "إطلالة مراكش وماكينة نسبرسو ودش أو حوض استحمام.",
+            "Vistas a Marrakech, máquina Nespresso, ducha o bañera."
+          ]
+        },
+        {
+          "name": [
+            "Suite Senior",
+            "Senior Suite",
+            "جناح سينيور",
+            "Suite Senior"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 55,
+          "guests": 3,
+          "detail": [
+            "Balcon, grande salle de bains, lit individuel supplémentaire possible.",
+            "Balcony, large bathroom, optional extra single bed.",
+            "شرفة وحمام واسع مع إمكانية سرير فردي إضافي.",
+            "Balcón, baño amplio y posibilidad de cama individual extra."
+          ]
+        },
+        {
+          "name": [
+            "Suite Executive",
+            "Executive Suite",
+            "جناح إكزكيوتيف",
+            "Suite Executive"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 68,
+          "detail": [
+            "Salon avec bar; baignoire et grande douche à l’italienne.",
+            "Living area with bar; bathtub and large walk-in shower.",
+            "صالون مع بار وحوض استحمام ودش واسع.",
+            "Salón con barra, bañera y ducha amplia a ras de suelo."
+          ]
+        }
+      ]
     }
   }
 }

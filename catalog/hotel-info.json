@@ -120,7 +120,8 @@
       "https://www.starshotelmarrakech.com/contact/",
       "https://www.starshotelmarrakech.com/piscine/",
       "https://www.starshotelmarrakech.com/chambres/",
-      "https://www.starshotelmarrakech.com/chambres/double/"
+      "https://www.starshotelmarrakech.com/chambres/double/",
+      "https://www.starshotelmarrakech.com/en/rooms/"
     ],
     "facts": {
       "room": [
@@ -289,14 +290,16 @@
       "https://www.babhotelmarrakech.ma/contact",
       "https://www.hrs.com/en/hotel/440084",
       "https://www.tripadvisor.com/Hotel_Review-g293734-d1480453-Reviews-Bab_Hotel-Marrakech_Marrakech_Safi.html",
-      "https://www.booking.com/hotel/ma/bab-residence.en-gb.html"
+      "https://www.booking.com/hotel/ma/bab-residence.en-gb.html",
+      "https://www.babhotelmarrakech.ma/rooms",
+      "https://www.babhotelmarrakech.ma/suite-senior-room.php"
     ],
     "facts": {
       "room": [
-        "Chambres et suites de style loft",
-        "Loft-style rooms and suites",
-        "غرف وأجنحة بطابع لوفت",
-        "Habitaciones y suites tipo loft"
+        "Quatre catégories de 33 à 68 m²",
+        "Four room and suite categories, 33–68 m²",
+        "أربع فئات بمساحات من 33 إلى 68 م²",
+        "Cuatro categorías de 33 a 68 m²"
       ],
       "wifi": [
         "Disponible en chambre",
@@ -363,6 +366,12 @@
         "Suites for multiple guests",
         "أجنحة لعدة أشخاص",
         "Suites para varios huéspedes"
+      ],
+      "tea": [
+        "Machine Nespresso et thé dans les suites Junior et Executive",
+        "Nespresso and tea in Junior and Executive suites",
+        "ماكينة نسبرسو وشاي في جناحي جونيور وإكزكيوتيف",
+        "Nespresso y té en las suites Junior y Executive"
       ]
     }
   },
@@ -372,14 +381,16 @@
     "sources": [
       "https://ari-hotel.com/",
       "https://ari-hotel.com/services/",
-      "https://www.booking.com/hotel/ma/ari-boutique.fr.html"
+      "https://www.booking.com/hotel/ma/ari-boutique.fr.html",
+      "https://ari-hotel.com/chambres.html",
+      "https://ari-hotel.com/chambre-double-superieure.html"
     ],
     "facts": {
       "room": [
-        "Chambres doubles et suites junior",
-        "Double rooms and junior suites",
-        "غرف مزدوجة وأجنحة جونيور",
-        "Habitaciones dobles y suites júnior"
+        "Quatre catégories : doubles, Junior et Junior avec balcon",
+        "Four categories: double rooms, Junior Suite and balcony suite",
+        "أربع فئات: غرف مزدوجة وأجنحة جونيور وجونيور بشرفة",
+        "Cuatro categorías: dobles, Suite Junior y suite con balcón"
       ],
       "policy": [
         "Réservé aux adultes ; âge minimum à confirmer",
