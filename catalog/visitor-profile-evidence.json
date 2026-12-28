@@ -164,7 +164,10 @@
     "zushi-restaurant",
     "ya-habbibi-marrakech-restaurant-marocain",
     "cantine-mouton-noir",
-    "tapero-restaurant"
+    "tapero-restaurant",
+    "blue-ribbon-marrakech",
+    "le-kilim",
+    "la-rosa-marrakech"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3689,11 +3692,16 @@
     },
     "blue-ribbon-marrakech": {
       "sources": [
+        "https://www.blueribbonmarrakech.com/sustainable-menu",
+        "https://www.blueribbonmarrakech.com/",
         "https://www.blueribbonmarrakech.com/locations",
-        "https://www.blueribbonmarrakech.com/sustainable-menu"
+        "https://www.blueribbonmarrakech.com/about",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d26970480-Reviews-Blue_Ribbon_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/Blue-Ribbon-Marrakech-Marrakesh",
+        "https://www.findinmarrakech.com/repas-rapide-1/blue-ribbon"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Selected menu examples only, no prices, allergy or stock guarantees."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current primary menu and service facts verified; no unsupported accessibility or dietary claims."
     },
     "farmers-marrakech": {
       "sources": [
@@ -3714,10 +3722,15 @@
     "la-rosa-marrakech": {
       "sources": [
         "https://larosamarrakech.com/",
-        "https://larosamarrakech.com/en/"
+        "https://larosamarrakech.com/en/",
+        "https://larosamarrakech.com/menu.html",
+        "https://larosamarrakech.com/en/menu.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d26811889-Reviews-La_Rosa_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://wanderlog.com/place/details/10128648/larosa-hookah-marrakech",
+        "https://finder.ma/fr/biz/larosa-hookah-marrakech"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Hours conflict between sources; confirm kitchen and event schedule, no smoke-free assumption."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current primary menu and service facts verified; no unsupported accessibility or dietary claims."
     },
     "barid-cash-marrakech-principal": {
       "sources": [
@@ -4117,12 +4130,14 @@
     },
     "le-kilim": {
       "sources": [
-        "https://lekilim.com/a-propos/",
         "https://lekilim.com/menu/",
-        "https://lekilim.com/reservation/"
+        "https://lekilim.com/",
+        "https://lekilim.com/a-propos/",
+        "https://lekilim.com/reservation/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d19284246-Reviews-Le_Kilim-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No item prices, artist schedule or confirmed booking guarantees."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Operator homepage 08–23 and booking page 07–24 disagree; removed conflicting hours and volatile prices. Current menu and reservations from 17 verified."
     },
     "radisson-blu-marrakech-carre-eden": {
       "sources": [
