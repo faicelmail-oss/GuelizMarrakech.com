@@ -55545,5 +55545,451 @@
         ]
       }
     ]
+  },
+  "lenvers-marrakech": {
+    "checked": "2026-12-28",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Bar à tapas et petites assiettes internationales",
+      "Tapas bar and international small plates",
+      "بار تاباس وأطباق عالمية صغيرة",
+      "Bar de tapas y platos internacionales"
+    ],
+    "links": [],
+    "sources": [
+      "https://www.marrakechcode.com/restaurant-marrakech/lenvers-marrakech/",
+      "https://themarrakechsociety.ma/blog/en/l-envers-marrakech",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d10299711-Reviews-L_envers-Marrakech_Marrakech_Safi.html",
+      "https://restaurantguru.com/Lenvers-Marrakesh",
+      "https://www.restaurants10.com/MA/Marrakesh/259464767726291/L%27envers",
+      "https://ra.co/clubs/149982",
+      "https://vivre-marrakech.com/sortir/restaurant-marrakech/restaurant-bar-lenvers-marrakech/"
+    ],
+    "reviewNotes": "Repeated contemporary reports of compact tapas bar and electronic music with 2026 RA-linked events. No direct current menu; only independently corroborated categories and previously reviewed taquitos. Historic menus not assumed current. Conflicting opening dates/times omitted.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Plats et boissons proposés",
+      "Food and drinks featured",
+      "مأكولات ومشروبات قُدّمت",
+      "Platos y bebidas ofrecidos"
+    ],
+    "visit": [
+      {
+        "label": [
+          "Restauration au bar",
+          "Bar food",
+          "أكل في البار",
+          "Comida de bar"
+        ],
+        "text": [
+          "Petites assiettes, bagels et planches à partager autour d’un verre.",
+          "Small plates, bagels and sharing boards served around drinks.",
+          "أطباق صغيرة وبيغل وأطباق للمشاركة مع المشروبات.",
+          "Platos pequeños, bagels y tablas para compartir con bebidas."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Musique électronique",
+          "Electronic music",
+          "موسيقى إلكترونية",
+          "Música electrónica"
+        ],
+        "text": [
+          "Bar avec programmation de DJ et soirées house et techno.",
+          "Bar with DJ programming and house and techno nights.",
+          "بار مع دي جي وسهرات هاوس وتكنو.",
+          "Bar con sesiones de DJ y noches de house y techno."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Cadre",
+          "Setting",
+          "المكان",
+          "Ambiente"
+        ],
+        "text": [
+          "Salle au décor urbain et artistique, organisée autour du comptoir et de la musique.",
+          "Urban, art-oriented interior centered on the bar and music.",
+          "قاعة بطابع فني حضري تتمحور حول البار والموسيقى.",
+          "Interior urbano y artístico centrado en la barra y la música."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Contact",
+          "Contact",
+          "التواصل",
+          "Contacto"
+        ],
+        "text": [
+          "29 rue Ibn Aïcha, entre la Polyclinique du Sud et le Montecristo.",
+          "29 Rue Ibn Aïcha, between Polyclinique du Sud and Montecristo.",
+          "29 زنقة ابن عائشة بين بوليكلينيك الجنوب ومونتيكريستو.",
+          "29 rue Ibn Aïcha, entre Polyclinique du Sud y Montecristo."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Petites assiettes et à partager",
+          "Small plates and sharing boards",
+          "أطباق صغيرة وللمشاركة",
+          "Tapas y platos para compartir"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tapas",
+              "Tapas",
+              "تاباس",
+              "Tapas"
+            ],
+            "description": [
+              "Petites portions salées à partager.",
+              "Small savory portions for sharing.",
+              "حصص مالحة صغيرة للمشاركة.",
+              "Pequeñas porciones saladas para compartir."
+            ]
+          },
+          {
+            "name": [
+              "Bagels garnis",
+              "Filled bagels",
+              "بيغل محشو",
+              "Bagels rellenos"
+            ],
+            "description": [
+              "Pains ronds garnis en version salée.",
+              "Ring-shaped rolls with savory fillings.",
+              "خبز دائري محشو بحشوات مالحة.",
+              "Panecillos redondos con rellenos salados."
+            ]
+          },
+          {
+            "name": [
+              "Tartines",
+              "Open-faced toast",
+              "خبز محمص مع إضافات",
+              "Tostadas"
+            ],
+            "description": [
+              "Tranches de pain garnies, servies ouvertes.",
+              "Open-faced bread with savory toppings.",
+              "شرائح خبز محمص مع إضافات مالحة.",
+              "Rebanadas de pan abiertas con coberturas saladas."
+            ]
+          },
+          {
+            "name": [
+              "Planches à partager",
+              "Sharing boards",
+              "أطباق للمشاركة",
+              "Tablas para compartir"
+            ],
+            "description": [
+              "Assortiments de petites bouchées, dont des planches de charcuterie.",
+              "Assorted small bites, including charcuterie boards.",
+              "تشكيلات من اللقيمات الصغيرة ومنها اللحوم الباردة.",
+              "Surtidos de bocados, incluidas tablas de charcutería."
+            ]
+          },
+          {
+            "name": [
+              "Taquitos de poulet",
+              "Chicken taquitos",
+              "تاكيتوس بالدجاج",
+              "Taquitos de pollo"
+            ],
+            "description": [
+              "Petites tortillas roulées au poulet.",
+              "Small rolled tortillas with chicken.",
+              "تورتيلا صغيرة ملفوفة بالدجاج.",
+              "Pequeñas tortillas enrolladas con pollo."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Au bar",
+          "Drinks",
+          "مشروبات",
+          "Bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Cocktails",
+              "Cocktails",
+              "كوكتيلات",
+              "Cócteles"
+            ],
+            "description": [
+              "Boissons préparées au bar, avec différentes associations de saveurs.",
+              "Mixed drinks prepared at the bar.",
+              "مشروبات مخلوطة تحضر في البار.",
+              "Bebidas mezcladas preparadas en la barra."
+            ]
+          },
+          {
+            "name": [
+              "Vins et bières",
+              "Wine and beer",
+              "نبيذ وبيرة",
+              "Vinos y cervezas"
+            ],
+            "description": [
+              "Sélection de vins et bières au bar.",
+              "Selection of wines and beers at the bar.",
+              "تشكيلة نبيذ وبيرة في البار.",
+              "Selección de vinos y cervezas en la barra."
+            ]
+          },
+          {
+            "name": [
+              "Cocktails sans alcool",
+              "Nonalcoholic cocktails",
+              "كوكتيلات دون كحول",
+              "Cócteles sin alcohol"
+            ],
+            "description": [
+              "Boissons mélangées sans alcool.",
+              "Mixed drinks without alcohol.",
+              "مشروبات مخلوطة دون كحول.",
+              "Bebidas mezcladas sin alcohol."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nosh-marrakech": {
+    "checked": "2026-12-28",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Levantine et asiatique",
+      "Levantine and Asian",
+      "مطبخ الشام وآسيا",
+      "Levantina y asiática"
+    ],
+    "links": [],
+    "sources": [
+      "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R007.html",
+      "https://movenpick.accor.com/fr/hotels/marrakech/B4P6/restaurants/B002.html",
+      "https://www.nighty.ma/nosh-marrakech-opening/",
+      "https://www.madein.city/marrakech/fr/places/nosh-marrakech-af4ppv5vbpaj1cyt9ahtjvo0/",
+      "https://noma.ma/food/nosh"
+    ],
+    "reviewNotes": "Operator confirms location/phone and view. October 2026 opening report and local editorial confirm hummus, tabbouleh, falafel, sushi, grilled specialties and cocktails. No published direct menu; no Menu markup. Conflicting meal hours omitted.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Plats et boissons proposés",
+      "Food and drinks featured",
+      "مأكولات ومشروبات قُدّمت",
+      "Platos y bebidas ofrecidos"
+    ],
+    "visit": [
+      {
+        "label": [
+          "Sky lounge",
+          "Sky lounge",
+          "صالة علوية",
+          "Sky lounge"
+        ],
+        "text": [
+          "Situé au-dessus de la grande piscine du Mövenpick, avec vue sur les jardins et M Avenue.",
+          "Above the Mövenpick’s main pool, overlooking gardens and M Avenue.",
+          "فوق المسبح الرئيسي لموفنبيك مع منظر للحدائق وإم أفينيو.",
+          "Sobre la piscina principal del Mövenpick, con vistas a los jardines y M Avenue."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Cuisine et partage",
+          "Dining and sharing",
+          "الأكل والمشاركة",
+          "Comida para compartir"
+        ],
+        "text": [
+          "Mezzés levantins, spécialités asiatiques et plats pensés pour le partage.",
+          "Levantine mezzes, Asian specialties and dishes for sharing.",
+          "مزة شامية وتخصصات آسيوية وأطباق للمشاركة.",
+          "Mezzes levantinos y especialidades asiáticas para compartir."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Bar et musique",
+          "Bar and music",
+          "البار والموسيقى",
+          "Bar y música"
+        ],
+        "text": [
+          "Carte de cocktails et programmation de DJ en soirée.",
+          "Cocktail selection and evening DJ programming.",
+          "تشكيلة كوكتيلات ودي جي خلال السهرة.",
+          "Selección de cócteles y sesiones de DJ por la noche."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Contact du restaurant",
+          "Restaurant contact",
+          "التواصل مع المطعم",
+          "Contacto del restaurante"
+        ],
+        "text": [
+          "Accueil du Mövenpick par téléphone au +212 524 33 91 00 ou hotel.marrakech.reservations@movenpick.com.",
+          "Mövenpick reception by phone at +212 524 33 91 00 or hotel.marrakech.reservations@movenpick.com.",
+          "استقبال موفنبيك بالهاتف على +212 524 33 91 00 أو hotel.marrakech.reservations@movenpick.com.",
+          "Recepción del Mövenpick en el +212 524 33 91 00 o hotel.marrakech.reservations@movenpick.com."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Mezzés du Levant",
+          "Levantine mezze",
+          "مزة شامية",
+          "Mezzes levantinos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Houmous",
+              "Hummus",
+              "حمص",
+              "Hummus"
+            ],
+            "description": [
+              "Purée de pois chiches onctueuse, traditionnellement au tahini.",
+              "Creamy chickpea purée, traditionally made with tahini.",
+              "حمص مهروس كريمي يحضر عادة بالطحينة.",
+              "Puré cremoso de garbanzos, tradicionalmente con tahini."
+            ]
+          },
+          {
+            "name": [
+              "Taboulé",
+              "Tabbouleh",
+              "تبولة",
+              "Tabulé"
+            ],
+            "description": [
+              "Salade levantine d’herbes fraîches et de légumes.",
+              "Levantine salad of fresh herbs and vegetables.",
+              "سلطة شامية بالأعشاب الطازجة والخضر.",
+              "Ensalada levantina de hierbas frescas y verduras."
+            ]
+          },
+          {
+            "name": [
+              "Falafels",
+              "Falafel",
+              "فلافل",
+              "Falafel"
+            ],
+            "description": [
+              "Boulettes frites de légumineuses assaisonnées.",
+              "Fried patties made from seasoned legumes.",
+              "كرات من القطاني المتبلة والمقلية.",
+              "Croquetas fritas de legumbres condimentadas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cuisine asiatique et grillades",
+          "Asian dishes and grills",
+          "أطباق آسيوية ومشويات",
+          "Cocina asiática y parrilla"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Sushis",
+              "Sushi",
+              "سوشي",
+              "Sushi"
+            ],
+            "description": [
+              "Préparations japonaises à base de riz assaisonné et de garnitures.",
+              "Japanese preparations using seasoned rice and toppings.",
+              "أطباق يابانية من الأرز المتبل مع إضافات.",
+              "Preparaciones japonesas con arroz sazonado y acompañamientos."
+            ]
+          },
+          {
+            "name": [
+              "Grillades",
+              "Grilled specialties",
+              "مشويات",
+              "Especialidades a la parrilla"
+            ],
+            "description": [
+              "Spécialités cuites au gril de la carte salée.",
+              "Grilled specialties from the savory selection.",
+              "تخصصات مالحة تُطهى على الشواية.",
+              "Especialidades saladas cocinadas a la parrilla."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Boissons",
+          "Drinks",
+          "مشروبات",
+          "Bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Cocktails signature",
+              "Signature cocktails",
+              "كوكتيلات خاصة",
+              "Cócteles de autor"
+            ],
+            "description": [
+              "Créations de cocktails propres au bar.",
+              "Cocktail creations from the bar.",
+              "كوكتيلات خاصة بالبار.",
+              "Creaciones de coctelería propias del bar."
+            ]
+          },
+          {
+            "name": [
+              "Vins",
+              "Wines",
+              "نبيذ",
+              "Vinos"
+            ],
+            "description": [
+              "Sélection de vins proposée avec les plats.",
+              "Wine selection accompanying the food.",
+              "تشكيلة نبيذ تقدم مع الأطباق.",
+              "Selección de vinos para acompañar los platos."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
