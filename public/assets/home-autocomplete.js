@@ -23,10 +23,11 @@ function ranked(q){
  return {matched,scores};
 }
 function hide(){list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');selected=-1;}
-function show(){const q=norm(input.value);if(!q){hide();return;}const {matched,scores}=ranked(q);list.replaceChildren();selected=-1;let i=0;
+function show(){const q=norm(input.value);if(!q){hide();return;}const {matched,scores}=ranked(q),health=window.GuelizHealthSearch?.suggestions(input.value,lang)||[],intent=window.GuelizHealthSearch?.classify(input.value);list.replaceChildren();selected=-1;let i=0;
  function option(href,title,sub,cls){const a=document.createElement('a');a.id='home-option-'+i++;a.href=href;a.setAttribute('role','option');a.setAttribute('aria-selected','false');if(cls)a.className=cls;const n=document.createElement('strong');n.textContent=title;a.append(n);if(sub){const p=document.createElement('small');p.textContent=sub;a.append(p)}list.append(a)}
- for(const c of matched)option(c.href,c.name,categoryLabel,'home-category-option');
- for(const d of scores)option(d.profile,name(d),d[lang]?.split(' · ')[0]||'','home-place-option');
+ for(const c of health)option(c.href,c.name,c.lead,'home-category-option');
+ if(!intent||intent==='pharmacy'||intent==='hospital'){for(const c of matched.filter(c=>!health.some(h=>h.href===c.href)))option(c.href,c.name,categoryLabel,'home-category-option');
+ for(const d of scores)option(d.profile,name(d),d[lang]?.split(' · ')[0]||'','home-place-option');}
  const all=document.createElement('a');all.id='home-option-'+i;all.className='home-search-all';all.setAttribute('role','option');all.setAttribute('aria-selected','false');all.href=form.action+'?'+new URLSearchParams({q:input.value});all.textContent=labels[0];list.append(all);list.hidden=false;input.setAttribute('aria-expanded','true');}
 input.addEventListener('input',show);input.addEventListener('focus',()=>{if(input.value)show()});input.addEventListener('keydown',e=>{if(e.key==='Escape'){hide();return}if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(list.hidden)show();const opts=[...list.querySelectorAll('[role=option]')];if(!opts.length)return;e.preventDefault();selected=selected<0?(e.key==='ArrowDown'?0:opts.length-1):(selected+(e.key==='ArrowDown'?1:-1)+opts.length)%opts.length;opts.forEach((v,i)=>v.setAttribute('aria-selected',String(i===selected)));input.setAttribute('aria-activedescendant',opts[selected].id);opts[selected].scrollIntoView({block:'nearest'});}if(e.key==='Enter'&&selected>=0){const opts=[...list.querySelectorAll('[role=option]')];if(opts[selected]){e.preventDefault();location.assign(opts[selected].href);}}});document.addEventListener('pointerdown',e=>{if(!form.contains(e.target))hide()});// Touch browsers can blur the search input with a null relatedTarget before dispatching the link click.
  // Leave the menu open for ambiguous blur; outside pointerdown and Escape still close it.
