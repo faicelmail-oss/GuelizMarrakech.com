@@ -38266,5 +38266,1729 @@
       }
     ],
     "menuDate": "2026-12-28"
+  },
+  "walida-kitchen": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://walidakitchen.com/en/menu.html",
+    "reservationUrl": "https://walidakitchen.com/en/index.html#reservation",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Marocaine contemporaine",
+      "Contemporary Moroccan",
+      "مغربية معاصرة",
+      "Marroquí contemporánea"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://walidakitchen.com/en/menu.html"
+      },
+      {
+        "label": [
+          "Réserver auprès du restaurant",
+          "Reserve via the restaurant",
+          "الحجز لدى المطعم",
+          "Reservar con el restaurante"
+        ],
+        "url": "https://walidakitchen.com/en/index.html#reservation",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://walidakitchen.com/en/menu.html",
+      "https://walidakitchen.com/en/index.html#reservation",
+      "https://walidakitchen.com/en/legal-notice.html",
+      "https://sam.ma/restaurant/walida-kitchen-marrakech"
+    ],
+    "reviewNotes": "Exact currently readable primary menu and homepage; official Mon–Sat noon–23, Sunday closed; older secondary hours not used. Representative original descriptions, no prices.",
+    "visit": [
+      {
+        "label": [
+          "Déjeuner et dîner",
+          "Lunch and dinner",
+          "الغداء والعشاء",
+          "Almuerzo y cena"
+        ],
+        "text": [
+          "Du lundi au samedi de midi à 23 h ; fermé le dimanche.",
+          "Monday–Saturday noon–11 PM; closed Sunday.",
+          "من الاثنين إلى السبت من الظهر إلى 23:00؛ مغلق الأحد.",
+          "Lunes a sábado de 12:00 a 23:00; cerrado el domingo."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Spécialités hebdomadaires",
+          "Weekly specialties",
+          "الأطباق الأسبوعية",
+          "Especialidades semanales"
+        ],
+        "text": [
+          "Couscous le vendredi et rfissa le mercredi.",
+          "Couscous on Fridays and rfissa on Wednesdays.",
+          "الكسكس يوم الجمعة والرفيسة يوم الأربعاء.",
+          "Cuscús los viernes y rfissa los miércoles."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Salle",
+          "Dining room",
+          "قاعة الطعام",
+          "Comedor"
+        ],
+        "text": [
+          "Salle de 30 places selon le restaurant ; demandes de réservation traitées par WhatsApp.",
+          "The restaurant lists 30 seats and handles booking requests via WhatsApp.",
+          "يعلن المطعم عن 30 مقعدا ويتلقى طلبات الحجز عبر واتساب.",
+          "El restaurante indica 30 plazas y gestiona las solicitudes de reserva por WhatsApp."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Enfants",
+          "Children",
+          "الأطفال",
+          "Niños"
+        ],
+        "text": [
+          "Deux formules enfant, avec poulet ou kefta, frites et boisson.",
+          "Two children’s meal options with chicken or kefta, fries and a drink.",
+          "وجبتان للأطفال بالدجاج أو الكفتة مع بطاطس مقلية ومشروب.",
+          "Dos menús infantiles con pollo o kefta, patatas fritas y bebida."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Formulaire sur le site du restaurant ou +212 711 290 561.",
+          "Restaurant website reservation form or +212 711 290 561.",
+          "استمارة الحجز بموقع المطعم أو الهاتف ‎+212 711 290 561.",
+          "Formulario de reserva en la web o +212 711 290 561."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Classiques marocains",
+          "Moroccan classics",
+          "أطباق مغربية تقليدية",
+          "Clásicos marroquíes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tanjia marrakchia",
+              "Marrakech tanjia",
+              "الطنجية المراكشية",
+              "Tanjia de Marrakech"
+            ],
+            "description": [
+              "Plat de viande mijoté dans une jarre traditionnelle.",
+              "Slow-cooked meat prepared in a traditional clay vessel.",
+              "لحم يطهى على مهل في جرة فخارية تقليدية.",
+              "Carne cocida lentamente en una vasija tradicional."
+            ]
+          },
+          {
+            "name": [
+              "Couscous du vendredi",
+              "Friday couscous",
+              "كسكس الجمعة",
+              "Cuscús del viernes"
+            ],
+            "description": [
+              "Semoule et légumes avec poulet, bœuf ou agneau selon le choix.",
+              "Semolina and vegetables with a choice of chicken, beef or lamb.",
+              "سميد وخضر مع الدجاج أو لحم البقر أو الغنم حسب الاختيار.",
+              "Sémola y verduras con pollo, ternera o cordero a elegir."
+            ]
+          },
+          {
+            "name": [
+              "Rfissa du mercredi",
+              "Wednesday rfissa",
+              "رفيسة الأربعاء",
+              "Rfissa del miércoles"
+            ],
+            "description": [
+              "Spécialité marocaine de fines feuilles de msemen arrosées de sauce épicée.",
+              "Moroccan dish of torn flatbread dressed with spiced sauce.",
+              "طبق مغربي من قطع المسمن تسقى بمرق متبل.",
+              "Plato marroquí de pan plano desmenuzado con salsa especiada."
+            ]
+          },
+          {
+            "name": [
+              "Pastilla au poulet",
+              "Chicken pastilla",
+              "بسطيلة الدجاج",
+              "Pastela de pollo"
+            ],
+            "description": [
+              "Tourte marocaine feuilletée garnie de poulet.",
+              "Moroccan flaky pastry pie filled with chicken.",
+              "فطيرة مغربية مورقة محشوة بالدجاج.",
+              "Pastel marroquí de masa crujiente relleno de pollo."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Tajines",
+          "Tagines",
+          "الطواجن",
+          "Tajines"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Agneau et légumes",
+              "Lamb and vegetables",
+              "طاجين الغنم بالخضر",
+              "Cordero con verduras"
+            ],
+            "description": [
+              "Agneau, pommes de terre, carottes et petits pois.",
+              "Lamb with potatoes, carrots and peas.",
+              "لحم الغنم مع بطاطس وجزر وجلبانة.",
+              "Cordero con patatas, zanahorias y guisantes."
+            ]
+          },
+          {
+            "name": [
+              "Poulet au citron confit",
+              "Preserved-lemon chicken",
+              "دجاج بالحامض المصير",
+              "Pollo al limón confitado"
+            ],
+            "description": [
+              "Poulet, citron conservé et olives vertes.",
+              "Chicken with preserved lemon and green olives.",
+              "دجاج بالحامض المصير والزيتون الأخضر.",
+              "Pollo con limón confitado y aceitunas verdes."
+            ]
+          },
+          {
+            "name": [
+              "Bœuf aux pruneaux",
+              "Beef and prune tagine",
+              "طاجين البقر بالبرقوق",
+              "Tajín de ternera con ciruelas"
+            ],
+            "description": [
+              "Bœuf mijoté, pruneaux et amandes grillées.",
+              "Slow-cooked beef with prunes and toasted almonds.",
+              "لحم بقر مطهو على مهل مع البرقوق واللوز المحمص.",
+              "Ternera guisada con ciruelas y almendras tostadas."
+            ]
+          },
+          {
+            "name": [
+              "Kefta aux œufs",
+              "Kefta and egg tagine",
+              "كفتة بالبيض",
+              "Tajín de kefta y huevo"
+            ],
+            "description": [
+              "Boulettes de viande hachée et œufs en sauce tomate.",
+              "Minced meatballs and eggs in tomato sauce.",
+              "كرات لحم مفروم وبيض في صلصة الطماطم.",
+              "Albóndigas y huevos en salsa de tomate."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Burgers aux saveurs de tajine",
+          "Tagine-inspired burgers",
+          "برغر بنكهات الطاجين",
+          "Hamburguesas de inspiración marroquí"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Le Dahbi",
+              "Le Dahbi",
+              "الدهبي",
+              "Le Dahbi"
+            ],
+            "description": [
+              "Pain brioché, poulet effiloché, citron confit et olives.",
+              "Brioche roll with shredded chicken, preserved lemon and olives.",
+              "خبز بريوش ودجاج مفتت وحامض مصير وزيتون.",
+              "Pan brioche con pollo desmenuzado, limón confitado y aceitunas."
+            ]
+          },
+          {
+            "name": [
+              "L’Impérial",
+              "L’Impérial",
+              "ليمبيريال",
+              "L’Impérial"
+            ],
+            "description": [
+              "Bœuf, pruneaux, amandes et compotée d’oignons sucrée.",
+              "Beef, prunes, almonds and sweet onion tfaya.",
+              "لحم بقر وبرقوق ولوز وتفاية البصل الحلوة.",
+              "Ternera, ciruelas, almendras y cebolla dulce tfaya."
+            ]
+          },
+          {
+            "name": [
+              "Beldi BBQ",
+              "Beldi BBQ",
+              "بلدي باربيكيو",
+              "Beldi BBQ"
+            ],
+            "description": [
+              "Kefta grillée, cheddar, salade de chou et sauce barbecue.",
+              "Grilled kefta, cheddar, coleslaw and barbecue sauce.",
+              "كفتة مشوية وشيدر وسلطة الملفوف وصلصة باربيكيو.",
+              "Kefta a la parrilla, cheddar, ensalada de col y salsa barbacoa."
+            ]
+          },
+          {
+            "name": [
+              "Atlas Veggie",
+              "Atlas Veggie",
+              "أطلس فيجي",
+              "Atlas Veggie"
+            ],
+            "description": [
+              "Galette de pomme de terre maakouda, œuf et sauce tomate à l’ail.",
+              "Maakouda potato patty, fried egg and garlic tomato sauce.",
+              "معقودة بطاطس وبيضة مقلية وصلصة طماطم بالثوم.",
+              "Tortita maakouda de patata, huevo frito y salsa de tomate con ajo."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Grillades",
+          "Grilled dishes",
+          "المشاوي",
+          "Parrilla"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Brochettes de poulet",
+              "Chicken skewers",
+              "قطبان دجاج",
+              "Brochetas de pollo"
+            ],
+            "description": [
+              "Poulet grillé, frites et légumes sautés.",
+              "Grilled chicken with fries and sautéed vegetables.",
+              "دجاج مشوي مع بطاطس مقلية وخضر مشوحة.",
+              "Pollo a la parrilla con patatas fritas y verduras salteadas."
+            ]
+          },
+          {
+            "name": [
+              "Brochettes de kefta",
+              "Kefta skewers",
+              "قطبان كفتة",
+              "Brochetas de kefta"
+            ],
+            "description": [
+              "Kefta grillée avec accompagnements.",
+              "Grilled minced meat with sides.",
+              "كفتة مشوية مع أطباق مرافقة.",
+              "Carne picada a la parrilla con guarniciones."
+            ]
+          },
+          {
+            "name": [
+              "Assortiment de grillades",
+              "Mixed grill",
+              "مشاوي مشكلة",
+              "Parrillada mixta"
+            ],
+            "description": [
+              "Poulet, kefta et agneau.",
+              "Chicken, kefta and lamb.",
+              "دجاج وكفتة ولحم غنم.",
+              "Pollo, kefta y cordero."
+            ]
+          },
+          {
+            "name": [
+              "Contre-filet",
+              "Sirloin steak",
+              "ستيك لحم البقر",
+              "Entrecot de ternera"
+            ],
+            "description": [
+              "Pièce de bœuf grillée avec frites et légumes.",
+              "Grilled beef steak with fries and vegetables.",
+              "قطعة لحم بقر مشوية مع بطاطس مقلية وخضر.",
+              "Filete de ternera a la parrilla con patatas y verduras."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Entrées et partage",
+          "Starters and sharing",
+          "المقبلات والمشاركة",
+          "Entrantes y para compartir"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Perle de l’Ourika",
+              "Perle de l’Ourika",
+              "لؤلؤة أوريكا",
+              "Perle de l’Ourika"
+            ],
+            "description": [
+              "Tomates, poivrons grillés, citron confit et jben.",
+              "Tomatoes, roasted peppers, preserved lemon and jben cheese.",
+              "طماطم وفلفل مشوي وحامض مصير وجبن بلدي.",
+              "Tomate, pimientos asados, limón confitado y queso jben."
+            ]
+          },
+          {
+            "name": [
+              "Assortiment de salades marocaines",
+              "Moroccan salad selection",
+              "سلطات مغربية مشكلة",
+              "Surtido de ensaladas marroquíes"
+            ],
+            "description": [
+              "Zaalouk d’aubergine, salade marocaine et petite Perle de l’Ourika.",
+              "Eggplant zaalouk, Moroccan salad and a small Perle de l’Ourika.",
+              "زعلوك الباذنجان وسلطة مغربية ولؤلؤة أوريكا صغيرة.",
+              "Zaalouk de berenjena, ensalada marroquí y una pequeña Perle de l’Ourika."
+            ]
+          },
+          {
+            "name": [
+              "Salade niçoise",
+              "Niçoise salad",
+              "سلطة نيسواز",
+              "Ensalada nizarda"
+            ],
+            "description": [
+              "Laitue, anchois, olives noires et pommes de terre.",
+              "Lettuce, anchovies, black olives and potatoes.",
+              "خس وأنشوفة وزيتون أسود وبطاطس.",
+              "Lechuga, anchoas, aceitunas negras y patatas."
+            ]
+          },
+          {
+            "name": [
+              "Salade du chef",
+              "Chef’s salad",
+              "سلطة الشيف",
+              "Ensalada del chef"
+            ],
+            "description": [
+              "Thon, œuf dur, maïs et légumes variés.",
+              "Tuna, boiled egg, corn and mixed vegetables.",
+              "تونة وبيض مسلوق وذرة وخضر متنوعة.",
+              "Atún, huevo cocido, maíz y verduras variadas."
+            ]
+          },
+          {
+            "name": [
+              "Plateau kemia",
+              "Kemia sharing platter",
+              "طبق كيميا للمشاركة",
+              "Tabla kemia"
+            ],
+            "description": [
+              "Briouates à la viande, houmous, zaalouk et pain batbout.",
+              "Meat briouates, hummus, zaalouk and batbout bread.",
+              "بريوات باللحم وحمص وزعلوك وخبز البطبوط.",
+              "Briouats de carne, hummus, zaalouk y pan batbout."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts et boissons",
+          "Desserts and drinks",
+          "الحلويات والمشروبات",
+          "Postres y bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Crème brûlée à la fleur d’oranger",
+              "Orange blossom crème brûlée",
+              "كريم بروليه بماء الزهر",
+              "Crema quemada de azahar"
+            ],
+            "description": [
+              "Crème parfumée à la fleur d’oranger et sucre caramélisé.",
+              "Orange blossom custard with a caramelized sugar top.",
+              "كريمة بنكهة ماء الزهر وسكر مكرمل.",
+              "Crema aromatizada con azahar y azúcar caramelizado."
+            ]
+          },
+          {
+            "name": [
+              "Brownie de l’Atlas",
+              "Atlas brownie",
+              "براوني الأطلس",
+              "Brownie del Atlas"
+            ],
+            "description": [
+              "Chocolat noir, pâte de dattes, noix et crème fouettée.",
+              "Dark chocolate, date paste, walnuts and whipped cream.",
+              "شوكولاتة سوداء وعجين التمر وجوز وكريمة مخفوقة.",
+              "Chocolate negro, pasta de dátiles, nueces y nata montada."
+            ]
+          },
+          {
+            "name": [
+              "Salade de fruits",
+              "Fruit salad",
+              "سلطة الفواكه",
+              "Ensalada de frutas"
+            ],
+            "description": [
+              "Fruits de saison.",
+              "Seasonal fruits.",
+              "فواكه موسمية.",
+              "Fruta de temporada."
+            ]
+          },
+          {
+            "name": [
+              "Citronnade à la menthe",
+              "Mint lemonade",
+              "ليمونادة بالنعناع",
+              "Limonada con menta"
+            ],
+            "description": [
+              "Boisson au citron et à la menthe préparée maison.",
+              "House-made lemon and mint drink.",
+              "مشروب الحامض والنعناع محضر في المطعم.",
+              "Bebida casera de limón y menta."
+            ]
+          },
+          {
+            "name": [
+              "Thé glacé maison",
+              "House iced tea",
+              "شاي مثلج",
+              "Té helado casero"
+            ],
+            "description": [
+              "Thé servi frais, préparé maison.",
+              "House-made chilled tea.",
+              "شاي بارد محضر في المطعم.",
+              "Té frío preparado en el local."
+            ]
+          },
+          {
+            "name": [
+              "Virgin mojito",
+              "Virgin mojito",
+              "موهيتو دون كحول",
+              "Mojito sin alcohol"
+            ],
+            "description": [
+              "Mojito sans alcool.",
+              "Alcohol-free mojito.",
+              "موهيتو دون كحول.",
+              "Mojito sin alcohol."
+            ]
+          }
+        ]
+      }
+    ],
+    "menuDate": "2026-12-28"
+  },
+  "dai-marrakech": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://www.dairestaurants.com/fr/menu",
+    "reservationUrl": "https://www.dairestaurants.com/reservation",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Italienne méditerranéenne",
+      "Italian Mediterranean",
+      "إيطالية متوسطية",
+      "Italiana mediterránea"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://www.dairestaurants.com/fr/menu"
+      },
+      {
+        "label": [
+          "Réserver auprès du restaurant",
+          "Reserve via the restaurant",
+          "الحجز لدى المطعم",
+          "Reservar con el restaurante"
+        ],
+        "url": "https://www.dairestaurants.com/reservation",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://www.dairestaurants.com/fr/menu",
+      "https://www.dairestaurants.com/downloads/DAI-Menu.pdf",
+      "https://www.dairestaurants.com/fr/contact",
+      "https://www.dairestaurants.com/reservation",
+      "https://bestrestaurantsmarrakech.com/en/restaurant-marrakech/dai-restaurant-marrakech-maroc.html",
+      "https://noma.ma/food/dai"
+    ],
+    "reviewNotes": "Operator HTML and current linked PDF match; PDF metadata October 2026. Representative menu only, no current dessert assertion; official dinner hours.",
+    "visit": [
+      {
+        "label": [
+          "Dîner",
+          "Dinner",
+          "العشاء",
+          "Cena"
+        ],
+        "text": [
+          "Tous les soirs de 19 h à 23 h.",
+          "Every evening 7–11 PM.",
+          "كل مساء من 19:00 إلى 23:00.",
+          "Todas las noches de 19:00 a 23:00."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Formats de plats",
+          "Dining style",
+          "أنماط الأطباق",
+          "Tipos de platos"
+        ],
+        "text": [
+          "Crudos, pizzas à la flamme, pâtes et risottos ; certains plats sont conçus pour deux personnes.",
+          "Italian crudos, flame-cooked pizzas, pasta and risotto; certain mains are designed for two guests.",
+          "أطباق نيئة إيطالية وبيتزا مطهوة على اللهب ومعكرونة وريزوتو؛ بعض الأطباق الرئيسية لشخصين.",
+          "Crudos italianos, pizzas a la llama, pasta y risotto; algunos principales se sirven para dos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Réservation sur le site du restaurant ou au +212 524 43 32 55.",
+          "Book on the restaurant website or call +212 524 43 32 55.",
+          "الحجز عبر موقع المطعم أو الهاتف ‎+212 524 43 32 55.",
+          "Reserva en la web del restaurante o en el +212 524 43 32 55."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Crudos et entrées fraîches",
+          "Crudos and chilled starters",
+          "المقبلات الباردة والأطباق النيئة",
+          "Crudos y entrantes fríos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tartare de bœuf",
+              "Beef tartare",
+              "تارتار لحم البقر",
+              "Tartar de ternera"
+            ],
+            "description": [
+              "Bœuf cru avec toasts fins.",
+              "Raw beef with thin crisp toast.",
+              "لحم بقر نيئ مع خبز محمص رقيق.",
+              "Ternera cruda con tostadas finas."
+            ]
+          },
+          {
+            "name": [
+              "Salade de homard",
+              "Lobster salad",
+              "سلطة الكركند",
+              "Ensalada de bogavante"
+            ],
+            "description": [
+              "Homard, tomates et gaspacho.",
+              "Lobster with tomato and gazpacho.",
+              "كركند وطماطم وغازباتشو.",
+              "Bogavante con tomate y gazpacho."
+            ]
+          },
+          {
+            "name": [
+              "Burrata",
+              "Burrata",
+              "بوراتا",
+              "Burrata"
+            ],
+            "description": [
+              "Fromage frais crémeux accompagné de légumes de saison.",
+              "Creamy fresh cheese with seasonal vegetables.",
+              "جبن طري كريمي مع خضر موسمية.",
+              "Queso fresco cremoso con verduras de temporada."
+            ]
+          },
+          {
+            "name": [
+              "Carpaccio de bar",
+              "Sea bass carpaccio",
+              "كارباتشيو القاروص",
+              "Carpaccio de lubina"
+            ],
+            "description": [
+              "Fines tranches de poisson, citron et huile d’olive.",
+              "Thin slices of fish, lemon and olive oil.",
+              "شرائح سمك رقيقة مع الحامض وزيت الزيتون.",
+              "Láminas de pescado con limón y aceite de oliva."
+            ]
+          },
+          {
+            "name": [
+              "Crudo de sériole",
+              "Yellowtail crudo",
+              "سيريول نيئة",
+              "Crudo de serviola"
+            ],
+            "description": [
+              "Poisson cru assaisonné au yuzu kosho.",
+              "Raw fish seasoned with citrus-chili yuzu kosho.",
+              "سمك نيئ بتتبيلة يوزو كوشو الحمضية الحارة.",
+              "Pescado crudo con yuzu kosho, cítrico y picante."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "À la flamme",
+          "Flame-cooked dishes",
+          "أطباق على اللهب",
+          "Platos a la llama"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Aubergine à la milanaise",
+              "Milanese-style eggplant",
+              "باذنجان على طريقة ميلانو",
+              "Berenjena a la milanesa"
+            ],
+            "description": [
+              "Aubergine fumée préparée façon milanaise.",
+              "Smoked eggplant prepared Milanese style.",
+              "باذنجان مدخن على الطريقة الميلانية.",
+              "Berenjena ahumada a la milanesa."
+            ]
+          },
+          {
+            "name": [
+              "Gambas décortiquées",
+              "Shelled king prawns",
+              "قمرون كبير مقشر",
+              "Gambas peladas"
+            ],
+            "description": [
+              "Gambas avec huile d’olive et citron.",
+              "King prawns with olive oil and lemon.",
+              "قمرون كبير بزيت الزيتون والحامض.",
+              "Gambas con aceite de oliva y limón."
+            ]
+          },
+          {
+            "name": [
+              "Pizza margherita",
+              "Margherita pizza",
+              "بيتزا مارغريتا",
+              "Pizza margarita"
+            ],
+            "description": [
+              "Pizza italienne classique à la flamme.",
+              "Classic Italian flame-cooked pizza.",
+              "بيتزا إيطالية كلاسيكية مطهوة على اللهب.",
+              "Pizza italiana clásica a la llama."
+            ]
+          },
+          {
+            "name": [
+              "Pizza bresaola",
+              "Bresaola pizza",
+              "بيتزا بريزاولا",
+              "Pizza de bresaola"
+            ],
+            "description": [
+              "Bœuf séché, roquette et parmesan.",
+              "Cured beef, arugula and Parmesan.",
+              "لحم بقر مجفف وجرجير وبارميزان.",
+              "Ternera curada, rúcula y parmesano."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Signatures",
+          "Signature dishes",
+          "أطباق مميزة",
+          "Especialidades"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Arancini osso buco",
+              "Osso buco arancini",
+              "أرانشيني أوسو بوكو",
+              "Arancini de osobuco"
+            ],
+            "description": [
+              "Boulettes de riz inspirées de l’osso buco.",
+              "Rice croquettes inspired by osso buco.",
+              "كرات أرز مستوحاة من طبق أوسو بوكو.",
+              "Croquetas de arroz inspiradas en el osobuco."
+            ]
+          },
+          {
+            "name": [
+              "Poulet en crapaudine",
+              "Butterflied chicken",
+              "دجاج مفتوح ومسطح",
+              "Pollo abierto"
+            ],
+            "description": [
+              "Poulet aplati avant cuisson.",
+              "Chicken opened flat before cooking.",
+              "دجاجة تفتح وتسطح قبل الطهي.",
+              "Pollo abierto y aplanado antes de cocinar."
+            ]
+          },
+          {
+            "name": [
+              "Spaghetti au homard",
+              "Lobster spaghetti",
+              "سباغيتي بالكركند",
+              "Espaguetis con bogavante"
+            ],
+            "description": [
+              "Homard et tomate, à partager à deux.",
+              "Lobster and tomato, for two to share.",
+              "كركند وطماطم، لشخصين.",
+              "Bogavante y tomate, para compartir entre dos."
+            ]
+          },
+          {
+            "name": [
+              "Spaghetti à l’eau de tomate",
+              "Tomato-water spaghetti",
+              "سباغيتي بماء الطماطم",
+              "Espaguetis al agua de tomate"
+            ],
+            "description": [
+              "Pâtes au jus clair de tomate.",
+              "Pasta with clarified tomato liquid.",
+              "معكرونة بماء الطماطم الصافي.",
+              "Pasta con líquido claro de tomate."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pâtes et risottos",
+          "Pasta and risotto",
+          "المعكرونة والريزوتو",
+          "Pasta y risotto"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tortelli de bar",
+              "Sea bass tortelli",
+              "تورتيلّي بالقاروص",
+              "Tortelli de lubina"
+            ],
+            "description": [
+              "Pâtes farcies de poisson et beurre blanc à la tomate.",
+              "Fish-filled pasta with tomato beurre blanc.",
+              "معكرونة محشوة بالسمك وصلصة الزبدة البيضاء بالطماطم.",
+              "Pasta rellena de pescado con salsa de mantequilla blanca y tomate."
+            ]
+          },
+          {
+            "name": [
+              "Pici cacio e pepe",
+              "Cacio e pepe pici",
+              "بيتشي بالجبن والفلفل",
+              "Pici cacio e pepe"
+            ],
+            "description": [
+              "Pâtes épaisses, fromage et poivre.",
+              "Thick pasta with cheese and pepper.",
+              "معكرونة سميكة بالجبن والفلفل.",
+              "Pasta gruesa con queso y pimienta."
+            ]
+          },
+          {
+            "name": [
+              "Agnolottis",
+              "Agnolotti",
+              "أنيولوتي",
+              "Agnolotti"
+            ],
+            "description": [
+              "Pâtes farcies de ricotta et champignons.",
+              "Pasta filled with ricotta and mushrooms.",
+              "معكرونة محشوة بالريكوتا والفطر.",
+              "Pasta rellena de ricotta y setas."
+            ]
+          },
+          {
+            "name": [
+              "Risotto de langoustine",
+              "Langoustine risotto",
+              "ريزوتو باللانغوستين",
+              "Risotto de cigalas"
+            ],
+            "description": [
+              "Riz crémeux avec bisque et carpaccio de langoustine.",
+              "Creamy rice with langoustine bisque and carpaccio.",
+              "أرز كريمي مع بيسك وكارباتشيو اللانغوستين.",
+              "Arroz cremoso con bisque y carpaccio de cigalas."
+            ]
+          },
+          {
+            "name": [
+              "Risotto au safran",
+              "Saffron risotto",
+              "ريزوتو بالزعفران",
+              "Risotto de azafrán"
+            ],
+            "description": [
+              "Safran, jus de bœuf et parmesan.",
+              "Saffron, beef jus and Parmesan.",
+              "زعفران وعصارة لحم البقر وبارميزان.",
+              "Azafrán, jugo de ternera y parmesano."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Viandes et poissons",
+          "Meat and fish",
+          "اللحوم والسمك",
+          "Carnes y pescados"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Filet de bœuf",
+              "Beef tenderloin",
+              "فيليه لحم البقر",
+              "Solomillo de ternera"
+            ],
+            "description": [
+              "Filet servi avec une sauce au poivre noir.",
+              "Beef tenderloin with black pepper sauce.",
+              "فيليه لحم البقر بصلصة الفلفل الأسود.",
+              "Solomillo con salsa de pimienta negra."
+            ]
+          },
+          {
+            "name": [
+              "Côte de bœuf",
+              "Grilled beef rib",
+              "ضلع لحم البقر المشوي",
+              "Chuletón de ternera"
+            ],
+            "description": [
+              "Grillée, avec jus au romarin ; pour deux.",
+              "Grilled with rosemary jus, for two.",
+              "مشوي بعصارة إكليل الجبل؛ لشخصين.",
+              "A la parrilla con jugo de romero; para dos."
+            ]
+          },
+          {
+            "name": [
+              "Daurade grillée",
+              "Grilled sea bream",
+              "دنيس مشوي",
+              "Dorada a la parrilla"
+            ],
+            "description": [
+              "Jus de poisson citronné ; à partager.",
+              "Lemon fish jus; for sharing.",
+              "عصارة سمك بالحامض؛ للمشاركة.",
+              "Jugo de pescado con limón; para compartir."
+            ]
+          },
+          {
+            "name": [
+              "Poisson du jour",
+              "Fish of the day",
+              "سمك اليوم",
+              "Pescado del día"
+            ],
+            "description": [
+              "Beurre blanc au calamansi, agrume acidulé.",
+              "Beurre blanc with tart calamansi citrus.",
+              "صلصة زبدة بيضاء بالكالامانسي الحمضي.",
+              "Salsa de mantequilla blanca con cítrico calamansí."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Garnitures",
+          "Side dishes",
+          "الأطباق المرافقة",
+          "Guarniciones"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Purée de pommes de terre",
+              "Mashed potatoes",
+              "بطاطس مهروسة",
+              "Puré de patata"
+            ],
+            "description": [
+              "Pommes de terre écrasées.",
+              "Mashed potato side.",
+              "طبق مرافق من البطاطس المهروسة.",
+              "Guarnición de patata machacada."
+            ]
+          },
+          {
+            "name": [
+              "Gratin d’épinards",
+              "Spinach gratin",
+              "غراتان السبانخ",
+              "Gratén de espinacas"
+            ],
+            "description": [
+              "Épinards gratinés au four.",
+              "Oven-baked spinach gratin.",
+              "سبانخ محمرة في الفرن.",
+              "Espinacas gratinadas al horno."
+            ]
+          }
+        ]
+      }
+    ],
+    "menuDate": "2026-10-19"
+  },
+  "loulous-marrakech": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://loulousmarrakech.com/menu/",
+    "reservationUrl": "https://book.eat-now.io/loulou-s",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Méditerranéenne, levantine et marocaine",
+      "Mediterranean, Levantine and Moroccan",
+      "متوسطية ومشرقية ومغربية",
+      "Mediterránea, levantina y marroquí"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://loulousmarrakech.com/menu/"
+      },
+      {
+        "label": [
+          "Réserver auprès du restaurant",
+          "Reserve via the restaurant",
+          "الحجز لدى المطعم",
+          "Reservar con el restaurante"
+        ],
+        "url": "https://book.eat-now.io/loulou-s",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://loulousmarrakech.com/menu/",
+      "https://loulousmarrakech.com/",
+      "https://loulousmarrakech.com/contact/",
+      "https://book.eat-now.io/loulou-s",
+      "https://noma.ma/food/loulou-s"
+    ],
+    "reviewNotes": "Exact operator regular menu and current FAQ/contact; official show start timing conflicts across pages, no precise start assertion. Group beverage formats distinguished from regular dishes. No special-event prices, no safety claims.",
+    "visit": [
+      {
+        "label": [
+          "Services",
+          "Meal service",
+          "خدمات الوجبات",
+          "Servicios"
+        ],
+        "text": [
+          "Tous les jours de midi à 2 h : déjeuner de midi à 18 h, dîner de 18 h à 2 h.",
+          "Daily noon–2 AM: lunch noon–6 PM and dinner 6 PM–2 AM.",
+          "يوميا من الظهر إلى الثانية صباحا: الغداء إلى 18:00 والعشاء من 18:00 إلى 02:00.",
+          "Todos los días de 12:00 a 02:00: almuerzo hasta las 18:00 y cena de 18:00 a 02:00."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Terrasse",
+          "Terrace",
+          "التراس",
+          "Terraza"
+        ],
+        "text": [
+          "Terrasse pour le déjeuner ou le dîner et espace intérieur avec bar.",
+          "Terrace for lunch or dinner and an indoor area with bar.",
+          "تراس للغداء أو العشاء وفضاء داخلي مع بار.",
+          "Terraza para almuerzo o cena y espacio interior con bar."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Terrasse",
+          "Outdoor terrace",
+          "تراس",
+          "Terraza"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Dîner-spectacle",
+          "Dinner show",
+          "عشاء مع عروض",
+          "Cena con espectáculo"
+        ],
+        "text": [
+          "Animations musicales et spectacles en soirée, selon la programmation.",
+          "Evening live music and shows, according to the program.",
+          "موسيقى وعروض حية مساء حسب البرنامج.",
+          "Música en directo y espectáculos nocturnos según la programación."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Groupes et privatisation",
+          "Groups and private hire",
+          "المجموعات والحجز الخاص",
+          "Grupos y eventos privados"
+        ],
+        "text": [
+          "Menus de groupe, privatisation partielle ou totale et formules de boissons (sans alcool, vins ou bar ouvert selon la prestation) sur demande.",
+          "Group menus, partial or full venue hire and beverage packages (soft drinks, wine or open bar depending on format) on request.",
+          "قوائم للمجموعات وحجز جزئي أو كامل للمكان وصيغ للمشروبات دون كحول أو النبيذ أو البار المفتوح حسب الخدمة.",
+          "Menús de grupo, reserva privada parcial o total y paquetes de bebidas (refrescos, vinos o barra libre según el formato) bajo petición."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Enfants",
+          "Children",
+          "الأطفال",
+          "Niños"
+        ],
+        "text": [
+          "Une option enfant peut être proposée si demandée lors de la réservation.",
+          "A children’s meal option may be available by request when booking.",
+          "يمكن طلب خيار للأطفال عند الحجز.",
+          "Puede haber una opción infantil si se solicita al reservar."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Paiement",
+          "Payment",
+          "الدفع",
+          "Pago"
+        ],
+        "text": [
+          "Carte bancaire acceptée selon les informations du restaurant.",
+          "Credit cards accepted.",
+          "قبول البطاقات البنكية حسب معلومات المطعم.",
+          "Se aceptan tarjetas bancarias."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Lien officiel ou +212 660 40 06 00.",
+          "Official booking link or +212 660 40 06 00.",
+          "رابط الحجز الرسمي أو ‎+212 660 40 06 00.",
+          "Enlace oficial o +212 660 40 06 00."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Salades et mezzés",
+          "Salads and mezze",
+          "السلطات والمقبلات المشرقية",
+          "Ensaladas y mezze"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Sept salades marocaines",
+              "Seven Moroccan salads",
+              "سبع سلطات مغربية",
+              "Siete ensaladas marroquíes"
+            ],
+            "description": [
+              "Sélection de légumes de saison préparés à la marocaine.",
+              "A selection of seasonal vegetables prepared Moroccan-style.",
+              "تشكيلة خضر موسمية محضرة على الطريقة المغربية.",
+              "Selección de verduras de temporada al estilo marroquí."
+            ]
+          },
+          {
+            "name": [
+              "Salade de crabe",
+              "Crab salad",
+              "سلطة السلطعون",
+              "Ensalada de cangrejo"
+            ],
+            "description": [
+              "Crabe, avocat et roquette avec assaisonnement ponzu.",
+              "Crab, avocado and arugula with ponzu dressing.",
+              "سلطعون وأفوكادو وجرجير مع تتبيلة البونزو.",
+              "Cangrejo, aguacate y rúcula con aliño ponzu."
+            ]
+          },
+          {
+            "name": [
+              "Stracciatella",
+              "Stracciatella salad",
+              "ستراتشياتيلا",
+              "Ensalada de stracciatella"
+            ],
+            "description": [
+              "Fromage crémeux, pâte filo, tomates, basilic et pignons.",
+              "Creamy cheese, filo pastry, tomatoes, basil and pine nuts.",
+              "جبن كريمي وعجين فيلو وطماطم وحبق وصنوبر.",
+              "Queso cremoso, masa filo, tomates, albahaca y piñones."
+            ]
+          },
+          {
+            "name": [
+              "Betteraves et chèvre",
+              "Roasted beet and goat cheese",
+              "باربا بجبن الماعز",
+              "Remolacha y queso de cabra"
+            ],
+            "description": [
+              "Betteraves rôties, fromage frais, pistaches et vinaigrette miel-balsamique.",
+              "Roasted beets, fresh goat cheese, pistachios and honey-balsamic dressing.",
+              "باربا مشوية وجبن ماعز طري وفستق وتتبيلة العسل والخل البلسمي.",
+              "Remolacha asada, queso fresco de cabra, pistachos y aliño de miel y balsámico."
+            ]
+          },
+          {
+            "name": [
+              "Mezzés de Loulou’s",
+              "Loulou’s mezze",
+              "مقبلات لولوز",
+              "Mezze de Loulou’s"
+            ],
+            "description": [
+              "Houmous, baba ghanoush et muhammara à partager avec pita.",
+              "Hummus, baba ghanoush and muhammara with pita for sharing.",
+              "حمص وبابا غنوج ومحمرة مع خبز البيتا للمشاركة.",
+              "Hummus, baba ganoush y muhammara para compartir con pita."
+            ]
+          },
+          {
+            "name": [
+              "Feuilles de vigne",
+              "Stuffed vine leaves",
+              "ورق عنب محشو",
+              "Hojas de parra rellenas"
+            ],
+            "description": [
+              "Feuilles farcies de risotto, mélasse de grenade et citron.",
+              "Leaves filled with risotto, pomegranate molasses and lemon.",
+              "ورق عنب محشو بالريزوتو ودبس الرمان والحامض.",
+              "Hojas rellenas de risotto, melaza de granada y limón."
+            ]
+          },
+          {
+            "name": [
+              "Falafels au tahini",
+              "Falafel with tahini",
+              "فلافل بالطحينة",
+              "Falafel con tahini"
+            ],
+            "description": [
+              "Boulettes de pois chiches avec sauce de sésame et herbes.",
+              "Chickpea fritters with sesame sauce and herbs.",
+              "كرات الحمص مع صلصة السمسم والأعشاب.",
+              "Bocaditos de garbanzo con salsa de sésamo y hierbas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Entrées chaudes",
+          "Hot starters",
+          "المقبلات الساخنة",
+          "Entrantes calientes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Sardines sur pain grillé",
+              "Sardines on toasted bread",
+              "سردين على خبز محمص",
+              "Sardinas sobre pan tostado"
+            ],
+            "description": [
+              "Sardines marinées, sauce tomate, citron et huile d’olive.",
+              "Marinated sardines with tomato sauce, lemon and olive oil.",
+              "سردين متبل وصلصة طماطم وحامض وزيت زيتون.",
+              "Sardinas marinadas con salsa de tomate, limón y aceite de oliva."
+            ]
+          },
+          {
+            "name": [
+              "Pizzetta à la truffe",
+              "Truffle pizzetta",
+              "بيتزا صغيرة بالكمأة",
+              "Pizzetta de trufa"
+            ],
+            "description": [
+              "Mascarpone, truffe, tomate confite et roquette.",
+              "Mascarpone, truffle, confit tomato and arugula.",
+              "ماسكاربوني وكمأة وطماطم مطهية ببطء وجرجير.",
+              "Mascarpone, trufa, tomate confitado y rúcula."
+            ]
+          },
+          {
+            "name": [
+              "Briouates assorties",
+              "Assorted briouates",
+              "بريوات مشكلة",
+              "Briouats variados"
+            ],
+            "description": [
+              "Garnitures au poulet, fromage, bœuf haché et crevettes.",
+              "Pastries filled with chicken, cheese, minced beef and shrimp.",
+              "بريوات محشوة بالدجاج أو الجبن أو لحم البقر المفروم أو القمرون.",
+              "Masa crujiente rellena de pollo, queso, ternera picada y gambas."
+            ]
+          },
+          {
+            "name": [
+              "Shawarmita au poulet",
+              "Chicken shawarmita",
+              "شاورميتا بالدجاج",
+              "Shawarmita de pollo"
+            ],
+            "description": [
+              "Poulet aux épices shawarma, tortilla, tahini, ail et pickles.",
+              "Shawarma-spiced chicken, tortillas, tahini, garlic and pickles.",
+              "دجاج بتوابل الشاورما وتورتيلا وطحينة وثوم ومخللات.",
+              "Pollo con especias shawarma, tortillas, tahini, ajo y encurtidos."
+            ]
+          },
+          {
+            "name": [
+              "Feta en pâte filo",
+              "Feta in crispy filo",
+              "فيتا بعجين الفيلو",
+              "Feta en masa filo"
+            ],
+            "description": [
+              "Feta, miel de daghmouss et sésame.",
+              "Feta cheese with daghmouss honey and sesame.",
+              "جبن فيتا وعسل الدغموس وسمسم.",
+              "Queso feta, miel de daghmouss y sésamo."
+            ]
+          },
+          {
+            "name": [
+              "Pastilla à la langouste",
+              "Spiny lobster pastilla",
+              "بسطيلة اللانغوست",
+              "Pastela de langosta"
+            ],
+            "description": [
+              "Langouste, crevettes, champignons et vermicelles en feuille de brick.",
+              "Spiny lobster, shrimp, mushrooms and vermicelli wrapped in brick pastry.",
+              "لانغوست وقمرون وفطر وشعرية في ورقة البسطيلة.",
+              "Langosta, gambas, setas y fideos envueltos en pasta brick."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Poissons et viandes",
+          "Fish and meat",
+          "السمك واللحوم",
+          "Pescados y carnes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Sayadieh de bar",
+              "Sea bass sayadieh",
+              "صيادية القاروص",
+              "Sayadieh de lubina"
+            ],
+            "description": [
+              "Bar, riz basmati caramélisé et oignons frits.",
+              "Sea bass with caramelized basmati rice and fried onions.",
+              "قاروص وأرز بسمتي مكرمل وبصل مقلي.",
+              "Lubina con arroz basmati caramelizado y cebolla frita."
+            ]
+          },
+          {
+            "name": [
+              "Daurade à la chermoula",
+              "Sea bream with chermoula",
+              "دنيس بالشرمولة",
+              "Dorada con chermoula"
+            ],
+            "description": [
+              "Daurade au four avec pommes de terre, citron confit et chermoula.",
+              "Oven-baked sea bream with potatoes, preserved lemon and chermoula.",
+              "دنيس بالفرن مع بطاطس وحامض مصير وشرمولة.",
+              "Dorada al horno con patatas, limón confitado y chermoula."
+            ]
+          },
+          {
+            "name": [
+              "Saumon sauce orange",
+              "Salmon with orange sauce",
+              "سلمون بصلصة البرتقال",
+              "Salmón con salsa de naranja"
+            ],
+            "description": [
+              "Saumon grillé, orange et huile de sésame.",
+              "Grilled salmon with orange and sesame oil.",
+              "سلمون مشوي وبرتقال وزيت السمسم.",
+              "Salmón a la parrilla con naranja y aceite de sésamo."
+            ]
+          },
+          {
+            "name": [
+              "Ballotines de poulet",
+              "Chicken ballotines",
+              "لفائف الدجاج",
+              "Ballotinas de pollo"
+            ],
+            "description": [
+              "Poulet farci aux champignons avec fregola sarda.",
+              "Mushroom-stuffed chicken with Sardinian fregola pasta.",
+              "دجاج محشو بالفطر مع معكرونة فريغولا سردا.",
+              "Pollo relleno de setas con pasta fregola sarda."
+            ]
+          },
+          {
+            "name": [
+              "Filet de bœuf",
+              "Beef tenderloin",
+              "فيليه البقر",
+              "Solomillo de ternera"
+            ],
+            "description": [
+              "Filet servi avec sauce au poivre et accompagnement au choix.",
+              "Tenderloin with cracked pepper sauce and choice of side.",
+              "فيليه لحم البقر بصلصة الفلفل ومرافق حسب الاختيار.",
+              "Solomillo con salsa de pimienta y guarnición a elegir."
+            ]
+          },
+          {
+            "name": [
+              "Entrecôte grillée",
+              "Grilled ribeye",
+              "ستيك ريب آي مشوي",
+              "Entrecot a la parrilla"
+            ],
+            "description": [
+              "Trois sauces : chimichurri, poivre et champignons.",
+              "Three sauces: chimichurri, pepper and mushroom.",
+              "ثلاث صلصات: تشيميتشوري وفلفل وفطر.",
+              "Tres salsas: chimichurri, pimienta y setas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pâtes et riz",
+          "Pasta and rice",
+          "المعكرونة والأرز",
+          "Pasta y arroz"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Linguine à la langouste",
+              "Spiny lobster linguine",
+              "لينغويني باللانغوست",
+              "Linguine con langosta"
+            ],
+            "description": [
+              "Langouste et sauce bisque au parmesan.",
+              "Spiny lobster with bisque and Parmesan.",
+              "لانغوست وصلصة بيسك وبارميزان.",
+              "Langosta con bisque y parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Orzo à la truffe",
+              "Truffle orzo",
+              "أورزو بالكمأة",
+              "Orzo con trufa"
+            ],
+            "description": [
+              "Petites pâtes, champignons, truffe et parmesan.",
+              "Rice-shaped pasta with mushrooms, truffle and Parmesan.",
+              "معكرونة صغيرة على شكل الأرز مع فطر وكمأة وبارميزان.",
+              "Pasta con forma de arroz con setas, trufa y parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Risotto au safran",
+              "Saffron risotto",
+              "ريزوتو بالزعفران",
+              "Risotto de azafrán"
+            ],
+            "description": [
+              "Riz carnaroli, bœuf braisé et parmesan.",
+              "Carnaroli rice with braised beef and Parmesan.",
+              "أرز كارنارولي ولحم بقر مطهو ببطء وبارميزان.",
+              "Arroz carnaroli con ternera estofada y parmesano."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cuisine marocaine",
+          "Moroccan cuisine",
+          "المطبخ المغربي",
+          "Cocina marroquí"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tanjia marrakchia",
+              "Marrakech beef tanjia",
+              "طنجية مراكشية",
+              "Tanjia de Marrakech"
+            ],
+            "description": [
+              "Jarret de bœuf, citron confit, safran et cumin.",
+              "Beef shank with preserved lemon, saffron and cumin.",
+              "موزة لحم البقر والحامض المصير والزعفران والكمون.",
+              "Jarrete de ternera con limón confitado, azafrán y comino."
+            ]
+          },
+          {
+            "name": [
+              "Méchoui pour deux",
+              "Mechoui for two",
+              "مشوي لشخصين",
+              "Mechoui para dos"
+            ],
+            "description": [
+              "Pièce entière à partager avec légumes et jus de cuisson.",
+              "Whole roasted piece to share with vegetables and cooking jus.",
+              "قطعة مشوية كاملة للمشاركة مع خضر وعصارة الطهي.",
+              "Pieza entera asada para compartir con verduras y jugo de cocción."
+            ]
+          },
+          {
+            "name": [
+              "Tajine de poulet",
+              "Chicken tagine",
+              "طاجين الدجاج",
+              "Tajín de pollo"
+            ],
+            "description": [
+              "Poulet au citron confit.",
+              "Chicken with preserved lemon.",
+              "دجاج بالحامض المصير.",
+              "Pollo con limón confitado."
+            ]
+          },
+          {
+            "name": [
+              "Tajine d’agneau",
+              "Lamb tagine",
+              "طاجين الغنم",
+              "Tajín de cordero"
+            ],
+            "description": [
+              "Agneau et pruneaux caramélisés.",
+              "Lamb with caramelized prunes.",
+              "لحم الغنم وبرقوق مكرمل.",
+              "Cordero con ciruelas caramelizadas."
+            ]
+          },
+          {
+            "name": [
+              "Couscous royal",
+              "Royal couscous",
+              "كسكس ملكي",
+              "Cuscús real"
+            ],
+            "description": [
+              "Semoule, viandes, poulet, merguez et sept légumes.",
+              "Semolina, meats, chicken, merguez and seven vegetables.",
+              "سميد ولحوم ودجاج ومرقاز وسبع خضر.",
+              "Sémola, carnes, pollo, merguez y siete verduras."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts",
+          "Desserts",
+          "الحلويات",
+          "Postres"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Kunafa dorée",
+              "Golden kunafa",
+              "كنافة ذهبية",
+              "Kunafa dorada"
+            ],
+            "description": [
+              "Pâte croustillante, fromage, sirop et glace à la pistache.",
+              "Crisp pastry, cheese, syrup and pistachio ice cream.",
+              "عجين مقرمش وجبن وقطر ومثلجات الفستق.",
+              "Masa crujiente, queso, almíbar y helado de pistacho."
+            ]
+          },
+          {
+            "name": [
+              "M’hancha à la pistache",
+              "Pistachio m’hancha",
+              "محنشة بالفستق",
+              "M’hancha de pistacho"
+            ],
+            "description": [
+              "Pâtisserie roulée aux amandes et pistaches avec sorbet orange-cannelle.",
+              "Rolled almond and pistachio pastry with orange-cinnamon sorbet.",
+              "حلوى ملفوفة باللوز والفستق مع سوربيه البرتقال والقرفة.",
+              "Pastel enrollado de almendra y pistacho con sorbete de naranja y canela."
+            ]
+          },
+          {
+            "name": [
+              "Mousse au chocolat",
+              "Chocolate mousse",
+              "موس الشوكولاتة",
+              "Mousse de chocolate"
+            ],
+            "description": [
+              "Chocolat noir, croquant de cacahuète et crème fouettée.",
+              "Dark chocolate with peanut crisp and whipped cream.",
+              "شوكولاتة سوداء وفول سوداني مقرمش وكريمة مخفوقة.",
+              "Chocolate negro, crujiente de cacahuete y nata montada."
+            ]
+          },
+          {
+            "name": [
+              "Pastilla au lait",
+              "Milk pastilla",
+              "بسطيلة بالحليب",
+              "Pastela de leche"
+            ],
+            "description": [
+              "Feuilletage croustillant, crème et glace à la vanille, cannelle.",
+              "Crisp pastry, vanilla cream and ice cream, cinnamon.",
+              "عجين مقرمش وكريمة ومثلجات الفانيليا وقرفة.",
+              "Masa crujiente, crema y helado de vainilla, canela."
+            ]
+          },
+          {
+            "name": [
+              "Carpaccio d’ananas",
+              "Pineapple carpaccio",
+              "كارباتشيو الأناناس",
+              "Carpaccio de piña"
+            ],
+            "description": [
+              "Ananas frais, basilic, menthe et sorbet mangue.",
+              "Fresh pineapple, basil, mint and mango sorbet.",
+              "أناناس طازج وحبق ونعناع وسوربيه المانجو.",
+              "Piña fresca, albahaca, menta y sorbete de mango."
+            ]
+          }
+        ]
+      }
+    ],
+    "menuDate": "2026-09-26",
+    "paymentAccepted": [
+      "Carte bancaire",
+      "Credit card",
+      "بطاقة بنكية",
+      "Tarjeta bancaria"
+    ]
   }
 }

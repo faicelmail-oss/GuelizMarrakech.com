@@ -195,7 +195,8 @@
     "so-lounge-marrakech",
     "the-mix-marrakech",
     "ritzi-marrakech",
-    "vita-nova-marrakech"
+    "vita-nova-marrakech",
+    "loulous-marrakech"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -1740,26 +1741,29 @@
         "https://www.dairestaurants.com/fr/menu",
         "https://www.tripadvisor.com/Restaurant_Review-g293734-d28673523-Reviews-Dai_Marrakech-Marrakech_Marrakech_Safi.html",
         "https://www.dairestaurants.com/fr/contact",
-        "https://www.dairestaurants.com/reservation"
+        "https://www.dairestaurants.com/reservation",
+        "https://www.dairestaurants.com/downloads/DAI-Menu.pdf"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "Exact address supported by operator and independent restaurant listing.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Lunch widget differs from published evening hours; no music schedule, alcohol or dietary claims inferred."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Official dinner hours 19–23 nightly; PDF matches current HTML, no dessert or alcohol claim."
     },
     "walida-kitchen": {
       "sources": [
         "https://walidakitchen.com/fr/index.html",
         "https://walidakitchen.com/en/legal-notice.html",
         "https://sam.ma/restaurant/walida-kitchen-marrakech",
-        "https://walidakitchen.com/en/menu.html"
+        "https://walidakitchen.com/en/menu.html",
+        "https://walidakitchen.com/en/index.html",
+        "https://walidakitchen.com/en/index.html#reservation"
       ],
       "reviewed": "2026-12-27",
       "coords": null,
       "geo": "Operator and SAM independently corroborate 4 rue Rahal Ben Ahmed and phone.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No breakfast or Sunday guarantee, no dietary certification, prices or entire menu."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Operator hours Mon–Sat noon–23 closed Sunday, 30 seats and WhatsApp reservation handling; no breakfast/time guarantee."
     },
     "flou-by-shadia-gueliz": {
       "sources": [
@@ -2609,10 +2613,11 @@
         "https://loulousmarrakech.com/",
         "https://loulousmarrakech.com/menu/",
         "https://loulousmarrakech.com/contact/",
-        "https://loulousmarrakech.com/the-show/"
+        "https://loulousmarrakech.com/the-show/",
+        "https://book.eat-now.io/loulou-s"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "French and English show start times differ 8:30 and 9:30; omit fixed time. No dietary certification, prices or holiday terms."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Regular menu, official meal service; conflicting show start omitted. No prices or safety claims."
     },
     "lardoise-du-marche": {
       "sources": [
