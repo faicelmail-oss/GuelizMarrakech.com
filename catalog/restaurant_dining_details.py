@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 P=Path(__file__).with_name('restaurant-dining-details.json')
 DATA=json.loads(P.read_text())
 TITLES=['À la carte','On the menu','من قائمة الطعام','En la carta']
+DELIVERY=['Sélection pour la livraison','Delivery menu selection','مختارات من قائمة التوصيل','Selección de platos a domicilio']
 EXAMPLES=['Plats servis précédemment','Previously served dishes','أطباق قُدّمت سابقًا','Platos servidos anteriormente']
 VISIT=['Informations pratiques','Dining information','معلومات عملية','Información práctica']
 MONTHS=[['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],['January','February','March','April','May','June','July','August','September','October','November','December'],['يناير','فبراير','مارس','أبريل','ماي','يونيو','يوليوز','غشت','شتنبر','أكتوبر','نونبر','دجنبر'],['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']]
@@ -41,6 +42,8 @@ def validate(r):
  assert r.get('sources') and all(https(s) for s in r['sources'])
  return r
 def has(d):return d.get('slug') in DATA
+def menu_title(r,j):
+ return (EXAMPLES if r.get('sourceKind')=='reported' else DELIVERY if r.get('sourceKind')=='delivery' else TITLES)[j]
 def note(r,j):
  if r.get('sourceKind')=='reported':
   return ['La carte peut évoluer','Current menu may differ','قد تتغير القائمة','La carta puede variar'][j]
@@ -71,10 +74,11 @@ def apply_schema(node,d,j):
     if x.get('diet'):item['suitableForDiet']=['https://schema.org/'+t for t in x['diet']]
     items.append(item)
    menu_sections.append({'@type':'MenuSection','name':group['name'][j],'hasMenuItem':items})
-  menu={'@type':'Menu','name':TITLES[j],'description':note(r,j),'inLanguage':['fr','en','ar','es'][j],'hasMenuSection':menu_sections if r.get('groups') else menu_sections[0]}
+  menu={'@type':'Menu','name':menu_title(r,j),'description':note(r,j),'inLanguage':['fr','en','ar','es'][j],'hasMenuSection':menu_sections if r.get('groups') else menu_sections[0]}
   if r.get('menuUrl'):menu['url']=r['menuUrl']
   node['hasMenu']=menu
   if r.get('menuUrl'):node['menu']=r['menuUrl']
+  elif r.get('sourceKind')=='delivery':node.pop('menu',None)
  features=[{'@type':'LocationFeatureSpecification','name':x['feature'][j],'value':x['value']} for x in r.get('visit',[]) if 'feature' in x]
  if features:
   existing=node.get('amenityFeature',[])
@@ -87,7 +91,7 @@ def render(s,d,j):
  if not r:return s
  validate(r)
  if 'data-dining-layout="2"' in s:return s
- title=(EXAMPLES if r.get('sourceKind')=='reported' else TITLES)[j]
+ title=menu_title(r,j)
  # The compact menu and practical panels replace the earlier duplicated,
  # sprawling restaurant-specific summaries. Never remove other profile sections.
  for id in ('selected-dishes','dining-visit'):

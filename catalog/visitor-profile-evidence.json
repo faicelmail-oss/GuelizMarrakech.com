@@ -173,7 +173,10 @@
     "lepicurien",
     "restaurant-mb-marrakech",
     "la-cuisine-de-mona",
-    "zola-turkish-cuisine"
+    "zola-turkish-cuisine",
+    "lily-billy",
+    "monquotidien-gueliz",
+    "ladresse-gueliz"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3858,11 +3861,16 @@
     },
     "lily-billy": {
       "sources": [
-        "https://lilybilly.ma/",
-        "https://lilybilly.ma/en/contact-us/"
+        "https://lilybilly.ma/brunch-marrakech/",
+        "https://lilybilly.ma/dejeuner-diner/",
+        "https://lilybilly.ma/contact/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d28108285-Reviews-Lily_Billy-Marrakech_Marrakech_Safi.html",
+        "https://fr.restaurantguru.com/Lily-Billy-Marrakesh",
+        "https://lilybilly.ma/boissons/",
+        "https://lilybilly.ma/wp-content/uploads/2025/10/Lily-billy-Boisson-FR-Menu.pdf"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Hours conflicting, avoid prices, guarantees and marketing claims."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator menu and practical facts corroborated, no unsupported accessibility or dietary claims."
     },
     "cantine-mouton-noir": {
       "sources": [
@@ -4705,11 +4713,14 @@
     "ladresse-gueliz": {
       "sources": [
         "https://groupe-ladresse.com/restaurants/gueliz/",
-        "https://groupe-ladresse.com/restaurants/",
-        "https://groupe-ladresse.com/contact/"
+        "https://groupe-ladresse.com/contact/",
+        "https://groupe-ladresse.com/boutique/",
+        "https://glovoapp.com/fr/ma/marrakech/stores/l-adresse-mar",
+        "https://fr.restaurantguru.com/LAdresse-Marrakesh",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d11538754-Reviews-L_Adresse_Gueliz-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Branch-specific detailed item list not available; avoid invented dish examples."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current branch merchant delivery catalogue distinguished from dine-in menu; primary practical facts corroborated."
     },
     "mizaan": {
       "sources": [
@@ -4749,12 +4760,15 @@
     },
     "monquotidien-gueliz": {
       "sources": [
-        "https://monquotidien.ma/",
         "https://monquotidien.ma/restaurant",
-        "https://monquotidien.ma/sans-gluten"
+        "https://monquotidien.ma/",
+        "https://monquotidien.ma/sans-gluten",
+        "https://glovoapp.com/fr/ma/marrakech/stores/mon-quotidien-gueliz",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d9858090-Reviews-Monquotidien_Gueliz-Marrakech_Marrakech_Safi.html",
+        "https://jbujb.ma/en/business/mon-quotidien---gueliz-393"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No celiac-safe claims or guarantees of stock, delivery, price."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current branch merchant delivery catalogue distinguished from dine-in menu; primary practical facts corroborated."
     },
     "bagatelle": {
       "sources": [
