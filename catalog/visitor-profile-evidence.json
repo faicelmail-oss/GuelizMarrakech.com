@@ -158,7 +158,10 @@
     "my-kechmara",
     "comptoir-darna",
     "palais-jad-mahal",
-    "nobu-restaurant-marrakech"
+    "nobu-restaurant-marrakech",
+    "rooftop-garden-nobu",
+    "poka-by-katsura",
+    "zushi-restaurant"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3043,20 +3046,31 @@
     "zushi-restaurant": {
       "sources": [
         "https://zushi.ma/",
-        "https://www.madein.city/marrakech/fr/places/zushi-marrakech-hky2rjw9f9l8t55iblg6bb5w/"
+        "https://linktr.ee/zushimarrakech",
+        "https://zushi.ma/wp-content/uploads/2022/07/Carte-Zushi-surplace.pdf",
+        "https://www.bestrestaurantsmarrakech.com/en/restaurant-marrakech/zushi-restaurant-maroc.html",
+        "https://vivre-le-maroc.com/lieu/zushi",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d12081550-Reviews-Zushi-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/Zushi-Marrakesh",
+        "https://ousortir.ma/lieu/zushi-marrakech/"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Existing profile covers cuisine and service modes; current official home only accessible via search snippets, no richer stable verifiable material.",
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator site links menu, confirms branch and opening hours. External reports corroborate terrace and mango sticky rice. No price or availability claims.",
       "qualityEvidenceLimited": true
     },
     "poka-by-katsura": {
       "sources": [
+        "https://pokamarrakech.com/carte-poka-2026/",
         "https://pokamarrakech.com/",
         "https://pokamarrakech.com/contact/",
-        "https://pokamarrakech.com/carte-poka-2026/"
+        "https://glovoapp.com/fr/ma/marrakech/stores/poka-by-katsura-mar",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d23911960-Reviews-Poka_By_Katsura-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/Poka-Marrakesh",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d23911960-Reviews-or30-Poka_By_Katsura-Marrakech_Marrakech_Safi.html",
+        "https://finder.ma/fr/biz/poka-by-katsura"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Existing profile covers established menu and reservations. Current full menu not reliably accessible; opening hours differ, no speculative additions.",
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current 2026 official menu. Lunch/dinner corroborated; inconsistent opening times omitted.",
       "qualityEvidenceLimited": true
     },
     "lyne-coffee": {
@@ -3069,10 +3083,15 @@
     "rooftop-garden-nobu": {
       "sources": [
         "https://www.nobuhotels.com/marrakech/dining/rooftop-garden-restaurant-sushi-bar/",
-        "https://www.nobuhotels.com/marrakech/fr/dining/rooftop-garden-restaurant-sushi-bar/"
+        "https://linktr.ee/rooftopgardenmenus",
+        "https://drive.google.com/file/d/1s5zeoRI7dPs_PSsW7nOb5B_3jSVY_FqS/view?usp=share_link",
+        "https://drive.google.com/file/d/1F8-DVFZdu7n1-reoVoU1eFkHDfRej0qS/view?usp=share_link",
+        "https://drive.google.com/file/d/1LGGSfG36_BCbUF627tb3okYQ3QNIkPWT/view?usp=share_link",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d24008107-Reviews-Rooftop_Garden-Marrakech_Marrakech_Safi.html",
+        "https://www.the-independent.com/travel/north-africa-middle-east/morocco/nobu-marrakech-hotel-review-morroco-b2894941.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Weekend bar start time inconsistent; omit bar hours. No claims of day visitor pool access."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Restaurant and pool hours confirmed; sushi bar conflicting hours omitted, pool entry not represented as included."
     },
     "nobu-restaurant-marrakech": {
       "sources": [
