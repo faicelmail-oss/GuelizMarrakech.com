@@ -222,6 +222,11 @@ for j in range(4):
    if 'guéliz' in d['address'].casefold() or 'gueliz' in d['address'].casefold():
     business.setdefault('containedInPlace',{'@id':ORIGIN+'/#gueliz'})
    structured(business,d,j)
+   # This rebrand retains the established community and canonical identity; remove stale legacy email.
+   if d['slug']=='lardoise-du-marche':
+    business.pop('email',None)
+    business['alternateName']=d['name']
+    business['name']='Le Vinøkech by L’Ardoise du Marché'
    if d.get("editorialProfile",{}).get("about"):business["description"]=d["editorialProfile"]["about"][j]
    if not (has_dining_details(d) and OFFERINGS.get(d['slug'],{}).get('kind')=='menu'):offering_schema(business,d,j)
    retail_schema(business,d,j)
