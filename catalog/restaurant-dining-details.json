@@ -52512,5 +52512,670 @@
         ]
       }
     ]
+  },
+  "starbucks-carre-eden": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://www.starbucks.co.ma/menu",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Café, sandwichs et pâtisseries",
+      "Coffee, sandwiches and pastries",
+      "قهوة وسندويتشات وحلويات",
+      "Café, bocadillos y bollería"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte Starbucks Maroc",
+          "Starbucks Morocco menu",
+          "قائمة ستاربكس المغرب",
+          "Carta Starbucks Marruecos"
+        ],
+        "url": "https://www.starbucks.co.ma/menu",
+        "role": "menu"
+      }
+    ],
+    "sources": [
+      "https://locations.starbucks.co.ma/fr/marrakech/carre-eden",
+      "https://locations.alshaya.com/starbucks/ma/marrakech/carre-eden",
+      "https://carreedenshoppingcenter.ma/starbucks/",
+      "https://www.starbucks.co.ma/menu",
+      "https://www.starbucks.co.ma/fr/menu-food",
+      "https://www.starbucks.co.ma/fr/baguettes",
+      "https://www.starbucks.co.ma/fr/boissons-expresso",
+      "https://www.starbucks.co.ma/fr/frappuccino-cafe",
+      "https://www.starbucks.co.ma/fr/viennoiserie",
+      "https://www.starbucks.co.ma/fr/boissons-rafraichissantes",
+      "https://www.starbucks.co.ma/fr/muffins",
+      "https://www.starbucks.co.ma/fr/chocolat"
+    ],
+    "reviewNotes": "Exact Starbucks Carré Eden store page highlights six named items and links Morocco chain menu, cash, click & collect and Glovo. Mall operator confirms Plus 1 and exact phone, but mall and franchise published hours conflict (10–21/22 vs 08–23/00), no hours asserted or schema. Additional representative items explicitly chain menu. No prices or unsupported claims.",
+    "groups": [
+      {
+        "name": [
+          "Les incontournables de cette adresse",
+          "Featured at this location",
+          "مختارات هذا الفرع",
+          "Destacados de este local"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Croque-monsieur",
+              "Croque monsieur",
+              "كروك موسيو",
+              "Croque monsieur"
+            ],
+            "description": [
+              "Pain de mie toasté, jambon de dinde, cheddar, edam et béchamel.",
+              "Toasted bread with turkey ham, cheddar, Edam and béchamel.",
+              "خبز توست بشرائح الديك الرومي والشيدر والإيدام والبشاميل.",
+              "Pan de molde tostado con jamón de pavo, cheddar, edam y bechamel."
+            ]
+          },
+          {
+            "name": [
+              "Le Campagnard",
+              "Le Campagnard sandwich",
+              "سندويتش لو كامبانْيار",
+              "Bocadillo Le Campagnard"
+            ],
+            "description": [
+              "Baguette rustique au jambon de dinde et emmental.",
+              "Rustic baguette with turkey ham and Emmental.",
+              "باغيت ريفي بشرائح الديك الرومي والإمنتال.",
+              "Baguette rústica con jamón de pavo y emmental."
+            ]
+          },
+          {
+            "name": [
+              "Pain au chocolat",
+              "Chocolate pastry",
+              "بان أو شوكولا",
+              "Napolitana de chocolate"
+            ],
+            "description": [
+              "Viennoiserie feuilletée avec chocolat.",
+              "Layered pastry with chocolate.",
+              "معجنة مورقة بالشوكولاتة.",
+              "Bollería hojaldrada con chocolate."
+            ]
+          },
+          {
+            "name": [
+              "Double Caramel Frappuccino",
+              "Double Caramel Frappuccino",
+              "دوبل كراميل فرابتشينو",
+              "Double Caramel Frappuccino"
+            ],
+            "description": [
+              "Boisson glacée frappée au caramel avec crème fouettée.",
+              "Blended iced caramel drink with whipped cream.",
+              "مشروب كراميل مثلج ومخفوق مع كريمة مخفوقة.",
+              "Bebida helada batida de caramelo con nata montada."
+            ]
+          },
+          {
+            "name": [
+              "Caffè latte glacé",
+              "Iced caffè latte",
+              "كافيه لاتيه مثلج",
+              "Caffè latte helado"
+            ],
+            "description": [
+              "Espresso et lait servis sur glace.",
+              "Espresso and milk served over ice.",
+              "إسبريسو وحليب مع الثلج.",
+              "Espresso y leche servidos con hielo."
+            ]
+          },
+          {
+            "name": [
+              "Thé vert glacé limonade",
+              "Iced green tea lemonade",
+              "شاي أخضر مثلج بالليمونادة",
+              "Té verde helado con limonada"
+            ],
+            "description": [
+              "Thé vert froid mélangé à la limonade.",
+              "Cold green tea mixed with lemonade.",
+              "شاي أخضر بارد ممزوج بالليمونادة.",
+              "Té verde frío mezclado con limonada."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cafés · carte Starbucks Maroc",
+          "Coffee · Starbucks Morocco menu",
+          "القهوة · قائمة ستاربكس المغرب",
+          "Cafés · carta Starbucks Marruecos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Caffè latte",
+              "Caffè latte",
+              "كافيه لاتيه",
+              "Caffè latte"
+            ],
+            "description": [
+              "Espresso, lait chaud et mousse de lait.",
+              "Espresso, steamed milk and milk foam.",
+              "إسبريسو وحليب ساخن ورغوة الحليب.",
+              "Espresso, leche caliente y espuma de leche."
+            ]
+          },
+          {
+            "name": [
+              "Café americano",
+              "Caffè Americano",
+              "كافيه أمريكانو",
+              "Café americano"
+            ],
+            "description": [
+              "Espresso allongé à l’eau chaude.",
+              "Espresso diluted with hot water.",
+              "إسبريسو ممدد بالماء الساخن.",
+              "Espresso alargado con agua caliente."
+            ]
+          },
+          {
+            "name": [
+              "Caramel macchiato glacé",
+              "Iced caramel macchiato",
+              "كراميل ماكياتو مثلج",
+              "Caramel macchiato helado"
+            ],
+            "description": [
+              "Lait, espresso, vanille et caramel sur glace.",
+              "Milk, espresso, vanilla and caramel over ice.",
+              "حليب وإسبريسو وفانيلا وكراميل مع الثلج.",
+              "Leche, espresso, vainilla y caramelo con hielo."
+            ]
+          },
+          {
+            "name": [
+              "Frappuccino espresso",
+              "Espresso Frappuccino",
+              "إسبريسو فرابتشينو",
+              "Frappuccino espresso"
+            ],
+            "description": [
+              "Boisson au café et espresso, frappée avec lait et glace.",
+              "Coffee and espresso blended with milk and ice.",
+              "قهوة وإسبريسو مخفوقان مع الحليب والثلج.",
+              "Café y espresso batidos con leche y hielo."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Petites faims · carte Starbucks Maroc",
+          "Light bites · Starbucks Morocco menu",
+          "وجبات خفيفة · قائمة ستاربكس المغرب",
+          "Bocados · carta Starbucks Marruecos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Le Caprese",
+              "Le Caprese sandwich",
+              "سندويتش لو كابريزي",
+              "Bocadillo Le Caprese"
+            ],
+            "description": [
+              "Baguette, mozzarella, salade, tomate et pesto.",
+              "Baguette, mozzarella, greens, tomato and pesto.",
+              "باغيت وموزاريلا وسلطة وطماطم وبيستو.",
+              "Baguette, mozzarella, lechuga, tomate y pesto."
+            ]
+          },
+          {
+            "name": [
+              "Le Pêcheur",
+              "Le Pêcheur sandwich",
+              "سندويتش لو بيشور",
+              "Bocadillo Le Pêcheur"
+            ],
+            "description": [
+              "Baguette aux graines de pavot, thon, tomate, salade et rémoulade.",
+              "Poppy-seed baguette with tuna, tomato, greens and remoulade.",
+              "باغيت ببذور الخشخاش وتونة وطماطم وسلطة وصلصة ريمولاد.",
+              "Baguette de amapola con atún, tomate, lechuga y salsa remoulade."
+            ]
+          },
+          {
+            "name": [
+              "Croissant au beurre",
+              "Butter croissant",
+              "كرواصة بالزبدة",
+              "Cruasán de mantequilla"
+            ],
+            "description": [
+              "Viennoiserie feuilletée au beurre.",
+              "Layered butter pastry.",
+              "كرواصة مورقة بالزبدة.",
+              "Bollería hojaldrada de mantequilla."
+            ]
+          },
+          {
+            "name": [
+              "Muffin double chocolat",
+              "Double chocolate muffin",
+              "مافن بالشوكولاتة المزدوجة",
+              "Muffin de doble chocolate"
+            ],
+            "description": [
+              "Muffin au chocolat avec cœur chocolaté.",
+              "Chocolate muffin with chocolate filling.",
+              "مافن بالشوكولاتة وحشوة الشوكولاتة.",
+              "Muffin de chocolate con relleno de chocolate."
+            ]
+          }
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Au Carré Eden",
+          "At Carré Eden",
+          "في كاري إيدن",
+          "En Carré Eden"
+        ],
+        "text": [
+          "Le centre commercial situe le salon au niveau +1, avenue Mohammed V.",
+          "The mall lists this café on level +1, Avenue Mohammed V.",
+          "يضع المركز التجاري المقهى في المستوى +1 بشارع محمد الخامس.",
+          "El centro comercial sitúa la cafetería en la planta +1, avenida Mohammed V."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Pause café et restauration légère",
+          "Coffee and light food",
+          "استراحة قهوة ووجبات خفيفة",
+          "Pausa de café y comidas ligeras"
+        ],
+        "text": [
+          "Cafés chauds ou glacés, boissons frappées, sandwichs et viennoiseries.",
+          "Hot or iced coffee, blended drinks, sandwiches and pastries.",
+          "قهوة ساخنة أو مثلجة ومشروبات مخفوقة وسندويتشات ومعجنات.",
+          "Cafés calientes o helados, bebidas batidas, bocadillos y bollería."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Retrait et livraison",
+          "Pickup and delivery",
+          "استلام وتوصيل",
+          "Recogida y entrega"
+        ],
+        "text": [
+          "Click & Collect et livraison via Glovo annoncés sur la fiche du salon.",
+          "Order pickup and Glovo delivery listed on the store page.",
+          "استلام الطلبات والتوصيل عبر غلوفو وفق صفحة الفرع.",
+          "Recogida de pedidos y entrega por Glovo anunciadas en la ficha del local."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Paiement",
+          "Payment",
+          "الدفع",
+          "Pago"
+        ],
+        "text": [
+          "Paiement en espèces indiqué sur la fiche officielle.",
+          "Cash payment is listed on the official store page.",
+          "الدفع نقدًا مذكور في صفحة الفرع الرسمية.",
+          "El pago en efectivo figura en la ficha oficial."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "paymentAccepted": [
+      "Espèces",
+      "Cash",
+      "نقدًا",
+      "Efectivo"
+    ]
+  },
+  "starbucks-gare-de-marrakech": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://www.starbucks.co.ma/menu",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Café, sandwichs et pâtisseries",
+      "Coffee, sandwiches and pastries",
+      "قهوة وسندويتشات وحلويات",
+      "Café, bocadillos y bollería"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte Starbucks Maroc",
+          "Starbucks Morocco menu",
+          "قائمة ستاربكس المغرب",
+          "Carta Starbucks Marruecos"
+        ],
+        "url": "https://www.starbucks.co.ma/menu",
+        "role": "menu"
+      }
+    ],
+    "sources": [
+      "https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech",
+      "https://locations.alshaya.com/starbucks/ma/marrakech/gare-de-marrakech",
+      "https://www.starbucks.co.ma/menu",
+      "https://www.starbucks.co.ma/fr/menu-food",
+      "https://www.starbucks.co.ma/fr/baguettes",
+      "https://www.starbucks.co.ma/fr/boissons-expresso",
+      "https://www.starbucks.co.ma/fr/frappuccino-cafe",
+      "https://www.starbucks.co.ma/fr/viennoiserie",
+      "https://www.starbucks.co.ma/fr/boissons-rafraichissantes",
+      "https://www.starbucks.co.ma/fr/muffins",
+      "https://www.starbucks.co.ma/fr/chocolat"
+    ],
+    "reviewNotes": "Exact Starbucks Gare de Marrakech store page highlights six named items and links Moroccan chain menu, click & collect and Glovo. Official franchise locator confirms 06:30–22 daily and distinct station phone; station address from both. Additional examples explicitly national menu; no branch-specific stock claims, no prices, no sensitive dietary or health claims.",
+    "groups": [
+      {
+        "name": [
+          "Les incontournables de cette adresse",
+          "Featured at this location",
+          "مختارات هذا الفرع",
+          "Destacados de este local"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Croque-monsieur",
+              "Croque monsieur",
+              "كروك موسيو",
+              "Croque monsieur"
+            ],
+            "description": [
+              "Pain de mie toasté, jambon de dinde, cheddar, edam et béchamel.",
+              "Toasted bread with turkey ham, cheddar, Edam and béchamel.",
+              "خبز توست بشرائح الديك الرومي والشيدر والإيدام والبشاميل.",
+              "Pan de molde tostado con jamón de pavo, cheddar, edam y bechamel."
+            ]
+          },
+          {
+            "name": [
+              "Le Campagnard",
+              "Le Campagnard sandwich",
+              "سندويتش لو كامبانْيار",
+              "Bocadillo Le Campagnard"
+            ],
+            "description": [
+              "Baguette rustique au jambon de dinde et emmental.",
+              "Rustic baguette with turkey ham and Emmental.",
+              "باغيت ريفي بشرائح الديك الرومي والإمنتال.",
+              "Baguette rústica con jamón de pavo y emmental."
+            ]
+          },
+          {
+            "name": [
+              "Pain au chocolat",
+              "Chocolate pastry",
+              "بان أو شوكولا",
+              "Napolitana de chocolate"
+            ],
+            "description": [
+              "Viennoiserie feuilletée avec chocolat.",
+              "Layered pastry with chocolate.",
+              "معجنة مورقة بالشوكولاتة.",
+              "Bollería hojaldrada con chocolate."
+            ]
+          },
+          {
+            "name": [
+              "Double Caramel Frappuccino",
+              "Double Caramel Frappuccino",
+              "دوبل كراميل فرابتشينو",
+              "Double Caramel Frappuccino"
+            ],
+            "description": [
+              "Boisson glacée frappée au caramel avec crème fouettée.",
+              "Blended iced caramel drink with whipped cream.",
+              "مشروب كراميل مثلج ومخفوق مع كريمة مخفوقة.",
+              "Bebida helada batida de caramelo con nata montada."
+            ]
+          },
+          {
+            "name": [
+              "Caffè latte glacé",
+              "Iced caffè latte",
+              "كافيه لاتيه مثلج",
+              "Caffè latte helado"
+            ],
+            "description": [
+              "Espresso et lait servis sur glace.",
+              "Espresso and milk served over ice.",
+              "إسبريسو وحليب مع الثلج.",
+              "Espresso y leche servidos con hielo."
+            ]
+          },
+          {
+            "name": [
+              "Thé vert glacé limonade",
+              "Iced green tea lemonade",
+              "شاي أخضر مثلج بالليمونادة",
+              "Té verde helado con limonada"
+            ],
+            "description": [
+              "Thé vert froid mélangé à la limonade.",
+              "Cold green tea mixed with lemonade.",
+              "شاي أخضر بارد ممزوج بالليمونادة.",
+              "Té verde frío mezclado con limonada."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cafés · carte Starbucks Maroc",
+          "Coffee · Starbucks Morocco menu",
+          "القهوة · قائمة ستاربكس المغرب",
+          "Cafés · carta Starbucks Marruecos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Caffè latte",
+              "Caffè latte",
+              "كافيه لاتيه",
+              "Caffè latte"
+            ],
+            "description": [
+              "Espresso, lait chaud et mousse de lait.",
+              "Espresso, steamed milk and milk foam.",
+              "إسبريسو وحليب ساخن ورغوة الحليب.",
+              "Espresso, leche caliente y espuma de leche."
+            ]
+          },
+          {
+            "name": [
+              "Café americano",
+              "Caffè Americano",
+              "كافيه أمريكانو",
+              "Café americano"
+            ],
+            "description": [
+              "Espresso allongé à l’eau chaude.",
+              "Espresso diluted with hot water.",
+              "إسبريسو ممدد بالماء الساخن.",
+              "Espresso alargado con agua caliente."
+            ]
+          },
+          {
+            "name": [
+              "Caramel macchiato glacé",
+              "Iced caramel macchiato",
+              "كراميل ماكياتو مثلج",
+              "Caramel macchiato helado"
+            ],
+            "description": [
+              "Lait, espresso, vanille et caramel sur glace.",
+              "Milk, espresso, vanilla and caramel over ice.",
+              "حليب وإسبريسو وفانيلا وكراميل مع الثلج.",
+              "Leche, espresso, vainilla y caramelo con hielo."
+            ]
+          },
+          {
+            "name": [
+              "Frappuccino espresso",
+              "Espresso Frappuccino",
+              "إسبريسو فرابتشينو",
+              "Frappuccino espresso"
+            ],
+            "description": [
+              "Boisson au café et espresso, frappée avec lait et glace.",
+              "Coffee and espresso blended with milk and ice.",
+              "قهوة وإسبريسو مخفوقان مع الحليب والثلج.",
+              "Café y espresso batidos con leche y hielo."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Petites faims · carte Starbucks Maroc",
+          "Light bites · Starbucks Morocco menu",
+          "وجبات خفيفة · قائمة ستاربكس المغرب",
+          "Bocados · carta Starbucks Marruecos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Le Caprese",
+              "Le Caprese sandwich",
+              "سندويتش لو كابريزي",
+              "Bocadillo Le Caprese"
+            ],
+            "description": [
+              "Baguette, mozzarella, salade, tomate et pesto.",
+              "Baguette, mozzarella, greens, tomato and pesto.",
+              "باغيت وموزاريلا وسلطة وطماطم وبيستو.",
+              "Baguette, mozzarella, lechuga, tomate y pesto."
+            ]
+          },
+          {
+            "name": [
+              "Le Pêcheur",
+              "Le Pêcheur sandwich",
+              "سندويتش لو بيشور",
+              "Bocadillo Le Pêcheur"
+            ],
+            "description": [
+              "Baguette aux graines de pavot, thon, tomate, salade et rémoulade.",
+              "Poppy-seed baguette with tuna, tomato, greens and remoulade.",
+              "باغيت ببذور الخشخاش وتونة وطماطم وسلطة وصلصة ريمولاد.",
+              "Baguette de amapola con atún, tomate, lechuga y salsa remoulade."
+            ]
+          },
+          {
+            "name": [
+              "Croissant au beurre",
+              "Butter croissant",
+              "كرواصة بالزبدة",
+              "Cruasán de mantequilla"
+            ],
+            "description": [
+              "Viennoiserie feuilletée au beurre.",
+              "Layered butter pastry.",
+              "كرواصة مورقة بالزبدة.",
+              "Bollería hojaldrada de mantequilla."
+            ]
+          },
+          {
+            "name": [
+              "Muffin double chocolat",
+              "Double chocolate muffin",
+              "مافن بالشوكولاتة المزدوجة",
+              "Muffin de doble chocolate"
+            ],
+            "description": [
+              "Muffin au chocolat avec cœur chocolaté.",
+              "Chocolate muffin with chocolate filling.",
+              "مافن بالشوكولاتة وحشوة الشوكولاتة.",
+              "Muffin de chocolate con relleno de chocolate."
+            ]
+          }
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "À la gare",
+          "At the railway station",
+          "في محطة القطار",
+          "En la estación ferroviaria"
+        ],
+        "text": [
+          "Salon situé à la gare ferroviaire de Marrakech, avenue Hassan II.",
+          "Café located at Marrakech railway station, Avenue Hassan II.",
+          "مقهى في محطة القطار بمراكش بشارع الحسن الثاني.",
+          "Cafetería situada en la estación ferroviaria de Marrakech, avenida Hassan II."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Horaires",
+          "Opening hours",
+          "ساعات العمل",
+          "Horario"
+        ],
+        "text": [
+          "Tous les jours de 6 h 30 à 22 h.",
+          "Daily from 6:30 AM to 10 PM.",
+          "يوميًا من السادسة والنصف صباحًا إلى العاشرة مساءً.",
+          "Todos los días de 6:30 a 22 h."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "À emporter et retrait",
+          "Takeout and order pickup",
+          "طلبات خارجية واستلام",
+          "Para llevar y recogida"
+        ],
+        "text": [
+          "Cafés, sandwichs et pâtisseries à emporter ; Click & Collect annoncé par le salon.",
+          "Coffee, sandwiches and pastries to take away; order pickup is offered.",
+          "قهوة وسندويتشات ومعجنات للأخذ خارجًا مع خدمة طلب الاستلام.",
+          "Cafés, bocadillos y bollería para llevar; se ofrece recogida de pedidos."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Livraison",
+          "Delivery",
+          "التوصيل",
+          "Entrega a domicilio"
+        ],
+        "text": [
+          "Livraison proposée via Glovo selon le localisateur de la marque.",
+          "Delivery through Glovo listed by the brand’s store locator.",
+          "خدمة التوصيل عبر غلوفو وفق صفحة الفرع الرسمية.",
+          "Entrega por Glovo anunciada en el localizador de la marca."
+        ],
+        "basis": "operator"
+      }
+    ]
   }
 }
