@@ -2891,6 +2891,307 @@
           "bundle": true
         }
       ]
+    },
+    "hotel-es-saadi-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.essaadi.com/en/accommodation-marrakech/hotel/",
+      "sources": [
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/",
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/deluxe-suite/",
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/junior-suite/",
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/triple-room/",
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/superior-room/",
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/standard-room/",
+        "https://www.essaadi.com/en/accommodation-marrakech/hotel/bungalow/"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00"
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre standard",
+            "Standard room",
+            "غرفة ستاندارد",
+            "Habitación estándar"
+          ],
+          "m2": 35,
+          "detail": [
+            "Balcon, vue ville ou piscine.",
+            "Balcony with city or pool view.",
+            "شرفة بإطلالة المدينة أو المسبح.",
+            "Balcón con vistas a la ciudad o la piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre supérieure, vue Atlas",
+            "Superior room, Atlas view",
+            "غرفة سوبيريور بإطلالة الأطلس",
+            "Habitación superior con vistas al Atlas"
+          ],
+          "m2": 35,
+          "detail": [
+            "Balcon avec vue sur les montagnes.",
+            "Balcony facing the mountains.",
+            "شرفة بإطلالة الجبال.",
+            "Balcón con vistas a la montaña."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "m2": 35,
+          "detail": [
+            "Balcon, vue sur l’Hivernage.",
+            "Balcony with Hivernage view.",
+            "شرفة بإطلالة الحي الشتوي.",
+            "Balcón con vistas a Hivernage."
+          ]
+        },
+        {
+          "name": [
+            "Bungalow côté piscine",
+            "Poolside bungalow",
+            "بنغلو بجانب المسبح",
+            "Bungaló junto a la piscina"
+          ],
+          "m2": 50,
+          "detail": [
+            "Entrée indépendante, chambre, coin salon et terrasse.",
+            "Private entrance, bedroom, sitting area and terrace.",
+            "مدخل مستقل وغرفة نوم وركن للجلوس وتراس.",
+            "Entrada independiente, dormitorio, zona de estar y terraza."
+          ],
+          "accommodation": true
+        },
+        {
+          "name": [
+            "Suite Deluxe, vue Atlas",
+            "Deluxe Suite, Atlas view",
+            "جناح ديلوكس بإطلالة الأطلس",
+            "Suite Deluxe con vistas al Atlas"
+          ],
+          "m2": 75,
+          "detail": [
+            "Chambre séparée et espace salon.",
+            "Separate bedroom and living area.",
+            "غرفة نوم منفصلة ومساحة للجلوس.",
+            "Dormitorio separado y salón."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior d’angle, côté piscine",
+            "Poolside Junior Corner Suite",
+            "جناح جونيور زاوية بإطلالة المسبح",
+            "Suite Junior de esquina junto a la piscina"
+          ],
+          "m2": 85,
+          "detail": [
+            "Chambre séparée, salon, terrasse et possibilité de chambre attenante.",
+            "Separate bedroom, living area, terrace and optional adjoining room.",
+            "غرفة نوم منفصلة وصالون وتراس مع إمكانية غرفة متصلة.",
+            "Dormitorio separado, salón, terraza y posibilidad de habitación contigua."
+          ]
+        }
+      ]
+    },
+    "palace-es-saadi-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.essaadi.com/en/accommodation-marrakech/palace/",
+      "sources": [
+        "https://www.essaadi.com/en/accommodation-marrakech/palace/",
+        "https://www.essaadi.com/en/accommodation-marrakech/palace/deluxe-suite/",
+        "https://www.essaadi.com/en/accommodation-marrakech/palace/superior-suite/",
+        "https://www.essaadi.com/en/accommodation-marrakech/palace/executive-suite/",
+        "https://www.essaadi.com/en/accommodation-marrakech/palace/junior-suite/"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "rooms": 84
+      },
+      "rooms": [
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "m2": 70,
+          "detail": [
+            "Terrasse privée et possibilité de chambre attenante.",
+            "Private terrace; adjoining room possible.",
+            "تراس خاص مع إمكانية غرفة متصلة.",
+            "Terraza privada y posibilidad de habitación contigua."
+          ]
+        },
+        {
+          "name": [
+            "Suite Executive",
+            "Executive Suite",
+            "جناح إكزكيوتيف",
+            "Suite Executive"
+          ],
+          "m2": 80,
+          "detail": [
+            "Terrasse, vue ville et piscine; chambre attenante possible.",
+            "Terrace facing the city and pool; adjoining room possible.",
+            "تراس بإطلالة المدينة والمسبح مع إمكانية غرفة متصلة.",
+            "Terraza con vistas a la ciudad y piscina; posibilidad de habitación contigua."
+          ]
+        },
+        {
+          "name": [
+            "Suite supérieure d’angle",
+            "Superior Corner Suite",
+            "جناح سوبيريور زاوية",
+            "Suite superior de esquina"
+          ],
+          "m2": 100,
+          "m2From": true,
+          "detail": [
+            "Terrasse meublée.",
+            "Furnished terrace.",
+            "تراس مؤثث.",
+            "Terraza amueblada."
+          ],
+          "m2To": 120
+        },
+        {
+          "name": [
+            "Suite Deluxe",
+            "Deluxe Suite",
+            "جناح ديلوكس",
+            "Suite Deluxe"
+          ],
+          "m2": 130,
+          "m2From": true,
+          "detail": [
+            "Terrasse meublée, vue sur la ville.",
+            "Furnished terrace and city view.",
+            "تراس مؤثث بإطلالة المدينة.",
+            "Terraza amueblada y vistas a la ciudad."
+          ],
+          "m2To": 160
+        }
+      ]
+    },
+    "2ciels-luxury-boutique-hotel-spa": {
+      "kind": "hotel",
+      "url": "https://2ciels.com/en/rooms/",
+      "sources": [
+        "https://2ciels.com/en/rooms/",
+        "https://2ciels.com/en/hotel/",
+        "https://2ciels.com/en/room/charme-room-1/",
+        "https://2ciels.com/en/room/deluxe-room-2/",
+        "https://2ciels.com/en/room/lifestyle-suite-3/",
+        "https://2ciels.com/en/room/prestige-suite-4/",
+        "https://2ciels.com/en/room/room-5-5/"
+      ],
+      "stay": {
+        "rooms": 85
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre Charme",
+            "Charme room",
+            "غرفة شارم",
+            "Habitación Charme"
+          ],
+          "m2": 33,
+          "m2From": true,
+          "detail": [
+            "Grand balcon, coin salon, douche effet pluie; vue jardins, Atlas ou piscine.",
+            "Large balcony, sitting area, rainfall shower; garden, Atlas or pool view.",
+            "شرفة كبيرة وركن للجلوس ودش مطري؛ إطلالة الحديقة أو الأطلس أو المسبح.",
+            "Balcón amplio, zona de estar, ducha de lluvia; vistas a jardines, Atlas o piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe",
+            "Deluxe room",
+            "غرفة ديلوكس",
+            "Habitación Deluxe"
+          ],
+          "m2": 40,
+          "m2From": true,
+          "detail": [
+            "Grand balcon, coin salon, table à thé et bureau, douche effet pluie.",
+            "Large balcony, sitting area, tea table, desk and rainfall shower.",
+            "شرفة كبيرة وركن للجلوس وطاولة شاي ومكتب ودش مطري.",
+            "Balcón amplio, zona de estar, mesa de té, escritorio y ducha de lluvia."
+          ]
+        },
+        {
+          "name": [
+            "Suite Lifestyle",
+            "Lifestyle Suite",
+            "جناح لايف ستايل",
+            "Suite Lifestyle"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 45,
+          "m2From": true,
+          "detail": [
+            "Coin salon côté piscine, douche effet pluie.",
+            "Pool-view sitting area and rainfall shower.",
+            "ركن للجلوس بإطلالة المسبح ودش مطري.",
+            "Zona de estar con vistas a la piscina y ducha de lluvia."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige",
+            "Prestige Suite",
+            "جناح بريستيج",
+            "Suite Prestige"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 55,
+          "m2From": true,
+          "detail": [
+            "Salon, balcon vue Atlas et jardins Harti, salle d’eau invités indépendante.",
+            "Lounge, balcony facing Atlas and Harti Gardens, separate guest bathroom.",
+            "صالون وشرفة تطل على الأطلس وحدائق الحارثي وحمام مستقل للضيوف.",
+            "Salón, balcón con vistas al Atlas y jardines Harti, baño independiente para visitas."
+          ]
+        },
+        {
+          "name": [
+            "Chambres communicantes",
+            "Interconnecting rooms",
+            "غرف متصلة",
+            "Habitaciones comunicadas"
+          ],
+          "detail": [
+            "Configuration proposée dans plusieurs catégories pour familles ou groupes.",
+            "Available configuration in several room and suite categories for families or groups.",
+            "ترتيب متاح في عدة فئات من الغرف والأجنحة للعائلات أو المجموعات.",
+            "Configuración disponible en varias categorías de habitaciones y suites para familias o grupos."
+          ],
+          "bundle": true
+        }
+      ]
     }
   }
 }

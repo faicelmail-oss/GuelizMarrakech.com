@@ -45,7 +45,7 @@ def section(d,j,all_data,new):
     parts.append(adults)
    if r.get('beds'):parts.append(r['beds'][j])
    if r.get('detail'):parts.append(r['detail'][j])
-   size_text=([ 'Dès ','From ','من ','Desde '][j] if r.get('m2From') else '')+str(r.get('m2'))+' m²'
+   size_text=(str(r.get('m2'))+'–'+str(r['m2To']) if r.get('m2To') else ([ 'Dès ','From ','من ','Desde '][j] if r.get('m2From') else '')+str(r.get('m2')))+(' م²' if j==2 else ' m²')
    size=f'<span class="room-size">{e(size_text)}</span>' if r.get('m2') else ''
    rows.append(f'<li class="room-row"><div><strong>{e(r["name"][j])}</strong><span class="room-details">{e(" · ".join(parts))}</span></div>{size}</li>')
   out+=sect('room-types',title,f'<ul class="room-list">{"".join(rows)}</ul>'+ext(p['url'],['Consulter les chambres et réserver','View rooms and book','عرض الغرف والحجز','Consultar habitaciones y reservar'][j]))
@@ -88,10 +88,12 @@ def schema(node,d,j):
   types=[]
   for r in p['rooms']:
    if r.get('bundle'):continue
-   room={'@type':'HotelRoom','name':r['name'][j]}
+   room={'@type':'Accommodation' if r.get('accommodation') else 'HotelRoom','name':r['name'][j]}
    if r.get('beds'):room['bed']=r['beds'][j]
    if r.get('detail'):room['description']=r['detail'][j]
    if r.get('m2'):room['floorSize']={'@type':'QuantitativeValue',('minValue' if r.get('m2From') else 'value'):r['m2'],'unitCode':'MTK'}
+   if r.get('m2To'):
+    assert r.get('m2') and r['m2To']>=r['m2'];room['floorSize']={'@type':'QuantitativeValue','minValue':r['m2'],'maxValue':r['m2To'],'unitCode':'MTK'}
    if r.get('guests'):room['occupancy']={'@type':'QuantitativeValue','maxValue':r['guests'],'unitText':['personne','person','شخص','persona'][j]}
    elif r.get('adults'):
     room['additionalProperty']=[{'@type':'PropertyValue','name':['Capacité adultes','Adult capacity','سعة البالغين','Capacidad de adultos'][j],'value':r['adults']}]
