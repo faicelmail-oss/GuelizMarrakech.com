@@ -68,7 +68,7 @@ def newprofile(d,l):
  <section id="photos" class="contributed-photos" hidden aria-label="{c[8]}"><h2>{c[8]}</h2><div id="community-gallery"></div></section>
  <nav class="section-nav" aria-label="{u[24]}">{''.join(f'<a href="#{i}">{e(t)}</a>' for i,t in nav)}</nav>
  <div class="info-columns"><div class="main-info">
- <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl>{f'<p>{menu_link}</p>' if menu_link else ('' if practical else f'<p class="quiet">{e(ADVICE[group][j])}</p>')}</section>{practical}
+ <section id="about" class="information-section"><h2>{u[7]}</h2><p class="description">{e(description)}</p><dl class="detail-list">{row(c[15],e(ty))}{row(u[8],e(d['services'][j].replace('•',' · ')))}</dl>{f'<p>{menu_link}</p>' if menu_link else ''}</section>{practical}
  <section id="reviews" class="information-section"><div class="section-head"><h2>{c[7]}</h2>{act('review',c[3])}</div><div id="review-list"><p class="quiet">{c[9]}</p></div></section>
  <section class="information-section"><div class="section-head"><h2>{c[8]}</h2>{act('photo',c[4])}</div><p id="photo-status" class="quiet">{c[10]}</p></section>
  <section class="information-section source-section"><h2>{u[17]}</h2><p>{refs}</p><p class="quiet">{u[20]}</p></section></div>

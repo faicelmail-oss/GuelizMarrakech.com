@@ -137,3 +137,23 @@ footer.institutional-footer .institutional-bottom nav{justify-content:center}
  footer.institutional-footer .institutional-bottom{align-items:center;text-align:center}
  main.property-hub .estate-process>ol{gap:12px}
 }
+
+/* Desktop profiles: distribute section links, then give editorial facts breathing room.
+   Keep the existing mobile navigation and reading layout untouched. */
+@media(min-width:1001px){
+ main.wrap.conventional>.section-nav{
+  justify-content:space-between;flex-wrap:wrap;align-items:center;
+  gap:4px clamp(22px,2.4vw,36px);overflow:visible;
+  margin-block-start:12px;padding-inline:0
+ }
+ main.wrap.conventional>.section-nav>a{
+  padding-block:19px;white-space:nowrap;line-height:1.4
+ }
+ main.wrap.conventional>.info-columns{
+  margin-block-start:26px;column-gap:clamp(48px,5vw,68px)
+ }
+ main.wrap.conventional .info-columns .information-section{padding-block:28px}
+ main.wrap.conventional .info-columns .information-section h2{margin-block-end:20px}
+ main.wrap.conventional #about .detail-list{margin-block-start:18px}
+ main.wrap.conventional #about .detail-row{padding-block:14px}
+}
