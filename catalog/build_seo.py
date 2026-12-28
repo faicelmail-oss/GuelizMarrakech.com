@@ -657,6 +657,8 @@ ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=Tr
 news_sitemap(ROOT,ORIGIN,news_entries)
 from arabic_spelling import normalize_public
 normalize_public(OUT)
+from analytics_consent import build as build_analytics_consent
+build_analytics_consent(indexed,read,write)
 # Private build artifacts (not published) for later HTTP redirect rule configuration.
 (ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(all_redirects.items())],ensure_ascii=False,indent=2))
 print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(all_redirects)} legacy redirect pages.')
@@ -712,4 +714,5 @@ for u,a in audit.items():
   x=urllib.parse.urlparse(v).path
   assert x in audit and ORIGIN+u in audit[x].alts.values(),('Hreflang reciprocity',u,v)
 print('SEO build audit passed: all canonicals, titles, descriptions, headings, language alternates, JSON-LD and internal links.')
+
 

@@ -131,6 +131,23 @@ RETENTION_CONTACT=[
  ('مدة الاحتفاظ بطلبات التواصل','تكون رسائل التواصل التي تمت معالجتها قابلة للحذف خلال عمليات التنظيف بعد مرور 180 يوماً على إغلاقها. تُحفظ الطلبات الجارية للمدة اللازمة لمعالجتها والوفاء بالالتزامات المعمول بها.'),
  ('Conservación de las solicitudes de contacto','Los mensajes resueltos pueden eliminarse durante las tareas de limpieza una vez transcurridos 180 días desde su resolución. Las consultas abiertas se conservan el tiempo necesario para tramitarlas y cumplir las obligaciones aplicables.')]
 for j in range(4):P['privacy'][j].append(RETENTION_CONTACT[j])
+# Optional audience measurement: the tag is blocked until a visitor agrees.
+ANALYTICS_PRIVACY=[
+ ('Mesure d’audience facultative','Si vous acceptez la mesure d’audience, Google Analytics 4 reçoit des informations sur les visites de certaines pages publiques, notamment la page consultée, le domaine d’origine, les informations techniques de l’appareil et du navigateur et des identifiants de mesure. Le but est de comprendre la fréquentation et d’améliorer le site. Les paramètres et fragments d’URL sont exclus ; les pages privées, les recherches, les formulaires ainsi que les rubriques de santé et de culte ne sont pas suivis. Nous n’utilisons pas ces données pour la publicité personnalisée. Google peut traiter ces données en tant que prestataire, y compris hors de votre pays. Vous pouvez retirer votre consentement à tout moment via Préférences de cookies, sans affecter l’accès au site. Pour plus d’informations : https://policies.google.com/technologies/partner-sites.'),
+ ('Optional audience measurement','If you accept audience measurement, Google Analytics 4 receives information about visits to selected public pages, such as the page viewed, referring domain, browser and device information, and measurement identifiers. This helps us understand website usage and improve the site. URL query parameters and fragments are excluded; private pages, searches, contact forms, health and places of worship sections are not tracked. We do not use this information for personalized advertising. Google may process the information as a service provider, including outside your country. Withdraw consent at any time using Cookie preferences, without affecting access to the site. More information: https://policies.google.com/technologies/partner-sites.'),
+ ('قياس الزيارات الاختياري','عند موافقتك على قياس الزيارات، تتلقى خدمة Google Analytics 4 معلومات عن زيارات بعض الصفحات العامة، مثل الصفحة التي تصفحتها ونطاق الموقع الذي أحالك ومعلومات المتصفح والجهاز ومعرّفات القياس. نستخدم هذه المعلومات لفهم استخدام الموقع وتحسينه. لا نرسل معلمات الروابط أو أجزاءها، ولا نتتبع الصفحات الخاصة أو عمليات البحث أو نماذج التواصل أو أقسام الصحة وأماكن العبادة. لا نستخدم هذه البيانات للإعلانات المخصصة. قد تعالج Google المعلومات بصفتها مزود خدمة، بما في ذلك خارج بلدك. يمكنك سحب موافقتك في أي وقت عبر تفضيلات ملفات الارتباط دون التأثير على الوصول إلى الموقع. للمزيد: https://policies.google.com/technologies/partner-sites.'),
+ ('Medición de audiencia opcional','Si aceptas la medición de audiencia, Google Analytics 4 recibe información sobre las visitas a determinadas páginas públicas, como la página consultada, el dominio de procedencia, datos del dispositivo y navegador e identificadores de medición. La finalidad es conocer el uso del sitio y mejorarlo. Se excluyen los parámetros y fragmentos de URL; no se rastrean las páginas privadas, búsquedas, formularios de contacto, secciones de salud ni lugares de culto. No utilizamos estos datos para publicidad personalizada. Google puede tratar esta información como proveedor de servicios, incluso fuera de tu país. Puedes retirar tu consentimiento en cualquier momento en Preferencias de cookies, sin afectar al acceso al sitio. Más información: https://policies.google.com/technologies/partner-sites.')
+]
+ANALYTICS_COOKIES=[
+ ('Cookies de statistiques et choix','Google Analytics 4 n’est chargé qu’après votre acceptation. Les cookies de mesure (_ga et _ga_*) permettent de distinguer les visites et les sessions ; leur durée est configurée à 180 jours. Votre choix est mémorisé sur cet appareil dans le stockage local pendant 180 jours. Vous pouvez refuser ou retirer votre accord à tout moment via Préférences de cookies, sans perdre l’accès au site. Le retrait désactive la mesure et supprime les cookies de statistiques de ce site. Aucun traceur publicitaire n’est activé.'),
+ ('Audience measurement cookies and choices','Google Analytics 4 loads only after you accept. Its measurement cookies (_ga and _ga_*) distinguish visits and sessions and are configured to expire after 180 days. Your choice is saved on this device in local storage for 180 days. Decline or withdraw permission at any time using Cookie preferences, without losing access to the website. Withdrawal disables measurement and removes the website’s analytics cookies. No advertising trackers are enabled.'),
+ ('ملفات قياس الزيارات والاختيار','لا يتم تحميل Google Analytics 4 إلا بعد موافقتك. تستخدم ملفات القياس (_ga و _ga_*) لتمييز الزيارات والجلسات وتُضبط مدة صلاحيتها على 180 يوماً. يُحفظ اختيارك في التخزين المحلي على هذا الجهاز لمدة 180 يوماً. يمكنك الرفض أو سحب الموافقة في أي وقت عبر تفضيلات ملفات الارتباط دون فقدان الوصول إلى الموقع. يؤدي السحب إلى تعطيل القياس وحذف ملفات إحصاءات الموقع. لا تُفعّل أي أدوات تتبع إعلانية.'),
+ ('Cookies de medición y preferencias','Google Analytics 4 solo se carga después de que aceptes. Sus cookies de medición (_ga y _ga_*) distinguen visitas y sesiones y tienen una duración configurada de 180 días. Tu elección se guarda en el almacenamiento local de este dispositivo durante 180 días. Puedes rechazar o retirar el permiso en cualquier momento en Preferencias de cookies, sin perder acceso al sitio. Retirar el consentimiento desactiva la medición y elimina las cookies de estadísticas del sitio. No se activan rastreadores publicitarios.')
+]
+for j in range(4):
+ P['privacy'][j].append(ANALYTICS_PRIVACY[j])
+ P['cookies'][j].append(ANALYTICS_COOKIES[j])
+
 # Headings are numbered by the layout, not duplicated in the copy.
 for j in range(4):P['terms'][j]=[(re.sub(r'^\d+[.،]\s*','',t),b) for t,b in P['terms'][j]]
 
@@ -153,12 +170,15 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
    else:
     from contact_directory import EMAILS,mail
     labels=[['Sommaire','Dernière mise à jour : 27 décembre 2026','Contacts et démarches'],['Contents','Last updated: December 27, 2026','Contacts and requests'],['المحتويات','آخر تحديث: 27 دجنبر 2026','التواصل والطلبات'],['Contenido','Última actualización: 27 de diciembre de 2026','Contactos y solicitudes']][j]
+    if key in ('privacy','cookies'):
+     labels[1]=['Dernière mise à jour : 28 décembre 2026','Last updated: December 28, 2026','آخر تحديث: 28 دجنبر 2026','Última actualización: 28 de diciembre de 2026'][j]
     entries=P[key][j]
     nav=''.join(f'<a href="#provision-{i+1}">{e(t)}</a>' for i,(t,b) in enumerate(entries))
     def paragraph(b):
      # Link only the confirmed addresses as real, accessible mailto actions.
      escaped=e(b)
      for k,address in EMAILS.items():escaped=escaped.replace(address,mail(k))
+     escaped=escaped.replace('https://policies.google.com/technologies/partner-sites','<a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Google: privacy and partner sites</a>')
      escaped=escaped.replace('www.cndp.ma','<a href="https://www.cndp.ma/">www.cndp.ma</a>').replace('(render.com)','(<a href="https://render.com/">render.com</a>)')
      return escaped
     content=''.join(f'<section class="legal-provision" id="provision-{i+1}"><h2><span class="legal-number" aria-hidden="true">{i+1:02d}</span>{e(t)}</h2><p>{paragraph(b)}</p></section>' for i,(t,b) in enumerate(entries))
@@ -173,4 +193,5 @@ def build(origin,read,write,meta,lg,setgraph,indexed,lastmod):
     related=''.join(f'<a href="{ROUTES[k][j]}">{e(TITLES[k][j])}</a>' for k in ('legal','privacy','terms','cookies','contact') if k!=key)
     sections=f'<p class="legal-updated">{e(labels[1])}</p><div class="legal-document"><article class="legal-provisions">{content}<section class="legal-contact-block"><h2>{e(labels[2])}</h2><div class="legal-contact-addresses">{contact_rows}</div><nav>{related}</nav></section></article><aside class="legal-index"><nav aria-label="{e(labels[0])}"><strong>{e(labels[0])}</strong>{nav}</nav></aside></div>'
    body=f'<main id="main" class="wrap site-legal{chr(32)+"contact-page" if key=="contact" else ""}"><h1>{e(title)}</h1>{sections}</main>'
-   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=5"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-27'
+   s=re.sub(r'<main\b[^>]*>.*?</main>',lambda _:body,s,count=1,flags=re.S);s=s.replace('</head>','<link rel="stylesheet" href="/assets/site-legal.css?v=5"></head>',1);write(u,s);indexed.append(u);lastmod[u]='2026-12-28' if key in ('privacy','cookies') else '2026-12-27'
+
