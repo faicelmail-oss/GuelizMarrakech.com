@@ -551,8 +551,24 @@ from remove_archive_photos import build as remove_archive_photos
 remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 from worship import build as build_worship
 build_worship(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
-from private_services import build as build_private_services
-build_private_services(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
+# Private Services is retired at the owner's request. Keep archived source/records
+# but never publish its four pages, links, or standalone sitemap entries.
+RETIRED_PRIVATE_SERVICES={'/services-prives/','/en/private-services/','/ar/khadamat-khassa/','/es/servicios-privados/'}
+for retired in RETIRED_PRIVATE_SERVICES:
+ if retired in indexed:indexed.remove(retired)
+ lastmod.pop(retired,None)
+ target=file(retired)
+ if target.exists():target.unlink()
+retired_links=re.compile(r'<a\b[^>]*href="(?:https://guelizmarrakech\.com)?(?:'+ '|'.join(re.escape(x) for x in sorted(RETIRED_PRIVATE_SERVICES)) +r')(?:[?#][^"]*)?"[^>]*>.*?</a>',re.S)
+for route in indexed:
+ page=read(route)
+ page=retired_links.sub('',page)
+ # The earlier desktop menu repair remains independent of the retired page.
+ page=page.replace(' data-private-services-nav','')
+ page=re.sub(r'(<nav\\b[^>]*class="nav")',r'\\1 data-compact-nav',page,count=1)
+ page=page.replace('</head>','<link rel="stylesheet" href="/assets/navigation-responsive.css?v=1"></head>',1)
+ write(route,page)
+
 # Keep account and all public community form routes on the canonical origin.
 ACCOUNT_ROUTES={slug(d['name']):{LANG[j]:new(j,d) for j in range(4)} for d in data}
 (OUT/'assets/account-place-routes.json').write_text(json.dumps(ACCOUNT_ROUTES,ensure_ascii=False,separators=(',',':')))
@@ -691,6 +707,7 @@ class Audit(HTMLParser):
 audit={};seen_titles=set();seen_descriptions=set()
 for u in indexed:
  a=Audit();html_page=read(u);a.feed(html_page);audit[u]=a
+ assert not retired_links.search(html_page),('Retired private-services link',u)
  if u in mapping.values():
   assert not any(esc(x) in html_page for v in ADVICE.values() for x in v),('Generic category advice in profile',u)
   assert 'class="side-info"' in html_page and 'data-action="review"' in html_page and 'data-action="save"' in html_page and '/assets/review-experience.js' in html_page,('Profile is missing the current contribution layout',u)

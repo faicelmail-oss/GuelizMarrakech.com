@@ -1,0 +1,11 @@
+/* Keep shared navigation responsive across desktop and tablet widths. */
+@media(min-width:1400px) and (max-width:1600px){header .mast .nav[data-compact-nav]{gap:clamp(7px,.65vw,12px);font-size:12px}}
+@media(min-width:1279.01px) and (max-width:1399.98px){header .mast .nav[data-compact-nav]{display:none}header .mast .nav[data-compact-nav] + .tools .menubtn{display:inline-flex;align-items:center;justify-content:center;gap:7px}}
+
+/* Match the hamburger navigation breakpoint, including narrow desktop windows. */
+@media (min-width:1000.01px) and (max-width:1399.98px){
+  header #menu.open{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;background:var(--cream,#fff);padding:10px 4.4% 18px;border-bottom:1px solid var(--line,#d9dfdb)}
+  header #menu a{display:block;min-width:0;padding:13px 10px;border-bottom:1px solid var(--line,#d9dfdb);font-weight:650;line-height:1.35}
+  header #menu a:hover,header #menu a:focus-visible{background:#f0f3f1;text-decoration:underline;text-underline-offset:3px}
+}
+@media (min-width:1279.01px) and (max-width:1399.98px){header .mast .nav[data-compact-nav] + .tools .menubtn::before{content:"";width:20px;height:20px;background:currentColor;display:block;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round'%3E%3Cpath d='M4 6h16M4 12h16M4 18h16'/%3E%3C/svg%3E") center/contain no-repeat}}
