@@ -167,7 +167,10 @@
     "tapero-restaurant",
     "blue-ribbon-marrakech",
     "le-kilim",
-    "la-rosa-marrakech"
+    "la-rosa-marrakech",
+    "nola-by-ari",
+    "lao-marrakech",
+    "lepicurien"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3215,10 +3218,14 @@
     "lepicurien": {
       "sources": [
         "https://epicurienmarrakech.com/",
-        "https://www.essaadi.com/restaurants-marrakech/restaurants-nuit/epicurien/"
+        "https://epicurienmarrakech.com/blog/pdf/notre-menu/",
+        "https://epicurienmarrakech.com/wp-content/uploads/2026/05/Carte-Epicurien-FR-Mars-2026.pdf",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d1523360-Reviews-Epicurien-Marrakech_Marrakech_Safi.html",
+        "https://www.madein.city/marrakech/fr/places/lepicurien-hhg1b23fmjd5bcybqs5m3az4/",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1564439-l-epicurien.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Operator confirms late dining and group menus; current specific food menu not readable, do not invent dishes."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Operator-linked March 2026 regular menu, verified 20–05 venue and kitchen until 04."
     },
     "hotel-es-saadi-marrakech": {
       "sources": [
@@ -3376,10 +3383,16 @@
       "sources": [
         "https://nolabyari.com/",
         "https://nolabyari.com/carte/",
-        "https://nolabyari.com/brunch/"
+        "https://nolabyari.com/reserver/",
+        "https://nolabyari.com/a-propos/",
+        "https://nolabyari.com/brunch-gueliz-marrakech/",
+        "https://ari-hotel.com/nola.html",
+        "https://fr.restaurantguru.com/Restaurant-Layal-El-Noor-Marrakesh",
+        "https://wanderlog.com/place/details/12090744",
+        "https://www.hellobeldi.com/brunch"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No volatile prices or full menu copied; no booking guarantees."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current primary menu and service facts verified; no unsupported accessibility or dietary claims."
     },
     "credit-du-maroc-hassan-ii": {
       "sources": [
@@ -3426,10 +3439,15 @@
     "lao-marrakech": {
       "sources": [
         "https://www.laomarrakech.com/",
-        "https://www.laomarrakech.com/menu"
+        "https://www.laomarrakech.com/menu",
+        "https://www.laomarrakech.com/live-show",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d23937915-Reviews-Lao_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://ousortir.ma/lieu/lao-marrakech/",
+        "https://restaurantguru.com/laO-Marrakech-Marrakesh",
+        "https://www.laomarrakech.com/reveillon"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Evergreen menu and regular schedule; no special event prices. Operator homepage now states Dec 31 dinner sold out; separate event updater should confirm its event page and avoid claiming availability."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current primary menu and service facts verified; no unsupported accessibility or dietary claims."
     },
     "matisse-art-gallery": {
       "sources": [
