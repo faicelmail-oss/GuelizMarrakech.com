@@ -2191,6 +2191,706 @@
           "m2From": true
         }
       ]
+    },
+    "movenpick-hotel-mansour-eddahbi-marrakech": {
+      "kind": "hotel",
+      "url": "https://all.accor.com/hotel/B4P6/index.en.shtml#section-rooms",
+      "sources": [
+        "https://all.accor.com/hotel/B4P6/index.en.shtml",
+        "https://all.accor.com/hotel/B4P6/index.fr.shtml"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "rooms": 503
+      },
+      "rooms": [
+        {
+          "name": [
+            "Supérieure King",
+            "Superior King",
+            "غرفة سوبيريور كينغ",
+            "Superior King"
+          ],
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ],
+          "m2": 30,
+          "guests": 2,
+          "detail": [
+            "Balcon indiqué pour cette catégorie.",
+            "Balcony listed for this category.",
+            "شرفة معلنة لهذه الفئة.",
+            "Balcón indicado para esta categoría."
+          ]
+        },
+        {
+          "name": [
+            "Supérieure lits jumeaux",
+            "Superior twin",
+            "غرفة سوبيريور بسريرين فرديين",
+            "Superior con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 30,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Supérieure King avec vue",
+            "Superior King with view",
+            "غرفة سوبيريور كينغ بإطلالة",
+            "Superior King con vistas"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 30,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Supérieure lits jumeaux avec vue",
+            "Superior twin with view",
+            "غرفة سوبيريور بسريرين فرديين وإطلالة",
+            "Superior con dos camas y vistas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 30,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Supérieure King, terrasse et vue piscine",
+            "Superior King, terrace and pool view",
+            "غرفة سوبيريور كينغ بتراس وإطلالة المسبح",
+            "Superior King, terraza y vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 30,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Deluxe King",
+            "Deluxe King",
+            "غرفة ديلوكس كينغ",
+            "Deluxe King"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 43,
+          "guests": 3
+        },
+        {
+          "name": [
+            "Deluxe King côté jardin",
+            "Deluxe King, garden view",
+            "غرفة ديلوكس كينغ بإطلالة الحديقة",
+            "Deluxe King con vistas al jardín"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 43,
+          "guests": 3
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "beds": [
+            "2 lits simples, canapé au salon",
+            "2 single beds, living-room sofa",
+            "سريران فرديان وأريكة في الصالون",
+            "2 camas individuales y sofá en el salón"
+          ],
+          "m2": 50,
+          "guests": 3,
+          "detail": [
+            "Salon privé et vue jardin.",
+            "Private living room and garden view.",
+            "صالون خاص وإطلالة الحديقة.",
+            "Salón privado y vistas al jardín."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige",
+            "Prestige Suite",
+            "جناح بريستيج",
+            "Suite Prestige"
+          ],
+          "beds": [
+            "1 lit king-size, canapé au salon",
+            "1 king-size bed, living-room sofa",
+            "سرير كينغ وأريكة في الصالون",
+            "1 cama king size y sofá en el salón"
+          ],
+          "m2": 72,
+          "guests": 3,
+          "detail": [
+            "Salon privé et vue jardin.",
+            "Private living room and garden view.",
+            "صالون خاص وإطلالة الحديقة.",
+            "Salón privado y vistas al jardín."
+          ]
+        },
+        {
+          "name": [
+            "Suite familiale, 2 chambres",
+            "Family Suite, 2 bedrooms",
+            "جناح عائلي بغرفتي نوم",
+            "Suite familiar de 2 dormitorios"
+          ],
+          "beds": [
+            "1 lit king-size et 2 lits simples",
+            "1 king-size bed and 2 single beds",
+            "سرير كينغ وسريران فرديان",
+            "1 cama king size y 2 individuales"
+          ],
+          "m2": 100,
+          "guests": 6,
+          "detail": [
+            "Salon privé avec canapé et vue jardin.",
+            "Private living room with sofa and garden view.",
+            "صالون خاص بأريكة وإطلالة الحديقة.",
+            "Salón privado con sofá y vistas al jardín."
+          ]
+        },
+        {
+          "name": [
+            "Penthouse, 2 chambres",
+            "Penthouse, 2 bedrooms",
+            "بنتهاوس بغرفتي نوم",
+            "Ático de 2 dormitorios"
+          ],
+          "m2": 290,
+          "guests": 6,
+          "detail": [
+            "Salon privé et piscine privative.",
+            "Private living room and private pool.",
+            "صالون ومسبح خاصان.",
+            "Salón y piscina privados."
+          ]
+        }
+      ]
+    },
+    "sofitel-marrakech-palais-imperial-spa": {
+      "kind": "hotel",
+      "url": "https://all.accor.com/hotel/3569/index.en.shtml#section-rooms",
+      "sources": [
+        "https://all.accor.com/hotel/3569/index.en.shtml",
+        "https://all.accor.com/hotel/3569/index.fr.shtml"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "rooms": 330,
+        "petsAllowed": true
+      },
+      "rooms": [
+        {
+          "name": [
+            "Classique contemporaine, balcon",
+            "Contemporary Classic, balcony",
+            "غرفة كلاسيكية عصرية بشرفة",
+            "Clásica contemporánea con balcón"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "m2": 40,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Supérieure, balcon et vue ville ou Hivernage",
+            "Superior, balcony and city or Hivernage view",
+            "غرفة سوبيريور بشرفة وإطلالة المدينة أو الحي الشتوي",
+            "Superior con balcón y vistas a la ciudad o Hivernage"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "m2": 30,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Deluxe contemporaine, balcon côté piscine",
+            "Contemporary Deluxe, pool-view balcony",
+            "غرفة ديلوكس عصرية بشرفة تطل على المسبح",
+            "Deluxe contemporánea, balcón con vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "m2": 40,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Deluxe, balcon côté piscine",
+            "Deluxe, pool-view balcony",
+            "غرفة ديلوكس بشرفة تطل على المسبح",
+            "Deluxe, balcón con vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "m2": 30,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Suite Junior contemporaine, terrasse ou balcon",
+            "Contemporary Junior Suite, terrace or balcony",
+            "جناح جونيور عصري بتراس أو شرفة",
+            "Suite Junior contemporánea con terraza o balcón"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 74,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Suite Junior, vue Hivernage",
+            "Junior Suite, Hivernage view",
+            "جناح جونيور بإطلالة الحي الشتوي",
+            "Suite Junior con vistas a Hivernage"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 56,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Suite Junior contemporaine, vue piscine et Atlas",
+            "Contemporary Junior Suite, pool and Atlas view",
+            "جناح جونيور عصري بإطلالة المسبح والأطلس",
+            "Suite Junior contemporánea con vistas a la piscina y el Atlas"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 54,
+          "guests": 2
+        },
+        {
+          "name": [
+            "Suite Junior Atlas, balcon",
+            "Atlas Junior Suite, balcony",
+            "جناح جونيور أطلس بشرفة",
+            "Suite Junior Atlas con balcón"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "m2": 54,
+          "guests": 2,
+          "detail": [
+            "Vue piscine ou Atlas.",
+            "Pool or Atlas view.",
+            "إطلالة المسبح أو الأطلس.",
+            "Vistas a la piscina o al Atlas."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige Agdal",
+            "Prestige Agdal Suite",
+            "جناح بريستيج أكدال",
+            "Suite Prestige Agdal"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 74,
+          "guests": 3,
+          "detail": [
+            "Vue piscine ou Atlas.",
+            "Pool or Atlas view.",
+            "إطلالة المسبح أو الأطلس.",
+            "Vistas a la piscina o al Atlas."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige, balcon",
+            "Prestige Suite, balcony",
+            "جناح بريستيج بشرفة",
+            "Suite Prestige con balcón"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 84,
+          "guests": 3,
+          "detail": [
+            "Vue piscine ou Atlas.",
+            "Pool or Atlas view.",
+            "إطلالة المسبح أو الأطلس.",
+            "Vistas a la piscina o al Atlas."
+          ]
+        },
+        {
+          "name": [
+            "Suite Impériale",
+            "Imperial Suite",
+            "جناح إمبريال",
+            "Suite Imperial"
+          ],
+          "m2": 97,
+          "guests": 4,
+          "detail": [
+            "Balcon, vue piscine ou Atlas.",
+            "Balcony, pool or Atlas view.",
+            "شرفة بإطلالة المسبح أو الأطلس.",
+            "Balcón con vistas a la piscina o al Atlas."
+          ]
+        },
+        {
+          "name": [
+            "Penthouse Koutoubia, 2 chambres",
+            "Koutoubia Penthouse, 2 rooms",
+            "بنتهاوس الكتبية بغرفتين",
+            "Ático Koutoubia de 2 habitaciones"
+          ],
+          "beds": [
+            "2 lits king-size",
+            "2 king-size beds",
+            "سريران كينغ",
+            "2 camas king size"
+          ],
+          "m2": 210,
+          "guests": 4,
+          "detail": [
+            "Terrasse, vue Koutoubia et remparts.",
+            "Terrace, Koutoubia and ramparts view.",
+            "تراس بإطلالة الكتبية والأسوار.",
+            "Terraza con vistas a la Kutubía y las murallas."
+          ]
+        },
+        {
+          "name": [
+            "Suite présidentielle, 2 chambres",
+            "Presidential Suite, 2 bedrooms",
+            "جناح رئاسي بغرفتي نوم",
+            "Suite Presidencial de 2 dormitorios"
+          ],
+          "beds": [
+            "2 lits king-size",
+            "2 king-size beds",
+            "سريران كينغ",
+            "2 camas king size"
+          ],
+          "m2": 180,
+          "guests": 4,
+          "detail": [
+            "Terrasse et vue montagne.",
+            "Terrace and mountain view.",
+            "تراس وإطلالة الجبال.",
+            "Terraza y vistas a la montaña."
+          ]
+        }
+      ]
+    },
+    "pestana-cr7-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+      "sources": [
+        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+        "https://www.pestana.com/fr/hotel/pestana-cr7-marrakech"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "rooms": 174
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre CR7",
+            "CR7 Room",
+            "غرفة CR7",
+            "Habitación CR7"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "detail": [
+            "Environ 37 m² (398 pi²).",
+            "Approx. 37 m² (398 sq ft).",
+            "نحو 37 م² (398 قدم²).",
+            "Aprox. 37 m² (398 pies²)."
+          ],
+          "adults": 2
+        },
+        {
+          "name": [
+            "Chambre CR7 Avenue",
+            "CR7 Room Avenue",
+            "غرفة CR7 أفنيو",
+            "Habitación CR7 Avenue"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "detail": [
+            "Environ 37 m², vue M Avenue.",
+            "Approx. 37 m², M Avenue view.",
+            "نحو 37 م² بإطلالة إم أفنيو.",
+            "Aprox. 37 m² con vistas a M Avenue."
+          ],
+          "adults": 2
+        },
+        {
+          "name": [
+            "CR7 Supérieure",
+            "CR7 Superior",
+            "غرفة CR7 سوبيريور",
+            "CR7 Superior"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 42,
+          "adults": 2
+        },
+        {
+          "name": [
+            "CR7 Supérieure Avenue",
+            "CR7 Superior Avenue",
+            "غرفة CR7 سوبيريور أفنيو",
+            "CR7 Superior Avenue"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 46,
+          "detail": [
+            "Vue sur M Avenue.",
+            "M Avenue view.",
+            "إطلالة إم أفنيو.",
+            "Vistas a M Avenue."
+          ],
+          "adults": 2
+        },
+        {
+          "name": [
+            "Suite Junior CR7",
+            "CR7 Junior Suite",
+            "جناح CR7 جونيور",
+            "Suite Junior CR7"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 44,
+          "adults": 3
+        },
+        {
+          "name": [
+            "Suite Junior CR7 Avenue",
+            "CR7 Junior Suite Avenue",
+            "جناح CR7 جونيور أفنيو",
+            "Suite Junior CR7 Avenue"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 44,
+          "detail": [
+            "Vue sur M Avenue.",
+            "M Avenue view.",
+            "إطلالة إم أفنيو.",
+            "Vistas a M Avenue."
+          ],
+          "adults": 3
+        },
+        {
+          "name": [
+            "Suite CR7",
+            "CR7 Suite",
+            "جناح CR7",
+            "Suite CR7"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 46,
+          "adults": 3
+        },
+        {
+          "name": [
+            "Suite CR7 Avenue",
+            "CR7 Suite Avenue",
+            "جناح CR7 أفنيو",
+            "Suite CR7 Avenue"
+          ],
+          "beds": [
+            "1 lit king-size et canapé-lit",
+            "1 king-size bed and sofa bed",
+            "سرير كينغ وأريكة سرير",
+            "1 cama king size y sofá cama"
+          ],
+          "m2": 46,
+          "detail": [
+            "Vue sur M Avenue.",
+            "M Avenue view.",
+            "إطلالة إم أفنيو.",
+            "Vistas a M Avenue."
+          ],
+          "adults": 3
+        },
+        {
+          "name": [
+            "Suites Junior communicantes",
+            "Connected Junior Suites",
+            "جناحا جونيور متصلان",
+            "Suites Junior comunicadas"
+          ],
+          "beds": [
+            "2 lits king-size",
+            "2 king-size beds",
+            "سريران كينغ",
+            "2 camas king size"
+          ],
+          "detail": [
+            "Deux suites de 44 m² chacune, reliées par une porte.",
+            "Two 44 m² suites connected by an internal door.",
+            "جناحان مساحة كل منهما 44 م² متصلان بباب داخلي.",
+            "Dos suites de 44 m² comunicadas por una puerta interior."
+          ],
+          "adults": 6,
+          "bundle": true
+        },
+        {
+          "name": [
+            "Suite Junior et suite communicantes",
+            "Connected Junior Suite and Suite",
+            "جناح جونيور وجناح متصلان",
+            "Suite Junior y suite comunicadas"
+          ],
+          "beds": [
+            "2 lits king-size",
+            "2 king-size beds",
+            "سريران كينغ",
+            "2 camas king size"
+          ],
+          "detail": [
+            "Deux suites de 44 et 46 m² reliées par une porte.",
+            "44 and 46 m² suites connected by an internal door.",
+            "جناحان بمساحتي 44 و46 م² متصلان بباب داخلي.",
+            "Dos suites de 44 y 46 m² comunicadas por una puerta interior."
+          ],
+          "adults": 6,
+          "bundle": true
+        },
+        {
+          "name": [
+            "Suites Avenue communicantes",
+            "Connected Junior Suite Avenue and Suite Avenue",
+            "جناح جونيور أفنيو وجناح أفنيو متصلان",
+            "Suite Junior Avenue y Suite Avenue comunicadas"
+          ],
+          "detail": [
+            "Deux suites de 44 et 46 m², côté M Avenue.",
+            "44 and 46 m² connected suites facing M Avenue.",
+            "جناحان متصلان بمساحتي 44 و46 م² بإطلالة إم أفنيو.",
+            "Dos suites comunicadas de 44 y 46 m² con vistas a M Avenue."
+          ],
+          "adults": 6,
+          "bundle": true
+        }
+      ]
     }
   }
 }

@@ -58898,5 +58898,722 @@
         ]
       }
     ]
+  },
+  "barometre-marrakech": {
+    "checked": "2026-12-28",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Fusion méditerranéenne et marocaine, mixologie",
+      "Mediterranean and Moroccan fusion, mixology",
+      "مطبخ متوسطي ومغربي ومزج المشروبات",
+      "Fusión mediterránea y marroquí, coctelería"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte publiée en 2025",
+          "Menu published in 2025",
+          "قائمة نُشرت في 2025",
+          "Carta publicada en 2025"
+        ],
+        "url": "https://www.lebarometre.net/menu-barometre-en.pdf",
+        "role": "menu"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://lebarometre.net/reservations/",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://lebarometre.net/",
+      "https://www.lebarometre.net/menu-barometre-en.pdf",
+      "https://lebarometre.net/reservations/",
+      "https://tablioapp.com/marrakech/barometre/menu/",
+      "https://sam.ma/en/restaurant/barometre-cocktails-in-marrakech-marrakech-6sck",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d11962970-Reviews-Barometre_Marrakech-Marrakech_Marrakech_Safi.html",
+      "https://www.madein.city/marrakech/fr/places/barometre-xrmmcmkpnnx0nn7vvmqlz67t/"
+    ],
+    "reviewNotes": "Official September 2025 branded PDF exact HTTP200; recent Tablio and SAM listings corroborate individual dishes. No proof current edition linked; reported-only dated representative selection, no Menu schema, no prices. Reservation policy for bar vs table distinct. Operator site and contact verified. Operator posts daily 18:30–01:00, verified website.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Spécialités proposées en 2025–2026",
+      "Specialties featured in 2025–2026",
+      "أطباق قُدّمت في 2025–2026",
+      "Especialidades ofrecidas en 2025–2026"
+    ],
+    "reservationUrl": "https://lebarometre.net/reservations/",
+    "visit": [
+      {
+        "label": [
+          "Cuisine et cocktails",
+          "Dining and cocktails",
+          "المطبخ والكوكتيلات",
+          "Cocina y cócteles"
+        ],
+        "text": [
+          "Cuisine méditerranéenne avec influences marocaines; petites assiettes à partager et accords de cocktails.",
+          "Mediterranean cuisine with Moroccan influences, sharing plates and cocktail pairings.",
+          "مطبخ متوسطي بلمسات مغربية وأطباق للمشاركة مع الكوكتيلات.",
+          "Cocina mediterránea de influencia marroquí, platos para compartir y maridajes de cócteles."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Salle et comptoir",
+          "Restaurant and bar",
+          "المطعم والبار",
+          "Comedor y barra"
+        ],
+        "text": [
+          "Restaurant et bar à cocktails de style speakeasy, décor inspiré des apothicaires.",
+          "Speakeasy-style dining room and cocktail bar with apothecary-inspired decor.",
+          "مطعم وبار كوكتيلات بطابع سبيكيزي وديكور مستوحى من محلات العطارة.",
+          "Comedor y coctelería de estilo speakeasy con decoración de botica."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Réservations",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Réservation des tables via le site; comptoir et tables hautes suivant disponibilité.",
+          "Restaurant table reservations via the website; bar seats and high tables subject to capacity.",
+          "حجز الطاولات عبر الموقع؛ مقاعد البار والطاولات العالية حسب التوفر.",
+          "Reservas de mesa en la web; barra y mesas altas según disponibilidad."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Atelier de mixologie",
+          "Mixology class",
+          "ورشة إعداد الكوكتيلات",
+          "Taller de coctelería"
+        ],
+        "text": [
+          "Initiation d’une heure à 17 h, à partir de deux participants, sur réservation.",
+          "One-hour introduction at 5 PM, minimum two participants, by reservation.",
+          "ورشة لمدة ساعة عند الخامسة مساءً لشخصين على الأقل بالحجز.",
+          "Iniciación de una hora a las 17 h, para un mínimo de dos participantes, con reserva."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Petites assiettes à partager",
+          "Sharing small plates",
+          "أطباق صغيرة للمشاركة",
+          "Platos pequeños para compartir"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Mini-burgers duo",
+              "Mini burger duo",
+              "ثنائي ميني برغر",
+              "Dúo de minihamburguesas"
+            ],
+            "description": [
+              "Deux petits burgers à partager.",
+              "Two small burgers to share.",
+              "برغران صغيران للمشاركة.",
+              "Dos hamburguesas pequeñas para compartir."
+            ]
+          },
+          {
+            "name": [
+              "Beignets de poulpe",
+              "Octopus fritters",
+              "كروكيت الأخطبوط",
+              "Buñuelos de pulpo"
+            ],
+            "description": [
+              "Bouchées de poulpe dorées.",
+              "Golden fried octopus bites.",
+              "لقيمات أخطبوط محمرة.",
+              "Bocados de pulpo fritos."
+            ]
+          },
+          {
+            "name": [
+              "Toast de bœuf chimichurri",
+              "Chimichurri beef toast",
+              "خبز محمص بلحم البقر وتشيميتشوري",
+              "Tostada de ternera al chimichurri"
+            ],
+            "description": [
+              "Pain toasté et bœuf à la sauce aux herbes.",
+              "Toast topped with beef and herb sauce.",
+              "خبز محمص ولحم بقر بصلصة الأعشاب.",
+              "Tostada con ternera y salsa de hierbas."
+            ]
+          },
+          {
+            "name": [
+              "Quinoa, avocat et gambas",
+              "Quinoa, avocado and prawns",
+              "كينوا وأفوكادو وقمرون",
+              "Quinoa, aguacate y gambas"
+            ],
+            "description": [
+              "Quinoa avec lamelles d’avocat et gambas.",
+              "Quinoa with sliced avocado and prawns.",
+              "كينوا وشرائح أفوكادو وقمرون.",
+              "Quinoa con aguacate laminado y gambas."
+            ]
+          },
+          {
+            "name": [
+              "Carpaccio de bœuf",
+              "Beef carpaccio",
+              "كارباتشيو لحم البقر",
+              "Carpaccio de ternera"
+            ],
+            "description": [
+              "Bœuf cru en fines tranches, champignons et parmesan.",
+              "Thinly sliced raw beef with mushrooms and Parmesan.",
+              "شرائح لحم بقر نيء وفطر وبارميزان.",
+              "Finas lonchas de ternera cruda, champiñones y parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Ceviche de dorade",
+              "Sea bream ceviche",
+              "سيفيتشي دوراد",
+              "Ceviche de dorada"
+            ],
+            "description": [
+              "Dorade à la mangue servie sur wonton croustillant.",
+              "Sea bream with mango on a crisp wonton.",
+              "دوراد بالمانجو على وونتون مقرمش.",
+              "Dorada con mango sobre wonton crujiente."
+            ]
+          },
+          {
+            "name": [
+              "Brie pané et poire",
+              "Breaded Brie and pear",
+              "جبن بري مقلي وإجاص",
+              "Brie empanado y pera"
+            ],
+            "description": [
+              "Fromage brie pané et poire confite.",
+              "Breaded Brie with candied pear.",
+              "جبن بري مقلي وإجاص معسل.",
+              "Brie empanado y pera confitada."
+            ]
+          },
+          {
+            "name": [
+              "Houmous de betterave",
+              "Beetroot hummus",
+              "حمص بالشمندر",
+              "Hummus de remolacha"
+            ],
+            "description": [
+              "Houmous à la betterave et feta.",
+              "Beetroot hummus with feta cheese.",
+              "حمص بالشمندر وجبن فيتا.",
+              "Hummus de remolacha con feta."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Hommage à la cuisine marocaine",
+          "Moroccan-inspired dishes",
+          "أطباق مستوحاة من المطبخ المغربي",
+          "Platos de inspiración marroquí"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tanjia croustillante",
+              "Crisp tanjia bites",
+              "لقيمات طنجية مقرمشة",
+              "Bocados crujientes de tanjia"
+            ],
+            "description": [
+              "Viande mijotée au citron confit, en bouchées dorées.",
+              "Slow-cooked meat with preserved lemon in crisp bites.",
+              "لحم مطهو ببطء بالحامض المصير في لقيمات محمرة.",
+              "Carne guisada con limón confitado en bocados crujientes."
+            ]
+          },
+          {
+            "name": [
+              "Pastilla aux fruits de mer",
+              "Seafood pastilla",
+              "بسطيلة بثمار البحر",
+              "Pastela de mariscos"
+            ],
+            "description": [
+              "Pastilla aux fruits de mer avec crème au safran.",
+              "Seafood pastry with saffron-infused cream.",
+              "بسطيلة بثمار البحر وكريمة الزعفران.",
+              "Pastela de mariscos con crema de azafrán."
+            ]
+          },
+          {
+            "name": [
+              "Cigares de poulet au gingembre",
+              "Chicken and ginger cigars",
+              "لفائف بالدجاج والزنجبيل",
+              "Cigarros de pollo y jengibre"
+            ],
+            "description": [
+              "Feuilletés roulés garnis de poulet au gingembre.",
+              "Rolled pastry with chicken and ginger filling.",
+              "لفائف مقرمشة بالدجاج والزنجبيل.",
+              "Rollitos de masa rellenos de pollo y jengibre."
+            ]
+          },
+          {
+            "name": [
+              "Taktouka et calamars",
+              "Taktouka with calamari",
+              "تكتوكة وكلمار",
+              "Taktouka con calamares"
+            ],
+            "description": [
+              "Salade de poivrons et tomates, calamars dorés.",
+              "Pepper and tomato salad with golden calamari.",
+              "سلطة فلفل وطماطم مع كلمار محمر.",
+              "Ensalada de pimientos y tomate con calamares dorados."
+            ]
+          },
+          {
+            "name": [
+              "Sandwich Marrakesh 5 AM",
+              "Marrakesh 5 AM sandwich",
+              "ساندويتش مراكش 5 صباحًا",
+              "Bocadillo Marrakesh 5 AM"
+            ],
+            "description": [
+              "Sandwich à la viande hachée, tomates et oignons.",
+              "Minced meat, tomato and onion sandwich.",
+              "ساندويتش لحم مفروم وطماطم وبصل.",
+              "Bocadillo de carne picada, tomate y cebolla."
+            ]
+          },
+          {
+            "name": [
+              "Sardines marinées",
+              "Marinated sardines",
+              "سردين متبل",
+              "Sardinas marinadas"
+            ],
+            "description": [
+              "Sardines marinées aux épices marocaines.",
+              "Sardines marinated with Moroccan spices.",
+              "سردين متبل بتوابل مغربية.",
+              "Sardinas marinadas con especias marroquíes."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Plats principaux",
+          "Main courses",
+          "أطباق رئيسية",
+          "Platos principales"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tortellonis aux champignons",
+              "Mushroom tortelloni",
+              "تورتيلوني بالفطر",
+              "Tortelloni de setas"
+            ],
+            "description": [
+              "Pâtes farcies de cèpes et champignons, émulsion de parmesan.",
+              "Pasta filled with porcini and mushrooms, Parmesan emulsion.",
+              "معكرونة محشوة بالفطر والبورسيني وصلصة بارميزان خفيفة.",
+              "Pasta rellena de boletus y setas con emulsión de parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Tigre qui pleure",
+              "Crying tiger steak",
+              "ستيك النمر الباكي",
+              "Filete tigre que llora"
+            ],
+            "description": [
+              "Filet de bœuf mariné, légumes et gratin dauphinois.",
+              "Marinated beef fillet, vegetables and potato gratin.",
+              "فيليه بقر متبل وخضر وغراتان البطاطس.",
+              "Solomillo de ternera marinado, verduras y gratinado de patatas."
+            ]
+          },
+          {
+            "name": [
+              "Poisson de l’Atlantique",
+              "Atlantic catch",
+              "سمك الأطلسي",
+              "Pescado atlántico"
+            ],
+            "description": [
+              "Poisson du jour, céleri-rave, légumes et beurre blanc.",
+              "Fish of the day, celeriac, vegetables and beurre blanc.",
+              "سمك اليوم وكرفس جذري وخضر وصلصة الزبدة البيضاء.",
+              "Pescado del día, apionabo, verduras y mantequilla blanca."
+            ]
+          },
+          {
+            "name": [
+              "Suprême de poulet marocain",
+              "Moroccan chicken supreme",
+              "صدر دجاج على الطريقة المغربية",
+              "Suprema de pollo marroquí"
+            ],
+            "description": [
+              "Poulet, citron confit, olives et pommes de terre aux herbes.",
+              "Chicken, preserved lemon, olives and herb potatoes.",
+              "دجاج وحامض مصير وزيتون وبطاطس بالأعشاب.",
+              "Pollo, limón confitado, aceitunas y patatas con hierbas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts et boissons",
+          "Desserts and drinks",
+          "حلويات ومشروبات",
+          "Postres y bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Citron trompe-l’œil",
+              "Lemon trompe-l’œil",
+              "حلوى الحامض",
+              "Limón trampantojo"
+            ],
+            "description": [
+              "Dessert signature présenté comme un citron.",
+              "Signature dessert presented in the shape of a lemon.",
+              "حلوى خاصة تقدم على شكل حامضة.",
+              "Postre de autor presentado como un limón."
+            ]
+          },
+          {
+            "name": [
+              "Bavarois chocolat-coco",
+              "Chocolate and coconut bavarois",
+              "بافاروا بالشوكولاتة وجوز الهند",
+              "Bavarois de chocolate y coco"
+            ],
+            "description": [
+              "Entremets au chocolat et noix de coco.",
+              "Chocolate and coconut cream dessert.",
+              "حلوى كريمية بالشوكولاتة وجوز الهند.",
+              "Postre cremoso de chocolate y coco."
+            ]
+          },
+          {
+            "name": [
+              "Jawhara",
+              "Jawhara",
+              "جوهرة",
+              "Jawhara"
+            ],
+            "description": [
+              "Pastilla croustillante, mousse à la vanille et fleur d’oranger.",
+              "Crisp pastilla with vanilla and orange blossom mousse.",
+              "بسطيلة مقرمشة بموس الفانيلا وزهر البرتقال.",
+              "Pastela crujiente con mousse de vainilla y azahar."
+            ]
+          },
+          {
+            "name": [
+              "Espresso Martini",
+              "Espresso martini",
+              "إسبريسو مارتيني",
+              "Espresso martini"
+            ],
+            "description": [
+              "Cocktail à base de café espresso.",
+              "Espresso-based cocktail.",
+              "كوكتيل بنكهة قهوة الإسبريسو.",
+              "Cóctel a base de espresso."
+            ]
+          },
+          {
+            "name": [
+              "Amaretto Sour",
+              "Amaretto sour",
+              "أماريتو ساور",
+              "Amaretto sour"
+            ],
+            "description": [
+              "Cocktail associant amaretto et agrumes.",
+              "Cocktail combining amaretto and citrus.",
+              "كوكتيل بالأماريتو والحمضيات.",
+              "Cóctel de amaretto y cítricos."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "napa-chapter-one": {
+    "checked": "2026-12-28",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Bar à vins et cocktails, petites assiettes",
+      "Wine and cocktail bar, small plates",
+      "بار نبيذ وكوكتيلات وأطباق صغيرة",
+      "Bar de vinos y cócteles, platos pequeños"
+    ],
+    "links": [],
+    "sources": [
+      "https://www.cntravellerme.com/story/where-chefs-eat-clarisse-jolicoeur-of-les-jardins-du-lotus-on-her-favourite-restaurants-in-marrakech",
+      "https://shoelifer.com/en/going-out/bars-restaurants-en/new-spot-in-marrakech-the-new-locations-everyone-will-be-talking-about",
+      "https://timenceguide.com/en/article/eat-drink/new-openings-marrakech-2026",
+      "https://www.info-marrakech.com/lifestyle/gueliz-ce-bar-sans-reservation-transforme-les-plantes-marocaines-en-cocktails/",
+      "https://novovibe.com/fr/morocco/marrakech/bars/napa-chapter-1",
+      "https://timenceguide.com/en/events/december-listening-sessions-napa-chapter-one-gueliz-marrakech",
+      "https://ra.co/clubs/308951"
+    ],
+    "reviewNotes": "Recent direct chef interview Dec22 and April editor visit, June opening report and late December local coverage. No direct operator menu. Reported-only examples, no current Menu schema. Earlier hours from June and April conflict with newer December Sunday events and venue listing; omit weekly hours. No unverified phone or unit number; street address corroborated.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Plats et boissons proposés en 2026",
+      "Food and drinks featured in 2026",
+      "مأكولات ومشروبات قُدّمت في 2026",
+      "Platos y bebidas ofrecidos en 2026"
+    ],
+    "visit": [
+      {
+        "label": [
+          "Bar à vins et cocktails",
+          "Wine and cocktail bar",
+          "بار نبيذ وكوكتيلات",
+          "Bar de vinos y cócteles"
+        ],
+        "text": [
+          "Comptoir Art déco, cave à vins et cocktails aux épices, herbes et agrumes marocains.",
+          "Art Deco bar, wine cellar and cocktails using Moroccan spices, herbs and citrus.",
+          "بار بطابع آرت ديكو وقبو نبيذ وكوكتيلات بالتوابل والأعشاب والحمضيات المغربية.",
+          "Barra art déco, bodega y cócteles con especias, hierbas y cítricos marroquíes."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Petites assiettes",
+          "Small plates",
+          "أطباق صغيرة",
+          "Platos pequeños"
+        ],
+        "text": [
+          "Cuisine du même groupe que Farmers, conçue pour partager autour d’un verre.",
+          "Kitchen from the Farmers team, designed for sharing over drinks.",
+          "مطبخ من فريق فارمرز بأطباق للمشاركة مع المشروبات.",
+          "Cocina del equipo de Farmers, con platos para compartir junto a una bebida."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Le comptoir",
+          "Bar seating",
+          "مقاعد البار",
+          "Barra"
+        ],
+        "text": [
+          "Service au comptoir et aux tables selon disponibilité, sans réservation annoncée.",
+          "Bar and table seating as space allows, with no reservations advertised.",
+          "مقاعد البار والطاولات حسب التوفر، دون حجز معلن.",
+          "Barra y mesas según disponibilidad, sin reserva anunciada."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Petites assiettes",
+          "Small plates",
+          "أطباق صغيرة",
+          "Platos pequeños"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Pan con tomate au canard confit",
+              "Duck confit pan con tomate",
+              "خبز بالطماطم والبط المطهو ببطء",
+              "Pan con tomate y confit de pato"
+            ],
+            "description": [
+              "Pain à la tomate garni de canard confit.",
+              "Tomato toast topped with duck confit.",
+              "خبز بالطماطم ولحم بط مطهو ببطء.",
+              "Pan con tomate cubierto de confit de pato."
+            ]
+          },
+          {
+            "name": [
+              "Sando au tartare de bœuf",
+              "Beef tartare sando",
+              "ساندو بتارتار لحم البقر",
+              "Sando de tartar de ternera"
+            ],
+            "description": [
+              "Sandwich de style japonais garni de bœuf cru assaisonné.",
+              "Japanese-style sandwich filled with seasoned raw beef.",
+              "ساندويتش ياباني بلحم بقر نيء متبل.",
+              "Sándwich japonés relleno de ternera cruda condimentada."
+            ]
+          },
+          {
+            "name": [
+              "Soupe aux raviolis",
+              "Dumpling soup",
+              "شوربة بالفطائر المحشوة",
+              "Sopa de dumplings"
+            ],
+            "description": [
+              "Bouillon accompagné de raviolis farcis.",
+              "Broth with filled dumplings.",
+              "مرق مع فطائر محشوة.",
+              "Caldo con empanadillas rellenas."
+            ]
+          },
+          {
+            "name": [
+              "Croque sando",
+              "Croque sando",
+              "كروك ساندو",
+              "Croque sando"
+            ],
+            "description": [
+              "Sandwich chaud de style sando.",
+              "Hot Japanese-style sandwich.",
+              "ساندويتش ساخن على طريقة الساندو.",
+              "Sándwich caliente al estilo sando."
+            ]
+          },
+          {
+            "name": [
+              "Bao buns",
+              "Bao buns",
+              "خبز باو",
+              "Bao buns"
+            ],
+            "description": [
+              "Petits pains asiatiques cuits à la vapeur et garnis.",
+              "Steamed Asian buns with fillings.",
+              "خبز آسيوي صغير مطهو بالبخار ومحشو.",
+              "Panecillos asiáticos cocidos al vapor y rellenos."
+            ]
+          },
+          {
+            "name": [
+              "Rock Corn",
+              "Rock Corn",
+              "روك كورن",
+              "Rock Corn"
+            ],
+            "description": [
+              "Bouchées de maïs frites en tempura.",
+              "Tempura-fried corn bites.",
+              "لقيمات ذرة مقلية بالتمبورا.",
+              "Bocados de maíz fritos en tempura."
+            ]
+          },
+          {
+            "name": [
+              "Chips au barbecue",
+              "Barbecue chips",
+              "شيبس باربيكيو",
+              "Patatas chips barbacoa"
+            ],
+            "description": [
+              "Chips de pommes de terre assaisonnées au barbecue.",
+              "Potato chips with barbecue seasoning.",
+              "شيبس بطاطس بتوابل الباربيكيو.",
+              "Patatas chips con condimento barbacoa."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Boissons",
+          "Drinks",
+          "مشروبات",
+          "Bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Cocktails aux botaniques marocaines",
+              "Moroccan botanical cocktails",
+              "كوكتيلات بأعشاب مغربية",
+              "Cócteles con botánicos marroquíes"
+            ],
+            "description": [
+              "Créations aux agrumes, épices et plantes aromatiques.",
+              "Mixed drinks with citrus, spices and aromatic herbs.",
+              "كوكتيلات بالحمضيات والتوابل والنباتات العطرية.",
+              "Cócteles con cítricos, especias y plantas aromáticas."
+            ]
+          },
+          {
+            "name": [
+              "Vins au verre et en bouteille",
+              "Wine by glass and bottle",
+              "نبيذ بالكأس والقنينة",
+              "Vino por copa y botella"
+            ],
+            "description": [
+              "Sélection de vins internationaux proposée au bar.",
+              "Selection of international wines at the bar.",
+              "تشكيلة نبيذ عالمي في البار.",
+              "Selección de vinos internacionales en la barra."
+            ]
+          },
+          {
+            "name": [
+              "Mocktails",
+              "Mocktails",
+              "كوكتيلات دون كحول",
+              "Cócteles sin alcohol"
+            ],
+            "description": [
+              "Cocktails sans alcool élaborés au bar.",
+              "Alcohol-free mixed drinks prepared at the bar.",
+              "كوكتيلات دون كحول تحضر في البار.",
+              "Cócteles sin alcohol elaborados en la barra."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

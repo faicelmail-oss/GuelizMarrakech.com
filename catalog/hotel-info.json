@@ -1935,6 +1935,24 @@
         "Buffet at Le Jardin; fee depending on booking",
         "بوفيه لو جاردان؛ رسوم حسب الحجز",
         "Bufé en Le Jardin; suplemento según reserva"
+      ],
+      "access": [
+        "4 chambres adaptées, hôtel accessible en fauteuil roulant",
+        "4 adapted rooms; wheelchair-accessible hotel",
+        "4 غرف مهيأة والفندق متاح للكراسي المتحركة",
+        "4 habitaciones adaptadas; hotel accesible en silla de ruedas"
+      ],
+      "family": [
+        "42 chambres communicantes",
+        "42 connecting rooms",
+        "42 غرفة متصلة",
+        "42 habitaciones comunicadas"
+      ],
+      "policy": [
+        "Animaux de moins de 5 kg acceptés",
+        "Pets under 5 kg permitted",
+        "الحيوانات الأليفة التي يقل وزنها عن 5 كغ مسموح بها",
+        "Se admiten mascotas de menos de 5 kg"
       ]
     }
   },
@@ -1966,10 +1984,10 @@
         "Piscinas climatizadas"
       ],
       "spa": [
-        "Spa",
-        "Spa",
-        "سبا",
-        "Spa"
+        "Ô de Roses by Cinq Mondes : hammams, saunas, massages et jacuzzi extérieur",
+        "Ô de Roses by Cinq Mondes: hammams, saunas, massage and outdoor whirlpool",
+        "سبا أو دو روز من سانك موند: حمامات وساونا وتدليك وجاكوزي خارجي",
+        "Ô de Roses by Cinq Mondes: hammames, saunas, masajes y jacuzzi exterior"
       ],
       "gym": [
         "Salle de fitness",
@@ -1996,22 +2014,28 @@
         "8 salas, acceso al Palacio de Congresos"
       ],
       "wifi": [
-        "Wi-Fi",
-        "Wi-Fi",
-        "واي فاي",
-        "Wifi"
+        "Gratuit",
+        "Free",
+        "مجاني",
+        "Gratis"
       ],
       "parking": [
-        "Parking",
-        "Parking",
-        "موقف سيارات",
-        "Aparcamiento"
+        "Parking privé, 80 places",
+        "Private parking, 80 spaces",
+        "موقف خاص يسع 80 سيارة",
+        "Aparcamiento privado de 80 plazas"
       ],
       "breakfast": [
         "Buffet ou à la carte selon formule",
         "Buffet or à la carte by offer",
         "بوفيه أو حسب القائمة وفق العرض",
         "Bufé o carta según tarifa"
+      ],
+      "food": [
+        "Saray, Jamra, Marcelona, Dahbi, Nosh et Manso Lounge",
+        "Saray, Jamra, Marcelona, Dahbi, Nosh and Manso Lounge",
+        "ساراي وجمرة ومارسيلونا وذهبي ونوش ومانسو لاونج",
+        "Saray, Jamra, Marcelona, Dahbi, Nosh y Manso Lounge"
       ]
     }
   },
