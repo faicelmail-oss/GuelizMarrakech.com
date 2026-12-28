@@ -157,7 +157,7 @@ def full_desc(d,j,s):
  # A real, complete opening sentence is preferable to a truncated keyword block.
  m=re.search(r'<p class="description">(.*?)</p>',s,re.S)
  value=html.unescape(re.sub('<[^>]+>','',m[1])) if m else ''
- if d['slug']=='bazzart-restaurant-marrakech': value=d['editorialProfile']['about'][j]
+ if d['slug']=='bazzart-restaurant-marrakech' and d.get('editorialProfile',{}).get('about'): value=d['editorialProfile']['about'][j]
  if d.get('profileReviewed') and value and not d['slug'].startswith('amandine-'):
   sentences=re.split(r'(?<=[.!?؟])\s+',value)
   chosen=''
