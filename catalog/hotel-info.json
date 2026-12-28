@@ -1806,7 +1806,11 @@
       "https://www.hivernage-hotel.com/",
       "https://www.hivernage-hotel.com/faqs/",
       "https://www.hivernage-hotel.com/hotel-spa-marrakech/",
-      "https://www.visitmarrakech.com/fr/hebergements/hivernage-hotel-spa"
+      "https://www.visitmarrakech.com/fr/hebergements/hivernage-hotel-spa",
+      "https://www.hivernage-hotel.com/chambres-suites/",
+      "https://www.hivernage-hotel.com/chambres/standard-twin/",
+      "https://www.hivernage-hotel.com/chambres/suite-deluxe/",
+      "https://www.hivernage-hotel.com/en/chambres/deluxe-suite/"
     ],
     "facts": {
       "room": [
@@ -1856,6 +1860,18 @@
         "Shuttle on request",
         "نقل عند الطلب",
         "Traslado bajo solicitud"
+      ],
+      "policy": [
+        "Animaux de moins de 5 kg acceptés",
+        "Pets under 5 kg permitted",
+        "الحيوانات الأليفة أقل من 5 كغ مسموح بها",
+        "Se admiten mascotas de menos de 5 kg"
+      ],
+      "wifi": [
+        "Gratuit en chambre",
+        "Free in-room Wi-Fi",
+        "واي فاي مجاني في الغرف",
+        "Wifi gratuito en habitación"
       ]
     }
   },
@@ -1866,7 +1882,9 @@
       "https://www.nobuhotels.com/marrakech/stay/amenities/",
       "https://www.nobuhotels.com/marrakech/explore/faq/",
       "https://www.visitmarrakech.com/en/stays/nobu-hotel",
-      "https://www.hilton.com/en/hotels/raknmlx-nobu-hotel-marrakech/hotel-location/"
+      "https://www.hilton.com/en/hotels/raknmlx-nobu-hotel-marrakech/hotel-location/",
+      "https://www.nobuhotels.com/marrakech/",
+      "https://www.hilton.com/en/hotels/raknmlx-nobu-hotel-marrakech/hotel-info/"
     ],
     "facts": {
       "room": [
@@ -1916,6 +1934,24 @@
         "Airport transfer for a fee",
         "نقل المطار مقابل رسوم",
         "Traslado al aeropuerto de pago"
+      ],
+      "policy": [
+        "Animaux de petite taille acceptés; conditions selon réservation",
+        "Small pets permitted; booking terms apply",
+        "الحيوانات الأليفة صغيرة الحجم مسموح بها حسب شروط الحجز",
+        "Mascotas pequeñas admitidas según condiciones de reserva"
+      ],
+      "breakfast": [
+        "Buffet selon formule de séjour",
+        "Buffet depending on stay package",
+        "بوفيه حسب صيغة الإقامة",
+        "Bufé según modalidad de estancia"
+      ],
+      "family": [
+        "Suites communicantes pour quatre personnes selon catégorie",
+        "Interconnecting suites for four guests depending on category",
+        "أجنحة متصلة لأربعة أشخاص حسب الفئة",
+        "Suites comunicadas para cuatro personas según categoría"
       ]
     }
   },
@@ -2185,7 +2221,8 @@
       "https://longueviehotels.com/fr/hebergement",
       "https://longueviehotels.com/fr/services-2",
       "https://longueviehotels.com/",
-      "https://documentationjuridiquemarocaine.gov.ma/ar/bo-en-ligne/view/11758#page=125"
+      "https://documentationjuridiquemarocaine.gov.ma/ar/bo-en-ligne/view/11758#page=125",
+      "https://longueviehotels.com/wp-content/uploads/2025/03/LVH_Welcome_Letter_02_2025.pdf"
     ],
     "facts": {
       "room": [
@@ -2219,16 +2256,34 @@
         "Dos salas de 300 y 120 m²"
       ],
       "wifi": [
-        "Wi-Fi",
-        "Wi-Fi",
-        "واي فاي",
-        "Wifi"
+        "Internet haut débit gratuit",
+        "Free high-speed internet",
+        "إنترنت عالي السرعة مجاني",
+        "Internet de alta velocidad gratuito"
       ],
       "breakfast": [
         "Buffet, horaires variables semaine/week-end",
         "Buffet, weekday/weekend hours differ",
         "بوفيه بمواعيد مختلفة بين الأسبوع ونهايته",
         "Bufé, horario variable entre semana y fin de semana"
+      ],
+      "clock": [
+        "15:00 / 12:00",
+        "3 PM / noon",
+        "15:00 / 12:00",
+        "15:00 / 12:00"
+      ],
+      "family": [
+        "Chambres communicantes, deux balcons et salles de bains séparés",
+        "Connecting rooms with separate balconies and bathrooms",
+        "غرف متصلة بشرفات وحمامات منفصلة",
+        "Habitaciones comunicadas con balcones y baños separados"
+      ],
+      "bath": [
+        "Douche à l’italienne dans les chambres publiées",
+        "Walk-in shower in published room categories",
+        "دش مفتوح في فئات الغرف المنشورة",
+        "Ducha a ras de suelo en las categorías publicadas"
       ]
     }
   },

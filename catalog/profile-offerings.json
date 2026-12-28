@@ -3479,6 +3479,398 @@
           ]
         }
       ]
+    },
+    "nobu-hotel-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.nobuhotels.com/marrakech/",
+      "sources": [
+        "https://www.nobuhotels.com/marrakech/",
+        "https://www.nobuhotels.com/marrakech/explore/faq/",
+        "https://www.hilton.com/en/hotels/raknmlx-nobu-hotel-marrakech/hotel-info/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/deluxe-junior-family-suite/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/deluxe-junior-suites/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/deluxe-one-bedroom-family-suite/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/deluxe-one-bedroom-suites/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/junior-family-suite/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/junior-suites/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/nobu-penthouse-suite/",
+        "https://www.nobuhotels.com/marrakech/stay/rooms-suites/studio-suites/"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "petsAllowed": true
+      },
+      "rooms": [
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "m2": 46,
+          "guests": 2,
+          "detail": [
+            "Coin salon et vue Atlas ou Koutoubia.",
+            "Sitting area with Atlas or Koutoubia views.",
+            "ركن للجلوس وإطلالة الأطلس أو الكتبية.",
+            "Zona de estar con vistas al Atlas o la Kutubía."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior Deluxe",
+            "Deluxe Junior Suite",
+            "جناح جونيور ديلوكس",
+            "Suite Junior Deluxe"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 60,
+          "guests": 2,
+          "detail": [
+            "Grand salon vitré, deux salles de bains, vue Atlas ou Koutoubia.",
+            "Spacious lounge with floor-to-ceiling windows, two bathrooms, Atlas or Koutoubia views.",
+            "صالون كبير بنوافذ ممتدة وحمامان وإطلالة الأطلس أو الكتبية.",
+            "Salón amplio con ventanales, dos baños y vistas al Atlas o la Kutubía."
+          ]
+        },
+        {
+          "name": [
+            "Suite Deluxe, une chambre",
+            "Deluxe one-bedroom suite",
+            "جناح ديلوكس بغرفة نوم",
+            "Suite Deluxe de un dormitorio"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 80,
+          "guests": 2,
+          "detail": [
+            "Salon séparé, véranda privative, baignoire et douche de pluie.",
+            "Separate living room, private veranda, soaking tub and rainfall shower.",
+            "صالون منفصل وشرفة خاصة وحوض استحمام ودش مطري.",
+            "Salón independiente, veranda privada, bañera y ducha de lluvia."
+          ]
+        },
+        {
+          "name": [
+            "Suite Studio",
+            "Studio Suite",
+            "جناح ستوديو",
+            "Suite Estudio"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 110,
+          "guests": 2,
+          "detail": [
+            "Salon séparé, véranda privée, vue jardins et remparts.",
+            "Separate living room, private veranda, garden and rampart views.",
+            "صالون منفصل وشرفة خاصة وإطلالة الحدائق والأسوار.",
+            "Salón independiente, veranda privada y vistas a jardines y murallas."
+          ]
+        },
+        {
+          "name": [
+            "Nobu Penthouse",
+            "Nobu Penthouse Suite",
+            "جناح نوبو بنتهاوس",
+            "Suite Ático Nobu"
+          ],
+          "beds": [
+            "2 lits king-size",
+            "2 king-size beds",
+            "سريران كينغ",
+            "2 camas king size"
+          ],
+          "m2": 220,
+          "detail": [
+            "Deux chambres, deux salons, salle à manger, bar et grande véranda.",
+            "Two bedrooms, two lounges, dining room, bar and wraparound veranda.",
+            "غرفتا نوم وصالونان وغرفة طعام وبار وشرفة محيطة.",
+            "Dos dormitorios, dos salones, comedor, barra y terraza envolvente."
+          ]
+        },
+        {
+          "name": [
+            "Suite familiale Junior",
+            "Junior Family Suite",
+            "جناح جونيور عائلي",
+            "Suite Junior familiar"
+          ],
+          "m2": 92,
+          "guests": 4,
+          "detail": [
+            "Deux suites communicantes.",
+            "Two interconnected suites.",
+            "جناحان متصلان.",
+            "Dos suites comunicadas."
+          ],
+          "bundle": true
+        },
+        {
+          "name": [
+            "Suite familiale Junior Deluxe",
+            "Deluxe Junior Family Suite",
+            "جناح جونيور ديلوكس عائلي",
+            "Suite Junior Deluxe familiar"
+          ],
+          "m2": 106,
+          "guests": 4,
+          "detail": [
+            "Deux suites communicantes pour 2 adultes et 2 enfants.",
+            "Two interconnected suites for 2 adults and 2 children.",
+            "جناحان متصلان لبالغين وطفلين.",
+            "Dos suites comunicadas para 2 adultos y 2 niños."
+          ],
+          "bundle": true
+        },
+        {
+          "name": [
+            "Suite familiale Deluxe, une chambre et Junior",
+            "Deluxe one-bedroom family suite",
+            "جناح ديلوكس عائلي متصل بجونيور",
+            "Suite familiar Deluxe de un dormitorio"
+          ],
+          "m2": 126,
+          "guests": 4,
+          "detail": [
+            "Suite Deluxe et Junior communicantes pour 2 adultes et 2 enfants.",
+            "Connecting Deluxe and Junior suites for 2 adults and 2 children.",
+            "جناح ديلوكس وجونيور متصلان لبالغين وطفلين.",
+            "Suites Deluxe y Junior comunicadas para 2 adultos y 2 niños."
+          ],
+          "bundle": true
+        }
+      ]
+    },
+    "hivernage-hotel-spa": {
+      "kind": "hotel",
+      "url": "https://www.hivernage-hotel.com/chambres-suites/",
+      "sources": [
+        "https://www.hivernage-hotel.com/chambres-suites/",
+        "https://www.hivernage-hotel.com/faqs/",
+        "https://www.hivernage-hotel.com/chambres/chambre-standard/",
+        "https://www.hivernage-hotel.com/chambres/chambre-superieure/",
+        "https://www.hivernage-hotel.com/chambres/standard-twin/",
+        "https://www.hivernage-hotel.com/chambres/suite-deluxe/",
+        "https://www.hivernage-hotel.com/en/chambres/deluxe-suite/"
+      ],
+      "stay": {
+        "petsAllowed": true
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior double room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 32,
+          "detail": [
+            "Vue Koutoubia ou Atlas, salle de bains privative.",
+            "Koutoubia or Atlas views, private bathroom.",
+            "إطلالة الكتبية أو الأطلس وحمام خاص.",
+            "Vistas a la Kutubía o el Atlas, baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre supérieure lits jumeaux",
+            "Superior twin room",
+            "غرفة سوبيريور بسريرين فرديين",
+            "Habitación superior con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 32,
+          "m2From": true,
+          "detail": [
+            "Vue Koutoubia et Atlas.",
+            "Koutoubia and Atlas views.",
+            "إطلالة الكتبية والأطلس.",
+            "Vistas a la Kutubía y el Atlas."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double Deluxe",
+            "Deluxe double room",
+            "غرفة مزدوجة ديلوكس",
+            "Habitación doble Deluxe"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 35,
+          "detail": [
+            "Terrasse, balcon ou coin salon; vue Atlas ou piscine.",
+            "Terrace, balcony or sitting area; Atlas or pool view.",
+            "تراس أو شرفة أو ركن للجلوس؛ إطلالة الأطلس أو المسبح.",
+            "Terraza, balcón o zona de estar; vistas al Atlas o piscina."
+          ]
+        },
+        {
+          "name": [
+            "Suite Deluxe",
+            "Deluxe Suite",
+            "جناح ديلوكس",
+            "Suite Deluxe"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "detail": [
+            "Salon séparé, sauna, baignoire balnéo et cheminée, vue Koutoubia et Atlas.",
+            "Separate sitting area, sauna, spa tub and fireplace; Koutoubia and Atlas views.",
+            "صالون منفصل وساونا وحوض استحمام مساج ومدفأة؛ إطلالة الكتبية والأطلس.",
+            "Salón independiente, sauna, bañera de hidromasaje y chimenea; vistas a la Kutubía y el Atlas."
+          ]
+        }
+      ]
+    },
+    "longue-vie-hotels-marrakech": {
+      "kind": "hotel",
+      "url": "https://longueviehotels.com/fr/hebergement",
+      "sources": [
+        "https://longueviehotels.com/fr/hebergement",
+        "https://longueviehotels.com/fr/services-2",
+        "https://longueviehotels.com/wp-content/uploads/2025/03/LVH_Welcome_Letter_02_2025.pdf"
+      ],
+      "stay": {
+        "rooms": 90,
+        "checkin": "15:00:00",
+        "checkout": "12:00:00"
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre classique",
+            "Classic room",
+            "غرفة كلاسيكية",
+            "Habitación clásica"
+          ],
+          "m2": 25,
+          "detail": [
+            "Vue jardin, sans balcon, douche à l’italienne.",
+            "Garden view, no balcony, walk-in shower.",
+            "إطلالة الحديقة دون شرفة ودش واسع.",
+            "Vistas al jardín, sin balcón, ducha a ras de suelo."
+          ]
+        },
+        {
+          "name": [
+            "Chambre confort",
+            "Comfort room",
+            "غرفة كومفورت",
+            "Habitación confort"
+          ],
+          "m2": 28,
+          "detail": [
+            "Grand balcon, vue jardin ou entrée.",
+            "Large balcony, garden or entrance view.",
+            "شرفة كبيرة وإطلالة الحديقة أو المدخل.",
+            "Balcón amplio con vistas al jardín o la entrada."
+          ]
+        },
+        {
+          "name": [
+            "Chambre supérieure",
+            "Superior room",
+            "غرفة سوبيريور",
+            "Habitación superior"
+          ],
+          "m2": 31,
+          "detail": [
+            "Grand balcon, vue jardin ou entrée, mobilier en noyer.",
+            "Large balcony, garden or entrance view, walnut furnishings.",
+            "شرفة كبيرة وإطلالة الحديقة أو المدخل وأثاث من الجوز.",
+            "Balcón amplio, vistas al jardín o entrada y mobiliario de nogal."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "m2": 31,
+          "detail": [
+            "Vue Guéliz, douche à l’italienne.",
+            "Guéliz view and walk-in shower.",
+            "إطلالة جليز ودش واسع.",
+            "Vistas a Guéliz y ducha a ras de suelo."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige",
+            "Prestige Suite",
+            "جناح بريستيج",
+            "Suite Prestige"
+          ],
+          "m2": 53,
+          "detail": [
+            "Grande terrasse, coin salon, canapé et machine Nespresso.",
+            "Large terrace, sitting area with sofa, Nespresso machine.",
+            "تراس كبير وركن للجلوس بأريكة وماكينة نسبرسو.",
+            "Terraza amplia, zona de estar con sofá y cafetera Nespresso."
+          ]
+        },
+        {
+          "name": [
+            "Chambres communicantes",
+            "Interconnecting rooms",
+            "غرف متصلة",
+            "Habitaciones comunicadas"
+          ],
+          "detail": [
+            "Deux chambres doubles, chacune avec balcon et salle de bains privés.",
+            "Two double rooms, each with a private balcony and bathroom.",
+            "غرفتان مزدوجتان لكل منهما شرفة وحمام خاصان.",
+            "Dos habitaciones dobles, cada una con balcón y baño privados."
+          ],
+          "bundle": true
+        }
+      ]
     }
   }
 }
