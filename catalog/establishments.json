@@ -19228,7 +19228,6 @@
     "phone": "+212 666 50 80 91",
     "email": "contact@redcitysushi.ma",
     "instagram": "https://www.instagram.com/redcitysushi/",
-    "menu": "https://www.redcitysushi.com/carte",
     "discoveryCuisines": [
       "japanese"
     ],
@@ -19236,7 +19235,8 @@
       "vegetarian",
       "reservation",
       "lunch",
-      "dinner"
+      "dinner",
+      "terrace"
     ],
     "closedDays": [
       "Monday"
@@ -19244,102 +19244,152 @@
     "hours": "Tuesday 12:00-15:00, Tuesday 19:00-23:30, Wednesday 12:00-15:00, Wednesday 19:00-23:30, Thursday 12:00-15:00, Thursday 19:00-23:30, Friday 12:00-15:00, Friday 19:00-23:30, Saturday 12:00-15:00, Saturday 19:00-23:30, Sunday 12:00-15:00, Sunday 19:00-23:30",
     "officialHours": true,
     "profileServices": [
-      "Sushis et chirashis • Entrées et soupes asiatiques • Options végétariennes • Déjeuner et dîner • Réservation",
-      "Sushi and chirashi • Asian appetisers and soups • Vegetarian options • Lunch and dinner • Reservations",
-      "سوشي وشيراشي • مقبلات وحساء آسيوي • خيارات نباتية • غداء وعشاء • حجز",
-      "Sushi y chirashi • Entrantes y sopas asiáticas • Opciones vegetarianas • Almuerzo y cena • Reservas"
+      "Sushis et chirashis • Soupe et wok • Déjeuner et dîner • Terrasse • Réservation et livraison",
+      "Sushi and chirashi • Soups and wok dishes • Lunch and dinner • Terrace • Reservations and delivery",
+      "سوشي وشيراشي • حساء وووك • غداء وعشاء • تراس • حجز وتوصيل",
+      "Sushi y chirashi • Sopas y wok • Almuerzo y cena • Terraza • Reservas y entrega"
     ],
     "decisionFacts": [
       [
-        "La carte en ligne affiche, par exemple, edamame 40 MAD, nems thaïs aux légumes (3 pièces) 35 MAD, soupe miso végétarienne 40 MAD et chirashi au saumon 95 MAD. Les prix peuvent évoluer.",
-        "Les recettes végétariennes sont identifiées sur la carte des nems et des soupes. Les chirashis comprennent notamment saumon, thon ou gambas-avocat-mangue ; vérifier les ingrédients et allergènes avant de commander.",
-        "Les réservations en ligne indiquent un service du mardi au dimanche de 12h à 15h puis de 19h à 23h30. Fermé le lundi ; le formulaire accepte jusqu’à huit personnes et exige une confirmation de l’équipe.",
-        "L’établissement se situe au magasin 12 de la résidence Eden Parc 7, rue Sourya, derrière le centre commercial Carré Eden. Pour un groupe plus important, contacter directement le restaurant."
+        "Du mardi au dimanche de midi à 15 h et de 19 h à 23 h 30 ; fermé le lundi.",
+        "Sushis, sashimis et bols de riz ; entrées, soupes asiatiques et plats au wok.",
+        "Le formulaire de réservation permet de choisir salle ou terrasse, selon disponibilité.",
+        "Demandes en ligne jusqu’à huit convives, confirmées par le restaurant ; +212 666 50 80 91.",
+        "Commande de plats pour livraison, bentos et assortiments de sushis à partager.",
+        "Eden Parc 7, magasin 12, rue Souraya ; contact@redcitysushi.ma."
       ],
       [
-        "Published menu examples include edamame MAD 40, Thai vegetable spring rolls (three pieces) MAD 35, vegetarian miso soup MAD 40 and salmon chirashi MAD 95. Prices may change.",
-        "Vegetarian recipes are identified among spring rolls and soups. Chirashi options include salmon, tuna or shrimp-avocado-mango; check ingredients and allergens before ordering.",
-        "Online reservations list lunch Tuesday–Sunday 12:00–15:00 and dinner 19:00–23:30. Closed Monday; online requests are available for up to eight guests and require confirmation by the team.",
-        "The restaurant is in shop 12 of Eden Parc 7 on Rue Sourya, behind Carré Eden. For larger groups contact the restaurant directly."
+        "Tuesday–Sunday noon–3 PM and 7–11:30 PM; closed Monday.",
+        "Sushi, sashimi and rice bowls; Asian starters, soups and wok dishes.",
+        "The reservation form offers indoor or terrace seating preferences, subject to availability.",
+        "Online requests for up to eight guests, confirmed by the restaurant; +212 666 50 80 91.",
+        "Food delivery, bento meals and sushi platters for sharing.",
+        "Eden Parc 7, Unit 12, Rue Souraya; contact@redcitysushi.ma."
       ],
       [
-        "من الأسعار المعروضة في القائمة الإلكترونية: إدامامي 40 درهماً، ثلاث لفائف تايلاندية بالخضر 35 درهماً، حساء ميسو نباتي 40 درهماً وشيراشي السلمون 95 درهماً. وقد تتغير الأسعار.",
-        "تشير القائمة إلى وصفات نباتية في اللفائف والحساء. وتشمل خيارات الشيراشي السلمون والتونة أو الروبيان والأفوكادو والمانجو؛ تحقق من المكونات ومسببات الحساسية قبل الطلب.",
-        "تحدد صفحة الحجز الخدمة من الثلاثاء إلى الأحد من 12:00 إلى 15:00 ثم من 19:00 إلى 23:30، مغلق الاثنين. يقبل النموذج الإلكتروني طلبات لما يصل إلى ثمانية أشخاص ويستلزم تأكيد الفريق.",
-        "يقع المطعم في المحل 12 بإقامة إيدن بارك 7، زنقة سوريا خلف كاري إيدن. للمجموعات الأكبر اتصل بالمطعم مباشرة."
+        "من الثلاثاء إلى الأحد من 12:00 إلى 15:00 ومن 19:00 إلى 23:30؛ مغلق الإثنين.",
+        "سوشي وساشيمي وأطباق أرز؛ مقبلات وحساء آسيوي وأطباق الووك.",
+        "تتيح استمارة الحجز اختيار القاعة أو التراس حسب التوفر.",
+        "طلبات الحجز عبر الموقع حتى ثمانية أشخاص، بتأكيد من المطعم؛ +212 666 50 80 91.",
+        "طلب وجبات للتوصيل وصناديق بنتو وتشكيلات سوشي للمشاركة.",
+        "إيدن بارك 7، المحل 12، زنقة سوريا؛ contact@redcitysushi.ma."
       ],
       [
-        "La carta publicada indica, entre otros ejemplos, edamame a 40 MAD, rollitos tailandeses de verduras (tres piezas) a 35 MAD, sopa miso vegetariana a 40 MAD y chirashi de salmón a 95 MAD. Los precios pueden cambiar.",
-        "Hay recetas vegetarianas identificadas entre los rollitos y las sopas. Los chirashi incluyen salmón, atún o gambas con aguacate y mango; consultar ingredientes y alérgenos antes de pedir.",
-        "La reserva digital indica almuerzo de martes a domingo de 12:00 a 15:00 y cena de 19:00 a 23:30. Cierra los lunes; admite solicitudes de hasta ocho personas y requiere confirmación del equipo.",
-        "El restaurante está en el local 12 de Eden Parc 7, calle Sourya, detrás de Carré Eden. Para grupos mayores, contactar directamente."
+        "De martes a domingo de 12:00 a 15:00 y de 19:00 a 23:30; cerrado el lunes.",
+        "Sushi, sashimi y boles de arroz; entrantes, sopas asiáticas y platos al wok.",
+        "El formulario de reserva permite indicar preferencia por salón o terraza, según disponibilidad.",
+        "Solicitudes en línea para hasta ocho personas, confirmadas por el restaurante; +212 666 50 80 91.",
+        "Entrega de platos, comidas bento y surtidos de sushi para compartir.",
+        "Eden Parc 7, local 12, rue Souraya; contact@redcitysushi.ma."
       ]
     ],
-    "profileReviewed": "2026-12-27",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
-      "Red City Sushi se trouve au local 12 d’Eden Parc 7, rue Sourya, derrière Carré Eden. Le restaurant associe des préparations japonaises, des soupes…",
-      "Red City Sushi is located in shop 12 of Eden Parc 7 on Rue Sourya behind Carré Eden. The restaurant combines Japanese dishes with Thai- and…",
-      "ريد سيتي سوشي في المحل 12 بإيدن بارك 7 بزنقة سوريا خلف كاري إيدن. يجمع المطعم بين أطباق يابانية وشوربات مستوحاة من المطبخ التايلاندي والصيني وأوعية الأرز،…",
-      "Red City Sushi está en el local 12 de Eden Parc 7, rue Sourya, detrás de Carré Eden. Combina platos japoneses, sopas de inspiración tailandesa y china y…"
+      "Au local 12 d’Eden Parc 7, derrière Carré Eden, Red City Sushi associe cuisine japonaise et inspirations asiatiques : sushis, sashimis et bols de riz,…",
+      "At Unit 12, Eden Parc 7 behind Carré Eden, Red City Sushi combines Japanese and other Asian cooking: sushi, sashimi and rice bowls, soups, rolls and wok…",
+      "في المحل 12 بإيدن بارك 7 خلف كاري إيدن، يقدم ريد سيتي سوشي أطباقا يابانية وآسيوية تشمل السوشي والساشيمي وأطباق الأرز والحساء والنيم والووك، للغداء…",
+      "En el local 12 de Eden Parc 7, detrás de Carré Eden, Red City Sushi combina cocina japonesa y otras influencias asiáticas: sushi, sashimi, boles de…"
     ],
     "reference": "https://www.redcitysushi.com/carte",
     "editorialProfile": {
       "about": [
-        "Red City Sushi se trouve au local 12 d’Eden Parc 7, rue Sourya, derrière Carré Eden. Le restaurant associe des préparations japonaises, des soupes d’inspiration thaïlandaise et chinoise et des bols de riz garnis, avec un service distinct le midi et le soir.",
-        "Red City Sushi is located in shop 12 of Eden Parc 7 on Rue Sourya behind Carré Eden. The restaurant combines Japanese dishes with Thai- and Chinese-inspired soups and rice bowls, with separate lunch and dinner service.",
-        "ريد سيتي سوشي في المحل 12 بإيدن بارك 7 بزنقة سوريا خلف كاري إيدن. يجمع المطعم بين أطباق يابانية وشوربات مستوحاة من المطبخ التايلاندي والصيني وأوعية الأرز، مع خدمتين للغداء والعشاء.",
-        "Red City Sushi está en el local 12 de Eden Parc 7, rue Sourya, detrás de Carré Eden. Combina platos japoneses, sopas de inspiración tailandesa y china y boles de arroz, con servicio separado de almuerzo y cena."
+        "Au local 12 d’Eden Parc 7, derrière Carré Eden, Red City Sushi associe cuisine japonaise et inspirations asiatiques : sushis, sashimis et bols de riz, soupes, nems et plats au wok. Le restaurant reçoit pour le déjeuner et le dîner, en salle ou en terrasse.",
+        "At Unit 12, Eden Parc 7 behind Carré Eden, Red City Sushi combines Japanese and other Asian cooking: sushi, sashimi and rice bowls, soups, rolls and wok dishes. The restaurant serves lunch and dinner, with indoor and terrace seating.",
+        "في المحل 12 بإيدن بارك 7 خلف كاري إيدن، يقدم ريد سيتي سوشي أطباقا يابانية وآسيوية تشمل السوشي والساشيمي وأطباق الأرز والحساء والنيم والووك، للغداء والعشاء داخل القاعة وفي التراس.",
+        "En el local 12 de Eden Parc 7, detrás de Carré Eden, Red City Sushi combina cocina japonesa y otras influencias asiáticas: sushi, sashimi, boles de arroz, sopas, rollitos y platos al wok. Sirve almuerzo y cena en salón o terraza."
       ],
       "sections": [
         {
           "title": [
-            "Cuisine et réservation",
-            "Cuisine and reservations",
-            "المطبخ والحجز",
-            "Cocina y reservas"
+            "Informations pratiques",
+            "Practical information",
+            "معلومات عملية",
+            "Información práctica"
           ],
-          "layout": "articles",
+          "layout": "facts",
           "rows": [
             {
               "title": [
-                "Entrées et soupes",
-                "Starters and soups",
-                "المقبلات والشوربات",
-                "Entrantes y sopas"
+                "Horaires",
+                "Hours",
+                "ساعات العمل",
+                "Horario"
               ],
               "text": [
-                "Les entrées comprennent edamame, algues wakame, nems et rouleaux de printemps. La soupe miso au tofu, le tom yum parfumé à la citronnelle et les soupes aux vermicelles sont proposés dans plusieurs versions, dont certaines végétariennes.",
-                "Starters include edamame, wakame seaweed, spring rolls and nems. Miso soup with tofu, lemongrass-scented tom yum and vermicelli soups come in several versions, including some vegetarian choices.",
-                "تشمل المقبلات الإدامامي وطحالب الواكامي والنيم ولفائف الربيع. وتتوافر شوربة الميسو بالتوفو والتوم يام بعشبة الليمون وشوربات الشعيرية بنسخ متعددة منها نباتية.",
-                "Los entrantes incluyen edamame, alga wakame, nems y rollitos de primavera. La sopa de miso con tofu, el tom yum con citronela y las sopas de fideos se ofrecen en distintas versiones, algunas vegetarianas."
+                "Du mardi au dimanche de midi à 15 h et de 19 h à 23 h 30 ; fermé le lundi.",
+                "Tuesday–Sunday noon–3 PM and 7–11:30 PM; closed Monday.",
+                "من الثلاثاء إلى الأحد من 12:00 إلى 15:00 ومن 19:00 إلى 23:30؛ مغلق الإثنين.",
+                "De martes a domingo de 12:00 a 15:00 y de 19:00 a 23:30; cerrado el lunes."
               ]
             },
             {
               "title": [
-                "Chirashi et variantes",
-                "Chirashi and variations",
-                "الشيراشي وخياراته",
-                "Chirashi y variantes"
+                "Cuisine",
+                "Cuisine and meals",
+                "المطبخ والوجبات",
+                "Cocina y comidas"
               ],
               "text": [
-                "Les chirashi sont des bols de riz garnis, par exemple de saumon, de thon ou de crevettes associées à l’avocat et à la mangue. Des variantes végétariennes de rouleaux et de soupes figurent sur la carte, à confirmer en cas d’allergie.",
-                "Chirashi are rice bowls topped, for example, with salmon, tuna or shrimp with avocado and mango. Vegetarian rolls and soups are identified on the menu; confirm ingredients when dealing with an allergy.",
-                "الشيراشي أوعية أرز تزين مثلًا بالسلمون أو التونة أو الروبيان مع الأفوكادو والمانجو. تشير القائمة إلى لفائف وشوربات نباتية؛ تحقق من المكونات في حالة الحساسية.",
-                "El chirashi es un bol de arroz con ingredientes como salmón, atún o gambas con aguacate y mango. La carta identifica rollitos y sopas vegetarianos; confirme ingredientes si hay alergias."
+                "Sushis, sashimis et bols de riz ; entrées, soupes asiatiques et plats au wok.",
+                "Sushi, sashimi and rice bowls; Asian starters, soups and wok dishes.",
+                "سوشي وساشيمي وأطباق أرز؛ مقبلات وحساء آسيوي وأطباق الووك.",
+                "Sushi, sashimi y boles de arroz; entrantes, sopas asiáticas y platos al wok."
               ]
             },
             {
               "title": [
-                "Horaires et groupes",
-                "Hours and groups",
-                "التوقيت والمجموعات",
-                "Horario y grupos"
+                "Salle et terrasse",
+                "Indoor and outdoor seating",
+                "القاعة والتراس",
+                "Salón y terraza"
               ],
               "text": [
-                "La réservation officielle indique du mardi au dimanche de 12 h à 15 h et de 19 h à 23 h 30 ; fermé le lundi. Les demandes en ligne sont limitées à huit personnes et doivent être confirmées par le restaurant. Pour un groupe plus nombreux, contactez directement l’équipe.",
-                "The official reservation page lists Tuesday–Sunday noon–3 PM and 7–11:30 PM; closed Monday. Online requests are limited to eight guests and need restaurant confirmation. Contact the team for larger parties.",
-                "تذكر صفحة الحجز الرسمية من الثلاثاء إلى الأحد 12:00–15:00 و19:00–23:30، والإغلاق الاثنين. تقتصر الطلبات عبر الإنترنت على ثمانية أشخاص وتتطلب تأكيد المطعم. تواصل مع الفريق للمجموعات الأكبر.",
-                "La página oficial de reservas indica martes a domingo, 12:00–15:00 y 19:00–23:30; cerrado lunes. Las solicitudes en línea se limitan a ocho personas y requieren confirmación del restaurante. Contacte con el equipo para grupos mayores."
+                "Le formulaire de réservation permet de choisir salle ou terrasse, selon disponibilité.",
+                "The reservation form offers indoor or terrace seating preferences, subject to availability.",
+                "تتيح استمارة الحجز اختيار القاعة أو التراس حسب التوفر.",
+                "El formulario de reserva permite indicar preferencia por salón o terraza, según disponibilidad."
+              ]
+            },
+            {
+              "title": [
+                "Réservation",
+                "Reservations",
+                "الحجز",
+                "Reservas"
+              ],
+              "text": [
+                "Demandes en ligne jusqu’à huit convives, confirmées par le restaurant ; +212 666 50 80 91.",
+                "Online requests for up to eight guests, confirmed by the restaurant; +212 666 50 80 91.",
+                "طلبات الحجز عبر الموقع حتى ثمانية أشخاص، بتأكيد من المطعم؛ +212 666 50 80 91.",
+                "Solicitudes en línea para hasta ocho personas, confirmadas por el restaurante; +212 666 50 80 91."
+              ]
+            },
+            {
+              "title": [
+                "Livraison et assortiments",
+                "Delivery and sharing platters",
+                "التوصيل وتشكيلات السوشي",
+                "Entrega y surtidos para compartir"
+              ],
+              "text": [
+                "Commande de plats pour livraison, bentos et assortiments de sushis à partager.",
+                "Food delivery, bento meals and sushi platters for sharing.",
+                "طلب وجبات للتوصيل وصناديق بنتو وتشكيلات سوشي للمشاركة.",
+                "Entrega de platos, comidas bento y surtidos de sushi para compartir."
+              ]
+            },
+            {
+              "title": [
+                "Adresse et contact",
+                "Location and contact",
+                "العنوان والاتصال",
+                "Dirección y contacto"
+              ],
+              "text": [
+                "Eden Parc 7, magasin 12, rue Souraya ; contact@redcitysushi.ma.",
+                "Eden Parc 7, Unit 12, Rue Souraya; contact@redcitysushi.ma.",
+                "إيدن بارك 7، المحل 12، زنقة سوريا؛ contact@redcitysushi.ma.",
+                "Eden Parc 7, local 12, rue Souraya; contact@redcitysushi.ma."
               ]
             }
           ]
@@ -19347,10 +19397,10 @@
       ]
     },
     "profileDescriptions": [
-      "Red City Sushi se trouve au local 12 d’Eden Parc 7, rue Sourya, derrière Carré Eden. Le restaurant associe des préparations japonaises, des soupes d’inspiration thaïlandaise et chinoise et des bols de riz garnis, avec un service distinct le midi et le soir.",
-      "Red City Sushi is located in shop 12 of Eden Parc 7 on Rue Sourya behind Carré Eden. The restaurant combines Japanese dishes with Thai- and Chinese-inspired soups and rice bowls, with separate lunch and dinner service.",
-      "ريد سيتي سوشي في المحل 12 بإيدن بارك 7 بزنقة سوريا خلف كاري إيدن. يجمع المطعم بين أطباق يابانية وشوربات مستوحاة من المطبخ التايلاندي والصيني وأوعية الأرز، مع خدمتين للغداء والعشاء.",
-      "Red City Sushi está en el local 12 de Eden Parc 7, rue Sourya, detrás de Carré Eden. Combina platos japoneses, sopas de inspiración tailandesa y china y boles de arroz, con servicio separado de almuerzo y cena."
+      "Au local 12 d’Eden Parc 7, derrière Carré Eden, Red City Sushi associe cuisine japonaise et inspirations asiatiques : sushis, sashimis et bols de riz, soupes, nems et plats au wok. Le restaurant reçoit pour le déjeuner et le dîner, en salle ou en terrasse.",
+      "At Unit 12, Eden Parc 7 behind Carré Eden, Red City Sushi combines Japanese and other Asian cooking: sushi, sashimi and rice bowls, soups, rolls and wok dishes. The restaurant serves lunch and dinner, with indoor and terrace seating.",
+      "في المحل 12 بإيدن بارك 7 خلف كاري إيدن، يقدم ريد سيتي سوشي أطباقا يابانية وآسيوية تشمل السوشي والساشيمي وأطباق الأرز والحساء والنيم والووك، للغداء والعشاء داخل القاعة وفي التراس.",
+      "En el local 12 de Eden Parc 7, detrás de Carré Eden, Red City Sushi combina cocina japonesa y otras influencias asiáticas: sushi, sashimi, boles de arroz, sopas, rollitos y platos al wok. Sirve almuerzo y cena en salón o terraza."
     ]
   },
   {
@@ -20557,41 +20607,45 @@
     "hours": "Monday 19:00-23:00, Tuesday 19:00-23:00, Wednesday 19:00-23:00, Thursday 19:00-23:00, Friday 19:00-23:00, Saturday 19:00-23:00, Sunday 19:00-23:00",
     "officialHours": true,
     "profileServices": [
-      "Cuisine marocaine • Dîner • Terrasses • Options végétariennes",
-      "Moroccan cuisine • Dinner • Terraces • Vegetarian options",
-      "مطبخ مغربي • عشاء • شرفات • خيارات نباتية",
-      "Cocina marroquí • Cena • Terrazas • Opciones vegetarianas"
+      "Cuisine marocaine • Dîner • Couscous et tajines • Menus découverte • Salon et terrasses • Réservations et groupes",
+      "Moroccan cooking • Dinner • Couscous and tagines • Tasting menus • Lounge and terraces • Reservations and groups",
+      "مطبخ مغربي • عشاء • كسكس وطواجن • قوائم تذوق • صالون وتراسات • حجز ومجموعات",
+      "Cocina marroquí • Cena • Cuscús y tajines • Menús degustación • Salón y terrazas • Reservas y grupos"
     ],
     "decisionFacts": [
       [
-        "Dîner tous les jours de 19h à 23h.",
-        "Deux terrasses et un salon au dernier étage du Palace ; demander une table selon la disponibilité.",
-        "La carte publiée propose notamment des couscous végétariens et des salades marocaines.",
-        "Réservation en ligne ; téléphone recommandé pour les groupes de plus de dix personnes."
+        "Tous les jours de 19 h à 23 h.",
+        "Au dernier étage du Palace Es Saadi : grand salon, deux terrasses et vues sur le jardin, la piscine et Marrakech.",
+        "Recettes régionales marocaines, tajines, couscous et plats de fête ; fruits, légumes et herbes du potager familial.",
+        "Deux menus découverte ; le grand menu est proposé à partir de deux personnes.",
+        "Réservation en ligne ou au +212 524 33 74 00 ; téléphone recommandé au-delà de dix personnes."
       ],
       [
-        "Dinner daily from 7 to 11 PM.",
-        "Two terraces and a lounge on the Palace’s top floor; request your preferred table when booking.",
-        "The published menu includes vegetarian couscous and Moroccan salads.",
-        "Online reservations; call for groups of more than ten."
+        "Daily 7–11 PM.",
+        "On the top floor of Es Saadi Palace: main lounge, two terraces and views of the gardens, pool and Marrakech.",
+        "Regional Moroccan recipes, tagines, couscous and celebration dishes; fruit, vegetables and herbs from the family garden.",
+        "Two tasting menus; the larger menu is offered for two or more diners.",
+        "Online reservations or +212 524 33 74 00; phone booking recommended for groups over ten."
       ],
       [
-        "العشاء يومياً من السابعة إلى الحادية عشرة مساءً.",
-        "شرفتان وصالون في الطابق الأخير من القصر؛ اطلب الطاولة المناسبة عند الحجز حسب التوفر.",
-        "تتضمن القائمة المنشورة كسكساً نباتياً وسلطات مغربية.",
-        "يمكن الحجز عبر الإنترنت ويفضل الاتصال للمجموعات التي تفوق عشرة أشخاص."
+        "يوميا من 19:00 إلى 23:00.",
+        "في الطابق العلوي لقصر السعدي: صالون كبير وتراسان وإطلالات على الحدائق والمسبح ومراكش.",
+        "وصفات مغربية جهوية وطواجن وكسكس وأطباق المناسبات؛ فواكه وخضر وأعشاب من بستان العائلة.",
+        "قائمتا تذوق؛ القائمة الكبرى لشخصين أو أكثر.",
+        "الحجز عبر الإنترنت أو الهاتف +212 524 33 74 00؛ الحجز الهاتفي مفضل للمجموعات فوق عشرة أشخاص."
       ],
       [
-        "Cena todos los días de 19:00 a 23:00.",
-        "Dos terrazas y salón en la última planta del Palace; solicita mesa según disponibilidad.",
-        "La carta publicada incluye cuscús vegetariano y ensaladas marroquíes.",
-        "Reserva en línea; se recomienda llamar para grupos de más de diez personas."
+        "Todos los días de 19:00 a 23:00.",
+        "En la última planta del Palace Es Saadi: salón principal, dos terrazas y vistas a los jardines, la piscina y Marrakech.",
+        "Recetas regionales marroquíes, tajines, cuscús y platos festivos; frutas, verduras y hierbas del huerto familiar.",
+        "Dos menús degustación; el menú grande se ofrece a partir de dos comensales.",
+        "Reserva en línea o en +212 524 33 74 00; se recomienda llamar para grupos de más de diez."
       ]
     ],
-    "profileReviewed": "2026-12-27",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
-      "Au dernier étage du Palace Es Saadi, La Cour des Lions présente une cuisine marocaine tournée vers les recettes régionales et traditionnelles. Le décor de…",
-      "On the top floor of Palace Es Saadi, La Cour des Lions specializes in regional and traditional Moroccan recipes. Carved stone and plaster interiors frame…",
+      "Au dernier étage du Palace Es Saadi, La Cour des Lions présente une cuisine marocaine tournée vers les recettes régionales et traditionnelles. Le décor…",
+      "On the top floor of Palace Es Saadi, La Cour des Lions specializes in regional and traditional Moroccan recipes. Carved stone and plaster interiors…",
       "في الطابق العلوي من قصر السعدي، يقدم لا كور دي ليون مطبخًا مغربيًا يستحضر وصفات تقليدية وجهوية. يتميز الديكور بالحجر والجص المنحوت مع إطلالة على المسبح…",
       "En la última planta del Palace Es Saadi, La Cour des Lions ofrece recetas regionales y tradicionales marroquíes. La piedra y el yeso tallados enmarcan…"
     ],
@@ -20606,53 +20660,81 @@
       "sections": [
         {
           "title": [
-            "Cuisine marocaine et dîner",
-            "Moroccan cuisine and dinner",
-            "المطبخ المغربي والعشاء",
-            "Cocina marroquí y cena"
+            "Informations pratiques",
+            "Practical information",
+            "معلومات عملية",
+            "Información práctica"
           ],
-          "layout": "articles",
+          "layout": "facts",
           "rows": [
             {
               "title": [
-                "Spécialités",
-                "Specialties",
-                "الأطباق الخاصة",
-                "Especialidades"
+                "Service du dîner",
+                "Dinner service",
+                "خدمة العشاء",
+                "Servicio de cena"
               ],
               "text": [
-                "La carte publiée propose notamment harira, salades marocaines, pastilla au pigeon et différentes déclinaisons de couscous. Le berkoukech, de petites pâtes marocaines roulées, y figure aussi sous des formes au fromage ou aux légumes.",
-                "The menu includes harira, Moroccan salads, pigeon pastilla and several couscous preparations. Berkoukech, small traditional Moroccan pasta pearls, also appears in cheese and vegetable versions.",
-                "تشمل القائمة الحريرة والسلطات المغربية وبسطيلة الحمام وأنواعًا من الكسكس. وتضم كذلك البركوكس، وهو حبيبات معكرونة مغربية تقليدية، بالجبن أو الخضر.",
-                "La carta incluye harira, ensaladas marroquíes, pastela de pichón y distintas preparaciones de cuscús. También figura el berkoukech, pequeñas perlas de pasta marroquí tradicional, con queso o verduras."
+                "Tous les jours de 19 h à 23 h.",
+                "Daily 7–11 PM.",
+                "يوميا من 19:00 إلى 23:00.",
+                "Todos los días de 19:00 a 23:00."
               ]
             },
             {
               "title": [
-                "Choix végétariens et emplacement",
-                "Vegetarian choices and seating",
-                "خيارات نباتية والجلوس",
-                "Opciones vegetarianas y ubicación"
+                "Salon et terrasses",
+                "Lounge and terraces",
+                "الصالون والتراسات",
+                "Salón y terrazas"
               ],
               "text": [
-                "La carte distingue certaines variantes végétariennes de couscous et plusieurs entrées à base de légumes. La réservation peut préciser une préférence pour l’une des deux terrasses ou la salle intérieure, sans garantie d’emplacement.",
-                "The menu distinguishes some vegetarian couscous variations and several vegetable-based starters. A reservation can request either terrace or indoor seating, subject to availability.",
-                "تميز القائمة بعض أنواع الكسكس النباتي وعدة مقبلات بالخضر. يمكن تحديد التراس أو القاعة الداخلية كخيار مفضل عند الحجز، حسب المتوفر.",
-                "La carta distingue algunas variantes vegetarianas de cuscús y entrantes de verduras. Al reservar puede indicarse preferencia por una de las terrazas o el comedor interior, sujeto a disponibilidad."
+                "Au dernier étage du Palace Es Saadi : grand salon, deux terrasses et vues sur le jardin, la piscine et Marrakech.",
+                "On the top floor of Es Saadi Palace: main lounge, two terraces and views of the gardens, pool and Marrakech.",
+                "في الطابق العلوي لقصر السعدي: صالون كبير وتراسان وإطلالات على الحدائق والمسبح ومراكش.",
+                "En la última planta del Palace Es Saadi: salón principal, dos terrazas y vistas a los jardines, la piscina y Marrakech."
               ]
             },
             {
               "title": [
-                "Horaires et groupes",
-                "Hours and groups",
-                "التوقيت والمجموعات",
-                "Horario y grupos"
+                "Cuisine",
+                "Cooking style",
+                "المطبخ",
+                "Cocina"
               ],
               "text": [
-                "Le service du dîner est annoncé chaque jour de 19 h à 23 h. Pour les groupes de plus de dix personnes, le Palace recommande de réserver par téléphone. L’adresse se situe dans le Palace, distinct de l’hôtel Es Saadi historique.",
-                "Dinner is listed daily from 7 to 11 PM. The Palace recommends telephone reservations for groups larger than ten. The venue is in the Palace, distinct from the original Es Saadi Hotel.",
-                "يعلن المطعم خدمة العشاء يوميًا من 19:00 إلى 23:00. يوصي القصر بالحجز بالهاتف للمجموعات التي تتجاوز عشرة أشخاص. يوجد المطعم بالقصر وليس بفندق السعدي التاريخي.",
-                "La cena se anuncia todos los días de 19:00 a 23:00. Para grupos de más de diez, el Palace recomienda reservar por teléfono. El restaurante está en el Palace, distinto del hotel Es Saadi histórico."
+                "Recettes régionales marocaines, tajines, couscous et plats de fête ; fruits, légumes et herbes du potager familial.",
+                "Regional Moroccan recipes, tagines, couscous and celebration dishes; fruit, vegetables and herbs from the family garden.",
+                "وصفات مغربية جهوية وطواجن وكسكس وأطباق المناسبات؛ فواكه وخضر وأعشاب من بستان العائلة.",
+                "Recetas regionales marroquíes, tajines, cuscús y platos festivos; frutas, verduras y hierbas del huerto familiar."
+              ]
+            },
+            {
+              "title": [
+                "Menus découverte",
+                "Tasting menus",
+                "قوائم التذوق",
+                "Menús degustación"
+              ],
+              "text": [
+                "Deux menus découverte ; le grand menu est proposé à partir de deux personnes.",
+                "Two tasting menus; the larger menu is offered for two or more diners.",
+                "قائمتا تذوق؛ القائمة الكبرى لشخصين أو أكثر.",
+                "Dos menús degustación; el menú grande se ofrece a partir de dos comensales."
+              ]
+            },
+            {
+              "title": [
+                "Réservation et groupes",
+                "Reservations and groups",
+                "الحجز والمجموعات",
+                "Reservas y grupos"
+              ],
+              "text": [
+                "Réservation en ligne ou au +212 524 33 74 00 ; téléphone recommandé au-delà de dix personnes.",
+                "Online reservations or +212 524 33 74 00; phone booking recommended for groups over ten.",
+                "الحجز عبر الإنترنت أو الهاتف +212 524 33 74 00؛ الحجز الهاتفي مفضل للمجموعات فوق عشرة أشخاص.",
+                "Reserva en línea o en +212 524 33 74 00; se recomienda llamar para grupos de más de diez."
               ]
             }
           ]
@@ -20677,42 +20759,46 @@
       "vegetarian"
     ],
     "profileServices": [
-      "Cuisine vénitienne • Fruits de mer • Dîner • Options végétariennes",
-      "Venetian cuisine • Seafood • Dinner • Vegetarian options",
-      "مطبخ بندقي • مأكولات بحرية • عشاء • خيارات نباتية",
-      "Cocina veneciana • Mariscos • Cena • Opciones vegetarianas"
+      "Cuisine vénitienne • Fruits de mer • Pâtes et risotto • Dîner • Apéritifs • Réservation",
+      "Venetian cuisine • Seafood • Pasta and risotto • Dinner • Aperitifs • Reservations",
+      "مطبخ فينيسي • مأكولات بحرية • معكرونة وريزوتو • عشاء • مشروبات قبل العشاء • حجز",
+      "Cocina veneciana • Marisco • Pasta y risotto • Cena • Aperitivos • Reservas"
     ],
     "decisionFacts": [
       [
-        "Service du dîner de 19h30 à 23h ; confirmer le jour choisi.",
-        "La carte officielle cite sardines marinées, pâtes aux fruits de mer et risotto à l’encre de seiche.",
-        "Antipasti de légumes, minestrone et fusilli primavera sans gluten figurent sur la carte publiée ; signaler toute allergie.",
-        "Réservation en ligne ou auprès du Palace par téléphone."
+        "De 19 h 30 à 23 h, uniquement le soir.",
+        "Restaurant du Palace Es Saadi, avec une salle intimiste donnant sur un jardin éclairé aux bougies.",
+        "Cuisine vénitienne axée sur les produits de la mer et les légumes du potager ; la carte varie avec la saison et la pêche.",
+        "Cocktails italiens, apéritifs et digestifs figurent sur la carte.",
+        "Réservation directe en ligne et par téléphone au +212 524 33 74 00."
       ],
       [
-        "Dinner service runs from 7:30 to 11 PM; confirm your chosen day.",
-        "The published menu lists marinated sardines, seafood pasta and squid-ink risotto.",
-        "Vegetable antipasti, minestrone, and gluten-free fusilli primavera are listed; discuss allergies with staff.",
-        "Book online or call the Palace."
+        "Dinner only, 7:30–11 PM.",
+        "An intimate dining room at Es Saadi Palace overlooking a candlelit garden.",
+        "Venetian seafood and garden vegetable cooking; the menu changes with the season and daily catch.",
+        "Italian cocktails, aperitifs and digestifs are listed on the menu.",
+        "Direct online reservations or phone +212 524 33 74 00."
       ],
       [
-        "العشاء من السابعة والنصف إلى الحادية عشرة مساءً؛ تحقق من يوم الزيارة.",
-        "تذكر القائمة الرسمية السردين المتبل ومعكرونة بالمأكولات البحرية وريزوتو بحبر الحبار.",
-        "تتوفر مقبلات الخضر وشوربة مينستروني ومعكرونة فوسيلي بريمافيرا بدون غلوتين؛ أخبر الطاقم بأي حساسية.",
-        "الحجز عبر الإنترنت أو هاتف القصر."
+        "العشاء فقط من 19:30 إلى 23:00.",
+        "مطعم في قصر السعدي بقاعة هادئة تطل على حديقة مضاءة بالشموع.",
+        "مطبخ فينيسي يركز على السمك وفواكه البحر وخضر البستان؛ تتغير القائمة حسب الموسم والصيد.",
+        "تشمل القائمة كوكتيلات إيطالية ومشروبات قبل العشاء وبعده.",
+        "الحجز المباشر عبر الإنترنت أو الهاتف +212 524 33 74 00."
       ],
       [
-        "Servicio de cena de 19:30 a 23:00; confirma el día elegido.",
-        "La carta publicada enumera sardinas marinadas, pasta con marisco y risotto de tinta de sepia.",
-        "Incluye antipasti de verduras, minestrone y fusilli primavera sin gluten; comunica cualquier alergia.",
-        "Reserva en línea o por teléfono con el Palace."
+        "Solo cenas, de 19:30 a 23:00.",
+        "Salón íntimo del Palace Es Saadi con vistas a un jardín iluminado con velas.",
+        "Cocina veneciana centrada en pescados, marisco y verduras del huerto; la carta cambia con la temporada y la pesca.",
+        "Cócteles italianos, aperitivos y digestivos en la carta.",
+        "Reserva directa en línea o por teléfono en +212 524 33 74 00."
       ]
     ],
-    "profileReviewed": "2026-12-27",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
       "Othello est le restaurant italien du Palace Es Saadi dans l’Hivernage, tourné vers la cuisine vénitienne. La salle donne sur un jardin éclairé le soir ;…",
       "Othello is the Venetian-inspired Italian restaurant at Palace Es Saadi in Hivernage. The dining room overlooks a garden lit at night, and the kitchen…",
-      "أوتيلو المطعم الإيطالي بقصر السعدي في الحي الشتوي، مستوحى من مطبخ البندقية. تطل القاعة على حديقة مضاءة مساءً، وتركز القائمة على الأسماك والمأكولات البحرية…",
+      "أوتيلو المطعم الإيطالي بقصر السعدي في الحي الشتوي، مستوحى من مطبخ البندقية. تطل القاعة على حديقة مضاءة مساءً، وتركز القائمة على الأسماك والمأكولات…",
       "Othello es el restaurante italiano de inspiración veneciana del Palace Es Saadi, en Hivernage. El comedor da a un jardín iluminado por la noche y la…"
     ],
     "reference": "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf",
@@ -20726,53 +20812,81 @@
       "sections": [
         {
           "title": [
-            "Cuisine et service",
-            "Cuisine and service",
-            "المطبخ والخدمة",
-            "Cocina y servicio"
+            "Informations pratiques",
+            "Practical information",
+            "معلومات عملية",
+            "Información práctica"
           ],
-          "layout": "articles",
+          "layout": "facts",
           "rows": [
             {
               "title": [
-                "Entrées et pâtes",
-                "Starters and pasta",
-                "المقبلات والمعكرونة",
-                "Entrantes y pasta"
+                "Service du dîner",
+                "Dinner service",
+                "خدمة العشاء",
+                "Servicio de cena"
               ],
               "text": [
-                "Parmi les références de la carte figurent des sardines marinées vénitiennes, des antipasti de légumes, des linguine aux palourdes et des pâtes au crabe. Le risotto à l’encre de seiche illustre son orientation maritime.",
-                "Examples from the published menu include Venetian marinated sardines, vegetable antipasti, clam linguine and crab pasta. Cuttlefish-ink risotto illustrates the restaurant's seafood focus.",
-                "من أمثلة القائمة السردين المتبل على طريقة البندقية ومقبلات الخضر والمعكرونة بالمحار أو السلطعون. ويبرز ريزوتو حبر الحبار توجه المطبخ نحو أطباق البحر.",
-                "Entre los ejemplos de la carta figuran sardinas marinadas venecianas, antipasti de verduras, pasta con almejas o cangrejo y risotto con tinta de sepia."
+                "De 19 h 30 à 23 h, uniquement le soir.",
+                "Dinner only, 7:30–11 PM.",
+                "العشاء فقط من 19:30 إلى 23:00.",
+                "Solo cenas, de 19:30 a 23:00."
               ]
             },
             {
               "title": [
-                "Plats et choix alimentaires",
-                "Main courses and dietary options",
-                "الأطباق والخيارات الغذائية",
-                "Platos y opciones alimentarias"
+                "Salle",
+                "Dining room",
+                "القاعة",
+                "Salón"
               ],
               "text": [
-                "Le restaurant propose des poissons grillés avec légumes, mais aussi des plats de viande. Minestrone et pâtes primavera sans gluten apparaissent sur la carte publiée ; les allergies et besoins particuliers sont à préciser à l’équipe.",
-                "The restaurant serves grilled fish with vegetables as well as meat dishes. The published menu lists minestrone and gluten-free primavera pasta; discuss allergies or special dietary needs with staff.",
-                "يقدم المطعم السمك المشوي مع الخضر وأطباق اللحم كذلك. تظهر في القائمة شوربة المينيستروني ومعكرونة بريمافيرا بدون غلوتين؛ اذكر الحساسية والاحتياجات الخاصة للفريق.",
-                "El restaurante ofrece pescado a la parrilla con verduras y platos de carne. La carta publicada incluye minestrone y pasta primavera sin gluten; consulte alergias y necesidades alimentarias con el personal."
+                "Restaurant du Palace Es Saadi, avec une salle intimiste donnant sur un jardin éclairé aux bougies.",
+                "An intimate dining room at Es Saadi Palace overlooking a candlelit garden.",
+                "مطعم في قصر السعدي بقاعة هادئة تطل على حديقة مضاءة بالشموع.",
+                "Salón íntimo del Palace Es Saadi con vistas a un jardín iluminado con velas."
               ]
             },
             {
               "title": [
-                "Réserver le dîner",
-                "Dinner reservations",
-                "حجز العشاء",
-                "Reservar la cena"
+                "Produits et saison",
+                "Seasonal cooking",
+                "المكونات والموسم",
+                "Cocina de temporada"
               ],
               "text": [
-                "Othello assure uniquement le service du dîner, de 19 h 30 à 23 h selon le Palace. Le restaurant est distinct de La Cour des Lions, autre table du même établissement.",
-                "Othello serves dinner only, from 7:30 to 11 PM according to the Palace. It is separate from La Cour des Lions, another restaurant in the same property.",
-                "يقدم أوتيلو العشاء فقط من 19:30 إلى 23:00 حسب القصر. وهو مطعم مستقل عن لا كور دي ليون داخل المنشأة نفسها.",
-                "Othello solo sirve cenas, de 19:30 a 23:00 según el Palace. Es distinto de La Cour des Lions, otro restaurante del mismo establecimiento."
+                "Cuisine vénitienne axée sur les produits de la mer et les légumes du potager ; la carte varie avec la saison et la pêche.",
+                "Venetian seafood and garden vegetable cooking; the menu changes with the season and daily catch.",
+                "مطبخ فينيسي يركز على السمك وفواكه البحر وخضر البستان؛ تتغير القائمة حسب الموسم والصيد.",
+                "Cocina veneciana centrada en pescados, marisco y verduras del huerto; la carta cambia con la temporada y la pesca."
+              ]
+            },
+            {
+              "title": [
+                "Apéritifs",
+                "Aperitifs",
+                "مشروبات قبل العشاء",
+                "Aperitivos"
+              ],
+              "text": [
+                "Cocktails italiens, apéritifs et digestifs figurent sur la carte.",
+                "Italian cocktails, aperitifs and digestifs are listed on the menu.",
+                "تشمل القائمة كوكتيلات إيطالية ومشروبات قبل العشاء وبعده.",
+                "Cócteles italianos, aperitivos y digestivos en la carta."
+              ]
+            },
+            {
+              "title": [
+                "Réservation",
+                "Reservations",
+                "الحجز",
+                "Reservas"
+              ],
+              "text": [
+                "Réservation directe en ligne et par téléphone au +212 524 33 74 00.",
+                "Direct online reservations or phone +212 524 33 74 00.",
+                "الحجز المباشر عبر الإنترنت أو الهاتف +212 524 33 74 00.",
+                "Reserva directa en línea o por teléfono en +212 524 33 74 00."
               ]
             }
           ]

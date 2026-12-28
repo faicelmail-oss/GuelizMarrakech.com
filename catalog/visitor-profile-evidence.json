@@ -176,7 +176,10 @@
     "zola-turkish-cuisine",
     "lily-billy",
     "monquotidien-gueliz",
-    "ladresse-gueliz"
+    "ladresse-gueliz",
+    "la-cour-des-lions",
+    "othello",
+    "red-city-sushi"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3211,18 +3214,26 @@
     "othello": {
       "sources": [
         "https://www.essaadi.com/restaurants-marrakech/tables-du-palace/othello/",
-        "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf"
+        "https://www.essaadi.com/wp-content/uploads/menu-othello-palace-es-saadi-octobre-2024.pdf",
+        "https://www.sevenrooms.com/explore/restaurantothello/reservations/create/search/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d13417209-Reviews-Othello-Marrakech_Marrakech_Safi.html",
+        "https://fr.restaurantguru.com/Othello-Marrakesh-2",
+        "https://www.madein.city/marrakech/fr/places/othello-i2oh63vu9k6vyi0qwe29owyr/"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Menu currently linked by operator, examples only and no prices; avoid unverified claim about Shakespeare inspiration."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator links a dated menu, year displayed; exact evening service facts corroborated."
     },
     "la-cour-des-lions": {
       "sources": [
         "https://www.essaadi.com/restaurants-marrakech/tables-palace/cour-lions/",
-        "https://www.essaadi.com/wp-content/uploads/CDL-15-2-2025-FR.pdf"
+        "https://www.essaadi.com/wp-content/uploads/CDL-15-2-2025-FR.pdf",
+        "https://www.sevenrooms.com/explore/restaurantlacourdeslions/reservations/create/search/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d1523365-Reviews-La_Cour_Des_Lions-Marrakech_Marrakech_Safi.html",
+        "https://fr.restaurantguru.com/La-Cour-des-Lions-Marrakesh",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1033-cuisine-du-maghreb/c23-restaurant-marocain/2030129-la-cour-des-lions.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Currently linked menu examples, no exact prices or dining guarantees."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator links a dated menu, year displayed; exact evening service facts corroborated."
     },
     "lepicurien": {
       "sources": [
@@ -3335,10 +3346,14 @@
       "sources": [
         "https://www.redcitysushi.com/",
         "https://www.redcitysushi.com/carte",
+        "https://www.redcitysushi.com/reservation",
+        "https://glovoapp.com/fr/ma/marrakech/stores/red-city-sushi-mar",
+        "https://restaurantguru.com/Red-City-Sushi-Marrakech-Marrakesh",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d34445937-Reviews-Red_City_Sushi-Marrakech_Marrakech_Safi.html",
         "https://www.redcitysushi.com/reservation"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No menu prices or stock claims; reservations require restaurant confirmation."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current branch merchant delivery catalogue distinguished from dine-in selection; official service hours and booking form verified."
     },
     "le-tire-bouchon": {
       "sources": [
