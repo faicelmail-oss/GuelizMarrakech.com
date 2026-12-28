@@ -19271,7 +19271,8 @@
       "reservation",
       "lunch",
       "dinner",
-      "wifi"
+      "wifi",
+      "takeaway"
     ],
     "hours": "Monday 12:00-23:30, Tuesday 12:00-23:30, Wednesday 12:00-23:30, Thursday 12:00-23:30, Friday 12:00-23:30, Saturday 12:00-23:30, Sunday 12:00-23:30",
     "officialHours": true,
@@ -19281,40 +19282,50 @@
       "مطبخ فرنسي ومتوسطي • غداء وعشاء • حجز • قاعة خاصة • طلبات للاستلام",
       "Cocina francesa y mediterránea • Almuerzo y cena • Reservas • Sala privada • Para llevar"
     ],
-    "decisionFacts": [
-      [
-        "Pour un repas de bistrot, la maison propose des classiques français et des suggestions : filet de bœuf, magret de canard, souris d’agneau ou carpaccio selon la carte. Confirmer la carte et les prix en cours directement.",
-        "Le site annonce des horaires quotidiens de midi à 23h30. Le restaurant sert des boissons alcoolisées et dispose d’une salle privée ; contacter la maison pour les groupes et la capacité.",
-        "Le restaurant indique un accès en fauteuil roulant et du Wi-Fi gratuit. Pour des besoins d’accessibilité précis, vérifier l’accès à la table et aux sanitaires avant de réserver.",
-        "L’adresse est à l’angle de Loubnane et Sourya, derrière le Carré Eden, en face de la pharmacie Atlas. La réservation et le click-and-collect sont proposés sur son site."
-      ],
-      [
-        "For bistro dining, the restaurant offers French classics and specials such as beef fillet, duck breast, lamb shank or carpaccio, depending on the menu. Confirm the current selection and prices directly.",
-        "Published official hours are daily 12:00–23:30. Alcoholic beverages are served and a private room is advertised; contact the restaurant about groups and capacity.",
-        "The restaurant advertises wheelchair access and free Wi-Fi. For specific accessibility requirements, verify access to seating and restrooms before reserving.",
-        "Find the corner of Loubnane and Sourya behind Carré Eden, opposite Pharmacie Atlas. Reservations and click-and-collect are available through the venue website."
-      ],
-      [
-        "تضم الأطباق الكلاسيكية واقتراحات اليوم فيليه اللحم وصدر البط وساق الخروف والكارباتشيو حسب القائمة. تحقق من الأطباق والأسعار الحالية مباشرة.",
-        "الساعات المعلنة يومياً من 12:00 إلى 23:30. يقدم المطعم مشروبات كحولية ويعلن عن قاعة خاصة؛ اتصل به للتأكد من سعة المجموعات.",
-        "يعلن المطعم عن إمكانية الوصول بالكراسي المتحركة وواي فاي مجاني. للاستفسار عن متطلبات الوصول الدقيقة، تحقق من الوصول للطاولة والمرافق قبل الحجز.",
-        "يقع في زاوية زنقتي لبنان وسوريا خلف كاري إيدن مقابل صيدلية الأطلس. يقدم الموقع خدمة الحجز والطلبات للاستلام."
-      ],
-      [
-        "Para comer en un bistró, hay clásicos franceses y sugerencias como solomillo, magret de pato, jarrete de cordero o carpaccio, según la carta. Consultar la selección y los precios actuales directamente.",
-        "El horario oficial publicado es de 12:00 a 23:30 todos los días. Sirve bebidas alcohólicas y anuncia una sala privada; contactar para conocer disponibilidad y capacidad de grupos.",
-        "El restaurante anuncia acceso en silla de ruedas y wifi gratuito. Para necesidades concretas de accesibilidad, comprobar el acceso a la mesa y a los aseos antes de reservar.",
-        "Está en la esquina de Loubnane y Sourya, detrás de Carré Eden, frente a la farmacia Atlas. La web ofrece reservas y pedidos para recoger."
-      ]
-    ],
-    "profileReviewed": "2026-12-24",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
-      "Le Tire Bouchon se présente comme un bistrot français de Guéliz, à l’angle des rues Loubnane et Sourya, juste derrière le Carré Eden. Sa cuisine française…",
-      "Le Tire Bouchon describes itself as a French bistro in Guéliz, on the corner of Rue Loubnane and Rue Sourya behind Carré Eden. Its French and Mediterranean…",
-      "لو تير بوشون مطعم يقدم أطباق البيسترو الفرنسي في زاوية زنقتي لبنان وسوريا بكيليز، خلف كاري إيدن. يجمع مطبخه بين الأطباق الفرنسية والمتوسطية مثل الكارباتشيو…",
-      "Le Tire Bouchon se presenta como un bistró francés de Guéliz, en la esquina de las calles Loubnane y Sourya, detrás de Carré Eden. Su cocina francesa y…"
+      "Le Tire Bouchon est un bistrot français à l’angle des rues Loubnane et Sourya, derrière le Carré Eden. La carte réunit entrées de brasserie, viandes, poissons, pâtes et desser",
+      "Le Tire Bouchon is a French bistro at the corner of Rue Loubnane and Rue Sourya, behind Carré Eden. Its menu includes classic starters, meat, fish, pasta and desserts, with a ",
+      "لو تير بوشون مطعم بيسترو فرنسي بزاوية زنقتي لبنان وسوريا خلف كاري إيدن. يقدم مقبلات ولحوما وأسماكا ومعكرونة وحلويات، مع قاعة خاصة للمجموعات.",
+      "Le Tire Bouchon es un bistró francés en la esquina de las calles Loubnane y Sourya, detrás de Carré Eden. La carta incluye entrantes, carnes, pescados, pasta y postres, con sa"
     ],
-    "reference": "https://lumentables.com/restaurants/marrakech/le-tire-bouchon"
+    "reference": "https://letirebouchon.ma/",
+    "email": "letirebouchongueliz@gmail.com",
+    "editorialProfile": {
+      "about": [
+        "Le Tire Bouchon est un bistrot français à l’angle des rues Loubnane et Sourya, derrière le Carré Eden. La carte réunit entrées de brasserie, viandes, poissons, pâtes et desserts, avec une salle privée pour les groupes.",
+        "Le Tire Bouchon is a French bistro at the corner of Rue Loubnane and Rue Sourya, behind Carré Eden. Its menu includes classic starters, meat, fish, pasta and desserts, with a private dining room for groups.",
+        "لو تير بوشون مطعم بيسترو فرنسي بزاوية زنقتي لبنان وسوريا خلف كاري إيدن. يقدم مقبلات ولحوما وأسماكا ومعكرونة وحلويات، مع قاعة خاصة للمجموعات.",
+        "Le Tire Bouchon es un bistró francés en la esquina de las calles Loubnane y Sourya, detrás de Carré Eden. La carta incluye entrantes, carnes, pescados, pasta y postres, con sala privada para grupos."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Adresse",
+            "Location",
+            "الموقع",
+            "Ubicación"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Carré Eden",
+                "Carré Eden",
+                "كاري إيدن",
+                "Carré Eden"
+              ],
+              "text": [
+                "À l’angle des rues Loubnane et Sourya, derrière le Carré Eden.",
+                "Corner of Rue Loubnane and Rue Sourya, behind Carré Eden.",
+                "زاوية زنقتي لبنان وسوريا خلف كاري إيدن.",
+                "Esquina de las calles Loubnane y Sourya, detrás de Carré Eden."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Red City Sushi",
@@ -28237,56 +28248,71 @@
   },
   {
     "name": "L’Ardoise du Marché",
-    "address": "Immeuble Jaffa, rue Oum El Banine, Guéliz El Harti, Marrakech 40000, Maroc",
-    "phone": "+212 644 44 40 32",
-    "website": "https://ardoise-marrakech.com/",
+    "address": "Immeuble Jaffa, rue Oummo El Banin, Guéliz El Harti, Marrakech 40000, Maroc",
+    "phone": "+212 634 40 99 67",
+    "website": "https://vinokech.com/",
     "type": "french",
     "profileServices": [
-      "Brasserie française • Menu de la semaine • Viandes et poissons • Desserts maison • Réservation",
-      "French brasserie • Weekly menu • Meat and fish • House desserts • Reservations",
-      "براسري فرنسية • قائمة الأسبوع • لحوم وأسماك • حلويات منزلية • حجز",
-      "Brasserie francesa • Menú semanal • Carnes y pescados • Postres caseros • Reservas"
+      "Cuisine française et marocaine • Déjeuner et dîner • Menu enfant • Réservation • Voiturier",
+      "French and Moroccan cuisine • Lunch and dinner • Children’s menu • Reservations • Valet",
+      "مطبخ فرنسي ومغربي • غداء وعشاء • وجبات الأطفال • حجز • خدمة ركن السيارات",
+      "Cocina francesa y marroquí • Almuerzo y cena • Menú infantil • Reservas • Aparcacoches"
     ],
-    "decisionFacts": [
-      [
-        "Le restaurant annonce une carte évolutive selon les arrivages du marché ; le menu de la semaine et la carte générale sont accessibles sur son site.",
-        "La brasserie présente notamment des salades composées, viandes, poissons et plats mijotés ainsi qu’une tarte fine aux pommes. Demander les propositions réellement disponibles le jour même.",
-        "La réservation officielle propose des créneaux de déjeuner de 12h à 15h et de dîner de 19h à 23h, du lundi au samedi selon l’en-tête du site. D’autres horaires génériques apparaissent en bas de page : confirmer directement.",
-        "Pour une réservation ou des besoins alimentaires particuliers, utiliser le téléphone ou le formulaire de la maison. Les prix et plats du jour peuvent évoluer."
-      ],
-      [
-        "The restaurant says its menu changes with market deliveries. The weekly menu and main menu are available on its website.",
-        "The brasserie describes mixed salads, meat, fish and slow-cooked dishes, plus a thin apple tart. Ask about the dishes available on your visit.",
-        "The booking form offers lunch slots from noon to 3 PM and dinner from 7 to 11 PM, Monday–Saturday according to the site header. Generic footer hours differ, so confirm directly.",
-        "For reservations or dietary requests, use the restaurant’s phone or booking form. Menu prices and daily dishes may change."
-      ],
-      [
-        "يعلن المطعم أن قائمته تتغير حسب توفر منتجات السوق؛ يمكن الاطلاع على قائمة الأسبوع والقائمة العامة عبر الموقع.",
-        "تعرض البراسري سلطات متنوعة ولحوماً وأسماك وأطباقاً مطهوة وحلوى تارت التفاح الرقيقة. استفسر عن الأطباق المتوفرة في يوم زيارتك.",
-        "يعرض نموذج الحجز مواعيد للغداء من الظهر إلى الثالثة وللعشاء من السابعة إلى الحادية عشرة ليلاً، من الاثنين إلى السبت حسب رأس الموقع. تظهر مواعيد عامة أخرى في أسفل الصفحة؛ تحقق مباشرة.",
-        "للحجز أو المتطلبات الغذائية الخاصة استخدم الهاتف أو نموذج المطعم. قد تتغير الأسعار وأطباق اليوم."
-      ],
-      [
-        "El restaurante indica que la carta varía según los productos de mercado. El menú semanal y la carta general están disponibles en su web.",
-        "La brasserie presenta ensaladas, carnes, pescados, guisos y tarta fina de manzana. Consulta los platos disponibles el día de tu visita.",
-        "El formulario de reserva ofrece turnos de almuerzo de 12 a 15 y cena de 19 a 23, de lunes a sábado según la cabecera. Los horarios genéricos del pie difieren; confirma directamente.",
-        "Para reservas o necesidades alimentarias especiales, utiliza el teléfono o formulario del restaurante. Los precios y platos del día pueden variar."
-      ]
-    ],
-    "profileReviewed": "2026-12-25",
+    "profileReviewed": "2026-12-28",
     "profileMeta": [
-      "L’Ardoise du Marché est une brasserie française située rue Oum El Banine, dans le secteur El Harti. Sa cuisine s’appuie sur les produits du marché, avec une carte de viandes, poisson",
-      "L’Ardoise du Marché is a French brasserie on Rue Oum El Banine in the El Harti area. Its market-led menu features meat, fish, slow-cooked dishes and house-made desserts.",
-      "لاردواز دو مارشي براسري فرنسية بزنقة أم البنين في منطقة الحارثي، تعتمد على منتجات السوق وتقدم اللحوم والأسماك والأطباق المطهوة بهدوء والحلويات المحضرة في المكان.",
-      "L’Ardoise du Marché es una brasserie francesa en Rue Oum El Banine, zona El Harti. Su carta se basa en productos de mercado, con carnes, pescados, guisos y postres caseros."
+      "L’Ardoise du Marché porte désormais le nom de Le Vinøkech by L’Ardoise du Marché. À la même adresse dans l’immeuble Jaffa, sa carte associe les classiques français aux tajines",
+      "L’Ardoise du Marché is now Le Vinøkech by L’Ardoise du Marché. At the same Immeuble Jaffa address, its menu combines French classics with tagines, Moroccan spices, seafood and",
+      "أصبح لاردواز دو مارشي يحمل اسم لو فينوكش باي لاردواز دو مارشي. في العنوان نفسه بعمارة جافا، تجمع القائمة بين الأطباق الفرنسية والطواجن والتوابل المغربية والأسماك والحلويات.",
+      "L’Ardoise du Marché se llama ahora Le Vinøkech by L’Ardoise du Marché. En la misma dirección del edificio Jaffa, la carta combina clásicos franceses, tajines, especias marroqu"
     ],
-    "reference": "https://ardoise-marrakech.com/contactez-nous/",
-    "email": "ardoise.adm@gmail.com",
+    "reference": "https://vinokech.com/",
     "discoveryFeatures": [
       "reservation",
       "lunch",
-      "dinner"
-    ]
+      "dinner",
+      "family"
+    ],
+    "hours": "Monday 12:30-15:00, Monday 19:30-00:00, Tuesday 12:30-15:00, Tuesday 19:30-00:00, Wednesday 12:30-15:00, Wednesday 19:30-00:00, Thursday 12:30-15:00, Thursday 19:30-00:00, Friday 12:30-15:00, Friday 19:30-00:00, Saturday 12:30-15:00, Saturday 19:30-00:00",
+    "officialHours": true,
+    "discoveryCuisines": [
+      "french",
+      "moroccan"
+    ],
+    "editorialProfile": {
+      "about": [
+        "L’Ardoise du Marché porte désormais le nom de Le Vinøkech by L’Ardoise du Marché. À la même adresse dans l’immeuble Jaffa, sa carte associe les classiques français aux tajines, aux épices marocaines, aux poissons et aux desserts.",
+        "L’Ardoise du Marché is now Le Vinøkech by L’Ardoise du Marché. At the same Immeuble Jaffa address, its menu combines French classics with tagines, Moroccan spices, seafood and desserts.",
+        "أصبح لاردواز دو مارشي يحمل اسم لو فينوكش باي لاردواز دو مارشي. في العنوان نفسه بعمارة جافا، تجمع القائمة بين الأطباق الفرنسية والطواجن والتوابل المغربية والأسماك والحلويات.",
+        "L’Ardoise du Marché se llama ahora Le Vinøkech by L’Ardoise du Marché. En la misma dirección del edificio Jaffa, la carta combina clásicos franceses, tajines, especias marroquíes, pescados y postres."
+      ],
+      "sections": [
+        {
+          "title": [
+            "Identité du restaurant",
+            "Restaurant identity",
+            "اسم المطعم",
+            "Identidad del restaurante"
+          ],
+          "layout": "facts",
+          "rows": [
+            {
+              "title": [
+                "Le Vinøkech",
+                "Le Vinøkech",
+                "لو فينوكش",
+                "Le Vinøkech"
+              ],
+              "text": [
+                "Le restaurant a changé de nom sans changer d’adresse.",
+                "The restaurant has changed its name, not its address.",
+                "غير المطعم اسمه مع الاحتفاظ بالعنوان نفسه.",
+                "El restaurante ha cambiado de nombre, no de dirección."
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "name": "Loulou’s Marrakech",

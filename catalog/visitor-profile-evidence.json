@@ -188,7 +188,9 @@
     "inverse-by-cr7-marrakech",
     "patron-de-la-mer-marrakech",
     "lola-sky-lounge-marrakech",
-    "petanque-social-club"
+    "petanque-social-club",
+    "le-tire-bouchon",
+    "lardoise-du-marche"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -2628,13 +2630,14 @@
     },
     "lardoise-du-marche": {
       "sources": [
-        "https://ardoise-marrakech.com/",
-        "https://ardoise-marrakech.com/contactez-nous/",
-        "https://ardoise-marrakech.com/brasserie-a-marrakech-gueliz/"
+        "https://vinokech.com/",
+        "https://vinokech.com/menu/",
+        "https://vinokech.com/reservation/",
+        "https://ardoise-marrakech.com/"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Existing profile accurately covers seasonal menu, inconsistent footer hours and main dishes. No new stable verified details; no filler.",
-      "qualityEvidenceLimited": true
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "New official brand verified; stable original community identity and canonical path retained."
     },
     "la-cuisine-de-mona": {
       "sources": [
@@ -3366,11 +3369,15 @@
     },
     "le-tire-bouchon": {
       "sources": [
-        "https://letirebouchon.ma/"
+        "https://letirebouchon.ma/",
+        "https://openflow.menu/menu/644be7c642e6900a7842653c/view",
+        "https://openflow.menu/menu/644be7c642e6900a7842653c/view?q=64723ff0d76a3a381c9175fe",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d15931923-Reviews-Le_Tire_Bouchon_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c4-cuisine-francaise/1959103-le-tire-bouchon.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Official site confirms existing hours and facilities but menu not readable; avoid more detail based on third-party dish lists.",
-      "qualityEvidenceLimited": true
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "Current exact operator menu and practical facts checked."
     },
     "catanzaro": {
       "sources": [
