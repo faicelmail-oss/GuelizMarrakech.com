@@ -578,7 +578,7 @@ def canonical_hosts(s):
  return s
 # Final shared rhythm and account styles, after all individual component styles.
 for u in indexed:
- s=read(u);lang=next((LANG[i] for i in [1,2,3] if u.startswith('/'+PREFIX[i])),LANG[0])
+ s=read(u);s=s.replace('/assets/home-autocomplete.js?v=3','/assets/home-autocomplete.js?v=4').replace('/assets/smart-search.js?v=worship15','/assets/smart-search.js?v=worship16');lang=next((LANG[i] for i in [1,2,3] if u.startswith('/'+PREFIX[i])),LANG[0])
  s=s.replace("</head>",'<link rel="stylesheet" href="/assets/site-rhythm.css?v=4"><link rel="stylesheet" href="/assets/account-menu.css?v=6"></head>',1)
  if 'id="community-copy"' not in s:s=s.replace('</body>',ACCOUNT_COPY[lang]+'</body>',1)
  if not re.search(r'<script[^>]+src="/assets/community\.js(?:\?[^"]*)?"',s):

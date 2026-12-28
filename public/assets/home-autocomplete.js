@@ -10,10 +10,13 @@ const aliases={
  es:['restaurante|restaurantes|comer|comida|gastronomía','café|cafés|cafetería|cafeterías|pastelería|panadería','hotel|hoteles|alojamiento|alojamientos|dormir','ocio nocturno|noche|bar|bares|discoteca|discotecas|club','arte|cultura|galería|museo|museos|cine|teatro','compras|tienda|tiendas|shopping|mercado','descubrir|jardín|jardines|parque|parques','deporte|bienestar|fitness|gimnasio|spa|masaje','salud|farmacia|médico|clínica|dentista','coworking|espacio de trabajo|oficina compartida','inmobiliaria|inmueble|propiedad|alquiler|comprar','empresa|empresas|negocio|negocios|servicio|servicios']
 };
 const categoryLabel={fr:'Catégorie',en:'Category',ar:'الفئة',es:'Categoría'}[lang]||'Category';
-const categories=[...document.querySelectorAll('#gx-index a')].map((a,i)=>({name:a.textContent.trim(),href:a.getAttribute('href'),aliases:(aliases[lang]?.[i]||'').split('|').map(norm)}));
+const worship=JSON.parse(document.querySelector('#home-worship-search')?.textContent||'{"categories":[],"places":[]}');
+const extra=worship.categories.map(c=>({...c,aliases:c.aliases.split('|').map(norm)}));
+const categories=[...document.querySelectorAll('#gx-index a')].map((a,i)=>({name:a.textContent.trim(),href:a.getAttribute('href'),aliases:(aliases[lang]?.[i]||'').split('|').map(norm)})).filter(c=>!extra.some(x=>x.href===c.href)).concat(extra);
+const searchPlaces=data.concat(worship.places.map(p=>({...p,[lang]:p.kind+' · '+p.text})));
 function ranked(q){
  const matched=q.length>=2?categories.map(c=>({c,score:c.aliases.some(a=>a&&a===q)||norm(c.name)===q?100:c.aliases.some(a=>a&&a.startsWith(q))||norm(c.name).startsWith(q)?80:0})).filter(x=>x.score).sort((a,b)=>b.score-a.score).slice(0,3).map(x=>x.c):[];
- const scores=data.map(d=>{const n=norm(name(d)),alt=norm(d.n),text=norm(d[lang]);let score=0;if(n===q||alt===q)score=100;else if(n.startsWith(q)||alt.startsWith(q))score=80;else if(n.split(/\s+/).some(t=>t.startsWith(q))||alt.split(/\s+/).some(t=>t.startsWith(q)))score=65;else if(n.includes(q)||alt.includes(q))score=50;else if(q.length>2&&text.includes(q))score=15;
+ const scores=searchPlaces.map(d=>{const n=norm(name(d)),alt=norm(d.n),text=norm(d[lang]),other=(d.aliases||[]).map(norm);let score=0;if(n===q||alt===q||other.includes(q))score=100;else if(n.startsWith(q)||alt.startsWith(q)||other.some(v=>v.startsWith(q)))score=80;else if(n.split(/\s+/).some(t=>t.startsWith(q))||alt.split(/\s+/).some(t=>t.startsWith(q)))score=65;else if(n.includes(q)||alt.includes(q))score=50;else if(q.length>2&&text.includes(q))score=15;
  // Category intent produces real members even for plural or partial queries.
  if(matched.some(c=>d.profile?.startsWith(c.href)&&d.profile!==c.href))score=Math.max(score,40);
  return {d,score}}).filter(x=>x.score).sort((a,b)=>b.score-a.score||name(a.d).localeCompare(name(b.d),lang)).map(x=>x.d).slice(0,7);

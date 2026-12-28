@@ -128,10 +128,16 @@ def build(root,origin,read,write,meta,lg,setgraph,indexed,lastmod):
    s=read(p);s,n=re.subn(r'(<section class="category-hubs"[^>]*>.*?<nav[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+link+m[3],s,count=1,flags=re.S);assert n==1;write(p,s)
   s=read(HOME[j]);hlink=f'<a href="{BASE[j]}">{e(ROOT_LABEL[j])}</a>'
   s,n=re.subn(r'(<(?:div|nav) class="gx-index"[^>]*>)(.*?)(</(?:div|nav)>)',lambda m:m[1]+m[2]+hlink+m[3],s,flags=re.S);assert n>=1
+  # Localized civic search records are kept separate from business map data.
+  all_aliases=['places of worship|place of worship|lieux de culte|lieu de culte|lugares de culto|lugar de culto|أماكن العبادة|مكان عبادة','mosque|mosques|mosquee|mosquees|mezquita|mezquitas|masjid|masajid|مسجد|مساجد|المساجد|جامع|جوامع|prayer times|horaires de prière|مواقيت الصلاة','church|churches|eglise|eglises|iglesia|iglesias|كنيسة|كنائس|الكنائس','synagogue|synagogues|sinagoga|sinagogas|معبد يهودي|معابد يهودية|المعابد اليهودية']
+  search_data={'categories':[{'name':ROOT_LABEL[j],'href':BASE[j],'aliases':all_aliases[0]}]+[{'name':TYPE_LABEL[k][j],'href':caturl(j,k),'aliases':all_aliases[k+1]} for k in range(3)],'places':[{'n':d['name'][j],'profile':url(j,d),'kind':SINGULAR[d['type']][j],'aliases':d['name'],'text':d['name'][j]+' '+d['address'][j]} for d in PLACES]}
+  s=s.replace('</body>','<script type="application/json" id="home-worship-search">'+json.dumps(search_data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script></body>',1)
+  s=s.replace('/assets/home-autocomplete.js?v=3','/assets/home-autocomplete.js?v=4')
   write(HOME[j],s)
  # Discoverable in the smart search index, but never in business review taxonomy/API.
  p=root/'public/assets/gueliz-search-index.json'
  index=json.loads(p.read_text());index['categories']['worship']=ROOT_LABEL
+ index['categoryLinks']={'worship':{'labels':ROOT_LABEL,'urls':BASE},**{'worship-'+str(k):{'labels':TYPE_LABEL[k],'urls':[caturl(j,k) for j in range(4)]} for k in range(3)}}
  for d in PLACES:
   typ='worship-'+str(d['type']);labels=SINGULAR[d['type']];index['kindLabels'][typ]=labels
   index['rows'].append({'name':d['name'][1],'slug':d['slug'],'category':'worship','type':typ,'labels':labels,'cuisines':[],'features':[],'text':[d['name'][j]+' '+d['desc'][j] for j in range(4)],'summary':[d['desc'][j] for j in range(4)],'address':d['address'][1],'urls':[url(j,d) for j in range(4)],'coord':None,'stars':None,'directions':directions(d),'hours':[],'evidenceFeatures':[],'mealPrice':None,'evidenceNotes':{}})
