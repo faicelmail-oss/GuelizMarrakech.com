@@ -2697,10 +2697,10 @@
         "Piscina exterior e infantil"
       ],
       "breakfast": [
-        "Buffet",
-        "Buffet",
-        "بوفيه",
-        "Bufé"
+        "Buffet de 8 h à 11 h",
+        "Buffet 8–11 AM",
+        "بوفيه من 08:00 إلى 11:00",
+        "Bufé de 8 a 11 h"
       ],
       "food": [
         "Bazz’art, Comptoir Nomade et Bazz’art Lounge Bar",
@@ -2737,6 +2737,18 @@
         "Airport shuttle at extra charge",
         "نقل المطار برسوم إضافية",
         "Traslado al aeropuerto de pago"
+      ],
+      "bath": [
+        "Baignoire et WC séparés dans les catégories publiées",
+        "Bathtub and separate toilet in listed room categories",
+        "حوض استحمام ومرحاض مستقل في فئات الغرف المعلنة",
+        "Bañera y aseo separado en las categorías publicadas"
+      ],
+      "tea": [
+        "Plateau thé/café en chambre",
+        "In-room tea and coffee facilities",
+        "شاي وقهوة في الغرفة",
+        "Té y café en habitación"
       ]
     },
     "classificationSource": "association"
@@ -2878,5 +2890,87 @@
       ]
     },
     "classificationSource": "association"
+  },
+  "ibis-marrakech-centre-gare": {
+    "stars": 0,
+    "official": true,
+    "sources": [
+      "https://all.accor.com/hotel/2034/index.en.shtml",
+      "https://all.accor.com/hotel/2034/index.fr.shtml"
+    ],
+    "facts": {
+      "room": [
+        "109 chambres",
+        "109 rooms",
+        "109 غرف",
+        "109 habitaciones"
+      ],
+      "clock": [
+        "14:00 / 12:00",
+        "14:00 / 12:00",
+        "14:00 / 12:00",
+        "14:00 / 12:00"
+      ],
+      "bath": [
+        "Salle de bains privative",
+        "Private bathroom",
+        "حمام خاص",
+        "Baño privado"
+      ],
+      "wifi": [
+        "Gratuit",
+        "Free",
+        "مجاني",
+        "Gratis"
+      ],
+      "ac": [
+        "Climatisation",
+        "Air conditioning",
+        "تكييف الهواء",
+        "Aire acondicionado"
+      ],
+      "tv": [
+        "Télévision écran plat",
+        "Flat-screen television",
+        "تلفاز بشاشة مسطحة",
+        "Televisión de pantalla plana"
+      ],
+      "pool": [
+        "Extérieure",
+        "Outdoor",
+        "مسبح خارجي",
+        "Exterior"
+      ],
+      "breakfast": [
+        "Buffet, en supplément",
+        "Buffet, extra charge",
+        "بوفيه برسوم إضافية",
+        "Bufé, de pago"
+      ],
+      "food": [
+        "Restaurant ibis Kitchen et bar",
+        "ibis Kitchen restaurant and bar",
+        "مطعم إيبيس كيتشن وبار",
+        "Restaurante ibis Kitchen y bar"
+      ],
+      "parking": [
+        "Parking privé extérieur, 16 places, accessible 24 h/24",
+        "Private outdoor car park, 16 spaces, open 24 hours",
+        "موقف خاص خارجي 16 مكانًا مفتوح 24 ساعة",
+        "Aparcamiento privado exterior, 16 plazas, abierto 24 horas"
+      ],
+      "policy": [
+        "Animaux acceptés, supplément",
+        "Pets permitted, additional charge",
+        "الحيوانات الأليفة مسموح بها برسوم إضافية",
+        "Mascotas admitidas, suplemento"
+      ],
+      "laundry": [
+        "Pressing et repassage",
+        "Dry cleaning and ironing",
+        "تنظيف الملابس والكي",
+        "Tintorería y planchado"
+      ]
+    }
   }
 }

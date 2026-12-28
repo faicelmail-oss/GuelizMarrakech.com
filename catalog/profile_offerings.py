@@ -35,14 +35,20 @@ def section(d,j,all_data,new):
   out+=sect('products-menu',title,content)
  if p.get('rooms'):
   title=['Chambres et suites','Rooms and suites','الغرف والأجنحة','Habitaciones y suites'][j]
-  roomnote=['Catégories et capacités annoncées par l’hôtel ; tarifs et disponibilités dépendent des dates.','Room categories and capacities listed by the hotel; rates and availability depend on your dates.','فئات الغرف والسعات المعلنة لدى الفندق؛ تعتمد الأسعار والتوفر على التواريخ.','Categorías y capacidades anunciadas por el hotel; tarifas y disponibilidad dependen de las fechas.'][j]
   rows=[]
   for r in p['rooms']:
-   adults=str(r['adults'])+' '+['adultes max.','adults max.','بالغين كحد أقصى','adultos máx.'][j]
-   if r.get('children'):adults+=' + '+str(r['children'])+' '+['enfants (0–12 ans)','children (0–12)','طفل (0–12 سنة)','niños (0–12 años)'][j]
-   size=f'<span class="room-size">{r["m2"]} m²</span>' if r.get('m2') else ''
-   rows.append(f'<li class="room-row"><div><strong>{e(r["name"][j])}</strong><span class="room-details">{e(adults)} · {e(r["beds"][j])}</span></div>{size}</li>')
-  out+=sect('room-types',title,f'<p class="offer-intro">{roomnote}</p><ul class="room-list">{"".join(rows)}</ul>'+ext(p['url'],['Consulter les chambres et réserver','View rooms and book','عرض الغرف والحجز','Consultar habitaciones y reservar'][j]))
+   parts=[]
+   if r.get('guests'):parts.append(str(r['guests'])+' '+['personnes max.','guests max.','أشخاص كحد أقصى','personas máx.'][j])
+   elif r.get('adults'):
+    adults=str(r['adults'])+' '+['adultes max.','adults max.','بالغين كحد أقصى','adultos máx.'][j]
+    if r.get('children'):adults+=' + '+str(r['children'])+' '+['enfants (0–12 ans)','children (0–12)','طفل (0–12 سنة)','niños (0–12 años)'][j]
+    parts.append(adults)
+   if r.get('beds'):parts.append(r['beds'][j])
+   if r.get('detail'):parts.append(r['detail'][j])
+   size_text=([ 'Dès ','From ','من ','Desde '][j] if r.get('m2From') else '')+str(r.get('m2'))+' m²'
+   size=f'<span class="room-size">{e(size_text)}</span>' if r.get('m2') else ''
+   rows.append(f'<li class="room-row"><div><strong>{e(r["name"][j])}</strong><span class="room-details">{e(" · ".join(parts))}</span></div>{size}</li>')
+  out+=sect('room-types',title,f'<ul class="room-list">{"".join(rows)}</ul>'+ext(p['url'],['Consulter les chambres et réserver','View rooms and book','عرض الغرف والحجز','Consultar habitaciones y reservar'][j]))
  if p.get('meetings'):
   title=['Salles de réunion et événements','Meeting and event spaces','قاعات الاجتماعات والفعاليات','Salas de reuniones y eventos'][j]
   rows=[]
@@ -81,8 +87,24 @@ def schema(node,d,j):
  if p.get('rooms'):
   types=[]
   for r in p['rooms']:
-   room={'@type':'HotelRoom','name':r['name'][j],'bed':r['beds'][j]}
-   if r.get('m2'):room['floorSize']={'@type':'QuantitativeValue','value':r['m2'],'unitCode':'MTK'}
-   if not r.get('children'):room['occupancy']={'@type':'QuantitativeValue','maxValue':r['adults'],'unitText':['adulte','adult','بالغ','adulto'][j]}
+   if r.get('bundle'):continue
+   room={'@type':'HotelRoom','name':r['name'][j]}
+   if r.get('beds'):room['bed']=r['beds'][j]
+   if r.get('detail'):room['description']=r['detail'][j]
+   if r.get('m2'):room['floorSize']={'@type':'QuantitativeValue',('minValue' if r.get('m2From') else 'value'):r['m2'],'unitCode':'MTK'}
+   if r.get('guests'):room['occupancy']={'@type':'QuantitativeValue','maxValue':r['guests'],'unitText':['personne','person','شخص','persona'][j]}
+   elif r.get('adults'):
+    room['additionalProperty']=[{'@type':'PropertyValue','name':['Capacité adultes','Adult capacity','سعة البالغين','Capacidad de adultos'][j],'value':r['adults']}]
+    if r.get('children'):room['additionalProperty'].append({'@type':'PropertyValue','name':['Enfants (0–12 ans)','Children (0–12)','الأطفال (0–12 سنة)','Niños (0–12 años)'][j],'value':r['children']})
    types.append(room)
   node['containsPlace']=types
+ if p.get('stay') and node.get('@type') in ('Hotel','LodgingBusiness','BedAndBreakfast','Hostel','Resort'):
+  stay=p['stay']
+  for key,prop in [('checkin','checkinTime'),('checkout','checkoutTime')]:
+   if stay.get(key):
+    assert re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d',stay[key])
+    node[prop]=stay[key]
+  if stay.get('rooms'):
+   assert isinstance(stay['rooms'],int) and stay['rooms']>0
+   node['numberOfRooms']=stay['rooms']
+  if isinstance(stay.get('petsAllowed'),bool):node['petsAllowed']=stay['petsAllowed']

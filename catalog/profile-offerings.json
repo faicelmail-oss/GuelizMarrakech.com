@@ -1243,11 +1243,12 @@
           ],
           "adults": 6,
           "beds": [
-            "Deux chambres communicantes ; disposition à confirmer",
-            "Two connected rooms; confirm bed layout",
-            "غرفتان متصلتان؛ تحقق من توزيع الأسرة",
-            "Dos habitaciones comunicadas; confirmar camas"
-          ]
+            "Deux chambres communicantes",
+            "Two connected rooms",
+            "غرفتان متصلتان",
+            "Dos habitaciones comunicadas"
+          ],
+          "bundle": true
         }
       ],
       "meetings": [
@@ -1341,7 +1342,12 @@
             "El hotel indica unos 1,2 km y 15 minutos a pie desde la estación por Hassan II y Mohammed V; el tiempo depende del recorrido y ritmo."
           ]
         ]
-      ]
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00",
+        "rooms": 193
+      }
     },
     "zola-turkish-cuisine": {
       "kind": "menu",
@@ -1997,6 +2003,193 @@
             "El restaurante fecha su carta el 7 de junio de 2026 e indica que platos y precios pueden variar según la temporada y los costes. Consulta la carta en el local."
           ]
         ]
+      ]
+    },
+    "novotel-marrakech-hivernage": {
+      "kind": "hotel",
+      "url": "https://all.accor.com/hotel/6218/index.en.shtml#section-rooms",
+      "sources": [
+        "https://all.accor.com/hotel/6218/index.en.shtml",
+        "https://all.accor.com/hotel/6218/index.fr.shtml"
+      ],
+      "stay": {
+        "checkin": "14:00:00",
+        "checkout": "12:00:00",
+        "rooms": 112
+      },
+      "rooms": [
+        {
+          "name": [
+            "Supérieure double côté ville",
+            "Superior double, city view",
+            "غرفة سوبيريور مزدوجة بإطلالة المدينة",
+            "Superior doble, vistas a la ciudad"
+          ],
+          "beds": [
+            "1 lit double et 1 canapé-lit simple",
+            "1 double bed and 1 single sofa bed",
+            "سرير مزدوج وأريكة سرير فردية",
+            "1 cama doble y 1 sofá cama individual"
+          ],
+          "m2": 27,
+          "guests": 3,
+          "detail": [
+            "Coin bureau, micro-ondes, baignoire et WC séparés.",
+            "Work area, microwave, bathtub and separate toilet.",
+            "مكان للعمل وميكروويف وحوض استحمام ومرحاض مستقل.",
+            "Zona de trabajo, microondas, bañera y aseo separado."
+          ]
+        },
+        {
+          "name": [
+            "Supérieure double côté piscine",
+            "Superior double, pool view",
+            "غرفة سوبيريور مزدوجة بإطلالة المسبح",
+            "Superior doble, vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit double et 1 canapé-lit simple",
+            "1 double bed and 1 single sofa bed",
+            "سرير مزدوج وأريكة سرير فردية",
+            "1 cama doble y 1 sofá cama individual"
+          ],
+          "m2": 27,
+          "guests": 3,
+          "detail": [
+            "Coin bureau, micro-ondes, baignoire et WC séparés.",
+            "Work area, microwave, bathtub and separate toilet.",
+            "مكان للعمل وميكروويف وحوض استحمام ومرحاض مستقل.",
+            "Zona de trabajo, microondas, bañera y aseo separado."
+          ]
+        },
+        {
+          "name": [
+            "Supérieure lits jumeaux",
+            "Superior twin",
+            "غرفة سوبيريور بسريرين فرديين",
+            "Superior con dos camas"
+          ],
+          "beds": [
+            "2 lits simples et 1 canapé-lit simple",
+            "2 single beds and 1 single sofa bed",
+            "سريران فرديان وأريكة سرير فردية",
+            "2 camas individuales y 1 sofá cama individual"
+          ],
+          "m2": 27,
+          "guests": 3,
+          "detail": [
+            "Vue ville ou piscine suivant la chambre.",
+            "City or pool view depending on the room.",
+            "إطلالة المدينة أو المسبح حسب الغرفة.",
+            "Vistas a la ciudad o la piscina según la habitación."
+          ]
+        },
+        {
+          "name": [
+            "Deluxe",
+            "Deluxe room",
+            "غرفة ديلوكس",
+            "Habitación deluxe"
+          ],
+          "m2": 30,
+          "guests": 3,
+          "detail": [
+            "Vue ville ou piscine, machine Nespresso, micro-ondes, baignoire et WC séparés.",
+            "City or pool view, Nespresso machine, microwave, bathtub and separate toilet.",
+            "إطلالة المدينة أو المسبح وماكينة نسبرسو وميكروويف وحوض استحمام ومرحاض مستقل.",
+            "Vistas a la ciudad o piscina, máquina Nespresso, microondas, bañera y aseo separado."
+          ]
+        }
+      ]
+    },
+    "ibis-marrakech-centre-gare": {
+      "kind": "hotel",
+      "url": "https://all.accor.com/hotel/2034/index.en.shtml#section-rooms",
+      "sources": [
+        "https://all.accor.com/hotel/2034/index.en.shtml",
+        "https://all.accor.com/hotel/2034/index.fr.shtml"
+      ],
+      "stay": {
+        "checkin": "14:00:00",
+        "checkout": "12:00:00",
+        "rooms": 109,
+        "petsAllowed": true
+      },
+      "rooms": [
+        {
+          "name": [
+            "Standard double",
+            "Standard double",
+            "غرفة ستاندارد مزدوجة",
+            "Estándar doble"
+          ],
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "m2From": true,
+          "detail": [
+            "Bureau, salle de bains privative et climatisation.",
+            "Desk, private bathroom and air conditioning.",
+            "مكتب وحمام خاص وتكييف.",
+            "Escritorio, baño privado y aire acondicionado."
+          ]
+        },
+        {
+          "name": [
+            "Standard lits jumeaux",
+            "Standard twin",
+            "غرفة ستاندارد بسريرين فرديين",
+            "Estándar con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "m2From": true
+        },
+        {
+          "name": [
+            "Sweet Room by ibis double",
+            "Sweet Room by ibis double",
+            "سويت روم باي إيبيس مزدوجة",
+            "Sweet Room by ibis doble"
+          ],
+          "beds": [
+            "1 lit double Sweet Bed",
+            "1 Sweet Bed double",
+            "سرير مزدوج سويت بد",
+            "1 cama doble Sweet Bed"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "m2From": true
+        },
+        {
+          "name": [
+            "Sweet Room by ibis lits jumeaux",
+            "Sweet Room by ibis twin",
+            "سويت روم باي إيبيس بسريرين فرديين",
+            "Sweet Room by ibis con dos camas"
+          ],
+          "beds": [
+            "2 lits simples Sweet Bed",
+            "2 Sweet Bed single beds",
+            "سريران فرديان سويت بد",
+            "2 camas individuales Sweet Bed"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "m2From": true
+        }
       ]
     }
   }
