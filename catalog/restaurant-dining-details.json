@@ -39990,5 +39990,472 @@
       "بطاقة بنكية",
       "Tarjeta bancaria"
     ]
+  },
+  "zama-zama-marrakech": {
+    "checked": "2026-12-28",
+    "menuDate": "2026-04-21",
+    "menuUrl": "https://drive.google.com/file/d/17nJt2Vi5Pyy_eXH3Vbg_cqOGE-ilP535/view",
+    "reservationUrl": "https://book.eat-now.io/zama-zama",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "hideUnknownHours": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Marocaine et levantine contemporaine",
+      "Contemporary Moroccan and Levantine",
+      "مغربية ومشرقية معاصرة",
+      "Marroquí y levantina contemporánea"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte en français",
+          "French menu",
+          "القائمة بالفرنسية",
+          "Carta en francés"
+        ],
+        "url": "https://drive.google.com/file/d/17nJt2Vi5Pyy_eXH3Vbg_cqOGE-ilP535/view"
+      },
+      {
+        "label": [
+          "Carte en anglais",
+          "English menu",
+          "القائمة بالإنجليزية",
+          "Carta en inglés"
+        ],
+        "url": "https://drive.google.com/file/d/1b7W9fC9QhjDNIXRWy4qUyWaLfBAvsjKs/view"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "role": "reservation",
+        "url": "https://book.eat-now.io/zama-zama"
+      }
+    ],
+    "sources": [
+      "https://www.zamazamazama.com/",
+      "https://drive.google.com/file/d/17nJt2Vi5Pyy_eXH3Vbg_cqOGE-ilP535/view",
+      "https://drive.google.com/file/d/1b7W9fC9QhjDNIXRWy4qUyWaLfBAvsjKs/view",
+      "https://book.eat-now.io/zama-zama",
+      "https://www.origamimi.com/2026/07/28/le-restaurant-arabesque-de-lete-zama-zama/",
+      "https://ledesk.ma/culture/zama-zama-la-nouvelle-table-maroco-libanaise-du-barometre-a-marrakech/"
+    ],
+    "reviewNotes": "Both menu PDFs linked by the operator website; French menu actual April 21, 2026 edition, originals consulted. No prices or exact disputed hours. Primary capacity and reservation.",
+    "visit": [
+      {
+        "label": [
+          "Salle et terrasse",
+          "Dining room and terrace",
+          "القاعة والتراس",
+          "Sala y terraza"
+        ],
+        "text": [
+          "110 places en salle et 55 en extérieur.",
+          "110 indoor and 55 outdoor seats.",
+          "110 مقاعد داخلية و55 خارجية.",
+          "110 plazas interiores y 55 exteriores."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Terrasse",
+          "Outdoor seating",
+          "جلسات خارجية",
+          "Terraza"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Privatisation",
+          "Private events",
+          "المناسبات الخاصة",
+          "Eventos privados"
+        ],
+        "text": [
+          "Réceptions, buffets et dîners assis en privatisation intégrale.",
+          "Full private hire for receptions, buffets and seated dinners.",
+          "إمكانية حجز المطعم بالكامل للاستقبالات والبوفيهات والعشاء على الطاولات.",
+          "Privatización completa para recepciones, bufés y cenas sentadas."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Bar et musique",
+          "Bar and music",
+          "البار والموسيقى",
+          "Bar y música"
+        ],
+        "text": [
+          "Cocktails de Baromètre Marrakech et programmation mêlant deep house arabe et classiques revisités.",
+          "Cocktails by Baromètre Marrakech and music spanning Arabic deep house and reworked classics.",
+          "كوكتيلات من بارومتر مراكش وبرنامج موسيقي يجمع الديب هاوس العربي والكلاسيكيات المعاد توزيعها.",
+          "Cócteles de Baromètre Marrakech y música que combina deep house árabe y clásicos reinterpretados."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Bar",
+          "Bar",
+          "بار",
+          "Bar"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Contact et réservation",
+          "Contact and reservations",
+          "التواصل والحجز",
+          "Contacto y reservas"
+        ],
+        "text": [
+          "Réservation en ligne ou au +212 700 74 47 33 ; contact@zamazamazama.com.",
+          "Online reservations or +212 700 74 47 33; contact@zamazamazama.com.",
+          "الحجز عبر الإنترنت أو على الرقم ‎+212 700 74 47 33؛ contact@zamazamazama.com.",
+          "Reserva en línea o en el +212 700 74 47 33; contact@zamazamazama.com."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Entrées",
+          "Starters",
+          "المقبلات",
+          "Entrantes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Houmous fatteh",
+              "Hummus fatteh",
+              "حمص فتة",
+              "Hummus fatteh"
+            ],
+            "description": [
+              "Houmous d’inspiration levantine et morceaux de pain pita grillé.",
+              "Levantine-style hummus with crisp pita pieces.",
+              "حمص على الطريقة المشرقية مع قطع خبز البيتا المقرمشة.",
+              "Hummus de inspiración levantina con trozos crujientes de pan pita."
+            ]
+          },
+          {
+            "name": [
+              "Tfaya au chèvre chaud",
+              "Warm goat cheese tfaya",
+              "تفاية بجبن الماعز الدافئ",
+              "Tfaya con queso de cabra"
+            ],
+            "description": [
+              "Chèvre chaud et confit d’oignons parfumé à la cannelle.",
+              "Warm goat cheese with cinnamon-seasoned onion jam.",
+              "جبن ماعز دافئ مع مربى البصل المعطر بالقرفة.",
+              "Queso de cabra caliente con confitura de cebolla a la canela."
+            ]
+          },
+          {
+            "name": [
+              "Ceviche Barba",
+              "Ceviche Barba",
+              "سيفيتشي باربا",
+              "Ceviche Barba"
+            ],
+            "description": [
+              "Bar mariné avec betterave et coriandre.",
+              "Sea bass marinated with beetroot and cilantro.",
+              "سمك القاروص المتبل بالشمندر والكزبرة.",
+              "Lubina marinada con remolacha y cilantro."
+            ]
+          },
+          {
+            "name": [
+              "Marrakesh-Beyrouth",
+              "Marrakesh-Beirut",
+              "مراكش بيروت",
+              "Marrakech-Beirut"
+            ],
+            "description": [
+              "Assortiment de tomates confites, aubergine, taboulé et carottes acidulées.",
+              "Sharing selection of preserved tomatoes, eggplant dip, tabbouleh and tangy carrots.",
+              "تشكيلة من الطماطم المطهوة وبابا غنوج والتبولة والجزر الحامض.",
+              "Selección de tomates confitados, baba ganush, tabulé y zanahoria ácida."
+            ]
+          },
+          {
+            "name": [
+              "Salade Zamalek",
+              "Zamalek salad",
+              "سلطة الزمالك",
+              "Ensalada Zamalek"
+            ],
+            "description": [
+              "Poulet rôti avec mangue, avocat et pistaches.",
+              "Roast chicken with mango, avocado and pistachios.",
+              "دجاج مشوي مع المانغو والأفوكادو والفستق.",
+              "Pollo asado con mango, aguacate y pistachos."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "À partager",
+          "Sharing plates",
+          "أطباق للمشاركة",
+          "Para compartir"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Daghmira Parmentier",
+              "Daghmira Parmentier",
+              "بارمونتيي بالدغميرة",
+              "Parmentier de daghmira"
+            ],
+            "description": [
+              "Poulet mijoté à la marocaine sous une purée gratinée.",
+              "Moroccan-style braised chicken beneath oven-browned mashed potatoes.",
+              "دجاج مطهو بالدغميرة المغربية تحت بطاطس مهروسة محمرة في الفرن.",
+              "Pollo guisado al estilo marroquí cubierto de puré gratinado."
+            ]
+          },
+          {
+            "name": [
+              "Briouates Thalata",
+              "Thalata briouats",
+              "بريوات ثلاثية الجبن",
+              "Briouats Thalata"
+            ],
+            "description": [
+              "Feuilletés aux trois fromages accompagnés de labneh au persil.",
+              "Three-cheese pastries served with parsley labneh.",
+              "بريوات بثلاثة أنواع من الجبن مع لبنة بالبقدونس.",
+              "Pastelitos de tres quesos con labneh al perejil."
+            ]
+          },
+          {
+            "name": [
+              "Falafels Tarator",
+              "Falafels tarator",
+              "فلافل طرطور",
+              "Falafel con tarator"
+            ],
+            "description": [
+              "Falafels libanais avec sauce crémeuse de sésame.",
+              "Lebanese falafels with creamy sesame sauce.",
+              "فلافل لبنانية مع صلصة السمسم الكريمية.",
+              "Falafel libanés con salsa cremosa de sésamo."
+            ]
+          },
+          {
+            "name": [
+              "Kefta Meshwya",
+              "Kefta meshwya",
+              "كفتة مشوية",
+              "Kefta meshwya"
+            ],
+            "description": [
+              "Viande hachée grillée, tomates, oignons et sauce de poivrons.",
+              "Grilled ground meat, tomatoes, onions and pepper sauce.",
+              "كفتة مشوية مع الطماطم والبصل وصلصة الفلفل.",
+              "Carne picada a la parrilla con tomates, cebollas y salsa de pimientos."
+            ]
+          },
+          {
+            "name": [
+              "Poulpe levantin",
+              "Levantine octopus",
+              "أخطبوط مشرقي",
+              "Pulpo levantino"
+            ],
+            "description": [
+              "Croquettes de poulpe et pomme de terre, sauce épicée aigre-douce.",
+              "Octopus and potato croquettes with a tangy, spicy sauce.",
+              "كروكيت الأخطبوط والبطاطس مع صلصة حارة حلوة وحامضة.",
+              "Croquetas de pulpo y patata con salsa agridulce picante."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Plats",
+          "Main dishes",
+          "الأطباق الرئيسية",
+          "Platos principales"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Osso Bucco Mrozia",
+              "Mrozia osso buco",
+              "أوسو بوكو بالمروزية",
+              "Osobuco mrozia"
+            ],
+            "description": [
+              "Bœuf effiloché aux épices, amandes et os à moelle.",
+              "Shredded spiced beef with almonds and bone marrow.",
+              "لحم بقر مفتت بالتوابل مع اللوز وعظم النخاع.",
+              "Ternera deshebrada con especias, almendras y tuétano."
+            ]
+          },
+          {
+            "name": [
+              "Tawouk",
+              "Tawouk",
+              "طاووق",
+              "Tawouk"
+            ],
+            "description": [
+              "Poulet mariné grillé avec sauce toum à l’ail, pita et riz au curry.",
+              "Marinated grilled chicken with garlic toum, crisp pita and curry rice.",
+              "دجاج متبل ومشوي مع صلصة الثوم وخبز البيتا وأرز بالكاري.",
+              "Pollo marinado a la parrilla con toum de ajo, pita y arroz al curry."
+            ]
+          },
+          {
+            "name": [
+              "Le Tigre qui Danse",
+              "The Dancing Tiger",
+              "النمر الراقص",
+              "El Tigre que Baila"
+            ],
+            "description": [
+              "Filet de bœuf, ras el hanout et gingembre, gratin de pommes de terre.",
+              "Beef tenderloin with ras el hanout and ginger, served with potato gratin.",
+              "فيليه البقر برأس الحانوت والزنجبيل مع غراتان البطاطس.",
+              "Solomillo de ternera con ras el hanout y jengibre, acompañado de gratinado de patata."
+            ]
+          },
+          {
+            "name": [
+              "Loup bar doré",
+              "Golden sea bass",
+              "قاروص ذهبي",
+              "Lubina dorada"
+            ],
+            "description": [
+              "Tajine de bar sauvage, taktouka-chermoula et pommes de terre fondantes.",
+              "Wild sea bass tagine with taktouka-chermoula and tender potatoes.",
+              "طاجين القاروص البري بالتكتوكة والشرمولة والبطاطس الطرية.",
+              "Tajín de lubina salvaje con taktouka-chermoula y patatas tiernas."
+            ]
+          },
+          {
+            "name": [
+              "Agneau Samarkand",
+              "Samarkand lamb",
+              "لحم غنم سمرقند",
+              "Cordero Samarcanda"
+            ],
+            "description": [
+              "Côtelettes d’agneau au beurre de câpres et gnocchis aux herbes.",
+              "Lamb chops with caper butter and herbed gnocchi.",
+              "ريش الغنم بزبدة الكبر ونيوكي بالأعشاب.",
+              "Chuletas de cordero con mantequilla de alcaparras y ñoquis de hierbas."
+            ]
+          },
+          {
+            "name": [
+              "Perles du Maghreb",
+              "Maghreb pearls",
+              "لآلئ المغرب الكبير",
+              "Perlas del Magreb"
+            ],
+            "description": [
+              "Mhamssa façon risotto, safran, parmesan et palourdes.",
+              "Mhamssa wheat pearls cooked risotto-style with saffron, Parmesan and clams.",
+              "محمصة على طريقة الريزوتو بالزعفران والبارميزان والمحار.",
+              "Perlas de trigo mhamssa al estilo risotto con azafrán, parmesano y almejas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts et douceurs",
+          "Desserts and sweet drinks",
+          "الحلويات والمشروبات الحلوة",
+          "Postres y bebidas dulces"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Fondant au chocolat",
+              "Chocolate fondant",
+              "فوندان الشوكولاتة",
+              "Fondant de chocolate"
+            ],
+            "description": [
+              "Gâteau au chocolat servi avec glaces vanille et amlou.",
+              "Chocolate cake with vanilla and amlou ice creams.",
+              "كعكة الشوكولاتة مع مثلجات الفانيلا وأملو.",
+              "Pastel de chocolate con helados de vainilla y amlou."
+            ]
+          },
+          {
+            "name": [
+              "Jawhara",
+              "Jawhara",
+              "جوهرة",
+              "Jawhara"
+            ],
+            "description": [
+              "Dessert croustillant à la fleur d’oranger et pistache.",
+              "Crisp dessert with orange blossom and pistachio.",
+              "حلوى مقرمشة بماء الزهر والفستق.",
+              "Postre crujiente de azahar y pistacho."
+            ]
+          },
+          {
+            "name": [
+              "Tarte aux pommes",
+              "Apple tart",
+              "فطيرة التفاح",
+              "Tarta de manzana"
+            ],
+            "description": [
+              "Pommes de Midelt caramélisées et parfumées à la cannelle.",
+              "Caramelized Midelt apples with cinnamon.",
+              "تفاح ميدلت المكرمل بالقرفة.",
+              "Manzanas de Midelt caramelizadas con canela."
+            ]
+          },
+          {
+            "name": [
+              "Glaces et sorbets",
+              "Ice creams and sorbets",
+              "المثلجات والسوربيه",
+              "Helados y sorbetes"
+            ],
+            "description": [
+              "Sélection de parfums du jour.",
+              "Daily selection of flavors.",
+              "نكهات مختارة حسب اليوم.",
+              "Selección de sabores del día."
+            ]
+          },
+          {
+            "name": [
+              "Cocktail façon pastilla",
+              "Pastilla-style cocktail",
+              "كوكتيل بنكهة البسطيلة",
+              "Cóctel estilo pastela"
+            ],
+            "description": [
+              "Crème d’amande, miel et gin parfumé à la fleur d’oranger.",
+              "Almond cream, honey and orange blossom gin.",
+              "كريمة اللوز والعسل وجين بماء الزهر.",
+              "Crema de almendras, miel y ginebra con azahar."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
