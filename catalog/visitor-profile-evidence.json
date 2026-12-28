@@ -190,7 +190,9 @@
     "lola-sky-lounge-marrakech",
     "petanque-social-club",
     "le-tire-bouchon",
-    "lardoise-du-marche"
+    "lardoise-du-marche",
+    "bouillon-gueliz",
+    "so-lounge-marrakech"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -2973,10 +2975,13 @@
     "so-lounge-marrakech": {
       "sources": [
         "https://sofitel.accor.com/en/hotels/3569/R007.restaurant.html",
-        "https://sofitel.accor.com/fr/hotels/3569/R007.restaurant.html"
+        "https://sam.ma/en/restaurant/so-lounge-marrakech",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d2143283-Reviews-So_Lounge-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/So-Lounge-Marrakech-Marrakesh"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Specific daily acts and admission terms vary; no promise of programming."
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "Official Accor meal/entertainment schedules, accessibility and booking; previously served dishes only."
     },
     "barometre-marrakech": {
       "sources": [
@@ -3464,12 +3469,17 @@
     },
     "bouillon-gueliz": {
       "sources": [
+        "https://latribunedemarrakech.com/bouillon-gueliz-restaurant-francais-marrakech/",
         "https://consonews.ma/lancements/bouillon-gueliz-installe-lesprit-des-bistrots-parisiens-a-marrakech",
+        "https://platinumlist.net/guide/fr/le-bouillon-gueliz-marrakech/",
+        "https://sam.ma/en/restaurant/le-bouillon-gueliz-marrakech",
         "https://aujourdhui.ma/lifestyle/le-bouillon-gueliz-la-cuisine-francaise-traditionnelle-a-prix-accessibles-a-marrakech",
-        "https://latribunedemarrakech.com/bouillon-gueliz-restaurant-francais-marrakech/"
+        "https://lumentables.com/restaurants/marrakech/bouillon",
+        "https://www.instagram.com/bouillon.gueliz/"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Launch reports corroborate location and concept, no official current menu. Removed opening-period prices and avoid exact daily specials or closing time."
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "Representative previously served choices; conflicting closing hours deliberately omitted, no current menu claim."
     },
     "lauberge-espagnole": {
       "sources": [
