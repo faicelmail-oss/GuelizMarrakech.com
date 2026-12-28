@@ -170,7 +170,10 @@
     "la-rosa-marrakech",
     "nola-by-ari",
     "lao-marrakech",
-    "lepicurien"
+    "lepicurien",
+    "restaurant-mb-marrakech",
+    "la-cuisine-de-mona",
+    "zola-turkish-cuisine"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -2635,10 +2638,13 @@
     },
     "la-cuisine-de-mona": {
       "sources": [
-        "https://www.lacuisinedemona.com/"
+        "https://www.lacuisinedemona.com/",
+        "https://www.lacuisinedemona.com/en/",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1037-cuisine-du-proche-et-moyen-orient/c99-restaurant-libanais/356467-la-cuisine-de-mona.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d1544900-Reviews-La_Cuisine_de_Mona-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Official menu link direct 200, selective typical dishes; no copied full menu or prices, no allergy/vegan guarantee."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator menu and corroborated practical details; no unsupported hours, accessibility or dietary claims."
     },
     "royal-tennis-club-de-marrakech": {
       "sources": [
@@ -3314,10 +3320,13 @@
     },
     "zola-turkish-cuisine": {
       "sources": [
-        "https://menu.zolamarrakech.com/"
+        "https://menu.zolamarrakech.com/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d34015069-Reviews-Zola_Turkish_Cuisine-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/Zola-Marrakech-Marrakesh",
+        "https://sam.ma/en/restaurant/zola-turkish-cuisine-marrakech"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Selected menu examples only; avoid volatile prices and unconfirmed hours."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator menu and corroborated practical details; no unsupported hours, accessibility or dietary claims."
     },
     "red-city-sushi": {
       "sources": [
@@ -3983,10 +3992,16 @@
     "restaurant-mb-marrakech": {
       "sources": [
         "https://restaurant-mb.com/",
-        "https://restaurant-mb.com/menu/"
+        "https://restaurant-mb.com/menu/",
+        "https://restaurant-mb.com/en/menu/",
+        "https://restaurant-mb.com/contact/",
+        "https://restaurant-mb.com/menu-dejeuner-a-marrakech-la-formule-semano/",
+        "https://restaurant-mb.com/menu-degustation-soir-marrakech-490/",
+        "https://vivre-le-maroc.com/lieu/restaurant-mb",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d25178066-Reviews-Restaurant_MB-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No seasonal or event price claims; timing for special events belongs in agenda."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator menu and corroborated practical details; no unsupported hours, accessibility or dietary claims."
     },
     "le-petit-cornichon": {
       "sources": [
