@@ -155,7 +155,10 @@
     "marrakech-dental-clinic",
     "la-mome-marrakech",
     "rotisserie-de-la-paix",
-    "my-kechmara"
+    "my-kechmara",
+    "comptoir-darna",
+    "palais-jad-mahal",
+    "nobu-restaurant-marrakech"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3073,11 +3076,14 @@
     },
     "nobu-restaurant-marrakech": {
       "sources": [
-        "https://www.noburestaurants.com/nobu-marrakech/home",
-        "https://www.noburestaurants.com/nobu-marrakech/contact-and-hours"
+        "https://noburestaurants.com/nobu-marrakech/menus",
+        "https://noburestaurants.com/nobu-marrakech/contact-and-hours",
+        "https://www.nobuhotels.com/marrakech/dining/",
+        "https://www.the-independent.com/travel/north-africa-middle-east/morocco/nobu-marrakech-hotel-review-morroco-b2894941.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d25286875-Reviews-Nobu_Restaurant_Marrakech-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Closing times differ between official sources; distinguish lounge and rooftop. No price or availability claims."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Dining room and bar hours use restaurant-specific current operator schedule. Separate Rooftop Garden. No unverified amenity or price claims."
     },
     "nobu-hotel-marrakech": {
       "sources": [
@@ -3097,19 +3103,30 @@
     },
     "palais-jad-mahal": {
       "sources": [
-        "https://www.palaisjadmahal.com/fr",
-        "https://www.palaisjadmahal.com/fr/menu"
+        "https://www.palaisjadmahal.com/fr/menu",
+        "https://www.palaisjadmahal.com/fr/diner-spectacle-marrakech",
+        "https://www.palaisjadmahal.com/en/live-music",
+        "https://www.palaisjadmahal.com/fr/lounge-bar",
+        "https://www.palaisjadmahal.com/en/restaurant-festif-marrakech",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d1025330-Reviews-Palais_Jad_Mahal-Marrakech_Marrakech_Safi.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d1025330-Reviews-or15-Palais_Jad_Mahal-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Typical published show sequence, no date-specific festive menus or price claims."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator regular menu and practical details corroborated. No price or availability claims."
     },
     "comptoir-darna": {
       "sources": [
-        "https://www.comptoirmarrakech.com/",
-        "https://www.comptoirmarrakech.com/en/faq"
+        "https://www.comptoirmarrakech.com/en/food-menu",
+        "https://www.comptoirmarrakech.com/carte-restaurant",
+        "https://www.comptoirmarrakech.com/en/faq",
+        "https://www.comptoirmarrakech.com/carte-boissons",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d816225-Reviews-Comptoir_Darna_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d816225-Reviews-or2055-Comptoir_Darna_Marrakech-Marrakech_Marrakech_Safi.html",
+        "https://www.gaultmillau.ma/fr/restaurant/comptoir-darna",
+        "https://jetsettimes.com/comptoir-darna-marrakech"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No rates or guarantees; specific table allocation conditional. Keep separate from booking functionality."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator regular menu and practical details corroborated. No price or availability claims."
     },
     "puma-marrakech-plaza": {
       "sources": [
