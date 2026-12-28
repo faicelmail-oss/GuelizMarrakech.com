@@ -3871,6 +3871,302 @@
           "bundle": true
         }
       ]
+    },
+    "hotel-almas": {
+      "kind": "hotel",
+      "url": "https://www.hotelalmasmarrakech.com/fr/rooms",
+      "sources": [
+        "https://www.hotelalmasmarrakech.com/fr/rooms",
+        "https://www.hotelalmasmarrakech.com/fr/legal-notice",
+        "https://www.hotelalmasmarrakech.com/fr/pages/services-generaux",
+        "https://www.hotelalmasmarrakech.com/fr/rooms/260577-chambre-double-ou-lits-jumeaux",
+        "https://www.hotelalmasmarrakech.com/fr/rooms/260578-suite-2-adultes",
+        "https://www.hotelalmasmarrakech.com/fr/rooms/260579-chambre-simple",
+        "https://www.hotelalmasmarrakech.com/fr/rooms/260580-chambre-triple",
+        "https://www.hotelalmasmarrakech.com/fr/rooms/271933-chambre-double-superieure"
+      ],
+      "stay": {
+        "checkin": "15:00:00",
+        "checkout": "12:00:00"
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre simple",
+            "Single room",
+            "غرفة فردية",
+            "Habitación individual"
+          ],
+          "detail": [
+            "Bureau, minibar, salle de bains privative.",
+            "Desk, minibar and private bathroom.",
+            "مكتب وميني بار وحمام خاص.",
+            "Escritorio, minibar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double ou lits jumeaux",
+            "Double or twin room",
+            "غرفة مزدوجة أو بسريرين فرديين",
+            "Habitación doble o con dos camas"
+          ],
+          "detail": [
+            "Climatisation, minibar, salle de bains privative.",
+            "Air conditioning, minibar and private bathroom.",
+            "تكييف وميني بار وحمام خاص.",
+            "Aire acondicionado, minibar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "detail": [
+            "Vue ville, minibar, climatisation et salle de bains privative.",
+            "City view, minibar, air conditioning and private bathroom.",
+            "إطلالة المدينة وميني بار وتكييف وحمام خاص.",
+            "Vistas a la ciudad, minibar, aire acondicionado y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior double room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "detail": [
+            "Vue ville, isolation phonique, douche à l’italienne, minibar.",
+            "City view, soundproofing, walk-in shower and minibar.",
+            "إطلالة المدينة وعزل صوتي ودش واسع وميني بار.",
+            "Vistas a la ciudad, insonorización, ducha a ras de suelo y minibar."
+          ]
+        },
+        {
+          "name": [
+            "Suite",
+            "Suite",
+            "جناح",
+            "Suite"
+          ],
+          "detail": [
+            "Coin salon, canapé-lit, table à manger et minibar.",
+            "Sitting area, sofa bed, dining table and minibar.",
+            "ركن للجلوس وأريكة سرير وطاولة طعام وميني بار.",
+            "Zona de estar, sofá cama, mesa de comedor y minibar."
+          ],
+          "adults": 2
+        }
+      ]
+    },
+    "hotel-le-caspien": {
+      "kind": "hotel",
+      "url": "https://www.lecaspien-hotel.com/fr/chambres-suites",
+      "sources": [
+        "https://www.lecaspien-hotel.com/fr/",
+        "https://www.lecaspien-hotel.com/fr/chambres-suites",
+        "https://www.lecaspien-hotel.com/fr/chambre-single",
+        "https://www.lecaspien-hotel.com/fr/chambre-double",
+        "https://www.lecaspien-hotel.com/fr/chambre-lits-jumeaux",
+        "https://www.lecaspien-hotel.com/fr/suite-junior"
+      ],
+      "stay": {
+        "rooms": 38
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre individuelle",
+            "Single room",
+            "غرفة فردية",
+            "Habitación individual"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "detail": [
+            "Baignoire ou douche privative.",
+            "Private bathtub or shower.",
+            "حوض استحمام أو دش خاص.",
+            "Bañera o ducha privada."
+          ],
+          "adults": 1
+        },
+        {
+          "name": [
+            "Chambre double",
+            "Double room",
+            "غرفة مزدوجة",
+            "Habitación doble"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "detail": [
+            "Baignoire ou douche privative.",
+            "Private bathtub or shower.",
+            "حوض استحمام أو دش خاص.",
+            "Bañera o ducha privada."
+          ],
+          "adults": 2
+        },
+        {
+          "name": [
+            "Chambre lits jumeaux",
+            "Twin room",
+            "غرفة بسريرين فرديين",
+            "Habitación con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "detail": [
+            "Baignoire privative.",
+            "Private bathtub.",
+            "حوض استحمام خاص.",
+            "Bañera privada."
+          ],
+          "adults": 2
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "detail": [
+            "Salon avec deux banquettes et terrasse vue piscine. Configuration familiale publiée : 2 adultes et 2 enfants de moins de 12 ans.",
+            "Lounge with two benches and pool-view terrace. Listed family configuration: 2 adults and 2 children under 12.",
+            "صالون بأريكتين وتراس بإطلالة المسبح. ترتيب عائلي معلن: بالغان وطفلان دون 12 سنة.",
+            "Salón con dos bancos y terraza con vistas a la piscina. Configuración familiar publicada: 2 adultos y 2 niños menores de 12 años."
+          ],
+          "adults": 3
+        }
+      ]
+    },
+    "moroccan-house-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
+      "sources": [
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
+        "https://www.moroccanhousehotelmarrakech.com/",
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/chambre-simple",
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/chambre-double",
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/chambre-triple",
+        "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/suite"
+      ],
+      "stay": {
+        "rooms": 55,
+        "checkin": "11:00:00",
+        "checkout": "13:00:00",
+        "petsAllowed": false
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre simple",
+            "Single room",
+            "غرفة فردية",
+            "Habitación individual"
+          ],
+          "beds": [
+            "1 lit simple",
+            "1 single bed",
+            "سرير فردي",
+            "1 cama individual"
+          ],
+          "m2": 15,
+          "detail": [
+            "Climatisation, minibar, baignoire ou douche.",
+            "Air conditioning, minibar, bathtub or shower.",
+            "تكييف وميني بار وحوض استحمام أو دش.",
+            "Aire acondicionado, minibar, bañera o ducha."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double",
+            "Double room",
+            "غرفة مزدوجة",
+            "Habitación doble"
+          ],
+          "beds": [
+            "1 lit double ou 2 lits simples",
+            "1 double bed or twin beds",
+            "سرير مزدوج أو سريران فرديان",
+            "1 cama doble o 2 individuales"
+          ],
+          "m2": 18,
+          "detail": [
+            "Climatisation, minibar, salle de bains privative.",
+            "Air conditioning, minibar, private bathroom.",
+            "تكييف وميني بار وحمام خاص.",
+            "Aire acondicionado, minibar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "beds": [
+            "1 grand lit double et 1 lit simple ou 3 lits simples",
+            "1 large double and 1 single bed or 3 single beds",
+            "سرير مزدوج كبير وسرير فردي أو ثلاثة أسرّة فردية",
+            "1 cama doble grande y 1 individual o 3 individuales"
+          ],
+          "m2": 30,
+          "detail": [
+            "Terrasse, climatisation, salle de bains privative.",
+            "Terrace, air conditioning and private bathroom.",
+            "تراس وتكييف وحمام خاص.",
+            "Terraza, aire acondicionado y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Suite",
+            "Suite",
+            "جناح",
+            "Suite"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 32,
+          "detail": [
+            "Bureau et salon traditionnel avec trois banquettes.",
+            "Desk and traditional living area with three benches.",
+            "مكتب وصالون تقليدي بثلاث أرائك.",
+            "Escritorio y salón tradicional con tres bancos."
+          ]
+        }
+      ]
     }
   }
 }

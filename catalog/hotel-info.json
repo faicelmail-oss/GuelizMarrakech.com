@@ -1032,7 +1032,8 @@
       "https://www.lecaspien-hotel.com/fr/chambres-suites",
       "https://www.lecaspien-hotel.com/fr/services",
       "https://www.lecaspien-hotel.com/fr/restauration",
-      "https://www.booking.com/hotel/ma/le-caspien-marrakech.html"
+      "https://www.booking.com/hotel/ma/le-caspien-marrakech.html",
+      "https://www.lecaspien-hotel.com/fr/suite-junior"
     ],
     "facts": {
       "room": [
@@ -1042,10 +1043,10 @@
         "36 habitaciones y 2 suites; individual, doble, twin, junior"
       ],
       "family": [
-        "Suite junior jusqu’à 3 adultes ; garde d’enfants sur demande",
-        "Junior suite up to 3 adults; babysitting on request",
-        "جناح جونيور حتى 3 بالغين؛ رعاية أطفال عند الطلب",
-        "Junior suite hasta 3 adultos; cuidado infantil bajo petición"
+        "Suite Junior jusqu’à 3 adultes ou 2 adultes et 2 enfants de moins de 12 ans",
+        "Junior Suite for up to 3 adults or 2 adults and 2 children under 12",
+        "جناح جونيور حتى 3 بالغين أو بالغين وطفلين دون 12 سنة",
+        "Suite Junior hasta 3 adultos o 2 adultos y 2 niños menores de 12 años"
       ],
       "bath": [
         "Baignoire ou douche privative",
@@ -1272,20 +1273,21 @@
       "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
       "https://www.booking.com/hotel/ma/moroccan-house.fr.html",
       "https://www.telecontact.ma/annonceur/moroccan-house/3111445/marrakech.php",
-      "https://www.sunweb.fr/vacances/maroc/marrakech/marrakech/hotel-moroccan-house-marrakech2"
+      "https://www.sunweb.fr/vacances/maroc/marrakech/marrakech/hotel-moroccan-house-marrakech2",
+      "https://www.moroccanhousehotelmarrakech.com/"
     ],
     "facts": {
       "room": [
-        "Chambres simples, doubles, triples et suites",
-        "Single, double, triple rooms and suites",
-        "غرف فردية ومزدوجة وثلاثية وأجنحة",
-        "Habitaciones individuales, dobles, triples y suites"
+        "55 chambres et suites",
+        "55 rooms and suites",
+        "55 غرفة وجناحًا",
+        "55 habitaciones y suites"
       ],
       "family": [
-        "Chambres triples et suites ; vérifier la capacité",
-        "Triple rooms and suites; confirm occupancy",
-        "غرف ثلاثية وأجنحة؛ تحقق من السعة",
-        "Habitaciones triples y suites; confirma la capacidad"
+        "Chambres triples avec trois couchages indiqués; suites avec salon",
+        "Triple rooms with three sleeping places; suites with living area",
+        "غرف ثلاثية بثلاثة أماكن للنوم وأجنحة بصالون",
+        "Habitaciones triples con tres plazas de descanso; suites con salón"
       ],
       "bath": [
         "Salle de bains privative",
@@ -1300,10 +1302,10 @@
         "Aire acondicionado"
       ],
       "wifi": [
-        "Gratuit selon le site direct",
-        "Free according to the direct site",
-        "مجاني وفق الموقع المباشر",
-        "Gratis según la web directa"
+        "Gratuit",
+        "Free",
+        "مجاني",
+        "Gratis"
       ],
       "tv": [
         "Télévision satellite",
@@ -1342,10 +1344,10 @@
         "Restaurante y bar de piscina; confirma servicio"
       ],
       "clock": [
-        "Vérifier sur la confirmation de réservation",
-        "Check reservation confirmation",
-        "تحقق من تأكيد الحجز",
-        "Consulta confirmación de reserva"
+        "11:00 / 13:00",
+        "11 AM / 1 PM",
+        "11:00 / 13:00",
+        "11:00 / 13:00"
       ],
       "desk": [
         "Réception 24h/24 selon le site direct",
@@ -1377,15 +1379,18 @@
       "https://www.booking.com/hotel/ma/almas.html",
       "https://www.hotels.com/ho458363/almas-hotel-marrakech-morocco/?equalTargetTab=tab-0",
       "https://www.google.com/travel/hotels/entity/ChkIhK7Zxsf5vpGkARoML2cvMTF4YjB5eGN6EAE",
-      "https://arihmarrakechsafi.com/hotel/al-mas/"
+      "https://arihmarrakechsafi.com/hotel/al-mas/",
+      "https://www.hotelalmasmarrakech.com/fr/rooms",
+      "https://www.hotelalmasmarrakech.com/fr/legal-notice",
+      "https://www.hotelalmasmarrakech.com/fr/pages/services-generaux"
     ],
     "classificationNote": "Current Hotels.com and Google hotel distribution list 3 stars; old OSM node tag in 2019 says 4 but is not a classification source. No authoritative classification certificate confirmed.",
     "facts": {
       "room": [
-        "Chambres simples, doubles ou twin et suites ; triples chez Booking",
-        "Single, double/twin rooms and suites; triple on Booking",
-        "غرف فردية ومزدوجة أو توأم وأجنحة؛ ثلاثية عبر Booking",
-        "Habitaciones individuales, dobles/twin y suites; triples en Booking"
+        "Cinq catégories, simple, double/twin, triple, supérieure et suite",
+        "Five categories: single, double/twin, triple, superior and suite",
+        "خمس فئات: فردية ومزدوجة أو بسريرين وثلاثية وسوبيريور وجناح",
+        "Cinco categorías: individual, doble o twin, triple, superior y suite"
       ],
       "family": [
         "Enfants accueillis ; lits supplémentaires selon disponibilité",
@@ -1406,10 +1411,10 @@
         "Aire acondicionado anunciado"
       ],
       "wifi": [
-        "Gratuit selon le site direct",
-        "Free according to the direct site",
-        "مجاني وفق الموقع المباشر",
-        "Gratuito según la web directa"
+        "Wi-Fi haut débit dans les chambres et espaces communs",
+        "High-speed Wi-Fi in rooms and common areas",
+        "واي فاي عالي السرعة في الغرف والأماكن المشتركة",
+        "Wifi de alta velocidad en habitaciones y zonas comunes"
       ],
       "tv": [
         "Télévision à écran plat",
@@ -1430,10 +1435,10 @@
         "Lavandería bajo petición"
       ],
       "pool": [
-        "Piscine extérieure et terrasse ; confirmer accès",
-        "Outdoor pool and terrace; confirm access",
-        "مسبح خارجي وشرفة؛ تأكد من إمكانية الاستخدام",
-        "Piscina exterior y terraza; confirma acceso"
+        "Piscine extérieure sur le toit et transats",
+        "Outdoor rooftop pool with sun loungers",
+        "مسبح خارجي على السطح وكراسٍ للتشمس",
+        "Piscina exterior en la azotea con tumbonas"
       ],
       "breakfast": [
         "Buffet annoncé ; vérifier la formule",
@@ -1448,10 +1453,10 @@
         "Restaurante; almuerzo y cena a la carta anunciados"
       ],
       "clock": [
-        "Arrivée 15h–minuit ; départ jusqu’à 12h",
-        "Check-in 15:00–midnight; check-out by noon",
-        "الوصول 15 إلى منتصف الليل؛ المغادرة حتى 12",
-        "Entrada 15 h–medianoche; salida hasta 12 h"
+        "15:00 / 12:00",
+        "3 PM / noon",
+        "15:00 / 12:00",
+        "15:00 / 12:00"
       ],
       "desk": [
         "Réception 24h/24",
