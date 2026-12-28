@@ -181,7 +181,9 @@
     "othello",
     "red-city-sushi",
     "lauberge-espagnole",
-    "pointbar-marrakech"
+    "pointbar-marrakech",
+    "farmers-marrakech",
+    "nuit-de-saigon"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -647,7 +649,12 @@
         "https://mylittlekech.com/reveillon-nouvel-an-la-table-du-marche-marrakech/",
         "https://mapstr.com/place/Jir0GjCPbjg/la-table-du-marche-marrakech-restaurant-brunch-hotel-cafe-bonne_ambiance",
         "https://www.waze.com/live-map/directions/ma/marrakesh-safi/marrakesh/table-du-marche?to=place.ChIJl9Muyljurw0RMu_BecCrr7k",
-        "https://www.hivernage-hotel.com/restaurant-hivernage-marrakech/"
+        "https://www.hivernage-hotel.com/restaurant-hivernage-marrakech/",
+        "https://book.eat-now.io/la-table-du-marche",
+        "https://www.madein.city/marrakech/fr/places/la-table-du-marche-hivernage-vls09hxxu2w3eog28x0mn9zu/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d2236253-Reviews-La_Table_du_Marche-Marrakech_Marrakech_Safi.html",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1519122-la-table-du-marche.html",
+        "https://marrakechbestof.com/bon-plan/la-table-du-marche/?lang=en"
       ],
       "reviewed": "2026-12-26",
       "coords": [
@@ -655,8 +662,8 @@
         -8.0014807
       ],
       "geo": "Actual named reservation article direction 31.6222128,-8.0014807 and named Mapstr Apple link 31.6221968,-8.00146 match within 3m. Official site confirms hotel intersection and phone. Restaurant entrance differs from existing hotel marker.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Existing strong summary but practical NYE references should be separated. Check current regular food menu link, avoid historic Gourmet Market PDF mistaking for main restaurant."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Operator highlights and independent branch-specific menus corroborate previous dishes; full official menu endpoint failed. Avoid claiming all are current."
     },
     "nama-rooftop-marrakech": {
       "sources": [
@@ -3304,11 +3311,17 @@
     "nuit-de-saigon": {
       "sources": [
         "https://noma.ma/food/nuit-de-saigon",
-        "https://vivre-marrakech.com/sortir/restaurant-marrakech/restaurant-vietnamien-nuit-de-saigon-marrakech/"
+        "https://vivre-marrakech.com/sortir/restaurant-marrakech/restaurant-vietnamien-nuit-de-saigon-marrakech/",
+        "https://glovoapp.com/fr/ma/marrakech/stores/la-nuit-de-saigon-mar",
+        "https://kaspi.glovoapp.com/fr/ma/marrakech/stores/la-nuit-de-saigon-mar",
+        "https://noma.ma/fr/food/nuit-de-saigon",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/c1035-cuisine-d-asie/c64-restaurant-vietnamien/2200067-nuit-de-saigon.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d28406686-Reviews-Nuit_De_Saigon-Marrakech_Marrakech_Safi.html",
+        "https://www.foodyas.com/MA/Marrakesh/417898544742048/Nuit-De-Saigon",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d28406686-Reviews-Nuit_De_Saigon-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No accessible current direct operator menu. Existing profile covers cuisine and service, inconsistent hours; no filler.",
-      "qualityEvidenceLimited": true
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Representative delivery items from indexed current merchant catalogue, corroborated by branch menu and guides; exact hours conflicting and omitted."
     },
     "zola-turkish-cuisine": {
       "sources": [
@@ -3732,10 +3745,14 @@
     "farmers-marrakech": {
       "sources": [
         "https://www.farmersmarrakech.com/",
-        "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Farmers.html"
+        "https://www.the50.com/restaurants/best-in-middle-east-and-north-africa/the-list/Farmers.html",
+        "https://cdn.prod.website-files.com/6613006e0483587c79f206db/6adcd96a9956dd5f4f7de14f_Menu.pdf",
+        "https://book.eat-now.io/farmers",
+        "https://thesra.org/news-insights/news/announcing-the-winner-of-menas-50-best-sustainable-restaurant-award/",
+        "https://www.visitmarrakech.com/en/restaurants/farmers-marrakech"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Seasonal dishes not fixed, no organic/pesticide-free guarantees beyond stated farm relationship."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Primary operator menus and specific location checked 28 Dec 2026; corroborated dining formats. Representative selection, no prices or imported ratings."
     },
     "mawli-spa": {
       "sources": [
