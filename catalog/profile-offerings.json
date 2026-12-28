@@ -4167,6 +4167,490 @@
           ]
         }
       ]
+    },
+    "kenzi-rose-garden": {
+      "kind": "hotel",
+      "url": "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement",
+      "sources": [
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/equipements",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-double-deluxe-vue-jardin",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-double-deluxe-vue-piscine",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-double-premium-vue-jardin",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-double-premium-vue-piscine",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-lits-jumeaux-deluxe-vue-jardin",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-lits-jumeaux-deluxe-vue-piscine",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-lits-jumeaux-premium-vue-jardin",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-lits-jumeaux-premium-vue-piscine",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-superieure-double",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/chambre-superieure-twin",
+        "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement/suite-junior-vue-piscine"
+      ],
+      "stay": {
+        "rooms": 384
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior double room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 26,
+          "detail": [
+            "Douche, minibar, coffre-fort.",
+            "Shower, minibar and safe.",
+            "دش وميني بار وخزنة.",
+            "Ducha, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre supérieure lits jumeaux",
+            "Superior twin room",
+            "غرفة سوبيريور بسريرين فرديين",
+            "Habitación superior con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 26,
+          "detail": [
+            "Douche, minibar, coffre-fort.",
+            "Shower, minibar and safe.",
+            "دش وميني بار وخزنة.",
+            "Ducha, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe double, vue jardin",
+            "Deluxe double, garden view",
+            "غرفة ديلوكس مزدوجة بإطلالة الحديقة",
+            "Habitación Deluxe doble, vistas a jardín"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 26,
+          "detail": [
+            "Douche, minibar et coffre-fort.",
+            "Shower, minibar and safe.",
+            "دش وميني بار وخزنة.",
+            "Ducha, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe double, vue piscine",
+            "Deluxe double, pool view",
+            "غرفة ديلوكس مزدوجة بإطلالة المسبح",
+            "Habitación Deluxe doble, vistas a piscina"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 26,
+          "detail": [
+            "Douche, minibar et coffre-fort.",
+            "Shower, minibar and safe.",
+            "دش وميني بار وخزنة.",
+            "Ducha, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe lits jumeaux, vue jardin",
+            "Deluxe twin, garden view",
+            "غرفة ديلوكس بسريرين فرديين بإطلالة الحديقة",
+            "Habitación Deluxe con dos camas, vistas a jardín"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 26,
+          "detail": [
+            "Douche, minibar et coffre-fort.",
+            "Shower, minibar and safe.",
+            "دش وميني بار وخزنة.",
+            "Ducha, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe lits jumeaux, vue piscine",
+            "Deluxe twin, pool view",
+            "غرفة ديلوكس بسريرين فرديين بإطلالة المسبح",
+            "Habitación Deluxe con dos camas, vistas a piscina"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 26,
+          "detail": [
+            "Douche, minibar et coffre-fort.",
+            "Shower, minibar and safe.",
+            "دش وميني بار وخزنة.",
+            "Ducha, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Premium double, vue jardin",
+            "Premium double, garden view",
+            "غرفة بريميوم مزدوجة بإطلالة الحديقة",
+            "Habitación Premium doble, vistas a jardín"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 36,
+          "detail": [
+            "Balcon, douche et minibar.",
+            "Balcony, shower and minibar.",
+            "شرفة ودش وميني بار.",
+            "Balcón, ducha y minibar."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Premium double, vue piscine",
+            "Premium double, pool view",
+            "غرفة بريميوم مزدوجة بإطلالة المسبح",
+            "Habitación Premium doble, vistas a piscina"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 36,
+          "detail": [
+            "Balcon, douche et minibar.",
+            "Balcony, shower and minibar.",
+            "شرفة ودش وميني بار.",
+            "Balcón, ducha y minibar."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Premium lits jumeaux, vue jardin",
+            "Premium twin, garden view",
+            "غرفة بريميوم بسريرين فرديين بإطلالة الحديقة",
+            "Habitación Premium con dos camas, vistas a jardín"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 36,
+          "detail": [
+            "Balcon, douche et minibar.",
+            "Balcony, shower and minibar.",
+            "شرفة ودش وميني بار.",
+            "Balcón, ducha y minibar."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Premium lits jumeaux, vue piscine",
+            "Premium twin, pool view",
+            "غرفة بريميوم بسريرين فرديين بإطلالة المسبح",
+            "Habitación Premium con dos camas, vistas a piscina"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 36,
+          "detail": [
+            "Balcon, douche et minibar.",
+            "Balcony, shower and minibar.",
+            "شرفة ودش وميني بار.",
+            "Balcón, ducha y minibar."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior, vue piscine",
+            "Junior Suite, pool view",
+            "جناح جونيور بإطلالة المسبح",
+            "Suite Junior, vistas a la piscina"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "m2": 60,
+          "detail": [
+            "Salon, douche, minibar et coffre-fort.",
+            "Living area, shower, minibar and safe.",
+            "صالون ودش وميني بار وخزنة.",
+            "Salón, ducha, minibar y caja fuerte."
+          ]
+        }
+      ]
+    },
+    "hotel-ibn-batouta": {
+      "kind": "hotel",
+      "url": "https://hotelibnbatouta.com/nos-chambres/",
+      "sources": [
+        "https://hotelibnbatouta.com/nos-chambres/",
+        "https://hotelibnbatouta.com/apb-room-type/chambre-luxe/",
+        "https://hotelibnbatouta.com/apb-room-type/chambre-standard/",
+        "https://hotelibnbatouta.com/apb-room-type/chambre-superieure/",
+        "https://hotelibnbatouta.com/apb-room-type/suite/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre standard",
+            "Standard room",
+            "غرفة ستاندارد",
+            "Habitación estándar"
+          ],
+          "beds": [
+            "1 lit double ou 2 lits simples",
+            "1 double bed or twin beds",
+            "سرير مزدوج أو سريران فرديان",
+            "1 cama doble o 2 individuales"
+          ],
+          "m2": 15,
+          "detail": [
+            "Bureau, minibar, télévision et Wi-Fi.",
+            "Desk, minibar, TV and Wi-Fi.",
+            "مكتب وميني بار وتلفاز وواي فاي.",
+            "Escritorio, minibar, televisión y wifi."
+          ]
+        },
+        {
+          "name": [
+            "Chambre supérieure",
+            "Superior room",
+            "غرفة سوبيريور",
+            "Habitación superior"
+          ],
+          "beds": [
+            "1 lit king-size ou 2 lits simples",
+            "1 king-size bed or twin beds",
+            "سرير كينغ أو سريران فرديان",
+            "1 cama king size o 2 individuales"
+          ],
+          "detail": [
+            "Balcon, bureau, minibar et coffre-fort.",
+            "Balcony, desk, minibar and safe.",
+            "شرفة ومكتب وميني بار وخزنة.",
+            "Balcón, escritorio, minibar y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe",
+            "Deluxe room",
+            "غرفة ديلوكس",
+            "Habitación Deluxe"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 22,
+          "detail": [
+            "Balcon, Smart TV, plateau d’accueil et douche à l’italienne.",
+            "Balcony, smart TV, hospitality tray and walk-in shower.",
+            "شرفة وتلفاز ذكي وصينية ضيافة ودش واسع.",
+            "Balcón, Smart TV, bandeja de cortesía y ducha a ras de suelo."
+          ]
+        },
+        {
+          "name": [
+            "Suite",
+            "Suite",
+            "جناح",
+            "Suite"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 30,
+          "detail": [
+            "Balcon, bureau, plateau d’accueil et douche à l’italienne.",
+            "Balcony, desk, hospitality tray and walk-in shower.",
+            "شرفة ومكتب وصينية ضيافة ودش واسع.",
+            "Balcón, escritorio, bandeja de cortesía y ducha a ras de suelo."
+          ]
+        }
+      ]
+    },
+    "fashion-hotel": {
+      "kind": "hotel",
+      "url": "https://fashionhotel.ma/reservation/",
+      "sources": [
+        "https://fashionhotel.ma/",
+        "https://fashionhotel.ma/reservation/",
+        "https://www.booking.com/hotel/ma/fashion-boutique.en-gb.html",
+        "https://www.hotels.com/ho3177954720/fashion-boutique-hotel-marrakech-morocco/",
+        "https://fr.trip.com/hotels/marrakech-hotel-detail-4421211/fashion-hotel/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre double standard",
+            "Standard double room",
+            "غرفة مزدوجة ستاندارد",
+            "Habitación doble estándar"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "detail": [
+            "Climatisation et salle de bains privative.",
+            "Air conditioning and private bathroom.",
+            "تكييف وحمام خاص.",
+            "Aire acondicionado y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior double room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "detail": [
+            "Télévision, minibar et salle de bains privative.",
+            "TV, minibar and private bathroom.",
+            "تلفاز وميني بار وحمام خاص.",
+            "Televisión, minibar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double Deluxe",
+            "Deluxe double room",
+            "غرفة مزدوجة ديلوكس",
+            "Habitación doble Deluxe"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "detail": [
+            "Télévision, minibar et salle de bains privative.",
+            "TV, minibar and private bathroom.",
+            "تلفاز وميني بار وحمام خاص.",
+            "Televisión, minibar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "beds": [
+            "1 grand lit double et 1 lit simple",
+            "1 large double bed and 1 single bed",
+            "سرير مزدوج كبير وسرير فردي",
+            "1 cama doble grande y 1 individual"
+          ],
+          "detail": [
+            "Salle de bains privative et climatisation.",
+            "Private bathroom and air conditioning.",
+            "حمام خاص وتكييف.",
+            "Baño privado y aire acondicionado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre quadruple",
+            "Quadruple room",
+            "غرفة رباعية",
+            "Habitación cuádruple"
+          ],
+          "beds": [
+            "1 grand lit double et 2 lits simples",
+            "1 large double bed and 2 single beds",
+            "سرير مزدوج كبير وسريران فرديان",
+            "1 cama doble grande y 2 individuales"
+          ],
+          "detail": [
+            "Configuration familiale avec salle de bains privative.",
+            "Family layout with private bathroom.",
+            "ترتيب عائلي بحمام خاص.",
+            "Configuración familiar con baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Suite",
+            "Suite",
+            "جناح",
+            "Suite"
+          ],
+          "beds": [
+            "1 grand lit double",
+            "1 large double bed",
+            "سرير مزدوج كبير",
+            "1 cama doble grande"
+          ],
+          "detail": [
+            "Climatisation, télévision et salle de bains privative.",
+            "Air conditioning, TV and private bathroom.",
+            "تكييف وتلفاز وحمام خاص.",
+            "Aire acondicionado, televisión y baño privado."
+          ]
+        }
+      ]
     }
   }
 }

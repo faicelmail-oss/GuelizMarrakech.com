@@ -581,14 +581,16 @@
       "https://fashionhotel.ma/fashion-experience/",
       "https://fashionhotel.ma/services-conciergerie/",
       "https://www.booking.com/hotel/ma/fashion-boutique.html",
-      "https://www.expedia.com/Marrakech-Hotels-Fashion-Boutique-Hotel.h99279835.Hotel-Information"
+      "https://www.expedia.com/Marrakech-Hotels-Fashion-Boutique-Hotel.h99279835.Hotel-Information",
+      "https://www.booking.com/hotel/ma/fashion-boutique.en-gb.html",
+      "https://www.hotels.com/ho3177954720/fashion-boutique-hotel-marrakech-morocco/"
     ],
     "facts": {
       "room": [
-        "Standard, triple, familiale et suites",
-        "Standard, triple, family rooms and suites",
-        "غرف عادية وثلاثية وعائلية وأجنحة",
-        "Estándar, triples, familiares y suites"
+        "Six catégories : doubles standard, supérieure et deluxe, triple, quadruple et suite",
+        "Six categories: standard, superior and deluxe doubles, triple, quadruple and suite",
+        "ست فئات: مزدوجة ستاندارد وسوبيريور وديلوكس، ثلاثية ورباعية وجناح",
+        "Seis categorías: dobles estándar, superior y deluxe, triple, cuádruple y suite"
       ],
       "pool": [
         "Rooftop avec piscine et bar",
@@ -603,10 +605,10 @@
         "Restaurante Chouchou"
       ],
       "family": [
-        "Chambres familiales",
-        "Family rooms",
-        "غرف عائلية",
-        "Habitaciones familiares"
+        "Chambres triples et quadruples",
+        "Triple and quadruple rooms",
+        "غرف ثلاثية ورباعية",
+        "Habitaciones triples y cuádruples"
       ],
       "spa": [
         "Spa annoncé",
@@ -1600,15 +1602,17 @@
       "https://www.booking.com/hotel/ma/ibn-batouta.html",
       "https://www.agoda.com/hotel-ibn-batouta/hotel/marrakech-ma.html",
       "https://media.leguide-marrakech.com/fr/ou-dormir/hotel-ibn-batouta",
-      "https://www.marrakechtourism.com/hotels-riads/hotel-ibn-batouta"
+      "https://www.marrakechtourism.com/hotels-riads/hotel-ibn-batouta",
+      "https://hotelibnbatouta.com/apb-room-type/chambre-luxe/",
+      "https://hotelibnbatouta.com/apb-room-type/suite/"
     ],
     "classificationNote": "Three stars on Booking, Agoda and Google; no regulator certificate independently inspected.",
     "facts": {
       "room": [
-        "Chambres standard, supérieures et suites",
-        "Standard, superior rooms and suites",
-        "غرف عادية وعليا وأجنحة",
-        "Habitaciones estándar, superiores y suites"
+        "Quatre catégories : standard, supérieure, deluxe et suite",
+        "Four categories: standard, superior, deluxe and suite",
+        "أربع فئات: ستاندارد وسوبيريور وديلوكس وجناح",
+        "Cuatro categorías: estándar, superior, deluxe y suite"
       ],
       "ac": [
         "Climatisation annoncée",
@@ -1641,10 +1645,10 @@
         "Televisión por satélite"
       ],
       "wifi": [
-        "Wi-Fi gratuit annoncé par l’hôtel",
-        "Free Wi-Fi advertised by hotel",
-        "واي فاي مجاني وفق الفندق",
-        "Wifi gratuito anunciado por el hotel"
+        "Gratuit",
+        "Free",
+        "مجاني",
+        "Gratis"
       ],
       "pool": [
         "Piscine extérieure sur le toit",
@@ -2131,7 +2135,9 @@
     "sources": [
       "https://www.kenzi-hotels.com/kenzi-rose-garden/",
       "https://www.kenzi-hotels.com/en/kenzi-rose-garden",
-      "https://www.kenzi-hotels.com/en/kenzi-rose-garden/location-and-contact"
+      "https://www.kenzi-hotels.com/en/kenzi-rose-garden/location-and-contact",
+      "https://www.kenzi-hotels.com/kenzi-rose-garden/hebergement",
+      "https://www.kenzi-hotels.com/kenzi-rose-garden/equipements"
     ],
     "facts": {
       "room": [
@@ -2181,6 +2187,24 @@
         "10 accessible rooms",
         "10 غرف مهيأة",
         "10 habitaciones accesibles"
+      ],
+      "ac": [
+        "Chauffage central du 1er novembre au 31 mars ; climatisation centrale du 1er avril au 31 octobre",
+        "Central heating Nov 1–Mar 31; central air conditioning Apr 1–Oct 31",
+        "تدفئة مركزية من 1 نوفمبر إلى 31 مارس؛ تكييف مركزي من 1 أبريل إلى 31 أكتوبر",
+        "Calefacción central del 1 de noviembre al 31 de marzo; aire acondicionado central del 1 de abril al 31 de octubre"
+      ],
+      "bath": [
+        "Douche à l’italienne dans la majorité des chambres",
+        "Walk-in shower in most rooms",
+        "دش مفتوح في معظم الغرف",
+        "Ducha a ras de suelo en la mayoría de habitaciones"
+      ],
+      "safe": [
+        "Coffre-fort individuel",
+        "Individual safe",
+        "خزنة فردية",
+        "Caja fuerte individual"
       ]
     }
   },
