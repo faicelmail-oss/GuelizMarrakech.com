@@ -23,6 +23,7 @@ def validate(r):
  if r.get('menuUrl'):assert https(r['menuUrl'])
  if r.get('cuisine'):assert localized(r['cuisine'])
  if r.get('paymentAccepted'):assert localized(r['paymentAccepted']) and any(x['basis']=='operator' and x['label'][1]=='Payment' for x in r.get('visit',[]))
+ if 'acceptsReservations' in r:assert r['acceptsReservations'] is False and not r.get('reservationUrl') and not any(x.get('role')=='reservation' for x in r.get('links',[]))
  if r.get('reservationUrl'):assert https(r['reservationUrl']) and any(x.get('role')=='reservation' and x['url']==r['reservationUrl'] for x in r.get('links',[]))
  if r.get('menuYear'):assert 1900<=r['menuYear']<=date.fromisoformat(r['checked']).year
  groups=sections(r);assert 1<=len(groups)<=12
@@ -54,6 +55,7 @@ def apply_schema(node,d,j):
  validate(r)
  if r.get('cuisine'):node['servesCuisine']=r['cuisine'][j]
  if r.get('reservationUrl'):node['acceptsReservations']=r['reservationUrl']
+ elif r.get('acceptsReservations') is False:node['acceptsReservations']=False
  if r.get('paymentAccepted'):node['paymentAccepted']=r['paymentAccepted'][j]
  if r.get('sourceKind')=='reported':
   # Older pre-rendered profiles may carry a generic menu URL. Historical

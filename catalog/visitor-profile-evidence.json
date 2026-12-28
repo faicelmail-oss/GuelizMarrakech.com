@@ -161,7 +161,10 @@
     "nobu-restaurant-marrakech",
     "rooftop-garden-nobu",
     "poka-by-katsura",
-    "zushi-restaurant"
+    "zushi-restaurant",
+    "ya-habbibi-marrakech-restaurant-marocain",
+    "cantine-mouton-noir",
+    "tapero-restaurant"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3823,12 +3826,15 @@
     },
     "cantine-mouton-noir": {
       "sources": [
+        "https://moutonnoirmarrakech.ma/cantine/",
         "https://moutonnoirmarrakech.ma/",
-        "https://moutonnoirmarrakech.ma/wp-content/uploads/2026/08/menu-printemps-2026.pdf"
+        "https://moutonnoirmarrakech.ma/brunch/",
+        "https://moutonnoirmarrakech.ma/wp-content/uploads/2026/08/menu-printemps-2026.pdf",
+        "https://www.the50.com/discovery/Establishments/Morocco/Marrakech/La-Cantine-Mouton-Noir.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d24045223-Reviews-Cantine_Mouton_Noir-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Existing profile covers lack of reservations, timings, food examples and story; currently linked menu inaccessible. No speculative extra details.",
-      "qualityEvidenceLimited": true
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current operator-linked spring 2026 menu verified; walk-ins only, no reservations. No unsupported accessibility or dietary claims."
     },
     "cinema-le-colisee": {
       "sources": [
@@ -3933,10 +3939,15 @@
     },
     "tapero-restaurant": {
       "sources": [
-        "https://taperorestaurant.com/"
+        "https://taperorestaurant.com/",
+        "https://taperorestaurant.com/menu-fr/",
+        "https://taperorestaurant.com/menu-en/",
+        "https://taperorestaurant.com/diner-spectacle/",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d33161862-Reviews-Tapero_Restaurant-Marrakech_Marrakech_Safi.html",
+        "https://www.marrakechtourism.com/food-drink/tapero-restaurant"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No prices, exact show guarantees, or guaranteed reservation acceptance; hours differ in other listings."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current primary menu and service facts verified; no unsupported accessibility or dietary claims."
     },
     "restaurant-mb-marrakech": {
       "sources": [
@@ -4725,10 +4736,13 @@
     "ya-habbibi-marrakech-restaurant-marocain": {
       "sources": [
         "https://ya-habbibi.com/",
-        "https://ya-habbibi.com/menu.html"
+        "https://ya-habbibi.com/menu.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d33215909-Reviews-Y_a_Habbibi-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/Ya-Habbibi-Marrakesh",
+        "https://www.corner.inc/place/p58GhyGcfzxr"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No current prices, access fees or private booking guarantees."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current primary menu and service facts verified; no unsupported accessibility or dietary claims."
     },
     "pensee-cafe-restaurant": {
       "sources": [
