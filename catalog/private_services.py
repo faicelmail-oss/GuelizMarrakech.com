@@ -74,6 +74,6 @@ def build(root,origin,read,write,meta,lg,setgraph,indexed,lastmod):
             return nav.replace('</nav>',link+'</nav>',1)
         # Shared top level navigation only. Do not edit other menus or local page content.
         s=re.sub(r'<nav\b[^>]*(?:class="nav"|id="menu")[^>]*>.*?</nav>',add,s,flags=re.S)
-        if 'data-private-services-nav' in s:s=s.replace('</head>','<link rel="stylesheet" href="/assets/private-services-nav.css?v=1"></head>',1)
+        if 'data-private-services-nav' in s:s=s.replace('</head>','<link rel="stylesheet" href="/assets/private-services-nav.css?v=2"></head>',1)
         write(u,s)
     indexed.sort()
