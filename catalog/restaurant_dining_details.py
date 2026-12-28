@@ -23,6 +23,7 @@ def validate(r):
  if r.get('menuDate'):date.fromisoformat(r['menuDate'])
  if r.get('menuUrl'):assert https(r['menuUrl'])
  if r.get('cuisine'):assert localized(r['cuisine'])
+ if r.get('reportedLabel'):assert r.get('sourceKind')=='reported' and localized(r['reportedLabel'])
  if r.get('paymentAccepted'):assert localized(r['paymentAccepted']) and any(x['basis']=='operator' and x['label'][1]=='Payment' for x in r.get('visit',[]))
  if 'acceptsReservations' in r:assert r['acceptsReservations'] is False and not r.get('reservationUrl') and not any(x.get('role')=='reservation' for x in r.get('links',[]))
  if r.get('reservationUrl'):assert https(r['reservationUrl']) and any(x.get('role')=='reservation' and x['url']==r['reservationUrl'] for x in r.get('links',[]))
@@ -43,7 +44,7 @@ def validate(r):
  return r
 def has(d):return d.get('slug') in DATA
 def menu_title(r,j):
- return (EXAMPLES if r.get('sourceKind')=='reported' else DELIVERY if r.get('sourceKind')=='delivery' else TITLES)[j]
+ return (r.get('reportedLabel',EXAMPLES) if r.get('sourceKind')=='reported' else DELIVERY if r.get('sourceKind')=='delivery' else TITLES)[j]
 def note(r,j):
  if r.get('sourceKind')=='reported':
   return ['La carte peut évoluer','Current menu may differ','قد تتغير القائمة','La carta puede variar'][j]
