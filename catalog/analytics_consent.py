@@ -13,7 +13,7 @@ def install_page(path,content):
  if 'id="gueliz-analytics-consent"' in content:return content
  assert '</head>' in content and '</body>' in content
  # Local asset only; Google's script is loaded by the user's affirmative consent.
- content=content.replace('</head>','<link rel="stylesheet" href="/assets/analytics-consent.css?v=1"></head>',1)
+ content=content.replace('</head>','<link rel="stylesheet" href="/assets/analytics-consent.css?v=2"></head>',1)
  link=f'<button type="button" class="gueliz-cookie-settings" data-cookie-preferences>{escape(LABELS[lang])}</button>'
  if '</footer>' in content:
   # Place with the footer's existing legal links without touching navigation.
@@ -21,7 +21,7 @@ def install_page(path,content):
  else:content=content.replace('</body>',f'<div class="gueliz-cookie-footer">{link}</div></body>',1)
  if path==COOKIE_PATHS[lang]:
   content=content.replace('</main>',f'<div class="gueliz-cookie-legal">{link}</div></main>',1)
- content=content.replace('</body>',f'<script id="gueliz-analytics-consent" defer src="/assets/analytics-consent.js?v=1" data-measure="{"yes" if enabled else "no"}"></script></body>',1)
+ content=content.replace('</body>',f'<script id="gueliz-analytics-consent" defer src="/assets/analytics-consent.js?v=2" data-measure="{"yes" if enabled else "no"}"></script></body>',1)
  return content
 def build(indexed,read,write):
  count=0

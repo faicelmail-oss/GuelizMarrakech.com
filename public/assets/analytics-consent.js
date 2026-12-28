@@ -6,11 +6,11 @@
  if(!current || document.getElementById('gueliz-cookie-panel')) return;
  const lang=(document.documentElement.lang||'fr').split('-')[0];
  const copy={
-  fr:['Mesure d’audience','Avec votre accord, Google Analytics mesure les visites sur nos pages publiques pour nous aider à améliorer le site. Aucun suivi publicitaire. Vous pouvez modifier votre choix à tout moment.','Refuser','Accepter','Politique de cookies','/cookies/'],
-  en:['Audience measurement','With your permission, Google Analytics measures visits to our public pages so we can improve the website. No advertising tracking. You can change your choice at any time.','Decline','Accept','Cookie policy','/en/cookies/'],
-  ar:['قياس الزيارات','بموافقتك، يستخدم الموقع Google Analytics لقياس زيارات الصفحات العامة وتحسين الموقع، دون تتبع إعلاني. يمكنك تغيير اختيارك في أي وقت.','رفض','قبول','سياسة ملفات الارتباط','/ar/cookies/'],
-  es:['Medición de audiencia','Con tu permiso, Google Analytics mide las visitas a nuestras páginas públicas para mejorar el sitio. Sin seguimiento publicitario. Puedes cambiar tu elección en cualquier momento.','Rechazar','Aceptar','Política de cookies','/es/cookies/']
- }[lang] || ['Audience measurement','With your permission, Google Analytics measures visits.','Decline','Accept','Cookie policy','/en/cookies/'];
+  fr:['Cookies et confidentialité','Nous utilisons des cookies facultatifs pour mesurer la fréquentation et améliorer votre expérience. Modifiez votre choix à tout moment.','Refuser','Accepter','En savoir plus','/cookies/'],
+  en:['Cookies and privacy','We use optional cookies to measure site traffic and improve your experience. You can change your choice at any time.','Decline','Accept','Learn more','/en/cookies/'],
+  ar:['ملفات الارتباط والخصوصية','نستخدم ملفات ارتباط اختيارية لقياس الزيارات وتحسين تجربتك. يمكنك تغيير اختيارك في أي وقت.','رفض','قبول','المزيد','/ar/cookies/'],
+  es:['Cookies y privacidad','Usamos cookies opcionales para medir las visitas y mejorar tu experiencia. Puedes cambiar tu elección en cualquier momento.','Rechazar','Aceptar','Más información','/es/cookies/']
+ }[lang] || ['Cookies and privacy','We use optional cookies to measure site traffic and improve your experience.','Decline','Accept','Learn more','/en/cookies/'];
  const canMeasure=current.dataset.measure==='yes' && location.origin==='https://guelizmarrakech.com' && !location.search && !location.hash;
  let loaded=false;
  function choice(){try{const p=JSON.parse(localStorage.getItem(KEY)||'null');return p&&['yes','no'].includes(p.value)&&Date.now()-p.at<TTL?p.value:null;}catch(e){return null;}}
