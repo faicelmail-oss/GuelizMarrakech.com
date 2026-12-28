@@ -41677,5 +41677,663 @@
         ]
       }
     ]
+  },
+  "la-bottega-marrakech": {
+    "checked": "2026-12-28",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "sourceKind": "delivery",
+    "hideUnknownHours": true,
+    "cuisine": [
+      "Italienne",
+      "Italian",
+      "إيطالية",
+      "Italiana"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte de livraison",
+          "Delivery menu",
+          "قائمة التوصيل",
+          "Carta a domicilio"
+        ],
+        "url": "https://glovoapp.com/fr/ma/marrakech/stores/la-bottegamar"
+      }
+    ],
+    "sources": [
+      "https://glovoapp.com/fr/ma/marrakech/stores/la-bottegamar",
+      "https://labottega.ma/a-propos/",
+      "https://labottega.ma/notre-menu/",
+      "https://labottega.ma/reservation/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d25365562-Reviews-La_Bottega_Marrakech_Italiano-Marrakech_Marrakech_Safi.html",
+      "https://bestrestaurantsmaroc.com/fr/restaurant-maroc/la-bottega-restaurant-marrakech-restaurants-maroc.html",
+      "https://www.myguidemarrakech.com/restaurants/la-bottega-marrakech",
+      "https://latribunedemarrakech.com/wp-content/uploads/2022/06/TDMN72LRes.pdf"
+    ],
+    "reviewNotes": "Actual current merchant delivery menu retrieved and parsed from Glovo on Dec28; not dine-in carte. Official site indexed content, direct page inaccessible from curl/browser, therefore no broken official link. Multiple corroborating sources on restaurant/deli, lunch/dinner daily, terrace, takeaway, phone and email. Opening times 09:15/09:30/10:00 vary; precise hours omitted. Two location coordinates differ by 34m, no speculative new pin. No allergy or halal assertions or volatile prices, no copied review text.",
+    "visit": [
+      {
+        "label": [
+          "Restaurant et épicerie",
+          "Restaurant and delicatessen",
+          "مطعم ومتجر منتجات إيطالية",
+          "Restaurante y tienda gourmet"
+        ],
+        "text": [
+          "Petite trattoria avec une épicerie de produits italiens. Salle intérieure au mobilier éclectique et terrasse sur rue.",
+          "Small trattoria and Italian specialty grocery, with an eclectic dining room and street-facing terrace.",
+          "مطعم إيطالي صغير ومتجر للمنتجات الإيطالية، مع قاعة بأثاث متنوع وشرفة مطلة على الشارع.",
+          "Pequeña trattoria con tienda de productos italianos, comedor de mobiliario ecléctico y terraza a la calle."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Terrasse",
+          "Outdoor seating",
+          "شرفة خارجية",
+          "Terraza"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Déjeuner et dîner",
+          "Lunch and dinner",
+          "الغداء والعشاء",
+          "Comida y cena"
+        ],
+        "text": [
+          "Service du déjeuner et du dîner tous les jours.",
+          "Lunch and dinner service seven days a week.",
+          "خدمة الغداء والعشاء طوال أيام الأسبوع.",
+          "Servicio de comida y cena todos los días."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Pizzas à la coupe",
+          "Pizza by the slice",
+          "بيتزا بالقطعة",
+          "Pizza al corte"
+        ],
+        "text": [
+          "Pizzas italiennes cuites sur plaque et servies à la part, focaccia, antipasti et pâtes fraîches.",
+          "Italian tray-baked pizza sold by the slice, focaccia, antipasti and fresh pasta.",
+          "بيتزا إيطالية مخبوزة في صينية وتباع بالقطعة، وفوكاتشا ومقبلات ومعكرونة طازجة.",
+          "Pizza italiana horneada en bandeja y servida por porciones, focaccia, antipasti y pasta fresca."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "À emporter et livraison",
+          "Takeout and delivery",
+          "طلبات خارجية وتوصيل",
+          "Para llevar y a domicilio"
+        ],
+        "text": [
+          "Plats à emporter et sélection de livraison via Glovo.",
+          "Takeout and a delivery selection on Glovo.",
+          "وجبات للطلب الخارجي وتشكيلة للتوصيل عبر غلوفو.",
+          "Comida para llevar y una selección a domicilio en Glovo."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجوزات",
+          "Reservas"
+        ],
+        "text": [
+          "Réservation par téléphone au +212 808 60 26 01.",
+          "Reservations by phone at +212 808 60 26 01.",
+          "الحجز عبر الهاتف ‎+212 808 60 26 01.",
+          "Reservas por teléfono en el +212 808 60 26 01."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Soupes et antipasti",
+          "Soups and antipasti",
+          "شوربات ومقبلات إيطالية",
+          "Sopas y antipasti"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Minestrone",
+              "Minestrone",
+              "مينستروني",
+              "Minestrone"
+            ],
+            "description": [
+              "Soupe italienne traditionnelle aux légumes.",
+              "Traditional Italian vegetable soup.",
+              "شوربة خضر إيطالية تقليدية.",
+              "Sopa italiana tradicional de verduras."
+            ]
+          },
+          {
+            "name": [
+              "Burrata à la truffe",
+              "Truffle burrata",
+              "بوراتا بالكمأة",
+              "Burrata con trufa"
+            ],
+            "description": [
+              "Fromage frais au cœur crémeux, parfumé à la truffe.",
+              "Fresh Italian cheese with a creamy center and truffle flavor.",
+              "جبن إيطالي طازج بقلب كريمي ونكهة الكمأة.",
+              "Queso italiano fresco de corazón cremoso y sabor a trufa."
+            ]
+          },
+          {
+            "name": [
+              "Burrata au saumon",
+              "Salmon burrata",
+              "بوراتا بالسلمون",
+              "Burrata con salmón"
+            ],
+            "description": [
+              "Burrata, saumon, salade et tomates.",
+              "Burrata cheese with salmon, salad and tomatoes.",
+              "جبن بوراتا مع السلمون والسلطة والطماطم.",
+              "Burrata con salmón, ensalada y tomates."
+            ]
+          },
+          {
+            "name": [
+              "Antipasti Gloria",
+              "Gloria antipasti",
+              "مقبلات غلوريا",
+              "Antipasti Gloria"
+            ],
+            "description": [
+              "Légumes marinés, cœurs d’artichaut, poivrons au thon et roquette au parmesan.",
+              "Marinated vegetables, artichoke hearts, tuna-stuffed peppers and Parmesan arugula.",
+              "خضر متبلة وقلوب خرشوف وفلفل محشو بالتونة وجرجير بالبارميزان.",
+              "Verduras marinadas, corazones de alcachofa, pimientos rellenos de atún y rúcula con parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Vitello tonnato",
+              "Vitello tonnato",
+              "فيتيلو توناتو",
+              "Vitello tonnato"
+            ],
+            "description": [
+              "Fines tranches de bœuf avec sauce au thon.",
+              "Thinly sliced beef with tuna sauce.",
+              "شرائح رقيقة من اللحم البقري مع صلصة التونة.",
+              "Láminas finas de ternera con salsa de atún."
+            ]
+          },
+          {
+            "name": [
+              "Burratina",
+              "Burratina",
+              "بوراتينا",
+              "Burratina"
+            ],
+            "description": [
+              "Petite burrata avec tomate et basilic.",
+              "Small burrata with tomato and basil.",
+              "بوراتا صغيرة مع الطماطم والريحان.",
+              "Burrata pequeña con tomate y albahaca."
+            ]
+          },
+          {
+            "name": [
+              "Caponata",
+              "Caponata",
+              "كابوناتا",
+              "Caponata"
+            ],
+            "description": [
+              "Préparation sicilienne de légumes cuits.",
+              "Sicilian cooked vegetable dish.",
+              "طبق خضر مطهية على الطريقة الصقلية.",
+              "Preparación siciliana de verduras cocinadas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Salades",
+          "Salads",
+          "سلطات",
+          "Ensaladas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Salade Betty",
+              "Betty salad",
+              "سلطة بيتي",
+              "Ensalada Betty"
+            ],
+            "description": [
+              "Fenouil, épinards, endives, roquette, fruits, parmesan, noix et raisins secs.",
+              "Fennel, spinach, endive, arugula, fruit, Parmesan, walnuts and raisins.",
+              "شمر وسبانخ وهندباء وجرجير وفواكه وبارميزان وجوز وزبيب.",
+              "Hinojo, espinacas, endivias, rúcula, fruta, parmesano, nueces y pasas."
+            ]
+          },
+          {
+            "name": [
+              "Salade Forte",
+              "Forte salad",
+              "سلطة فورتي",
+              "Ensalada Forte"
+            ],
+            "description": [
+              "Romaine, pommes de terre, haricots rouges, thon, oignons confits, tomates et œufs.",
+              "Romaine, potatoes, red beans, tuna, cooked onions, tomatoes and eggs.",
+              "خس روماني وبطاطس وفاصوليا حمراء وتونة وبصل مطهو وطماطم وبيض.",
+              "Lechuga romana, patata, alubias rojas, atún, cebolla confitada, tomate y huevo."
+            ]
+          },
+          {
+            "name": [
+              "Salade Gioia",
+              "Gioia salad",
+              "سلطة جويا",
+              "Ensalada Gioia"
+            ],
+            "description": [
+              "Mesclun, poivrons, concombre, olives de Gaeta, tomates séchées et primo sale.",
+              "Mixed greens, peppers, cucumber, Gaeta olives, dried tomatoes and primo sale cheese.",
+              "خضر ورقية وفلفل وخيار وزيتون غايتا وطماطم مجففة وجبن بريمو سالي.",
+              "Mezclum, pimientos, pepino, aceitunas de Gaeta, tomate seco y queso primo sale."
+            ]
+          },
+          {
+            "name": [
+              "Salade Caprese",
+              "Caprese salad",
+              "سلطة كابريزي",
+              "Ensalada caprese"
+            ],
+            "description": [
+              "Tomates, mozzarella et basilic.",
+              "Tomatoes, mozzarella and basil.",
+              "طماطم وموزاريلا وريحان.",
+              "Tomates, mozzarella y albahaca."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pâtes fraîches et spécialités",
+          "Fresh pasta and specialties",
+          "معكرونة طازجة وأطباق خاصة",
+          "Pasta fresca y especialidades"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Raviolis à la truffe",
+              "Truffle ravioli",
+              "رافيولي بالكمأة",
+              "Raviolis de trufa"
+            ],
+            "description": [
+              "Raviolis farcis, sauce crémeuse à la truffe et parmesan.",
+              "Filled ravioli with creamy truffle sauce and Parmesan.",
+              "رافيولي محشو بصلصة كريمية بالكمأة وبارميزان.",
+              "Raviolis rellenos con salsa cremosa de trufa y parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Cannelloni",
+              "Cannelloni",
+              "كانيلوني",
+              "Canelones"
+            ],
+            "description": [
+              "Pâtes en tubes farcies de fromage ou ricotta et épinards.",
+              "Pasta tubes filled with cheese or ricotta and spinach.",
+              "معكرونة أنبوبية محشوة بالجبن أو الريكوتا والسبانخ.",
+              "Tubos de pasta rellenos de queso o ricotta y espinacas."
+            ]
+          },
+          {
+            "name": [
+              "Lasagnes bolognaise",
+              "Bolognese lasagna",
+              "لازانيا بولونيز",
+              "Lasaña boloñesa"
+            ],
+            "description": [
+              "Couches de pâtes et sauce bolognaise.",
+              "Layers of pasta and Bolognese meat sauce.",
+              "طبقات معكرونة وصلصة بولونيز باللحم.",
+              "Capas de pasta con salsa boloñesa."
+            ]
+          },
+          {
+            "name": [
+              "Gnocchi Sorrento",
+              "Sorrento gnocchi",
+              "نيوكي سورينتو",
+              "Ñoquis Sorrento"
+            ],
+            "description": [
+              "Gnocchi gratinés au four.",
+              "Oven-baked gnocchi with a gratin top.",
+              "نيوكي محمر في الفرن.",
+              "Ñoquis gratinados al horno."
+            ]
+          },
+          {
+            "name": [
+              "Raviolis aux quatre fromages",
+              "Four-cheese ravioli",
+              "رافيولي بأربعة أجبان",
+              "Raviolis de cuatro quesos"
+            ],
+            "description": [
+              "Pâtes farcies de quatre fromages et sauce crémeuse au parmesan.",
+              "Pasta filled with four cheeses in a creamy Parmesan sauce.",
+              "رافيولي محشو بأربعة أجبان مع صلصة كريمية بالبارميزان.",
+              "Pasta rellena de cuatro quesos con salsa cremosa de parmesano."
+            ]
+          },
+          {
+            "name": [
+              "Pasta Norma",
+              "Pasta alla Norma",
+              "باستا نورما",
+              "Pasta alla Norma"
+            ],
+            "description": [
+              "Sauce tomate, aubergines et ricotta fraîche.",
+              "Tomato sauce, eggplant and fresh ricotta.",
+              "صلصة الطماطم وباذنجان وريكوتا طازجة.",
+              "Salsa de tomate, berenjena y ricotta fresca."
+            ]
+          },
+          {
+            "name": [
+              "Pâtes Alfredo",
+              "Alfredo pasta",
+              "باستا ألفريدو",
+              "Pasta Alfredo"
+            ],
+            "description": [
+              "Poulet, champignons sautés et sauce blanche.",
+              "Chicken, sautéed mushrooms and white sauce.",
+              "دجاج وفطر مقلى وصلصة بيضاء.",
+              "Pollo, champiñones salteados y salsa blanca."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pâtes aux produits de la mer",
+          "Seafood pasta",
+          "معكرونة بثمار البحر",
+          "Pasta con productos del mar"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Linguine aux fruits de mer",
+              "Seafood linguine",
+              "لينغويني بثمار البحر",
+              "Linguine con marisco"
+            ],
+            "description": [
+              "Pâtes longues et plates aux fruits de mer.",
+              "Long, flat pasta with seafood.",
+              "معكرونة طويلة ومسطحة مع ثمار البحر.",
+              "Pasta larga y plana con marisco."
+            ]
+          },
+          {
+            "name": [
+              "Tagliatelles à la poutargue",
+              "Bottarga tagliatelle",
+              "تالياتيلي بالبطرخ",
+              "Tagliatelle con bottarga"
+            ],
+            "description": [
+              "Poutargue, ail, huile et chapelure grillée.",
+              "Cured fish roe, garlic, oil and toasted breadcrumbs.",
+              "بطرخ السمك والثوم والزيت وفتات الخبز المحمص.",
+              "Huevas curadas de pescado, ajo, aceite y pan rallado tostado."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pizza al taglio, focaccia et encas",
+          "Pizza al taglio, focaccia and snacks",
+          "بيتزا بالقطعة وفوكاتشا ووجبات خفيفة",
+          "Pizza al taglio, focaccia y aperitivos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Pizza Napoli",
+              "Napoli pizza",
+              "بيتزا نابولي",
+              "Pizza Napoli"
+            ],
+            "description": [
+              "Tomates, anchois, câpres et olives.",
+              "Tomato, anchovies, capers and olives.",
+              "طماطم وأنشوفة وقبار وزيتون.",
+              "Tomate, anchoas, alcaparras y aceitunas."
+            ]
+          },
+          {
+            "name": [
+              "Pizza mozzarella basilic",
+              "Mozzarella and basil pizza",
+              "بيتزا موزاريلا وريحان",
+              "Pizza de mozzarella y albahaca"
+            ],
+            "description": [
+              "Tomate, mozzarella et basilic.",
+              "Tomato, mozzarella and basil.",
+              "طماطم وموزاريلا وريحان.",
+              "Tomate, mozzarella y albahaca."
+            ]
+          },
+          {
+            "name": [
+              "Pizza quatre fromages",
+              "Four-cheese pizza",
+              "بيتزا بأربعة أجبان",
+              "Pizza cuatro quesos"
+            ],
+            "description": [
+              "Pizza à la coupe garnie de quatre fromages.",
+              "Tray-style pizza topped with four cheeses.",
+              "بيتزا بالقطعة مغطاة بأربعة أجبان.",
+              "Pizza al corte con cuatro quesos."
+            ]
+          },
+          {
+            "name": [
+              "Focaccia",
+              "Focaccia",
+              "فوكاتشا",
+              "Focaccia"
+            ],
+            "description": [
+              "Pain plat italien, nature ou garni.",
+              "Italian flatbread, plain or filled.",
+              "خبز إيطالي مسطح سادة أو محشو.",
+              "Pan plano italiano, solo o relleno."
+            ]
+          },
+          {
+            "name": [
+              "Burger Vero",
+              "Vero burger",
+              "برغر فيرو",
+              "Hamburguesa Vero"
+            ],
+            "description": [
+              "Bœuf et fromage fondu.",
+              "Beef and melted cheese.",
+              "لحم بقري وجبن مذاب.",
+              "Ternera y queso fundido."
+            ]
+          },
+          {
+            "name": [
+              "Frittini Italo",
+              "Italian fried bites",
+              "مقبلات إيطالية مقلية",
+              "Frittini Italo"
+            ],
+            "description": [
+              "Assortiment de fritures italiennes, croquettes et légumes farcis.",
+              "Assorted Italian fried bites, croquettes and stuffed vegetables.",
+              "تشكيلة مقليات إيطالية وكروكيت وخضر محشوة.",
+              "Surtido de frituras italianas, croquetas y verduras rellenas."
+            ]
+          },
+          {
+            "name": [
+              "Planche Tancredi",
+              "Tancredi cheese board",
+              "طبق أجبان تانكريدي",
+              "Tabla Tancredi"
+            ],
+            "description": [
+              "Assortiment de fromages italiens.",
+              "Selection of Italian cheeses.",
+              "تشكيلة أجبان إيطالية.",
+              "Surtido de quesos italianos."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts et boissons",
+          "Desserts and drinks",
+          "حلويات ومشروبات",
+          "Postres y bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Torta Capri",
+              "Capri cake",
+              "كيك كابري",
+              "Torta Capri"
+            ],
+            "description": [
+              "Gâteau au chocolat et aux amandes.",
+              "Chocolate and almond cake.",
+              "كيك بالشوكولاتة واللوز.",
+              "Tarta de chocolate y almendras."
+            ]
+          },
+          {
+            "name": [
+              "Torta al limone",
+              "Lemon tart",
+              "تارت الحامض",
+              "Tarta de limón"
+            ],
+            "description": [
+              "Tarte italienne au citron.",
+              "Italian lemon tart.",
+              "تارت إيطالية بالحامض.",
+              "Tarta italiana de limón."
+            ]
+          },
+          {
+            "name": [
+              "Crema mascarpone",
+              "Mascarpone cream",
+              "كريمة ماسكاربوني",
+              "Crema de mascarpone"
+            ],
+            "description": [
+              "Dessert de style tiramisu au mascarpone.",
+              "Tiramisu-style mascarpone dessert.",
+              "حلوى بالماسكاربوني على طريقة التيراميسو.",
+              "Postre de mascarpone al estilo tiramisú."
+            ]
+          },
+          {
+            "name": [
+              "Choux à la crème",
+              "Cream puffs",
+              "شو بالكريمة",
+              "Profiteroles de crema"
+            ],
+            "description": [
+              "Pâte à choux garnie de crème pâtissière ou de chocolat.",
+              "Choux pastry filled with pastry cream or chocolate.",
+              "عجينة شو محشوة بكريمة الحلويات أو الشوكولاتة.",
+              "Pasta choux rellena de crema pastelera o chocolate."
+            ]
+          },
+          {
+            "name": [
+              "Mojito sans alcool",
+              "Virgin mojito",
+              "موهيتو دون كحول",
+              "Mojito sin alcohol"
+            ],
+            "description": [
+              "Boisson inspirée du mojito, sans alcool.",
+              "Nonalcoholic mojito-style drink.",
+              "مشروب بطابع الموهيتو دون كحول.",
+              "Bebida estilo mojito sin alcohol."
+            ]
+          },
+          {
+            "name": [
+              "Jus ACE",
+              "ACE juice",
+              "عصير ACE",
+              "Zumo ACE"
+            ],
+            "description": [
+              "Jus à la carotte, au citron et à l’orange.",
+              "Carrot, lemon and orange juice.",
+              "عصير الجزر والحامض والبرتقال.",
+              "Zumo de zanahoria, limón y naranja."
+            ]
+          },
+          {
+            "name": [
+              "Cappuccino",
+              "Cappuccino",
+              "كابتشينو",
+              "Capuchino"
+            ],
+            "description": [
+              "Espresso et lait moussé.",
+              "Espresso with foamed milk.",
+              "إسبريسو مع حليب مخفوق.",
+              "Espresso con espuma de leche."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
