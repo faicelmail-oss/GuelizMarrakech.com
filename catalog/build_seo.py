@@ -557,8 +557,12 @@ RETIRED_PRIVATE_SERVICES={'/services-prives/','/en/private-services/','/ar/khada
 for retired in RETIRED_PRIVATE_SERVICES:
  if retired in indexed:indexed.remove(retired)
  lastmod.pop(retired,None)
- target=file(retired)
- if target.exists():target.unlink()
+ # Static CDN can retain old objects when a file vanishes. Replace it with a
+ # non-indexed, content-free permanent navigation to the matching homepage.
+ j=next((i for i in [1,2,3] if retired.startswith('/'+PREFIX[i])),0)
+ destination='/' + PREFIX[j]
+ msg=['Page retirée.','Page removed.','تمت إزالة الصفحة.','Página retirada.'][j]
+ write(retired,f'<!doctype html><html lang="{LANG[j]}" dir="{"rtl" if j==2 else "ltr"}"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="0;url={destination}"><link rel="canonical" href="{ORIGIN+destination}"><title>{msg}</title></head><body><a href="{destination}">{msg}</a></body></html>')
 retired_links=re.compile(r'<a\b[^>]*href="(?:https://guelizmarrakech\.com)?(?:'+ '|'.join(re.escape(x) for x in sorted(RETIRED_PRIVATE_SERVICES)) +r')(?:[?#][^"]*)?"[^>]*>.*?</a>',re.S)
 for route in indexed:
  page=read(route)
