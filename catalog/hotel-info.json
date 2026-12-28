@@ -2213,14 +2213,16 @@
     "official": true,
     "sources": [
       "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech",
-      "https://visitmarrakech.com/fr/hebergements/savoy-le-grand-hotel"
+      "https://visitmarrakech.com/fr/hebergements/savoy-le-grand-hotel",
+      "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites",
+      "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/official-faq"
     ],
     "facts": {
       "room": [
-        "446 chambres selon l’exploitant",
-        "446 guestrooms per operator",
-        "446 غرفة حسب المشغّل",
-        "446 habitaciones según el operador"
+        "446 chambres ; chambres et suites jusqu’à la présidentielle",
+        "446 guestrooms, with rooms and suites up to the Presidential Suite",
+        "446 غرفة؛ غرف وأجنحة حتى الجناح الرئاسي",
+        "446 habitaciones; habitaciones y suites hasta la presidencial"
       ],
       "pool": [
         "Plusieurs piscines",
@@ -2239,6 +2241,18 @@
         "Meeting rooms",
         "قاعات اجتماعات",
         "Salas de reuniones"
+      ],
+      "spa": [
+        "Spa de 2 000 m²",
+        "2,000 m² spa",
+        "سبا 2000 م²",
+        "Spa de 2.000 m²"
+      ],
+      "family": [
+        "Suites avec une ou deux chambres",
+        "One- and two-bedroom suites",
+        "أجنحة بغرفة أو غرفتي نوم",
+        "Suites de uno o dos dormitorios"
       ]
     }
   },
@@ -2576,7 +2590,8 @@
       "https://www.kennedyhospitalityresort.com/en/rooms",
       "https://www.kennedyhospitalityresort.com/en/rooms/bungalow",
       "https://www.kennedyhospitalityresort.com/en/meetings",
-      "https://www.kennedyhospitalityresort.com/en/spa"
+      "https://www.kennedyhospitalityresort.com/en/spa",
+      "https://www.kennedyhospitalityresort.com/en/rooms/duplex"
     ],
     "facts": {
       "room": [
@@ -2586,10 +2601,10 @@
         "187 habitaciones, 35 bungalós, 16 dúplex y 4 suites"
       ],
       "family": [
-        "Bungalow : lit double et deux canapés-lits",
-        "Bungalow: double bed and two sofa beds",
-        "بنغل: سرير مزدوج وأريكتان قابلتان للتحول إلى سرير",
-        "Bungaló: cama doble y dos sofás cama"
+        "Bungalows et duplex : lit double et deux canapés-lits",
+        "Bungalows and duplexes: one double bed and two sofa beds",
+        "بنغلات ودوبلكس: سرير مزدوج وأريكتان سرير",
+        "Bungalós y dúplex: cama doble y dos sofás cama"
       ],
       "pool": [
         "Piscine extérieure",
@@ -2604,10 +2619,10 @@
         "Hammam, sauna, masajes y envolturas"
       ],
       "wifi": [
-        "Wi-Fi gratuit annoncé dans les hébergements",
-        "Free in-room Wi-Fi listed",
-        "واي فاي مجاني معلن داخل الإقامة",
-        "Wifi gratuito anunciado en habitaciones"
+        "Gratuit en chambre",
+        "Free in-room Wi-Fi",
+        "واي فاي مجاني في الغرف",
+        "Wifi gratuito en habitación"
       ],
       "meeting": [
         "Salle modulable, jusqu’à 150 personnes",
@@ -2692,14 +2707,18 @@
       "https://arihmarrakechsafi.com/hotel/dellarosa-boutique-hotel/",
       "https://www.dellarosa-marrakech.com/",
       "https://www.dellarosa-marrakech.com/en/contact-us/",
-      "https://www.dellarosa-marrakech.com/seminaire/"
+      "https://www.dellarosa-marrakech.com/seminaire/",
+      "https://www.dellarosa-marrakech.com/en/rooms/",
+      "https://www.dellarosa-marrakech.com/en/rooms/junior-suite/",
+      "https://www.dellarosa-marrakech.com/en/rooms/master-suite/",
+      "https://www.dellarosa-marrakech.com/en/rooms/signature-suite-dellarosa/"
     ],
     "facts": {
       "room": [
-        "Chambres Privilège et suites Signature, selon catégorie",
-        "Privilege rooms and Signature suites, among room categories",
-        "غرف بريفيليج وأجنحة سيغنتشر حسب الفئة",
-        "Habitaciones Privilège y suites Signature, según categoría"
+        "Privilège et trois catégories de suites",
+        "Privilege rooms and three suite categories",
+        "غرف بريفيليج وثلاث فئات من الأجنحة",
+        "Habitaciones Privilège y tres categorías de suites"
       ],
       "pool": [
         "Piscine",
@@ -2742,6 +2761,12 @@
         "Transfer on request",
         "نقل عند الطلب",
         "Traslado bajo petición"
+      ],
+      "family": [
+        "Suites Junior et Signature avec configurations familiales",
+        "Junior and Signature suites with family configurations",
+        "أجنحة جونيور وسيغنتشر بترتيبات عائلية",
+        "Suites Junior y Signature con configuraciones familiares"
       ]
     }
   },

@@ -4651,6 +4651,421 @@
           ]
         }
       ]
+    },
+    "kennedy-hospitality-resort-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.kennedyhospitalityresort.com/en/rooms",
+      "sources": [
+        "https://www.kennedyhospitalityresort.com/en/rooms",
+        "https://www.kennedyhospitalityresort.com/en/rooms/bungalow",
+        "https://www.kennedyhospitalityresort.com/en/rooms/double-standard-room",
+        "https://www.kennedyhospitalityresort.com/en/rooms/duplex",
+        "https://www.kennedyhospitalityresort.com/en/rooms/single-standard-room",
+        "https://www.kennedyhospitalityresort.com/en/rooms/twin-standard-room"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre standard individuelle",
+            "Standard single room",
+            "غرفة ستاندارد فردية",
+            "Habitación estándar individual"
+          ],
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ],
+          "m2": 22,
+          "detail": [
+            "Balcon privé, vue jardin et piscine.",
+            "Private balcony with garden and pool views.",
+            "شرفة خاصة بإطلالة الحديقة والمسبح.",
+            "Balcón privado con vistas a jardín y piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double standard",
+            "Standard double room",
+            "غرفة ستاندارد مزدوجة",
+            "Habitación estándar doble"
+          ],
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ],
+          "m2": 22,
+          "detail": [
+            "Balcon privé, vue jardin et piscine.",
+            "Private balcony with garden and pool views.",
+            "شرفة خاصة بإطلالة الحديقة والمسبح.",
+            "Balcón privado con vistas a jardín y piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre standard lits jumeaux",
+            "Standard twin room",
+            "غرفة ستاندارد بسريرين فرديين",
+            "Habitación estándar con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 22,
+          "detail": [
+            "Balcon privé, chambres communicantes selon disponibilité.",
+            "Private balcony; connecting rooms subject to availability.",
+            "شرفة خاصة وغرف متصلة حسب التوفر.",
+            "Balcón privado; habitaciones comunicadas según disponibilidad."
+          ]
+        },
+        {
+          "name": [
+            "Duplex",
+            "Duplex",
+            "دوبلكس",
+            "Dúplex"
+          ],
+          "beds": [
+            "1 lit double et 2 canapés-lits",
+            "1 double bed and 2 sofa beds",
+            "سرير مزدوج وأريكتان سرير",
+            "1 cama doble y 2 sofás cama"
+          ],
+          "m2": 42,
+          "detail": [
+            "Chambre séparée, deux canapés-lits au salon et balcon côté piscine.",
+            "Separate bedroom, two living-room sofa beds and pool-view balcony.",
+            "غرفة نوم منفصلة وأريكتان سرير في الصالون وشرفة تطل على المسبح.",
+            "Dormitorio separado, dos sofás cama en el salón y balcón con vistas a piscina."
+          ]
+        },
+        {
+          "name": [
+            "Bungalow",
+            "Bungalow",
+            "بنغلو",
+            "Bungaló"
+          ],
+          "beds": [
+            "1 lit double et 2 canapés-lits",
+            "1 double bed and 2 sofa beds",
+            "سرير مزدوج وأريكتان سرير",
+            "1 cama doble y 2 sofás cama"
+          ],
+          "m2": 38,
+          "detail": [
+            "Salle de bains privative avec douche.",
+            "Private bathroom with shower.",
+            "حمام خاص بدش.",
+            "Baño privado con ducha."
+          ],
+          "accommodation": true
+        }
+      ]
+    },
+    "dellarosa-boutique-hotel-spa": {
+      "kind": "hotel",
+      "url": "https://www.dellarosa-marrakech.com/en/rooms/",
+      "sources": [
+        "https://www.dellarosa-marrakech.com/en/rooms/",
+        "https://www.dellarosa-marrakech.com/en/rooms/junior-suite/",
+        "https://www.dellarosa-marrakech.com/en/rooms/master-suite/",
+        "https://www.dellarosa-marrakech.com/en/rooms/privilege-room/",
+        "https://www.dellarosa-marrakech.com/en/rooms/signature-suite-dellarosa/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre Privilège",
+            "Privilege room",
+            "غرفة بريفيليج",
+            "Habitación Privilège"
+          ],
+          "m2": 25,
+          "m2From": true,
+          "detail": [
+            "Confort pour deux adultes selon la catégorie publiée.",
+            "Published category for two adults.",
+            "فئة معلنة لبالغين.",
+            "Categoría publicada para dos adultos."
+          ],
+          "adults": 2
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "guests": 4,
+          "detail": [
+            "Coin salon et bureau ; 2 adultes et 2 enfants de moins de 12 ans.",
+            "Sitting area and desk; 2 adults and 2 children under 12.",
+            "ركن للجلوس ومكتب؛ بالغان وطفلان دون 12 سنة.",
+            "Zona de estar y escritorio; 2 adultos y 2 niños menores de 12 años."
+          ]
+        },
+        {
+          "name": [
+            "Suite Master",
+            "Master Suite",
+            "جناح ماستر",
+            "Suite Master"
+          ],
+          "m2": 55,
+          "detail": [
+            "Dernier étage, grand salon et grande salle de bains.",
+            "Top floor, large living room and bathroom.",
+            "الطابق العلوي وصالون وحمام واسعان.",
+            "Planta superior, salón amplio y baño grande."
+          ]
+        },
+        {
+          "name": [
+            "Suite Signature Dellarosa",
+            "Signature Dellarosa Suite",
+            "جناح ديلاروزا سيغنتشر",
+            "Suite Signature Dellarosa"
+          ],
+          "guests": 4,
+          "detail": [
+            "Deux chambres (double et twin), deux salons, deux salles de bains et terrasse. Configuration : 4 adultes ou 2 adultes et 2 enfants.",
+            "Two bedrooms (double and twin), two lounges, two bathrooms and terrace. Layout for 4 adults or 2 adults and 2 children.",
+            "غرفتا نوم (مزدوجة وبسريرين فرديين) وصالونان وحمامان وتراس. ترتيب لأربعة بالغين أو بالغين وطفلين.",
+            "Dos dormitorios (doble y twin), dos salones, dos baños y terraza. Configuración de 4 adultos o 2 adultos y 2 niños."
+          ]
+        }
+      ]
+    },
+    "savoy-le-grand-hotel-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites",
+      "sources": [
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/deluxe-garden-view-room-twin-bed",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/deluxe-room",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/premium-room-pool-view-king-bed",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/premium-room-pool-view-twin-bed",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/presidential-suite-pool-view",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/prestige-one-bedroom-suite-pool-view",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/prestige-pool-view-room-king-bed",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/prestige-room-pool-view",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/prestige-two-bedroom-suite-pool-view",
+        "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech/rooms-suites/superior-one-bedroom-suite"
+      ],
+      "stay": {
+        "rooms": 446
+      },
+      "rooms": [
+        {
+          "name": [
+            "Chambre Deluxe King",
+            "Deluxe King room",
+            "غرفة ديلوكس كينغ",
+            "Habitación Deluxe King"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 43,
+          "detail": [
+            "Terrasse privée.",
+            "Private terrace.",
+            "تراس خاص.",
+            "Terraza privada."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe lits jumeaux",
+            "Deluxe twin room",
+            "غرفة ديلوكس بسريرين فرديين",
+            "Habitación Deluxe con dos camas"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 43,
+          "detail": [
+            "Terrasse privée.",
+            "Private terrace.",
+            "تراس خاص.",
+            "Terraza privada."
+          ]
+        },
+        {
+          "name": [
+            "Prestige King, vue piscine",
+            "Prestige King, pool view",
+            "غرفة بريستيج كينغ بإطلالة المسبح",
+            "Prestige King, vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "detail": [
+            "Terrasse privée face aux deux piscines.",
+            "Private terrace overlooking the two pools.",
+            "تراس خاص يطل على المسبحين.",
+            "Terraza privada con vistas a las dos piscinas."
+          ]
+        },
+        {
+          "name": [
+            "Prestige lits jumeaux, vue piscine",
+            "Prestige twin, pool view",
+            "غرفة بريستيج بسريرين وإطلالة المسبح",
+            "Prestige con dos camas, vistas a la piscina"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 43,
+          "detail": [
+            "Terrasse privée.",
+            "Private terrace.",
+            "تراس خاص.",
+            "Terraza privada."
+          ]
+        },
+        {
+          "name": [
+            "Premium King, vue piscine",
+            "Premium King, pool view",
+            "غرفة بريميوم كينغ بإطلالة المسبح",
+            "Premium King, vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 43,
+          "detail": [
+            "Terrasse privée et douche.",
+            "Private terrace and shower.",
+            "تراس خاص ودش.",
+            "Terraza privada y ducha."
+          ]
+        },
+        {
+          "name": [
+            "Premium lits jumeaux, vue piscine",
+            "Premium twin, pool view",
+            "غرفة بريميوم بسريرين وإطلالة المسبح",
+            "Premium con dos camas, vistas a la piscina"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران فرديان",
+            "2 camas individuales"
+          ],
+          "m2": 43,
+          "detail": [
+            "Terrasse privée et douche.",
+            "Private terrace and shower.",
+            "تراس خاص ودش.",
+            "Terraza privada y ducha."
+          ]
+        },
+        {
+          "name": [
+            "Suite une chambre",
+            "One-bedroom suite",
+            "جناح بغرفة نوم واحدة",
+            "Suite de un dormitorio"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 89,
+          "detail": [
+            "Balcon privé, salon séparé, espace repas et kitchenette.",
+            "Private balcony, separate living room, dining area and kitchenette.",
+            "شرفة خاصة وصالون منفصل ومساحة للطعام ومطبخ صغير.",
+            "Balcón privado, salón independiente, comedor y cocina pequeña."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige une chambre, vue piscine",
+            "Prestige one-bedroom suite, pool view",
+            "جناح بريستيج بغرفة نوم وإطلالة المسبح",
+            "Suite Prestige de un dormitorio, vistas a la piscina"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 89,
+          "detail": [
+            "Balcon privé, salon séparé et kitchenette équipée.",
+            "Private balcony, separate living area and equipped kitchenette.",
+            "شرفة خاصة وصالون منفصل ومطبخ صغير مجهز.",
+            "Balcón privado, salón independiente y cocina pequeña equipada."
+          ]
+        },
+        {
+          "name": [
+            "Suite Prestige deux chambres, vue piscine",
+            "Prestige two-bedroom suite, pool view",
+            "جناح بريستيج بغرفتي نوم وإطلالة المسبح",
+            "Suite Prestige de dos dormitorios, vistas a la piscina"
+          ],
+          "m2": 120,
+          "detail": [
+            "Chambre principale, seconde chambre à lits jumeaux, salon, balcon ou terrasse.",
+            "Main bedroom, twin second bedroom, living room and balcony or terrace.",
+            "غرفة رئيسية وغرفة ثانية بسريرين فرديين وصالون وشرفة أو تراس.",
+            "Dormitorio principal, segundo con dos camas, salón y balcón o terraza."
+          ]
+        },
+        {
+          "name": [
+            "Suite présidentielle, vue piscine",
+            "Presidential suite, pool view",
+            "جناح رئاسي بإطلالة المسبح",
+            "Suite presidencial, vistas a la piscina"
+          ],
+          "m2": 220,
+          "detail": [
+            "Une chambre, salon, dressing et deux salles de bains.",
+            "One bedroom, living room, dressing area and two bathrooms.",
+            "غرفة نوم وصالون وغرفة ملابس وحمامان.",
+            "Un dormitorio, salón, vestidor y dos baños."
+          ]
+        }
+      ]
     }
   }
 }
