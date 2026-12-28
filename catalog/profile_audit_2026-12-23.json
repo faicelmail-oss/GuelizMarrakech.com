@@ -6932,6 +6932,25 @@
         "No current operator menu; examples reported in 2026 guide and recent/older recurring reports are shown as previously served dishes, not MenuItem claims.",
         "No operator-confirmed payment, accessibility, reservation or amenities; omitted."
       ]
+    },
+    {
+      "name": "Chez Lamine",
+      "slug": "chez-lamine",
+      "sourceUrls": [
+        "https://marocindex.com/en/marrakech/moroccan-restaurant/chez-lamine",
+        "https://lumentables.com/restaurants/marrakech/chez-lamine",
+        "https://fr.restaurantguru.com/Chezlamine-Marrakesh",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d18971079-Reviews-Chez_Lamine-Marrakech_Marrakech_Safi.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d2434157-Reviews-Chez_Lamine-Marrakech_Marrakech_Safi.html",
+        "https://www.foodyas.com/MA/Marrakesh/116351418389950/Chez-Lamine",
+        "https://riaddarjdati.com/wp-content/uploads/2024/10/Livret-daccueil-FR-2.pdf#page=9",
+        "https://moroccantraveltrips.com/fr/chez-lamine-marrakech/"
+      ],
+      "status": "audited",
+      "reviewed": "2026-12-28",
+      "gaps": [
+        "Group history is not branch-specific, omit founding date. Hours and branch phone corroborated by multiple listings but not operator-published; no officialHours schema. No current operator menu; show only verified previously served examples, no MenuItem markup. Payment reports conflict; no unsupported access/restroom claims."
+      ]
     }
   ]
 }

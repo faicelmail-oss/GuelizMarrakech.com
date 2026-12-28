@@ -8760,5 +8760,220 @@
       "https://www.bladi.net/restaurant-bejgueni-marrakech%2C77480.html",
       "https://latribunedemarrakech.com/wp-content/uploads/2023/08/TDM40-web.pdf#page=38"
     ]
+  },
+  "chez-lamine": {
+    "checked": "2026-12-28",
+    "sourceKind": "reported",
+    "fullProfileReviewed": true,
+    "replacePractical": true,
+    "replaceMealService": true,
+    "cuisine": [
+      "Marocaine, spécialités de Marrakech",
+      "Moroccan, Marrakech specialties",
+      "مغربية وتخصصات مراكشية",
+      "Marroquí, especialidades de Marrakech"
+    ],
+    "groups": [
+      {
+        "name": [
+          "Spécialités de Marrakech",
+          "Marrakech specialties",
+          "تخصصات مراكشية",
+          "Especialidades de Marrakech"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Méchoui beldi",
+              "Traditional mechoui",
+              "المشوي البلدي",
+              "Mechoui tradicional"
+            ],
+            "description": [
+              "Agneau rôti lentement selon la tradition du méchoui marocain.",
+              "Lamb slow-roasted in the Moroccan mechoui tradition.",
+              "لحم الغنم المشوي ببطء بالطريقة المغربية التقليدية.",
+              "Cordero asado lentamente según la tradición marroquí."
+            ]
+          },
+          {
+            "name": [
+              "Tanjia marrakchie",
+              "Marrakchi tanjia",
+              "طنجية مراكشية",
+              "Tanjia de Marrakech"
+            ],
+            "description": [
+              "Plat de viande cuit à feu doux dans une jarre de terre cuite avec des épices.",
+              "Spiced meat cooked slowly in an earthenware jar.",
+              "لحم متبل يطهى على مهل في جرة فخارية.",
+              "Carne especiada cocinada lentamente en una vasija de barro."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Viandes et tajines",
+          "Grills and tagines",
+          "المشويات والطواجن",
+          "Parrilladas y tajines"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Kefta",
+              "Kefta",
+              "كفتة",
+              "Kefta"
+            ],
+            "description": [
+              "Viande hachée assaisonnée et façonnée en boulettes ou en portions grillées.",
+              "Seasoned ground meat shaped into meatballs or grilled portions.",
+              "لحم مفروم متبل يشكل على هيئة كرات أو حصص للشواء.",
+              "Carne picada condimentada, en albóndigas o porciones a la parrilla."
+            ]
+          },
+          {
+            "name": [
+              "Brochettes",
+              "Meat skewers",
+              "قطبان اللحم",
+              "Brochetas de carne"
+            ],
+            "description": [
+              "Morceaux de viande grillés sur des brochettes.",
+              "Pieces of meat grilled on skewers.",
+              "قطع من اللحم مشوية على الأسياخ.",
+              "Trozos de carne asados en brochetas."
+            ]
+          },
+          {
+            "name": [
+              "Tajine de bœuf aux pruneaux",
+              "Beef and prune tagine",
+              "طاجين اللحم بالبرقوق",
+              "Tajín de ternera con ciruelas"
+            ],
+            "description": [
+              "Viande de bœuf mijotée, avec pruneaux et amandes.",
+              "Slow-cooked beef with prunes and almonds.",
+              "لحم بقري مطهو ببطء مع البرقوق واللوز.",
+              "Ternera guisada con ciruelas pasas y almendras."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Accompagnements",
+          "Sides",
+          "المرافقات",
+          "Guarniciones"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Assortiment de légumes marocains",
+              "Moroccan vegetable assortment",
+              "تشكيلة خضر مغربية",
+              "Surtido de verduras marroquíes"
+            ],
+            "description": [
+              "Petits plats de légumes préparés à la marocaine à partager.",
+              "A selection of Moroccan-style vegetable dishes for sharing.",
+              "أطباق صغيرة من الخضر على الطريقة المغربية للمشاركة.",
+              "Surtido de platos de verduras al estilo marroquí para compartir."
+            ]
+          },
+          {
+            "name": [
+              "Lentilles",
+              "Lentils",
+              "العدس",
+              "Lentejas"
+            ],
+            "description": [
+              "Lentilles cuisinées en accompagnement.",
+              "Cooked lentils served as a side.",
+              "عدس مطهو يقدم كمرافق.",
+              "Lentejas cocinadas como acompañamiento."
+            ]
+          },
+          {
+            "name": [
+              "Frites",
+              "French fries",
+              "بطاطس مقلية",
+              "Patatas fritas"
+            ],
+            "description": [
+              "Pommes de terre frites pour accompagner les plats de viande.",
+              "Fried potatoes served alongside meat dishes.",
+              "بطاطس مقلية ترافق أطباق اللحم.",
+              "Patatas fritas para acompañar los platos de carne."
+            ]
+          }
+        ]
+      }
+    ],
+    "visit": [
+      {
+        "label": [
+          "Spécialité",
+          "Specialty",
+          "التخصص",
+          "Especialidad"
+        ],
+        "text": [
+          "Méchoui et tanjia, deux plats de viande à cuisson lente associés à Marrakech.",
+          "Mechoui and tanjia, two slow-cooked meat dishes associated with Marrakech.",
+          "المشوي والطنجية، طبقان من اللحم المطهو ببطء يرتبطان بمراكش.",
+          "Mechoui y tanjia, dos platos de carne cocinados lentamente asociados con Marrakech."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Salle et terrasse",
+          "Dining areas",
+          "القاعة والتراس",
+          "Comedor y terraza"
+        ],
+        "text": [
+          "Tables en salle et en extérieur, repas à partager.",
+          "Indoor and outdoor seating for shared meals.",
+          "طاولات داخل القاعة وخارجها للوجبات المشتركة.",
+          "Mesas interiores y exteriores para comidas compartidas."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Service",
+          "Service",
+          "الخدمة",
+          "Servicio"
+        ],
+        "text": [
+          "Repas sur place le midi et le soir ; plats de viande à partager.",
+          "Lunch and dinner with shared meat dishes.",
+          "وجبات في عين المكان خلال الغداء والعشاء وأطباق لحم للمشاركة.",
+          "Almuerzo y cena con platos de carne para compartir."
+        ],
+        "basis": "recurring"
+      }
+    ],
+    "links": [],
+    "sources": [
+      "https://marocindex.com/en/marrakech/moroccan-restaurant/chez-lamine",
+      "https://lumentables.com/restaurants/marrakech/chez-lamine",
+      "https://fr.restaurantguru.com/Chezlamine-Marrakesh",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d18971079-Reviews-Chez_Lamine-Marrakech_Marrakech_Safi.html",
+      "https://www.tripadvisor.fr/Restaurant_Review-g293734-d2434157-Reviews-Chez_Lamine-Marrakech_Marrakech_Safi.html",
+      "https://www.foodyas.com/MA/Marrakesh/116351418389950/Chez-Lamine",
+      "https://riaddarjdati.com/wp-content/uploads/2024/10/Livret-daccueil-FR-2.pdf#page=9",
+      "https://moroccantraveltrips.com/fr/chez-lamine-marrakech/"
+    ]
   }
 }
