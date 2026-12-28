@@ -179,7 +179,9 @@
     "ladresse-gueliz",
     "la-cour-des-lions",
     "othello",
-    "red-city-sushi"
+    "red-city-sushi",
+    "lauberge-espagnole",
+    "pointbar-marrakech"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -658,23 +660,16 @@
     },
     "nama-rooftop-marrakech": {
       "sources": [
-        "https://www.namarooftopmarrakech.com/",
         "https://www.namarooftopmarrakech.com/contact-reservation",
-        "https://book.eat-now.io/nama-rooftop-marrakech/experience/cmxn1gnl5000908jksm6gphz1?s=cmxn18maf001n08jqqvt4j36o",
-        "https://www.myguidemarrakech.com/fr/restaurants/nama-rooftop-marrakech",
-        "https://noma.ma/food/nama",
-        "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
-        "https://www.namarooftopmarrakech.com/_files/ugd/fbecde_9ee0b5c6115d44088824ff95980d0620.pdf",
-        "https://www.namarooftopmarrakech.com/catering"
+        "https://linktr.ee/namarooftopmarrakech",
+        "https://ugc.production.linktr.ee/70cc03c3-3156-47e8-9a1e-55b077629d80_NAMA-FOOD-MENU.pdf",
+        "https://ugc.production.linktr.ee/b934aad4-e6b4-4a9f-832c-37defbc81b13_NAMA-DRINK-MENU.pdf",
+        "https://book.eat-now.io/nama-rooftop-marrakech",
+        "https://sam.ma/en/blog/nama-rooftop-marrakech-pestana-cr7",
+        "https://wherestherooftop.com/the-best-rooftop-bars-in-marrakesh/"
       ],
-      "reviewed": "2026-12-26",
-      "coords": [
-        31.6228016,
-        -8.0166469
-      ],
-      "geo": "Current MyGuide named restaurant coordinates 31.622802,-8.016647 match Noma Waze position 31.62280160,-8.01664690 (former Akira Back name on mapping link, current official restaurant confirms same Pestana CR7 rooftop). Roof building position, not street entrance.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No nightly promotions or prices; verify catering quote, varying hours, no allergy guarantee or vegetarian certification. The official contact and catering pages are indexed but returned direct 503 during live-link test; omit new links. Food PDF confirmed 200."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Verified primary regular menu and branch-specific practical details; representative selected dishes, not full menu or prices. Conflicting opening hours omitted where applicable."
     },
     "zama-zama-marrakech": {
       "sources": [
@@ -2922,10 +2917,12 @@
     "pointbar-marrakech": {
       "sources": [
         "https://www.pointbar-restaurant.com/",
-        "https://www.pointbar-restaurant.com/menu"
+        "https://www.pointbar-restaurant.com/menu",
+        "https://vivre-le-maroc.com/lieu/le-pointbar",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1563914-pointbar.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Menu examples are illustrative, no prices or inventory guarantees."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Verified primary regular menu and branch-specific practical details; representative selected dishes, not full menu or prices. Conflicting opening hours omitted where applicable."
     },
     "sofitel-marrakech-palais-imperial-spa": {
       "sources": [
@@ -3439,10 +3436,13 @@
     "lauberge-espagnole": {
       "sources": [
         "https://www.lauberge-espagnole-marrakech.com/",
-        "https://www.lauberge-espagnole-marrakech.com/menu"
+        "https://www.lauberge-espagnole-marrakech.com/menu",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d8070743-Reviews-L_Auberge_Espagnole-Marrakech_Marrakech_Safi.html",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1560073-l-auberge-espagnole.html",
+        "https://www.visitmarrakech.com/en/listing/the-Spanish-inn/"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Removed dated New Year's offer from evergreen profile; separate agenda should track special events. No prices or guaranteed match broadcast."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Verified primary regular menu and branch-specific practical details; representative selected dishes, not full menu or prices. Conflicting opening hours omitted where applicable."
     },
     "lao-marrakech": {
       "sources": [
