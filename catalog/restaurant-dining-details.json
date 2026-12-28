@@ -55991,5 +55991,944 @@
         ]
       }
     ]
+  },
+  "le-luxor-marrakech": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://leluxor-marrakech.com/nos-cartes-le-luxor-marrakech/",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Française, marocaine et internationale",
+      "French, Moroccan and international",
+      "فرنسية ومغربية وعالمية",
+      "Francesa, marroquí e internacional"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://leluxor-marrakech.com/nos-cartes-le-luxor-marrakech/",
+        "role": "menu"
+      },
+      {
+        "label": [
+          "Carte des plats",
+          "Food menu",
+          "قائمة الأطباق",
+          "Carta de platos"
+        ],
+        "url": "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Notre-cartes.pdf",
+        "role": "menu"
+      },
+      {
+        "label": [
+          "Carte des boissons",
+          "Drinks menu",
+          "قائمة المشروبات",
+          "Carta de bebidas"
+        ],
+        "url": "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Boissons-Le-Luxor.pdf",
+        "role": "menu"
+      },
+      {
+        "label": [
+          "Carte des vins",
+          "Wine list",
+          "قائمة النبيذ",
+          "Carta de vinos"
+        ],
+        "url": "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Nos-Vins.pdf",
+        "role": "menu"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://leluxor-marrakech.com/reservation-le-luxor-marrakech/",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://leluxor-marrakech.com/",
+      "https://leluxor-marrakech.com/nos-cartes-le-luxor-marrakech/",
+      "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Notre-cartes.pdf",
+      "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Boissons-Le-Luxor.pdf",
+      "https://leluxor-marrakech.com/wp-content/uploads/2026/04/Nos-Vins.pdf",
+      "https://leluxor-marrakech.com/reservation-le-luxor-marrakech/",
+      "https://leluxor-marrakech.com/contact-le-luxor-marrakech/"
+    ],
+    "reviewNotes": "Official linked food, drinks and wine PDFs fetched 28 Dec 2026 HTTP 200. April 2026 files. Operator reservation and contact pages confirm live entertainment and valet. No prices or unsupported guarantees.",
+    "reservationUrl": "https://leluxor-marrakech.com/reservation-le-luxor-marrakech/",
+    "visit": [
+      {
+        "label": [
+          "Dîner et spectacle",
+          "Dinner and show",
+          "عشاء وعروض",
+          "Cena y espectáculo"
+        ],
+        "text": [
+          "Restaurant festif avec cuisine fusion et spectacle, musique live et DJ.",
+          "Dinner-show venue with fusion cuisine, live music and DJs.",
+          "مطعم سهرة بمطبخ متنوع وعروض موسيقية حية ودي جي.",
+          "Restaurante con espectáculo, cocina fusión, música en directo y DJ."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservations",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Formulaire de réservation sur le site et téléphone +212 666 64 62 91.",
+          "Reservations via the venue website or +212 666 64 62 91.",
+          "الحجز عبر موقع المطعم أو الهاتف +212 666 64 62 91.",
+          "Reservas en la web o en el +212 666 64 62 91."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Service voiturier",
+          "Valet parking",
+          "خدمة صف السيارات",
+          "Servicio de aparcacoches"
+        ],
+        "text": [
+          "Service voiturier annoncé pour les clients.",
+          "Valet parking service is available for guests.",
+          "خدمة صف السيارات للزبائن.",
+          "Servicio de aparcacoches para clientes."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Service voiturier",
+          "Valet parking",
+          "خدمة صف السيارات",
+          "Aparcacoches"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Bar et cave",
+          "Bar and wine list",
+          "بار وقائمة النبيذ",
+          "Bar y carta de vinos"
+        ],
+        "text": [
+          "Carte distincte de cocktails, boissons sans alcool, bières, spiritueux et vins.",
+          "Separate cocktail, nonalcoholic drinks, beer, spirits and wine lists.",
+          "قائمة منفصلة للكوكتيلات والمشروبات دون كحول والبيرة والمشروبات الروحية والنبيذ.",
+          "Cartas separadas de cócteles, bebidas sin alcohol, cervezas, licores y vinos."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Entrées et salades",
+          "Starters and salads",
+          "مقبلات وسلطات",
+          "Entrantes y ensaladas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Escargots au beurre persillé",
+              "Snails with parsley butter",
+              "حلزون بزبدة البقدونس",
+              "Caracoles con mantequilla de perejil"
+            ],
+            "description": [
+              "Escargots servis avec beurre, ail et persil.",
+              "Snails with butter, garlic and parsley.",
+              "حلزون بالزبدة والثوم والبقدونس.",
+              "Caracoles con mantequilla, ajo y perejil."
+            ]
+          },
+          {
+            "name": [
+              "Moules farcies",
+              "Stuffed mussels",
+              "بلح البحر محشو",
+              "Mejillones rellenos"
+            ],
+            "description": [
+              "Moules farcies au beurre persillé.",
+              "Mussels stuffed with parsley butter.",
+              "بلح البحر محشو بزبدة البقدونس.",
+              "Mejillones rellenos de mantequilla de perejil."
+            ]
+          },
+          {
+            "name": [
+              "Carpaccio de bœuf",
+              "Beef carpaccio",
+              "كارباتشيو لحم البقر",
+              "Carpaccio de ternera"
+            ],
+            "description": [
+              "Fines tranches de bœuf cru.",
+              "Thin slices of raw beef.",
+              "شرائح رقيقة من لحم البقر النيء.",
+              "Finas lonchas de ternera cruda."
+            ]
+          },
+          {
+            "name": [
+              "Assortiment de salades marocaines",
+              "Moroccan salad assortment",
+              "تشكيلة سلطات مغربية",
+              "Surtido de ensaladas marroquíes"
+            ],
+            "description": [
+              "Petites préparations marocaines de légumes.",
+              "Small Moroccan vegetable preparations.",
+              "أطباق مغربية صغيرة بالخضر.",
+              "Pequeñas preparaciones marroquíes de verduras."
+            ]
+          },
+          {
+            "name": [
+              "Avocat et crevettes",
+              "Avocado and shrimp",
+              "أفوكادو وقمرون",
+              "Aguacate con gambas"
+            ],
+            "description": [
+              "Entrée associant avocat et crevettes.",
+              "Starter combining avocado and shrimp.",
+              "مقبلات بالأفوكادو والقمرون.",
+              "Entrante con aguacate y gambas."
+            ]
+          },
+          {
+            "name": [
+              "Gravlax de saumon",
+              "Salmon gravlax",
+              "غراڤلاكس السلمون",
+              "Gravlax de salmón"
+            ],
+            "description": [
+              "Saumon préparé par salaison, de style nordique.",
+              "Nordic-style cured salmon.",
+              "سلمون مملح على الطريقة الإسكندنافية.",
+              "Salmón curado al estilo nórdico."
+            ]
+          },
+          {
+            "name": [
+              "Chèvre chaud au miel",
+              "Warm goat cheese with honey",
+              "جبن الماعز الساخن بالعسل",
+              "Queso de cabra caliente con miel"
+            ],
+            "description": [
+              "Salade de chèvre chaud et miel.",
+              "Warm goat cheese salad with honey.",
+              "سلطة جبن الماعز الساخن والعسل.",
+              "Ensalada de queso de cabra caliente y miel."
+            ]
+          },
+          {
+            "name": [
+              "Burrata sur toast",
+              "Burrata toast",
+              "بوراطا على خبز محمص",
+              "Tostada de burrata"
+            ],
+            "description": [
+              "Fromage italien crémeux sur pain toasté.",
+              "Creamy Italian cheese on toast.",
+              "جبن إيطالي كريمي على خبز محمص.",
+              "Queso italiano cremoso sobre pan tostado."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Pâtes et spécialités marocaines",
+          "Pasta and Moroccan specialties",
+          "معكرونة وأطباق مغربية",
+          "Pastas y especialidades marroquíes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Penne à l’arrabbiata",
+              "Penne arrabbiata",
+              "بيني أرابياتا",
+              "Penne all’arrabbiata"
+            ],
+            "description": [
+              "Pâtes à la sauce tomate relevée.",
+              "Pasta in a spicy tomato sauce.",
+              "معكرونة بصلصة طماطم حارة.",
+              "Pasta en salsa de tomate picante."
+            ]
+          },
+          {
+            "name": [
+              "Risotto au basilic",
+              "Basil risotto",
+              "ريزوتو بالحبق",
+              "Risotto de albahaca"
+            ],
+            "description": [
+              "Riz crémeux parfumé au basilic.",
+              "Creamy rice flavored with basil.",
+              "أرز كريمي بالحبق.",
+              "Arroz cremoso aromatizado con albahaca."
+            ]
+          },
+          {
+            "name": [
+              "Linguine aux fruits de mer",
+              "Seafood linguine",
+              "لينغويني بثمار البحر",
+              "Linguine de mariscos"
+            ],
+            "description": [
+              "Pâtes longues et fruits de mer.",
+              "Long pasta with seafood.",
+              "معكرونة طويلة بثمار البحر.",
+              "Pasta larga con mariscos."
+            ]
+          },
+          {
+            "name": [
+              "Tajine de poulet au citron",
+              "Lemon chicken tagine",
+              "طاجين الدجاج بالحامض",
+              "Tajín de pollo con limón"
+            ],
+            "description": [
+              "Poulet mijoté au citron.",
+              "Slow-cooked chicken with lemon.",
+              "دجاج مطهو ببطء بالحامض.",
+              "Pollo guisado con limón."
+            ]
+          },
+          {
+            "name": [
+              "Tajine de bœuf aux pruneaux",
+              "Beef and prune tagine",
+              "طاجين لحم البقر بالبرقوق",
+              "Tajín de ternera con ciruelas"
+            ],
+            "description": [
+              "Bœuf mijoté et pruneaux.",
+              "Slow-cooked beef with prunes.",
+              "لحم بقر مطهو ببطء مع البرقوق.",
+              "Ternera guisada con ciruelas pasas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Viandes et poissons",
+          "Meat and seafood",
+          "لحوم وأسماك",
+          "Carnes y pescados"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Raie aux câpres",
+              "Skate with capers",
+              "سمك الراي بالكبار",
+              "Raya con alcaparras"
+            ],
+            "description": [
+              "Poisson accompagné de câpres.",
+              "Skate served with capers.",
+              "سمك الراي يقدم مع الكبار.",
+              "Raya servida con alcaparras."
+            ]
+          },
+          {
+            "name": [
+              "Pavé de saumon",
+              "Salmon fillet",
+              "فيليه السلمون",
+              "Filete de salmón"
+            ],
+            "description": [
+              "Pavé de saumon avec garniture au choix.",
+              "Salmon fillet with a choice of side.",
+              "قطعة سلمون مع اختيار طبق مرافق.",
+              "Filete de salmón con guarnición a elegir."
+            ]
+          },
+          {
+            "name": [
+              "Filet de dorade royale",
+              "Sea bream fillet",
+              "فيليه دوراد ملكية",
+              "Filete de dorada"
+            ],
+            "description": [
+              "Filet de dorade royale avec garniture.",
+              "Sea bream fillet with a side dish.",
+              "فيليه دوراد مع طبق مرافق.",
+              "Filete de dorada con guarnición."
+            ]
+          },
+          {
+            "name": [
+              "Magret de canard à l’orange",
+              "Duck breast with orange",
+              "صدر البط بالبرتقال",
+              "Magret de pato a la naranja"
+            ],
+            "description": [
+              "Magret préparé à l’orange.",
+              "Duck breast prepared with orange.",
+              "صدر بط محضر بالبرتقال.",
+              "Pechuga de pato preparada con naranja."
+            ]
+          },
+          {
+            "name": [
+              "Entrecôte maître d’hôtel",
+              "Ribeye with maître d’hôtel butter",
+              "أنتركوت بزبدة الأعشاب",
+              "Entrecot con mantequilla maître d’hôtel"
+            ],
+            "description": [
+              "Entrecôte de bœuf avec beurre aux herbes.",
+              "Beef ribeye with herb butter.",
+              "أنتركوت بقر بزبدة الأعشاب.",
+              "Entrecot de ternera con mantequilla de hierbas."
+            ]
+          },
+          {
+            "name": [
+              "Filet de bœuf",
+              "Beef tenderloin",
+              "فيليه لحم البقر",
+              "Solomillo de ternera"
+            ],
+            "description": [
+              "Filet de bœuf avec choix de garniture.",
+              "Beef tenderloin with choice of accompaniment.",
+              "فيليه لحم بقر مع اختيار طبق مرافق.",
+              "Solomillo de ternera con guarnición a elegir."
+            ]
+          },
+          {
+            "name": [
+              "Côte de bœuf pour deux",
+              "Beef rib for two",
+              "ضلع بقر لشخصين",
+              "Chuletón de ternera para dos"
+            ],
+            "description": [
+              "Pièce de 1,2 kg à partager.",
+              "A 1.2 kg cut to share.",
+              "قطعة بوزن 1.2 كلغ للمشاركة.",
+              "Pieza de 1,2 kg para compartir."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts et fromages",
+          "Desserts and cheese",
+          "حلويات وأجبان",
+          "Postres y quesos"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Île flottante",
+              "Floating island",
+              "إيل فلوتانت",
+              "Isla flotante"
+            ],
+            "description": [
+              "Dessert de blancs d’œufs montés et crème anglaise.",
+              "Whipped egg whites served with custard.",
+              "حلوى بياض البيض المخفوق مع كريمة إنجليزية.",
+              "Claras de huevo montadas con crema inglesa."
+            ]
+          },
+          {
+            "name": [
+              "Mousse au chocolat",
+              "Chocolate mousse",
+              "موس الشوكولاتة",
+              "Mousse de chocolate"
+            ],
+            "description": [
+              "Mousse de chocolat au zeste d’orange.",
+              "Chocolate mousse with orange zest.",
+              "موس الشوكولاتة بقشر البرتقال.",
+              "Mousse de chocolate con ralladura de naranja."
+            ]
+          },
+          {
+            "name": [
+              "Tarte fine aux pommes",
+              "Thin apple tart",
+              "تارت رقيقة بالتفاح",
+              "Tarta fina de manzana"
+            ],
+            "description": [
+              "Tarte aux pommes et glace vanille.",
+              "Apple tart with vanilla ice cream.",
+              "تارت التفاح ومثلجات الفانيلا.",
+              "Tarta de manzana con helado de vainilla."
+            ]
+          },
+          {
+            "name": [
+              "Profiteroles",
+              "Profiteroles",
+              "بروفيترول",
+              "Profiteroles"
+            ],
+            "description": [
+              "Petits choux avec chocolat fondu.",
+              "Small choux pastries with melted chocolate.",
+              "حلوى شو صغيرة بالشوكولاتة الذائبة.",
+              "Pequeñas piezas de masa choux con chocolate fundido."
+            ]
+          },
+          {
+            "name": [
+              "Moelleux au chocolat",
+              "Chocolate lava cake",
+              "كيك شوكولاتة بقلب طري",
+              "Coulant de chocolate"
+            ],
+            "description": [
+              "Gâteau de chocolat au cœur fondant.",
+              "Chocolate cake with a molten center.",
+              "كيك شوكولاتة بقلب ذائب.",
+              "Pastel de chocolate con centro fundente."
+            ]
+          },
+          {
+            "name": [
+              "Assiette de fromages",
+              "Cheese platter",
+              "طبق أجبان",
+              "Tabla de quesos"
+            ],
+            "description": [
+              "Sélection de fromages à partager.",
+              "A selection of cheeses for sharing.",
+              "تشكيلة أجبان للمشاركة.",
+              "Selección de quesos para compartir."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cocktails et boissons",
+          "Cocktails and drinks",
+          "كوكتيلات ومشروبات",
+          "Cócteles y bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Mojito",
+              "Mojito",
+              "موخيتو",
+              "Mojito"
+            ],
+            "description": [
+              "Rhum, citron vert, sucre de canne et eau gazeuse.",
+              "Rum, lime, cane sugar and sparkling water.",
+              "روم وحامض أخضر وسكر القصب وماء غازي.",
+              "Ron, lima, azúcar de caña y agua con gas."
+            ]
+          },
+          {
+            "name": [
+              "Espresso Martini",
+              "Espresso martini",
+              "إسبريسو مارتيني",
+              "Espresso martini"
+            ],
+            "description": [
+              "Café, vodka et liqueur de café.",
+              "Espresso, vodka and coffee liqueur.",
+              "إسبريسو وفودكا وليكور القهوة.",
+              "Café, vodka y licor de café."
+            ]
+          },
+          {
+            "name": [
+              "Piña Colada",
+              "Piña colada",
+              "بينا كولادا",
+              "Piña colada"
+            ],
+            "description": [
+              "Rhum, lait de coco et ananas.",
+              "Rum, coconut milk and pineapple.",
+              "روم وحليب جوز الهند وأناناس.",
+              "Ron, leche de coco y piña."
+            ]
+          },
+          {
+            "name": [
+              "Bora Bora sans alcool",
+              "Nonalcoholic Bora Bora",
+              "بورا بورا دون كحول",
+              "Bora Bora sin alcohol"
+            ],
+            "description": [
+              "Ananas, fruit de la passion, pêche et orange.",
+              "Pineapple, passion fruit, peach and orange.",
+              "أناناس وفاكهة العاطفة وخوخ وبرتقال.",
+              "Piña, maracuyá, melocotón y naranja."
+            ]
+          },
+          {
+            "name": [
+              "Virgin Mojito",
+              "Virgin mojito",
+              "موخيتو دون كحول",
+              "Mojito sin alcohol"
+            ],
+            "description": [
+              "Menthe, citron vert et sucre de canne.",
+              "Mint, lime and cane sugar.",
+              "نعناع وحامض أخضر وسكر القصب.",
+              "Menta, lima y azúcar de caña."
+            ]
+          },
+          {
+            "name": [
+              "Vins rouges, blancs et rosés",
+              "Red, white and rosé wines",
+              "نبيذ أحمر وأبيض ووردي",
+              "Vinos tintos, blancos y rosados"
+            ],
+            "description": [
+              "Sélection de régions viticoles françaises et d’autres origines.",
+              "Selection from French wine regions and other origins.",
+              "تشكيلة من مناطق النبيذ الفرنسية ومناطق أخرى.",
+              "Selección de regiones vinícolas francesas y otros orígenes."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "buddha-bar-marrakech": {
+    "checked": "2026-12-28",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Fusion panasiatique",
+      "Pan-Asian fusion",
+      "مزيج مطابخ آسيا",
+      "Fusión panasiática"
+    ],
+    "links": [
+      {
+        "label": [
+          "Groupes et privatisation",
+          "Groups and private events",
+          "المجموعات والمناسبات الخاصة",
+          "Grupos y eventos privados"
+        ],
+        "url": "https://ib.guestonline.fr/instabook/bookings/8090/ezxFS6z/selection",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://www.buddhabar.com/en/restaurants/buddha-bar-marrakech/",
+      "https://buddhabar-marrakech.ma/the-atmosphere/",
+      "https://buddhabar-marrakech.ma/mixology/",
+      "https://buddhabar-marrakech.ma/music/",
+      "https://majourneys.com/en/marrakech/restaurants/buddha-bar-marrakech",
+      "https://sam.ma/restaurant-asiatique-marrakech",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293734-d8715557-Reviews-or30-Buddha_Bar_Marrakech-Marrakech_Marrakech_Safi.html",
+      "https://uptomarrakech.com/restaurants/buddha-bar-marrakech/",
+      "https://visit-tetouan.com/en/blog/meilleurs-restaurants-marrakech-2026",
+      "https://www.wanderlustchloe.com/marrakechs-hottest-new-restaurant-buddha-bar-marrakech/",
+      "https://leguide-marrakech.com/fr/restaurants/buddha-bar"
+    ],
+    "reviewNotes": "Brand location confirms actual phone, address, two floors and group reservation. Local operator pages and 2026 city guide corroborate 20–03. Recent reviews and Oct 2026 guides corroborate historic local recipe examples, limited to consistent dishes/categories. 2016 sponsored blog is historic, not a current menu. Do not mix branch menus; global Paris PDFs EUR and unassigned MAD menu not relied on. No current menu schema, no unsupported dietary claims.",
+    "sourceKind": "reported",
+    "reportedLabel": [
+      "Plats et boissons proposés",
+      "Food and drinks featured",
+      "مأكولات ومشروبات قُدّمت",
+      "Platos y bebidas ofrecidos"
+    ],
+    "reservationUrl": "https://ib.guestonline.fr/instabook/bookings/8090/ezxFS6z/selection",
+    "visit": [
+      {
+        "label": [
+          "Horaires réguliers",
+          "Regular opening hours",
+          "أوقات العمل المعتادة",
+          "Horario habitual"
+        ],
+        "text": [
+          "Tous les jours de 20 h à 3 h.",
+          "Daily 8 PM–3 AM.",
+          "يوميًا من 20:00 إلى 03:00.",
+          "Todos los días de 20 a 3 h."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Salle et bar",
+          "Dining room and bar",
+          "قاعة المطعم والبار",
+          "Comedor y bar"
+        ],
+        "text": [
+          "Restaurant et bar sur deux étages, dans un espace d’environ 1 500 m².",
+          "Two-level restaurant and bar in a space of approximately 1,500 square meters.",
+          "مطعم وبار على طابقين بمساحة تقارب 1500 متر مربع.",
+          "Restaurante y bar en dos plantas, con unos 1.500 metros cuadrados."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Spectacles et musique",
+          "Shows and music",
+          "عروض وموسيقى",
+          "Espectáculos y música"
+        ],
+        "text": [
+          "Dîner avec performances artistiques, musique lounge et DJ sets.",
+          "Dinner with performances, lounge music and DJ sets.",
+          "عشاء مع عروض فنية وموسيقى لاونج ودي جي.",
+          "Cena con actuaciones, música lounge y sesiones de DJ."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Groupes et événements",
+          "Groups and events",
+          "المجموعات والمناسبات",
+          "Grupos y eventos"
+        ],
+        "text": [
+          "Réservation et privatisation via le canal officiel; téléphone +212 524 45 93 00.",
+          "Official group and private-event reservations; phone +212 524 45 93 00.",
+          "الحجز الرسمي للمجموعات والمناسبات الخاصة؛ الهاتف +212 524 45 93 00.",
+          "Reservas oficiales para grupos y eventos privados; teléfono +212 524 45 93 00."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Sushis, sashimis et entrées",
+          "Sushi, sashimi and starters",
+          "سوشي وساشيمي ومقبلات",
+          "Sushi, sashimi y entrantes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Plateaux de sushis",
+              "Sushi platters",
+              "تشكيلات سوشي",
+              "Bandejas de sushi"
+            ],
+            "description": [
+              "Assortiments de préparations japonaises avec du riz assaisonné.",
+              "Assortments of Japanese preparations with seasoned rice.",
+              "تشكيلات يابانية من الأرز المتبل مع إضافات.",
+              "Surtidos japoneses preparados con arroz sazonado."
+            ]
+          },
+          {
+            "name": [
+              "Sashimi",
+              "Sashimi",
+              "ساشيمي",
+              "Sashimi"
+            ],
+            "description": [
+              "Fines tranches de poisson, généralement servies crues.",
+              "Thinly sliced fish, typically served raw.",
+              "شرائح رقيقة من السمك تقدم عادة نيئة.",
+              "Finas lonchas de pescado, normalmente crudo."
+            ]
+          },
+          {
+            "name": [
+              "Dim sum",
+              "Dim sum",
+              "ديم سام",
+              "Dim sum"
+            ],
+            "description": [
+              "Petites bouchées chinoises, dont des raviolis farcis.",
+              "Small Chinese bites, including filled dumplings.",
+              "لقيمات صينية صغيرة منها فطائر محشوة.",
+              "Pequeños bocados chinos, incluidas empanadillas rellenas."
+            ]
+          },
+          {
+            "name": [
+              "Crevettes tempura",
+              "Shrimp tempura",
+              "قمرون تمبورا",
+              "Tempura de gambas"
+            ],
+            "description": [
+              "Crevettes enrobées de pâte légère et frites.",
+              "Shrimp fried in a light batter.",
+              "قمرون مقلي بعجينة خفيفة.",
+              "Gambas fritas en un rebozado ligero."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Plats de la cuisine asiatique",
+          "Asian mains",
+          "أطباق آسيوية رئيسية",
+          "Platos asiáticos principales"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Black cod au miso citronné",
+              "Black cod with lemon miso",
+              "سمك بلاك كود بالميسو والحامض",
+              "Bacalao negro con miso de limón"
+            ],
+            "description": [
+              "Poisson riche et délicat préparé avec une sauce au miso et citron.",
+              "Rich, delicate sablefish with a miso and lemon sauce.",
+              "سمك بلاك كود مع صلصة الميسو والحامض.",
+              "Bacalao negro de textura delicada con salsa de miso y limón."
+            ]
+          },
+          {
+            "name": [
+              "Curry thaï de crevettes",
+              "Thai prawn curry",
+              "كاري تايلاندي بالقمرون",
+              "Curry tailandés de gambas"
+            ],
+            "description": [
+              "Crevettes dans une sauce épicée au lait de coco.",
+              "Prawns in a spiced coconut-milk sauce.",
+              "قمرون في صلصة حارة بحليب جوز الهند.",
+              "Gambas en salsa especiada de leche de coco."
+            ]
+          },
+          {
+            "name": [
+              "Bœuf sichuanais",
+              "Sichuan beef",
+              "لحم بقر على طريقة سيتشوان",
+              "Ternera de Sichuan"
+            ],
+            "description": [
+              "Bœuf préparé dans le registre épicé de la cuisine chinoise.",
+              "Beef prepared in the spicy Sichuan tradition.",
+              "لحم بقر على الطريقة الحارة لمطبخ سيتشوان الصيني.",
+              "Ternera preparada al estilo picante de Sichuan."
+            ]
+          },
+          {
+            "name": [
+              "Curry de poulet",
+              "Chicken curry",
+              "كاري الدجاج",
+              "Curry de pollo"
+            ],
+            "description": [
+              "Poulet avec sauce parfumée au curry.",
+              "Chicken with aromatic curry sauce.",
+              "دجاج بصلصة الكاري المنكهة.",
+              "Pollo con salsa aromática de curry."
+            ]
+          },
+          {
+            "name": [
+              "Wok de légumes",
+              "Vegetable wok",
+              "خضر بالووك",
+              "Wok de verduras"
+            ],
+            "description": [
+              "Légumes sautés au wok.",
+              "Stir-fried vegetables.",
+              "خضر مقلية بسرعة في الووك.",
+              "Verduras salteadas al wok."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Boissons et cocktails",
+          "Drinks and cocktails",
+          "مشروبات وكوكتيلات",
+          "Bebidas y cócteles"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Cocktails signature",
+              "Signature cocktails",
+              "كوكتيلات خاصة",
+              "Cócteles de autor"
+            ],
+            "description": [
+              "Créations de cocktails élaborées au bar.",
+              "Mixed drink creations prepared at the bar.",
+              "كوكتيلات خاصة تحضر في البار.",
+              "Creaciones de coctelería preparadas en la barra."
+            ]
+          },
+          {
+            "name": [
+              "Vins",
+              "Wines",
+              "نبيذ",
+              "Vinos"
+            ],
+            "description": [
+              "Sélection de vins proposée pendant le dîner.",
+              "Wine selection served during dinner.",
+              "تشكيلة نبيذ تقدم خلال العشاء.",
+              "Selección de vinos durante la cena."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
