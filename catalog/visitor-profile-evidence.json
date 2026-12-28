@@ -153,7 +153,9 @@
     "polyclinique-les-narcisses",
     "davinci-dental-clinic",
     "marrakech-dental-clinic",
-    "la-mome-marrakech"
+    "la-mome-marrakech",
+    "rotisserie-de-la-paix",
+    "my-kechmara"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -3866,11 +3868,15 @@
     },
     "my-kechmara": {
       "sources": [
+        "https://mykechmara-rooftop.com/menu/",
         "https://mykechmara-rooftop.com/",
-        "https://mykechmara-rooftop.com/contact-us/"
+        "https://mykechmara-rooftop.com/book/",
+        "https://www.therooftopguide.com/rooftop-bars-in-marrakech/kechmara",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d1008021-Reviews-Kechmara-Marrakech_Marrakech_Safi.html",
+        "https://www.petitfute.com/v48159-marrakech/c1165-restaurants/c1031-cuisines-du-monde/1517867-my-kechmara.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "No prices or happy-hour claims; linked menu points to another brand, only own website examples used."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Current own-site HTML menu verified; removed dead old PDF, no unconfirmed desserts or accessibility/parking claims."
     },
     "mamma-mia": {
       "sources": [
@@ -3930,11 +3936,16 @@
     },
     "rotisserie-de-la-paix": {
       "sources": [
-        "https://www.rotisseriedelapaix.com/",
-        "https://www.rotisseriedelapaix.com/menu"
+        "https://www.rotisseriedelapaix.com/menu",
+        "https://cdn.prod.website-files.com/693aa33f4ff16728c7fde7d9/6942a4a086d5f112986657a8_menu%20food0923.pdf.pdf.pdf",
+        "https://cdn.prod.website-files.com/693aa33f4ff16728c7fde7d9/6942a4c6bfc4117d5a646077_Elegant%20Wine%20List%20Menu.pdf.pdf",
+        "https://www.rotisseriedelapaix.com/contactez-nous",
+        "https://visitmarrakech.com/fr/restaurants/la-rotisserie-de-la-paix",
+        "https://sam.ma/en/restaurant/la-rotisserie-de-la-paix-marrakech",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d1119637-Reviews-Rotisserie_de_la_Paix-Marrakech_Marrakech_Safi.html"
       ],
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Operator now presents Diaffa separately; no fixed performance promise; menu examples only."
+      "qualityReviewed": "2026-12-28",
+      "qualityGaps": "Branded current linked food and wine PDFs fetched 200; unrelated Diaffa in the Medina and disabled HTML excluded; no fixed show or price claims."
     },
     "hotel-mont-gueliz": {
       "sources": [
