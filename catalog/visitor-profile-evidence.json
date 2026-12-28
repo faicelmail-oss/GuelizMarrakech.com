@@ -192,7 +192,10 @@
     "le-tire-bouchon",
     "lardoise-du-marche",
     "bouillon-gueliz",
-    "so-lounge-marrakech"
+    "so-lounge-marrakech",
+    "the-mix-marrakech",
+    "ritzi-marrakech",
+    "vita-nova-marrakech"
   ],
   "evidence": {
     "palacio-pharmacy-marrakech": {
@@ -582,22 +585,15 @@
     "the-mix-marrakech": {
       "sources": [
         "https://www.mixmarrakech.com/",
-        "https://www.mixmarrakech.com/menu/",
-        "https://www.mixmarrakech.com/contact-us/",
-        "https://marrakechbestplace.com/en/new-years-eve",
-        "https://lumentables.com/restaurants/marrakech/mix-marrakech?lang=fr",
-        "https://marocindex.com/marrakech/restaurant/the-mix-marrakech",
-        "https://www.mixmarrakech.com/drinks/",
-        "https://www.mixmarrakech.com/fr/evenement-prive/"
+        "https://www.mixmarrakech.com/fr/la-carte/",
+        "https://www.mixmarrakech.com/reservations/",
+        "https://www.mixmarrakech.com/fr/boissons/",
+        "https://www.mixmarrakech.com/fr/contact/",
+        "https://www.mixmarrakech.com/wp-content/uploads/The-Mix-Carte.pdf"
       ],
-      "reviewed": "2026-12-26",
-      "coords": [
-        31.6347846,
-        -8.0133829
-      ],
-      "geo": "Named Marocindex Waze directions https://waze.com/ul?ll=31.6347846%2C-8.0133829&navigate=yes corroborated independently by LumenTables named directions 31.634785,-8.013383 and matching official 18 Rue Liberté, telephone. Building-level marker.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Weekly artist times are subject to change; use separately authorized agenda for date-specific programming. Avoid overclaiming private hire, menu availability."
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "Operator homepage links newer 9 Dec 2026 regular menu PDF, superseding older HTML menu; current official recurring event program checked."
     },
     "ikoya-marrakech": {
       "sources": [
@@ -637,19 +633,14 @@
     "vita-nova-marrakech": {
       "sources": [
         "https://www.vita-nova.ma/",
-        "https://www.foodyas.com/MA/Gueliz/1503540983259265/VITA-NOVA",
-        "https://vivre-marrakech.com/cuisine-marocaine-marrakech/specialite-recettes-marocaine/fetes-de-fin-d-annee-vita-nova-marrakech/",
-        "https://marocindex.com/marrakech/restaurant/vita-nova",
-        "https://lumentables.com/restaurants/marrakech/vita-nova?lang=fr"
+        "https://www.vita-nova.ma/#menus",
+        "https://www.vita-nova.ma/#contact",
+        "https://www.marrakechcode.com/restaurant-marrakech/vita-nova/",
+        "https://vivre-le-maroc.com/lieu/vita-nova"
       ],
-      "reviewed": "2026-12-26",
-      "coords": [
-        31.6380826,
-        -8.0134884
-      ],
-      "geo": "Named Marocindex Waze directions https://waze.com/ul?ll=31.6380826%2C-8.0134884&navigate=yes matches LumenTables named point 31.638083,-8.013488, both 36 Rue Ibn Aïcha and official phone.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Avoid pricing supplement amounts; don't claim safe for celiac/allergies. Use operator menu link, distinct antipasti/pasta/pizza/dietary and usual hours only if verified."
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "Current primary regular menu and usual service times verified. No price, safety or holiday availability guarantee."
     },
     "la-table-du-marche-hivernage": {
       "sources": [
@@ -729,21 +720,14 @@
       "sources": [
         "https://www.ritzi-marrakech.com/",
         "https://www.ritzi-marrakech.com/ritzi-restaurant",
-        "https://book.eat-now.io/ritzi/experience/cmvsal9qs000l08l9a3zjynyj?s=cmvsajc9q000p08jows7m98ou",
-        "https://majourneys.com/en/marrakech/restaurants/ritzi-marrakech",
-        "https://www.myguidemarrakech.com/restaurants/ritzi-restaurant-marrakech",
-        "https://longueviehotels.com/fr/restauration-boissons",
-        "https://www.ritzi-marrakech.com/en/ritzi-restaurant-en",
-        "https://www.ritzi-marrakech.com/en/ritzi-marrakech-bar-en"
+        "https://www.ritzi-marrakech.com/ritzi-marrakech-bar",
+        "https://book.eatnow.ma/ritzi",
+        "https://book.eat-now.io/ritzi",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d27525706-Reviews-Ritzi_Marrakech-Marrakech_Marrakech_Safi.html"
       ],
-      "reviewed": "2026-12-26",
-      "coords": [
-        31.6291417,
-        -8.0178521
-      ],
-      "geo": "Operator linked exact named map destination coordinates match MyGuide published coordinates 31.629142,-8.017852.",
-      "qualityReviewed": "2026-12-27",
-      "qualityGaps": "Existing booking calendar restricted before New Year and reopening uncertain; usual service not guarantee. No claim any dish vegan/allergy safe; no exact days until verified booking reopening."
+      "qualityReviewed": "2026-12-28",
+      "qualityEvidenceLimited": false,
+      "qualityGaps": "Current primary regular menu and usual service times verified. No price, safety or holiday availability guarantee."
     },
     "la-palette-restaurant-marrakech": {
       "sources": [
