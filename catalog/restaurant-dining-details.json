@@ -48425,5 +48425,457 @@
         ]
       }
     ]
+  },
+  "la-rotonde-marrakech": {
+    "checked": "2026-12-28",
+    "menuUrl": "",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Brasserie française et marocaine",
+      "French and Moroccan brasserie",
+      "براسري فرنسي ومغربي",
+      "Brasserie francesa y marroquí"
+    ],
+    "links": [],
+    "sources": [
+      "https://www.brasserielarotondemarrakech.com/",
+      "https://www.larotondemarrakech.com/",
+      "https://glovoapp.com/en/ma/marrakech/stores/la-rotonde-marrakech-mar",
+      "https://marrakechbestof.com/bon-plan/la-rotonde/?lang=en",
+      "https://fr.restaurantguru.com/La-Rotonde-Marrakech-Marrakesh-2"
+    ],
+    "reviewNotes": "Current operator site lists morning and evening service, terrace and phone bookings. Alternate operator domain and current merchant menu provide further breadth; distinct published closing times 01 and 02, so omit exact opening hours. Both operator sites agree morning opening. Merchant delivery selection independently accessed December 28; labeled delivery, no prices, claims or exact hours. Terrace and takeaway corroborated.",
+    "sourceKind": "delivery",
+    "visit": [
+      {
+        "label": [
+          "Service",
+          "Meal service",
+          "خدمة الوجبات",
+          "Servicio"
+        ],
+        "text": [
+          "Petit-déjeuner dès 8 h 30, brunch, déjeuner et dîner.",
+          "Breakfast from 8:30 AM, brunch, lunch and dinner.",
+          "الفطور ابتداء من 8:30 صباحًا والبرانش والغداء والعشاء.",
+          "Desayuno desde las 8:30, brunch, almuerzo y cena."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Salle et terrasse",
+          "Indoor seating and terrace",
+          "القاعة والتراس",
+          "Salón y terraza"
+        ],
+        "text": [
+          "Salle de brasserie et terrasse face à la gare de Marrakech.",
+          "Brasserie dining room and terrace facing the Marrakech train station.",
+          "قاعة براسري وتراس مقابل محطة قطار مراكش.",
+          "Salón de brasserie y terraza frente a la estación de Marrakech."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Terrasse",
+          "Outdoor terrace",
+          "تراس خارجي",
+          "Terraza exterior"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Réservations",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Réservation par téléphone au +212 656 83 43 21.",
+          "Reserve by phone at +212 656 83 43 21.",
+          "الحجز عبر الهاتف على الرقم +212 656 83 43 21.",
+          "Reservas por teléfono en el +212 656 83 43 21."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Sur place et à emporter",
+          "Dine-in and takeaway",
+          "الأكل في المكان وللأخذ",
+          "En el local y para llevar"
+        ],
+        "text": [
+          "Repas sur place, à emporter et livraison via Glovo.",
+          "Dine-in, takeaway and delivery through Glovo.",
+          "وجبات في المطعم، للطلب الخارجي، والتوصيل عبر غلوفو.",
+          "Comidas en el local, para llevar y entrega a través de Glovo."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Petits-déjeuners et brunchs",
+          "Breakfast and brunch",
+          "الفطور والبرانش",
+          "Desayunos y brunch"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Formule Fès",
+              "Fez breakfast",
+              "فطور فاس",
+              "Desayuno de Fez"
+            ],
+            "description": [
+              "Khlii en tajine, pain et olives.",
+              "Preserved Moroccan meat cooked in a tagine, bread and olives.",
+              "خليع في طاجين وخبز وزيتون.",
+              "Carne marroquí conservada en tajín, pan y aceitunas."
+            ]
+          },
+          {
+            "name": [
+              "Formule Marrakech",
+              "Marrakech breakfast",
+              "فطور مراكش",
+              "Desayuno de Marrakech"
+            ],
+            "description": [
+              "Baghrir, msemen, harcha, fromage et miel.",
+              "Moroccan pancakes and griddle breads with cheese and honey.",
+              "بغرير ومسمن وحرشة وجبن وعسل.",
+              "Bagrir, msemen y harcha con queso y miel."
+            ]
+          },
+          {
+            "name": [
+              "Brioche Bénédict",
+              "Benedict brioche",
+              "بريوش بنديكت",
+              "Brioche benedictino"
+            ],
+            "description": [
+              "Brioche, œufs pochés, avocat et hollandaise.",
+              "Brioche with poached eggs, avocado and hollandaise.",
+              "بريوش وبيض مسلوق دون قشرة وأفوكادو وصلصة هولنديز.",
+              "Brioche con huevos escalfados, aguacate y holandesa."
+            ]
+          },
+          {
+            "name": [
+              "Tajine berbère",
+              "Berber egg tagine",
+              "طاجين أمازيغي بالبيض",
+              "Tajín bereber de huevos"
+            ],
+            "description": [
+              "Œufs cuisinés aux tomates, poivrons et oignons.",
+              "Eggs cooked with tomato, peppers and onions.",
+              "بيض مطهو بالطماطم والفلفل والبصل.",
+              "Huevos cocinados con tomate, pimiento y cebolla."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Entrées et salades",
+          "Starters and salads",
+          "مقبلات وسلطات",
+          "Entrantes y ensaladas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Œufs mayonnaise",
+              "Eggs with mayonnaise",
+              "بيض بالمايونيز",
+              "Huevos con mayonesa"
+            ],
+            "description": [
+              "Classique français à base d’œufs et de mayonnaise.",
+              "French brasserie classic of eggs with mayonnaise.",
+              "طبق براسري فرنسي من البيض والمايونيز.",
+              "Clásico de brasserie francesa con huevos y mayonesa."
+            ]
+          },
+          {
+            "name": [
+              "Saumon fumé",
+              "Smoked salmon",
+              "سلمون مدخن",
+              "Salmón ahumado"
+            ],
+            "description": [
+              "Tranches de saumon et crème acidulée.",
+              "Slices of salmon with tangy cream.",
+              "شرائح سلمون وكريمة حامضة.",
+              "Láminas de salmón con crema ácida."
+            ]
+          },
+          {
+            "name": [
+              "Salade de chèvre",
+              "Goat cheese salad",
+              "سلطة جبن الماعز",
+              "Ensalada de queso de cabra"
+            ],
+            "description": [
+              "Chèvre gratiné, miel, noix et salade.",
+              "Gratinated goat cheese, honey, walnuts and greens.",
+              "جبن ماعز محمر وعسل وجوز وسلطة خضراء.",
+              "Queso de cabra gratinado, miel, nueces y hojas verdes."
+            ]
+          },
+          {
+            "name": [
+              "Mozzarella et aubergines",
+              "Mozzarella and eggplant",
+              "موزاريلا وباذنجان",
+              "Mozzarella y berenjena"
+            ],
+            "description": [
+              "Mozzarella, aubergines grillées et fines tranches de tomate.",
+              "Mozzarella with grilled eggplant and sliced tomatoes.",
+              "موزاريلا وباذنجان مشوي وشرائح الطماطم.",
+              "Mozzarella con berenjena a la plancha y tomate laminado."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Viandes, poissons et pâtes",
+          "Meat, fish and pasta",
+          "اللحوم والأسماك والمعكرونة",
+          "Carnes, pescados y pasta"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Sole meunière",
+              "Sole meunière",
+              "سمك الصول بالزبدة",
+              "Lenguado a la meunière"
+            ],
+            "description": [
+              "Sole au beurre et citron, dans la tradition française.",
+              "Sole with lemon butter in classic French style.",
+              "سمك الصول بالزبدة والحامض على الطريقة الفرنسية.",
+              "Lenguado con mantequilla y limón al estilo francés."
+            ]
+          },
+          {
+            "name": [
+              "Carré d’agneau provençal",
+              "Provençal rack of lamb",
+              "ضلوع الغنم بروفنسال",
+              "Carré de cordero provenzal"
+            ],
+            "description": [
+              "Carré d’agneau préparé façon provençale.",
+              "Rack of lamb prepared Provençal style.",
+              "ضلوع الغنم مطهوة على طريقة بروفانس.",
+              "Carré de cordero al estilo provenzal."
+            ]
+          },
+          {
+            "name": [
+              "Steak haché à cheval",
+              "Chopped steak with egg",
+              "ستيك لحم مفروم بالبيض",
+              "Filete de carne picada con huevo"
+            ],
+            "description": [
+              "Steak haché et œuf au plat.",
+              "Chopped beef steak with a fried egg.",
+              "لحم مفروم مشوي مع بيضة مقلية.",
+              "Filete de carne picada con huevo frito."
+            ]
+          },
+          {
+            "name": [
+              "Lasagnes bolognaise",
+              "Bolognese lasagna",
+              "لازانيا بولونيز",
+              "Lasaña boloñesa"
+            ],
+            "description": [
+              "Couches de pâtes et sauce bolognaise.",
+              "Layered pasta with Bolognese sauce.",
+              "طبقات معكرونة بصلصة البولونيز.",
+              "Capas de pasta con salsa boloñesa."
+            ]
+          },
+          {
+            "name": [
+              "Fish and chips",
+              "Fish and chips",
+              "سمك مقلي وبطاطس",
+              "Fish and chips"
+            ],
+            "description": [
+              "Poisson en pâte croustillante et frites.",
+              "Battered fish and fries.",
+              "سمك مقلي بعجين مقرمش وبطاطس مقلية.",
+              "Pescado rebozado y patatas fritas."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Sandwichs et enfants",
+          "Sandwiches and children’s meals",
+          "السندويتشات ووجبات الأطفال",
+          "Bocadillos y menú infantil"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Croque-monsieur ou madame",
+              "Croque-monsieur or madame",
+              "كروك مسيو أو مدام",
+              "Croque-monsieur o madame"
+            ],
+            "description": [
+              "Sandwich chaud au jambon et fromage ; la version madame est traditionnellement garnie d’un œuf.",
+              "Hot ham and cheese sandwich; the madame traditionally adds an egg.",
+              "سندويتش ساخن بالجامبون والجبن؛ تضاف البيضة عادة في كروك مدام.",
+              "Sándwich caliente de jamón y queso; el madame tradicionalmente lleva huevo."
+            ]
+          },
+          {
+            "name": [
+              "Sandwich kefta",
+              "Kefta sandwich",
+              "سندويتش كفتة",
+              "Bocadillo de kefta"
+            ],
+            "description": [
+              "Sandwich à la viande hachée épicée.",
+              "Sandwich with spiced ground meat.",
+              "سندويتش بلحم مفروم متبل.",
+              "Bocadillo de carne picada especiada."
+            ]
+          },
+          {
+            "name": [
+              "Menu enfant",
+              "Children’s meal",
+              "وجبة الأطفال",
+              "Menú infantil"
+            ],
+            "description": [
+              "Plat au choix, accompagnement, boisson et dessert.",
+              "Choice of main with a side, drink and dessert.",
+              "طبق اختياري مع طبق مرافق ومشروب وتحلية.",
+              "Plato a elegir, guarnición, bebida y postre."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts et boissons",
+          "Desserts and drinks",
+          "الحلويات والمشروبات",
+          "Postres y bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Crêpe Rotonde",
+              "Rotonde crepe",
+              "كريب لا روتوند",
+              "Crepe Rotonde"
+            ],
+            "description": [
+              "Crêpe au chocolat-noisette, banane et noix de coco.",
+              "Crepe with chocolate-hazelnut spread, banana and coconut.",
+              "كريب بكريمة الشوكولاتة والبندق والموز وجوز الهند.",
+              "Crepe de crema de cacao y avellanas, plátano y coco."
+            ]
+          },
+          {
+            "name": [
+              "Tiramisu maison",
+              "House tiramisu",
+              "تيراميسو منزلي",
+              "Tiramisú casero"
+            ],
+            "description": [
+              "Dessert italien traditionnellement préparé avec café et mascarpone.",
+              "Italian dessert traditionally made with coffee and mascarpone.",
+              "حلوى إيطالية تحضر تقليديًا بالقهوة والماسكاربوني.",
+              "Postre italiano tradicionalmente preparado con café y mascarpone."
+            ]
+          },
+          {
+            "name": [
+              "Smoothie banane-fraise",
+              "Banana strawberry smoothie",
+              "سموذي الموز والفراولة",
+              "Batido de plátano y fresa"
+            ],
+            "description": [
+              "Boisson mixée à la banane et fraise.",
+              "Blended banana and strawberry drink.",
+              "مشروب مخفوق بالموز والفراولة.",
+              "Bebida batida de plátano y fresa."
+            ]
+          },
+          {
+            "name": [
+              "Piña colada sans alcool",
+              "Alcohol-free piña colada",
+              "بينا كولادا دون كحول",
+              "Piña colada sin alcohol"
+            ],
+            "description": [
+              "Cocktail à l’ananas et noix de coco.",
+              "Pineapple and coconut mocktail.",
+              "كوكتيل الأناناس وجوز الهند دون كحول.",
+              "Cóctel sin alcohol de piña y coco."
+            ]
+          },
+          {
+            "name": [
+              "Café viennois",
+              "Viennese coffee",
+              "قهوة فيينواز",
+              "Café vienés"
+            ],
+            "description": [
+              "Café nappé de crème fouettée.",
+              "Coffee topped with whipped cream.",
+              "قهوة مغطاة بالكريمة المخفوقة.",
+              "Café con nata montada."
+            ]
+          },
+          {
+            "name": [
+              "Thé à la menthe",
+              "Mint tea",
+              "أتاي بالنعناع",
+              "Té a la menta"
+            ],
+            "description": [
+              "Thé parfumé à la menthe.",
+              "Mint-flavored tea.",
+              "شاي بالنعناع.",
+              "Té aromatizado con menta."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
