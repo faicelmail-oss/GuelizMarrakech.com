@@ -12,7 +12,7 @@ ORIGIN=os.environ.get('GUELIZ_CANONICAL_ORIGIN','https://guelizmarrakech.com').r
 OLD_ORIGIN='https://gueliz-marrakech.onrender.com'
 LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablissement','place','makan','establecimiento']
 DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
-from locales import T
+from locales import T,ADVICE
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
 from retail_profiles import schema as retail_schema, enrich as enrich_retail_profile
@@ -259,6 +259,10 @@ for j in range(4):
   s=enrich_retail_profile(s,d,j)
   s=enrich_editorial_profile(s,d,j)
   s=render_dining_details(s,d,j)
+  # Remove legacy generic category advice from previously generated source HTML too.
+  for advice in ADVICE.values():
+   s=re.sub(r'<p(?:\\s[^>]*)?>'+re.escape(esc(advice[j]))+r'</p>','',s)
+   s=s.replace(esc(advice[j]),'')
   s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
@@ -688,6 +692,7 @@ audit={};seen_titles=set();seen_descriptions=set()
 for u in indexed:
  a=Audit();html_page=read(u);a.feed(html_page);audit[u]=a
  if u in mapping.values():
+  assert not any(esc(x) in html_page for v in ADVICE.values() for x in v),('Generic category advice in profile',u)
   assert 'class="side-info"' in html_page and 'data-action="review"' in html_page and 'data-action="save"' in html_page and '/assets/review-experience.js' in html_page,('Profile is missing the current contribution layout',u)
   if 'class="profile-correction"' in html_page:
    action_order=[html_page.index(x) for x in ('id="reviews"','id="business-questions"','class="profile-correction"')]
