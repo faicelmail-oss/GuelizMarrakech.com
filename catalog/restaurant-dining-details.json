@@ -41063,5 +41063,619 @@
         ]
       }
     ]
+  },
+  "folk-marrakech": {
+    "checked": "2026-12-28",
+    "menuUrl": "https://online.flippingbook.com/view/602882231/",
+    "reservationUrl": "https://widget.openflow.pro/65d8c5f1c4a271e2f5169b79",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Marocaine et méditerranéenne",
+      "Moroccan and Mediterranean",
+      "مغربية ومتوسطية",
+      "Marroquí y mediterránea"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte du restaurant",
+          "Restaurant menu",
+          "قائمة المطعم",
+          "Carta del restaurante"
+        ],
+        "url": "https://online.flippingbook.com/view/602882231/"
+      },
+      {
+        "label": [
+          "Réserver une table",
+          "Reserve a table",
+          "حجز طاولة",
+          "Reservar una mesa"
+        ],
+        "url": "https://widget.openflow.pro/65d8c5f1c4a271e2f5169b79",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://www.folkmarrakech.com/",
+      "https://online.flippingbook.com/view/602882231/",
+      "https://widget.openflow.pro/65d8c5f1c4a271e2f5169b79",
+      "https://www.tripadvisor.com/Restaurant_Review-g293734-d26719626-Reviews-Folk_Marrakech-Marrakech_Marrakech_Safi.html",
+      "https://vivre-marrakech.com/cuisine-marocaine-marrakech/specialite-recettes-marocaine/reveillon-the-folk-marrakech/",
+      "https://www.fodors.com/world/africa-and-middle-east/morocco/marrakesh/neighborhoods/gueliz-and-hivernage/things-to-do/nightlife"
+    ],
+    "reviewNotes": "Actual currently operator-linked 24-page regular flippingbook read visually pp2–21, including explicit daily 18:30–02, regular food and drinks, not the separate NYE menu. Replaces outdated third-party menus. No prices or show start promises. Contact cross-verified and official standard reservation link.",
+    "visit": [
+      {
+        "label": [
+          "Horaires",
+          "Opening hours",
+          "أوقات العمل",
+          "Horario"
+        ],
+        "text": [
+          "Du lundi au dimanche, de 18 h 30 à 2 h du matin.",
+          "Monday to Sunday, 6:30 PM–2 AM.",
+          "من الاثنين إلى الأحد، من 18:30 إلى الثانية صباحًا.",
+          "De lunes a domingo, de 18:30 a 2:00."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Formules et partage",
+          "Set menus and sharing",
+          "قوائم الوجبات والمشاركة",
+          "Menús y platos para compartir"
+        ],
+        "text": [
+          "Carte à la carte, menus Yalla et Folk, et formule à partager à partir de quatre personnes.",
+          "À la carte dining, Yalla and Folk set menus, and a sharing menu for four or more people.",
+          "قائمة حسب الطلب وقائمتا Yalla وFolk، وقائمة للمشاركة ابتداءً من أربعة أشخاص.",
+          "Carta, menús Yalla y Folk y menú para compartir desde cuatro personas."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Dîner et musique",
+          "Dinner and music",
+          "العشاء والموسيقى",
+          "Cena y música"
+        ],
+        "text": [
+          "Musiciens, rythmes gnawa, danse et DJ font partie des soirées selon la programmation.",
+          "Evenings feature musicians, Gnawa, dance and DJs depending on the program.",
+          "تشمل السهرات الموسيقيين وإيقاعات كناوة والرقص والدي جي حسب البرنامج.",
+          "Las veladas incluyen músicos, gnawa, danza y DJ según la programación."
+        ],
+        "basis": "recurring"
+      },
+      {
+        "label": [
+          "Bar",
+          "Bar",
+          "البار",
+          "Bar"
+        ],
+        "text": [
+          "Cocktails classiques et créations, mocktails, vins marocains, bières, thés glacés et cafés.",
+          "Classic and signature cocktails, mocktails, Moroccan wines, beer, iced teas and coffee.",
+          "كوكتيلات كلاسيكية ومبتكرة، ومشروبات دون كحول، ونبيذ مغربي وبيرة وشاي مثلج وقهوة.",
+          "Cócteles clásicos y de autor, mocktails, vinos marroquíes, cerveza, tés helados y café."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Bar",
+          "Bar",
+          "بار",
+          "Bar"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجوزات",
+          "Reservas"
+        ],
+        "text": [
+          "Réservation directe en ligne, contact@folkmarrakech.com ; +212 662 49 41 00.",
+          "Direct online reservations, contact@folkmarrakech.com; +212 662 49 41 00.",
+          "الحجز المباشر عبر الإنترنت أو contact@folkmarrakech.com؛ ‎+212 662 49 41 00.",
+          "Reserva directa en línea, contact@folkmarrakech.com; +212 662 49 41 00."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Mezzés et entrées",
+          "Mezze and starters",
+          "المزات والمقبلات",
+          "Mezze y entrantes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Sélection de mezzés orientaux",
+              "Middle Eastern mezze selection",
+              "تشكيلة مزات مشرقية",
+              "Selección de mezze orientales"
+            ],
+            "description": [
+              "Houmous, moutabal, muhammara et taboulé.",
+              "Hummus, smoky eggplant dip, pepper and walnut dip, and tabbouleh.",
+              "حمص ومتبل الباذنجان والمحمرة والتبولة.",
+              "Hummus, crema de berenjena, muhammara de pimiento y nueces, y tabulé."
+            ]
+          },
+          {
+            "name": [
+              "Salades marocaines",
+              "Moroccan salads",
+              "سلطات مغربية",
+              "Ensaladas marroquíes"
+            ],
+            "description": [
+              "Zaalouk fumé, taktouka, carottes à l’orange et au cumin, salade de légumes frais.",
+              "Smoky eggplant zaalouk, taktouka, orange-cumin carrots and fresh vegetable salad.",
+              "زعلوك مدخن وتكتوكة وجزر بالبرتقال والكمون وسلطة الخضر الطازجة.",
+              "Zaalouk de berenjena ahumada, taktouka, zanahoria con naranja y comino y ensalada fresca."
+            ]
+          },
+          {
+            "name": [
+              "Briouates Folk",
+              "Folk briouats",
+              "بريوات فولك",
+              "Briouats Folk"
+            ],
+            "description": [
+              "Petits feuilletés garnis de poulet au citron, de légumes, d’épinards-ricotta ou de fruits de mer.",
+              "Small pastries with lemon chicken, vegetables, spinach-ricotta or seafood fillings.",
+              "بريوات محشوة بالدجاج بالليمون أو الخضر أو السبانخ والريكوتا أو ثمار البحر.",
+              "Pastelitos crujientes con pollo al limón, verduras, espinacas y ricotta o marisco."
+            ]
+          },
+          {
+            "name": [
+              "Mini tacos shawarma",
+              "Mini shawarma tacos",
+              "تاكوس شاورما صغير",
+              "Mini tacos de shawarma"
+            ],
+            "description": [
+              "Poulet assaisonné d’épices orientales, servi en mini tacos.",
+              "Orientally spiced chicken served in small tacos.",
+              "دجاج بتوابل مشرقية يقدم في تاكوس صغير.",
+              "Pollo condimentado con especias orientales en tacos pequeños."
+            ]
+          },
+          {
+            "name": [
+              "Rillettes de sardine de Safi",
+              "Safi sardine rillettes",
+              "رييت السردين من آسفي",
+              "Rillettes de sardina de Safi"
+            ],
+            "description": [
+              "Sardines émiettées avec herbes et légumes marinés.",
+              "Flaked sardines with herbs and pickles.",
+              "سردين مفتت مع أعشاب ومخللات.",
+              "Sardinas desmenuzadas con hierbas y encurtidos."
+            ]
+          },
+          {
+            "name": [
+              "Poulpe à la marocaine",
+              "Moroccan-style octopus",
+              "أخطبوط على الطريقة المغربية",
+              "Pulpo al estilo marroquí"
+            ],
+            "description": [
+              "Poulpe accompagné d’une chermoula au paprika fumé.",
+              "Octopus with smoked-paprika chermoula.",
+              "أخطبوط مع شرمولة بالفلفل الأحمر المدخن.",
+              "Pulpo con chermoula de pimentón ahumado."
+            ]
+          },
+          {
+            "name": [
+              "Croquettes façon maakouda",
+              "Maakouda-style croquettes",
+              "كروكيت المعقودة",
+              "Croquetas estilo maakouda"
+            ],
+            "description": [
+              "Croquettes inspirées de la maakouda marocaine, sauce harissa douce.",
+              "Croquettes inspired by Moroccan maakouda with mild harissa sauce.",
+              "كروكيت مستوحى من المعقودة المغربية مع صلصة هريسة خفيفة.",
+              "Croquetas inspiradas en la maakouda marroquí con salsa harissa suave."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Salades et pizettes",
+          "Salads and small pizzas",
+          "السلطات والبيتزا الصغيرة",
+          "Ensaladas y pizzetas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Stracciatella et tomates",
+              "Stracciatella and tomatoes",
+              "ستراتشاتيلا بالطماطم",
+              "Stracciatella y tomates"
+            ],
+            "description": [
+              "Fromage stracciatella, tomates fraîches et confites, pesto marocain, concombre et pistaches.",
+              "Stracciatella cheese, fresh and roasted tomatoes, Moroccan pesto, cucumber and pistachios.",
+              "جبن ستراتشاتيلا وطماطم طازجة ومطهية وبيستو مغربي وخيار وفستق.",
+              "Queso stracciatella, tomates frescos y asados, pesto marroquí, pepino y pistachos."
+            ]
+          },
+          {
+            "name": [
+              "Pizette au poulet shawarma",
+              "Chicken shawarma pizzetta",
+              "بيتزا صغيرة بشاورما الدجاج",
+              "Pizzeta de shawarma de pollo"
+            ],
+            "description": [
+              "Petite pizza au poulet et aux épices orientales.",
+              "Small pizza with chicken and Middle Eastern spices.",
+              "بيتزا صغيرة بالدجاج والتوابل المشرقية.",
+              "Pizza pequeña con pollo y especias orientales."
+            ]
+          },
+          {
+            "name": [
+              "Pizette scandinave",
+              "Scandinavian pizzetta",
+              "بيتزا صغيرة إسكندنافية",
+              "Pizzeta escandinava"
+            ],
+            "description": [
+              "Petite pizza au saumon fumé et œuf mollet.",
+              "Small pizza with smoked salmon and a soft-boiled egg.",
+              "بيتزا صغيرة بالسلمون المدخن والبيض نصف المسلوق.",
+              "Pizza pequeña con salmón ahumado y huevo pasado por agua."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Plats fusion et marocains",
+          "Fusion and Moroccan mains",
+          "الأطباق الرئيسية المغربية والمبتكرة",
+          "Principales marroquíes y de fusión"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Folk Burger",
+              "Folk burger",
+              "برغر فولك",
+              "Hamburguesa Folk"
+            ],
+            "description": [
+              "Bœuf, cheddar, oignons caramélisés, sauce harissa et accompagnements.",
+              "Beef, cheddar, caramelized onions, harissa barbecue sauce and sides.",
+              "لحم البقر وشيدر وبصل مكرمل وصلصة هريسة باربكيو وأطباق جانبية.",
+              "Ternera, cheddar, cebolla caramelizada, salsa barbacoa con harissa y guarniciones."
+            ]
+          },
+          {
+            "name": [
+              "Orzotto crémeux",
+              "Creamy orzotto",
+              "أورزوتو كريمي",
+              "Orzotto cremoso"
+            ],
+            "description": [
+              "Orzotto aux légumes grillés, stracciatella et pistache.",
+              "Creamy orzotto with grilled vegetables, stracciatella and pistachio.",
+              "أورزوتو كريمي بخضر مشوية وستراتشاتيلا وفستق.",
+              "Orzotto cremoso con verduras asadas, stracciatella y pistacho."
+            ]
+          },
+          {
+            "name": [
+              "Brochettes de crevettes et poulpe",
+              "Prawn and octopus skewers",
+              "قطبان القمرون والأخطبوط",
+              "Brochetas de gambas y pulpo"
+            ],
+            "description": [
+              "Brochettes de fruits de mer, salade et pommes de terre aux herbes.",
+              "Seafood skewers served with salad and herb potatoes.",
+              "قطبان ثمار البحر مع سلطة وبطاطس بالأعشاب.",
+              "Brochetas de marisco con ensalada y patatas a las hierbas."
+            ]
+          },
+          {
+            "name": [
+              "Tajine de poulet mkalli",
+              "Chicken mkalli tagine",
+              "طاجين الدجاج مقلي",
+              "Tajín de pollo mkalli"
+            ],
+            "description": [
+              "Poulet rôti avec jus aux olives et pommes de terre croustillantes.",
+              "Roasted chicken with olive jus and crisp potatoes.",
+              "دجاج محمر بعصارة الزيتون وبطاطس مقرمشة.",
+              "Pollo asado con jugo de aceitunas y patatas crujientes."
+            ]
+          },
+          {
+            "name": [
+              "Tajine royal de bœuf",
+              "Royal beef tagine",
+              "طاجين اللحم البقري الملكي",
+              "Tajín real de ternera"
+            ],
+            "description": [
+              "Bœuf mijoté avec pruneaux et amandes.",
+              "Slow-cooked beef with prunes and almonds.",
+              "لحم بقر مطهو على مهل مع البرقوق واللوز.",
+              "Ternera guisada lentamente con ciruelas pasas y almendras."
+            ]
+          },
+          {
+            "name": [
+              "Tanjia marrakchia",
+              "Marrakech tanjia",
+              "الطنجية المراكشية",
+              "Tanjia de Marrakech"
+            ],
+            "description": [
+              "Bœuf cuit lentement, accompagné de semoule.",
+              "Slow-cooked beef served with semolina.",
+              "لحم بقر مطهو على مهل يقدم مع السميدة.",
+              "Ternera cocinada lentamente, acompañada de sémola."
+            ]
+          },
+          {
+            "name": [
+              "Méchoui d’agneau",
+              "Slow-roasted lamb",
+              "مشوي الغنم",
+              "Cordero asado"
+            ],
+            "description": [
+              "Agneau longuement cuit, légumes épicés et sauce au carvi.",
+              "Slow-cooked lamb with spiced vegetables and caraway sauce.",
+              "لحم غنم مطهو على مهل مع خضر متبلة وصلصة الكروية.",
+              "Cordero cocinado lentamente con verduras especiadas y salsa de alcaravea."
+            ]
+          },
+          {
+            "name": [
+              "Couscous royal aux sept légumes",
+              "Royal seven-vegetable couscous",
+              "كسكس ملكي بسبع خضر",
+              "Cuscús real de siete verduras"
+            ],
+            "description": [
+              "Semoule et légumes avec choix de garniture au bœuf, au poulet, aux légumes ou aux fruits de mer.",
+              "Couscous and vegetables with a choice of beef, chicken, vegetable or seafood preparation.",
+              "كسكس بالخضر مع اختيار اللحم البقري أو الدجاج أو الخضر أو ثمار البحر.",
+              "Cuscús con verduras a elegir entre ternera, pollo, verduras o marisco."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts",
+          "Desserts",
+          "الحلويات",
+          "Postres"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Jouhara façon Folk",
+              "Folk-style jouhara",
+              "جوهرة على طريقة فولك",
+              "Jouhara al estilo Folk"
+            ],
+            "description": [
+              "Feuilletage croustillant, crème de lait, fleur d’oranger et coulis de framboise.",
+              "Crisp pastry with milk cream, orange blossom and raspberry coulis.",
+              "رقائق مقرمشة مع كريمة الحليب وماء الزهر وصلصة التوت.",
+              "Hojaldre crujiente con crema de leche, azahar y coulis de frambuesa."
+            ]
+          },
+          {
+            "name": [
+              "Panna cotta à la fleur d’oranger",
+              "Orange blossom panna cotta",
+              "بانا كوتا بماء الزهر",
+              "Panna cotta de azahar"
+            ],
+            "description": [
+              "Dessert crémeux parfumé à la fleur d’oranger, accompagné de fruits de saison.",
+              "Orange-blossom panna cotta with seasonal fruits.",
+              "بانا كوتا بماء الزهر مع فواكه الموسم.",
+              "Panna cotta de azahar con frutas de temporada."
+            ]
+          },
+          {
+            "name": [
+              "Mhancha",
+              "Mhancha pastry",
+              "محنشة",
+              "Mhancha"
+            ],
+            "description": [
+              "Pâtisserie marocaine enroulée, miel et épices, glace vanille.",
+              "Coiled Moroccan pastry with honey, spices and vanilla ice cream.",
+              "محنشة مغربية بالعسل والتوابل مع مثلجات الفانيلا.",
+              "Pastel marroquí enrollado con miel, especias y helado de vainilla."
+            ]
+          },
+          {
+            "name": [
+              "Fondant au chocolat",
+              "Chocolate fondant",
+              "فوندان الشوكولاتة",
+              "Fondant de chocolate"
+            ],
+            "description": [
+              "Fondant au chocolat, fleur de sel et glace vanille.",
+              "Chocolate fondant with sea salt and vanilla ice cream.",
+              "فوندان الشوكولاتة مع ملح بحري ومثلجات الفانيلا.",
+              "Fondant de chocolate con flor de sal y helado de vainilla."
+            ]
+          },
+          {
+            "name": [
+              "Oum Ali",
+              "Oum Ali",
+              "أم علي",
+              "Om Ali"
+            ],
+            "description": [
+              "Dessert d’inspiration égyptienne avec sauce à la pistache et dukkah douce.",
+              "Egyptian-inspired dessert with pistachio sauce and sweet dukkah.",
+              "حلوى مستوحاة من المطبخ المصري بصلصة الفستق والدقة الحلوة.",
+              "Postre de inspiración egipcia con salsa de pistacho y dukkah dulce."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Cocktails et boissons",
+          "Cocktails and drinks",
+          "الكوكتيلات والمشروبات",
+          "Cócteles y bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Folk Star",
+              "Folk Star",
+              "فولك ستار",
+              "Folk Star"
+            ],
+            "description": [
+              "Vodka, fruit de la passion, vanille et prosecco.",
+              "Vodka, passion fruit, vanilla and prosecco.",
+              "فودكا وباشن فروت وفانيلا وبروسيكو.",
+              "Vodka, maracuyá, vainilla y prosecco."
+            ]
+          },
+          {
+            "name": [
+              "Marrakech Oasis",
+              "Marrakech Oasis",
+              "واحة مراكش",
+              "Marrakech Oasis"
+            ],
+            "description": [
+              "Whisky infusé à la cannelle, orange, safran et citron.",
+              "Cinnamon-infused whiskey, orange, saffron and lemon.",
+              "ويسكي منقوع بالقرفة مع البرتقال والزعفران والليمون.",
+              "Whisky infusionado con canela, naranja, azafrán y limón."
+            ]
+          },
+          {
+            "name": [
+              "Sunset Spritz",
+              "Sunset Spritz",
+              "سانسيت سبريتز",
+              "Sunset Spritz"
+            ],
+            "description": [
+              "Aperol, Campari, abricot sec, prosecco, citron et yuzu.",
+              "Aperol, Campari, dried apricot, prosecco, lemon and yuzu.",
+              "أبيرول وكامباري ومشمش مجفف وبروسيكو وليمون ويوزو.",
+              "Aperol, Campari, albaricoque seco, prosecco, limón y yuzu."
+            ]
+          },
+          {
+            "name": [
+              "Summer Breeze sans alcool",
+              "Alcohol-free Summer Breeze",
+              "سامر بريز دون كحول",
+              "Summer Breeze sin alcohol"
+            ],
+            "description": [
+              "Citron vert, limonade et menthe fraîche.",
+              "Lime, lemonade and fresh mint.",
+              "ليمون أخضر وليمونادة ونعناع طازج.",
+              "Lima, limonada y menta fresca."
+            ]
+          },
+          {
+            "name": [
+              "Tropical Bliss sans alcool",
+              "Alcohol-free Tropical Bliss",
+              "تروبيكال بليس دون كحول",
+              "Tropical Bliss sin alcohol"
+            ],
+            "description": [
+              "Mangue, orange, sirop de pastèque et basilic.",
+              "Mango, orange, watermelon syrup and basil.",
+              "مانغو وبرتقال وشراب الدلاح والريحان.",
+              "Mango, naranja, sirope de sandía y albahaca."
+            ]
+          },
+          {
+            "name": [
+              "Thé glacé Marrakech",
+              "Marrakech iced tea",
+              "شاي مراكش المثلج",
+              "Té helado Marrakech"
+            ],
+            "description": [
+              "Thé noir frais à la menthe, fraise et orange.",
+              "Chilled black tea with mint, strawberry and orange.",
+              "شاي أسود مثلج بالنعناع والفراولة والبرتقال.",
+              "Té negro frío con menta, fresa y naranja."
+            ]
+          },
+          {
+            "name": [
+              "Thé à la menthe",
+              "Moroccan mint tea",
+              "أتاي بالنعناع",
+              "Té marroquí a la menta"
+            ],
+            "description": [
+              "Thé vert servi avec de la menthe fraîche.",
+              "Green tea with fresh mint.",
+              "شاي أخضر بالنعناع الطازج.",
+              "Té verde con menta fresca."
+            ]
+          },
+          {
+            "name": [
+              "Nos nos",
+              "Nos nos coffee",
+              "نص نص",
+              "Café nos nos"
+            ],
+            "description": [
+              "Café marocain traditionnel composé de café et de lait en proportions proches.",
+              "Moroccan coffee with roughly equal parts coffee and milk.",
+              "قهوة مغربية بنسب متقاربة من القهوة والحليب.",
+              "Café marroquí con partes similares de café y leche."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
