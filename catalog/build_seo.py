@@ -193,6 +193,7 @@ for a,b in mapping.items():lastmod[b]=lastmod.get(a,'')
 assert all(file(p).exists() for p in existing)
 original={u:read(u) for u in existing}
 from similar_addresses import render as similar_addresses
+from m_avenue_explorer import embed_m_avenue
 # Build new profile pages, update all URL references + breadcrumb.
 for j in range(4):
  for d in data:
@@ -269,6 +270,7 @@ for j in range(4):
    s=re.sub(r'<p(?:\\s[^>]*)?>'+re.escape(esc(advice[j]))+r'</p>','',s)
    s=s.replace(esc(advice[j]),'')
   s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
+  if d['slug']=='m-avenue-marrakech':s=embed_m_avenue(s,LANG[j])
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
