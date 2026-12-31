@@ -31,3 +31,8 @@ def build(root,read,write,indexed,graph,setgraph):
  for name in NAMES:
   p=root/'public/assets'/name
   if p.is_file():p.unlink()
+
+ # Further retired archive assets, with corresponding public captions removed.
+ for name in ("gueliz-street.webp","m-avenue/m-square-2022.webp","m-avenue/m-avenue-2026.webp"):
+  p=root/"public/assets"/name
+  if p.is_file():p.unlink()

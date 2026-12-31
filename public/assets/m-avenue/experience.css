@@ -67,3 +67,6 @@
 .mv2-brand-grid .mv2-brand-logo img[src$="/11849.jpg"]{transform:scale(2.65)}
 .mv2-brand-grid .mv2-brand-logo img[src$="/9719.png"],.mv2-brand-grid .mv2-brand-logo img[src$="/13100.png"]{transform:scale(1.4)}
 @media(max-width:720px){.mv2-brand-grid .mv2-brand-logo img{max-width:min(85%,135px);max-height:46px}.mv2-brand-grid .mv2-brand-logo{height:50px}}
+
+/* Editorial cover: no dated or substitute venue photography. */
+.mv2-cover--editorial{background:#203832;color:#fff;aspect-ratio:auto;min-height:280px;align-items:center;border-top:5px solid #ba9b69;display:flex;position:relative;overflow:hidden}.mv2-cover--editorial:after{content:"";position:absolute;inset:30px 30px 30px auto;width:28%;border:1px solid rgba(255,255,255,.18);border-inline-start:4px solid rgba(195,163,108,.8);pointer-events:none}.mv2-cover--editorial .mv2-cover-copy{position:relative;z-index:1;max-width:76%;padding:44px clamp(24px,6vw,88px)}.mav-content-lead--editorial{grid-template-columns:1fr;max-width:960px}.mav-content-lead--editorial p{max-width:72ch}@media(max-width:720px){.mv2-cover--editorial{min-height:255px}.mv2-cover--editorial:after{display:none}.mv2-cover--editorial .mv2-cover-copy{max-width:100%;padding:30px 22px}}

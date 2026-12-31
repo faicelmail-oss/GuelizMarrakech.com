@@ -108,7 +108,10 @@ function filter(c,scroll=true){active=c;$('#query').value='';renderSpots();$('#q
   languages=''.join(a(x,l) for x,l in zip(HOME,['Français','English','العربية','Español']))
   body=f'<footer class="foot full-footer legal-footer institutional-footer"><div class="wrap"><div class="institutional-columns"><div class="institutional-brand">{brand[0]}<p class="institutional-strap">{e(short[0])}</p><p>{e(short[1])}</p><div class="institutional-about">{a(ABOUT[j],menu[0])}{em("info")}</div></div><div><strong>{e(menu[1])}</strong>{a("/owner/business-submission?lang="+("fr","en","ar","es")[j],menu[4])}{a(cp+"#business",menu[5])}{a(cp+"#content",menu[6])}{em("commercial")}</div><div><strong>{e(menu[2])}</strong>{a(cp,menu[7])}{a(cp+"#content",menu[8])}{a(cp+"#support",["Aide et assistance","Account and support","المساعدة والدعم","Cuenta y asistencia"][j])}{em("support")}</div><div><strong>{e(menu[3])}</strong>{legal}{em("legal")}</div></div><div class="institutional-bottom"><span>© <span id="year">2026</span> Guéliz Marrakech · {copy}</span><nav aria-label="{e(menu[10])}">{languages}</nav></div></div></footer>'
   s=s.replace(old,body,1).replace('</head>','<link rel="stylesheet" href="/assets/home-launch-polish.css?v=16"></head>',1)
-  s=s.replace("$('#credits').addEventListener","$('#credits')?.addEventListener")
+  # Retired photographs are no longer distributed; preserve only applicable resource notices.
+  s=re.sub(r'const credits=\[.*?\];','',s,count=1,flags=re.S)
+  s=re.sub(r"\$\('#credits'\)\.addEventListener\('click',.*?\);(?=\nsetupMap\(\))",'',s,count=1,flags=re.S)
+  s=s.replace("location.hash===\"#credits\"||",'')
   # Any legacy credits URL is redirected to the legal notice, where required license information remains.
   for h in HOME:s=s.replace(f'href="{h}#credits"',f'href="{ROUTES["legal"][j]}"')
   # Required license attributions live in the public legal notice, not decorative captions or footer labels.

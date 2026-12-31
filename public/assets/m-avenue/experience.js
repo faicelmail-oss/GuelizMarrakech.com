@@ -70,11 +70,8 @@ const hero=root.querySelector('.mav-hero');if(hero)hero.remove();
 const staticInfo=root.querySelector('.mav-practical');if(staticInfo)staticInfo.classList.add('mav-fallback-info');
 let wrap=document.createElement('div');wrap.className='mv2';
 wrap.innerHTML=`
-<header class="mv2-cover">
-  <img src="/assets/m-avenue/m-square-2022.webp" alt="" width="1800" height="811" loading="eager" decoding="async">
-  <div class="mv2-cover-shade"></div>
+<header class="mv2-cover mv2-cover--editorial">
   <div class="mv2-cover-copy"><span>AVENUE DE LA MÉNARA · MARRAKECH</span><h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p><a class="mv2-cover-action" href="#mav-finder">${esc(({fr:"Préparer votre visite",en:"Plan your visit",ar:"خطط لزيارتك",es:"Planifica tu visita"})[lang]||"Plan your visit")} <span aria-hidden="true">↓</span></a></div>
-  <a class="mv2-credit" href="https://commons.wikimedia.org/wiki/File:M_Avenue_Marrakech.jpg" target="_blank" rel="noopener">YasmeenEly · CC BY-SA 4.0 · 2022</a>
 </header>
 <section id="mav-finder" class="mav-finder" aria-label="M Avenue"></section>
 <section class="mv2-brands" id="mav-brands"><div class="mv2-brands-head"><div><span class="mv2-kicker">M AVENUE</span><h2>${esc(t.brands)}</h2></div><div class="mv2-search"><span aria-hidden="true">⌕</span><input type="search" placeholder="${esc(filterCopy[4])}" aria-label="${esc(filterCopy[4])}"></div></div>

@@ -17,8 +17,7 @@
     "sources": [
       "https://m-avenue.ma/en/",
       "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech"
-    ],
-    "mediaId": "m-square-2022"
+    ]
   },
   "sections": [
     {
@@ -715,64 +714,7 @@
       }
     }
   },
-  "media": [
-    {
-      "id": "m-square-2022",
-      "source": "https://commons.wikimedia.org/wiki/File:M_Avenue_Marrakech.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/M_Avenue_Marrakech.jpg",
-      "author": "YasmeenEly",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "date": "2022-06-26",
-      "usage": "primary editorial panorama; historic photograph, not current storefront/event evidence",
-      "alt": {
-        "fr": "Perspective sur le bassin de M Square et les façades de M Avenue",
-        "en": "M Square reflecting pool and façades at M Avenue",
-        "ar": "حوض مائي وواجهات ساحة إم سكوير في إم أفنيو",
-        "es": "Estanque de M Square y fachadas de M Avenue"
-      },
-      "originalDimensions": [
-        4032,
-        1816
-      ],
-      "sourceSha256": "0193031e6e46988646a09880629140c6dfffa4c302b1b289d5236f8aef520876",
-      "webAsset": "media/m-square-2022.webp",
-      "webDimensions": [
-        1800,
-        811
-      ],
-      "webAssetSha256": "58dc92a58ebaa0500ffa41aa80f1213f3aa5a5701fbd1f9f27f37946e78e6a1d",
-      "changes": "resized, JPEG converted to WebP; no crop or retouch"
-    },
-    {
-      "id": "m-avenue-2026",
-      "source": "https://commons.wikimedia.org/wiki/File:M_Avenue_Marrakech_(63932).jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/M_Avenue_Marrakech_%2863932%29.jpg",
-      "author": "راشراش",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "date": "2026-05-06",
-      "usage": "secondary genuine promenade view, dated exhibition signage; not current event evidence",
-      "alt": {
-        "fr": "Promenade piétonne de M Avenue bordée de palmiers",
-        "en": "Palm-lined pedestrian promenade at M Avenue",
-        "ar": "الممشى المحاط بأشجار النخيل في إم أفنيو",
-        "es": "Paseo peatonal de M Avenue bordeado de palmeras"
-      },
-      "originalDimensions": [
-        4000,
-        3000
-      ],
-      "sourceSha256": "17c97736a86634813697c2fef30b76939cd15e8a9950f8ce0a5dffa222e3ba43",
-      "webAsset": "media/m-avenue-2026.webp",
-      "webDimensions": [
-        1600,
-        1200
-      ],
-      "webAssetSha256": "d10eee6d69dc80f4214c4dd825da19160970aae7c3ea87a222ba4391e0a3d976",
-      "changes": "resized, JPEG converted to WebP; no crop or retouch"
-    }
-  ],
+  "media": [],
   "sourceIndex": {
     "home": "https://m-avenue.ma/en/",
     "tourism": "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech",
