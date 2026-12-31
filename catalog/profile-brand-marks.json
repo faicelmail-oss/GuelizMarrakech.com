@@ -1,4 +1,5 @@
 {
+  "version": "gueliz-profile-brand-logos-v1",
   "records": {
     "galerie-des-tanneurs": {
       "asset": "/assets/m-avenue/logos-original/13864.png",
@@ -7,7 +8,13 @@
       "sha256": "8b73be74355d9b6bb1ca3cea10c21277cd4821517ce04293b2cc38c1e34d3850",
       "provenance": "Exact current brand-header monogram, original black transparent image.; same brand, verified existing branch website.",
       "name": "Galerie des Tanneurs",
-      "branchSource": "https://www.galeriedestanneurs.com/home/nos-magasins/"
+      "branchSource": "https://www.galeriedestanneurs.com/home/nos-magasins/",
+      "routes": {
+        "fr": "/shopping/galerie-des-tanneurs/",
+        "en": "/en/shopping/galerie-des-tanneurs/",
+        "ar": "/ar/tasawwoq/galerie-des-tanneurs/",
+        "es": "/es/compras/galerie-des-tanneurs/"
+      }
     },
     "lacoste-carre-eden": {
       "asset": "/assets/m-avenue/brand-marks/13454.svg",
@@ -16,7 +23,13 @@
       "sha256": "bea6801068bb6207cee82d03369a36e50d546c67414d8509282678ac858a98d4",
       "provenance": "Original vector logo in official site header, unchanged path and fill; same brand, verified existing branch website.",
       "name": "Lacoste Carré Eden",
-      "branchSource": "https://carreedenshoppingcenter.ma/lacoste/"
+      "branchSource": "https://carreedenshoppingcenter.ma/lacoste/",
+      "routes": {
+        "fr": "/shopping/lacoste-carre-eden/",
+        "en": "/en/shopping/lacoste-carre-eden/",
+        "ar": "/ar/tasawwoq/lacoste-carre-eden/",
+        "es": "/es/compras/lacoste-carre-eden/"
+      }
     },
     "gant-carre-eden": {
       "asset": "/assets/m-avenue/brand-marks/15590.svg",
@@ -25,7 +38,13 @@
       "sha256": "c6048724beef968e38f76504a6cc0a00d3ef14d7444f093aff09046ef16cd36e",
       "provenance": "Official brand header inline SVG, original geometry and fill; same brand, verified existing branch website.",
       "name": "GANT Carré Eden",
-      "branchSource": "https://carreedenshoppingcenter.ma/gant/"
+      "branchSource": "https://carreedenshoppingcenter.ma/gant/",
+      "routes": {
+        "fr": "/shopping/gant-carre-eden/",
+        "en": "/en/shopping/gant-carre-eden/",
+        "ar": "/ar/tasawwoq/gant-carre-eden/",
+        "es": "/es/compras/gant-carre-eden/"
+      }
     },
     "pandora-carre-eden": {
       "asset": "/assets/m-avenue/brand-marks/15523.svg",
@@ -34,7 +53,13 @@
       "sha256": "b32979749fc618f08e4d1aaf82d78427e76854234dfd2255e7e3a0b99712e203",
       "provenance": "Official brand header inline SVG, original geometry and fill; same brand, verified existing branch website.",
       "name": "Pandora Carré Eden",
-      "branchSource": "https://www.pandorashop.ma/en/store-locator"
+      "branchSource": "https://www.pandorashop.ma/en/store-locator",
+      "routes": {
+        "fr": "/shopping/pandora-carre-eden/",
+        "en": "/en/shopping/pandora-carre-eden/",
+        "ar": "/ar/tasawwoq/pandora-carre-eden/",
+        "es": "/es/compras/pandora-carre-eden/"
+      }
     },
     "atelier-44-gueliz": {
       "asset": "/assets/m-avenue/logos/13690.svg",
@@ -43,7 +68,13 @@
       "sha256": "4bf6e285b50b328860627aaf0aa162c1769765924b4108e894a88a1677bd8347",
       "provenance": "Exact original operator artwork on white, visible color portrait medallion. Already existing SVG, unchanged.; same brand, verified existing branch website.",
       "name": "Atelier 44 Guéliz",
-      "branchSource": "https://www.atelier44-marrakech.com/"
+      "branchSource": "https://www.atelier44-marrakech.com/",
+      "routes": {
+        "fr": "/shopping/atelier-44-gueliz/",
+        "en": "/en/shopping/atelier-44-gueliz/",
+        "ar": "/ar/tasawwoq/atelier-44-gueliz/",
+        "es": "/es/compras/atelier-44-gueliz/"
+      }
     },
     "samsung-brandshop-marrakech-plaza": {
       "asset": "/assets/m-avenue/logos-original/15643.svg",
@@ -52,7 +83,13 @@
       "sha256": "3b167bc78bef9691c9f39cbabce56d4baae460dc35427f22268158a7ce70eb69",
       "provenance": "Exact decoded original black header wordmark SVG from .nv00-gnb-v5__logo::after base64 declaration, no changes.; same brand, verified existing branch website.",
       "name": "Samsung Brandshop Marrakech Plaza",
-      "branchSource": "https://bluestore.ma/magasins"
+      "branchSource": "https://bluestore.ma/magasins",
+      "routes": {
+        "fr": "/shopping/samsung-brandshop-marrakech-plaza/",
+        "en": "/en/shopping/samsung-brandshop-marrakech-plaza/",
+        "ar": "/ar/tasawwoq/samsung-brandshop-marrakech-plaza/",
+        "es": "/es/compras/samsung-brandshop-marrakech-plaza/"
+      }
     },
     "azar": {
       "asset": "/assets/profile-logos/azar.webp",
@@ -60,7 +97,13 @@
       "page": "https://www.azarmarrakech.com/",
       "sha256": "ed7d87212c7c54d3c6bb1d7de8a4719a766ff82ff87460ec3e924cc0c5135c40",
       "name": "Azar",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/azar/",
+        "en": "/en/nightlife/azar/",
+        "ar": "/ar/sahar/azar/",
+        "es": "/es/ocio-nocturno/azar/"
+      }
     },
     "grand-cafe-de-la-poste": {
       "asset": "/assets/profile-logos/grand-cafe-de-la-poste.png",
@@ -68,7 +111,13 @@
       "page": "https://www.grandcafedelaposte.restaurant/",
       "sha256": "c5f0f920c48d5c5f775efa34898d9d97b317ee6723c2f743a64a7f8fb4582bd9",
       "name": "Grand Café de la Poste",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/grand-cafe-de-la-poste/",
+        "en": "/en/restaurants/grand-cafe-de-la-poste/",
+        "ar": "/ar/mataem/grand-cafe-de-la-poste/",
+        "es": "/es/restaurantes/grand-cafe-de-la-poste/"
+      }
     },
     "les-negociants": {
       "asset": "/assets/profile-logos/les-negociants.png",
@@ -76,7 +125,13 @@
       "page": "https://cafelesnegociants.com/",
       "sha256": "54398e546179fc72ffef55956377959fdc45f06b199515772629e34fe02cf349",
       "name": "Les Négociants",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/les-negociants/",
+        "en": "/en/cafes/les-negociants/",
+        "ar": "/ar/maqahi/les-negociants/",
+        "es": "/es/cafes/les-negociants/"
+      }
     },
     "ladresse-gueliz": {
       "asset": "/assets/profile-logos/ladresse-gueliz.png",
@@ -84,7 +139,13 @@
       "page": "https://groupe-ladresse.com/restaurants/gueliz/",
       "sha256": "b6962e282b4798e55114e737e9d2c84d672d373fcd31e050dd3570ac4b7c1e65",
       "name": "L’Adresse Guéliz",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/ladresse-gueliz/",
+        "en": "/en/cafes/ladresse-gueliz/",
+        "ar": "/ar/maqahi/ladresse-gueliz/",
+        "es": "/es/cafes/ladresse-gueliz/"
+      }
     },
     "al-fassia-gueliz": {
       "asset": "/assets/profile-logos/al-fassia-gueliz.png",
@@ -92,7 +153,13 @@
       "page": "https://alfassia.com/fr/al-fassia-gueliz/",
       "sha256": "8e5e40095c172c5c097d38db2d19e57db2b3b4fc3a876da446f818e103c04edb",
       "name": "Al Fassia Guéliz",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/al-fassia-gueliz/",
+        "en": "/en/restaurants/al-fassia-gueliz/",
+        "ar": "/ar/mataem/al-fassia-gueliz/",
+        "es": "/es/restaurantes/al-fassia-gueliz/"
+      }
     },
     "ari-boutique-hotel": {
       "asset": "/assets/profile-logos/ari-boutique-hotel.png",
@@ -100,7 +167,13 @@
       "page": "https://ari-hotel.com/",
       "sha256": "159504c126eeed4872f1bf1c99db103b93603454b40f753b1bbcb8fcf76e582a",
       "name": "Ari boutique hôtel",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/ari-boutique-hotel/",
+        "en": "/en/hotels/ari-boutique-hotel/",
+        "ar": "/ar/fanadiq/ari-boutique-hotel/",
+        "es": "/es/hoteles/ari-boutique-hotel/"
+      }
     },
     "ayasuites": {
       "asset": "/assets/profile-logos/ayasuites.png",
@@ -108,7 +181,13 @@
       "page": "https://ayasuites.com/",
       "sha256": "8f71a27d48921f4338b087a965afbe12b1f5e2b72be6f053a560214e735dbe69",
       "name": "AyaSuites",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/ayasuites/",
+        "en": "/en/hotels/ayasuites/",
+        "ar": "/ar/fanadiq/ayasuites/",
+        "es": "/es/hoteles/ayasuites/"
+      }
     },
     "comptoir-des-mines-galerie": {
       "asset": "/assets/profile-logos/comptoir-des-mines-galerie.svg",
@@ -116,7 +195,13 @@
       "page": "https://cmgmarrakech.com/",
       "sha256": "a00f20058af56d2a958e482e67266610f4da83817289dd92cfa5a783feaede29",
       "name": "Comptoir des Mines Galerie",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/comptoir-des-mines-galerie/",
+        "en": "/en/art-and-culture/comptoir-des-mines-galerie/",
+        "ar": "/ar/fann-wa-thaqafa/comptoir-des-mines-galerie/",
+        "es": "/es/arte-y-cultura/comptoir-des-mines-galerie/"
+      }
     },
     "fashion-hotel": {
       "asset": "/assets/profile-logos/fashion-hotel.svg",
@@ -124,7 +209,13 @@
       "page": "https://fashionhotel.ma/",
       "sha256": "281e59810fc1eecf60e097d9488d9d9e1875465e8a44c8c4edcf3e84bd64219f",
       "name": "Fashion Hotel",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/fashion-hotel/",
+        "en": "/en/hotels/fashion-hotel/",
+        "ar": "/ar/fanadiq/fashion-hotel/",
+        "es": "/es/hoteles/fashion-hotel/"
+      }
     },
     "goworking-marrakech": {
       "asset": "/assets/profile-logos/goworking-marrakech.png",
@@ -132,7 +223,13 @@
       "page": "https://goworking.ma/",
       "sha256": "c049816886af254df34a7be090cd1ef902c29d0186bf24ddd186c39f38d0ed09",
       "name": "Goworking Marrakech",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/espaces-coworking/goworking-marrakech/",
+        "en": "/en/coworking-spaces/goworking-marrakech/",
+        "ar": "/ar/fadaat-al-amal/goworking-marrakech/",
+        "es": "/es/espacios-coworking/goworking-marrakech/"
+      }
     },
     "librairie-chatr": {
       "asset": "/assets/profile-logos/librairie-chatr.webp",
@@ -140,7 +237,13 @@
       "page": "https://www.librairiechatr.com/",
       "sha256": "bad57f3efce903272763e3196dcd6b4af5a82e1cf19793e225f6da1a36d462b5",
       "name": "Librairie Chatr",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/librairie-chatr/",
+        "en": "/en/shopping/librairie-chatr/",
+        "ar": "/ar/tasawwoq/librairie-chatr/",
+        "es": "/es/compras/librairie-chatr/"
+      }
     },
     "loft-art-gallery-marrakech": {
       "asset": "/assets/profile-logos/loft-art-gallery-marrakech.webp",
@@ -148,7 +251,13 @@
       "page": "https://www.loftartgallery.net/contact/",
       "sha256": "85aa7e2fc0960b6b0860610e9ad49421664a8b57c57d726f74cd3f0814ef356f",
       "name": "Loft Art Gallery Marrakech",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/loft-art-gallery-marrakech/",
+        "en": "/en/art-and-culture/loft-art-gallery-marrakech/",
+        "ar": "/ar/fann-wa-thaqafa/loft-art-gallery-marrakech/",
+        "es": "/es/arte-y-cultura/loft-art-gallery-marrakech/"
+      }
     },
     "lblassa-art-space": {
       "asset": "/assets/profile-logos/lblassa-art-space.png",
@@ -156,7 +265,13 @@
       "page": "https://lblassa.art/",
       "sha256": "a32eda7f72f99fe3251e6f1b6615da2113024a28bffdcd09199c937ad7c8c1f2",
       "name": "L’BLASSA Art Space",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/lblassa-art-space/",
+        "en": "/en/art-and-culture/lblassa-art-space/",
+        "ar": "/ar/fann-wa-thaqafa/lblassa-art-space/",
+        "es": "/es/arte-y-cultura/lblassa-art-space/"
+      }
     },
     "lblassa-coworking": {
       "asset": "/assets/profile-logos/lblassa-coworking.svg",
@@ -164,7 +279,13 @@
       "page": "https://lblassa.com/",
       "sha256": "ba74bb58c1d9802b1bd0b1949bfc6182adebd441c3bc7c86849ba773b581c734",
       "name": "L’BLASSA Coworking",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/espaces-coworking/lblassa-coworking/",
+        "en": "/en/coworking-spaces/lblassa-coworking/",
+        "ar": "/ar/fadaat-al-amal/lblassa-coworking/",
+        "es": "/es/espacios-coworking/lblassa-coworking/"
+      }
     },
     "mizaan": {
       "asset": "/assets/profile-logos/mizaan.svg",
@@ -172,7 +293,13 @@
       "page": "https://www.mizaan-marrakech.com/",
       "sha256": "576ecc19beab75fab3424f0efc9600dd68811482c05f05551ec55abf8789eb7a",
       "name": "Mizaan",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/mizaan/",
+        "en": "/en/nightlife/mizaan/",
+        "ar": "/ar/sahar/mizaan/",
+        "es": "/es/ocio-nocturno/mizaan/"
+      }
     },
     "pensee-cafe-restaurant": {
       "asset": "/assets/profile-logos/pensee-cafe-restaurant.svg",
@@ -180,7 +307,13 @@
       "page": "https://penseemarrakech.com/",
       "sha256": "bc0146758c5779404cdd187b902df5e38e4ac25823eef55fd4743f857dc8e357",
       "name": "Pensée Café & Restaurant",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/pensee-cafe-restaurant/",
+        "en": "/en/cafes/pensee-cafe-restaurant/",
+        "ar": "/ar/maqahi/pensee-cafe-restaurant/",
+        "es": "/es/cafes/pensee-cafe-restaurant/"
+      }
     },
     "promo-immo": {
       "asset": "/assets/profile-logos/promo-immo.png",
@@ -188,7 +321,13 @@
       "page": "https://www.promoimmomarrakech.com/",
       "sha256": "04d4d8e44c039bc66fc544ae9fbb6cc193a87f70b86ea8ab26e22382476cd753",
       "name": "Promo Immo",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/immobilier/promo-immo/",
+        "en": "/en/property/promo-immo/",
+        "ar": "/ar/aqarat/promo-immo/",
+        "es": "/es/inmobiliaria/promo-immo/"
+      }
     },
     "restaurant-chez-fatima": {
       "asset": "/assets/profile-logos/restaurant-chez-fatima.png",
@@ -196,7 +335,13 @@
       "page": "https://restaurantchezfatima.com/",
       "sha256": "f15724255d99e73c4466384b6a2f47fe996ac85ce70945a844669b8de21dcfce",
       "name": "Restaurant Chez Fatima",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/restaurant-chez-fatima/",
+        "en": "/en/restaurants/restaurant-chez-fatima/",
+        "ar": "/ar/mataem/restaurant-chez-fatima/",
+        "es": "/es/restaurantes/restaurant-chez-fatima/"
+      }
     },
     "stars-hotel-spa": {
       "asset": "/assets/profile-logos/stars-hotel-spa.svg",
@@ -204,7 +349,2228 @@
       "page": "https://www.starshotelmarrakech.com/",
       "sha256": "09c6ca66d7139fd65cfe07d4f728060faa975544184591dce3afc50dd45f48df",
       "name": "Stars Hotel & Spa",
-      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white."
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/stars-hotel-spa/",
+        "en": "/en/hotels/stars-hotel-spa/",
+        "ar": "/ar/fanadiq/stars-hotel-spa/",
+        "es": "/es/hoteles/stars-hotel-spa/"
+      }
+    },
+    "la-trattoria": {
+      "asset": "/assets/profile-logos/la-trattoria.svg",
+      "source": "https://www.latrattoriamarrakech.com/wp-content/uploads/2024/02/latrattoriamarrakech-logo.svg",
+      "page": "https://www.latrattoriamarrakech.com/fr/",
+      "sha256": "579b53ac4dd2b688ca1f4353b19558fe1ed065d60c1f76198f4b0fbb65a369d4",
+      "name": "La Trattoria",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/la-trattoria/",
+        "en": "/en/restaurants/la-trattoria/",
+        "ar": "/ar/mataem/la-trattoria/",
+        "es": "/es/restaurantes/la-trattoria/"
+      }
+    },
+    "le-kilim": {
+      "asset": "/assets/profile-logos/le-kilim.png",
+      "source": "https://lekilim.com/wp-content/themes/leklim/images/lekilim_logo_22.png",
+      "page": "https://lekilim.com/",
+      "sha256": "ce1279db71624294973a899a51af45df7cfad4122cd92644e51a5e3b9d50afa1",
+      "name": "Le Kilim",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/le-kilim/",
+        "en": "/en/cafes/le-kilim/",
+        "ar": "/ar/maqahi/le-kilim/",
+        "es": "/es/cafes/le-kilim/"
+      }
+    },
+    "le-petit-paris": {
+      "asset": "/assets/profile-logos/le-petit-paris.png",
+      "source": "https://lepetitparis.ma/wp-content/uploads/2026/02/cropped-cropped-le_petit_paris-1-124x109.png",
+      "page": "https://lepetitparis.ma/",
+      "sha256": "0eef82d813b163ec408cf9cf29c1a9c1ef7589a773f2f5ddd9252023a009b52a",
+      "name": "Le Petit Paris",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/le-petit-paris/",
+        "en": "/en/restaurants/le-petit-paris/",
+        "ar": "/ar/mataem/le-petit-paris/",
+        "es": "/es/restaurantes/le-petit-paris/"
+      }
+    },
+    "marie-bastide": {
+      "asset": "/assets/profile-logos/marie-bastide.png",
+      "source": "https://www.mariebastidemarrakech.com/cdn/shop/files/Plan_de_travail_8.png?v=1695651926&width=281",
+      "page": "https://www.mariebastidemarrakech.com/pages/nos-boutiques-a-marrakech",
+      "sha256": "b611f698d8abbfa263184d757e501bf8626bcfff563954a6e10194648d06be69",
+      "name": "Marie Bastide",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/marie-bastide/",
+        "en": "/en/shopping/marie-bastide/",
+        "ar": "/ar/tasawwoq/marie-bastide/",
+        "es": "/es/compras/marie-bastide/"
+      }
+    },
+    "marrakech-dental-clinic": {
+      "asset": "/assets/profile-logos/marrakech-dental-clinic.png",
+      "source": "https://www.marrakechdentalclinic.com/theme/assets/images/logo.png",
+      "page": "https://www.marrakechdentalclinic.com/",
+      "sha256": "6994c4ca034c52e71118e718a19aa1c8903b78bb0854b25ab23ddf9b65ae5454",
+      "name": "Marrakech Dental Clinic",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/marrakech-dental-clinic/",
+        "en": "/en/health/marrakech-dental-clinic/",
+        "ar": "/ar/sihha/marrakech-dental-clinic/",
+        "es": "/es/salud/marrakech-dental-clinic/"
+      }
+    },
+    "marroccia-beauty-salon": {
+      "asset": "/assets/profile-logos/marroccia-beauty-salon.png",
+      "source": "https://marrocciabeautysalon.com/logo-full-gold.png",
+      "page": "https://marrocciabeautysalon.com/",
+      "sha256": "c07a1ee33c902d819e5767d49b927eeee252b072c3218666dfc3ec4ca5307a42",
+      "name": "Marroccia beauty salon",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/marroccia-beauty-salon/",
+        "en": "/en/fitness-wellness/marroccia-beauty-salon/",
+        "ar": "/ar/riyada-wa-rafah/marroccia-beauty-salon/",
+        "es": "/es/deporte-bienestar/marroccia-beauty-salon/"
+      }
+    },
+    "metamorfose-marrakech": {
+      "asset": "/assets/profile-logos/metamorfose-marrakech.png",
+      "source": "https://www.metamorfosemarrakech.com/wp-content/uploads/2025/05/metamorfose-logo-full-color.png",
+      "page": "https://www.metamorfosemarrakech.com/",
+      "sha256": "1ac501061bb46c159985ca2abe3820b6e6acf65d6e1c7667c3660a79050e169d",
+      "name": "Metamorfose Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/metamorfose-marrakech/",
+        "en": "/en/fitness-wellness/metamorfose-marrakech/",
+        "ar": "/ar/riyada-wa-rafah/metamorfose-marrakech/",
+        "es": "/es/deporte-bienestar/metamorfose-marrakech/"
+      }
+    },
+    "orelia-spa-beauty": {
+      "asset": "/assets/profile-logos/orelia-spa-beauty.svg",
+      "source": "https://oreliaspamarrakech.com/assets/brand-v2/Orelia_Principal_Bordeaux.svg",
+      "page": "https://oreliaspamarrakech.com/",
+      "sha256": "813f7977730f023f4c981f425835f0b87c8b771390baf79a25f382445dab52ce",
+      "name": "Orelia Spa & Beauty",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/orelia-spa-beauty/",
+        "en": "/en/fitness-wellness/orelia-spa-beauty/",
+        "ar": "/ar/riyada-wa-rafah/orelia-spa-beauty/",
+        "es": "/es/deporte-bienestar/orelia-spa-beauty/"
+      }
+    },
+    "ryad-plus-immo": {
+      "asset": "/assets/profile-logos/ryad-plus-immo.png",
+      "source": "https://ryadplus.com/assets/img/logo.png",
+      "page": "https://ryadplus.com/",
+      "sha256": "6b552994cf06104037c9f20ceccbf64a103630ac491e2d75138170140a0ca56e",
+      "name": "Ryad plus immo",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/immobilier/ryad-plus-immo/",
+        "en": "/en/property/ryad-plus-immo/",
+        "ar": "/ar/aqarat/ryad-plus-immo/",
+        "es": "/es/inmobiliaria/ryad-plus-immo/"
+      }
+    },
+    "sahbi-sahbi": {
+      "asset": "/assets/profile-logos/sahbi-sahbi.svg",
+      "source": "https://www.sahbisahbi.com/wp-content/uploads/2022/11/logo-footer-sahbi.svg",
+      "page": "https://www.sahbisahbi.com/",
+      "sha256": "4a7b114dab3327e73de13ff5e2ac8942bfdf5ee1e719d213e86c043fe9a2f350",
+      "name": "Sahbi Sahbi",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/sahbi-sahbi/",
+        "en": "/en/restaurants/sahbi-sahbi/",
+        "ar": "/ar/mataem/sahbi-sahbi/",
+        "es": "/es/restaurantes/sahbi-sahbi/"
+      }
+    },
+    "sook-paris": {
+      "asset": "/assets/profile-logos/sook-paris.png",
+      "source": "https://sook-paris.com/wp-content/uploads/2025/03/Logo-sook-paris-1024x1024.png",
+      "page": "https://sook-paris.com/shops/",
+      "sha256": "8e0b6e247b92b072569aadcd2ccb67606e3a18f7240b5706561c657fa2277245",
+      "name": "Sook Paris",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/sook-paris/",
+        "en": "/en/shopping/sook-paris/",
+        "ar": "/ar/tasawwoq/sook-paris/",
+        "es": "/es/compras/sook-paris/"
+      }
+    },
+    "tz-colab": {
+      "asset": "/assets/profile-logos/tz-colab.png",
+      "source": "https://tzcolab.com/wp-content/uploads/2025/06/Tz-colab-Logo.png",
+      "page": "https://tzcolab.com/",
+      "sha256": "45894e5e8d780fac1cad22805b5744281e1ccf9203e6708e6964ecd429df8c3c",
+      "name": "TZ Colab",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/espaces-coworking/tz-colab/",
+        "en": "/en/coworking-spaces/tz-colab/",
+        "ar": "/ar/fadaat-al-amal/tz-colab/",
+        "es": "/es/espacios-coworking/tz-colab/"
+      }
+    },
+    "arc-en-ciel-confection-gueliz": {
+      "asset": "/assets/profile-logos/arc-en-ciel-confection-gueliz.webp",
+      "source": "https://arcenciel.odoo.com/web/image/website/1/logo/E-boutique%20Arc%20En%20Ciel?unique=cbd114a",
+      "page": "https://arcenciel.odoo.com/nos-magasin",
+      "sha256": "3049fef481032aca9543b579d2b744ec75819d7fe5b2afeb6a343acee8aed956",
+      "name": "Arc en Ciel Confection Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/arc-en-ciel-confection-gueliz/",
+        "en": "/en/shopping/arc-en-ciel-confection-gueliz/",
+        "ar": "/ar/tasawwoq/arc-en-ciel-confection-gueliz/",
+        "es": "/es/compras/arc-en-ciel-confection-gueliz/"
+      }
+    },
+    "atelierkel": {
+      "asset": "/assets/profile-logos/atelierkel.png",
+      "source": "https://atelierkel.com/assets/img/logo-dark.png",
+      "page": "https://atelierkel.com/",
+      "sha256": "850e6524dde127f517f88262cf47c14eeaee5a2f9c78bab0ce7955b3df09e63f",
+      "name": "AtelierKEL",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/atelierkel/",
+        "en": "/en/business/atelierkel/",
+        "ar": "/ar/aamal/atelierkel/",
+        "es": "/es/negocios/atelierkel/"
+      }
+    },
+    "baan-thai-institut": {
+      "asset": "/assets/profile-logos/baan-thai-institut.png",
+      "source": "https://baanthai.ma/wp-content/uploads/2023/11/logo-baanthai-final.png",
+      "page": "https://baanthai.ma/marrakech/",
+      "sha256": "cfce654005e09c783d0b3701858a1fd7c406895d464ff28fbc673c7c57f81db5",
+      "name": "Baan Thai institut",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/baan-thai-institut/",
+        "en": "/en/fitness-wellness/baan-thai-institut/",
+        "ar": "/ar/riyada-wa-rafah/baan-thai-institut/",
+        "es": "/es/deporte-bienestar/baan-thai-institut/"
+      }
+    },
+    "bloom-house": {
+      "asset": "/assets/profile-logos/bloom-house.png",
+      "source": "https://www.bloomhousemarrakech.com/images/logo-responsive.png?v=N3E1WFYY",
+      "page": "https://www.bloomhousemarrakech.com/",
+      "sha256": "3f75a57a28b703314a59bd9a9abe42a2b17cf973b56f0f67fed5bb1a06e93961",
+      "name": "Bloom House",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/espaces-coworking/bloom-house/",
+        "en": "/en/coworking-spaces/bloom-house/",
+        "ar": "/ar/fadaat-al-amal/bloom-house/",
+        "es": "/es/espacios-coworking/bloom-house/"
+      }
+    },
+    "cantine-mouton-noir": {
+      "asset": "/assets/profile-logos/cantine-mouton-noir.webp",
+      "source": "https://moutonnoirmarrakech.ma/wp-content/uploads/2026/08/logo-tete-mouton.webp",
+      "page": "https://moutonnoirmarrakech.ma/",
+      "sha256": "25e3f7a42a8b5ec9a1ece4960bed4384e22330388ab79d865efbc0a1064b87af",
+      "name": "Cantine Mouton Noir",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/cantine-mouton-noir/",
+        "en": "/en/restaurants/cantine-mouton-noir/",
+        "ar": "/ar/mataem/cantine-mouton-noir/",
+        "es": "/es/restaurantes/cantine-mouton-noir/"
+      }
+    },
+    "carre-eden-shopping-center": {
+      "asset": "/assets/profile-logos/carre-eden-shopping-center.png",
+      "source": "https://i0.wp.com/carreedenshoppingcenter.ma/wp-content/uploads/2022/03/LOGO-CARRE-EDEN-ZN.png?fit=1000%2C613&ssl=1",
+      "page": "https://carreedenshoppingcenter.ma/",
+      "sha256": "cbc195cd4b90ef35ec28ca192e9bf144b895789d68c3bac2f20135f98e66be1c",
+      "name": "Carré Eden Shopping Center",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/carre-eden-shopping-center/",
+        "en": "/en/shopping/carre-eden-shopping-center/",
+        "ar": "/ar/tasawwoq/carre-eden-shopping-center/",
+        "es": "/es/compras/carre-eden-shopping-center/"
+      }
+    },
+    "cinema-le-colisee": {
+      "asset": "/assets/profile-logos/cinema-le-colisee.webp",
+      "source": "https://www.lecolisee.ma/logo-colisee.webp",
+      "page": "https://www.lecolisee.ma/",
+      "sha256": "19a0137f832ef3e04ac6c18d7372ab3a33bdf0f91a993490d9b24ffaaf7fef75",
+      "name": "Cinéma Le Colisée",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/cinema-le-colisee/",
+        "en": "/en/art-and-culture/cinema-le-colisee/",
+        "ar": "/ar/fann-wa-thaqafa/cinema-le-colisee/",
+        "es": "/es/arte-y-cultura/cinema-le-colisee/"
+      }
+    },
+    "clinique-gueliz": {
+      "asset": "/assets/profile-logos/clinique-gueliz.png",
+      "source": "https://clinique-gueliz.ma/wp-content/uploads/2025/07/logo.png",
+      "page": "https://clinique-gueliz.ma/",
+      "sha256": "3b480458ca06eb3c05f63759a0d986d6f1d8fa5dd8d93e5835e07bc91aac9e51",
+      "name": "Clinique Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/clinique-gueliz/",
+        "en": "/en/health/clinique-gueliz/",
+        "ar": "/ar/sihha/clinique-gueliz/",
+        "es": "/es/salud/clinique-gueliz/"
+      }
+    },
+    "clinique-ibn-tofail": {
+      "asset": "/assets/profile-logos/clinique-ibn-tofail.png",
+      "source": "https://www.cliniqueibntofail.com/assets/img/logo.png",
+      "page": "https://www.cliniqueibntofail.com/",
+      "sha256": "84b2c9afa66bccc0c53318daf5afda99669b3937fe79f115e6c28aa162edba39",
+      "name": "Clinique Ibn Tofail",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/clinique-ibn-tofail/",
+        "en": "/en/health/clinique-ibn-tofail/",
+        "ar": "/ar/sihha/clinique-ibn-tofail/",
+        "es": "/es/salud/clinique-ibn-tofail/"
+      }
+    },
+    "davinci-dental-clinic": {
+      "asset": "/assets/profile-logos/davinci-dental-clinic.png",
+      "source": "https://davincidental.ma/wp-content/uploads/2023/06/cropped-cropped-logo-wide@2x-1-300x82.png",
+      "page": "https://davincidental.ma/",
+      "sha256": "4427a5f7d2299715350076f1707cd82fc09857bcc0b03032a501b03c03db4ebb",
+      "name": "Davinci Dental Clinic",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/davinci-dental-clinic/",
+        "en": "/en/health/davinci-dental-clinic/",
+        "ar": "/ar/sihha/davinci-dental-clinic/",
+        "es": "/es/salud/davinci-dental-clinic/"
+      }
+    },
+    "guy-hoquet": {
+      "asset": "/assets/profile-logos/guy-hoquet.svg",
+      "source": "https://www.guy-hoquet.com/_next/static/media/logo.0f3x5j6dp4myq.svg",
+      "page": "https://maroc-marrakech.guy-hoquet.com/",
+      "sha256": "c3a9278aa8d7ea9d8b4d75b542968c1914dc0644074dd95401fd1c30c965baff",
+      "name": "Guy Hoquet",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/immobilier/guy-hoquet/",
+        "en": "/en/property/guy-hoquet/",
+        "ar": "/ar/aqarat/guy-hoquet/",
+        "es": "/es/inmobiliaria/guy-hoquet/"
+      }
+    },
+    "hotel-alkabir": {
+      "asset": "/assets/profile-logos/hotel-alkabir.svg",
+      "source": "https://www.alkabirhotel.com/uploads/logo.svg?v=1796729580-1797518260",
+      "page": "https://www.alkabirhotel.com/",
+      "sha256": "4ff2062ae3438cdb2f3d7bbd33fdc04c708ce1bdf125d29a648bc0a5f055baec",
+      "name": "Hotel Alkabir",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-alkabir/",
+        "en": "/en/hotels/hotel-alkabir/",
+        "ar": "/ar/fanadiq/hotel-alkabir/",
+        "es": "/es/hoteles/hotel-alkabir/"
+      }
+    },
+    "hotel-le-caspien": {
+      "asset": "/assets/profile-logos/hotel-le-caspien.png",
+      "source": "https://www.lecaspien-hotel.com/theme/assets/img/logo_sticky.png",
+      "page": "https://www.lecaspien-hotel.com/fr",
+      "sha256": "722a9c9572404a7cae188eeb5066d6e305b93edf1c40501a7b128442af0c3b19",
+      "name": "Hôtel Le Caspien",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-le-caspien/",
+        "en": "/en/hotels/hotel-le-caspien/",
+        "ar": "/ar/fanadiq/hotel-le-caspien/",
+        "es": "/es/hoteles/hotel-le-caspien/"
+      }
+    },
+    "hotel-mont-gueliz": {
+      "asset": "/assets/profile-logos/hotel-mont-gueliz.png",
+      "source": "https://www.montgueliz-hotel.com/Templates/images/logo.png",
+      "page": "https://www.montgueliz-hotel.com/",
+      "sha256": "34ccb173a0c769f2a75765e888df7c8c212b1e579a7126d08f4a7e73901cd793",
+      "name": "Hôtel Mont Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-mont-gueliz/",
+        "en": "/en/hotels/hotel-mont-gueliz/",
+        "ar": "/ar/fanadiq/hotel-mont-gueliz/",
+        "es": "/es/hoteles/hotel-mont-gueliz/"
+      }
+    },
+    "hotel-oudaya-spa": {
+      "asset": "/assets/profile-logos/hotel-oudaya-spa.png",
+      "source": "https://www.oudayahotel-spa.com/wp-content/uploads/2023/07/logo_red.png",
+      "page": "https://www.oudayahotel-spa.com/",
+      "sha256": "4d81cff2126fca8ee5f132b7d36fca3eb28f819525c0be86f2d621611efca142",
+      "name": "Hôtel Oudaya & Spa",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-oudaya-spa/",
+        "en": "/en/hotels/hotel-oudaya-spa/",
+        "ar": "/ar/fanadiq/hotel-oudaya-spa/",
+        "es": "/es/hoteles/hotel-oudaya-spa/"
+      }
+    },
+    "instituto-cervantes-de-marrakech": {
+      "asset": "/assets/profile-logos/instituto-cervantes-de-marrakech.gif",
+      "source": "https://marrakech.cervantes.es/imagenes/image/cabecera/logoic.gif",
+      "page": "https://marrakech.cervantes.es/fr/",
+      "sha256": "a1a81f31a66c580780fc8bf963a2b6a91b0b6a148dae2525593f4fb47c062f32",
+      "name": "Instituto Cervantes de Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/instituto-cervantes-de-marrakech/",
+        "en": "/en/art-and-culture/instituto-cervantes-de-marrakech/",
+        "ar": "/ar/fann-wa-thaqafa/instituto-cervantes-de-marrakech/",
+        "es": "/es/arte-y-cultura/instituto-cervantes-de-marrakech/"
+      }
+    },
+    "jeff-de-bruges-marrakech-gueliz": {
+      "asset": "/assets/profile-logos/jeff-de-bruges-marrakech-gueliz.svg",
+      "source": "https://www.jeff-de-bruges.com/Assets/283888/Theme/Project/Theme/img/logo-jdb.svg",
+      "page": "https://www.jeff-de-bruges.com/jeff-de-bruges-marrakech-gueliz",
+      "sha256": "7e8b207841689fcfa989dba05437ba952ac5d045eaa1a7c3419c1080318551ec",
+      "name": "Jeff de Bruges Marrakech Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/jeff-de-bruges-marrakech-gueliz/",
+        "en": "/en/shopping/jeff-de-bruges-marrakech-gueliz/",
+        "ar": "/ar/tasawwoq/jeff-de-bruges-marrakech-gueliz/",
+        "es": "/es/compras/jeff-de-bruges-marrakech-gueliz/"
+      }
+    },
+    "la-galerie-38": {
+      "asset": "/assets/profile-logos/la-galerie-38.png",
+      "source": "https://www.lagalerie38.com/wp-content/uploads/2022/03/logo-galerie-38.png",
+      "page": "https://www.lagalerie38.com/",
+      "sha256": "130b89a1a99b51500e1464ec1450abf3b34eb4a821ea8fe8625b0a1c6873fa7c",
+      "name": "La Galerie 38",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/la-galerie-38/",
+        "en": "/en/art-and-culture/la-galerie-38/",
+        "ar": "/ar/fann-wa-thaqafa/la-galerie-38/",
+        "es": "/es/arte-y-cultura/la-galerie-38/"
+      }
+    },
+    "lalla": {
+      "asset": "/assets/profile-logos/lalla.jpg",
+      "source": "https://shoplalla.com/cdn/shop/files/LALLA_logo_210x180cm.png?v=1759159399\\u0026width=2480",
+      "page": "https://shoplalla.com/",
+      "sha256": "8cd883c01b76e18e07140f6163e36c31dc1dcd5d72fe857e07a34b6c5388d233",
+      "name": "Lalla",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/lalla/",
+        "en": "/en/shopping/lalla/",
+        "ar": "/ar/tasawwoq/lalla/",
+        "es": "/es/compras/lalla/"
+      }
+    },
+    "le-loft": {
+      "asset": "/assets/profile-logos/le-loft.svg",
+      "source": "https://www.restaurant-loft.com/assets/logo.svg",
+      "page": "https://www.restaurant-loft.com/",
+      "sha256": "2b69ec6d57cfd29f9e6ed398d04584423ade9c034dcb0f3e5df4c34975c03d89",
+      "name": "Le Loft",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/le-loft/",
+        "en": "/en/restaurants/le-loft/",
+        "ar": "/ar/mataem/le-loft/",
+        "es": "/es/restaurantes/le-loft/"
+      }
+    },
+    "le-petit-cornichon": {
+      "asset": "/assets/profile-logos/le-petit-cornichon.png",
+      "source": "https://lepetitcornichonmarrakech.com/wp-content/uploads/2024/11/logo.png",
+      "page": "https://lepetitcornichonmarrakech.com/",
+      "sha256": "2f622a73a5cfe3acc8a3a7e7ba5e9c452b375ebbc472a3b285bf305e158c3256",
+      "name": "Le Petit Cornichon",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/le-petit-cornichon/",
+        "en": "/en/restaurants/le-petit-cornichon/",
+        "ar": "/ar/mataem/le-petit-cornichon/",
+        "es": "/es/restaurantes/le-petit-cornichon/"
+      }
+    },
+    "lily-billy": {
+      "asset": "/assets/profile-logos/lily-billy.png",
+      "source": "https://lilybilly.ma/wp-content/uploads/2026/10/lilybilly-logo-dark-212326.png",
+      "page": "https://lilybilly.ma/",
+      "sha256": "79c0fe94fdda305286708d089f6081a9bd796eb187d0741e0e7c0beeb14c37d9",
+      "name": "Lily Billy",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/lily-billy/",
+        "en": "/en/cafes/lily-billy/",
+        "ar": "/ar/maqahi/lily-billy/",
+        "es": "/es/cafes/lily-billy/"
+      }
+    },
+    "little-italy-marrakech": {
+      "asset": "/assets/profile-logos/little-italy-marrakech.png",
+      "source": "https://littleitalymarrakech.com/wp-content/uploads/2026/11/logo-little-italy-vert.png",
+      "page": "https://littleitalymarrakech.com/",
+      "sha256": "c54d33c1b4da95d326f61c81eecd1e13b42a505e088a43b1965aa6d13802c7b4",
+      "name": "Little Italy Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/little-italy-marrakech/",
+        "en": "/en/restaurants/little-italy-marrakech/",
+        "ar": "/ar/mataem/little-italy-marrakech/",
+        "es": "/es/restaurantes/little-italy-marrakech/"
+      }
+    },
+    "maison-yza-marrakech": {
+      "asset": "/assets/profile-logos/maison-yza-marrakech.webp",
+      "source": "https://yza-shop.com/assets/brand/yza-logo-real.webp?v=20260706c",
+      "page": "https://yza-shop.com/",
+      "sha256": "268ccb39a93fd925750e46dffeaf1e241467099f06d65b991ba49cb5b1a2582c",
+      "name": "Maison YZA Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/maison-yza-marrakech/",
+        "en": "/en/shopping/maison-yza-marrakech/",
+        "ar": "/ar/tasawwoq/maison-yza-marrakech/",
+        "es": "/es/compras/maison-yza-marrakech/"
+      }
+    },
+    "mamma-mia": {
+      "asset": "/assets/profile-logos/mamma-mia.svg",
+      "source": "https://www.restaurant-mammamia.com/assets/icons/logo-color.svg",
+      "page": "https://www.restaurant-mammamia.com/",
+      "sha256": "66388f0f562056804e51f6e0e2e781aa002249192829e60becffd9676ce2fd18",
+      "name": "Mamma Mia",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/mamma-mia/",
+        "en": "/en/restaurants/mamma-mia/",
+        "ar": "/ar/mataem/mamma-mia/",
+        "es": "/es/restaurantes/mamma-mia/"
+      }
+    },
+    "amandine-liberte": {
+      "asset": "/assets/profile-logos/amandine-liberte.png",
+      "source": "https://www.amandinemarrakech.com/img/logo-amandine-cacao.png",
+      "page": "https://www.amandinemarrakech.com/",
+      "sha256": "1b8836a7305376de4bc59e16a603396cbed5b28d45e18fb75acb085a607bb5cc",
+      "name": "Amandine – Liberté",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/amandine-liberte/",
+        "en": "/en/cafes/amandine-liberte/",
+        "ar": "/ar/maqahi/amandine-liberte/",
+        "es": "/es/cafes/amandine-liberte/"
+      }
+    },
+    "amandine-el-beqal": {
+      "asset": "/assets/profile-logos/amandine-el-beqal.png",
+      "source": "https://www.amandinemarrakech.com/img/logo-amandine-cacao.png",
+      "page": "https://www.amandinemarrakech.com/",
+      "sha256": "1b8836a7305376de4bc59e16a603396cbed5b28d45e18fb75acb085a607bb5cc",
+      "name": "Amandine – El Beqal",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/amandine-el-beqal/",
+        "en": "/en/cafes/amandine-el-beqal/",
+        "ar": "/ar/maqahi/amandine-el-beqal/",
+        "es": "/es/cafes/amandine-el-beqal/"
+      }
+    },
+    "ben-rahal-art": {
+      "asset": "/assets/profile-logos/ben-rahal-art.png",
+      "source": "https://www.benrahalart.com/wp-content/uploads/2026/02/logo-footer-ben-rahal-e1771900311798.png",
+      "page": "https://www.benrahalart.com/",
+      "sha256": "f8ba39bc64e62703a19b9054c654482e776a3b16048e3e396aef069fbcddf10f",
+      "name": "Ben Rahal Art",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/ben-rahal-art/",
+        "en": "/en/shopping/ben-rahal-art/",
+        "ar": "/ar/tasawwoq/ben-rahal-art/",
+        "es": "/es/compras/ben-rahal-art/"
+      }
+    },
+    "farmers-marrakech": {
+      "asset": "/assets/profile-logos/farmers-marrakech.png",
+      "source": "https://cdn.prod.website-files.com/6613006e0483587c79f206db/673baa422bb82ff72edbaca3_2.png",
+      "page": "https://www.farmersmarrakech.com/",
+      "sha256": "42de88a3240072bfcc4b8839bc30318c42f3462d6b9a928298e495926741f75b",
+      "name": "Farmers Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/farmers-marrakech/",
+        "en": "/en/restaurants/farmers-marrakech/",
+        "ar": "/ar/mataem/farmers-marrakech/",
+        "es": "/es/restaurantes/farmers-marrakech/"
+      }
+    },
+    "galerie-bertrand": {
+      "asset": "/assets/profile-logos/galerie-bertrand.png",
+      "source": "https://galerie-bertrand.com/wp-content/uploads/2025/12/cuir-marrakech-logo-1591824719.png",
+      "page": "https://galerie-bertrand.com/",
+      "sha256": "5eb583182fd7bcb77f6f86d22c33d096a23e13c58949ff817555034ec64744fb",
+      "name": "Galerie Bertrand",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/galerie-bertrand/",
+        "en": "/en/shopping/galerie-bertrand/",
+        "ar": "/ar/tasawwoq/galerie-bertrand/",
+        "es": "/es/compras/galerie-bertrand/"
+      }
+    },
+    "galerie-siniya28": {
+      "asset": "/assets/profile-logos/galerie-siniya28.webp",
+      "source": "https://galeriesiniya28.com/logos/_128xAUTO_fit_center-center_80_line_ns/700/galeriesiniya28_plaque-1_page-0001-removebg-preview.webp",
+      "page": "https://galeriesiniya28.com/",
+      "sha256": "451df884275a76988816f14d42c6c5879768a282b969352988d04773e262d628",
+      "name": "Galerie Siniya28",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/galerie-siniya28/",
+        "en": "/en/art-and-culture/galerie-siniya28/",
+        "ar": "/ar/fann-wa-thaqafa/galerie-siniya28/",
+        "es": "/es/arte-y-cultura/galerie-siniya28/"
+      }
+    },
+    "galerie-tindouf": {
+      "asset": "/assets/profile-logos/galerie-tindouf.webp",
+      "source": "https://galerietindouf.com/logos/_128xAUTO_fit_center-center_80_line_ns/418/Asset-1@2x.webp",
+      "page": "https://galerietindouf.com/",
+      "sha256": "0bbf3cf066eee4d52cdffca826df49d8e96fc79ef955745db831a75c2fbe4370",
+      "name": "Galerie Tindouf",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/galerie-tindouf/",
+        "en": "/en/art-and-culture/galerie-tindouf/",
+        "ar": "/ar/fann-wa-thaqafa/galerie-tindouf/",
+        "es": "/es/arte-y-cultura/galerie-tindouf/"
+      }
+    },
+    "hotel-ibn-batouta": {
+      "asset": "/assets/profile-logos/hotel-ibn-batouta.png",
+      "source": "https://hotelibnbatouta.com/wp-content/uploads/2021/06/logo-hotel-ibn-batouta02.png",
+      "page": "https://hotelibnbatouta.com/",
+      "sha256": "16a643a4aabe39b79a41fcfa443adc4b8f1f9279c9195ed58c35e411226bba8f",
+      "name": "Hôtel Ibn Batouta",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-ibn-batouta/",
+        "en": "/en/hotels/hotel-ibn-batouta/",
+        "ar": "/ar/fanadiq/hotel-ibn-batouta/",
+        "es": "/es/hoteles/hotel-ibn-batouta/"
+      }
+    },
+    "kounouz-plaza": {
+      "asset": "/assets/profile-logos/kounouz-plaza.jpg",
+      "source": "https://www.kounouz.ma/img/logo-1774428413.jpg",
+      "page": "https://www.kounouz.ma/fr/",
+      "sha256": "63c5de780bbe1bf8a0d8a7e6c565676daee7d5c41fde576eca0b5ee1228f9b81",
+      "name": "Kounouz Plaza",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/kounouz-plaza/",
+        "en": "/en/shopping/kounouz-plaza/",
+        "ar": "/ar/tasawwoq/kounouz-plaza/",
+        "es": "/es/compras/kounouz-plaza/"
+      }
+    },
+    "lys-imprimerie": {
+      "asset": "/assets/profile-logos/lys-imprimerie.png",
+      "source": "https://lysimprimerie.com/icon-512.png",
+      "page": "https://lysimprimerie.com/",
+      "sha256": "63e37e9c417f2b0026ac31011228274980edbb7e31f0b93f9591ff7fc26f977f",
+      "name": "LYS Imprimerie",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/lys-imprimerie/",
+        "en": "/en/business/lys-imprimerie/",
+        "ar": "/ar/aamal/lys-imprimerie/",
+        "es": "/es/negocios/lys-imprimerie/"
+      }
+    },
+    "la-rosa-marrakech": {
+      "asset": "/assets/profile-logos/la-rosa-marrakech.webp",
+      "source": "https://larosamarrakech.com/images/logo.webp",
+      "page": "https://larosamarrakech.com/",
+      "sha256": "339e1ef2f217175b1c81b6f697cfe15705f71fb590e7760c904ddf5b4c14ce68",
+      "name": "La Rosa Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/la-rosa-marrakech/",
+        "en": "/en/nightlife/la-rosa-marrakech/",
+        "ar": "/ar/sahar/la-rosa-marrakech/",
+        "es": "/es/ocio-nocturno/la-rosa-marrakech/"
+      }
+    },
+    "laboratoire-victor-hugo": {
+      "asset": "/assets/profile-logos/laboratoire-victor-hugo.png",
+      "source": "https://laboratoire-victorhugo.ma/img/logo.png",
+      "page": "https://laboratoire-victorhugo.ma/",
+      "sha256": "33faab6775fe74fa096922e2c79df9a48c05dc8e6c69ce7c1353e5ba49def9ca",
+      "name": "Laboratoire Victor Hugo",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/laboratoire-victor-hugo/",
+        "en": "/en/health/laboratoire-victor-hugo/",
+        "ar": "/ar/sihha/laboratoire-victor-hugo/",
+        "es": "/es/salud/laboratoire-victor-hugo/"
+      }
+    },
+    "maison-lissac-marrakech": {
+      "asset": "/assets/profile-logos/maison-lissac-marrakech.svg",
+      "source": "https://opticien.lissac.fr/ext/static/version1795623611/frontend/Lissac/default/fr_FR/images/logo.svg",
+      "page": "https://opticien.lissac.fr/marrakech-safi/marrakech/marrakech/c03232-lissac-l-opticien-marrakech-lunettes-de-vue-de-soleil-lentilles-195",
+      "sha256": "cd55856833179de20e35fe2451b65b4bf5c066ab097733d0defaef3c7c717f52",
+      "name": "Maison Lissac Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/maison-lissac-marrakech/",
+        "en": "/en/health/maison-lissac-marrakech/",
+        "ar": "/ar/sihha/maison-lissac-marrakech/",
+        "es": "/es/salud/maison-lissac-marrakech/"
+      }
+    },
+    "marwa-carre-eden": {
+      "asset": "/assets/profile-logos/marwa-carre-eden.png",
+      "source": "https://www.marwa.com/media/logo/stores/1/Logo_Marwa.png",
+      "page": "https://www.marwa.com/nos-magasins",
+      "sha256": "a137fa5bd806d6c960714cab266f8ca1a86b03a59a73e6efafa8f29d457b4c27",
+      "name": "Marwa Carré Eden",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/marwa-carre-eden/",
+        "en": "/en/shopping/marwa-carre-eden/",
+        "ar": "/ar/tasawwoq/marwa-carre-eden/",
+        "es": "/es/compras/marwa-carre-eden/"
+      }
+    },
+    "marwa-plaza": {
+      "asset": "/assets/profile-logos/marwa-plaza.png",
+      "source": "https://www.marwa.com/media/logo/stores/1/Logo_Marwa.png",
+      "page": "https://www.marwa.com/nos-magasins",
+      "sha256": "a137fa5bd806d6c960714cab266f8ca1a86b03a59a73e6efafa8f29d457b4c27",
+      "name": "Marwa Plaza",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/marwa-plaza/",
+        "en": "/en/shopping/marwa-plaza/",
+        "ar": "/ar/tasawwoq/marwa-plaza/",
+        "es": "/es/compras/marwa-plaza/"
+      }
+    },
+    "massinart-marrakech": {
+      "asset": "/assets/profile-logos/massinart-marrakech.svg",
+      "source": "https://massinart.ma/cdn/shop/files/logo-Massinart-2025_1_245x_23048717-19c1-4cdd-bfda-c0e80272dcb0.svg?v=1736461547&width=300",
+      "page": "https://massinart.ma/pages/nos-points-de-vente",
+      "sha256": "a88d12e3d341bd744a61c9140dde0a355cd2f2a93ef84c6b6e4e7c81cc6aa49c",
+      "name": "Massinart Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/massinart-marrakech/",
+        "en": "/en/shopping/massinart-marrakech/",
+        "ar": "/ar/tasawwoq/massinart-marrakech/",
+        "es": "/es/compras/massinart-marrakech/"
+      }
+    },
+    "mawli-spa": {
+      "asset": "/assets/profile-logos/mawli-spa.svg",
+      "source": "https://mawlispa.com/Images/mawli-logo.svg",
+      "page": "https://mawlispa.com/",
+      "sha256": "e480e7f581afbbcfdcf49d918b7691db24b11c0649a3bf8b4fb943c2713784f7",
+      "name": "Mawli Spa",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/mawli-spa/",
+        "en": "/en/fitness-wellness/mawli-spa/",
+        "ar": "/ar/riyada-wa-rafah/mawli-spa/",
+        "es": "/es/deporte-bienestar/mawli-spa/"
+      }
+    },
+    "moroccan-house-marrakech": {
+      "asset": "/assets/profile-logos/moroccan-house-marrakech.png",
+      "source": "https://www.moroccanhousehotelmarrakech.com/assets/img/Moroccan-House-Casablanca-Logo-3.png",
+      "page": "https://www.moroccanhousehotelmarrakech.com/hotel-centre-ville-marrakech/hebergement",
+      "sha256": "c03a79ea529425ccf8e7ce5d0344be478a2f18656198273e9e75184d9df5c0d9",
+      "name": "Moroccan House Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/moroccan-house-marrakech/",
+        "en": "/en/hotels/moroccan-house-marrakech/",
+        "ar": "/ar/fanadiq/moroccan-house-marrakech/",
+        "es": "/es/hoteles/moroccan-house-marrakech/"
+      }
+    },
+    "nespresso-carre-eden": {
+      "asset": "/assets/profile-logos/nespresso-carre-eden.webp",
+      "source": "https://www.nespresso.com/ma/media/logo/default/logo-black.png",
+      "page": "https://www.nespresso.com/ma/fr/shopfinder",
+      "sha256": "7b0b1b40fb1ac301ba47732399bde70c47e3a4217f64e225d5f09c1e51362dba",
+      "name": "Nespresso Carré Eden",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/nespresso-carre-eden/",
+        "en": "/en/shopping/nespresso-carre-eden/",
+        "ar": "/ar/tasawwoq/nespresso-carre-eden/",
+        "es": "/es/compras/nespresso-carre-eden/"
+      }
+    },
+    "petanque-social-club": {
+      "asset": "/assets/profile-logos/petanque-social-club.png",
+      "source": "https://pscmarrakech.com/wp-content/uploads/2024/01/PSC-Logo-300x209.png",
+      "page": "https://pscmarrakech.com/",
+      "sha256": "a9eabf9bd5a34a06556d110b756cd49faa60e0a313cec8f047251fb7e49e55a0",
+      "name": "Pétanque Social Club",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/petanque-social-club/",
+        "en": "/en/restaurants/petanque-social-club/",
+        "ar": "/ar/mataem/petanque-social-club/",
+        "es": "/es/restaurantes/petanque-social-club/"
+      }
+    },
+    "restaurant-mb-marrakech": {
+      "asset": "/assets/profile-logos/restaurant-mb-marrakech.png",
+      "source": "https://restaurant-mb.com/wp-content/uploads/2026/06/MB-RESTAURANT-Marrakech-logo-scaled.png",
+      "page": "https://restaurant-mb.com/",
+      "sha256": "c18c7accd2cde00773a974558c0527ac5b227b9b040fe219aa6824ff56c6862d",
+      "name": "Restaurant MB Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/restaurant-mb-marrakech/",
+        "en": "/en/restaurants/restaurant-mb-marrakech/",
+        "ar": "/ar/mataem/restaurant-mb-marrakech/",
+        "es": "/es/restaurantes/restaurant-mb-marrakech/"
+      }
+    },
+    "rotisserie-de-la-paix": {
+      "asset": "/assets/profile-logos/rotisserie-de-la-paix.svg",
+      "source": "https://cdn.prod.website-files.com/693aa33f4ff16728c7fde7d9/69417e257f8e16fdbcb01334_Calque_1.svg",
+      "page": "https://www.rotisseriedelapaix.com/",
+      "sha256": "2ec5ea688ef757fdf6626e1df20c38553617ad2ce9352571eae930b2513dd0fe",
+      "name": "Rôtisserie de la Paix",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/rotisserie-de-la-paix/",
+        "en": "/en/restaurants/rotisserie-de-la-paix/",
+        "ar": "/ar/mataem/rotisserie-de-la-paix/",
+        "es": "/es/restaurantes/rotisserie-de-la-paix/"
+      }
+    },
+    "studio-victor-hugo": {
+      "asset": "/assets/profile-logos/studio-victor-hugo.svg",
+      "source": "https://studiovictorhugo.ma/logo.svg",
+      "page": "https://studiovictorhugo.ma/",
+      "sha256": "2023d345c7d7ffa5eabf53abd623f10d8fd3ec5b08a2b4264610f88247cf89fb",
+      "name": "Studio Victor Hugo",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/studio-victor-hugo/",
+        "en": "/en/business/studio-victor-hugo/",
+        "ar": "/ar/aamal/studio-victor-hugo/",
+        "es": "/es/negocios/studio-victor-hugo/"
+      }
+    },
+    "tapero-restaurant": {
+      "asset": "/assets/profile-logos/tapero-restaurant.png",
+      "source": "https://taperorestaurant.com/wp-content/uploads/2026/03/cropped-cropped-restaurant-tapero-marrakech-6.png",
+      "page": "https://taperorestaurant.com/",
+      "sha256": "7262674136cb5872a8e026aa9054e7f61306d27d61b315e0eda65656f38c7174",
+      "name": "Tapero Restaurant",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/tapero-restaurant/",
+        "en": "/en/nightlife/tapero-restaurant/",
+        "ar": "/ar/sahar/tapero-restaurant/",
+        "es": "/es/ocio-nocturno/tapero-restaurant/"
+      }
+    },
+    "uprint-gueliz": {
+      "asset": "/assets/profile-logos/uprint-gueliz.png",
+      "source": "https://uprint.ma/img/logo.png",
+      "page": "https://uprint.ma/votre-imprimeur-a-marrakech",
+      "sha256": "c91566c7fbc20a1390a12f0ed2455a756429df555c9a59f12786c8c8612c888e",
+      "name": "UPRINT Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/uprint-gueliz/",
+        "en": "/en/business/uprint-gueliz/",
+        "ar": "/ar/aamal/uprint-gueliz/",
+        "es": "/es/negocios/uprint-gueliz/"
+      }
+    },
+    "yahya-creation": {
+      "asset": "/assets/profile-logos/yahya-creation.svg",
+      "source": "https://www.yahya-group.com/storage/36/yahya-logo-black.svg",
+      "page": "https://www.yahya-group.com/gallery",
+      "sha256": "27be81b756151f2e9e0f132d29b76da43e767b5e1651f00b9c845a4a992540c9",
+      "name": "Yahya Creation",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/yahya-creation/",
+        "en": "/en/art-and-culture/yahya-creation/",
+        "ar": "/ar/fann-wa-thaqafa/yahya-creation/",
+        "es": "/es/arte-y-cultura/yahya-creation/"
+      }
+    },
+    "zoneair-original-fitness": {
+      "asset": "/assets/profile-logos/zoneair-original-fitness.png",
+      "source": "https://zoneair.ma/wp-content/uploads/2025/04/logo-zoneair.png",
+      "page": "https://zoneair.ma/",
+      "sha256": "2d7fe27abecd41e9a1bef8f8e4af475d31e853701ff9b56076891c9514c7bcbb",
+      "name": "ZONEAIR Original Fitness",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/zoneair-original-fitness/",
+        "en": "/en/fitness-wellness/zoneair-original-fitness/",
+        "ar": "/ar/riyada-wa-rafah/zoneair-original-fitness/",
+        "es": "/es/deporte-bienestar/zoneair-original-fitness/"
+      }
+    },
+    "zine-o-zine-salon-spa-marrakech": {
+      "asset": "/assets/profile-logos/zine-o-zine-salon-spa-marrakech.svg",
+      "source": "https://zineozine.com/wp-content/themes/zineozine/assets/img/logo-dark.svg",
+      "page": "https://zineozine.com/",
+      "sha256": "a959602e79539ffcd487ec78a8a208a1b994416807e8de30ff0727eb6b1d8bf0",
+      "name": "Zine O'zine Salon & SPA Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/zine-o-zine-salon-spa-marrakech/",
+        "en": "/en/fitness-wellness/zine-o-zine-salon-spa-marrakech/",
+        "ar": "/ar/riyada-wa-rafah/zine-o-zine-salon-spa-marrakech/",
+        "es": "/es/deporte-bienestar/zine-o-zine-salon-spa-marrakech/"
+      }
+    },
+    "bmci-gueliz": {
+      "asset": "/assets/profile-logos/bmci-gueliz.png",
+      "source": "https://www.bmci.ma/wp-content/themes/bmci_new/img/logo-banque-xs.png",
+      "page": "https://www.bmci.ma/nos-agences/marrakech-gueliz/",
+      "sha256": "4c2e6263abdb69dafcb0f968e12ba53ac47a924e517110a064d35a456d4bf4e3",
+      "name": "BMCI Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/bmci-gueliz/",
+        "en": "/en/business/bmci-gueliz/",
+        "ar": "/ar/aamal/bmci-gueliz/",
+        "es": "/es/negocios/bmci-gueliz/"
+      }
+    },
+    "bmci-mohammed-v": {
+      "asset": "/assets/profile-logos/bmci-mohammed-v.png",
+      "source": "https://www.bmci.ma/wp-content/themes/bmci_new/img/logo-banque-xs.png",
+      "page": "https://www.bmci.ma/nos-agences/marrakech-mohamed-v/",
+      "sha256": "4c2e6263abdb69dafcb0f968e12ba53ac47a924e517110a064d35a456d4bf4e3",
+      "name": "BMCI Mohammed V",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/bmci-mohammed-v/",
+        "en": "/en/business/bmci-mohammed-v/",
+        "ar": "/ar/aamal/bmci-mohammed-v/",
+        "es": "/es/negocios/bmci-mohammed-v/"
+      }
+    },
+    "bmci-victor-hugo": {
+      "asset": "/assets/profile-logos/bmci-victor-hugo.png",
+      "source": "https://www.bmci.ma/wp-content/themes/bmci_new/img/logo-banque-xs.png",
+      "page": "https://www.bmci.ma/nos-agences/marrech-victor-hugo/",
+      "sha256": "4c2e6263abdb69dafcb0f968e12ba53ac47a924e517110a064d35a456d4bf4e3",
+      "name": "BMCI Victor Hugo",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/bmci-victor-hugo/",
+        "en": "/en/business/bmci-victor-hugo/",
+        "ar": "/ar/aamal/bmci-victor-hugo/",
+        "es": "/es/negocios/bmci-victor-hugo/"
+      }
+    },
+    "comptoir-darna": {
+      "asset": "/assets/profile-logos/comptoir-darna.png",
+      "source": "https://www.comptoirmarrakech.com/images/logocompt.png",
+      "page": "https://www.comptoirmarrakech.com/",
+      "sha256": "dea10300f249d31d617177b1c01a844da5874030a2b01d59adea77da29c76020",
+      "name": "Comptoir Darna",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/comptoir-darna/",
+        "en": "/en/nightlife/comptoir-darna/",
+        "ar": "/ar/sahar/comptoir-darna/",
+        "es": "/es/ocio-nocturno/comptoir-darna/"
+      }
+    },
+    "credit-agricole-mansour-dahbi": {
+      "asset": "/assets/profile-logos/credit-agricole-mansour-dahbi.png",
+      "source": "https://www.creditagricole.ma/themes/cam/logo.png",
+      "page": "https://www.creditagricole.ma/fr/trouvez-une-agence",
+      "sha256": "77cfd37004f3f8f4240c3e10d3b4a7472c523fb5f9fe6634d29cce90e039a49a",
+      "name": "Crédit Agricole Mansour Dahbi",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/credit-agricole-mansour-dahbi/",
+        "en": "/en/business/credit-agricole-mansour-dahbi/",
+        "ar": "/ar/aamal/credit-agricole-mansour-dahbi/",
+        "es": "/es/negocios/credit-agricole-mansour-dahbi/"
+      }
+    },
+    "hotel-almas": {
+      "asset": "/assets/profile-logos/hotel-almas.jpg",
+      "source": "https://rate.picscache.com/images/11230/upload/51c367669b957b9850598f95412e1e0c.jpg",
+      "page": "https://www.hotelalmasmarrakech.com/fr/",
+      "sha256": "b6cfe5087560e4dff8f4409fc0d8330104cfbf44a591af360d25b5ac063335fd",
+      "name": "Hôtel Almas",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-almas/",
+        "en": "/en/hotels/hotel-almas/",
+        "ar": "/ar/fanadiq/hotel-almas/",
+        "es": "/es/hoteles/hotel-almas/"
+      }
+    },
+    "hotel-es-saadi-marrakech": {
+      "asset": "/assets/profile-logos/hotel-es-saadi-marrakech.svg",
+      "source": "https://www.essaadi.com/wp-content/themes/EsSaadi/img/logo-essaadi.svg",
+      "page": "https://www.essaadi.com/hebergement-marrakech/hotel/",
+      "sha256": "1bd5c6c8837900b3036544a0b041a3c897da804b37734b9487558b4f938ab45e",
+      "name": "Hôtel Es Saadi Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-es-saadi-marrakech/",
+        "en": "/en/hotels/hotel-es-saadi-marrakech/",
+        "ar": "/ar/fanadiq/hotel-es-saadi-marrakech/",
+        "es": "/es/hoteles/hotel-es-saadi-marrakech/"
+      }
+    },
+    "laboratoire-biocentre": {
+      "asset": "/assets/profile-logos/laboratoire-biocentre.png",
+      "source": "https://www.laboratoire-marrakech.com/images/logo.png",
+      "page": "https://www.laboratoire-marrakech.com/",
+      "sha256": "8a4486d991b7c2f38a790cfc753af8a0a6b229e447b87dbcad46bfc339154c22",
+      "name": "Laboratoire Biocentre",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/laboratoire-biocentre/",
+        "en": "/en/health/laboratoire-biocentre/",
+        "ar": "/ar/sihha/laboratoire-biocentre/",
+        "es": "/es/salud/laboratoire-biocentre/"
+      }
+    },
+    "mong-thai-therapy": {
+      "asset": "/assets/profile-logos/mong-thai-therapy.png",
+      "source": "https://mongthai-marrakech.com/wp-content/uploads/2023/07/logo-mong-thai.png",
+      "page": "https://mongthai-marrakech.com/",
+      "sha256": "535e806220e53ec812a469bcf1c096932aacec33211898040387cc054575e650",
+      "name": "Mong Thai Therapy",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/mong-thai-therapy/",
+        "en": "/en/fitness-wellness/mong-thai-therapy/",
+        "ar": "/ar/riyada-wa-rafah/mong-thai-therapy/",
+        "es": "/es/deporte-bienestar/mong-thai-therapy/"
+      }
+    },
+    "musee-yves-saint-laurent-marrakech": {
+      "asset": "/assets/profile-logos/musee-yves-saint-laurent-marrakech.png",
+      "source": "https://www.museeyslmarrakech.com/wp-content/themes/myslmv2/images/Logo-Musee-Yves-Saint-Laurent-Marrakech-trans.png",
+      "page": "https://www.museeyslmarrakech.com/fr/",
+      "sha256": "05eeb36f751cea8a17db8f7279768b2f762b9f0b1b4270273d425792e79f68e4",
+      "name": "Musée Yves Saint Laurent Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/musee-yves-saint-laurent-marrakech/",
+        "en": "/en/art-and-culture/musee-yves-saint-laurent-marrakech/",
+        "ar": "/ar/fann-wa-thaqafa/musee-yves-saint-laurent-marrakech/",
+        "es": "/es/arte-y-cultura/musee-yves-saint-laurent-marrakech/"
+      }
+    },
+    "nola-by-ari": {
+      "asset": "/assets/profile-logos/nola-by-ari.png",
+      "source": "https://nolabyari.com/img/nola-logo.png",
+      "page": "https://nolabyari.com/",
+      "sha256": "7afc4a13c18c13f519d88b88d4946d2ae660ec82b79b24ed799ce32a75835bbf",
+      "name": "Nola by Ari",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/nola-by-ari/",
+        "en": "/en/restaurants/nola-by-ari/",
+        "ar": "/ar/mataem/nola-by-ari/",
+        "es": "/es/restaurantes/nola-by-ari/"
+      }
+    },
+    "palace-es-saadi-marrakech": {
+      "asset": "/assets/profile-logos/palace-es-saadi-marrakech.svg",
+      "source": "https://www.essaadi.com/wp-content/themes/EsSaadi/img/logo-essaadi.svg",
+      "page": "https://www.essaadi.com/hebergement-marrakech/palace/",
+      "sha256": "1bd5c6c8837900b3036544a0b041a3c897da804b37734b9487558b4f938ab45e",
+      "name": "Palace Es Saadi Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/palace-es-saadi-marrakech/",
+        "en": "/en/hotels/palace-es-saadi-marrakech/",
+        "ar": "/ar/fanadiq/palace-es-saadi-marrakech/",
+        "es": "/es/hoteles/palace-es-saadi-marrakech/"
+      }
+    },
+    "red-city-sushi": {
+      "asset": "/assets/profile-logos/red-city-sushi.png",
+      "source": "https://www.redcitysushi.com/logo.png",
+      "page": "https://www.redcitysushi.com/",
+      "sha256": "fb765c3f765f4474c3ffe1673c2ac6253cd0d176d2b7ccf5f92d7897eae23a41",
+      "name": "Red City Sushi",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/red-city-sushi/",
+        "en": "/en/restaurants/red-city-sushi/",
+        "ar": "/ar/mataem/red-city-sushi/",
+        "es": "/es/restaurantes/red-city-sushi/"
+      }
+    },
+    "starbucks-carre-eden": {
+      "asset": "/assets/profile-logos/starbucks-carre-eden.png",
+      "source": "https://dyn.mktgcdn.com/p/39E1XnY34m3nBZG3gaCmJ8MKld-HEw8CNVblQvvA6cA/width=500,height=500",
+      "page": "https://locations.starbucks.co.ma/fr/marrakech/carre-eden",
+      "sha256": "dfd1355e7637e26de70591b781a0a627c30a95df87130f023556e542fbc0e9c0",
+      "name": "Starbucks Carré Eden",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/starbucks-carre-eden/",
+        "en": "/en/cafes/starbucks-carre-eden/",
+        "ar": "/ar/maqahi/starbucks-carre-eden/",
+        "es": "/es/cafes/starbucks-carre-eden/"
+      }
+    },
+    "starbucks-gare-de-marrakech": {
+      "asset": "/assets/profile-logos/starbucks-gare-de-marrakech.png",
+      "source": "https://dyn.mktgcdn.com/p/39E1XnY34m3nBZG3gaCmJ8MKld-HEw8CNVblQvvA6cA/width=500,height=500",
+      "page": "https://locations.starbucks.co.ma/fr/marrakech/gare-de-marrakech",
+      "sha256": "dfd1355e7637e26de70591b781a0a627c30a95df87130f023556e542fbc0e9c0",
+      "name": "Starbucks Gare de Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/starbucks-gare-de-marrakech/",
+        "en": "/en/cafes/starbucks-gare-de-marrakech/",
+        "ar": "/ar/maqahi/starbucks-gare-de-marrakech/",
+        "es": "/es/cafes/starbucks-gare-de-marrakech/"
+      }
+    },
+    "vincini-bottier": {
+      "asset": "/assets/profile-logos/vincini-bottier.png",
+      "source": "https://www.vincinibottier.com/wp-content/uploads/2019/09/vincini.png",
+      "page": "https://www.vincinibottier.com/",
+      "sha256": "1e324af19a4b0bd6c81ceb9321148df734c758d85eed6bafae923f828b504c3e",
+      "name": "Vincini Bottier",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/vincini-bottier/",
+        "en": "/en/shopping/vincini-bottier/",
+        "ar": "/ar/tasawwoq/vincini-bottier/",
+        "es": "/es/compras/vincini-bottier/"
+      }
+    },
+    "zola-turkish-cuisine": {
+      "asset": "/assets/profile-logos/zola-turkish-cuisine.webp",
+      "source": "https://firebasestorage.googleapis.com/v0/b/qr-menu-w3145.firebasestorage.app/o/logos%2F1760137737302_qrmenulogo.webp?alt=media&token=deb3be9a-ede4-4802-bc43-3d5591366eeb",
+      "page": "https://menu.zolamarrakech.com/",
+      "sha256": "9c7f181b9cba1aaed84d7a4711cf0962831d933fe7dcf059a99fabfcd5214cf3",
+      "name": "Zola Turkish Cuisine",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/zola-turkish-cuisine/",
+        "en": "/en/restaurants/zola-turkish-cuisine/",
+        "ar": "/ar/mataem/zola-turkish-cuisine/",
+        "es": "/es/restaurantes/zola-turkish-cuisine/"
+      }
+    },
+    "2ciels-luxury-boutique-hotel-spa": {
+      "asset": "/assets/profile-logos/2ciels-luxury-boutique-hotel-spa.png",
+      "source": "https://2ciels.com/img/logo100.png",
+      "page": "https://2ciels.com/fr/",
+      "sha256": "6e0f98626380917913b7efbfe7df27bf1ea5f8bde87b562a6ada27deb4a9039c",
+      "name": "2Ciels Luxury Boutique Hotel & Spa",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/2ciels-luxury-boutique-hotel-spa/",
+        "en": "/en/hotels/2ciels-luxury-boutique-hotel-spa/",
+        "ar": "/ar/fanadiq/2ciels-luxury-boutique-hotel-spa/",
+        "es": "/es/hoteles/2ciels-luxury-boutique-hotel-spa/"
+      }
+    },
+    "bluesea-le-printemps": {
+      "asset": "/assets/profile-logos/bluesea-le-printemps.svg",
+      "source": "https://www.blueseahotels.com/content/imgs/brand/logo.svg",
+      "page": "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/",
+      "sha256": "082f78fa21be24885ee7c7c8980daf4b521863741b25df9a6bb314fa4cf869ff",
+      "name": "BLUESEA Le Printemps",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/bluesea-le-printemps/",
+        "en": "/en/hotels/bluesea-le-printemps/",
+        "ar": "/ar/fanadiq/bluesea-le-printemps/",
+        "es": "/es/hoteles/bluesea-le-printemps/"
+      }
+    },
+    "babouchka-marrakech": {
+      "asset": "/assets/profile-logos/babouchka-marrakech.svg",
+      "source": "https://framerusercontent.com/images/wsWEYFHsTtkiqbVsepDMUud0ZwU.svg",
+      "page": "https://babouchka-marrakech.com/en/",
+      "sha256": "d95b63491a74b9b33e65848931528fdf6f69a3a95406d9f8bdd8fdf1e88ab5f4",
+      "name": "Babouchka Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/babouchka-marrakech/",
+        "en": "/en/nightlife/babouchka-marrakech/",
+        "ar": "/ar/sahar/babouchka-marrakech/",
+        "es": "/es/ocio-nocturno/babouchka-marrakech/"
+      }
+    },
+    "bouquets-et-fleurs": {
+      "asset": "/assets/profile-logos/bouquets-et-fleurs.png",
+      "source": "https://bouquetsetfleurs.ma/images/uploads/2018/03/logo-header-mobile.png",
+      "page": "https://bouquetsetfleurs.ma/",
+      "sha256": "56f7a6c273b1e33cd486da0fcbd18031ac29d7f9e3ff618ec6d05a1fef3c1814",
+      "name": "Bouquets et Fleurs",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/bouquets-et-fleurs/",
+        "en": "/en/shopping/bouquets-et-fleurs/",
+        "ar": "/ar/tasawwoq/bouquets-et-fleurs/",
+        "es": "/es/compras/bouquets-et-fleurs/"
+      }
+    },
+    "buddha-bar-marrakech": {
+      "asset": "/assets/profile-logos/buddha-bar-marrakech.svg",
+      "source": "https://www.buddhabar.com/wp-content/themes/buddha-bar-v2/assets/logo_default.svg",
+      "page": "https://www.buddhabar.com/en/restaurants/buddha-bar-marrakech/",
+      "sha256": "9ba951555353d88c1414395d0a3b40056c522d2ddc23d52983c4c4dac93a50b9",
+      "name": "Buddha-Bar Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/buddha-bar-marrakech/",
+        "en": "/en/nightlife/buddha-bar-marrakech/",
+        "ar": "/ar/sahar/buddha-bar-marrakech/",
+        "es": "/es/ocio-nocturno/buddha-bar-marrakech/"
+      }
+    },
+    "cafe-de-la-gare-marrakech": {
+      "asset": "/assets/profile-logos/cafe-de-la-gare-marrakech.png",
+      "source": "https://cafedelagaremarrakech.com/wp-content/uploads/2025/12/LOGO-CDLG-noir-1.png",
+      "page": "https://cafedelagaremarrakech.com/",
+      "sha256": "d803fa71f8f0c6d4346eee1902dc380bc057a63375f3b5282d9ccb914d046182",
+      "name": "Café de la Gare Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/cafe-de-la-gare-marrakech/",
+        "en": "/en/cafes/cafe-de-la-gare-marrakech/",
+        "ar": "/ar/maqahi/cafe-de-la-gare-marrakech/",
+        "es": "/es/cafes/cafe-de-la-gare-marrakech/"
+      }
+    },
+    "institut-francais-de-marrakech": {
+      "asset": "/assets/profile-logos/institut-francais-de-marrakech.png",
+      "source": "https://if-maroc.org/marrakech/wp-content/uploads/sites/16/2022/11/cropped-IF_Marrakech_Logo.png",
+      "page": "https://if-maroc.org/marrakech/",
+      "sha256": "359f848e78ca8a55eb023e3bbbe95713a26144fe1d8083d25035adcc0f2f231f",
+      "name": "Institut français de Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/institut-francais-de-marrakech/",
+        "en": "/en/art-and-culture/institut-francais-de-marrakech/",
+        "ar": "/ar/fann-wa-thaqafa/institut-francais-de-marrakech/",
+        "es": "/es/arte-y-cultura/institut-francais-de-marrakech/"
+      }
+    },
+    "kenzi-rose-garden": {
+      "asset": "/assets/profile-logos/kenzi-rose-garden.png",
+      "source": "https://image-tc.galaxy.tf/wipng-56rcn95gh3p4rvxp9h23vgctd/kenzi-rose-garden-logoblack.png",
+      "page": "https://www.kenzi-hotels.com/kenzi-rose-garden/",
+      "sha256": "81064cb5bd5c14de6982e003bd0fad4cacaeb64efd8cd1763e1c7fb6a71600af",
+      "name": "Kenzi Rose Garden",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/kenzi-rose-garden/",
+        "en": "/en/hotels/kenzi-rose-garden/",
+        "ar": "/ar/fanadiq/kenzi-rose-garden/",
+        "es": "/es/hoteles/kenzi-rose-garden/"
+      }
+    },
+    "king-jouet-carre-eden": {
+      "asset": "/assets/profile-logos/king-jouet-carre-eden.png",
+      "source": "https://king-jouet.ma/wp-content/uploads/2020/12/logo-2019.png",
+      "page": "https://king-jouet.ma/nosmagasins/",
+      "sha256": "63e7854ab595f351bf75b5e4b9afcc1c093579abeca15c298c9787ee0496fd5a",
+      "name": "King Jouet Carré Eden",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/king-jouet-carre-eden/",
+        "en": "/en/shopping/king-jouet-carre-eden/",
+        "ar": "/ar/tasawwoq/king-jouet-carre-eden/",
+        "es": "/es/compras/king-jouet-carre-eden/"
+      }
+    },
+    "la-cuisine-de-mona": {
+      "asset": "/assets/profile-logos/la-cuisine-de-mona.webp",
+      "source": "https://www.lacuisinedemona.com/img/logo-250.webp",
+      "page": "https://www.lacuisinedemona.com/",
+      "sha256": "1195f54d0614075ad1b7b228b248071b0b330a490a4a683f999365ca9d56ce35",
+      "name": "La Cuisine de Mona",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/la-cuisine-de-mona/",
+        "en": "/en/restaurants/la-cuisine-de-mona/",
+        "ar": "/ar/mataem/la-cuisine-de-mona/",
+        "es": "/es/restaurantes/la-cuisine-de-mona/"
+      }
+    },
+    "le-palace-marrakech": {
+      "asset": "/assets/profile-logos/le-palace-marrakech.png",
+      "source": "https://le-palacemarrakech.com/logo/palace-logo-gold.png",
+      "page": "https://le-palacemarrakech.com/",
+      "sha256": "7a3b728e0dc4ec3fac545b36a7dbc6c432e1a1675862c0d406008e5f7f69d802",
+      "name": "Le Palace Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/le-palace-marrakech/",
+        "en": "/en/nightlife/le-palace-marrakech/",
+        "ar": "/ar/sahar/le-palace-marrakech/",
+        "es": "/es/ocio-nocturno/le-palace-marrakech/"
+      }
+    },
+    "longue-vie-hotels-marrakech": {
+      "asset": "/assets/profile-logos/longue-vie-hotels-marrakech.svg",
+      "source": "https://longueviehotels.com/wp-content/uploads/2025/01/logo_longue-vie-final-dark-background.svg",
+      "page": "https://longueviehotels.com/fr/home-fr",
+      "sha256": "109ef7a9469e789bc9a3288b387f29afc39f2b73c182a15cd508476c2413b597",
+      "name": "Longue Vie Hotels Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/longue-vie-hotels-marrakech/",
+        "en": "/en/hotels/longue-vie-hotels-marrakech/",
+        "ar": "/ar/fanadiq/longue-vie-hotels-marrakech/",
+        "es": "/es/hoteles/longue-vie-hotels-marrakech/"
+      }
+    },
+    "oliveri-carre-eden": {
+      "asset": "/assets/profile-logos/oliveri-carre-eden.png",
+      "source": "https://oliveri.ma/wp-content/uploads/2025/08/logo.png",
+      "page": "https://oliveri.ma/",
+      "sha256": "00c03b53e804576a661e9cf03e89b97effd9563da9c2f475ce5e3e316590f296",
+      "name": "Oliveri Carré Eden",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/oliveri-carre-eden/",
+        "en": "/en/cafes/oliveri-carre-eden/",
+        "ar": "/ar/maqahi/oliveri-carre-eden/",
+        "es": "/es/cafes/oliveri-carre-eden/"
+      }
+    },
+    "patron-de-la-mer-marrakech": {
+      "asset": "/assets/profile-logos/patron-de-la-mer-marrakech.png",
+      "source": "https://patrondelamer.com/wp-content/uploads/2023/12/patron-de-la-mer-logo.png",
+      "page": "https://patrondelamer.com/",
+      "sha256": "ba00365dc2b2a3fae97e622e43493207c0f3f09bb659e48cca468fad67a42db8",
+      "name": "Patrón de la Mer Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/patron-de-la-mer-marrakech/",
+        "en": "/en/restaurants/patron-de-la-mer-marrakech/",
+        "ar": "/ar/mataem/patron-de-la-mer-marrakech/",
+        "es": "/es/restaurantes/patron-de-la-mer-marrakech/"
+      }
+    },
+    "polyclinique-les-narcisses": {
+      "asset": "/assets/profile-logos/polyclinique-les-narcisses.svg",
+      "source": "https://www.polycliniquelesnarcisses.com/uploads/2024/10/Untitled-design.svg",
+      "page": "https://www.polycliniquelesnarcisses.com/",
+      "sha256": "1ee5608e9413bf4ee33bb09535d1725244a46fe5bcbd76f3f60e849498644565",
+      "name": "Polyclinique Les Narcisses",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/polyclinique-les-narcisses/",
+        "en": "/en/health/polyclinique-les-narcisses/",
+        "ar": "/ar/sihha/polyclinique-les-narcisses/",
+        "es": "/es/salud/polyclinique-les-narcisses/"
+      }
+    },
+    "savoy-le-grand-hotel-marrakech": {
+      "asset": "/assets/profile-logos/savoy-le-grand-hotel-marrakech.svg",
+      "source": "https://image-tc.galaxy.tf/wisvg-8jrqsmi8z74uc498p0pivu740/pickalbatros-logos-savoy-le-grand-resort.svg",
+      "page": "https://www.pickalbatros.com/savoy-le-grand-hotel-marrakech",
+      "sha256": "46f4d3e315bc5bf01194c52edb2a641d4b7ac8cef52f2dfef00382e556065b64",
+      "name": "Savoy Le Grand Hotel Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/savoy-le-grand-hotel-marrakech/",
+        "en": "/en/hotels/savoy-le-grand-hotel-marrakech/",
+        "ar": "/ar/fanadiq/savoy-le-grand-hotel-marrakech/",
+        "es": "/es/hoteles/savoy-le-grand-hotel-marrakech/"
+      }
+    },
+    "secret-room-marrakech": {
+      "asset": "/assets/profile-logos/secret-room-marrakech.png",
+      "source": "https://secretroommarrakech.com/wp-content/uploads/2026/04/logo-1.png",
+      "page": "https://secretroommarrakech.com/",
+      "sha256": "e106b40992fcfa9dc5343c5d336974a317dd065291500234787e1eb4f76684e5",
+      "name": "Secret Room Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/secret-room-marrakech/",
+        "en": "/en/nightlife/secret-room-marrakech/",
+        "ar": "/ar/sahar/secret-room-marrakech/",
+        "es": "/es/ocio-nocturno/secret-room-marrakech/"
+      }
+    },
+    "nobu-restaurant-marrakech": {
+      "asset": "/assets/profile-logos/nobu-restaurant-marrakech.svg",
+      "source": "https://www.noburestaurants.com/themes/nobu/images/nobuLogo.svg",
+      "page": "https://www.noburestaurants.com/nobu-marrakech/home",
+      "sha256": "f01555a874d93454b84f379083ba1db348cbfea55119bfef5ef413e512d6e36f",
+      "name": "Nobu Restaurant Marrakech",
+      "provenance": "Original gold Nobu wordmark in official restaurant header; exact source URL resolved from page base href; visually verified on white.",
+      "routes": {
+        "fr": "/restaurants/nobu-restaurant-marrakech/",
+        "en": "/en/restaurants/nobu-restaurant-marrakech/",
+        "ar": "/ar/mataem/nobu-restaurant-marrakech/",
+        "es": "/es/restaurantes/nobu-restaurant-marrakech/"
+      }
+    },
+    "cabinet-dentaire-dr-hafca-moqadem": {
+      "asset": "/assets/profile-logos/cabinet-dentaire-dr-hafca-moqadem.webp",
+      "source": "https://esthetiquedentairemarrakech.com/assets/media/moqadem-dental-clinic-logo.webp",
+      "page": "https://esthetiquedentairemarrakech.com/",
+      "sha256": "11b0ffae72872d4b93057838cf4f8069411115fa042e30df64a457cc05b0486f",
+      "name": "Cabinet dentaire Dr Hafça Moqadem",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/cabinet-dentaire-dr-hafca-moqadem/",
+        "en": "/en/health/cabinet-dentaire-dr-hafca-moqadem/",
+        "ar": "/ar/sihha/cabinet-dentaire-dr-hafca-moqadem/",
+        "es": "/es/salud/cabinet-dentaire-dr-hafca-moqadem/"
+      }
+    },
+    "clinique-plaza-marrakech": {
+      "asset": "/assets/profile-logos/clinique-plaza-marrakech.png",
+      "source": "https://www.clinique-plaza-marrakech.com/wp-content/uploads/2022/07/logo-new-plaza-with-icon.png",
+      "page": "https://www.clinique-plaza-marrakech.com/",
+      "sha256": "95dccc9905e58cf436616775706b4db71fd461ba315b6615478b1875ea58713f",
+      "name": "Clinique Plaza Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/clinique-plaza-marrakech/",
+        "en": "/en/health/clinique-plaza-marrakech/",
+        "ar": "/ar/sihha/clinique-plaza-marrakech/",
+        "es": "/es/salud/clinique-plaza-marrakech/"
+      }
+    },
+    "dr-solution-clinic": {
+      "asset": "/assets/profile-logos/dr-solution-clinic.webp",
+      "source": "https://drsolutionclinic.com/wp-content/uploads/2026/07/dsc_logo.webp",
+      "page": "https://drsolutionclinic.com/",
+      "sha256": "bd5532482bed6f2381b427b1c15eeb10304f5fe05319fe1cc309bcda120339d6",
+      "name": "Dr Solution Clinic",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/dr-solution-clinic/",
+        "en": "/en/health/dr-solution-clinic/",
+        "ar": "/ar/sihha/dr-solution-clinic/",
+        "es": "/es/salud/dr-solution-clinic/"
+      }
+    },
+    "globalcash-gueliz": {
+      "asset": "/assets/profile-logos/globalcash-gueliz.png",
+      "source": "https://www.globalcash.ma/images/logo.png",
+      "page": "https://www.globalcash.ma/",
+      "sha256": "7200a66d917ba3916a76d78c62a9e70bbc94c42c2015283a8e84ea00b70157f5",
+      "name": "GlobalCash Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/globalcash-gueliz/",
+        "en": "/en/business/globalcash-gueliz/",
+        "ar": "/ar/aamal/globalcash-gueliz/",
+        "es": "/es/negocios/globalcash-gueliz/"
+      }
+    },
+    "hotel-el-andalous-lounge-spa": {
+      "asset": "/assets/profile-logos/hotel-el-andalous-lounge-spa.png",
+      "source": "https://www.elandalous-marrakech.com/wp-content/uploads/2017/08/logo_hotel_el_andalous.png",
+      "page": "https://www.elandalous-marrakech.com/",
+      "sha256": "5eee33e861eb0ec32b879d799c2e29c600f2707ee8ff415623f166877e365711",
+      "name": "Hôtel El Andalous Lounge & Spa",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-el-andalous-lounge-spa/",
+        "en": "/en/hotels/hotel-el-andalous-lounge-spa/",
+        "ar": "/ar/fanadiq/hotel-el-andalous-lounge-spa/",
+        "es": "/es/hoteles/hotel-el-andalous-lounge-spa/"
+      }
+    },
+    "hotel-meriem": {
+      "asset": "/assets/profile-logos/hotel-meriem.png",
+      "source": "https://www.hotelmeriem-marrakech.com/templates/cadenas/smart/images/fotos_hotels/HMERIEM/logos/logo.png",
+      "page": "https://www.hotelmeriem-marrakech.com/EN/hotel.html",
+      "sha256": "31cc91ce7f177fb10bf336b83537b20c7d7ae8152ebed2b88aaa09119584b493",
+      "name": "Hôtel Meriem",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/hotel-meriem/",
+        "en": "/en/hotels/hotel-meriem/",
+        "ar": "/ar/fanadiq/hotel-meriem/",
+        "es": "/es/hoteles/hotel-meriem/"
+      }
+    },
+    "le-meridien-nfis-marrakech": {
+      "asset": "/assets/profile-logos/le-meridien-nfis-marrakech.png",
+      "source": "https://cache.marriott.com/content/dam/marriott-digital/md/global-property-shared/en_us/logo/assets/md_logo_L.png",
+      "page": "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/",
+      "sha256": "3a45ca1f70180f2fce18c08766dfa9931fc0a7c989873f40f393bd9b91aae81b",
+      "name": "Le Méridien N’Fis Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/le-meridien-nfis-marrakech/",
+        "en": "/en/hotels/le-meridien-nfis-marrakech/",
+        "ar": "/ar/fanadiq/le-meridien-nfis-marrakech/",
+        "es": "/es/hoteles/le-meridien-nfis-marrakech/"
+      }
+    },
+    "leopard-marrakech": {
+      "asset": "/assets/profile-logos/leopard-marrakech.webp",
+      "source": "https://leopardmarrakech.com/wp-content/uploads/2025/09/leopard_marrakech_logo.webp",
+      "page": "https://leopardmarrakech.com/",
+      "sha256": "191de99172c365858e518d347ef93de86945f450f6ce9ac871dfd0ae01e61472",
+      "name": "Leopard Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/leopard-marrakech/",
+        "en": "/en/nightlife/leopard-marrakech/",
+        "ar": "/ar/sahar/leopard-marrakech/",
+        "es": "/es/ocio-nocturno/leopard-marrakech/"
+      }
+    },
+    "maures-eyewear-majorelle": {
+      "asset": "/assets/profile-logos/maures-eyewear-majorelle.png",
+      "source": "https://maureseyewear.com/wp-content/uploads/2026/03/cropped-cropped-maures-logo-1.png",
+      "page": "https://maureseyewear.com/points-de-vente/",
+      "sha256": "f3047e16d42d6bf15a9f0a99c7265b16aee7fbb6ed1efe8130e16f2ffa8b7975",
+      "name": "MAURES Eyewear Majorelle",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/maures-eyewear-majorelle/",
+        "en": "/en/health/maures-eyewear-majorelle/",
+        "ar": "/ar/sihha/maures-eyewear-majorelle/",
+        "es": "/es/salud/maures-eyewear-majorelle/"
+      }
+    },
+    "malak-emeraude": {
+      "asset": "/assets/profile-logos/malak-emeraude.png",
+      "source": "https://www.malakemeraude.com/wp-content/uploads/2017/09/malak-emraude.png",
+      "page": "https://www.malakemeraude.com/",
+      "sha256": "127638f2ad1b0dcc29bf360f15dad9aab11e5ee6644b57af07d399e48a2869e2",
+      "name": "Malak Émeraude",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/malak-emeraude/",
+        "en": "/en/nightlife/malak-emeraude/",
+        "ar": "/ar/sahar/malak-emeraude/",
+        "es": "/es/ocio-nocturno/malak-emeraude/"
+      }
+    },
+    "noto-marrakech": {
+      "asset": "/assets/profile-logos/noto-marrakech.webp",
+      "source": "https://noto-marrakech.com/wp-content/uploads/2026/12/Logo-Noto.webp",
+      "page": "https://www.noto-marrakech.com/",
+      "sha256": "935f116d26c9e92296a5b612b726c9f396c8dbaa4da62a3d8ecab605f97e519c",
+      "name": "Noto Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/noto-marrakech/",
+        "en": "/en/restaurants/noto-marrakech/",
+        "ar": "/ar/mataem/noto-marrakech/",
+        "es": "/es/restaurantes/noto-marrakech/"
+      }
+    },
+    "ritzi-marrakech": {
+      "asset": "/assets/profile-logos/ritzi-marrakech.png",
+      "source": "https://www.ritzi-marrakech.com/wp-content/uploads/2024/03/Ritzi-Logo-Marrakech.png",
+      "page": "https://www.ritzi-marrakech.com/",
+      "sha256": "732ae213a2dd123f989e795e772a113503652db792c179c22fe42d8c0546fd25",
+      "name": "Ritzi Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/ritzi-marrakech/",
+        "en": "/en/nightlife/ritzi-marrakech/",
+        "ar": "/ar/sahar/ritzi-marrakech/",
+        "es": "/es/ocio-nocturno/ritzi-marrakech/"
+      }
+    },
+    "royal-tennis-club-de-marrakech": {
+      "asset": "/assets/profile-logos/royal-tennis-club-de-marrakech.png",
+      "source": "https://grandprixhassan2.com/wp-content/uploads/2024/03/Logo-40e-GPH2-Blue-H-1.png",
+      "page": "https://grandprixhassan2.com/contact/",
+      "sha256": "4e1c44ebb177abe5fcaa30fc3b861e363a3b06299a4e95fe43145298c733f9e0",
+      "name": "Royal Tennis Club de Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/royal-tennis-club-de-marrakech/",
+        "en": "/en/fitness-wellness/royal-tennis-club-de-marrakech/",
+        "ar": "/ar/riyada-wa-rafah/royal-tennis-club-de-marrakech/",
+        "es": "/es/deporte-bienestar/royal-tennis-club-de-marrakech/"
+      }
+    },
+    "safe-bag-box-gueliz": {
+      "asset": "/assets/profile-logos/safe-bag-box-gueliz.webp",
+      "source": "https://safebagbox.com/wp-content/themes/safebagbox/assets/img/luggage-storage-marrakech-safe-bag-box-logo-178x240.webp",
+      "page": "https://safebagbox.com/fr/consigne-bagages-marrakech-gueliz/",
+      "sha256": "84a811d81ee500860f7d74e88b1bc334c537ce8f356917d730efca5db991d2d1",
+      "name": "Safe Bag Box Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/safe-bag-box-gueliz/",
+        "en": "/en/business/safe-bag-box-gueliz/",
+        "ar": "/ar/aamal/safe-bag-box-gueliz/",
+        "es": "/es/negocios/safe-bag-box-gueliz/"
+      }
+    },
+    "the-mix-marrakech": {
+      "asset": "/assets/profile-logos/the-mix-marrakech.png",
+      "source": "https://www.mixmarrakech.com/wp-content/uploads/2025/05/themix-logo-light.png",
+      "page": "https://www.mixmarrakech.com/",
+      "sha256": "1942f16ba6ac18d5b41169dfb7b2d0f16f08dc33cf35611ef2effc599b1edf37",
+      "name": "The Mix Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/the-mix-marrakech/",
+        "en": "/en/nightlife/the-mix-marrakech/",
+        "ar": "/ar/sahar/the-mix-marrakech/",
+        "es": "/es/ocio-nocturno/the-mix-marrakech/"
+      }
+    },
+    "the-white-factory-abdelkrim-el-khattabi": {
+      "asset": "/assets/profile-logos/the-white-factory-abdelkrim-el-khattabi.png",
+      "source": "https://the-white-factory.com/wp-content/uploads/2022/06/the-white-factory-logo-154x100.png",
+      "page": "https://the-white-factory.com/",
+      "sha256": "4c414170a9279fd41fc5a5d97a327c7eca1d66ea312f6f5a95cb8d9661c8fdfc",
+      "name": "The White Factory Abdelkrim El Khattabi",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/the-white-factory-abdelkrim-el-khattabi/",
+        "en": "/en/business/the-white-factory-abdelkrim-el-khattabi/",
+        "ar": "/ar/aamal/the-white-factory-abdelkrim-el-khattabi/",
+        "es": "/es/negocios/the-white-factory-abdelkrim-el-khattabi/"
+      }
+    },
+    "the-white-factory-moulay-rachid": {
+      "asset": "/assets/profile-logos/the-white-factory-moulay-rachid.png",
+      "source": "https://the-white-factory.com/wp-content/uploads/2022/06/the-white-factory-logo-154x100.png",
+      "page": "https://the-white-factory.com/",
+      "sha256": "4c414170a9279fd41fc5a5d97a327c7eca1d66ea312f6f5a95cb8d9661c8fdfc",
+      "name": "The White Factory Moulay Rachid",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/the-white-factory-moulay-rachid/",
+        "en": "/en/business/the-white-factory-moulay-rachid/",
+        "ar": "/ar/aamal/the-white-factory-moulay-rachid/",
+        "es": "/es/negocios/the-white-factory-moulay-rachid/"
+      }
+    },
+    "villa-chakamani": {
+      "asset": "/assets/profile-logos/villa-chakamani.svg",
+      "source": "https://www.villachakamani.com/wp-content/uploads/2025/12/Logo-villa-chakamani-marrakech.svg",
+      "page": "https://www.villachakamani.com/",
+      "sha256": "10e09e7e31b56e8f3ffae01b37ea0cb7b77e69c6076c5eb9b7c10fe079775f0b",
+      "name": "Villa Chakamani",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/villa-chakamani/",
+        "en": "/en/nightlife/villa-chakamani/",
+        "ar": "/ar/sahar/villa-chakamani/",
+        "es": "/es/ocio-nocturno/villa-chakamani/"
+      }
+    },
+    "vita-nova-marrakech": {
+      "asset": "/assets/profile-logos/vita-nova-marrakech.png",
+      "source": "https://www.vita-nova.ma/images/logo.png",
+      "page": "https://www.vita-nova.ma/",
+      "sha256": "767a7f59d0f54868e6d48a5a4fe3eb146ab8bdd8a85a83b7ffdab7f2d49646d5",
+      "name": "Vita Nova Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/vita-nova-marrakech/",
+        "en": "/en/restaurants/vita-nova-marrakech/",
+        "ar": "/ar/mataem/vita-nova-marrakech/",
+        "es": "/es/restaurantes/vita-nova-marrakech/"
+      }
+    },
+    "ikoya-marrakech": {
+      "asset": "/assets/profile-logos/ikoya-marrakech.png",
+      "source": "https://ikoyamarrakech.com/wp-content/uploads/2024/09/cropped-ikoya-logo.png",
+      "page": "https://ikoyamarrakech.com/",
+      "sha256": "70f8953a581b3fdbb4c29c6ebbf9c42681f2ec2b7d0499df330050d6213d3b04",
+      "name": "iKôya Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sortir/ikoya-marrakech/",
+        "en": "/en/nightlife/ikoya-marrakech/",
+        "ar": "/ar/sahar/ikoya-marrakech/",
+        "es": "/es/ocio-nocturno/ikoya-marrakech/"
+      }
+    },
+    "33-rue-majorelle": {
+      "asset": "/assets/profile-logos/33-rue-majorelle.png",
+      "source": "https://33ruemajorelle.com/cdn/shop/files/Asset_2_946x.png?v=1613682367",
+      "page": "https://33ruemajorelle.com/",
+      "sha256": "1704ba661aef41ad85a7420c6628917824c8bf95c6e8d5ad4db7edce787a2485",
+      "name": "33 Rue Majorelle",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/33-rue-majorelle/",
+        "en": "/en/shopping/33-rue-majorelle/",
+        "ar": "/ar/tasawwoq/33-rue-majorelle/",
+        "es": "/es/compras/33-rue-majorelle/"
+      }
+    },
+    "cabinet-dentaire-dr-assma-elmoutawakil": {
+      "asset": "/assets/profile-logos/cabinet-dentaire-dr-assma-elmoutawakil.webp",
+      "source": "https://assmadentalclinic.com/wp-content/uploads/2026/01/LOGO-400200.001.png.webp",
+      "page": "https://assmadentalclinic.com/",
+      "sha256": "4e4b0209814e0d1ba8221141f6d215fa0181046d9174430a84889a0d503c287c",
+      "name": "Cabinet dentaire Dr Assma Elmoutawakil",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/cabinet-dentaire-dr-assma-elmoutawakil/",
+        "en": "/en/health/cabinet-dentaire-dr-assma-elmoutawakil/",
+        "ar": "/ar/sihha/cabinet-dentaire-dr-assma-elmoutawakil/",
+        "es": "/es/salud/cabinet-dentaire-dr-assma-elmoutawakil/"
+      }
+    },
+    "cabinet-dentaire-dr-meriem-aboud": {
+      "asset": "/assets/profile-logos/cabinet-dentaire-dr-meriem-aboud.png",
+      "source": "https://drmeriemaboud.com/wp-content/uploads/2021/09/logo-float.png",
+      "page": "https://drmeriemaboud.com/",
+      "sha256": "97a3ab2827e38a1a739f91f698ee91c225f2285d899db0be3b38637c7e7733ab",
+      "name": "Cabinet dentaire Dr Meriem Aboud",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/cabinet-dentaire-dr-meriem-aboud/",
+        "en": "/en/health/cabinet-dentaire-dr-meriem-aboud/",
+        "ar": "/ar/sihha/cabinet-dentaire-dr-meriem-aboud/",
+        "es": "/es/salud/cabinet-dentaire-dr-meriem-aboud/"
+      }
+    },
+    "cabinet-dentaire-dr-nada-saadalbichr": {
+      "asset": "/assets/profile-logos/cabinet-dentaire-dr-nada-saadalbichr.webp",
+      "source": "https://www.dentistamarrakech.com/__l5e/assets-v1/7023163a-db07-4d0f-ba61-f8af18e3ed43/logo-complet-cadre.webp",
+      "page": "https://www.dentistamarrakech.com/",
+      "sha256": "b803fa373c1f87f39ce42c21b4b698a4b41690d22b1b0b3e09021926b0648b5f",
+      "name": "Cabinet dentaire Dr Nada Saadalbichr",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/cabinet-dentaire-dr-nada-saadalbichr/",
+        "en": "/en/health/cabinet-dentaire-dr-nada-saadalbichr/",
+        "ar": "/ar/sihha/cabinet-dentaire-dr-nada-saadalbichr/",
+        "es": "/es/salud/cabinet-dentaire-dr-nada-saadalbichr/"
+      }
+    },
+    "chocolathe": {
+      "asset": "/assets/profile-logos/chocolathe.png",
+      "source": "https://chocolathe.ma/assets/logo-chocolathe.png?v=3",
+      "page": "https://chocolathe.ma/",
+      "sha256": "bc81064458cca9a918967ab591f0a687043cff0ffdfc5fd7095b28ea81759c1a",
+      "name": "Chocolathé",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/chocolathe/",
+        "en": "/en/cafes/chocolathe/",
+        "ar": "/ar/maqahi/chocolathe/",
+        "es": "/es/cafes/chocolathe/"
+      }
+    },
+    "dai-marrakech": {
+      "asset": "/assets/profile-logos/dai-marrakech.svg",
+      "source": "https://www.dairestaurants.com/img/brand/dai-logo.03134cc11c.svg",
+      "page": "https://www.dairestaurants.com/",
+      "sha256": "03134cc11c38c183fedeef23bee22fdcbd533f3e7add60bc7b3f5151ba99bc87",
+      "name": "DAI Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/dai-marrakech/",
+        "en": "/en/restaurants/dai-marrakech/",
+        "ar": "/ar/mataem/dai-marrakech/",
+        "es": "/es/restaurantes/dai-marrakech/"
+      }
+    },
+    "elevate-cycle": {
+      "asset": "/assets/profile-logos/elevate-cycle.png",
+      "source": "https://static.wixstatic.com/media/e524f1_89b3ca97d0f1420ea95ab5d26e71dbe6~mv2.png/v1/fill/w_64,h_64,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logos%20elevate%20(dragged)%20copy.png",
+      "page": "https://www.elevate-cycle.com/",
+      "sha256": "1c349a74e9f2f4e3578fa2312b17a06b900208f24eec4ae0448cb1d988d08d3f",
+      "name": "Elevate Cycle",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/elevate-cycle/",
+        "en": "/en/fitness-wellness/elevate-cycle/",
+        "ar": "/ar/riyada-wa-rafah/elevate-cycle/",
+        "es": "/es/deporte-bienestar/elevate-cycle/"
+      }
+    },
+    "fitlab-marrakech": {
+      "asset": "/assets/profile-logos/fitlab-marrakech.png",
+      "source": "https://fitlab.ma/wp-content/uploads/2024/06/logo-fitlab.png",
+      "page": "https://fitlab.ma/",
+      "sha256": "a7235601a3bec57891b49aff63fcd9497eb8a39b08563842be8ba4bc34d1dde9",
+      "name": "FITLAB Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/fitlab-marrakech/",
+        "en": "/en/fitness-wellness/fitlab-marrakech/",
+        "ar": "/ar/riyada-wa-rafah/fitlab-marrakech/",
+        "es": "/es/deporte-bienestar/fitlab-marrakech/"
+      }
+    },
+    "flou-by-shadia-gueliz": {
+      "asset": "/assets/profile-logos/flou-by-shadia-gueliz.png",
+      "source": "https://www.floubyshadia.ma/images/cercle-flou.png",
+      "page": "https://www.floubyshadia.ma/boutiques/marrakech-gueliz/",
+      "sha256": "2f1cf5aaac77f815024b4e627ead3195a0b41161c1a0e076967474cb815bb053",
+      "name": "Flou by Shadia Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/flou-by-shadia-gueliz/",
+        "en": "/en/shopping/flou-by-shadia-gueliz/",
+        "ar": "/ar/tasawwoq/flou-by-shadia-gueliz/",
+        "es": "/es/compras/flou-by-shadia-gueliz/"
+      }
+    },
+    "hba-studio": {
+      "asset": "/assets/profile-logos/hba-studio.svg",
+      "source": "https://hbastudio.ma/img/logo.svg",
+      "page": "https://hbastudio.ma/",
+      "sha256": "7912826d1e28e57e230d46385192866f6472fc5bf35b6d88c4ca3f268ce0fe4c",
+      "name": "HBA Studio",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/hba-studio/",
+        "en": "/en/business/hba-studio/",
+        "ar": "/ar/aamal/hba-studio/",
+        "es": "/es/negocios/hba-studio/"
+      }
+    },
+    "hamza-optic-gueliz": {
+      "asset": "/assets/profile-logos/hamza-optic-gueliz.png",
+      "source": "https://opticienmarrakech.com/wp-content/uploads/2026/05/logo-png.png",
+      "page": "https://opticienmarrakech.com/contacts/",
+      "sha256": "9e7378d769627297764b15aeff90cb05d90145bfb2f968b885dc91197a112ec0",
+      "name": "Hamza Optic Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/hamza-optic-gueliz/",
+        "en": "/en/health/hamza-optic-gueliz/",
+        "ar": "/ar/sihha/hamza-optic-gueliz/",
+        "es": "/es/salud/hamza-optic-gueliz/"
+      }
+    },
+    "la-rotonde-marrakech": {
+      "asset": "/assets/profile-logos/la-rotonde-marrakech.png",
+      "source": "https://www.brasserielarotondemarrakech.com/assets/la-rotonde-logo.png",
+      "page": "https://www.brasserielarotondemarrakech.com/",
+      "sha256": "7f8f72349a53e2e1106c2edb349b999a06db07fd5745150967ae94273f7a5c56",
+      "name": "La Rotonde Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/la-rotonde-marrakech/",
+        "en": "/en/restaurants/la-rotonde-marrakech/",
+        "ar": "/ar/mataem/la-rotonde-marrakech/",
+        "es": "/es/restaurantes/la-rotonde-marrakech/"
+      }
+    },
+    "laboratoire-al-majd": {
+      "asset": "/assets/profile-logos/laboratoire-al-majd.png",
+      "source": "https://laboratoire-marrakech-almajd.com/photo/logod.png",
+      "page": "https://laboratoire-marrakech-almajd.com/",
+      "sha256": "3327f2d63ad4979eaccad80825fc3ea61bb1eda98c6a20ef78b93f88dd3e81b0",
+      "name": "Laboratoire Al Majd",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sante/laboratoire-al-majd/",
+        "en": "/en/health/laboratoire-al-majd/",
+        "ar": "/ar/sihha/laboratoire-al-majd/",
+        "es": "/es/salud/laboratoire-al-majd/"
+      }
+    },
+    "librairie-al-assil": {
+      "asset": "/assets/profile-logos/librairie-al-assil.png",
+      "source": "https://librairiealassil.ma/wp-content/uploads/2020/06/logo_alassil.png",
+      "page": "https://librairiealassil.ma/",
+      "sha256": "6d1ed74be050154f60cfcfbe92a65a198b852baee8b930cb4583adfb0361c615",
+      "name": "Librairie Al Assil",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/librairie-al-assil/",
+        "en": "/en/art-and-culture/librairie-al-assil/",
+        "ar": "/ar/fann-wa-thaqafa/librairie-al-assil/",
+        "es": "/es/arte-y-cultura/librairie-al-assil/"
+      }
+    },
+    "m-pat-coiffure-gueliz": {
+      "asset": "/assets/profile-logos/m-pat-coiffure-gueliz.jpg",
+      "source": "https://mpat-coiffure.com/statics/img/logo.jpg",
+      "page": "https://mpat-coiffure.com/salons.html",
+      "sha256": "d10f151d54b20e6567e2cc84c78e1ff6db20cebf6f2ed751561b745395b9a477",
+      "name": "M.PAT Coiffure Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/sport-bien-etre/m-pat-coiffure-gueliz/",
+        "en": "/en/fitness-wellness/m-pat-coiffure-gueliz/",
+        "ar": "/ar/riyada-wa-rafah/m-pat-coiffure-gueliz/",
+        "es": "/es/deporte-bienestar/m-pat-coiffure-gueliz/"
+      }
+    },
+    "norya-ayron-gueliz": {
+      "asset": "/assets/profile-logos/norya-ayron-gueliz.png",
+      "source": "https://www.norya-ayron.com/wp-content/uploads/elementor/thumbs/Norya_ayroN_logo-2-scaled-rsq9jm6b103m445js2xcc1t30w1vbzhrfhjrwf7bzc.png",
+      "page": "https://www.norya-ayron.com/fr/norya-ayron-boutiques/",
+      "sha256": "987c1ba44000df91e4a9f70bc992f624914a80ead023456dffce3516bfea7d5e",
+      "name": "Norya ayroN Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/norya-ayron-gueliz/",
+        "en": "/en/shopping/norya-ayron-gueliz/",
+        "ar": "/ar/tasawwoq/norya-ayron-gueliz/",
+        "es": "/es/compras/norya-ayron-gueliz/"
+      }
+    },
+    "qafila-society": {
+      "asset": "/assets/profile-logos/qafila-society.webp",
+      "source": "https://qafilasociety.com/wp-content/uploads/2026/10/cropped-Qafila-Logo.webp",
+      "page": "https://qafilasociety.com/our-locations/qafila-society-marrakech/",
+      "sha256": "134ac925f6de72f924fe234c5ce8d9710c3fc76d5b579e312940c6a8fdf39a7a",
+      "name": "Qafila Society",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/espaces-coworking/qafila-society/",
+        "en": "/en/coworking-spaces/qafila-society/",
+        "ar": "/ar/fadaat-al-amal/qafila-society/",
+        "es": "/es/espacios-coworking/qafila-society/"
+      }
+    },
+    "safe-bag-box-amani": {
+      "asset": "/assets/profile-logos/safe-bag-box-amani.webp",
+      "source": "https://safebagbox.com/wp-content/themes/safebagbox/assets/img/luggage-storage-marrakech-safe-bag-box-logo-178x240.webp",
+      "page": "https://safebagbox.com/fr/consigne-bagages-marrakech-amani/",
+      "sha256": "84a811d81ee500860f7d74e88b1bc334c537ce8f356917d730efca5db991d2d1",
+      "name": "Safe Bag Box Amani",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/safe-bag-box-amani/",
+        "en": "/en/business/safe-bag-box-amani/",
+        "ar": "/ar/aamal/safe-bag-box-amani/",
+        "es": "/es/negocios/safe-bag-box-amani/"
+      }
+    },
+    "walida-kitchen": {
+      "asset": "/assets/profile-logos/walida-kitchen.png",
+      "source": "https://walidakitchen.com/uploads/logo_horizontal_contour_epais2.png",
+      "page": "https://walidakitchen.com/en/index.html",
+      "sha256": "d1db95a30c31777da947f2d406b6269dff21284064a5a3a67a7a36d3f3527169",
+      "name": "Walida Kitchen",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/restaurants/walida-kitchen/",
+        "en": "/en/restaurants/walida-kitchen/",
+        "ar": "/ar/mataem/walida-kitchen/",
+        "es": "/es/restaurantes/walida-kitchen/"
+      }
+    },
+    "ani-design": {
+      "asset": "/assets/profile-logos/ani-design.png",
+      "source": "https://anidesign.ma/brand/ani-design-logo.png",
+      "page": "https://anidesign.ma/",
+      "sha256": "164de77821a8c8d43abc188cb0e55917e504e10c0684a9207ba02a2d8d080b66",
+      "name": "Ani Design",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/ani-design/",
+        "en": "/en/shopping/ani-design/",
+        "ar": "/ar/tasawwoq/ani-design/",
+        "es": "/es/compras/ani-design/"
+      }
+    },
+    "atelier-bebe-sante": {
+      "asset": "/assets/profile-logos/atelier-bebe-sante.png",
+      "source": "https://atelierbebesante.com/cdn/shop/files/Logos_ATBS__3_-removebg-preview_9e41d8e2-abd7-49cd-86dc-064334f65478.png?v=1749917743\\u0026width=500",
+      "page": "https://atelierbebesante.com/",
+      "sha256": "117cfc7cdebdf5fa075d7e52cb3371656b16d9c7c06fbd2737f080675b5db030",
+      "name": "Atelier Bébé & Santé",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/atelier-bebe-sante/",
+        "en": "/en/shopping/atelier-bebe-sante/",
+        "ar": "/ar/tasawwoq/atelier-bebe-sante/",
+        "es": "/es/compras/atelier-bebe-sante/"
+      }
+    },
+    "hilal-sport-marrakech": {
+      "asset": "/assets/profile-logos/hilal-sport-marrakech.svg",
+      "source": "https://hilalsport.ma/themes/Stylestop/assets/img/hilal-crisp/logo.svg",
+      "page": "https://hilalsport.ma/magasins",
+      "sha256": "587ad5f3e972a36bdcfbe6d37a46fbb0b8237334f2bcb21d66aaaf4a466c5399",
+      "name": "Hilal Sport Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/hilal-sport-marrakech/",
+        "en": "/en/shopping/hilal-sport-marrakech/",
+        "ar": "/ar/tasawwoq/hilal-sport-marrakech/",
+        "es": "/es/compras/hilal-sport-marrakech/"
+      }
+    },
+    "intensite-nomade": {
+      "asset": "/assets/profile-logos/intensite-nomade.png",
+      "source": "https://intensite-nomade.com/wp-content/uploads/2020/06/logo-in-min.png",
+      "page": "https://intensite-nomade.com/",
+      "sha256": "1317d98c051086acd489dde2b6fac585059e64d4d09b642ff97640437bb8b2d2",
+      "name": "Intensité Nomade",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/intensite-nomade/",
+        "en": "/en/shopping/intensite-nomade/",
+        "ar": "/ar/tasawwoq/intensite-nomade/",
+        "es": "/es/compras/intensite-nomade/"
+      }
+    },
+    "la-dragee-dor-marrakech": {
+      "asset": "/assets/profile-logos/la-dragee-dor-marrakech.jpg",
+      "source": "https://ladrageedor.com/wp-content/uploads/2023/01/La-dragee-dor-chocolatier-logo-2.jpg",
+      "page": "https://ladrageedor.com/nos-boutiques/",
+      "sha256": "3e3f8c1f4da08e5c88583e5e5f1e54b0c009cc030997622d692c67c2af3b467f",
+      "name": "La Dragée d’Or Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/la-dragee-dor-marrakech/",
+        "en": "/en/shopping/la-dragee-dor-marrakech/",
+        "ar": "/ar/tasawwoq/la-dragee-dor-marrakech/",
+        "es": "/es/compras/la-dragee-dor-marrakech/"
+      }
+    },
+    "le-cercle-billard-coffee": {
+      "asset": "/assets/profile-logos/le-cercle-billard-coffee.png",
+      "source": "https://lecerclemarrakech.com/logo.png",
+      "page": "https://lecerclemarrakech.com/",
+      "sha256": "11868623006353c7451d0bf082889ee25573eea6215b81164b90219522432874",
+      "name": "Le Cercle Billard & Coffee",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/art-culture/le-cercle-billard-coffee/",
+        "en": "/en/art-and-culture/le-cercle-billard-coffee/",
+        "ar": "/ar/fann-wa-thaqafa/le-cercle-billard-coffee/",
+        "es": "/es/arte-y-cultura/le-cercle-billard-coffee/"
+      }
+    },
+    "moslime-car-marrakech": {
+      "asset": "/assets/profile-logos/moslime-car-marrakech.png",
+      "source": "https://moslimecar.com/images/logo-dark-foot-gold.png",
+      "page": "https://moslimecar.com/",
+      "sha256": "4c1478d8566f0e963e181782619aee7a1168d011b74448a007f3e99216a8c0f7",
+      "name": "Moslime Car Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/moslime-car-marrakech/",
+        "en": "/en/business/moslime-car-marrakech/",
+        "ar": "/ar/aamal/moslime-car-marrakech/",
+        "es": "/es/negocios/moslime-car-marrakech/"
+      }
+    },
+    "najm-car-marrakech": {
+      "asset": "/assets/profile-logos/najm-car-marrakech.png",
+      "source": "https://www.najmcar.com/theme/assets/img/logo/logo.png",
+      "page": "https://www.najmcar.com/fr",
+      "sha256": "aad18b2791385bb312d1b8c8803fe1b38057a4cab8757c63af226981447910b0",
+      "name": "Najm Car Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/najm-car-marrakech/",
+        "en": "/en/business/najm-car-marrakech/",
+        "ar": "/ar/aamal/najm-car-marrakech/",
+        "es": "/es/negocios/najm-car-marrakech/"
+      }
+    },
+    "patisserie-gato": {
+      "asset": "/assets/profile-logos/patisserie-gato.png",
+      "source": "https://patisseriegato.ma/wp-content/uploads/2022/06/cropped-LOGO-GATO-1-97x94.png",
+      "page": "https://patisseriegato.ma/",
+      "sha256": "139788b7190d016bf2681bd2d16523329fd792778566916de34c8477b1565fb6",
+      "name": "Pâtisserie GATÔ",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/cafes/patisserie-gato/",
+        "en": "/en/cafes/patisserie-gato/",
+        "ar": "/ar/maqahi/patisserie-gato/",
+        "es": "/es/cafes/patisserie-gato/"
+      }
+    },
+    "scenti-marrakech": {
+      "asset": "/assets/profile-logos/scenti-marrakech.png",
+      "source": "https://scentimarrakech.com/cdn/shop/files/Untitled_design_1.png?v=1738525100&width=200",
+      "page": "https://scentimarrakech.com/",
+      "sha256": "2f909b0614c9c66508306c4a566546f9d0c345864fff0ac854b3baf4c8d5e294",
+      "name": "Scenti Marrakech",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/scenti-marrakech/",
+        "en": "/en/shopping/scenti-marrakech/",
+        "ar": "/ar/tasawwoq/scenti-marrakech/",
+        "es": "/es/compras/scenti-marrakech/"
+      }
+    },
+    "yves-rocher-mohammed-v": {
+      "asset": "/assets/profile-logos/yves-rocher-mohammed-v.svg",
+      "source": "https://www.yves-rocher.ma/img/logo.svg",
+      "page": "https://www.yves-rocher.ma/nos_magasins#!/l/marrakech/avenue-mohammed-v-157/2817737",
+      "sha256": "f16db45c48301b632daa2bf2796c796481c4456be65d2e92c320ed7c09087f18",
+      "name": "Yves Rocher Mohammed V",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/yves-rocher-mohammed-v/",
+        "en": "/en/shopping/yves-rocher-mohammed-v/",
+        "ar": "/ar/tasawwoq/yves-rocher-mohammed-v/",
+        "es": "/es/compras/yves-rocher-mohammed-v/"
+      }
+    },
+    "apia-marrakech-gueliz": {
+      "asset": "/assets/profile-logos/apia-marrakech-gueliz.png",
+      "source": "https://apia.ma/cdn/shop/files/Artboard-1.png?v=1762266486&width=102",
+      "page": "https://apia.ma/",
+      "sha256": "f2b4f99b6f9c62eb44e8fcdcd0dad9473ed5ff1943a30a02e16efcf9d18f7acd",
+      "name": "APIA Marrakech Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/apia-marrakech-gueliz/",
+        "en": "/en/shopping/apia-marrakech-gueliz/",
+        "ar": "/ar/tasawwoq/apia-marrakech-gueliz/",
+        "es": "/es/compras/apia-marrakech-gueliz/"
+      }
+    },
+    "botanika-marrakech-gueliz": {
+      "asset": "/assets/profile-logos/botanika-marrakech-gueliz.svg",
+      "source": "https://botanika-marrakech.com/img/logo-1768917631.svg",
+      "page": "https://botanika-marrakech.ma/",
+      "sha256": "4248e80d3f4de06be06f13fe8ebc538c05a70ca64cacf29bc9b12f266726475f",
+      "name": "Botanika Marrakech Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/botanika-marrakech-gueliz/",
+        "en": "/en/shopping/botanika-marrakech-gueliz/",
+        "ar": "/ar/tasawwoq/botanika-marrakech-gueliz/",
+        "es": "/es/compras/botanika-marrakech-gueliz/"
+      }
+    },
+    "csb-architecture": {
+      "asset": "/assets/profile-logos/csb-architecture.png",
+      "source": "https://csbarchitecture.ma/wp-content/uploads/2022/03/LOGO-SOAD-BELKEZIZ.png",
+      "page": "https://csbarchitecture.ma/",
+      "sha256": "9ace9718b64b77b6ae4e3fd8cff04c79d557c99b178e6ee7b1dbeddf48572035",
+      "name": "CSB Architecture",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/entreprises/csb-architecture/",
+        "en": "/en/business/csb-architecture/",
+        "ar": "/ar/aamal/csb-architecture/",
+        "es": "/es/negocios/csb-architecture/"
+      }
+    },
+    "gueliz-edition": {
+      "asset": "/assets/profile-logos/gueliz-edition.png",
+      "source": "https://static.wixstatic.com/media/50a36e_28e29f0b98d346abb9b1abe10780441f~mv2.png/v1/crop/x_0,y_93,w_1024,h_1279/fill/w_143,h_179,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo_Gueliz_edition_sans_fond.png",
+      "page": "https://www.guelizedition.com/",
+      "sha256": "3cc1c6298406a6450efdbce9e91d998c8c0e1cd18a73381a4dd14ad6d804684b",
+      "name": "Guéliz Édition",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/hotels/gueliz-edition/",
+        "en": "/en/hotels/gueliz-edition/",
+        "ar": "/ar/fanadiq/gueliz-edition/",
+        "es": "/es/hoteles/gueliz-edition/"
+      }
+    },
+    "natus-marrakech-gueliz": {
+      "asset": "/assets/profile-logos/natus-marrakech-gueliz.png",
+      "source": "https://natusmarrakech.com/cdn/shop/files/logo_natus_sans_trade_mark_300x300_d1360fe8-5f7c-4f18-8ec6-d17b41e6f02b.avif?v=1754441905\\u0026width=300",
+      "page": "https://natusmarrakech.com/",
+      "sha256": "5a99805bbdbd9b100865737b36bc71ab5c15c175a89f30b1e359083b5f183620",
+      "name": "Natus Marrakech Guéliz",
+      "provenance": "Original unmodified brand mark from the establishment website, named logo asset and visually reviewed on white.",
+      "routes": {
+        "fr": "/shopping/natus-marrakech-gueliz/",
+        "en": "/en/shopping/natus-marrakech-gueliz/",
+        "ar": "/ar/tasawwoq/natus-marrakech-gueliz/",
+        "es": "/es/compras/natus-marrakech-gueliz/"
+      }
+    },
+    "menara-mall": {
+      "asset": "/assets/profile-logos/menara-mall.png",
+      "source": "https://www.menaramall.com/logo_red.png",
+      "page": "https://www.menaramall.com/shops/carrefour-market",
+      "sha256": "cb1dcc7b832872c621d0ca8753e180dc5934d055963adbe5da5dfae8f4f6e093",
+      "name": "Menara Mall",
+      "provenance": "Exact original red mark from operator header on official mall tenant page; direct unresized source confirmed, manually verified on white. Applied to Menara Mall itself, not its unrelated Carrefour tenant.",
+      "branchSource": "https://www.menaramall.com/",
+      "routes": {
+        "fr": "/shopping/menara-mall/",
+        "en": "/en/shopping/menara-mall/",
+        "ar": "/ar/tasawwoq/menara-mall/",
+        "es": "/es/compras/menara-mall/"
+      }
+    },
+    "movenpick-hotel-mansour-eddahbi-marrakech": {
+      "asset": "/assets/profile-logos/movenpick-hotel-mansour-eddahbi-marrakech.svg",
+      "source": "https://movenpick.accor.com/content/dam/brands/mov/global-marketing/brand-identity/logos/logo_movenpick_goldenDark.svg",
+      "page": "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R007.html",
+      "sha256": "aec41acd6ccd7fb6476bee422590418e7610392d9a5806508b465e5eeaecbcd2",
+      "name": "Mövenpick Hotel Mansour Eddahbi Marrakech",
+      "provenance": "Exact original Mövenpick dark gold brand wordmark sourced from official restaurant subpage under property B4P6, independently matched to existing same hotel branch B4P6. Applied only to hotel, not Nosh restaurant.",
+      "branchSource": "https://all.accor.com/hotel/B4P6/index.fr.shtml",
+      "routes": {
+        "fr": "/hotels/movenpick-hotel-mansour-eddahbi-marrakech/",
+        "en": "/en/hotels/movenpick-hotel-mansour-eddahbi-marrakech/",
+        "ar": "/ar/fanadiq/movenpick-hotel-mansour-eddahbi-marrakech/",
+        "es": "/es/hoteles/movenpick-hotel-mansour-eddahbi-marrakech/"
+      }
+    },
+    "sofitel-marrakech-palais-imperial-spa": {
+      "asset": "/assets/profile-logos/sofitel-marrakech-palais-imperial-spa.svg",
+      "source": "https://sofitel.accor.com/content/dam/brands/sof/global-marketing/brand-identity/logos/new-logo/lma/Sofitel_Logo_Black.svg",
+      "page": "https://sofitel.accor.com/en/hotels/3569/R007.restaurant.html",
+      "sha256": "cd39949c14684485d661ba5786223f12edaeb9df76a0397869858e98fbb09614",
+      "name": "Sofitel Marrakech Palais Impérial & Spa",
+      "provenance": "Exact original Sofitel black wordmark, sourced from official restaurant subpage under same hotel 3569 and applied to hotel only, not So Lounge restaurant.",
+      "branchSource": "https://all.accor.com/hotel/3569/index.en.shtml",
+      "routes": {
+        "fr": "/hotels/sofitel-marrakech-palais-imperial-spa/",
+        "en": "/en/hotels/sofitel-marrakech-palais-imperial-spa/",
+        "ar": "/ar/fanadiq/sofitel-marrakech-palais-imperial-spa/",
+        "es": "/es/hoteles/sofitel-marrakech-palais-imperial-spa/"
+      }
     }
   }
 }
