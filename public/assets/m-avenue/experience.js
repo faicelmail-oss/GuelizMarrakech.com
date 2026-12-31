@@ -73,7 +73,7 @@ wrap.innerHTML=`
 <header class="mv2-cover">
   <img src="/assets/m-avenue/m-square-2022.webp" alt="" width="1800" height="811" loading="eager" decoding="async">
   <div class="mv2-cover-shade"></div>
-  <div class="mv2-cover-copy"><span>HIVERNAGE · MARRAKECH</span><h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p><a class="mv2-cover-action" href="#mav-spatial">${esc(t.explore)} <span aria-hidden="true">↓</span></a></div>
+  <div class="mv2-cover-copy"><span>HIVERNAGE · MARRAKECH</span><h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p><a class="mv2-cover-action" href="#mav-brands">${esc(t.brands)} <span aria-hidden="true">↓</span></a></div>
   <a class="mv2-credit" href="https://commons.wikimedia.org/wiki/File:M_Avenue_Marrakech.jpg" target="_blank" rel="noopener">YasmeenEly · CC BY-SA 4.0 · 2022</a>
 </header>
 <section class="mv2-spatial" id="mav-spatial" aria-label="${esc(t.explore)}">
@@ -90,14 +90,15 @@ wrap.innerHTML=`
 <div class="mv2-disclaimer">${esc(t.concept)}</div>
 <div class="mv2-selection" aria-live="polite"><div class="mv2-selected-logo"></div><div><span class="mv2-selected-kind"></span><h3>${esc(t.choose)}</h3><div class="mv2-selected-info"></div></div><div class="mv2-selected-actions"></div></div>
 </section>
-<section class="mv2-brands"><div class="mv2-brands-head"><div><span class="mv2-kicker">M AVENUE</span><h2>${esc(t.brands)}</h2></div><div class="mv2-search"><span aria-hidden="true">⌕</span><input type="search" placeholder="${esc(filterCopy[4])}" aria-label="${esc(filterCopy[4])}"></div></div>
+<section class="mv2-brands" id="mav-brands"><div class="mv2-brands-head"><div><span class="mv2-kicker">M AVENUE</span><h2>${esc(t.brands)}</h2></div><div class="mv2-search"><span aria-hidden="true">⌕</span><input type="search" placeholder="${esc(filterCopy[4])}" aria-label="${esc(filterCopy[4])}"></div></div>
 <div class="mv2-filters" role="group" aria-label="${esc(t.category)}">${cat.map(k=>button(t[k], 'data-category="'+k+'" aria-pressed="'+(k==='all')+'"')).join('')}</div>
 <div class="mv2-refine"><label><span>${esc(filterCopy[1])}</span><select class="mv2-specialty" aria-label="${esc(filterCopy[1])}"></select></label><label class="mv2-mapped-label"><input type="checkbox" class="mv2-mapped"> ${esc(filterCopy[2])}</label>${button(filterCopy[3],'data-clear')}</div><div class="mv2-brands-count" aria-live="polite"></div><div class="mv2-brand-grid"></div><div class="mv2-pages">${button(t.less,'data-prev')}${button(t.more,'data-more')}</div></section>`;
+wrap.insertBefore(wrap.querySelector('.mv2-brands'),wrap.querySelector('.mv2-spatial'));wrap.querySelector('.mv2-brands').append(wrap.querySelector('.mv2-selection'));
 root.prepend(wrap);root.classList.remove('mav-static');root.classList.add('mv2-ready');
 const $=s=>wrap.querySelector(s), $$=s=>Array.from(wrap.querySelectorAll(s));
 let scene=null,mode='walk',selected=null,category='all',page=0,query='',specialty='all',mappedOnly=false,lastLabels='',photoZoom=1,photoX=50,photoY=50;
 function photoView(){let im=$('.mv2-photo img');im.style.transform='scale('+photoZoom+')';im.style.transformOrigin=photoX+'% '+photoY+'%';}
-const logo=(e)=>e.logoLocal?'<img loading="lazy" decoding="async" src="'+esc(e.logoLocal)+'" alt="" class="'+(e.logoTone==='dark'?'mv2-logo-dark':'')+'">':'<span>'+esc(e.name.slice(0,2))+'</span>';
+const logo=(e)=>{let path=window.MAvenueLogoVariants?.[e.officialId]?.asset;if(!path)return '';return '<img loading="lazy" decoding="async" src="'+esc(path)+'" alt="">';};
 function drawLabels(s){
   if(mode==='photo'){ $('.mv2-labels').replaceChildren();lastLabels='';return;}
   $('.mv2-range').value=Math.round(-s.z);
@@ -107,7 +108,7 @@ function drawLabels(s){
   let shown=[];for(let x of rows){if(shown.some(y=>Math.abs(y.p.x-x.p.x)<11&&Math.abs(y.p.y-x.p.y)<7))continue;shown.push(x);}
   let key=shown.map(x=>x.entry.officialId).join(',');
   const parent=$('.mv2-labels');
-  if(key!==lastLabels){parent.innerHTML=shown.map(x=>'<button type="button" data-pin="'+x.entry.officialId+'" class="mv2-pin" aria-label="'+esc(x.entry.name)+'">'+(x.entry.logoLocal?'<span class="mv2-pin-logo">'+logo(x.entry)+'</span>':'')+'<span>'+esc(x.entry.name)+'</span></button>').join('');lastLabels=key;}
+  if(key!==lastLabels){parent.innerHTML=shown.map(x=>'<button type="button" data-pin="'+x.entry.officialId+'" class="mv2-pin" aria-label="'+esc(x.entry.name)+'">'+'<span>'+esc(x.entry.name)+'</span></button>').join('');lastLabels=key;}
   shown.forEach(x=>{let b=parent.querySelector('[data-pin="'+x.entry.officialId+'"]');if(b){b.style.left=x.p.x+'%';b.style.top=x.p.y+'%';b.classList.toggle('is-selected',x.entry.officialId===selected);}});
 }
 function switchMode(next){
@@ -123,9 +124,9 @@ function refreshSpecialties(){let keys=Object.keys(allLabels).filter(k=>data.som
 
 function renderBrands(){
  let list=data.filter(matches);
- let total=list.length,size=12;page=Math.max(0,Math.min(page,Math.max(0,Math.ceil(total/size)-1)));
+ let total=list.length,size=matchMedia('(max-width:720px)').matches?10:20;page=Math.max(0,Math.min(page,Math.max(0,Math.ceil(total/size)-1)));
  $('.mv2-brands-count').textContent=total+' '+t.result+(total>size?' · '+(page+1)+' / '+Math.ceil(total/size):'');
- $('.mv2-brand-grid').innerHTML=list.slice(page*size,(page+1)*size).map(e=>'<button class="mv2-brand" type="button" data-brand="'+e.viewId+'" aria-pressed="'+(selected===e.viewId)+'"><span class="mv2-brand-logo">'+logo(e)+'</span><span class="mv2-brand-name">'+esc(e.name)+'</span><small>'+esc(e.intent[0]==='other'?t[e.category]:(allLabels[e.intent[0]]?.[localeIndex]||t[e.category]))+'</small></button>').join('') || '<p>'+esc(t.no)+'</p>';
+ $('.mv2-brand-grid').innerHTML=list.slice(page*size,(page+1)*size).map(e=>'<button class="mv2-brand '+(logo(e)?'has-mark':'text-only')+'" type="button" data-brand="'+e.viewId+'" aria-pressed="'+(selected===e.viewId)+'"><span class="mv2-brand-logo">'+logo(e)+'</span><span class="mv2-brand-name">'+esc(e.name)+'</span><small>'+esc(e.intent[0]==='other'?t[e.category]:(allLabels[e.intent[0]]?.[localeIndex]||t[e.category]))+'</small></button>').join('') || '<p>'+esc(t.no)+'</p>';
  $('[data-prev]').disabled=page===0;$('[data-more]').disabled=(page+1)*size>=total;if(scene)scene.dirty=true;
 }
 function choose(id,focus=false,scroll=false){
@@ -146,7 +147,7 @@ wrap.addEventListener('click',e=>{
  if(d.clear!==undefined){category='all';specialty='all';mappedOnly=false;query='';page=0;$('.mv2-search input').value='';$('.mv2-mapped').checked=false;$$('[data-category]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.category==='all')));refreshSpecialties();renderBrands();}
  if(d.more!==undefined){page++;renderBrands();}
  if(d.prev!==undefined){page--;renderBrands();}
- if(d.pin)choose(Number(d.pin));
+ if(d.pin)choose(Number(d.pin),false,true);
  if(d.brand)choose(Number(d.brand),false,true);
  if(d.locate){choose(Number(d.locate),true,false);$('.mv2-viewer').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
  if(d.photoIn!==undefined){photoZoom=Math.min(3,photoZoom+.3);photoView();}if(d.photoOut!==undefined){photoZoom=Math.max(1,photoZoom-.3);photoView();}
@@ -166,5 +167,5 @@ canvas.addEventListener('pointermove',e=>{if(!pointer||!scene)return;scene.rotat
 for(let evt of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(evt,()=>pointer=null);
 canvas.addEventListener('wheel',e=>{if(!scene||!canvas.matches(':focus'))return;e.preventDefault();if(mode==='aerial'){scene.zoom=Math.max(.65,Math.min(2.5,scene.zoom-e.deltaY*.001));scene.dirty=true;}else scene.walk(Math.sign(e.deltaY)*8);},{passive:false});
 canvas.addEventListener('keydown',e=>{if(!scene)return;let op={ArrowUp:()=>scene.walk(-9),ArrowDown:()=>scene.walk(9),ArrowLeft:()=>scene.rotate(-.16,0),ArrowRight:()=>scene.rotate(.16,0)}[e.key];if(op){e.preventDefault();op();}});
-refreshSpecialties();renderBrands();
+matchMedia('(max-width:720px)').addEventListener('change',()=>{page=0;renderBrands();});refreshSpecialties();renderBrands();
 })();

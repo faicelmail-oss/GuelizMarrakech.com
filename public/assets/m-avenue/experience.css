@@ -37,3 +37,33 @@
 @media(max-width:720px){.mv2-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px}.mv2-brand{min-height:112px;padding:10px 5px}.mv2-brand:nth-last-child(-n+4){border-bottom:1px solid #ffffff24}.mv2-brand:nth-last-child(-n+2){border-bottom:0}.mv2-brand-logo{height:60px}.mv2-pin-logo{width:26px}}
 .mv2-refine{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:0 0 16px}.mv2-refine label{display:flex;align-items:center;gap:10px;font-size:.81rem;font-weight:600;color:var(--ink)}.mv2-refine label:first-child{flex-wrap:wrap}.mv2-specialty{font:inherit;min-width:190px;max-width:100%;height:39px;border:1px solid #c9cfc5;padding:0 10px;background:white;color:var(--ink);border-radius:0}.mv2-refine .mv2-mapped-label{min-height:39px;cursor:pointer}.mv2-mapped{accent-color:#53694c;width:16px;height:16px}.mv2-refine button{border:0;background:transparent;color:var(--olive);padding:10px 0;font-weight:650;font-size:.8rem;margin-inline-start:auto}
 @media(max-width:720px){.mv2-refine{gap:9px 13px}.mv2-refine label:first-child{flex:1 1 100%;width:100%;justify-content:space-between}.mv2-specialty{min-width:0;flex:1;max-width:100%}.mv2-refine label{font-size:.77rem}.mv2-refine label:first-child span{flex-basis:100%}.mv2-refine button{padding:8px 0}}
+/* Editorial brand index: authentic dark/full-colour artwork on the unbroken page surface. */
+.mv2-brands{scroll-margin-top:100px}
+.mv2-brand-grid{background:transparent!important;border-top:1px solid #d6d3ca;padding:0;gap:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+.mv2-brand{background:transparent!important;border:0;border-bottom:1px solid #deddd6!important;color:var(--ink)!important;min-height:118px;padding:13px 10px 12px;gap:6px;box-shadow:none;border-radius:0}
+.mv2-brand:hover,.mv2-brand[aria-pressed=true]{background:#f5f4ef!important}
+.mv2-brand-logo{background:transparent!important;height:60px;margin-bottom:0}
+.mv2-brand-logo img{max-width:85%;max-height:100%;background:transparent!important;filter:none!important;padding:0!important}
+.mv2-brand .mv2-brand-name{color:#2c332b;font-size:.81rem;font-weight:650;letter-spacing:.015em}
+.mv2-brand small{color:#6b6d64;font-size:.74rem}
+.mv2-brand.text-only .mv2-brand-logo{display:none}
+.mv2-brand.text-only .mv2-brand-name{font-size:clamp(.92rem,1.3vw,1.1rem);max-width:95%;letter-spacing:.02em;line-height:1.35}
+.mv2-selection{background:transparent!important;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;margin-top:16px}
+.mv2-selected-logo,.mv2-selected-logo:empty{background:transparent!important}
+.mv2-selected-logo:empty:after{color:#75634f}
+.mv2-selected-kind{color:#64715e}.mv2-selection h3{color:#242b28}.mv2-selected-info{color:#67665c}
+.mv2-selected-actions a{background:transparent;color:var(--ink)!important;border-color:var(--line)}
+.mv2-selected-actions button{background:var(--olive)!important;color:white!important;border-color:var(--olive)}
+.mv2-pin{background:#26332bea;border:1px solid #ffffff50}
+.mv2-pin-logo{display:none!important}
+.mv2-brands-count{font-weight:600;letter-spacing:.015em}
+@media(max-width:720px){.mv2-brand-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:0}.mv2-brand{min-height:104px;padding:10px 6px}.mv2-brand-logo{height:48px}}
+.mv2-selection:has(.mv2-selected-logo:empty){grid-template-columns:minmax(0,1fr) auto}
+.mv2-selected-logo:empty{display:none}
+@media(max-width:720px){.mv2-selection:has(.mv2-selected-logo:empty){grid-template-columns:1fr}}
+/* Consistent optical mark footprint; only presentation scale, no pixel or colour changes. */
+.mv2-brand-grid .mv2-brand-logo{height:60px;overflow:hidden}
+.mv2-brand-grid .mv2-brand-logo img{max-width:min(83%,155px);max-height:52px}
+.mv2-brand-grid .mv2-brand-logo img[src$="/11849.jpg"]{transform:scale(2.65)}
+.mv2-brand-grid .mv2-brand-logo img[src$="/9719.png"],.mv2-brand-grid .mv2-brand-logo img[src$="/13100.png"]{transform:scale(1.4)}
+@media(max-width:720px){.mv2-brand-grid .mv2-brand-logo img{max-width:min(85%,135px);max-height:46px}.mv2-brand-grid .mv2-brand-logo{height:50px}}
