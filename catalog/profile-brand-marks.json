@@ -1,5 +1,5 @@
 {
-  "version": "gueliz-profile-brand-logos-v1",
+  "version": "gueliz-profile-brand-logos-v2",
   "records": {
     "galerie-des-tanneurs": {
       "asset": "/assets/m-avenue/logos-original/13864.png",
@@ -2570,6 +2570,340 @@
         "en": "/en/hotels/sofitel-marrakech-palais-imperial-spa/",
         "ar": "/ar/fanadiq/sofitel-marrakech-palais-imperial-spa/",
         "es": "/es/hoteles/sofitel-marrakech-palais-imperial-spa/"
+      }
+    },
+    "alcott-carre-eden": {
+      "asset": "/assets/profile-logos/alcott-carre-eden.svg",
+      "source": "https://www.alcott.eu/en_CA/storelocator?l=en_CA&locale=en_CA&storepath=morocco%2Fmarrakech#inline-logo-0",
+      "page": "https://www.alcott.eu/en_CA/storelocator?l=en_CA&locale=en_CA&storepath=morocco%2Fmarrakech",
+      "branchSource": "https://www.alcott.eu/en_CA/storelocator?l=en_CA&locale=en_CA&storepath=morocco%2Fmarrakech",
+      "sha256": "2c5242b48b09a382616b9ed633b9ab2496df2604ad09063b918eed2b96b9febb",
+      "name": "ALCOTT Carré Eden",
+      "provenance": "Exact inline SVG source geometry; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/alcott-carre-eden/",
+        "en": "/en/shopping/alcott-carre-eden/",
+        "ar": "/ar/tasawwoq/alcott-carre-eden/",
+        "es": "/es/compras/alcott-carre-eden/"
+      }
+    },
+    "birkenstock-carre-eden": {
+      "asset": "/assets/profile-logos/birkenstock-carre-eden.webp",
+      "source": "https://carreedenshoppingcenter.ma/wp-content/uploads/2022/03/birkenstock-logo-vector-2.webp",
+      "page": "https://carreedenshoppingcenter.ma/birkenstock/",
+      "branchSource": "https://carreedenshoppingcenter.ma/birkenstock/",
+      "sha256": "6eb0d2c97c4be6fd464326e98eca6211cf9ded1c775f5b1d7bd1163b835846b3",
+      "name": "Birkenstock Carré Eden",
+      "provenance": "Exact original source URL observed on official branch/operator page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/birkenstock-carre-eden/",
+        "en": "/en/shopping/birkenstock-carre-eden/",
+        "ar": "/ar/tasawwoq/birkenstock-carre-eden/",
+        "es": "/es/compras/birkenstock-carre-eden/"
+      },
+      "originalDimensions": {
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "diamantine-carre-eden": {
+      "asset": "/assets/profile-logos/diamantine-carre-eden.png",
+      "source": "https://carreedenshoppingcenter.ma/wp-content/uploads/2022/03/Logo-Diamantine-BlackWhite.png",
+      "page": "https://carreedenshoppingcenter.ma/diamantine/",
+      "branchSource": "https://carreedenshoppingcenter.ma/diamantine/",
+      "sha256": "de1e12510ee54ca4a607772cf628269efb87a358dfc894e36e8e5ca6b5780eab",
+      "name": "Diamantine Carré Eden",
+      "provenance": "Exact original source URL observed on official branch/operator page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/diamantine-carre-eden/",
+        "en": "/en/shopping/diamantine-carre-eden/",
+        "ar": "/ar/tasawwoq/diamantine-carre-eden/",
+        "es": "/es/compras/diamantine-carre-eden/"
+      },
+      "originalDimensions": {
+        "width": 3508,
+        "height": 1038
+      }
+    },
+    "hertz-marrakech-gare-oncf": {
+      "asset": "/assets/profile-logos/hertz-marrakech-gare-oncf.svg",
+      "source": "https://images.ctfassets.net/syr7ndzvgzl0/6zYRS5YsEJ6RHcQAf0OC0t/6267f3bcb0de8bb7e7d06dbe01eaaa51/hertz-logo-black__1_.svg",
+      "page": "https://www.hertz.ma/agences-location-voiture-maroc/marrakech-gare",
+      "branchSource": "https://www.hertz.ma/agences-location-voiture-maroc/marrakech-gare",
+      "sha256": "06bd00f218d15048d7c9f67f4bca8258b41122546068688160f5a45572215bfc",
+      "name": "Hertz Marrakech Gare ONCF",
+      "provenance": "Exact original source URL observed on official branch/operator page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/entreprises/hertz-marrakech-gare-oncf/",
+        "en": "/en/business/hertz-marrakech-gare-oncf/",
+        "ar": "/ar/aamal/hertz-marrakech-gare-oncf/",
+        "es": "/es/negocios/hertz-marrakech-gare-oncf/"
+      }
+    },
+    "showroom-bosch-home-marrakech": {
+      "asset": "/assets/profile-logos/showroom-bosch-home-marrakech.svg",
+      "source": "https://www.bosch-home.ma/experience-bosch/nos-magasins",
+      "page": "https://www.bosch-home.ma/experience-bosch/nos-magasins",
+      "branchSource": "https://www.bosch-home.ma/experience-bosch/nos-magasins",
+      "sha256": "9c06135267767749d10b00bfd31f657c8ed7361bed9c64989a2441f9c70561e0",
+      "name": "Showroom Bosch Home Marrakech",
+      "provenance": "Exact original inline header SVG geometry (standalone namespace/viewBox serialization only); visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/showroom-bosch-home-marrakech/",
+        "en": "/en/shopping/showroom-bosch-home-marrakech/",
+        "ar": "/ar/tasawwoq/showroom-bosch-home-marrakech/",
+        "es": "/es/compras/showroom-bosch-home-marrakech/"
+      }
+    },
+    "step-in-carre-eden": {
+      "asset": "/assets/profile-logos/step-in-carre-eden.png",
+      "source": "https://carreedenshoppingcenter.ma/wp-content/uploads/2022/03/logo-stepin-1.png",
+      "page": "https://carreedenshoppingcenter.ma/stepin/",
+      "branchSource": "https://carreedenshoppingcenter.ma/stepin/",
+      "sha256": "6c60795af89aafe248f2e4208ba9398dc513504371285d3ac5b27f4afa206d4a",
+      "name": "Step In Carré Eden",
+      "provenance": "Exact original source URL observed on official branch/operator page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/step-in-carre-eden/",
+        "en": "/en/shopping/step-in-carre-eden/",
+        "ar": "/ar/tasawwoq/step-in-carre-eden/",
+        "es": "/es/compras/step-in-carre-eden/"
+      },
+      "originalDimensions": {
+        "width": 9378,
+        "height": 4366
+      }
+    },
+    "time-road-carre-eden": {
+      "asset": "/assets/profile-logos/time-road-carre-eden.jpg",
+      "source": "https://carreedenshoppingcenter.ma/wp-content/uploads/2022/03/timeroad-logo.jpeg",
+      "page": "https://carreedenshoppingcenter.ma/time-road/",
+      "branchSource": "https://carreedenshoppingcenter.ma/time-road/",
+      "sha256": "9d5f0610a334ed0040921cb0b0e6f26692f23b8a716d448f1821136305dd1b0f",
+      "name": "Time Road Carré Eden",
+      "provenance": "Exact original source URL observed on official branch/operator page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/time-road-carre-eden/",
+        "en": "/en/shopping/time-road-carre-eden/",
+        "ar": "/ar/tasawwoq/time-road-carre-eden/",
+        "es": "/es/compras/time-road-carre-eden/"
+      },
+      "originalDimensions": {
+        "width": 650,
+        "height": 433
+      }
+    },
+    "zara-marrakech": {
+      "asset": "/assets/profile-logos/zara-marrakech.svg",
+      "source": "https://www.zara.com/ma/fr/stores-locator/zara-marrakech-marrakech-s3627",
+      "page": "https://www.zara.com/ma/fr/stores-locator/zara-marrakech-marrakech-s3627",
+      "branchSource": "https://www.zara.com/ma/fr/stores-locator/zara-marrakech-marrakech-s3627",
+      "sha256": "d1fa3bf54277b8d5143a8376b503ba80199a15c096eebc814f938b1de2911557",
+      "name": "Zara Marrakech",
+      "provenance": "Exact original inline header SVG geometry (standalone namespace/viewBox serialization only); visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/zara-marrakech/",
+        "en": "/en/shopping/zara-marrakech/",
+        "ar": "/ar/tasawwoq/zara-marrakech/",
+        "es": "/es/compras/zara-marrakech/"
+      }
+    },
+    "dhl-service-point-gueliz": {
+      "asset": "/assets/profile-logos/dhl-service-point-gueliz.svg",
+      "source": "https://www.dhl.com/content/dam/dhl/global/core/images/logos/dhl-logo.svg",
+      "page": "https://www.dhl.com/ma-en/home.html",
+      "branchSource": "https://locator.dhl.com/results?address=id%3ARBAGL0&clientAppCode=GYD&language=en&lc=MA&resultUom=km",
+      "sha256": "328777be6ed92ae88755009a974a1283abf795957a3df244576ed70f5de4e9c3",
+      "name": "DHL Service Point Guéliz",
+      "provenance": "Exact current original brand header mark observed on first-party brand website; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/entreprises/dhl-service-point-gueliz/",
+        "en": "/en/business/dhl-service-point-gueliz/",
+        "ar": "/ar/aamal/dhl-service-point-gueliz/",
+        "es": "/es/negocios/dhl-service-point-gueliz/"
+      }
+    },
+    "h-m-carre-eden": {
+      "asset": "/assets/profile-logos/h-m-carre-eden.svg",
+      "source": "https://www.hm.com/nt-north/themes/nt/assets/theme.min.css?60bcdf#inline-css-6de3eb8988",
+      "page": "https://www.hm.com/ma/store-locator/morocco/marrakesh/carre-eden-shopping-center-marakesh/",
+      "branchSource": "https://www.hm.com/ma/store-locator/morocco/marrakesh/carre-eden-shopping-center-marakesh/",
+      "sha256": "6de3eb898803cd0f61e39b367aaca7d23c9efc97d7785a3795b9deec49e59f90",
+      "name": "H&M Carré Eden",
+      "provenance": "Exact CSS encoded original SVG; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/h-m-carre-eden/",
+        "en": "/en/shopping/h-m-carre-eden/",
+        "ar": "/ar/tasawwoq/h-m-carre-eden/",
+        "es": "/es/compras/h-m-carre-eden/"
+      }
+    },
+    "new-balance-marrakech-plaza": {
+      "asset": "/assets/profile-logos/new-balance-marrakech-plaza.svg",
+      "source": "https://www.newbalance.com/#inline-logo-88",
+      "page": "https://www.newbalance.com/",
+      "branchSource": "https://planetsport.ma/fr/pointsdevente",
+      "sha256": "fbd65ffaa8d6c9dff7a356f2a0c066cb6266efd47fe13de8a8fbda8eb7ab1b6c",
+      "name": "New Balance Marrakech Plaza",
+      "provenance": "Exact inline SVG source geometry; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/new-balance-marrakech-plaza/",
+        "en": "/en/shopping/new-balance-marrakech-plaza/",
+        "ar": "/ar/tasawwoq/new-balance-marrakech-plaza/",
+        "es": "/es/compras/new-balance-marrakech-plaza/"
+      }
+    },
+    "novotel-marrakech-hivernage": {
+      "asset": "/assets/profile-logos/novotel-marrakech-hivernage.svg",
+      "source": "https://novotel.accor.com/a/content/dam/brands/nov/global-marketing/brand-identity/logos/full-color.svg",
+      "page": "https://novotel.accor.com/a/fr/novotel-experience.html",
+      "branchSource": "https://all.accor.com/hotel/6218/index.en.shtml",
+      "sha256": "4b12460fd1ac45b4b53a992e84a8379ef5d2a255e15f4523b98db966cf89c815",
+      "name": "Novotel Marrakech Hivernage",
+      "provenance": "Exact current original brand header mark observed on first-party brand website; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/hotels/novotel-marrakech-hivernage/",
+        "en": "/en/hotels/novotel-marrakech-hivernage/",
+        "ar": "/ar/fanadiq/novotel-marrakech-hivernage/",
+        "es": "/es/hoteles/novotel-marrakech-hivernage/"
+      }
+    },
+    "puma-marrakech-plaza": {
+      "asset": "/assets/profile-logos/puma-marrakech-plaza.svg",
+      "source": "https://about.puma.com/en#inline-logo-30",
+      "page": "https://about.puma.com/en",
+      "branchSource": "https://planetsport.ma/fr/pointsdevente",
+      "sha256": "0b7c0362cb3ac8eb12672802bebcb02e9f7b0e569f72fcaf0670fbc2e9f439e0",
+      "name": "Puma Marrakech Plaza",
+      "provenance": "Exact inline SVG source geometry; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/puma-marrakech-plaza/",
+        "en": "/en/shopping/puma-marrakech-plaza/",
+        "ar": "/ar/tasawwoq/puma-marrakech-plaza/",
+        "es": "/es/compras/puma-marrakech-plaza/"
+      }
+    },
+    "avis-marrakech-centre-ville": {
+      "asset": "/assets/profile-logos/avis-marrakech-centre-ville.svg",
+      "source": "https://images.avis.com/is/content/abggwebprod/Logo-1?fmt=png-alpha&bfc=on",
+      "page": "https://www.avis.com/",
+      "branchSource": "https://www.avis.ma/location-voiture-maroc/agences-centre-ville/location-voiture-marrakech",
+      "sha256": "1341cc49cc4996d7944de608a2d78d2f3722cfddc057d024b82541dd6bdda4bd",
+      "name": "Avis Marrakech Centre-Ville",
+      "provenance": "Named logo image on first-party page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/entreprises/avis-marrakech-centre-ville/",
+        "en": "/en/business/avis-marrakech-centre-ville/",
+        "ar": "/ar/aamal/avis-marrakech-centre-ville/",
+        "es": "/es/negocios/avis-marrakech-centre-ville/"
+      }
+    },
+    "ibis-marrakech-centre-gare": {
+      "asset": "/assets/profile-logos/ibis-marrakech-centre-gare.svg",
+      "source": "https://novotel.accor.com/a/content/dam/brands/sof/footer/economy/logo%2002.svg",
+      "page": "https://novotel.accor.com/a/fr/novotel-experience.html",
+      "branchSource": "https://all.accor.com/hotel/2034/index.fr.shtml",
+      "sha256": "95aed96acd7178b3324f733d089601293ebcd4bb09485342210d90007ce0dc16",
+      "name": "Ibis Marrakech Centre Gare",
+      "provenance": "Exact current original mark observed on first-party brand/operator website; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/hotels/ibis-marrakech-centre-gare/",
+        "en": "/en/hotels/ibis-marrakech-centre-gare/",
+        "ar": "/ar/fanadiq/ibis-marrakech-centre-gare/",
+        "es": "/es/hoteles/ibis-marrakech-centre-gare/"
+      }
+    },
+    "orange-carre-eden": {
+      "asset": "/assets/profile-logos/orange-carre-eden.png",
+      "source": "https://corporate.orange.ma/content/download/186727/3000899/version/1/file/CP%205G%20Orange%20VFVA.pdf#page=1",
+      "page": "https://corporate.orange.ma/",
+      "branchSource": "https://www.orange.ma/Agences-Orange/Agence-Orange-Carre-EDEN",
+      "sha256": "ab0185bc878a52049b00167903bd56bd90c5c735421e93565e7057a1d3ca8c10",
+      "name": "Orange Carré Eden",
+      "provenance": "Original 251×251 logo image XObject 5 with original alpha mask XObject 6 embedded in official Orange Morocco press PDF. Extracted original image pixels directly, not page screenshot; no recolor or geometry change. Same mark visually confirmed as corporate header. Branch separately sourced.",
+      "sourceDocumentSha256": "7df776bc0f277224147e452c791bbbf2f72372b8ce39451010d661eb99da7240",
+      "routes": {
+        "fr": "/entreprises/orange-carre-eden/",
+        "en": "/en/business/orange-carre-eden/",
+        "ar": "/ar/aamal/orange-carre-eden/",
+        "es": "/es/negocios/orange-carre-eden/"
+      },
+      "originalDimensions": {
+        "width": 251,
+        "height": 251
+      }
+    },
+    "orange-marrakech-oncf": {
+      "asset": "/assets/profile-logos/orange-marrakech-oncf.png",
+      "source": "https://corporate.orange.ma/content/download/186727/3000899/version/1/file/CP%205G%20Orange%20VFVA.pdf#page=1",
+      "page": "https://corporate.orange.ma/",
+      "branchSource": "https://www.orange.ma/Agences-Orange/Agence-Orange-Marrakech-ONCF",
+      "sha256": "ab0185bc878a52049b00167903bd56bd90c5c735421e93565e7057a1d3ca8c10",
+      "name": "Orange Marrakech ONCF",
+      "provenance": "Original 251×251 logo image XObject 5 with original alpha mask XObject 6 embedded in official Orange Morocco press PDF. Extracted original image pixels directly, not page screenshot; no recolor or geometry change. Same mark visually confirmed as corporate header. Branch separately sourced.",
+      "sourceDocumentSha256": "7df776bc0f277224147e452c791bbbf2f72372b8ce39451010d661eb99da7240",
+      "routes": {
+        "fr": "/entreprises/orange-marrakech-oncf/",
+        "en": "/en/business/orange-marrakech-oncf/",
+        "ar": "/ar/aamal/orange-marrakech-oncf/",
+        "es": "/es/negocios/orange-marrakech-oncf/"
+      },
+      "originalDimensions": {
+        "width": 251,
+        "height": 251
+      }
+    },
+    "barnes-marrakech": {
+      "asset": "/assets/profile-logos/barnes-marrakech.png",
+      "source": "https://www.barnes-international.com/accommodation/21/logo/logo.png",
+      "page": "https://www.barnes-international.com/",
+      "branchSource": "https://www.barnes-marrakech.com/",
+      "sha256": "84a9c78c263a18db7966df534fa82bea6b821693d52b6ae97af1621d4922f2b9",
+      "name": "BARNES Marrakech",
+      "provenance": "Named logo image on first-party page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/immobilier/barnes-marrakech/",
+        "en": "/en/property/barnes-marrakech/",
+        "ar": "/ar/aqarat/barnes-marrakech/",
+        "es": "/es/inmobiliaria/barnes-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 290,
+        "height": 58
+      }
+    },
+    "beldi-fusion-kitchen-gueliz": {
+      "asset": "/assets/profile-logos/beldi-fusion-kitchen-gueliz.png",
+      "source": "https://order.beldifusionkitchen.ma/bundles/anonymousfoodondemandsite/img/logo.png",
+      "page": "https://order.beldifusionkitchen.ma/",
+      "branchSource": "https://order.beldifusionkitchen.ma/",
+      "sha256": "abb932373927b28d0ab0cc932f10951dc0a3cab57f7b47f4d4be90fb49e664ea",
+      "name": "Beldi Fusion Kitchen Guéliz",
+      "provenance": "First-party stylesheet named logo asset; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/restaurants/beldi-fusion-kitchen-gueliz/",
+        "en": "/en/restaurants/beldi-fusion-kitchen-gueliz/",
+        "ar": "/ar/mataem/beldi-fusion-kitchen-gueliz/",
+        "es": "/es/restaurantes/beldi-fusion-kitchen-gueliz/"
+      },
+      "originalDimensions": {
+        "width": 429,
+        "height": 277
+      }
+    },
+    "inwi-gueliz-acima": {
+      "asset": "/assets/profile-logos/inwi-gueliz-acima.svg",
+      "source": "https://inwi.ma/#inline-logo-4",
+      "page": "https://inwi.ma/",
+      "branchSource": "https://inwi.ma/",
+      "sha256": "7ddba65bf71e0d3bdd7ac4aced2d756819235835cbf9494120232e1930de2577",
+      "name": "inwi Guéliz Acima",
+      "provenance": "Exact inline SVG source geometry; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/entreprises/inwi-gueliz-acima/",
+        "en": "/en/business/inwi-gueliz-acima/",
+        "ar": "/ar/aamal/inwi-gueliz-acima/",
+        "es": "/es/negocios/inwi-gueliz-acima/"
       }
     }
   }
