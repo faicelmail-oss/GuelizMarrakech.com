@@ -73,7 +73,15 @@ def apply_updates(records,manifest,dining_records=None):
 def prepare(root):
  cat=root/'catalog';p=cat/'profile-content-updates.json'
  if not p.exists():return {}
- m=read(p);records=read(cat/'establishments.json')
+ m=read(p)
+ # Additional immutable reviewed batches retain the first source manifest.
+ # Merge their guards together before any ephemeral write; a duplicate
+ # catalogue update or stale expected value fails the entire build.
+ for batch in sorted(cat.glob('profile-content-updates.batch-*.json')):
+  q=read(batch)
+  m.setdefault('patches',[]).extend(q.get('patches',[]))
+  m.setdefault('diningPatches',[]).extend(q.get('diningPatches',[]))
+ records=read(cat/'establishments.json')
  dining=read(cat/'restaurant-dining-details.json')
  new,menus,changed=apply_updates(records,m,dining)
  # Entire batch validated first; only ephemeral build artifacts are replaced.
