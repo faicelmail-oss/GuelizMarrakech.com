@@ -57,6 +57,23 @@ def apply_updates(records,manifest,dining_records=None):
   record.update(updates)
   for f in remove:record.pop(f,None)
   seen.add(key)
+ # A later independently sourced contact correction may update only
+ # exact contact fields on an already reviewed identity. Immutable earlier
+ # editorial manifests remain intact; all guards inspect the post-merge
+ # record and duplicate follow-ups are rejected.
+ contacts_seen=set()
+ for patch in manifest.get('contactCorrections',[]):
+  key=patch['slug'];record=by.get(key)
+  if key not in seen or key in contacts_seen or not record or record['name']!=patch['name'] or record.get('id')!=patch.get('id') or record.get('address')!=patch['address']:
+   raise ValueError(f'{key}: contact correction exact identity mismatch')
+  values=patch['set'];expected=patch['expected'];absent=set(patch.get('expectedAbsent',[]))
+  if not values or set(values)!=(set(expected)|absent) or set(expected)&absent or not set(values)<={'phone','whatsapp'} or not patch['sources'] or not all(safe_url(x) for x in patch['sources']):
+   raise ValueError(f'{key}: unsupported or unguarded contact correction')
+  if any(record.get(f)!=v for f,v in expected.items()) or any(f in record for f in absent):
+   raise ValueError(f'{key}: stale contact correction expected fields')
+  if 'phone' in values and not re.fullmatch(r'\+[1-9]\d{8,14}',values['phone']):raise ValueError(f'{key}: invalid verified telephone')
+  if 'whatsapp' in values and not re.fullmatch(r'https://wa\.me/[1-9]\d{8,14}',values['whatsapp']):raise ValueError(f'{key}: invalid verified WhatsApp')
+  record.update(values);contacts_seen.add(key)
  for patch in manifest.get('diningPatches',[]):
   key=patch['slug'];record=by.get(key)
   if not record or record['name']!=patch['name'] or record.get('id')!=patch.get('id'):
@@ -81,6 +98,7 @@ def prepare(root):
   q=read(batch)
   m.setdefault('patches',[]).extend(q.get('patches',[]))
   m.setdefault('diningPatches',[]).extend(q.get('diningPatches',[]))
+  m.setdefault('contactCorrections',[]).extend(q.get('contactCorrections',[]))
  records=read(cat/'establishments.json')
  dining=read(cat/'restaurant-dining-details.json')
  new,menus,changed=apply_updates(records,m,dining)
