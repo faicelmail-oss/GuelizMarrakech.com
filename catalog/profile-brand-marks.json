@@ -1,5 +1,5 @@
 {
-  "version": "gueliz-profile-brand-logos-v2",
+  "version": "gueliz-profile-brand-logos-final",
   "records": {
     "galerie-des-tanneurs": {
       "asset": "/assets/m-avenue/logos-original/13864.png",
@@ -2904,6 +2904,386 @@
         "en": "/en/business/inwi-gueliz-acima/",
         "ar": "/ar/aamal/inwi-gueliz-acima/",
         "es": "/es/negocios/inwi-gueliz-acima/"
+      }
+    },
+    "david-bloch-gallery": {
+      "asset": "/assets/profile-logos/david-bloch-gallery.png",
+      "source": "https://www.davidblochgallery.com/wp-content/uploads/2017/10/logo-gallery.png",
+      "page": "https://www.davidblochgallery.com/contact/",
+      "branchSource": "https://www.davidblochgallery.com/contact/",
+      "sha256": "a5810cdf16fe812eb2323c198fbdbeec3e98e96457a6f984c85fd541d459432e",
+      "name": "David Bloch Gallery",
+      "provenance": "Named logo image on first-party page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/art-culture/david-bloch-gallery/",
+        "en": "/en/art-and-culture/david-bloch-gallery/",
+        "ar": "/ar/fann-wa-thaqafa/david-bloch-gallery/",
+        "es": "/es/arte-y-cultura/david-bloch-gallery/"
+      },
+      "originalDimensions": {
+        "width": 190,
+        "height": 69
+      }
+    },
+    "khallati-optique": {
+      "asset": "/assets/profile-logos/khallati-optique.webp",
+      "source": "https://www.khallatioptique.ma/uploads/optimized/brand/2026/10/ecd3fd8dede27e48057b256fd41cdd0d-b92576245f94-f2283c57cfabf8bc373c-801.webp",
+      "page": "https://www.khallatioptique.ma/magasin",
+      "branchSource": "https://www.khallatioptique.ma/magasin",
+      "sha256": "0f0b17df8e07838093f9069764acb7124068a508fbd97cfc41f724fec3e1b492",
+      "name": "Khallati Optique",
+      "provenance": "Exact labelled header image from first-party branch page; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/sante/khallati-optique/",
+        "en": "/en/health/khallati-optique/",
+        "ar": "/ar/sihha/khallati-optique/",
+        "es": "/es/salud/khallati-optique/"
+      },
+      "originalDimensions": {
+        "width": 801,
+        "height": 350
+      }
+    },
+    "amal-centre-gueliz": {
+      "asset": "/assets/profile-logos/amal-centre-gueliz.png",
+      "source": "https://www.amalnonprofit.org/assets/img/logo.png?v=2",
+      "page": "https://www.amalnonprofit.org/assets/js/app.js",
+      "branchSource": "https://www.amalnonprofit.org/fr/gueliz.html",
+      "sha256": "88a33035cc11dbbf92b9a87c129a394fea56f0302360309a9532d55eb9450704",
+      "name": "Amal – Centre Guéliz",
+      "provenance": "Exact source asset identified in official branch HTML or official source script; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/restaurants/amal-centre-gueliz/",
+        "en": "/en/restaurants/amal-centre-gueliz/",
+        "ar": "/ar/mataem/amal-centre-gueliz/",
+        "es": "/es/restaurantes/amal-centre-gueliz/"
+      },
+      "originalDimensions": {
+        "width": 1309,
+        "height": 823
+      }
+    },
+    "blue-ribbon-marrakech": {
+      "asset": "/assets/profile-logos/blue-ribbon-marrakech.avif",
+      "source": "https://cdn.prod.website-files.com/6754a7a6305fa36916aa7285/6754ac6f8687968385477ef7_Artboard%201%20copy%203%20-%20copie.avif",
+      "page": "https://www.blueribbonmarrakech.com/locations",
+      "branchSource": "https://www.blueribbonmarrakech.com/locations",
+      "sha256": "fbd1f93e9436ecf77009c7b4c9685644fd8db79a294c38ecfc2eee31b4010843",
+      "name": "Blue Ribbon Marrakech",
+      "provenance": "Exact source asset identified in official branch HTML or official source script; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/cafes/blue-ribbon-marrakech/",
+        "en": "/en/cafes/blue-ribbon-marrakech/",
+        "ar": "/ar/maqahi/blue-ribbon-marrakech/",
+        "es": "/es/cafes/blue-ribbon-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 1212,
+        "height": 202
+      }
+    },
+    "cwc-hub-coworking-consulting": {
+      "asset": "/assets/profile-logos/cwc-hub-coworking-consulting.webp",
+      "source": "https://www.coworking-consulting.ma/wp-content/uploads/2023/06/cropped-logo-icon.webp",
+      "page": "https://www.coworking-consulting.ma/",
+      "branchSource": "https://www.coworking-consulting.ma/",
+      "sha256": "a291d75a2fd203ec30cd6782a2dffa006e2df289933b5406d450ca4d310bb2bd",
+      "name": "CWC Hub Coworking & Consulting",
+      "provenance": "Exact source asset identified in official branch HTML or official source script; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/espaces-coworking/cwc-hub-coworking-consulting/",
+        "en": "/en/coworking-spaces/cwc-hub-coworking-consulting/",
+        "ar": "/ar/fadaat-al-amal/cwc-hub-coworking-consulting/",
+        "es": "/es/espacios-coworking/cwc-hub-coworking-consulting/"
+      },
+      "originalDimensions": {
+        "width": 512,
+        "height": 512
+      }
+    },
+    "l-o-a-la-bouche": {
+      "asset": "/assets/profile-logos/l-o-a-la-bouche.png",
+      "source": "https://api.openflow.pro/media/images/1790359213539216z3fmuh9neg3.png",
+      "page": "https://loalabouche.ma/",
+      "branchSource": "https://loalabouche.ma/",
+      "sha256": "be15d670b7f7335433ad6167f9f8286aaf1c8ed7179e26d22c56286cf9acb5d3",
+      "name": "L'Ô à la Bouche",
+      "provenance": "Exact source asset identified in official branch HTML or official source script; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/restaurants/l-o-a-la-bouche/",
+        "en": "/en/restaurants/l-o-a-la-bouche/",
+        "ar": "/ar/mataem/l-o-a-la-bouche/",
+        "es": "/es/restaurantes/l-o-a-la-bouche/"
+      },
+      "originalDimensions": {
+        "width": 1254,
+        "height": 1254
+      }
+    },
+    "salon-chris": {
+      "asset": "/assets/profile-logos/salon-chris.png",
+      "source": "https://static.wixstatic.com/media/28915e_7bd99ee33c904309b49c3212ed1edd7b.png",
+      "page": "https://www.chris.ma/",
+      "branchSource": "https://www.chris.ma/",
+      "sha256": "1c565f29cbce0e401d604d332cc2a05f5cb3f2d4040ee519907f624b4bcfd513",
+      "name": "Salon CHRIS",
+      "provenance": "Exact source asset identified in official branch HTML or official source script; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/sport-bien-etre/salon-chris/",
+        "en": "/en/fitness-wellness/salon-chris/",
+        "ar": "/ar/riyada-wa-rafah/salon-chris/",
+        "es": "/es/deporte-bienestar/salon-chris/"
+      },
+      "originalDimensions": {
+        "width": 879,
+        "height": 425
+      }
+    },
+    "spa-gueliz": {
+      "asset": "/assets/profile-logos/spa-gueliz.png",
+      "source": "https://spagueliz.com/wp-content/uploads/2026/09/spa-geuliz-logo.png",
+      "page": "https://spagueliz.com/",
+      "branchSource": "https://spagueliz.com/",
+      "sha256": "38269c5c10c07da518d28f9e196dca80aa6004aadbe9ddbc1f97d49b7ebc646a",
+      "name": "Spa Gueliz",
+      "provenance": "Named source logo URL in first-party HTML; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/sport-bien-etre/spa-gueliz/",
+        "en": "/en/fitness-wellness/spa-gueliz/",
+        "ar": "/ar/riyada-wa-rafah/spa-gueliz/",
+        "es": "/es/deporte-bienestar/spa-gueliz/"
+      },
+      "originalDimensions": {
+        "width": 1600,
+        "height": 745
+      }
+    },
+    "carismen": {
+      "asset": "/assets/profile-logos/carismen.png",
+      "source": "https://carismen.com/cdn/shop/files/Artboard_7_copy_2_2x_f1095ab7-b896-4357-a2df-f82bbfca0b20.png?v=1765294121",
+      "page": "https://carismen.com/",
+      "branchSource": "https://carismen.com/",
+      "sha256": "b68ab89abb87275bb64845855ece45a96df31406780c313435c26b521522acbe",
+      "name": "Carismen",
+      "provenance": "Exact source asset identified in official branch HTML; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot. Exact same Shopify header image asset at its original non-resized source URL, verified original 1440×774 file.",
+      "routes": {
+        "fr": "/shopping/carismen/",
+        "en": "/en/shopping/carismen/",
+        "ar": "/ar/tasawwoq/carismen/",
+        "es": "/es/compras/carismen/"
+      },
+      "originalDimensions": {
+        "width": 1440,
+        "height": 774
+      }
+    },
+    "grand-plaza-marrakech": {
+      "asset": "/assets/profile-logos/grand-plaza-marrakech.png",
+      "source": "https://grandplazamarrakech.com/wp-content/uploads/2024/11/GRAND-PLAZA.png",
+      "page": "https://grandplazamarrakech.com/",
+      "branchSource": "https://grandplazamarrakech.com/",
+      "sha256": "c20f4371d6390fe424752918180da3a8ab471b4eff878baa000c715484c358e6",
+      "name": "Grand Plaza Marrakech",
+      "provenance": "Exact source asset identified in official branch HTML; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/hotels/grand-plaza-marrakech/",
+        "en": "/en/hotels/grand-plaza-marrakech/",
+        "ar": "/ar/fanadiq/grand-plaza-marrakech/",
+        "es": "/es/hoteles/grand-plaza-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 1200,
+        "height": 292
+      }
+    },
+    "kennedy-hospitality-resort-marrakech": {
+      "asset": "/assets/profile-logos/kennedy-hospitality-resort-marrakech.png",
+      "source": "https://image-tc.galaxy.tf/wipng-2ywznijxhfwi1awr5oez53k1p/kennedy-hotel-resort.png?width=500",
+      "page": "https://www.kennedyhospitalityresort.com/en/",
+      "branchSource": "https://www.kennedyhospitalityresort.com/en/",
+      "sha256": "d5b0f7066937706fd3373b56c26f504756a8d24859063908559bba38dbca2484",
+      "name": "Kennedy Hospitality Resort Marrakech",
+      "provenance": "Exact source asset identified in official branch HTML; actual original artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/hotels/kennedy-hospitality-resort-marrakech/",
+        "en": "/en/hotels/kennedy-hospitality-resort-marrakech/",
+        "ar": "/ar/fanadiq/kennedy-hospitality-resort-marrakech/",
+        "es": "/es/hoteles/kennedy-hospitality-resort-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 500,
+        "height": 207
+      }
+    },
+    "studio-sana-benzaitar": {
+      "asset": "/assets/profile-logos/studio-sana-benzaitar.png",
+      "source": "https://label-step.org/wp-content/uploads/2025/03/Logo-Extended-Black-1440x205.png",
+      "page": "https://label-step.org/dealers/sana-benzaitar/",
+      "branchSource": "https://label-step.org/dealers/sana-benzaitar/",
+      "sha256": "df9d657c88fa70cd1a0678919755a7fb032ad7988457d2f697e85d8f95563555",
+      "name": "Studio Sana Benzaitar",
+      "provenance": "Original designer wordmark supplied on official Label STEP certified dealer page, which explicitly identifies Studio Sana Benzaitar and exact 8 Rue des Vieux Marrakchis Guéliz branch. Source original displayed 1440×205 version, no alteration.",
+      "routes": {
+        "fr": "/shopping/studio-sana-benzaitar/",
+        "en": "/en/shopping/studio-sana-benzaitar/",
+        "ar": "/ar/tasawwoq/studio-sana-benzaitar/",
+        "es": "/es/compras/studio-sana-benzaitar/"
+      },
+      "originalDimensions": {
+        "width": 1440,
+        "height": 205
+      }
+    },
+    "clinique-averroes-marrakech": {
+      "asset": "/assets/profile-logos/clinique-averroes-marrakech.png",
+      "source": "https://cliniqueaverroes.com/wp-content/uploads/2024/01/logo-averroes-horizontal.png",
+      "page": "https://cliniqueaverroes.com/",
+      "branchSource": "https://cliniqueaverroes.com/",
+      "sha256": "54c7123cb24f2afeeda51d73c1b6ee3db2c9bc8efb3908c829148b36fc637834",
+      "name": "Clinique Averroès Marrakech",
+      "provenance": "Exact source asset identified in official branch HTML or script; original brand artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/sante/clinique-averroes-marrakech/",
+        "en": "/en/health/clinique-averroes-marrakech/",
+        "ar": "/ar/sihha/clinique-averroes-marrakech/",
+        "es": "/es/salud/clinique-averroes-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 500,
+        "height": 300
+      }
+    },
+    "hanane-center-spa": {
+      "asset": "/assets/profile-logos/hanane-center-spa.png",
+      "source": "https://hananecenter.com/wp-content/uploads/2026/07/logo.png",
+      "page": "https://hananecenter.com/",
+      "branchSource": "https://hananecenter.com/",
+      "sha256": "f2b21fe07d32e1ad55906446c5956c20fc0cc97b974b268d79186ab79ef3c742",
+      "name": "Hanane Center & Spa",
+      "provenance": "Named source logo URL in first-party HTML; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/sport-bien-etre/hanane-center-spa/",
+        "en": "/en/fitness-wellness/hanane-center-spa/",
+        "ar": "/ar/riyada-wa-rafah/hanane-center-spa/",
+        "es": "/es/deporte-bienestar/hanane-center-spa/"
+      },
+      "originalDimensions": {
+        "width": 410,
+        "height": 240
+      }
+    },
+    "mc-consigne-gueliz": {
+      "asset": "/assets/profile-logos/mc-consigne-gueliz.png",
+      "source": "https://www.mcconsigne.com/lovable-uploads/ebd3aa21-b1af-4559-a704-80760e6e0f09.png",
+      "page": "https://www.mcconsigne.com/marrakech/gueliz",
+      "branchSource": "https://www.mcconsigne.com/marrakech/gueliz",
+      "sha256": "4247b9ebc0ce84f1ffe260a02b30d825621823727d15d6d011132d4356756e4d",
+      "name": "MC Consigne Guéliz",
+      "provenance": "Exact source asset identified in official branch HTML or script; original brand artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/entreprises/mc-consigne-gueliz/",
+        "en": "/en/business/mc-consigne-gueliz/",
+        "ar": "/ar/aamal/mc-consigne-gueliz/",
+        "es": "/es/negocios/mc-consigne-gueliz/"
+      },
+      "originalDimensions": {
+        "width": 500,
+        "height": 500
+      }
+    },
+    "jardin-majorelle": {
+      "asset": "/assets/profile-logos/jardin-majorelle.png",
+      "source": "https://www.jardinmajorelle.com/wp-content/uploads/2024/01/cropped-logomajorelle-copie-270x270.png",
+      "page": "https://www.jardinmajorelle.com/",
+      "branchSource": "https://www.jardinmajorelle.com/",
+      "sha256": "b06f657f9cf299cb3f0df66b45a390531a8db9bb8886d146926b14cf799b3304",
+      "name": "Jardin Majorelle",
+      "provenance": "Current official Jardin Majorelle website serves the exact blue garden emblem in its site icon metadata, distinct from Fondation and outdated centenary marks. Native official 270×270 artwork visually verified; no institutional-affiliation claim.",
+      "routes": {
+        "fr": "/decouvrir/jardin-majorelle/",
+        "en": "/en/explore/jardin-majorelle/",
+        "ar": "/ar/iktashif/jardin-majorelle/",
+        "es": "/es/descubrir/jardin-majorelle/"
+      },
+      "originalDimensions": {
+        "width": 270,
+        "height": 270
+      }
+    },
+    "jawhara-fleurs": {
+      "asset": "/assets/profile-logos/jawhara-fleurs.png",
+      "source": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=192,h=192,fit=crop,f=png/m5KW7R6WwRHWn441/jawhara-fleurs-logo-mnl7BQLb96ie2ag9.png",
+      "page": "https://jawharafleurs.com/",
+      "branchSource": "https://jawharafleurs.com/",
+      "sha256": "20f92b2bbe4d0368256265942052e28817dc6b36613a8f6bacf57a1b13eedb7f",
+      "name": "Jawhara Fleurs",
+      "provenance": "Named source logo URL in first-party HTML; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/shopping/jawhara-fleurs/",
+        "en": "/en/shopping/jawhara-fleurs/",
+        "ar": "/ar/tasawwoq/jawhara-fleurs/",
+        "es": "/es/compras/jawhara-fleurs/"
+      },
+      "originalDimensions": {
+        "width": 192,
+        "height": 192
+      }
+    },
+    "ouadia-hair-marrakech": {
+      "asset": "/assets/profile-logos/ouadia-hair-marrakech.jpg",
+      "source": "https://ouadiahairmarrakech.com/media/logo.jpg",
+      "page": "https://ouadiahairmarrakech.com/assets/app-CjmDlrZM.js",
+      "branchSource": "https://ouadiahairmarrakech.com/",
+      "sha256": "9fb1401c81053ba5ac6581c6e0c6b5ebd05c00601538aa0e7ae8f2c81aa04e7a",
+      "name": "Ouadia Hair Marrakech",
+      "provenance": "Exact source asset identified in official branch HTML or script; original brand artwork; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/sport-bien-etre/ouadia-hair-marrakech/",
+        "en": "/en/fitness-wellness/ouadia-hair-marrakech/",
+        "ar": "/ar/riyada-wa-rafah/ouadia-hair-marrakech/",
+        "es": "/es/deporte-bienestar/ouadia-hair-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 1053,
+        "height": 1053
+      }
+    },
+    "spicy-asian-kitchen": {
+      "asset": "/assets/profile-logos/spicy-asian-kitchen.webp",
+      "source": "https://www.spicyasiankitchen.com/img/logo.webp",
+      "page": "https://www.spicyasiankitchen.com/",
+      "branchSource": "https://www.spicyasiankitchen.com/",
+      "sha256": "f4084c58e79f157e90382ab3dfaffee0fdf489dfb667880e27cce4103033e594",
+      "name": "Spicy Asian Kitchen",
+      "provenance": "Exact native red-on-transparent source logo recovered from original official header WebP source path, not dark square social artwork or screenshot.",
+      "routes": {
+        "fr": "/restaurants/spicy-asian-kitchen/",
+        "en": "/en/restaurants/spicy-asian-kitchen/",
+        "ar": "/ar/mataem/spicy-asian-kitchen/",
+        "es": "/es/restaurantes/spicy-asian-kitchen/"
+      },
+      "originalDimensions": {
+        "width": 208,
+        "height": 139
+      }
+    },
+    "the-quick-laundry-marrakech": {
+      "asset": "/assets/profile-logos/the-quick-laundry-marrakech.png",
+      "source": "https://www.quicklaundry.ma/wp-content/uploads/2021/04/quicklogo-color-1.png",
+      "page": "https://www.quicklaundry.ma/",
+      "branchSource": "https://www.quicklaundry.ma/",
+      "sha256": "36d7302f4f08ae7b3000afd281d2ed9c7f10d3250b394e6ff7f3b81e2e626b29",
+      "name": "The Quick Laundry Marrakech",
+      "provenance": "Named source logo URL in first-party HTML; visually confirmed exact original brand mark on white, no recoloring or screenshot.",
+      "routes": {
+        "fr": "/entreprises/the-quick-laundry-marrakech/",
+        "en": "/en/business/the-quick-laundry-marrakech/",
+        "ar": "/ar/aamal/the-quick-laundry-marrakech/",
+        "es": "/es/negocios/the-quick-laundry-marrakech/"
+      },
+      "originalDimensions": {
+        "width": 1190,
+        "height": 375
       }
     }
   }
