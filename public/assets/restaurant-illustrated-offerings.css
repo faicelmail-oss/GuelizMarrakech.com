@@ -6,3 +6,15 @@
 .restaurant-offering-overview .mav-location-title>a{white-space:normal}
 .restaurant-offering-overview{scroll-margin-top:120px}
 @media(max-width:580px){.restaurant-offering-overview .mav-location-title{gap:5px}.restaurant-offering-overview .restaurant-offering-note{margin-bottom:10px}.restaurant-offering-overview .mav-location-offerings li{font-size:15px;min-height:44px}}
+/* Each family uses a single pictogram, strong label and a compact list of
+   actual varieties; do not make a separate card for every menu dish. */
+.restaurant-offering-overview .restaurant-family-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.restaurant-offering-overview .restaurant-family-grid li{align-items:flex-start;column-gap:13px;min-height:84px;padding:17px 0}
+.restaurant-offering-overview .restaurant-family-grid li svg{width:39px;height:39px;flex:none;margin-top:3px}
+.restaurant-offering-overview .restaurant-family-grid li span{display:block;font-size:19px;font-weight:720;line-height:1.28}
+.restaurant-offering-overview .restaurant-family-grid .restaurant-family-examples{display:block;font-size:13px;font-weight:450;line-height:1.52;color:#4c6057;margin-top:5px;max-width:none}
+.restaurant-offering-overview .restaurant-family-source{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px!important;font-weight:650;margin-bottom:8px}
+.restaurant-offering-overview .restaurant-family-source a{color:#315f52;text-decoration:underline;text-underline-offset:3px}
+.restaurant-offering-overview .mav-location-columns .restaurant-family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:850px){.restaurant-offering-overview .restaurant-family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.restaurant-offering-overview .restaurant-family-grid,.restaurant-offering-overview .mav-location-columns .restaurant-family-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:13px}.restaurant-offering-overview .restaurant-family-grid li{padding:11px 0;gap:8px;min-height:70px}.restaurant-offering-overview .restaurant-family-grid li svg{width:31px;height:31px}.restaurant-offering-overview .restaurant-family-grid li span{font-size:15px}.restaurant-offering-overview .restaurant-family-grid .restaurant-family-examples{font-size:12px;line-height:1.47}.restaurant-offering-overview .restaurant-family-source{font-size:12px!important}}

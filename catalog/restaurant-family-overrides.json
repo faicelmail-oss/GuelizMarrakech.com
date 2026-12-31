@@ -1,0 +1,551 @@
+{
+  "catanzaro": {
+    "source": "https://www.catanzaro.ma/la-carte",
+    "families": {
+      "appetizers": [
+        [
+          "Burrata et caponata",
+          "Burrata & caponata",
+          "بوراتا وكابوناتا",
+          "Burrata y caponata"
+        ],
+        [
+          "Arancini",
+          "Arancini",
+          "أرانشيني",
+          "Arancini"
+        ],
+        [
+          "Carpaccio de bœuf",
+          "Beef carpaccio",
+          "كارباتشيو اللحم البقري",
+          "Carpaccio de ternera"
+        ]
+      ],
+      "salads": [
+        [
+          "César",
+          "Caesar",
+          "سيزر",
+          "César"
+        ],
+        [
+          "Chèvre chaud",
+          "Warm goat cheese",
+          "جبن الماعز الدافئ",
+          "Queso de cabra templado"
+        ],
+        [
+          "Salade de la mer",
+          "Seafood salad",
+          "سلطة بحرية",
+          "Ensalada de mariscos"
+        ],
+        [
+          "Caprice",
+          "Caprice",
+          "كابريس",
+          "Capricho"
+        ]
+      ],
+      "pizza": [
+        [
+          "Margarita",
+          "Margherita",
+          "مارغريتا",
+          "Margarita"
+        ],
+        [
+          "Pescatora",
+          "Pescatora",
+          "بيسكاتورا",
+          "Pescatora"
+        ],
+        [
+          "Quatre fromages",
+          "Four cheese",
+          "أربعة أجبان",
+          "Cuatro quesos"
+        ],
+        [
+          "Végétarienne",
+          "Vegetarian",
+          "نباتية",
+          "Vegetariana"
+        ]
+      ],
+      "pasta": [
+        [
+          "Spaghetti, tagliatelles",
+          "Spaghetti, tagliatelle",
+          "سباغيتي وتالياتيلي",
+          "Espaguetis, tallarines"
+        ],
+        [
+          "Penne, raviolis",
+          "Penne, ravioli",
+          "بيني ورافيولي",
+          "Penne y raviolis"
+        ],
+        [
+          "Lasagnes, gnocchis",
+          "Lasagna, gnocchi",
+          "لازانيا ونيوكي",
+          "Lasaña, ñoquis"
+        ]
+      ],
+      "gratin": [
+        [
+          "Lasagnes (3 variétés)",
+          "Lasagna (3 varieties)",
+          "لازانيا (3 أنواع)",
+          "Lasaña (3 variedades)"
+        ],
+        [
+          "Poisson, tagliatelles au poulet",
+          "Fish, chicken tagliatelle",
+          "سمك وتالياتيلي بالدجاج",
+          "Pescado, tallarines con pollo"
+        ],
+        [
+          "Aubergines, gnocchis",
+          "Eggplant, gnocchi",
+          "باذنجان ونيوكي",
+          "Berenjenas, ñoquis"
+        ]
+      ],
+      "seafood": [
+        [
+          "Calamars et crevettes",
+          "Calamari & prawns",
+          "كالامار وقمرون",
+          "Calamares y gambas"
+        ],
+        [
+          "Moules à la crème",
+          "Mussels with cream",
+          "بلح البحر بالكريمة",
+          "Mejillones a la crema"
+        ],
+        [
+          "Filets de poisson",
+          "Fish fillets",
+          "فيليه السمك",
+          "Filetes de pescado"
+        ],
+        [
+          "Lotte et saumon grillé",
+          "Monkfish & grilled salmon",
+          "سمك الراهب وسلمون مشوي",
+          "Rape y salmón a la parrilla"
+        ]
+      ],
+      "steak": [
+        [
+          "Filets de bœuf",
+          "Beef fillets",
+          "فيليه اللحم البقري",
+          "Solomillos de ternera"
+        ],
+        [
+          "Steak tartare",
+          "Steak tartare",
+          "ستيك تارتار",
+          "Steak tartar"
+        ],
+        [
+          "Osso buco, veau",
+          "Osso buco & veal",
+          "أوسوبوكو ولحم العجل",
+          "Ossobuco y ternera"
+        ],
+        [
+          "Souris d’agneau",
+          "Lamb shank",
+          "موزة الخروف",
+          "Jarrete de cordero"
+        ]
+      ],
+      "poultry": [
+        [
+          "Brochettes de volaille",
+          "Poultry skewers",
+          "قطبان الدجاج",
+          "Brochetas de ave"
+        ],
+        [
+          "Escalopes de volaille",
+          "Poultry escalopes",
+          "إسكالوب الدجاج",
+          "Escalopes de ave"
+        ],
+        [
+          "Émincé à la crème et champignons",
+          "Creamy poultry with mushrooms",
+          "دجاج بالكريمة والفطر",
+          "Ave con crema y champiñones"
+        ]
+      ],
+      "dessert": [
+        [
+          "Tiramisu",
+          "Tiramisu",
+          "تيراميسو",
+          "Tiramisú"
+        ],
+        [
+          "Panna cotta",
+          "Panna cotta",
+          "بانا كوتا",
+          "Panna cotta"
+        ],
+        [
+          "Moelleux au chocolat",
+          "Chocolate fondant",
+          "مولان شوكولاتة",
+          "Fondant de chocolate"
+        ],
+        [
+          "Glaces artisanales",
+          "Artisan gelato",
+          "آيس كريم حرفي",
+          "Helados artesanales"
+        ]
+      ]
+    }
+  },
+  "cafe-grec-marrakech-m-avenue": {
+    "source": "https://cafegrecmarrakech.com/wp-content/uploads/2025/08/MenuCAFEGREC-9.pdf",
+    "historic": true,
+    "families": {
+      "mezze": [
+        [
+          "Tzatziki, tarama, baba ganoush",
+          "Tzatziki, tarama, baba ganoush",
+          "تزاتزيكي وتاراما وبابا غنوج",
+          "Tzatziki, tarama y baba ganoush"
+        ]
+      ],
+      "salads": [
+        [
+          "Salade grecque",
+          "Greek salad",
+          "سلطة يونانية",
+          "Ensalada griega"
+        ],
+        [
+          "Spanakopita",
+          "Spanakopita",
+          "سباناكوبيتا",
+          "Spanakopita"
+        ],
+        [
+          "Blinis au saumon",
+          "Salmon blinis",
+          "بليني بالسلمون",
+          "Blinis de salmón"
+        ]
+      ],
+      "flatbread": [
+        [
+          "Pitas aux épinards, courgettes ou feta",
+          "Spinach, zucchini or feta pita",
+          "بيتا بالسبانخ أو الكوسة أو الفيتا",
+          "Pitas de espinacas, calabacín o feta"
+        ],
+        [
+          "Souvlaki au bœuf, poulet ou agneau",
+          "Beef, chicken or lamb souvlaki",
+          "سوفلاكي بالبقر أو الدجاج أو الخروف",
+          "Souvlaki de ternera, pollo o cordero"
+        ]
+      ],
+      "gratin": [
+        [
+          "Moussaka, pasticcio",
+          "Moussaka, pasticcio",
+          "مسقعة وباستيتشيو",
+          "Musaca y pasticcio"
+        ],
+        [
+          "Gratin de pâtes",
+          "Pasta gratin",
+          "غراتان المعكرونة",
+          "Pasta gratinada"
+        ]
+      ],
+      "rice": [
+        [
+          "Risotto façon paella",
+          "Paella-style risotto",
+          "ريزوتو على طريقة الباييلا",
+          "Risotto al estilo paella"
+        ]
+      ],
+      "steak": [
+        [
+          "Filet de bœuf Sofrito",
+          "Sofrito beef fillet",
+          "فيليه البقر سوفريتو",
+          "Solomillo de ternera Sofrito"
+        ],
+        [
+          "Côtelettes d’agneau",
+          "Lamb chops",
+          "ضلوع الخروف",
+          "Chuletas de cordero"
+        ]
+      ],
+      "poultry": [
+        [
+          "Kokoraki grillé",
+          "Grilled Kokoraki",
+          "كوكوراكي مشوي",
+          "Kokoraki a la parrilla"
+        ]
+      ],
+      "seafood": [
+        [
+          "Poulpe grillé",
+          "Grilled octopus",
+          "أخطبوط مشوي",
+          "Pulpo a la parrilla"
+        ],
+        [
+          "Saint-Pierre et palourdes",
+          "John Dory & clams",
+          "سمك جون دوري ومحار",
+          "Pez de San Pedro y almejas"
+        ],
+        [
+          "Filet de loup bar",
+          "Sea bass fillet",
+          "فيليه القاروص",
+          "Filete de lubina"
+        ]
+      ],
+      "dessert": [
+        [
+          "Gâteau à l’orange",
+          "Orange cake",
+          "كعكة البرتقال",
+          "Pastel de naranja"
+        ],
+        [
+          "Glaces",
+          "Ice cream",
+          "آيس كريم",
+          "Helados"
+        ]
+      ],
+      "mocktail": [
+        [
+          "Limonade à la fraise",
+          "Strawberry lemonade",
+          "ليموناضة بالفراولة",
+          "Limonada de fresa"
+        ],
+        [
+          "Berry Sparkler",
+          "Berry Sparkler",
+          "بيري سباركلر",
+          "Berry Sparkler"
+        ]
+      ],
+      "cocktail": [
+        [
+          "Hibiscus Paloma",
+          "Hibiscus Paloma",
+          "هيبيسكوس بالوما",
+          "Hibiscus Paloma"
+        ]
+      ]
+    }
+  },
+  "toro-by-richard-sandoval-m-avenue": {
+    "source": "https://www.toromarrakech.com/menus",
+    "families": {
+      "steak": [],
+      "seafood": []
+    }
+  },
+  "fatburger-m-avenue": {
+    "source": "https://m-avenue.ma/en/cafes-et-restaurants/fat-burger/",
+    "families": {
+      "burger": [],
+      "sandwich": []
+    }
+  },
+  "royal-kebab-m-avenue": {
+    "source": "https://m-avenue.ma/en/cafes-et-restaurants/royal-kebab/",
+    "families": {
+      "steak": [],
+      "kebab": []
+    }
+  },
+  "inverse-by-cr7-marrakech": {
+    "source": "https://www.pestana.com/en/hotel/pestana-cr7-marrakech",
+    "families": {
+      "tapas": [],
+      "drinks": []
+    }
+  },
+  "chez-lamine": {
+    "source": "https://www.tripadvisor.fr/Restaurant_Review-g293734-d2434157-Reviews-Chez_Lamine-Marrakech_Marrakech_Safi.html",
+    "historic": true,
+    "families": {
+      "tanjia": [
+        [
+          "Méchoui, tanjia marrakchie",
+          "Mechoui, Marrakchi tanjia",
+          "مشوي وطنجية مراكشية",
+          "Mechoui y tangia de Marrakech"
+        ]
+      ]
+    }
+  },
+  "lenvers-marrakech": {
+    "source": "https://www.tripadvisor.fr/Restaurant_Review-g293734-d10299711-Reviews-L_envers-Marrakech_Marrakech_Safi.html",
+    "historic": true,
+    "families": {
+      "tapas": [],
+      "sandwich": [
+        [
+          "Bagels",
+          "Bagels",
+          "بيغل",
+          "Bagels"
+        ]
+      ],
+      "cocktail": [],
+      "wine": []
+    }
+  },
+  "so-lounge-marrakech": {
+    "source": "https://sofitel.accor.com/en/hotels/3569/R007.restaurant.html",
+    "families": {
+      "sushi": [],
+      "cocktail": []
+    }
+  },
+  "sahbi-sahbi": {
+    "source": "https://www.sahbisahbi.com/en/",
+    "families": {
+      "moroccan": []
+    }
+  },
+  "marcelona": {
+    "source": "https://movenpick.accor.com/en/hotels/marrakech/B4P6/restaurants/R005.html",
+    "families": {
+      "tapas": [
+        [
+          "Tortilla, croquettes, patatas bravas",
+          "Tortilla, croquettes, patatas bravas",
+          "تورتيلا وكروكيت وبطاطا برافاس",
+          "Tortilla, croquetas, patatas bravas"
+        ]
+      ],
+      "rice": [
+        [
+          "Paella",
+          "Paella",
+          "باييلا",
+          "Paella"
+        ]
+      ],
+      "cocktail": [],
+      "wine": []
+    }
+  },
+  "la-table-du-marche-hivernage": {
+    "source": "https://www.hivernage-hotel.com/restaurant-hivernage-marrakech/",
+    "families": {
+      "seafood": [
+        [
+          "Loup bar au Josper",
+          "Josper-grilled sea bass",
+          "قاروص مشوي على جوسبر",
+          "Lubina al Josper"
+        ]
+      ],
+      "poultry": [
+        [
+          "Poulet à la moutarde",
+          "Mustard chicken",
+          "دجاج بالخردل",
+          "Pollo a la mostaza"
+        ]
+      ],
+      "steak": [
+        [
+          "Entrecôte au Josper",
+          "Josper-grilled ribeye",
+          "ستيك مشوي على جوسبر",
+          "Entrecot al Josper"
+        ]
+      ]
+    }
+  },
+  "malak-emeraude": {
+    "source": "https://www.malakemeraude.com/la-cuisine/",
+    "families": {
+      "moroccan": []
+    }
+  },
+  "bazzart-restaurant-marrakech": {
+    "source": "https://all.accor.com/hotel/6218/index.fr.shtml",
+    "families": {
+      "breakfast": [],
+      "children": []
+    }
+  },
+  "chez-bejgueni": {
+    "source": "https://jbujb.ma/fr/business/restaurant-chez-bejgueni-540",
+    "families": {
+      "steak": [
+        [
+          "Brochettes, côtelettes",
+          "Skewers, chops",
+          "قطبان وضلوع",
+          "Brochetas y chuletas"
+        ],
+        [
+          "Kefta, saucisses",
+          "Kefta, sausages",
+          "كفتة ونقانق",
+          "Kefta y salchichas"
+        ],
+        [
+          "Foie, cœur, rognons",
+          "Liver, heart, kidneys",
+          "كبد وقلب وكلي",
+          "Hígado, corazón y riñones"
+        ]
+      ],
+      "poultry": [
+        [
+          "Dinde grillée",
+          "Grilled turkey",
+          "ديك رومي مشوي",
+          "Pavo a la parrilla"
+        ]
+      ],
+      "tagine": [],
+      "salads": [],
+      "coffee": [
+        [
+          "Thé à la menthe",
+          "Mint tea",
+          "أتاي بالنعناع",
+          "Té de menta"
+        ]
+      ]
+    }
+  },
+  "nosh-marrakech": {
+    "source": "https://all.accor.com/hotel/B4P6/index.en.shtml",
+    "families": {
+      "lebanese": []
+    }
+  }
+}

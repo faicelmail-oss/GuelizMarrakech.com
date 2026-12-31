@@ -1,4 +1,4 @@
-"""Compact, illustrated dining overview using only exact reviewed menu entries.
+"""Comprehensive, illustrated food families based on reviewed menus and venue sources.
 
 The full menu/practical panels and existing M Avenue profiles remain intact.
 No prices, availability promises or new business/dish facts are introduced.
@@ -9,12 +9,14 @@ from html import escape
 import json,re
 from restaurant_dining_details import DATA,sections,note
 from m_avenue_location_content import COPY,LANG
+from restaurant_food_families import FAMILIES, grouped, display_labels
+OVERRIDES=json.loads(Path(__file__).with_name("restaurant-family-overrides.json").read_text())
 P=Path(__file__).with_name('restaurant-illustrated-offerings.json')
 CATALOG=json.loads(P.read_text())
 MAV_CSS='<link rel="stylesheet" href="/assets/m-avenue/profile-location.css?v=2">'
-CSS='<link rel="stylesheet" href="/assets/restaurant-illustrated-offerings.css?v=1">'
+CSS='<link rel="stylesheet" href="/assets/restaurant-illustrated-offerings.css?v=2">'
 HISTORIC=['Exemples de spécialités documentées','Previously documented specialties','أمثلة على الأطباق الموثقة سابقًا','Especialidades documentadas anteriormente']
-DELIVERY=['Sélection de spécialités à emporter','Delivery menu specialties','مختارات من قائمة التوصيل','Especialidades de la carta a domicilio']
+DELIVERY=['Spécialités de la carte de livraison','Delivery menu specialties','مختارات من قائمة التوصيل','Especialidades de la carta a domicilio']
 MENU=['Voir la carte','View the menu','عرض قائمة الطعام','Ver la carta']
 REPORT_LINK=['Voir les plats documentés','View documented dishes','عرض الأطباق الموثقة','Ver los platos documentados']
 DELIVERY_LINK=['Voir la sélection de livraison','View the delivery selection','عرض مختارات التوصيل','Ver la selección a domicilio']
@@ -24,6 +26,7 @@ SERVICE_NOTE=['Offres documentées de l’établissement','Documented offerings 
 # Where no matching pictogram exists, these 40x40 silhouettes retain its exact
 # solid, warm ochre/teal/rust vocabulary; no misleading pizza-shaped pita icon.
 NEW_ICONS={
+ 'gratin':'<path d="M2 14h36v6H2z" fill="#9c533c"/><path d="M5 16h30l-5 17H10z" fill="#d69848"/><ellipse cx="20" cy="14" rx="15" ry="7" fill="#efb140"/><path d="m9 13 5-2m4 5 5-4m4 3 4-2" stroke="#9c533c" stroke-width="2.5" stroke-linecap="round"/><path d="M11 29h18" stroke="#fff2cd" stroke-width="2"/>',
  'tagine':'<ellipse cx="20" cy="31" rx="18" ry="6" fill="#9c533c"/><path d="M4 28 17 10h6l13 18z" fill="#d69848"/><path d="m20 10 5 18h11L23 10z" fill="#b7783d"/><rect x="16" y="7" width="8" height="4" rx="2" fill="#9c533c"/><ellipse cx="20" cy="29" rx="17" ry="3" fill="#efb140"/>',
  'couscous':'<ellipse cx="20" cy="18" rx="17" ry="10" fill="#efb140"/><path d="M3 19h34q0 17-17 17T3 19z" fill="#277d71"/><path d="M10 15l4-7 5 8M23 15l6-8 4 9" stroke="#326e55" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="13" cy="16" r="3" fill="#d65b45"/><circle cx="24" cy="12" r="3" fill="#efb140"/><path d="M11 30h18" stroke="#b8dbd2" stroke-width="2"/>',
  'rice':'<ellipse cx="20" cy="15" rx="16" ry="9" fill="#efb140"/><path d="M4 16h32q0 19-16 19T4 16z" fill="#277d71"/><path d="m11 12 4 2m4-5 4 2m4 3 4 2m-13 1 4 1" stroke="#fffdf7" stroke-width="2.5" stroke-linecap="round"/><circle cx="12" cy="17" r="2" fill="#d65b45"/><circle cx="27" cy="10" r="2" fill="#326e55"/><path d="M12 30h16" stroke="#b8dbd2" stroke-width="2"/>',
@@ -46,50 +49,107 @@ def icon(location,key):
  if key in NEW_ICONS:return '<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">'+NEW_ICONS[key]+'</svg>'
  assert key in APPROVED,key
  return location.icon(key)
-def rows(d,j):
- k=d['slug'];record=DATA.get(k)
- if k in CATALOG['menu']:
-  assert record,k
-  by_name={x['name'][1]:x['name'][j] for group in sections(record) for x in group['dishes']}
-  out=[(by_name[name],key) for name,key in CATALOG['menu'][k]]
-  assert len(out)==len(set(name for name,key in out)),(k,j)
-  return out,record
+
+MAV_IDS={'15238','9648','13100','13118','9146','cote-sud','15255','13111','13135','15243','13142','13107','15260','11040'}
+# Source gaps are not silently promoted into an official menu. These two
+# profiles have reported dishes but no establishment-authored food menu.
+UNVERIFIED={'bouillon-gueliz','petanque-social-club','buddha-bar-marrakech'}
+GAP=['Carte à consulter auprès de l’établissement','Ask the restaurant for its menu','استفسر من المطعم عن قائمة الطعام','Consulta la carta con el restaurante']
+GAP_DETAIL=['Pour connaître les plats du moment, contactez le restaurant.','Contact the restaurant for current dishes.','تواصل مع المطعم لمعرفة الأطباق الحالية.','Consulta al restaurante los platos del momento.']
+OFFICIAL=['Carte ou spécialités publiées par l’établissement','Menu or specialties published by the venue','قائمة أو أطباق منشورة من طرف المطعم','Carta o especialidades publicadas por el establecimiento']
+HISTORY_SOURCE=['Carte antérieure · la carte peut évoluer','Previously published menu · current menu may differ','قائمة سابقة · قد تتغير قائمة الطعام','Carta publicada anteriormente · puede variar']
+SOURCE=['Carte officielle','Official menu','القائمة الرسمية','Carta oficial']
+MORE=['Voir la carte détaillée','See detailed menu','عرض القائمة المفصلة','Ver la carta detallada']
+# Reported records with corroborated operator menu links can retain all
+# existing menu entries as historical examples. Others display only
+# source-backed family categories reviewed separately.
+REPORTED_MENUS={'al-fassia-gueliz':'https://alfassia.com/wp-content/uploads/2022/08/menu%20al%20fassia%20tagine.pdf',
+ 'farmers-marrakech':'https://cdn.prod.website-files.com/6613006e0483587c79f206db/6adcd96a9956dd5f4f7de14f_Menu.pdf',
+ 'the-lotus-club':'https://www.lelotusclub.com/wp-content/uploads/2025/07/Lotus-Club-Menu.pdf',
+ 'nativkitchen-m-avenue':'https://nativkitchen66.godaddysites.com/menu',
+ 'sushi-box-m-avenue':'https://mavenue.sushibox.ma/',
+ 'oryana-m-avenue':'https://menu-oryana-restaurant.com/'}
+def rows(d,j,location=None):
+ k=d['slug'];record=DATA.get(k);mav=str(d.get('officialId','')) in MAV_IDS and not d.get('mavenueSupplement')
+ if k not in CATALOG['menu'] and k not in CATALOG['services'] and not mav:return [],None
+ if k in UNVERIFIED:return [],{'gap':True}
+ if k in OVERRIDES:
+  override=OVERRIDES[k];out=[]
+  for key,examples in override['families'].items():
+   fam=FAMILIES[key];out.append((fam[j],fam[4],[x[j] for x in examples]))
+  return out,{'override':override,'record':record}
+ if record:
+  reviewed=grouped(record,sections)
+  out=[(display_labels(key,r)[j],r['icon'],[x[j] for x in r['examples']]) for key,r in reviewed.items()]
+  return out,{'record':record}
  if k in CATALOG['services']:
-  # The exact localized, source-reviewed profile service names are validated
-  # against the established record on every build. No guessed dish names.
   source=d['profileServices'][j].split(' • ')
   out=[]
   for item in CATALOG['services'][k]:
    assert item['labels'][j]==source[item['index']],(k,j,item)
-   out.append((source[item['index']],item['icon']))
-  return out,None
+   out.append((source[item['index']],item['icon'],[]))
+  return out,{'service':True}
+ if mav:
+  assert location,k
+  out=[]
+  for leaf in location.leaves(str(d['officialId']),False):
+   out.append((location.label(leaf,LANG[j]),'dining',[]))
+  return out,{'service':True}
  return [],None
 
 def render(s,d,j,location):
- if d.get('formerVenue') or (d.get('mavenueChildSlug') and not d.get('mavenueSupplement')):return s
- offers,record=rows(d,j)
- if not offers:return s
- assert 'id="restaurant-offerings-overview"' not in s and 'class="mav-location-offerings"' not in s,d['slug']
- # Current and historical menus are distinct: a previous or older menu is
- # presented as documented examples, not advertised as guaranteed current.
- title=COPY[LANG[j]][0];linklabel=MENU[j]
- if record:
+ if d.get('formerVenue'):return s
+ offers,metadata=rows(d,j,location)
+ if metadata is None:return s
+ mav=str(d.get('officialId','')) in MAV_IDS and not d.get('mavenueSupplement')
+ # Fresh ordinary pages reference no grid; an existing deployed section is
+ # also supported for offline exact-content comparisons.
+ old=re.search(r'<section id="restaurant-offerings-overview".*?</section>',s,re.S)
+ if old:
+  s=s.replace(old[0],'',1)
+  s=re.sub(r'<a href="#restaurant-offerings-overview">.*?</a>','',s,count=1)
+  s=s.replace('<link rel="stylesheet" href="/assets/restaurant-illustrated-offerings.css?v=1">','',1)
+ if metadata.get('gap'):return s
+ title=COPY[LANG[j]][0];record=metadata.get('record');override=metadata.get('override');qualifier='';url=None
+ if metadata.get('gap'):
+  qualifier=GAP_DETAIL[j]
+ elif override:
+  url=override['source']
+  if override.get('historic'):qualifier=HISTORY_SOURCE[j]
+ elif record:
   previous=record.get('sourceKind')=='reported' or bool(record.get('menuYear') and record['menuYear']<date.fromisoformat(record['checked']).year)
   delivery=record.get('sourceKind')=='delivery'
-  if previous:title=HISTORIC[j];linklabel=REPORT_LINK[j]
-  elif delivery:title=DELIVERY[j];linklabel=DELIVERY_LINK[j]
-  qualifier=note(record,j)
-  if record.get('sourceKind')!='reported':qualifier+=' · '+CHANGE[j]
-  link=f'<a href="#selected-dishes">{e(linklabel)}</a>' if 'id="selected-dishes"' in s else ''
+  if previous:qualifier=HISTORY_SOURCE[j]
+  elif delivery:qualifier=['Carte de livraison','Delivery menu','قائمة التوصيل','Carta a domicilio'][j]
+  else:qualifier=''
+  url=record.get('menuUrl') or REPORTED_MENUS.get(d['slug'])
+ elif metadata.get('service'):qualifier=''
+ link=f'<a href="#selected-dishes">{e(MORE[j])}</a>' if 'id="selected-dishes"' in s and not metadata.get('gap') else ''
+ # Direct provenance for the source-backed summary, without extra menu pricing.
+ if url:link+=f'<a href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(SOURCE[j] if not override or "menu" in url or ".pdf" in url or "carte" in url else COPY[LANG[j]][10])}</a>'
+ tags=[]
+ for label,key,examples in offers:
+  # Display a concise selection of varieties, all source families remain.
+  # Catanzaro's explicitly checked family details are already compact.
+  visible=examples[:4] if override else examples[:3]
+  examples_html=f'<small class="restaurant-family-examples">{e(" · ".join(visible))}</small>' if visible else ''
+  tags.append(f'<li>{icon(location,key)}<div><span>{e(label)}</span>{examples_html}</div></li>')
+ grid=(f'<ul class="mav-location-offerings restaurant-family-grid" aria-label="{e(title)}">{"".join(tags)}</ul>') if tags else ""
+ note_html=f'<p class="restaurant-offering-note">{e(qualifier)}</p>' if qualifier else ''
+ if mav:
+  # Replace only the old food grid, retaining approved M Avenue plan links,
+  # official venue link, related listings and masthead.
+  m=re.search(r'<section id="at-this-location"[^>]*>.*?</section>',s,re.S);assert m,d['slug']
+  body,n=re.subn(r'<ul class="mav-location-offerings"[^>]*>.*?</ul>',lambda _:grid,m[0],count=1,flags=re.S);assert n==1,d['slug']
+  body=body.replace('class="information-section mav-location"','class="information-section mav-location restaurant-offering-overview"',1)
+  if link:body=body.replace('<div class="mav-location-columns">',f'<div class="restaurant-family-source">{link}</div><div class="mav-location-columns">',1)
+  body=body.replace('<div class="mav-location-columns">',note_html+'<div class="mav-location-columns">',1)
+  s=s.replace(m[0],body,1)
  else:
-  qualifier=SERVICE_NOTE[j];link=''
- tags=''.join(f'<li>{icon(location,key)}<div><span>{e(label)}</span></div></li>' for label,key in offers)
- body=(f'<section id="restaurant-offerings-overview" class="information-section mav-location restaurant-offering-overview">'
-       f'<div class="mav-location-title"><h2>{e(title)}</h2>{link}</div>'
-       f'<p class="restaurant-offering-note">{e(qualifier)}</p>'
-       f'<ul class="mav-location-offerings" aria-label="{e(title)}">{tags}</ul></section>')
- s,n=re.subn(r'(<div class="info-columns">)',lambda m:body+m[1],s,count=1);assert n==1,d['slug']
- s,n=re.subn(r'(<nav class="section-nav"[^>]*>.*?<a href="#about">.*?</a>)',lambda m:m[1]+f'<a href="#restaurant-offerings-overview">{e(title)}</a>',s,count=1,flags=re.S);assert n==1,d['slug']
+  body=(f'<section id="restaurant-offerings-overview" class="information-section mav-location restaurant-offering-overview">'
+       f'<div class="mav-location-title"><h2>{e(title)}</h2><div class="restaurant-family-source">{link}</div></div>{note_html}{grid}</section>')
+  s,n=re.subn(r'(<div class="info-columns">)',lambda m:body+m[1],s,count=1);assert n==1,d['slug']
+  s,n=re.subn(r'(<nav class="section-nav"[^>]*>.*?<a href="#about">.*?</a>)',lambda m:m[1]+f'<a href="#restaurant-offerings-overview">{e(title)}</a>',s,count=1,flags=re.S);assert n==1,d['slug']
  if MAV_CSS not in s:s=s.replace('</head>',MAV_CSS+'</head>',1)
  if CSS not in s:s=s.replace('</head>',CSS+'</head>',1)
  return s
