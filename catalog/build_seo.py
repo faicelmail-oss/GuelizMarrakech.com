@@ -804,3 +804,6 @@ for u,a in audit.items():
 print('SEO build audit passed: all canonicals, titles, descriptions, headings, language alternates, JSON-LD and internal links.')
 
 
+# Explicitly overwrite old retained CDN objects without putting them in discovery.
+from retired_editorial import build as retire_editorial
+retire_editorial(ROOT,indexed)
