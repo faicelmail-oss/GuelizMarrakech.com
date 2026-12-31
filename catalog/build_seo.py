@@ -12,6 +12,8 @@ ORIGIN=os.environ.get('GUELIZ_CANONICAL_ORIGIN','https://guelizmarrakech.com').r
 OLD_ORIGIN='https://gueliz-marrakech.onrender.com'
 LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablissement','place','makan','establecimiento']
 DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
+from m_avenue_location import Correction, is_m_avenue
+m_avenue_location=Correction();m_avenue_location.prepare(ROOT)
 from locales import T,ADVICE
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
@@ -183,6 +185,7 @@ def full_desc(d,j,s):
 def profile_title(d,j):
  n=d['name'];typ=d['types'][j];star=hotelinfo.get(d['slug'],{}).get('stars')
  if star:typ=[f'{star} étoiles',f'{star}-star hotel',f'{star} نجوم',f'{star} estrellas'][j]
+ if is_m_avenue(d):return [f'{n} – {typ} sur l’avenue de la Ménara, Marrakech',f'{n} – {typ} on Avenue de la Ménara, Marrakech',f'{n} – {typ} في شارع المنارة، مراكش',f'{n} – {typ} en la avenida de la Menara, Marrakech'][j]
  if 'hivernage' in d.get('address','').casefold():return [f'{n} – {typ} à l’Hivernage, Marrakech',f'{n} – {typ} in Hivernage, Marrakech',f'{n} – {typ} في الحي الشتوي، مراكش',f'{n} – {typ} en Hivernage, Marrakech'][j]
  return [f'{n} – {typ} à Guéliz, Marrakech',f'{n} – {typ} in Guéliz, Marrakech',f'{n} – {typ} في جليز، مراكش',f'{n} – {typ} en Guéliz, Marrakech'][j]
 # Snapshot entire sitemap before moving paths. The old source is untouched in git.
@@ -690,6 +693,7 @@ for u in indexed:
 ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
 news_sitemap(ROOT,ORIGIN,news_entries)
+m_avenue_location.apply_public(OUT,{file(new(j,d)) for j in range(4) for d in data if is_m_avenue(d)})
 from arabic_spelling import normalize_public
 normalize_public(OUT)
 from analytics_consent import build as build_analytics_consent

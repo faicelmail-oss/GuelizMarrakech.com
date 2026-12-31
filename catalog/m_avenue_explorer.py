@@ -40,7 +40,7 @@ def render(locale):
       f'<section class="mav-content"><div class="mav-content-lead"><div><span class="mv2-kicker">M AVENUE</span><h2>{text(intro["title"],locale)}</h2><p>{text(intro["description"],locale)}</p><p>{a("https://m-avenue.ma/plan/",plan)}</p></div>'
       f'<figure><img src="/assets/m-avenue/m-avenue-2026.webp" width="{media[1]["webDimensions"][0]}" height="{media[1]["webDimensions"][1]}" loading="lazy" decoding="async" alt="{text(media[1]["alt"],locale)}"><figcaption>{escape(photo)}: {credit}.</figcaption></figure></div>'
       f'<div class="mav-content-band">{"".join(sections)}</div><section class="mav-practical-v2"><h2>{escape(practical)}</h2>{"".join(practical_items)}</section></section></section>'
-      '<script defer src="/assets/m-avenue/data.js"></script><script defer src="/assets/m-avenue/avenue-3d.js?v=2"></script><script defer src="/assets/m-avenue/logo-variants.js?v=4"></script><script defer src="/assets/m-avenue/experience.js?v=4"></script>')
+      '<script defer src="/assets/m-avenue/data.js"></script><script defer src="/assets/m-avenue/avenue-3d.js?v=2"></script><script defer src="/assets/m-avenue/logo-variants.js?v=4"></script><script defer src="/assets/m-avenue/experience.js?v=5"></script>')
 def embed_m_avenue(page, locale):
     if 'data-m-avenue-experience' in page:return page
     marker='<div class="info-columns">'
