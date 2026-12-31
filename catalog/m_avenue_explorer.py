@@ -21,7 +21,8 @@ def render(locale):
     credit=' · '.join(a(m['source'],m['author'])+' ('+a(m['licenseUrl'],m['license'])+', '+escape(m['date'])+')' for m in media)
     # Genuine photographed overview, source-based details, with full directory accessible without JS.
     offsite={'fr':' · Médina, hors M Avenue','en':' · Medina, outside M Avenue','ar':' · المدينة العتيقة، خارج إم أفنيو','es':' · Medina, fuera de M Avenue'}[locale]
-    link_rows=''.join(f'<li>{a(x["local"].get(locale,x["source"]),x["name"])}{escape(offsite) if x.get("offsite") else ""}</li>' for x in DATA)
+    former={'fr':' · Ancienne adresse','en':' · Former venue','ar':' · عنوان سابق','es':' · Antiguo establecimiento'}[locale]
+    link_rows=''.join(f'<li>{a(x["local"].get(locale,x["source"]),x["name"])}{escape(offsite) if x.get("offsite") else escape(former) if x.get("former") else ""}</li>' for x in DATA)
     sections=[]
     for sec in chapters:
         features=''.join(f'<li>{a(f["profileLinks"].get(locale,f["officialSource"]),f["name"])} <span>· {text(f["description"],locale)}</span></li>' for f in sec['features'])
@@ -41,7 +42,7 @@ def render(locale):
       f'<section class="mav-content"><div class="mav-content-lead"><div><span class="mv2-kicker">M AVENUE</span><h2>{text(intro["title"],locale)}</h2><p>{text(intro["description"],locale)}</p><p>{a("https://m-avenue.ma/plan/",plan)}</p></div>'
       f'<figure><img src="/assets/m-avenue/m-avenue-2026.webp" width="{media[1]["webDimensions"][0]}" height="{media[1]["webDimensions"][1]}" loading="lazy" decoding="async" alt="{text(media[1]["alt"],locale)}"><figcaption>{escape(photo)}: {credit}.</figcaption></figure></div>'
       f'<div class="mav-content-band">{"".join(sections)}</div><section class="mav-practical-v2"><h2>{escape(practical)}</h2>{"".join(practical_items)}</section></section></section>'
-      '<script defer src="/assets/m-avenue/data.js?v=9"></script><script defer src="/assets/m-avenue/intent-data.js?v=9"></script><script defer src="/assets/m-avenue/logo-variants.js?v=9"></script><script defer src="/assets/m-avenue/experience.js?v=9"></script><script defer src="/assets/m-avenue/finder.js?v=9"></script>')
+      '<script defer src="/assets/m-avenue/data.js?v=10"></script><script defer src="/assets/m-avenue/intent-data.js?v=10"></script><script defer src="/assets/m-avenue/logo-variants.js?v=9"></script><script defer src="/assets/m-avenue/experience.js?v=10"></script><script defer src="/assets/m-avenue/finder.js?v=10"></script>')
 def embed_m_avenue(page, locale):
     if 'data-m-avenue-experience' in page:return page
     marker='<div class="info-columns">'

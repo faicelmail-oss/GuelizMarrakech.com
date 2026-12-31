@@ -60,7 +60,7 @@ const intentIds={
  entertainment:[9893,13677],
  services:[13220,13241,14523,13246]
 };
-const data=window.MAvenueData.map((e,i)=>{const intent=Object.keys(intentIds).filter(k=>intentIds[k].includes(e.officialId));if(!e.officialId&&e.category==='dining')intent.push('restaurants');return {...e,viewId:e.officialId??-(i+1),intent:intent.length?intent:['other']};});
+const data=window.MAvenueData.map((e,i)=>{const intent=Object.keys(intentIds).filter(k=>intentIds[k].includes(e.officialId));if(!e.officialId&&!e.former&&e.category==='dining')intent.push('restaurants');return {...e,viewId:e.officialId??-(i+1),intent:intent.length?intent:['other']};});
 const filterCopy={en:['All specialties','Filter by specialty','On the official plan','Clear','Search by brand or what you need'],fr:['Toutes les spécialités','Filtrer par spécialité','Sur le plan officiel','Effacer','Rechercher une marque ou un besoin'],ar:['جميع التخصصات','تصفية حسب التخصص','على المخطط الرسمي','مسح','ابحث عن علامة أو خدمة'],es:['Todas las especialidades','Filtrar por especialidad','En el plano oficial','Borrar','Busca una marca o lo que necesitas']}[lang]??['All specialties','Filter by specialty','On the official plan','Clear','Search by brand or what you need'];
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
@@ -85,26 +85,28 @@ const $=s=>wrap.querySelector(s), $$=s=>Array.from(wrap.querySelectorAll(s));
 let selected=null,category='all',page=0,query='',specialty='all',mappedOnly=false;
 const logo=(e)=>{let path=window.MAvenueLogoVariants?.[e.officialId]?.asset;if(!path)return '';return '<img loading="lazy" decoding="async" src="'+esc(path)+'" alt="">';};
 const normalize=v=>String(v||'').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim().toLowerCase();
-function matches(x){const tokens=normalize(query).split(/\s+/).filter(Boolean),verified=window.MAvenueIntentData?.records?.[x.officialId==null?'cote-sud':String(x.officialId)],terms=(verified?.paths||[]).flatMap(path=>path.flatMap(k=>Object.values(window.MAvenueIntentData?.labels?.[k]||{}))).join(' '),hay=normalize(x.name+' '+Object.values(strings).map(l=>l[x.category]).join(' ')+' '+x.intent.flatMap(k=>allLabels[k]||[]).join(' ')+' '+terms);return (category==='all'||x.category===category)&&(specialty==='all'||x.intent.includes(specialty))&&(!mappedOnly||!!(x.side&&Number.isFinite(x.planY)))&&(tokens.every(v=>hay.includes(v))||!!query&&normalize(x.name).replace(/\s/g,'').includes(normalize(query).replace(/\s/g,'')));}
-function refreshSpecialties(){let keys=Object.keys(allLabels).filter(k=>data.some(x=>(category==='all'||x.category===category)&&x.intent.includes(k)));if(specialty!=='all'&&!keys.includes(specialty))specialty='all';$('.mv2-specialty').innerHTML='<option value="all">'+esc(filterCopy[0])+'</option>'+keys.map(k=>'<option value="'+k+'">'+esc(allLabels[k][localeIndex])+'</option>').join('');$('.mv2-specialty').value=specialty;}
+function matches(x){const tokens=normalize(query).split(/\s+/).filter(Boolean),verified=window.MAvenueIntentData?.records?.[x.localKey||(x.officialId==null?'cote-sud':String(x.officialId))],terms=(verified?.paths||[]).flatMap(path=>path.flatMap(k=>Object.values(window.MAvenueIntentData?.labels?.[k]||{}))).join(' '),hay=normalize(x.name+' '+Object.values(strings).map(l=>l[x.category]).join(' ')+' '+x.intent.flatMap(k=>allLabels[k]||[]).join(' ')+' '+terms);return (category==='all'||(!x.former&&x.category===category))&&(specialty==='all'||x.intent.includes(specialty))&&(!mappedOnly||!!(x.side&&Number.isFinite(x.planY)))&&(tokens.every(v=>hay.includes(v))||!!query&&normalize(x.name).replace(/\s/g,'').includes(normalize(query).replace(/\s/g,'')));}
+function refreshSpecialties(){let keys=Object.keys(allLabels).filter(k=>data.some(x=>(category==='all'||(!x.former&&x.category===category))&&x.intent.includes(k)));if(specialty!=='all'&&!keys.includes(specialty))specialty='all';$('.mv2-specialty').innerHTML='<option value="all">'+esc(filterCopy[0])+'</option>'+keys.map(k=>'<option value="'+k+'">'+esc(allLabels[k][localeIndex])+'</option>').join('');$('.mv2-specialty').value=specialty;}
 
 const offsiteLabel={fr:'Médina · hors M Avenue',en:'Medina · outside M Avenue',ar:'المدينة العتيقة · خارج إم أفنيو',es:'Medina · fuera de M Avenue'}[lang];
+const formerLabel={fr:'Ancienne adresse',en:'Former venue',ar:'عنوان سابق',es:'Antiguo establecimiento'}[lang];
+const currentLabel={fr:'Voir Nāma Rooftop',en:'View Nāma Rooftop',ar:'عرض ناما روفتوب',es:'Ver Nāma Rooftop'}[lang];
 function renderBrands(){
  let list=data.filter(matches);
  let total=list.length,size=matchMedia('(max-width:720px)').matches?10:20;page=Math.max(0,Math.min(page,Math.max(0,Math.ceil(total/size)-1)));
  $('.mv2-brands-count').textContent=total+' '+t.result+(total>size?' · '+(page+1)+' / '+Math.ceil(total/size):'');
- $('.mv2-brand-grid').innerHTML=list.slice(page*size,(page+1)*size).map(e=>'<button class="mv2-brand '+(logo(e)?'has-mark':'text-only')+'" type="button" data-brand="'+e.viewId+'" aria-pressed="'+(selected===e.viewId)+'"><span class="mv2-brand-logo">'+logo(e)+'</span><span class="mv2-brand-name">'+esc(e.name)+'</span><small>'+esc(e.offsite?offsiteLabel:(e.intent[0]==='other'?t[e.category]:(allLabels[e.intent[0]]?.[localeIndex]||t[e.category])))+'</small></button>').join('') || '<p>'+esc(t.no)+'</p>';
+ $('.mv2-brand-grid').innerHTML=list.slice(page*size,(page+1)*size).map(e=>'<button class="mv2-brand '+(logo(e)?'has-mark':'text-only')+'" type="button" data-brand="'+e.viewId+'" aria-pressed="'+(selected===e.viewId)+'"><span class="mv2-brand-logo">'+logo(e)+'</span><span class="mv2-brand-name">'+esc(e.name)+'</span><small>'+esc(e.offsite?offsiteLabel:e.former?formerLabel:(e.intent[0]==='other'?t[e.category]:(allLabels[e.intent[0]]?.[localeIndex]||t[e.category])))+'</small></button>').join('') || '<p>'+esc(t.no)+'</p>';
  $('[data-prev]').disabled=page===0;$('[data-more]').disabled=(page+1)*size>=total;
 }
 function choose(id,focus=false,scroll=false){
  const e=data.find(x=>x.viewId===id);if(!e)return;selected=id;
  $('.mv2-selected-logo').innerHTML=logo(e);
- $('.mv2-selected-kind').textContent=e.offsite?offsiteLabel:(e.intent[0]==='other'?t[e.category]:e.intent.map(k=>allLabels[k]?.[localeIndex]).filter(Boolean).join(' · '));
+ $('.mv2-selected-kind').textContent=e.offsite?offsiteLabel:e.former?formerLabel:(e.intent[0]==='other'?t[e.category]:e.intent.map(k=>allLabels[k]?.[localeIndex]).filter(Boolean).join(' · '));
  $('.mv2-selection h3').textContent=e.name;
  const mapped=!!(e.side&&Number.isFinite(e.planY));
- $('.mv2-selected-info').textContent=e.offsite?offsiteLabel:(mapped?'':t.unmapped);
- const local=e.local?.[lang];const detailSource=e.offsite?e.source:window.MAvenueIntentData?.records?.[e.officialId==null?'cote-sud':String(e.officialId)]?.detailSource||e.source;
- $('.mv2-selected-actions').innerHTML=(local?'<a href="'+esc(local)+'">'+esc(t.profile)+' ↗</a>':'')+'<a href="'+esc(detailSource)+'" target="_blank" rel="noopener noreferrer">'+esc(t.official)+' ↗</a>'+(mapped?'<a href="https://m-avenue.ma/plan/" target="_blank" rel="noopener noreferrer">'+esc(t.map)+' ↗</a>':'');
+ $('.mv2-selected-info').textContent=e.offsite?offsiteLabel:e.former?formerLabel:(mapped?'':t.unmapped);
+ const local=e.local?.[lang];const detailSource=e.offsite?e.source:window.MAvenueIntentData?.records?.[e.localKey||(e.officialId==null?'cote-sud':String(e.officialId))]?.detailSource||e.source;
+ $('.mv2-selected-actions').innerHTML=e.former?((local?'<a href="'+esc(local)+'">'+esc(t.profile)+' ↗</a>':'')+'<a href="'+esc(e.replacement[lang])+'">'+esc(currentLabel)+' ↗</a>'):(local?'<a href="'+esc(local)+'">'+esc(t.profile)+' ↗</a>':'')+'<a href="'+esc(detailSource)+'" target="_blank" rel="noopener noreferrer">'+esc(t.official)+' ↗</a>'+(mapped?'<a href="https://m-avenue.ma/plan/" target="_blank" rel="noopener noreferrer">'+esc(t.map)+' ↗</a>':'');
  if(scroll){$('.mv2-selection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});}
  renderBrands();
 }

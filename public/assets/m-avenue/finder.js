@@ -65,14 +65,14 @@ const artFor=(id)=>{
  shoes:['shoes','sneakers','sports-goods'],beauty:['skin-care','fragrance','oud-incense','makeup','natural-beauty','haircare','bodycare','wellness','spa','barber','haircut','beard-care','aesthetic'],
  jewellery:['jewellery','diamond','watches','bracelets','rings','earrings'],home:['furniture','decor','lighting','candles','residences','real-estate','office'],
  technology:['technology','phones','televisions'],health:['health','pharmacy'],cars:['suv','sedans'],arts:['art','museum','theatre','classes','culinary','family','play-area','toys'],
- money:['banks','money-transfer'],stay:['hotel','pool'],dining:['american','tex-mex','turkish','greek','spanish','mediterranean','moroccan','french','portuguese','international','sportsbar','vegetarian','italian','middle-eastern','latin-american','belgian','gourmet','moussaka','tagine','couscous','cheese']
+ money:['banks','money-transfer'],stay:['hotel','pool'],dining:['american','tex-mex','turkish','greek','spanish','mediterranean','moroccan','french','portuguese','international','eurasian','sportsbar','vegetarian','italian','middle-eastern','latin-american','belgian','gourmet','moussaka','tagine','couscous','cheese']
  };
  return Object.keys(groups).find(k=>groups[k].includes(id))||'generic';
 };
 function icon(id,large=false){return large?'<svg viewBox="0 0 96 96" aria-hidden="true">'+largeArt[id]+'</svg>':'<svg viewBox="0 0 40 40" aria-hidden="true">'+mini[artFor(id)]+'</svg>';}
 const arrow='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5"/></svg>';
-const rows=venueData.filter(e=>!e.offsite).map((e,i)=>{
- const key=e.officialId!=null?String(e.officialId):'cote-sud';
+const rows=venueData.filter(e=>!e.offsite&&!e.former).map((e,i)=>{
+ const key=e.localKey||(e.officialId!=null?String(e.officialId):'cote-sud');
  const rec=input.records?.[key];
  // A safe broad path remains for an establishment whose specific offering was not verified.
  const paths=rec?.name===e.name && Array.isArray(rec.paths)?rec.paths.filter(p=>Array.isArray(p)&&p.length>=1&&p.length<=3&&goals.includes(p[0])&&p.every(k=>typeof k==='string'&&label(k))):[];

@@ -45,8 +45,6 @@ PROFILE_SUPPLEMENT={
  '15314':(['property-buying','property-rental','property-selling'],[]),
  '15279':(['coffee'],[]),
  '13118':(['mezze','steak','salads'],[]),
- '13135':(['breakfast','wraps','bowls','desserts'],[]),
- '15243':(['mezze','salads','kabsa','mandi','grills','desserts'],[]),
  '13251':([],['gift-boxes']),
  '13107':(['kebab','shawarma'],[]),
  '15284':(['liege-waffles','waffines','savoury-waffles'],[]),
@@ -133,7 +131,7 @@ class LocationContent:
   art=finder.split('const artFor=(id)=>',1)[1].split('return Object.keys(groups)',1)[0]
   self.art={k:v for v,group in re.findall(r'([a-z]+):\[([^\]]*)\]',art) for k in re.findall(r"'([^']+)'",group)}
   assert len(self.icons)>=19 and 'generic' in self.icons
-  self.by={str(x.get('officialId','cote-sud')):x for x in self.data if not x.get('offsite') and x.get('officialId')!=14523}
+  self.by={str(x.get('officialId','cote-sud')):x for x in self.data if not x.get('offsite') and not x.get('supplemental') and x.get('officialId')!=14523}
   assert len(self.by)==99
  def leaves(self,k,include_catalogue=True):
   rec=self.records[k];item=self.by[k];assert rec['name']==item['name'],k
@@ -150,7 +148,7 @@ class LocationContent:
  def related(self,k):
   item=self.by[k];ours=set(self.leaves(k,False));scores=[]
   for key,other in self.by.items():
-   if k==key or other['category']!=item['category']:continue
+   if k==key or other.get('former') or other['category']!=item['category']:continue
    common=ours&set(self.leaves(key,False))
    if common:scores.append((-len(common),other['name'].casefold(),key,sorted(common)))
   return sorted(scores)[:3]
@@ -188,9 +186,16 @@ class LocationContent:
   old=d.get('website')
   if old:
    actions=re.sub(r'<a\b[^>]*href="'+re.escape(e(old))+r'"[^>]*>.*?</a>','',actions,count=1,flags=re.S)
-  brand=self.brand_link(d,j)
-  url,label=brand if brand else (item['source'],t[4])
-  actions+=f'<a class="action-secondary mav-brand-action" href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(label)}</a>'
+  if item.get('former'):
+   from m_avenue_current_rooftop import CURRENT,LABELS
+   actions=''
+   url,label=item['replacement'][loc],CURRENT[j]
+   identity=re.sub(r'<p class="place-type">.*?</p>',lambda _:f'<p class="place-type">{e(LABELS[j])}</p>',identity,count=1,flags=re.S)
+  else:
+   brand=self.brand_link(d,j)
+   url,label=brand if brand else (item['source'],t[4])
+  target='' if item.get('former') else ' target="_blank" rel="noopener noreferrer"'
+  actions+=f'<a class="action-secondary mav-brand-action" href="{e(url)}"{target}>{e(label)}</a>'
   hero=f'<div class="place-heading mav-profile-header"{m[1]}><div class="mav-profile-intro{" has-brand" if logo else ""}">{logo}<div class="mav-profile-identity">{identity}{lead}</div></div><div class="contact-actions">{actions}</div></div>'
   s=s[:m.start()]+hero+s[m.end():]
   # Accurate operator label in contact details even if source website was an operator listing.
@@ -218,6 +223,8 @@ class LocationContent:
   return location,related_html
  def enrich(self,s,d,j):
   s=self.hero(s,d,j)
+  if self.by[d['officialId']].get('former'):
+   return s.replace('</head>','<link rel="stylesheet" href="/assets/m-avenue/profile-location.css?v=2"></head>',1)
   body,related=self.render(d,j)
   # The practical overview sits directly below the profile actions, before longer editorial content.
   s,n=re.subn(r'(<div class="info-columns">)',lambda m:body+m[1],s,count=1)

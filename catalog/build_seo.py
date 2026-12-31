@@ -16,6 +16,10 @@ from m_avenue_profiles import prepare as prepare_m_avenue_profiles, build_relate
 prepare_m_avenue_profiles(ROOT)
 from m_avenue_location import Correction, is_m_avenue
 m_avenue_location=Correction();m_avenue_location.prepare(ROOT)
+from profile_content_updates import prepare as prepare_profile_content_updates
+profile_updates=prepare_profile_content_updates(ROOT)
+from m_avenue_current_rooftop import prepare as prepare_current_rooftop, former_schema, former_page
+prepare_current_rooftop(ROOT)
 from locales import T,ADVICE
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
@@ -103,6 +107,7 @@ for d in data:
  d['slug']=slug(d['name']);d['category']=category(d);d['types']=T[d['type']][2].split('|')
 def hub(j,k):return path_url(j,C[k][0][j])
 def new(j,d):return MAV_PARENT[j]+d['mavenueChildSlug']+'/' if d.get('mavenueChildSlug') else hub(j,d['category'])+d['slug']+'/'
+active_data=[d for d in data if not d.get('formerVenue')]
 mapping={old(j,d):new(j,d) for j in range(4) for d in data}
 assert len(mapping)==len(set(mapping.values()))==4*len(data)
 # Consolidated duplicate shopping complex: preserve all eight prior paths.
@@ -189,6 +194,7 @@ def full_desc(d,j,s):
  return out
 def profile_title(d,j):
  n=d['name'];typ=d['types'][j];star=hotelinfo.get(d['slug'],{}).get('stars')
+ if d.get('formerVenue'):return [f'{n} – ancienne adresse à M Avenue',f'{n} – former venue at M Avenue',f'{n} – عنوان سابق في إم أفنيو',f'{n} – antiguo establecimiento en M Avenue'][j]
  if star:typ=[f'{star} étoiles',f'{star}-star hotel',f'{star} نجوم',f'{star} estrellas'][j]
  if is_m_avenue(d):return [f'{n} – {typ} sur l’avenue de la Ménara, Marrakech',f'{n} – {typ} on Avenue de la Ménara, Marrakech',f'{n} – {typ} في شارع المنارة، مراكش',f'{n} – {typ} en la avenida de la Menara, Marrakech'][j]
  if 'hivernage' in d.get('address','').casefold():return [f'{n} – {typ} à l’Hivernage, Marrakech',f'{n} – {typ} in Hivernage, Marrakech',f'{n} – {typ} في الحي الشتوي، مراكش',f'{n} – {typ} en Hivernage, Marrakech'][j]
@@ -198,6 +204,9 @@ sm=ET.parse(OUT/'sitemap.xml');ns={'s':'http://www.sitemaps.org/schemas/sitemap/
 existing=[urllib.parse.urlparse(x.text).path for x in sm.findall('.//s:loc',ns)]
 lastmod={urllib.parse.urlparse(x.find('s:loc',ns).text).path:x.findtext('s:lastmod',default='',namespaces=ns) for x in sm.findall('s:url',ns)}
 for a,b in mapping.items():lastmod[b]=lastmod.get(a,'')
+for d in data:
+ if profile_updates.get(d['slug']):
+  for j in range(4):lastmod[new(j,d)]=profile_updates[d['slug']]
 assert all(file(p).exists() for p in existing)
 original={u:read(u) for u in existing}
 from similar_addresses import render as similar_addresses
@@ -243,9 +252,10 @@ for j in range(4):
    if not (has_dining_details(d) and OFFERINGS.get(d['slug'],{}).get('kind')=='menu'):offering_schema(business,d,j)
    retail_schema(business,d,j)
    dining_schema(business,d,j)
+  if d.get('formerVenue'):g=former_schema(g,j,d['profileDescriptions'][j])
   s=setgraph(s,g)
   # New sections remain within the existing established-profile content column.
-  additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,data,new)+linked_venue_section(d,j,data,new)
+  additions=meal_section(d['slug'],j)+service_section(d['slug'],j)+related_section(d,j,active_data,new)+linked_venue_section(d,j,active_data,new)
   if additions:
    s=s.replace('href="/assets/catalog.css"','href="/assets/catalog.css?v=street3"')
    m=re.search(r'<section\b[^>]*id="practical"[^>]*>.*?</section>',s,re.S)
@@ -280,9 +290,9 @@ for j in range(4):
   for advice in ADVICE.values():
    s=re.sub(r'<p(?:\\s[^>]*)?>'+re.escape(esc(advice[j]))+r'</p>','',s)
    s=s.replace(esc(advice[j]),'')
-  s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
+  s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,active_data,new,hub),s,count=1,flags=re.S)
   if d['slug']=='m-avenue-marrakech':s=embed_m_avenue(s,LANG[j])
-  elif d.get('mavenueChildSlug'):
+  elif d.get('mavenueChildSlug') and not d.get('mavenueSupplement'):
    s=add_brand_mark(s,d,mavenue_brand_assets)
    s=mavenue_location_content.enrich(s,d,j)
   write(u,s)
@@ -303,7 +313,7 @@ for a,u in mavenue_redirects.items():
 # Category directory and map. Visible list remains fully crawlable, even without JS.
 def category_links(j,keys=None):
  keys=keys or list(C.keys());heading=['Explorer par catégorie','Explore by category','تصفح حسب الفئة','Explorar por categoría'][j]
- return '<section class="category-hubs"><h2>'+heading+'</h2><nav aria-label="'+heading+'">'+''.join(f'<a href="{hub(j,k)}">{esc(C[k][2][j])}<span>{sum(x["category"]==k for x in data)}</span></a>' for k in keys)+'</nav></section>'
+ return '<section class="category-hubs"><h2>'+heading+'</h2><nav aria-label="'+heading+'">'+''.join(f'<a href="{hub(j,k)}">{esc(C[k][2][j])}<span>{sum(x["category"]==k for x in active_data)}</span></a>' for k in keys)+'</nav></section>'
 UI=[['Voir la fiche','Itinéraire','Partager','Carte','Adresses','Sur la carte','Repères de Marrakech','Les adresses sans position vérifiée restent accessibles ci-dessous.','Choisir une adresse','Carte des établissements','Rechercher un nom ou une rue','Lien copié','Fiche','Tous les classements','Sans classement confirmé'],
 ['View profile','Directions','Share','Map','Places','On the map','Marrakech landmarks','Places without a verified position are listed below.','Choose a place','Map of establishments','Search name or street','Link copied','Profile','All classifications','Unconfirmed classification'],
 ['عرض البطاقة','الاتجاهات','مشاركة','الخريطة','العناوين','على الخريطة','معالم مراكش','العناوين التي لم يُتحقق من موقعها مدرجة أدناه.','اختر مكاناً','خريطة المؤسسات','ابحث بالاسم أو الشارع','تم نسخ الرابط','البطاقة','جميع التصنيفات','تصنيف غير مؤكد'],
@@ -452,7 +462,7 @@ def add_assets(s):
 # Retain editorial category hero when present; use the current directory wrapper for new categories.
 for j in range(4):
  for k in C:
-  u=hub(j,k);items=sorted([d for d in data if d['category']==k],key=lambda d:d['name'].casefold())
+  u=hub(j,k);items=sorted([d for d in active_data if d['category']==k],key=lambda d:d['name'].casefold())
   assert len(items)>=2,(k,len(items))
   s=rewrite(original.get(u,original[path_url(j,DIRECTORY[j])]))
   title=C[k][1][j];desc=C[k][3][j];alts=[hub(i,k) for i in range(4)]
@@ -469,7 +479,7 @@ for j in range(4):
    m=re.search(r'<section class="editorial-advice">.*?</section>',s,re.S)
    if m:advice=m[0]
    guides=''.join(re.findall(r'<section class="nh-entry"[^>]*>.*?</section>',s,re.S))
-  if k=="night":advice=nightlife_section(j,data,new)
+  if k=="night":advice=nightlife_section(j,active_data,new)
   preserved=hub_intro(j,k,title,items,photo,credit)
   section='<div class="discovery-layout"><div class="discovery-sidebar">'+category_filters(j,k,items)+category_map(j,k,items)+'</div>'+category_list(j,k,items)+'</div>'+guides+advice+category_links(j,[x for x in C if x!=k])
   if k=='walk' and u in original:
@@ -490,11 +500,11 @@ for u,source in original.items():
  if u=='/'+PREFIX[j]:
   pp=re.search(r'const data=(.*?);\nconst cats=',s,re.S);cc=re.search(r'const coords=([^;]*);',s)
   if pp and cc:
-   rr=json.loads(pp[1]);gg=json.loads(cc[1])
+   rr=json.loads(pp[1]);gg=json.loads(cc[1]);pairs=[(r,g) for r,g in zip(rr,gg) if r['n']!='Akira Back The Rooftop M Avenue'];rr=[x[0] for x in pairs];gg=[x[1] for x in pairs]
    for i,x in enumerate(rr):
     if x['n'] in extra['businesses']:gg[i]=extra['businesses'][x['n']]['coordinates']
     if x['n']=='David Bloch Gallery':gg[i]=None
-   s=s[:cc.start(1)]+js(gg)+s[cc.end(1):]
+   s=s[:cc.start(1)]+js(gg)+s[cc.end(1):];s=s[:pp.start(1)]+js(rr)+s[pp.end(1):]
  if u=='/'+PREFIX[j] or u==path_url(j,DIRECTORY[j]):
   s=s.replace('</main>',category_links(j)+'</main>',1)
   s=s.replace('</head>','<link rel="stylesheet" href="/assets/category-hubs.css?v=decision2"></head>',1)
@@ -549,7 +559,7 @@ prepare_sections(indexed,read,write,ORIGIN)
 from local_updates import build as build_local_updates, news_sitemap
 news_entries=build_local_updates(ROOT,ORIGIN,read,write,meta,lg,setgraph,graph,new,data,indexed,lastmod)
 from smart_search import build as build_smart_search
-build_smart_search(ROOT,ORIGIN,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES,FEATURES,hotelinfo,DECISIONS,OFFERINGS,indexed,lastmod)
+build_smart_search(ROOT,ORIGIN,read,write,meta,lg,setgraph,active_data,new,row_facets,C,CUISINES,FEATURES,hotelinfo,DECISIONS,OFFERINGS,indexed,lastmod)
 from live_programmes import build as build_live_programmes
 build_live_programmes(ROOT,ORIGIN,read,write,data,new,indexed,graph,setgraph)
 from pharmacy_page import build as build_pharmacy_page
@@ -562,7 +572,7 @@ finish_sections(ROOT,ORIGIN,read,write,indexed,lastmod,all_redirects,json.loads(
 from home_illustration import build as build_home_illustration
 build_home_illustration(ROOT,read,write)
 from home_discovery import build as build_home_discovery
-build_home_discovery(ROOT,read,write,data,new,hub,indexed)
+build_home_discovery(ROOT,read,write,active_data,new,hub,indexed)
 from site_legal import build as build_site_legal
 build_site_legal(ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
 from home_launch_polish import build as build_home_launch_polish
@@ -722,6 +732,10 @@ apply_profile_mastheads(ROOT,indexed,read,write,
  set(MAV_PARENT),
  {worship_url(j,d):(j,WORSHIP_SCHEMA[d['type']]) for d in WORSHIP_PLACES for j in range(4)},
  {u:j for j,u in enumerate(MUSEUM_PATHS)})
+for d in data:
+ if d.get('formerVenue'):
+  for j in range(4):
+   u=new(j,d);write(u,former_page(read(u),j))
 from arabic_spelling import normalize_public
 normalize_public(OUT)
 from analytics_consent import build as build_analytics_consent
@@ -757,7 +771,10 @@ for u in indexed:
  assert not retired_links.search(html_page),('Retired private-services link',u)
  if u in mapping.values():
   assert not any(esc(x) in html_page for v in ADVICE.values() for x in v),('Generic category advice in profile',u)
-  assert 'class="side-info"' in html_page and 'data-action="review"' in html_page and 'data-action="save"' in html_page and '/assets/review-experience.js' in html_page,('Profile is missing the current contribution layout',u)
+  if u in {new(j,d) for d in data if d.get('formerVenue') for j in range(4)}:
+   assert 'mav-profile-header' in html_page and 'data-action="review"' not in html_page and 'data-action="save"' not in html_page and '/nama-rooftop/' in html_page,('Historical profile must not advertise current contribution or booking',u)
+  else:
+    assert 'class="side-info"' in html_page and 'data-action="review"' in html_page and 'data-action="save"' in html_page and '/assets/review-experience.js' in html_page,('Profile is missing the current contribution layout',u)
   if 'class="profile-correction"' in html_page:
    action_order=[html_page.index(x) for x in ('id="reviews"','id="business-questions"','class="profile-correction"')]
    assert action_order==sorted(action_order),('Contribution order',u)
