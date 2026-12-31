@@ -590,6 +590,8 @@ remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 from worship import build as build_worship
 build_worship(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
 build_m_avenue_related(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
+from modern_experience import build as build_modern_experience
+build_modern_experience(ROOT,ORIGIN,read,write,meta,lg,setgraph,crumbs,navcrumb,indexed,lastmod)
 # Private Services is retired at the owner's request. Keep archived source/records
 # but never publish its four pages, links, or standalone sitemap entries.
 RETIRED_PRIVATE_SERVICES={'/services-prives/','/en/private-services/','/ar/khadamat-khassa/','/es/servicios-privados/'}
