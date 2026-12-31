@@ -1,0 +1,16 @@
+/* Shared profile masthead, following approved M Avenue branch layout.
+   Category and original brand artwork are data-driven, not generic substitutes. */
+.place-heading.profile-masthead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:26px;padding:24px 0 28px}
+.profile-masthead-intro{min-width:0;display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+.profile-masthead-intro.has-brand{grid-template-columns:minmax(160px,210px) minmax(0,1fr)}
+.profile-masthead-brand{display:flex;align-items:center;justify-content:center;min-height:132px}
+.profile-masthead-brand img{width:205px;height:116px;object-fit:contain;object-position:center;max-width:100%;margin:0}
+.profile-masthead-identity{min-width:0}
+.profile-masthead h1{font-size:clamp(34px,4vw,47px);line-height:1.08;letter-spacing:-.7px;margin-bottom:12px;overflow-wrap:anywhere}
+.profile-masthead .place-type{margin:0 0 12px}
+.profile-masthead .place-address{font-size:14px;line-height:1.5}
+.profile-masthead-lead{font-size:16px;line-height:1.6;margin:15px 0 0;max-width:680px;color:#40524a;scroll-margin-top:100px}
+.profile-masthead .contact-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;max-width:320px}
+.civic-profile-masthead{border-bottom:1px solid #e0e6df;margin-bottom:20px}
+@media(max-width:900px){.place-heading.profile-masthead{grid-template-columns:1fr;align-items:start;gap:16px}.profile-masthead .contact-actions{max-width:none;justify-content:flex-start}}
+@media(max-width:580px){.place-heading.profile-masthead{padding:17px 0 21px}.profile-masthead-intro.has-brand{grid-template-columns:1fr;gap:11px}.profile-masthead-brand{justify-content:flex-start;min-height:auto}.profile-masthead-brand img{width:160px;height:86px}.profile-masthead h1{font-size:34px}.profile-masthead-lead{font-size:15px}}

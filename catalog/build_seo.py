@@ -712,6 +712,16 @@ ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=Tr
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'/sitemap.xml\n')
 news_sitemap(ROOT,ORIGIN,news_entries)
 m_avenue_location.apply_public(OUT,{file(new(j,d)) for j in range(4) for d in data if is_m_avenue(d)})
+# The user-approved masthead is shared across ordinary listings, while nested
+# M Avenue profiles and the destination finder retain their dedicated experience.
+from profile_masthead import apply as apply_profile_mastheads
+from worship import PLACES as WORSHIP_PLACES, url as worship_url, SCHEMA as WORSHIP_SCHEMA
+from m_avenue_profiles import MUSEUM_PATHS
+apply_profile_mastheads(ROOT,indexed,read,write,
+ {new(j,d):d['slug'] for j in range(4) for d in data},
+ set(MAV_PARENT),
+ {worship_url(j,d):(j,WORSHIP_SCHEMA[d['type']]) for d in WORSHIP_PLACES for j in range(4)},
+ {u:j for j,u in enumerate(MUSEUM_PATHS)})
 from arabic_spelling import normalize_public
 normalize_public(OUT)
 from analytics_consent import build as build_analytics_consent
