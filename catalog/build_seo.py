@@ -12,6 +12,8 @@ ORIGIN=os.environ.get('GUELIZ_CANONICAL_ORIGIN','https://guelizmarrakech.com').r
 OLD_ORIGIN='https://gueliz-marrakech.onrender.com'
 LANG=['fr','en','ar','es']; PREFIX=['','en/','ar/','es/']; OLD_PROFILE=['etablissement','place','makan','establecimiento']
 DIRECTORY=['adresses','places','dalil','lugares']; HOME=['Accueil','Home','الرئيسية','Inicio']
+from m_avenue_profiles import prepare as prepare_m_avenue_profiles, build_related as build_m_avenue_related, MAV_PARENT, verified_brand_assets, add_brand_mark
+prepare_m_avenue_profiles(ROOT)
 from m_avenue_location import Correction, is_m_avenue
 m_avenue_location=Correction();m_avenue_location.prepare(ROOT)
 from locales import T,ADVICE
@@ -100,7 +102,7 @@ def category(d):
 for d in data:
  d['slug']=slug(d['name']);d['category']=category(d);d['types']=T[d['type']][2].split('|')
 def hub(j,k):return path_url(j,C[k][0][j])
-def new(j,d):return hub(j,d['category'])+d['slug']+'/'
+def new(j,d):return MAV_PARENT[j]+d['mavenueChildSlug']+'/' if d.get('mavenueChildSlug') else hub(j,d['category'])+d['slug']+'/'
 mapping={old(j,d):new(j,d) for j in range(4) for d in data}
 assert len(mapping)==len(set(mapping.values()))==4*len(data)
 # Consolidated duplicate shopping complex: preserve all eight prior paths.
@@ -109,7 +111,8 @@ aliases={}
 for j in range(4):
  for path in (path_url(j,OLD_PROFILE[j]+'/centre-commercial-du-16-novembre'),hub(j,'shop')+'centre-commercial-du-16-novembre/'):
   aliases[path]=new(j,plaza)
-all_redirects={**mapping,**aliases}
+mavenue_redirects=json.loads((ROOT/'catalog/m_avenue_nested_redirects.json').read_text())
+all_redirects={**mapping,**aliases,**mavenue_redirects}
 oldrx=re.compile('|'.join(re.escape(x) for x in sorted(all_redirects,key=len,reverse=True)))
 def rewrite(s):return oldrx.sub(lambda m:all_redirects[m[0]],s)
 # Coordinates sourced from the existing homepage pins and independent verified hotel references.
@@ -144,12 +147,14 @@ def meta(s,title,desc,canonical,alts):
  return s
 def crumbs(j,u,title,category=None):
  vals=[(HOME[j],'/'+PREFIX[j])]
- if category:vals.append((C[category][2][j],hub(j,category)))
+ if u.startswith(MAV_PARENT[j]) and u!=MAV_PARENT[j]:vals.extend([(C['shop'][2][j],hub(j,'shop')),('M Avenue',MAV_PARENT[j])])
+ elif category:vals.append((C[category][2][j],hub(j,category)))
  vals.append((title,u))
  return {'@type':'BreadcrumbList','@id':ORIGIN+u+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':ORIGIN+p} for i,(n,p) in enumerate(vals)]}
 def navcrumb(j,u,title,k=None):
  parts=[f'<a href="/{PREFIX[j]}">{HOME[j]}</a>']
- if k:parts.append(f'<a href="{hub(j,k)}">{esc(C[k][2][j])}</a>')
+ if u.startswith(MAV_PARENT[j]) and u!=MAV_PARENT[j]:parts.extend([f'<a href="{hub(j,'shop')}">{esc(C['shop'][2][j])}</a>',f'<a href="{MAV_PARENT[j]}">M Avenue</a>'])
+ elif k:parts.append(f'<a href="{hub(j,k)}">{esc(C[k][2][j])}</a>')
  parts.append(f'<span aria-current="page">{esc(title)}</span>')
  return '<nav class="crumbs" aria-label="'+['Fil d’Ariane','Breadcrumb','مسار التنقل','Ruta de navegación'][j]+'">'+' <span aria-hidden="true">/</span> '.join(parts)+'</nav>'
 def lg(s,j,alts):
@@ -197,6 +202,7 @@ assert all(file(p).exists() for p in existing)
 original={u:read(u) for u in existing}
 from similar_addresses import render as similar_addresses
 from m_avenue_explorer import embed_m_avenue
+mavenue_brand_assets=verified_brand_assets(ROOT)
 # Build new profile pages, update all URL references + breadcrumb.
 for j in range(4):
  for d in data:
@@ -274,6 +280,7 @@ for j in range(4):
    s=s.replace(esc(advice[j]),'')
   s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
   if d['slug']=='m-avenue-marrakech':s=embed_m_avenue(s,LANG[j])
+  elif d.get('mavenueChildSlug'):s=add_brand_mark(s,d,mavenue_brand_assets)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
@@ -284,6 +291,11 @@ for a,u in aliases.items():
  j=next((i for i in [1,2,3] if a.startswith('/'+PREFIX[i])),0)
  msg=['Voir Marrakech Plaza','View Marrakech Plaza','عرض مراكش بلازا','Ver Marrakech Plaza'][j]
  write(a,f'<!doctype html><html lang="{LANG[j]}" dir="{"rtl" if j==2 else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marrakech Plaza</title><link rel="canonical" href="{ORIGIN+u}"><meta http-equiv="refresh" content="0;url={u}"></head><body><p><a href="{u}">{msg}</a></p></body></html>')
+# Exact legacy category URLs for M Avenue child profiles.
+for a,u in mavenue_redirects.items():
+ j=next((i for i in [1,2,3] if a.startswith('/'+PREFIX[i])),0)
+ moved=['Cette fiche a déménagé.','This profile has moved.','انتقلت هذه الصفحة.','Esta ficha se ha trasladado.'][j]
+ write(a,f'<!doctype html><html lang="{LANG[j]}" dir="{"rtl" if j==2 else "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{moved}</title><link rel="canonical" href="{ORIGIN+u}"><meta http-equiv="refresh" content="0;url={u}"><meta name="robots" content="noindex,follow"></head><body><p>{moved} <a href="{u}">M Avenue</a></p></body></html>')
 # Category directory and map. Visible list remains fully crawlable, even without JS.
 def category_links(j,keys=None):
  keys=keys or list(C.keys());heading=['Explorer par catégorie','Explore by category','تصفح حسب الفئة','Explorar por categoría'][j]
@@ -561,6 +573,7 @@ from remove_archive_photos import build as remove_archive_photos
 remove_archive_photos(ROOT,read,write,indexed,graph,setgraph)
 from worship import build as build_worship
 build_worship(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
+build_m_avenue_related(ROOT,ORIGIN,read,write,meta,lg,setgraph,indexed,lastmod)
 # Private Services is retired at the owner's request. Keep archived source/records
 # but never publish its four pages, links, or standalone sitemap entries.
 RETIRED_PRIVATE_SERVICES={'/services-prives/','/en/private-services/','/ar/khadamat-khassa/','/es/servicios-privados/'}

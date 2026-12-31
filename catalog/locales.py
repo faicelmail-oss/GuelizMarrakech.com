@@ -59,6 +59,14 @@ T={
 'garden':('walk','TouristAttraction','Jardin botanique|Botanical garden|حديقة نباتية|Jardín botánico','Jardin • visite|Garden • visits|حديقة • زيارة|Jardín • visitas'),
 'theatre':('culture','PerformingArtsTheater','Théâtre|Theatre|مسرح|Teatro','Architecture • culture|Architecture • culture|عمارة • ثقافة|Arquitectura • cultura'),
 'station':('services','TrainStation','Gare ferroviaire|Railway station|محطة القطار|Estación de tren','Transport ferroviaire|Rail transport|النقل السككي|Transporte ferroviario')}
+# Distinct source-verified M Avenue profile types.
+T.update({
+ 'specialtyshop':('shop','Store','Commerce spécialisé|Specialty shop|متجر متخصص|Tienda especializada','Produits spécialisés|Specialty products|منتجات متخصصة|Productos especializados'),
+ 'residentialcomplex':('property','ApartmentComplex','Résidence privée|Private residences|إقامات خاصة|Residencias privadas','Résidences|Residential property|إقامات سكنية|Residencias'),
+ 'businesscenter':('services','ProfessionalService','Centre d’affaires|Business center|مركز أعمال|Centro de negocios','Espaces professionnels|Business space|فضاءات مهنية|Espacios profesionales'),
+ 'visitorinfo':('services','TouristInformationCenter','Accueil et information|Visitor information|استقبال وإرشاد الزوار|Información al visitante','Information visiteurs|Visitor information|إرشاد الزوار|Información al visitante'),
+ 'moneytransfer':('services','FinancialService','Transfert d’argent|Money transfer|تحويل الأموال|Transferencia de dinero','Services de transfert|Money transfer services|خدمات تحويل الأموال|Servicios de transferencia'),
+})
 ADVICE={
 'food':['Consultez la carte avant de choisir, demandez les options alimentaires et réservez si nécessaire. Les horaires du service peuvent différer de ceux de l’établissement.','Check the menu, ask about dietary requirements and book ahead if needed. Kitchen hours may differ from venue hours.','اطلع على قائمة الأطباق واسأل عن الخيارات المناسبة لك، واحجز عند الحاجة. قد تختلف أوقات المطبخ عن أوقات فتح المطعم.','Consulta la carta, pregunta por opciones alimentarias y reserva si hace falta. El horario de cocina puede ser distinto al del local.'],
 'night':['Demandez les horaires de cuisine, le programme de la soirée et les conditions de réservation directement au lieu.','Check kitchen hours, the evening programme and booking conditions with the venue.','تأكد من أوقات المطبخ وبرنامج السهرة وشروط الحجز مباشرة لدى المكان.','Consulta los horarios de cocina, la programación y las condiciones de reserva con el local.'],

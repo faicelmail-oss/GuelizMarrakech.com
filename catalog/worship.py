@@ -26,7 +26,7 @@ PLACES=[
 ]
 def e(v):return html.escape(str(v),quote=True)
 def caturl(j,k):return BASE[j]+TYPE_SLUG[k][j]+'/'
-def url(j,d):return caturl(j,d['type'])+d['slug']+'/'
+def url(j,d):return d['profileUrls'][j] if d.get('profileUrls') else caturl(j,d['type'])+d['slug']+'/'
 def directions(d):return 'https://www.google.com/maps/search/?'+urlencode({'api':1,'query':d['map']})
 def label(j,k):return ROOT_LABEL[j] if k is None else TYPE_LABEL[k][j]
 def nav(j,trail):
@@ -118,7 +118,7 @@ def build(root,origin,read,write,meta,lg,setgraph,indexed,lastmod):
    publish(j,u,title,desc,alts,body,trail,entity)
   for d in PLACES:
    k=d['type'];u=url(j,d);title=d['name'][j]+place;desc=d['desc'][j];alts=[url(i,d) for i in range(4)]
-   trail=[(c[0],HOME[j]),(ROOT_LABEL[j],BASE[j]),(TYPE_LABEL[k][j],caturl(j,k)),(d['name'][j],u)]
+   trail=[(c[0],HOME[j]),('M Avenue',d['mavenueParents'][j]),(d['name'][j],u)] if d.get('mavenueParents') else [(c[0],HOME[j]),(ROOT_LABEL[j],BASE[j]),(TYPE_LABEL[k][j],caturl(j,k)),(d['name'][j],u)]
    other=''.join(f'<a href="{url(j,x)}">{e(x["name"][j])}</a>' for x in PLACES if x['type']==k and x!=d)
    if not other:other=f'<a href="{BASE[j]}">{e(ROOT_LABEL[j])}</a>'
    body=f'<main class="wrap worship-page" id="main">{nav(j,trail)}<header class="hub-intro worship-intro"><div class="hub-intro-copy"><h1>{e(d["name"][j])}</h1><p>{e(desc)}</p></div></header><div class="worship-profile"><div class="worship-story">{prayer_widget(j) if k==0 else profile_details(j,d)}{history(j,d)}</div><aside class="worship-address-panel"><h2>{e(c[1])}</h2><p>{e(d["address"][j])}</p>{contact_links(j,d)}<a class="worship-directions" href="{e(directions(d))}" target="_blank" rel="noopener noreferrer">{e(c[2])}</a></aside></div><section class="worship-related"><h2>{e(c[6])}</h2>{other}</section></main>'

@@ -71,7 +71,7 @@ const artFor=(id)=>{
 };
 function icon(id,large=false){return large?'<svg viewBox="0 0 96 96" aria-hidden="true">'+largeArt[id]+'</svg>':'<svg viewBox="0 0 40 40" aria-hidden="true">'+mini[artFor(id)]+'</svg>';}
 const arrow='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5"/></svg>';
-const rows=venueData.map((e,i)=>{
+const rows=venueData.filter(e=>!e.offsite).map((e,i)=>{
  const key=e.officialId!=null?String(e.officialId):'cote-sud';
  const rec=input.records?.[key];
  // A safe broad path remains for an establishment whose specific offering was not verified.
@@ -115,7 +115,7 @@ function render(){
  const count=results.length;
  const size=expanded?count:Math.min(count,6);
  root.dataset.activeGoal=goal||'all';
- root.innerHTML='<header class="mav-finder-header"><div><span class="mv2-kicker">'+esc(t.eyebrow)+'</span><h2>'+esc(t.title)+'</h2><p>'+esc(t.intro)+'</p></div><a href="#mav-brands" class="mav-finder-all">'+esc(t.browse)+' <span>'+rows.length+'</span></a></header>'+
+ root.innerHTML='<header class="mav-finder-header"><div><span class="mv2-kicker">'+esc(t.eyebrow)+'</span><h2>'+esc(t.title)+'</h2><p>'+esc(t.intro)+'</p></div><a href="#mav-brands" class="mav-finder-all">'+esc(t.browse)+' <span>'+venueData.length+'</span></a></header>'+
  '<div class="mav-purpose-heading"><span class="mav-step-index">1</span><h3>'+esc(t.choose)+'</h3></div><div class="mav-purpose" role="group" aria-label="'+esc(t.choose)+'">'+goals.map(id=>{
    const n=rows.filter(r=>r.paths.some(p=>p[0]===id)).length;
    if(!n)return '';

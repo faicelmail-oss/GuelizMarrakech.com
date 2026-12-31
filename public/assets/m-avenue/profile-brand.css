@@ -1,0 +1,5 @@
+/* Authentic, locally verified artwork; no imposed backgrounds, filters or frames. */
+.place-heading .mav-profile-brand{display:block;width:148px;height:62px;object-fit:contain;object-position:left center;margin:0 0 15px;max-width:100%}
+[dir=rtl] .place-heading .mav-profile-brand{object-position:right center}
+.worship-story h2.mav-museum-section{font-size:clamp(20px,2.4vw,25px);line-height:1.28;margin:0 0 16px}
+@media(max-width:720px){.place-heading .mav-profile-brand{width:128px;height:52px;margin-bottom:12px}}
