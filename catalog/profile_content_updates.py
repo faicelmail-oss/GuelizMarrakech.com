@@ -93,7 +93,19 @@ def prepare(root):
   import importlib,restaurant_dining_details
   importlib.reload(restaurant_dining_details)
  v=read(cat/'visitor-profile-evidence.json')
- v['existing_slugs']=sorted(set(v['existing_slugs'])|changed)
+ # Menu-only updates can be appended to already accurate historical source
+ # profiles at canonical rendering time. Do not select these for a generic
+ # raw-record rebuild, which would regress source-verified hours and prose.
+ # Catalogue changes always require a rebuild; existing earlier selections
+ # are retained, preserving previous immutable releases.
+ preserve={p['slug'] for p in m.get('diningPatches',[]) if p.get('preserveExistingProfile') is True}
+ # Pure editorial additions can likewise be rendered from current d
+ # without rebuilding (and potentially losing historic richer contacts).
+ # All true establishment/contact/description/hour changes still rebuild.
+ editorial_only={p['slug'] for p in m.get('patches',[]) if p.get('preserveExistingProfile') is True and set(p['set'])<={'editorialProfile','profileReviewed'} and not p.get('remove')}
+ preserve|=editorial_only
+ preserve-={p['slug'] for p in m.get('patches',[]) if p['slug'] not in editorial_only}
+ v['existing_slugs']=sorted(set(v['existing_slugs'])|(changed-preserve))
  dump(cat/'visitor-profile-evidence.json',v)
  reviewed={slug(x['name']):x.get('profileReviewed') for x in new if slug(x['name']) in changed}
  for patch in m.get('diningPatches',[]):reviewed[patch['slug']]='2026-12-31'
