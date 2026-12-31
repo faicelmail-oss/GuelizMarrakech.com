@@ -1,6 +1,5 @@
-"""Commercial landing page for private modern Marrakech experience planning.
-Real, recent, licensed photography; direct enquiry uses the existing private site-contact service.
-No fixed packages, payments, booking guarantees, or claims of supplier partnerships.
+"""Private, tailor-made modern Marrakech visits: distinct commercial microsite.
+The existing same-origin contact service receives enquiries, not payments or bookings.
 """
 import html,json,re
 from urllib.parse import quote
@@ -9,68 +8,89 @@ HOME=['/','/en/','/ar/','/es/']
 ROUTES=['/experiences-marrakech/','/en/marrakech-experiences/','/ar/tajarib-marrakech/','/es/experiencias-marrakech/']
 EXPLORE=['/decouvrir/','/en/explore/','/ar/iktashif/','/es/descubrir/']
 PRIVACY=['/confidentialite/','/en/privacy/','/ar/khususiyya/','/es/privacidad/']
-ART='/assets/marrakech-private-majorelle.webp'
+ART='/assets/marrakech-private-evening.webp'
 MAIL='commercial@guelizmarrakech.com'
-# Original visual symbols: drawn in the page's own high-contrast color language.
-# Not reused from the homepage. No supposed photographs, maps or logos.
-SYMBOLS=[
- '<path d="M8 52V17l24-12 24 12v35H8z" fill="currentColor"/><path d="M16 20h32v4H16zm2 10h10v22H18zm18 0h10v22H36z" fill="#f2bd43"/><path d="M4 54h56v4H4z" fill="currentColor"/>',
- '<path d="M8 18h38v20a19 19 0 0 1-38 0zM46 22h7a8 8 0 0 1 0 16h-9" fill="none" stroke="currentColor" stroke-width="6"/><path d="M5 52h53v6H5z" fill="currentColor"/><path d="M21 5v8m13-8v8" stroke="#d48d21" stroke-width="3" stroke-linecap="square"/>',
- '<path d="M32 5l24 14-7 12-8-4v30H23V27l-8 4-7-12z" fill="currentColor"/><path d="M23 10l9 10 9-10" fill="none" stroke="#f2bd43" stroke-width="4"/>',
- '<circle cx="30" cy="30" r="23" fill="currentColor"/><path d="M46 7a24 24 0 0 0 13 40A24 24 0 0 1 46 7z" fill="#f2bd43"/><path d="M17 25l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/>',
- '<path d="M32 57C11 55 5 43 5 23c18 0 27 9 27 26 0-17 9-26 27-26 0 20-6 32-27 34zM32 37C20 24 23 10 32 2c9 8 12 22 0 35z" fill="currentColor"/><path d="M32 57V24" stroke="#f2bd43" stroke-width="3"/>',
- '<path d="M31 2l6 23 23 6-23 6-6 23-6-23-23-6 23-6z" fill="currentColor"/><circle cx="47" cy="16" r="5" fill="#f2bd43"/><circle cx="17" cy="48" r="4" fill="#f2bd43"/>'
-]
 def e(x):return html.escape(str(x),quote=True)
-def icon(i):return '<svg class="px-interest-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false">'+SYMBOLS[i]+'</svg>'
 def choices(items):return ''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in items)
+def flatbutton(text,href='#experience-request',extra=''):
+ return f'<a class="mx-button {extra}" href="{href}">{e(text)} <span aria-hidden="true">→</span></a>'
 def build(root,origin,read,write,meta,lg,setgraph,crumbs,navcrumb,indexed,lastmod):
- c=json.loads((root/'catalog/modern_experience_copy.json').read_text()); provenance=json.loads((root/'catalog/modern_experience_assets.json').read_text())['hero']
+ c=json.loads((root/'catalog/modern_experience_copy.json').read_text())
+ provenance=json.loads((root/'catalog/modern_experience_assets.json').read_text())['hero']
  assert (root/'public'/ART.lstrip('/')).is_file() and provenance['path']==ART
  for i,l in enumerate(LANG):
-  d=c[l];u=ROUTES[i];t=lambda k:e(d[k]);
-  services=''.join(f'<div class="px-service"><span class="px-service-n" aria-hidden="true">0{k+1}</span><div><h3>{e(row[0])}</h3><p>{e(row[1])}</p></div></div>' for k,row in enumerate(d['services']))
-  interests=''.join(f'<label class="px-interest"><input type="checkbox" name="interest" value="{e(row[0])}">{icon(k)}<span class="px-interest-content"><strong>{e(row[0])}</strong><small>{e(row[1])}</small></span><span class="px-selectmark" aria-hidden="true"></span></label>' for k,row in enumerate(d['interests']))
-  examples=''.join(f'<article class="px-moment"><span class="px-moment-dot" aria-hidden="true"></span><p class="px-moment-time">{e(row[0])}</p><h3>{e(row[1])}</h3><p>{e(row[2])}</p></article>' for row in d['day'])
-  faq=''.join(f'<details class="px-faq-line"><summary>{e(q)}<span aria-hidden="true">+</span></summary><p>{e(a)}</p></details>' for q,a in d['faq'])
-  pay=e(json.dumps({k:d[k] for k in ('headingmail','name','email','selected','date','guests','duration','language','pickup','notes','send','sending','success','successbody','error','duplicate')},ensure_ascii=False,separators=(',',':')))
-  contact=f'/site-contact?lang={l}&amp;topic=business';mail='mailto:'+MAIL+'?subject='+quote(d['headingmail'])
-  body=f'''<main class="px-main" id="main">
-  <div class="px-hero"><div class="px-hero-copy"><div class="px-hero-inner"><p class="px-kicker"><span aria-hidden="true" class="px-line"></span>{t('eyebrow')}</p><h1>{t('h1')}</h1><p class="px-hero-lead">{t('lead')}</p><p class="px-intro">{t('intro')}</p><a class="px-cta px-cta-gold" href="#experience-request">{t('cta')} <span aria-hidden="true">↗</span></a><p class="px-hero-bottom">{t('promise')}</p></div></div><figure class="px-hero-photo"><img src="{ART}" width="1350" height="2025" alt="{t('alt')}" fetchpriority="high" decoding="async"><figcaption><span class="px-photo-dot" aria-hidden="true"></span>{t('photo')}</figcaption></figure></div>
-  <section class="px-service-band" aria-labelledby="px-service-heading"><div class="px-wide"><h2 id="px-service-heading">{t('servicehead')}</h2><div class="px-services">{services}</div></div></section>
-  <section class="px-context" aria-labelledby="px-context-heading"><div class="px-wide px-context-grid"><div class="px-context-title"><p class="px-kicker"><span class="px-line" aria-hidden="true"></span>{t('eyebrow')}</p><h2 id="px-context-heading">{t('different')}</h2></div><p>{t('differentbody')}</p></div></section>
-  <section id="experience-request" class="px-book" aria-labelledby="px-requesthead"><div class="px-wide px-book-grid"><aside class="px-book-copy"><p class="px-kicker"><span class="px-line" aria-hidden="true"></span>{t('label')}</p><h2 id="px-requesthead">{t('requesthead')}</h2><p>{t('requesttext')}</p><div class="px-book-quote">{t('requestsub')}</div><p class="px-book-note">{t('notice')}</p><p class="px-email">{t('fallback')} <a dir="ltr" href="{e(mail)}">{MAIL}</a></p></aside><div class="px-book-form" data-px-copy="{pay}" data-px-lang="{l}"><form id="px-form" novalidate><fieldset class="px-interests"><legend>{t('interesthead')}</legend><p>{t('interestlead')}</p><div class="px-interest-grid">{interests}</div></fieldset><div class="px-fields"><label>{t('name')}<input id="px-name" name="name" type="text" autocomplete="name" required maxlength="100"></label><label>{t('email')}<input id="px-email" name="email" type="email" autocomplete="email" required maxlength="254"></label><label>{t('date')}<input id="px-date" name="date" type="date"></label><label>{t('guests')}<input id="px-guests" name="guests" type="number" min="1" max="100" value="2" required inputmode="numeric"></label><label>{t('duration')}<select id="px-duration" name="duration">{choices(d['durations'])}</select></label><label>{t('language')}<select id="px-language" name="language">{choices(d['languages'])}</select></label><label class="px-span">{t('pickup')}<select id="px-pickup" name="pickup">{choices(d['pickupopts'])}</select></label></div><label class="px-notes">{t('details')}<textarea id="px-notes" name="notes" rows="3" maxlength="1200" placeholder="{t('placeholder')}"></textarea></label><label class="px-honeypot" aria-hidden="true">Leave blank<input id="px-fax" name="fax" tabindex="-1" autocomplete="off"></label><button class="px-cta px-cta-blue" id="px-submit" type="submit" disabled>{t('send')} <span aria-hidden="true">↗</span></button><p class="px-privacy"><a href="{PRIVACY[i]}">{t('privacy')}</a> · <a href="{contact}">{t('secure')}</a></p><div id="px-status" role="status" aria-live="polite" tabindex="-1" hidden></div></form><section id="px-success" class="px-success" hidden tabindex="-1"><span aria-hidden="true">✓</span><h3>{t('success')}</h3><p>{t('successbody')}</p></section><noscript><style>#px-form{{display:none}}</style><p>{t('fallback')} <a href="{e(mail)}" dir="ltr">{MAIL}</a> · <a href="{contact}">{t('secure')}</a></p></noscript></div></div></section>
-  <section class="px-example" aria-labelledby="px-examplehead"><div class="px-wide"><div class="px-example-head"><h2 id="px-examplehead">{t('dayhead')}</h2><p>{t('daynote')}</p></div><div class="px-timeline">{examples}</div><div class="px-example-action"><a class="px-cta px-cta-gold" href="#experience-request">{t('cta')} <span aria-hidden="true">↗</span></a></div></div></section>
-  <section class="px-faq px-wide"><h2>{t('faqhead')}</h2><div>{faq}</div></section>
-  <section class="px-close"><div class="px-wide px-close-inner"><div><h2>{t('closing')}</h2><p>{t('closingtext')}</p></div><a class="px-cta px-cta-blue" href="#experience-request">{t('cta')} <span aria-hidden="true">↗</span></a></div></section></main>'''
+  d=c[l];u=ROUTES[i];t=lambda k:e(d[k])
+  contact=f'/site-contact?lang={l}&amp;topic=business'
+  mail='mailto:'+MAIL+'?subject='+quote(d['headingmail'])
+  langs=''.join(f'<a href="{p}" lang="{k}" hreflang="{k}"'+(' aria-current="page"' if k==l else '')+f'>{e(a)}</a>' for k,p,a in zip(LANG,ROUTES,['FR','EN','ع','ES']))
+  logo=f'<a class="mx-brand" href="{HOME[i]}" aria-label="{t("home")}">{t("brand")}</a>'
+  nav=f'<div class="mx-nav">{logo}<span class="mx-nav-caption">{t("tagline")}</span><div class="mx-nav-actions"><nav aria-label="{t("langlabel")}" class="mx-langs">{langs}</nav><a href="{contact}" class="mx-nav-contact">{t("message")}</a></div></div>'
+  interest=''.join(f'<label class="mx-interest"><input type="checkbox" name="interest" value="{e(row[0])}"><span class="mx-check" aria-hidden="true"></span><span>{e(row[0])}<small>{e(row[1])}</small></span></label>' for row in d['interests'])
+  steps=''.join(f'<span data-step-label="{k}"><b>0{k+1}</b> {e(label)}</span>' for k,label in enumerate(d['steps']))
+  pay=e(json.dumps({k:d[k] for k in ('headingmail','name','email','selected','date','guests','duration','language','pickup','notes','send','sending','success','successbody','error','duplicate','steps')},ensure_ascii=False,separators=(',',':')))
+  feature=''.join(f'<article class="mx-feature"><span class="mx-feature-no" aria-hidden="true">0{k+1}</span><div><h3>{e(row[0])}</h3><p>{e(row[1])}</p></div></article>' for k,row in enumerate(d['features']))
+  how=''.join(f'<li><h3>{e(row[0])}</h3><p>{e(row[1])}</p></li>' for row in d['how'])
+  faq=''.join(f'<details><summary>{e(q)}<span aria-hidden="true">+</span></summary><p>{e(a)}</p></details>' for q,a in d['faq'])
+  headline=''.join(f'<span>{e(line)}</span>' for line in d['headline'])
+  ticker=''.join(f'<span>{e(s)}</span>' for s in d['ticker'])
+  skip={'en':'Skip to content','fr':'Aller au contenu','ar':'انتقل إلى المحتوى','es':'Ir al contenido'}[l]
+  body=f'''<body class="mx-experience">
+ <a href="#main" class="mx-skip">{skip}</a>
+ {nav}
+ <main id="main" class="mx-page">
+  <section class="mx-hero">
+   <div class="mx-hero-meta"><span class="mx-issue"><span class="mx-red-dot"></span>{t("eyebrow")}</span><span class="mx-coords" dir="ltr">31°37′ N &nbsp; / &nbsp; 08°00′ W</span></div>
+   <h1>{headline}</h1>
+   <div class="mx-introduction"><figure class="mx-photo mx-hero-photo"><img src="{ART}" alt="{t("alt")}" width="1500" height="2000" fetchpriority="high" decoding="async"><figcaption>{t("photolabel")}</figcaption></figure><div class="mx-intro-copy"><p class="mx-lead">{t("lead")}</p><p class="mx-intro">{t("intro")}</p><div class="mx-hero-action">{flatbutton(d["cta"])}<a class="mx-message" href="{contact}">{t("message")}</a></div></div></div>
+  </section>
+  <div class="mx-promise-strip" aria-label="{t("tagline")}">{ticker}</div>
+  <section id="experience-request" class="mx-planner" aria-labelledby="mx-form-title">
+    <div class="mx-planner-heading"><p class="mx-section-tag">{t("tagline")}</p><h2 id="mx-form-title">{t("formtitle")}</h2><p>{t("formlead")}</p><div class="mx-planner-contact"><a class="mx-message" href="{contact}">{t("message")}</a><p>{t("reply")}</p></div></div>
+    <div class="mx-planner-panel" data-px-copy="{pay}" data-px-lang="{l}">
+      <form id="px-form" novalidate>
+        <div class="mx-steps" aria-label="{t("formtitle")}">{steps}</div>
+        <div class="mx-step" data-step="0"><h3 tabindex="-1">{t("question1")}</h3><p>{t("optional")}</p><div class="mx-interests">{interest}</div><div class="mx-step-controls"><span class="mx-step-note">{t("skipquestion")}</span><button type="button" class="mx-button" data-next>{t("next")} <span aria-hidden="true">→</span></button></div></div>
+        <div class="mx-step" data-step="1" hidden><h3 tabindex="-1">{t("question2")}</h3><div class="mx-fields"><label>{t("date")}<input id="px-date" name="date" type="date"></label><label>{t("numlabel")}<input id="px-guests" name="guests" type="number" min="1" max="100" value="2" required inputmode="numeric"></label><label>{t("duration")}<select id="px-duration" name="duration">{choices(d["durations"])}</select></label><label>{t("language")}<select id="px-language" name="language">{choices(d["languages"])}</select></label><label class="mx-full">{t("pickup")}<select id="px-pickup" name="pickup">{choices(d["pickupopts"])}</select></label></div><div class="mx-step-controls"><button type="button" class="mx-back" data-back>{t("back")}</button><button type="button" class="mx-button" data-next>{t("next")} <span aria-hidden="true">→</span></button></div></div>
+        <div class="mx-step" data-step="2" hidden><h3 tabindex="-1">{t("question3")}</h3><div class="mx-fields"><label>{t("name")}<input id="px-name" name="name" type="text" autocomplete="name" required maxlength="100"></label><label>{t("email")}<input id="px-email" name="email" type="email" autocomplete="email" required maxlength="254"></label><label class="mx-full">{t("details")}<textarea id="px-notes" name="notes" rows="4" maxlength="1200" placeholder="{t("placeholder")}"></textarea></label></div><label class="mx-honeypot" aria-hidden="true">Leave blank<input id="px-fax" name="fax" tabindex="-1" autocomplete="off"></label><p class="mx-terms">{t("notice")}</p><div class="mx-step-controls"><button type="button" class="mx-back" data-back>{t("back")}</button><button id="px-submit" class="mx-button" type="submit" disabled>{t("send")} <span aria-hidden="true">→</span></button></div><p class="mx-policy"><a href="{PRIVACY[i]}">{t("privacy")}</a></p></div>
+        <div id="px-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      </form>
+      <section id="px-success" class="mx-success" tabindex="-1" hidden><strong aria-hidden="true">✓</strong><h3>{t("success")}</h3><p>{t("successbody")}</p></section>
+      <noscript><style>#px-form{{display:none}}</style><p>{t("reply")} <a href="{contact}">{t("secure")}</a></p></noscript>
+    </div>
+  </section>
+  <section class="mx-city">
+    <div class="mx-city-top"><h2>{t("featurehead")}</h2><p>{t("featurelead")}</p></div>
+    <div class="mx-feature-layout">
+      
+      <div class="mx-features">{feature}<div class="mx-feature-link">{flatbutton(d["featurecta"])}</div></div>
+    </div>
+  </section>
+  <section class="mx-method"><h2>{t("howhead")}</h2><ol>{how}</ol></section>
+  <section class="mx-faq"><h2>{t("faqhead")}</h2><div>{faq}</div></section>
+  <section class="mx-last"><h2>{t("closing")}</h2><p>{t("closingtext")}</p>{flatbutton(d["cta"],extra='mx-white-button')}</section>
+ </main>
+ <div class="mx-footer">{logo}<div><a href="{contact}">{t("message")}</a><a href="{PRIVACY[i]}">{t("privacy")}</a><a href="{e(mail)}" dir="ltr">{MAIL}</a></div></div>
+ <script defer src="/assets/modern-experience.js?v=3"></script></body>'''
   shell=lg(meta(read(EXPLORE[i]),d['title'],d['meta'],u,ROUTES),i,ROUTES)
-  shell=re.sub(r'<script[^>]+src="/assets/(?:leaflet|category-hubs)\.js[^"]*"[^>]*></script>','',shell)
-  shell=re.sub(r'<link rel="stylesheet" href="/assets/(?:leaflet|category-hubs)\.css[^"]*">','',shell)
-  shell=re.sub(r'<body\b[^>]*>','<body class="private-experience-commercial">',shell,count=1)
-  shell,n=re.subn(r'<main\b[^>]*>.*?</main>',lambda _:body,shell,count=1,flags=re.S);assert n==1
+  # This is intentionally a separate commercial layout, not the directory's
+  # header, footer, cards, icons, type system or colour treatment.
+  shell=re.sub(r'<link\b[^>]+rel="stylesheet"[^>]*>','',shell)
+  shell,n=re.subn(r'<body\b[^>]*>.*?</body>',lambda _:body,shell,count=1,flags=re.S);assert n==1
   shell=re.sub(r'<meta\b[^>]*(?:property|name)="(?:og:image|og:image:alt|twitter:image|twitter:title|twitter:description|twitter:card)"[^>]*>','',shell)
-  shell=shell.replace('</head>',f'<meta property="og:image" content="{origin+ART}"><meta property="og:image:alt" content="{t("alt")}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t("title")}"><meta name="twitter:description" content="{t("meta")}"><meta name="twitter:image" content="{origin+ART}"><link rel="stylesheet" href="/assets/modern-experience.css?v=2"></head>',1)
-  shell=shell.replace('</body>','<script defer src="/assets/modern-experience.js?v=2"></script></body>',1)
-  bc=crumbs(i,u,d['label']); org={'@type':'Organization','@id':origin+'/#publisher','name':'Guéliz Marrakech','url':origin+'/'}
+  shell=shell.replace('</head>',f'<meta property="og:image" content="{origin+ART}"><meta property="og:image:alt" content="{t("alt")}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t("title")}"><meta name="twitter:description" content="{t("meta")}"><meta name="twitter:image" content="{origin+ART}"><link rel="stylesheet" href="/assets/experience-fonts/fonts.css"><link rel="stylesheet" href="/assets/modern-experience.css?v=3"></head>',1)
+  bc=crumbs(i,u,d['label']);org={'@type':'Organization','@id':origin+'/#publisher','name':'Guéliz Marrakech','url':origin+'/'}
   service={'@type':'Service','@id':origin+u+'#planning','name':d['label'],'serviceType':d['label'],'description':d['meta'],'provider':{'@id':org['@id']},'areaServed':{'@type':'City','name':'Marrakech','containedInPlace':{'@type':'Country','name':'Morocco'}},'availableChannel':{'@type':'ServiceChannel','serviceUrl':origin+u+'#experience-request'}}
-  page={'@type':['WebPage','FAQPage'],'@id':origin+u+'#webpage','url':origin+u,'name':d['title'],'description':d['meta'],'inLanguage':l,'isPartOf':{'@id':origin+'/#website'},'breadcrumb':{'@id':bc['@id']},'about':{'@id':service['@id']},'primaryImageOfPage':{'@type':'ImageObject','url':origin+ART,'caption':d['alt'],'creditText':provenance['photographer'],'license':provenance['license'],'acquireLicensePage':provenance['source'],'width':1350,'height':2025},'datePublished':'2026-12-31','dateModified':'2026-12-31','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in d['faq']]}
+  page={'@type':['WebPage','FAQPage'],'@id':origin+u+'#webpage','url':origin+u,'name':d['title'],'description':d['meta'],'inLanguage':l,'isPartOf':{'@id':origin+'/#website'},'breadcrumb':{'@id':bc['@id']},'about':{'@id':service['@id']},'primaryImageOfPage':{'@type':'ImageObject','url':origin+ART,'caption':d['alt'],'creditText':provenance['photographer'],'license':provenance['license'],'acquireLicensePage':provenance['source'],'width':1500,'height':2000},'datePublished':'2026-12-31','dateModified':'2026-12-31','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in d['faq']]}
   shell=setgraph(shell,{'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech','inLanguage':LANG},org,service,page,bc]})
-  def localize_footer(m):
-   x=m[0]
-   for h,p in zip(HOME,ROUTES):x=x.replace('href="'+h+'"','href="'+p+'"')
-   return x
-  shell=re.sub(r'<div class="institutional-bottom">.*?</nav>',localize_footer,shell,count=1,flags=re.S)
   write(u,shell);indexed.append(u);lastmod[u]='2026-12-31'
-  # Compact navigation feature only on the four home and explore pages; leave all
-  # other established page designs and service categories untouched.
-  teaser=f'<section class="px-teaser" aria-labelledby="px-teaser-title"><div class="px-teaser-stamp" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 38l24-30 24 30H42v18H22V38z" fill="currentColor"/><path d="M32 22v19m-9-9h18" stroke="#f2bd43" stroke-width="4"/></svg></div><div><h2 id="px-teaser-title">{t("teaser")}</h2><p>{t("teasertext")}</p></div><a href="{u}">{t("more")} <span aria-hidden="true">↗</span></a></section>'
+  teaser=f'<section class="mx-teaser"><div><h2>{t("teaser")}</h2><p>{t("teasertext")}</p></div><a href="{u}">{t("more")}</a></section>'
   for p,marker in ((HOME[i],'<section class="gx-explorer"'),(EXPLORE[i],'<div class="discovery-layout">')):
    h=read(p);assert marker in h,(p,marker)
-   h=h.replace(marker,teaser+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/modern-experience.css?v=2"></head>',1);write(p,h)
+   h=h.replace(marker,teaser+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/modern-experience.css?v=3"></head>',1);write(p,h)
  for p in indexed:
   i=next((k for k in (1,2,3) if p.startswith(HOME[k])),0)
   s=read(p);marker='<div class="institutional-about">'
   if marker in s:
-   s=s.replace(marker,marker+f'<a href="{ROUTES[i]}"'+(' aria-current="page"' if p==ROUTES[i] else '')+'>'+e(c[LANG[i]]['label'])+'</a>',1);write(p,s)
+   s=s.replace(marker,marker+f'<a href="{ROUTES[i]}">'+e(c[LANG[i]]['label'])+'</a>',1);write(p,s)
  indexed.sort()
- print('Four commercial modern Marrakech pages and secure enquiry links generated.')
+ print('Four standalone modern Marrakech commercial experiences and private enquiry links generated.')
