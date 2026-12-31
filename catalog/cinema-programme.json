@@ -1,134 +1,170 @@
 {
   "slug": "cinema-le-colisee",
   "source": "https://www.lecolisee.ma/programme",
-  "retrieved": "2026-12-27T08:38:56.150Z",
-  "expires": "2026-12-28T08:38:56.150Z",
+  "retrieved": "2026-12-31T11:43:02.124256+00:00",
+  "expires": "2027-01-01T11:43:02.124256+00:00",
   "screenings": [
     {
+      "title": "Jumanji Open World",
+      "film_url": "https://www.lecolisee.ma/films/jumanji-open-world",
+      "starts": "2026-12-31T14:30:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 01",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s17984800329415lef",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/1edb18b8e69a8dbc61313692"
+    },
+    {
+      "title": "I Play Rocky",
+      "film_url": "https://www.lecolisee.ma/films/i-play-rocky",
+      "starts": "2026-12-31T16:30:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 08",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480049301ew9c",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/d15bf392742dc9c3ccaa70dc"
+    },
+    {
+      "title": "Avengers : Doomsday",
+      "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
+      "starts": "2026-12-31T18:45:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 31",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480062269rudi",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
+    },
+    {
+      "title": "TOUTES SAUF MA MÈRE كلشي إلا مي",
+      "film_url": "https://www.lecolisee.ma/films/toutes-sauf-ma-mere",
+      "starts": "2026-12-31T21:30:00+00:00",
+      "language": "Arabe sous-titré FR",
+      "duration": "1 h 46",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480075989wade",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/efcbf61ccfd19fce684b1f32"
+    },
+    {
+      "title": "Jumanji Open World",
+      "film_url": "https://www.lecolisee.ma/films/jumanji-open-world",
+      "starts": "2027-01-01T14:30:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 01",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s17984800329411s0v",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/1edb18b8e69a8dbc61313692"
+    },
+    {
+      "title": "I Play Rocky",
+      "film_url": "https://www.lecolisee.ma/films/i-play-rocky",
+      "starts": "2027-01-01T16:30:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 08",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480049301tenu",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/d15bf392742dc9c3ccaa70dc"
+    },
+    {
+      "title": "Avengers : Doomsday",
+      "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
+      "starts": "2027-01-01T18:45:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 31",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480062269nlw5",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
+    },
+    {
+      "title": "TOUTES SAUF MA MÈRE كلشي إلا مي",
+      "film_url": "https://www.lecolisee.ma/films/toutes-sauf-ma-mere",
+      "starts": "2027-01-01T21:30:00+00:00",
+      "language": "Arabe sous-titré FR",
+      "duration": "1 h 46",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480075989erdu",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/efcbf61ccfd19fce684b1f32"
+    },
+    {
       "title": "Angry Birds 3",
       "film_url": "https://www.lecolisee.ma/films/the-angry-birds-movie-3",
-      "starts": "2026-12-26T11:00:00+00:00",
+      "starts": "2027-01-02T11:00:00+00:00",
       "language": "VF",
       "duration": "1 h 38",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953490964nrb6",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s17984800849273fu3",
       "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/a41abb10bfb9fc58cd119001"
     },
     {
-      "title": "Dune : Troisième partie",
-      "film_url": "https://www.lecolisee.ma/films/dune-troisieme-partie",
-      "starts": "2026-12-26T15:00:00+00:00",
+      "title": "Jumanji Open World",
+      "film_url": "https://www.lecolisee.ma/films/jumanji-open-world",
+      "starts": "2027-01-02T14:30:00+00:00",
       "language": "VOSTFR",
-      "duration": "2 h 30",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953233959n70d",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/dc62413dbf53833ea6d67a1e"
-    },
-    {
-      "title": "Avengers : Doomsday",
-      "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
-      "starts": "2026-12-26T18:45:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 31",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953242988ddbm",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
+      "duration": "2 h 01",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480032941o67q",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/1edb18b8e69a8dbc61313692"
     },
     {
       "title": "I Play Rocky",
       "film_url": "https://www.lecolisee.ma/films/i-play-rocky",
-      "starts": "2026-12-26T21:30:00+00:00",
+      "starts": "2027-01-02T16:30:00+00:00",
       "language": "VOSTFR",
       "duration": "2 h 08",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s17979534756045i00",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480049301bhmw",
       "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/d15bf392742dc9c3ccaa70dc"
+    },
+    {
+      "title": "Avengers : Doomsday",
+      "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
+      "starts": "2027-01-02T18:45:00+00:00",
+      "language": "VOSTFR",
+      "duration": "2 h 31",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480062269bou2",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
+    },
+    {
+      "title": "TOUTES SAUF MA MÈRE كلشي إلا مي",
+      "film_url": "https://www.lecolisee.ma/films/toutes-sauf-ma-mere",
+      "starts": "2027-01-02T21:30:00+00:00",
+      "language": "Arabe sous-titré FR",
+      "duration": "1 h 46",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s17984800759899ogw",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/efcbf61ccfd19fce684b1f32"
     },
     {
       "title": "Angry Birds 3",
       "film_url": "https://www.lecolisee.ma/films/the-angry-birds-movie-3",
-      "starts": "2026-12-27T11:00:00+00:00",
+      "starts": "2027-01-03T11:00:00+00:00",
       "language": "VF",
       "duration": "1 h 38",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953500324zfad",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480091038we1a",
       "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/a41abb10bfb9fc58cd119001"
     },
     {
-      "title": "Dune : Troisième partie",
-      "film_url": "https://www.lecolisee.ma/films/dune-troisieme-partie",
-      "starts": "2026-12-27T15:00:00+00:00",
+      "title": "Jumanji Open World",
+      "film_url": "https://www.lecolisee.ma/films/jumanji-open-world",
+      "starts": "2027-01-03T14:30:00+00:00",
       "language": "VOSTFR",
-      "duration": "2 h 30",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s17979532339595lms",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/dc62413dbf53833ea6d67a1e"
-    },
-    {
-      "title": "Avengers : Doomsday",
-      "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
-      "starts": "2026-12-27T18:45:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 31",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953242988xxop",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
+      "duration": "2 h 01",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s17984800329410zjk",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/1edb18b8e69a8dbc61313692"
     },
     {
       "title": "I Play Rocky",
       "film_url": "https://www.lecolisee.ma/films/i-play-rocky",
-      "starts": "2026-12-27T21:30:00+00:00",
+      "starts": "2027-01-03T16:30:00+00:00",
       "language": "VOSTFR",
       "duration": "2 h 08",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953475604vfg7",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480049301k9p1",
       "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/d15bf392742dc9c3ccaa70dc"
-    },
-    {
-      "title": "Dune : Troisième partie",
-      "film_url": "https://www.lecolisee.ma/films/dune-troisieme-partie",
-      "starts": "2026-12-28T15:00:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 30",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953233959rcsk",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/dc62413dbf53833ea6d67a1e"
     },
     {
       "title": "Avengers : Doomsday",
       "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
-      "starts": "2026-12-28T18:45:00+00:00",
+      "starts": "2027-01-03T18:45:00+00:00",
       "language": "VOSTFR",
       "duration": "2 h 31",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953242988rus1",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480062269oll0",
       "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
     },
     {
-      "title": "I Play Rocky",
-      "film_url": "https://www.lecolisee.ma/films/i-play-rocky",
-      "starts": "2026-12-28T21:30:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 08",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953475604e60i",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/d15bf392742dc9c3ccaa70dc"
-    },
-    {
-      "title": "Dune : Troisième partie",
-      "film_url": "https://www.lecolisee.ma/films/dune-troisieme-partie",
-      "starts": "2026-12-29T15:00:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 30",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s17979532339597sin",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/dc62413dbf53833ea6d67a1e"
-    },
-    {
-      "title": "Avengers : Doomsday",
-      "film_url": "https://www.lecolisee.ma/films/avengers-doomsday",
-      "starts": "2026-12-29T18:45:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 31",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953242988gzlp",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/810f30a3c5f77c9155955009"
-    },
-    {
-      "title": "I Play Rocky",
-      "film_url": "https://www.lecolisee.ma/films/i-play-rocky",
-      "starts": "2026-12-29T21:30:00+00:00",
-      "language": "VOSTFR",
-      "duration": "2 h 08",
-      "booking_url": "https://www.lecolisee.ma/reserver?s=s1797953475604wm6f",
-      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/d15bf392742dc9c3ccaa70dc"
+      "title": "TOUTES SAUF MA MÈRE كلشي إلا مي",
+      "film_url": "https://www.lecolisee.ma/films/toutes-sauf-ma-mere",
+      "starts": "2027-01-03T21:30:00+00:00",
+      "language": "Arabe sous-titré FR",
+      "duration": "1 h 46",
+      "booking_url": "https://www.lecolisee.ma/reserver?s=s1798480075989byut",
+      "poster_url": "https://www.lecolisee.ma/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/efcbf61ccfd19fce684b1f32"
     }
   ]
 }

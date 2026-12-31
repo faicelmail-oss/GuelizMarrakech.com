@@ -18,5 +18,7 @@ for(const motion of [false,true])for(const mobile of [false,true])for(const hidd
  assert.equal(r.body.children.length,0);assert.equal(r.frames,0);assert.equal(r.draws,0);
  r.expire();assert.equal(r.brand.children.length,0);assert(!r.root.classList.contains('gueliz-holiday-2026'));
 }
-for(const day of ['2026-12-24T18:00:00Z','2027-01-01T23:00:00Z','2027-01-03T00:00:00Z']){let x=test(day);assert.equal(x.brand.children.length,0);assert.equal(x.body.children.length,0);assert.equal(x.frames,0)}
+for(const day of ['2026-12-24T18:00:00Z','2027-01-02T00:00:00Z','2027-01-03T00:00:00Z']){let x=test(day);assert.equal(x.brand.children.length,0);assert.equal(x.body.children.length,0);assert.equal(x.frames,0)}
+assert(test('2027-01-01T23:59:59Z').root.classList.contains('gueliz-holiday-2026'));
+assert(!test('2026-12-24T23:59:59Z').root.classList.contains('gueliz-holiday-2026'));
 console.log('No snowfall, canvas or animation on any device; static sprig expires correctly.');

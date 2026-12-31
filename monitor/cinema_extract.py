@@ -22,7 +22,7 @@ def extract(doc,retrieved):
     candidate=urljoin(BASE,imgs[0].get('src'));u=urlsplit(candidate)
     if u.scheme=='https' and u.hostname=='www.lecolisee.ma' and re.fullmatch(r'/cdn-cgi/image/width=480,quality=80,format=auto,onerror=redirect/media/[0-9a-f]{24}',u.path):poster=candidate
    tags=[' '.join(t.text_content().split()) for t in row.xpath('.//span[@class="tag"]')]
-   language=next((x for x in tags if x in ('VF','VOSTFR','VO','Arabe','Darija','VOST','VOSTEN')),None)
+   language=next((x for x in tags if x in ('VF','VOSTFR','VO','Arabe','Darija','VOST','VOSTEN','Arabe sous-titré FR')),None)
    if not language:raise ValueError('Unknown session language')
    duration=next((x for x in tags if re.fullmatch(r'\d+ h \d{2}',x)),None)
    for a in row.xpath('.//div[contains(concat(" ",normalize-space(@class)," ")," chips ")]/a[@href]'):

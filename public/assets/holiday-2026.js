@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
- // Marrakech is UTC+1 in this holiday interval; January 2 local time restores the ordinary site.
- const START=Date.parse('2026-12-24T23:00:00Z'),END=Date.parse('2027-01-01T23:00:00Z');
+ // Marrakech observes GMT following decree 2.26.530; January 2 local midnight restores the ordinary site.
+ const START=Date.parse('2026-12-25T00:00:00Z'),END=Date.parse('2027-01-02T00:00:00Z');
  const active=()=>Date.now()>=START&&Date.now()<END;
  if(!active()||!document.body||document.documentElement.classList.contains('gueliz-holiday-2026'))return;
  const root=document.documentElement;

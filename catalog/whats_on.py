@@ -3,7 +3,7 @@ from datetime import datetime,date,timedelta
 from zoneinfo import ZoneInfo
 from collections import defaultdict
 import html,json,re
-from live_programmes import LABELS,active,HEAD,STALE
+from live_programmes import LABELS,active,HEAD,STALE,language_label
 from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 LEAF=['evenement/','event/','hadath/','evento/']
 from seo_quality import WHAT_H1 as TITLE,WHAT_LEAD as LEAD,WHAT_TITLE,WHAT_DESC
@@ -70,7 +70,7 @@ def redesign(root,s,j,d,url):
  for url0,items in films.items():
   x=items[0];pic=f'<img src="{e(x["poster_url"])}" alt="{e(x["title"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if x.get('poster_url') else ''
   dates=''.join(f'<time datetime="{e(z["starts"])}" data-wo-screening="{e(z["starts"])}">{e(z["starts"][:16].replace("T"," "))}</time>' for z in items)
-  cards.append(f'<article class="wo-film" data-wo-film data-last="{e(max(z["starts"] for z in items))}"><a href="{e(url)}#cinema-programme">{pic}<h3>{e(x["title"])}</h3></a><p>{e(x["language"])}{" · "+e(x["duration"]) if x.get("duration") else ""}</p><div class="wo-film-times">{dates}</div></article>')
+  cards.append(f'<article class="wo-film" data-wo-film data-last="{e(max(z["starts"] for z in items))}"><a href="{e(url)}#cinema-programme">{pic}<h3>{e(x["title"])}</h3></a><p>{e(language_label(x["language"],j))}{" · "+e(x["duration"]) if x.get("duration") else ""}</p><div class="wo-film-times">{dates}</div></article>')
  cinema=f'<section class="wo-cinema" data-wo-cinema data-expiry="{e(d["expires"])}"><div class="wo-section-head"><div><p class="wo-eyebrow">Cinéma Le Colisée</p><h2>{e(CINEMA[j])}</h2></div><a href="{e(url)}#cinema-programme">{e(MOVIE[j])}</a></div><div class="wo-film-grid">{"".join(cards)}</div><p class="wo-cinema-stale" {"hidden" if cards else ""}>{e(STALE[j])}</p></section>'
  def grid(xs):return ''.join(event_card(x,data['venues'][x['venue']],j,h).replace('<article class=', '<article hidden class=',1) if x['start']>today else event_card(x,data['venues'][x['venue']],j,h) for x in xs)
  discovery=f'<section class="wo-discovery"><div class="wo-section-head"><h2 id="wo-list-title">{e(NOW[j])}</h2></div><div class="wo-grid" id="wo-grid">{grid(current)}</div><p id="wo-empty" role="status" hidden>{e(EMPTY[j])}</p></section>'

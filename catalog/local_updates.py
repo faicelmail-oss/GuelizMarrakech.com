@@ -141,6 +141,10 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if about:entity['about']=about
    if a.get('officialUrl'):actions.append((a['officialUrl'],['Informations pratiques','Official information','معلومات عملية','Información oficial'][j]))
    cross=''.join(f'<a href="{esc(href)}">{esc(label)}</a>' for href,label in actions)
+   source_links=a.get('sourceLinks',[])
+   if source_links:
+    entity['citation']=[x['url'] for x in source_links]
+    cross+=''.join(f'<a href="{esc(x["url"])}">{esc(x["name"])}</a>' for x in source_links)
    picture=artwork(image,alt,feature=True)+(f'<p class="nh-note">{esc(caption)}</p>' if caption else '')
    body=header(j,title,desc,True)+picture+f'<p class="nh-note">{esc(PUBLISHED[j])} <time datetime="{esc(a["published"])}">{esc(a["published"][:10])}</time> · {esc(BY[j])}</p><article class="nh-story nh-news-article">{paragraphs}<nav class="nh-links">{cross}</nav></article><nav class="nh-bottom"><a href="{NEWS_HUBS[j]}">{esc(NEWS_LABEL[j])}</a><a href="{h}">{esc(AGENDA_LABEL[j])}</a></nav>'
    write(u,page(template,j,paths,pick(a.get("metaTitle",title),j),desc,body,entity));added.append(u);lastmod[u]=a.get('modified',a['published'])[:10]
@@ -170,7 +174,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
     for k in n.get('itemListElement',[]):
      if k.get('item')==origin+SOURCE_HUBS[j]:k.update(item=origin+h,name=AGENDA_LABEL[j])
   collection['breadcrumb']={'@id':origin+h+'#breadcrumb'}
-  write(h,setgraph(hub,hubgraph));added.append(h);lastmod[h]=data['reviewed']
+  write(h,setgraph(hub,hubgraph));added.append(h);lastmod[h]=max([data['reviewed']]+[x.get('reviewed',data['reviewed']) for x in data['events']])
   # Link the existing homepage agenda rather than replace any established section.
   hp=read(HOME[j]);match=re.search(r'<section class="section agenda" id="agenda">.*?</section>',hp,re.S)
   if match:

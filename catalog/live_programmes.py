@@ -16,6 +16,8 @@ ALL=['Tous','All','الكل','Todos']
 LABELS={'nightlife':['Vie nocturne','Nightlife','السهر','Vida nocturna'],'cinema':['Cinéma','Cinema','سينما','Cine'],'exhibition':['Expositions','Exhibitions','معارض','Exposiciones'],'food':['Restaurants et soirées','Dining and special evenings','مطاعم وسهرات','Restaurantes y cenas'],'music':['Musique et concerts','Music and concerts','موسيقى وحفلات','Música y conciertos'],'comedy':['Humour et spectacles','Comedy and shows','كوميديا وعروض','Comedia y espectáculos'],'sports':['Sport','Sports','رياضة','Deportes'],'other':['Rencontres et événements','Talks and events','لقاءات وفعاليات','Encuentros y eventos']}
 from section_routes import AGENDA as HUBS,NEWS as NEWS_HUBS,NEWS_LABEL,AGENDA_LABEL,section_links
 def e(s):return html.escape(str(s),quote=True)
+def language_label(x,j):
+ return {'Arabe sous-titré FR':['Arabe, sous-titres français','Arabic, French subtitles','العربية، ترجمة فرنسية','Árabe con subtítulos en francés']}.get(x,[x]*4)[j]
 def active(d):
  now=datetime.now(ZoneInfo('Africa/Casablanca'));expiry=datetime.fromisoformat(d['expires'])
  return [x for x in d['screenings'] if datetime.fromisoformat(x['starts'])>now] if expiry>now else []
@@ -37,7 +39,7 @@ def cinema_block(d,j,hub=False):
  for k,v in sorted(dates.items()):
   out=[]
   for x in v:
-   time=x['starts'][11:16];lang=x['language']
+   time=x['starts'][11:16];lang=language_label(x['language'],j)
    if x.get('duration'):lang+=' · '+x['duration']
    out.append(f'<li data-screening-start="{e(x["starts"])}"><time datetime="{e(x["starts"])}">{e(time)}</time><div><a class="programme-film" href="{e(x["film_url"])}" title="{e(FILM[j])}">{e(x["title"])}</a><small>{e(lang)}</small></div><a href="{e(x["booking_url"])}" class="programme-book">{e(BOOK[j])}</a></li>')
   body.append(f'<details class="programme-day"{" open" if not body else ""}><summary><time datetime="{e(k)}" data-local-date>{e(k)}</time> <span>({len(v)})</span></summary><ul>{"".join(out)}</ul></details>')
@@ -64,6 +66,7 @@ def build(root,origin,read,write,data,new,indexed,graph,setgraph):
    if x.get('poster_url'):n['workPresented']['image']=x['poster_url']
    if x['language']=='VF':n['inLanguage']='fr'
    if x['language']=='VOSTFR':n['subtitleLanguage']='fr'
+   if x['language']=='Arabe sous-titré FR':n['inLanguage']='ar';n['subtitleLanguage']='fr'
    nodes.append(n)
   if business and nodes:business['subjectOf']=[{'@id':x['@id']} for x in nodes]
   g['@graph'].extend(nodes);s=setgraph(s,g)
@@ -71,7 +74,7 @@ def build(root,origin,read,write,data,new,indexed,graph,setgraph):
   s=read(h);cats=set(category(x) for x in events)|{'cinema'};options='<option value="all">'+e(ALL[j])+'</option>'+''.join(f'<option value="{k}">{e(LABELS[k][j])}</option>' for k in LABELS if k in cats)
   filter_ui=f'<div class="programme-filter"><label for="programme-category">{e(CAT[j])}</label><select id="programme-category">{options}</select></div>'
   # Shared cinema data rendered once as a concise upcoming preview plus exact venue link.
-  rows=active(d);nexts=rows[:3];next_items=''.join(f'<li data-screening-start="{e(x["starts"])}"><time datetime="{e(x["starts"])}" data-local-datetime>{e(x["starts"][:16].replace("T"," "))}</time> · {e(x["title"])} <span>({e(x["language"])})</span></li>' for x in nexts)
+  rows=active(d);nexts=rows[:3];next_items=''.join(f'<li data-screening-start="{e(x["starts"])}"><time datetime="{e(x["starts"])}" data-local-datetime>{e(x["starts"][:16].replace("T"," "))}</time> · {e(x["title"])} <span>({e(language_label(x["language"],j))})</span></li>' for x in nexts)
   cinema=f'<section class="nh-live-cinema" data-programme-category="cinema" data-expiry="{e(d["expires"])}"><h2>{e(LABELS["cinema"][j])} · <a href="{e(url)}#cinema-programme">Cinéma Le Colisée</a></h2>{posters(rows,j,url)}<ul class="programme-days">{next_items}</ul><p class="programme-stale"{" hidden" if next_items else ""}>{e(STALE[j])}</p><a href="{e(url)}#cinema-programme">{e(HEAD[j])}</a></section>'
   marker='<section class="nh-events"';s=s.replace(marker,filter_ui+cinema+marker,1)
   for x in events:
