@@ -1,0 +1,8 @@
+/* Match the already approved M Avenue product/offer grid without changing the existing restaurant masthead. */
+.restaurant-offering-overview .mav-location-title{margin-bottom:6px}
+.restaurant-offering-overview .restaurant-offering-note{color:#54685e;font-size:13px;line-height:1.45;margin:0 0 15px}
+.restaurant-offering-overview .mav-location-offerings li{align-items:center;font-weight:650;word-break:normal;overflow-wrap:break-word}
+.restaurant-offering-overview .mav-location-offerings li>div{min-width:0}
+.restaurant-offering-overview .mav-location-title>a{white-space:normal}
+.restaurant-offering-overview{scroll-margin-top:120px}
+@media(max-width:580px){.restaurant-offering-overview .mav-location-title{gap:5px}.restaurant-offering-overview .restaurant-offering-note{margin-bottom:10px}.restaurant-offering-overview .mav-location-offerings li{font-size:15px;min-height:44px}}

@@ -45,6 +45,7 @@
 .mav-detail-toggle{display:flex;align-items:center;gap:10px;justify-self:start;max-width:100%;border:0!important;border-radius:0;background:transparent!important;color:#285d46!important;font:inherit;font-weight:760;font-size:1rem;padding:4px 2px;cursor:pointer;text-align:start}
 .mav-detail-toggle svg{width:25px;height:25px}.mav-detail-toggle svg:last-child{width:17px;height:17px}
 .mav-results-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:7px 0 1px}
+.mav-result-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 12px}.mav-result-actions button{white-space:nowrap}
 .mav-result-count{font-size:clamp(1.2rem,2cqi,1.5rem);font-weight:810;color:#203a2e;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
 .mav-finder-reset,.mav-result-more{border:0;background:transparent!important;color:#35644d!important;font:inherit;font-size:.9rem;font-weight:750;cursor:pointer;padding:7px 0;text-decoration:underline;text-underline-offset:3px}
 .mav-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px}

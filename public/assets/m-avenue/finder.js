@@ -14,6 +14,7 @@ const strings={
  es:{eyebrow:'PLANIFICA TU VISITA',title:'¿Qué te apetece hacer?',intro:'Elige lo que te interesa y encuentra los establecimientos de M Avenue que se ajusten a tus preferencias.',all:'Todos los establecimientos',reset:'Empezar de nuevo',typeFood:'Cocina o tipo de local',specificFood:'¿Qué te apetece?',typeShopping:'Tipo de tienda',specificShopping:'¿Qué estás buscando?',typeServices:'Tipo de servicio',specificServices:'Servicio específico',typeCulture:'Actividad',specificCulture:'¿Qué quieres hacer?',typeStay:'Tipo de lugar',specificStay:'¿Qué necesitas?',allChoices:'Todos',results:'establecimientos coincidentes',open:'Ver ficha',official:'Información oficial',show:'Mostrar todos los lugares coincidentes',more:'Mostrar más',back:'Mostrar menos',empty:'No hay establecimientos coincidentes',choose:'Elige una actividad',verified:'Establecimientos registrados en M Avenue',noStock:'Los menús y servicios pueden cambiar. Consulta con el establecimiento.',browse:'Consultar todas las marcas'}
 };
 const t=strings[lang]||strings.fr;
+const refineLabel={fr:'Affiner',en:'Refine',ar:'تصفية',es:'Refinar'}[lang]||'Affiner';
 const goals=['dining','shopping','culture','services','stay'];
 const labels=input.labels||{};
 const label=k=>labels[k]?.[lang]||labels[k]?.en||'';
@@ -121,26 +122,44 @@ function render(){
    if(!n)return '';
    return '<button type="button" data-goal="'+id+'" class="mav-purpose-button" aria-pressed="'+String(goal===id)+'"><span class="mav-purpose-art">'+icon(id,true)+'</span><span class="mav-purpose-text">'+esc(label(id))+'</span><small>'+n+'</small><span class="mav-purpose-next">'+arrow+'</span></button>';
  }).join('')+'</div>'+
- (goal?'<div class="mav-finder-body"><div class="mav-facet-panel">'+facet(1,typeLabel(),groupOpts,group)+(group||showSpecific?facet(2,specificLabel(),leafOpts,leaf):leafOpts.length?'<button type="button" class="mav-detail-toggle" data-specific>'+icon('generic')+'<span>'+esc(specificLabel())+'</span>'+arrow+'</button>':'')+'</div><div class="mav-results-head"><div class="mav-result-count" role="status" aria-live="polite">'+count+' '+esc(t.results)+'</div><button type="button" data-reset class="mav-finder-reset">'+esc(t.reset)+'</button></div><div class="mav-results">'+(count?results.slice(0,size).map(result).join(''):'<p>'+esc(t.empty)+'</p>')+'</div>'+(count>6?'<button type="button" class="mav-result-more" data-expand>'+esc(expanded?t.back:t.show)+(expanded?'':' ('+count+')')+'</button>':'')+'<p class="mav-finder-note">'+esc(t.noStock)+'</p></div>':'');
+ (goal?'<div class="mav-finder-body"><div class="mav-facet-panel" id="mav-facets">'+facet(1,typeLabel(),groupOpts,group)+(group||showSpecific?facet(2,specificLabel(),leafOpts,leaf):leafOpts.length?'<button type="button" class="mav-detail-toggle" data-specific>'+icon('generic')+'<span>'+esc(specificLabel())+'</span>'+arrow+'</button>':'')+'</div><div class="mav-results-head"><div class="mav-result-count" role="status" aria-live="polite">'+count+' '+esc(t.results)+'</div><div class="mav-result-actions">'+(groupOpts.length||leafOpts.length?'<button type="button" data-refine class="mav-finder-reset" aria-controls="mav-facets">'+esc(refineLabel)+'</button>':'')+'<button type="button" data-reset class="mav-finder-reset">'+esc(t.reset)+'</button></div></div><div class="mav-results">'+(count?results.slice(0,size).map(result).join(''):'<p>'+esc(t.empty)+'</p>')+'</div>'+(count>6?'<button type="button" class="mav-result-more" data-expand>'+esc(expanded?t.back:t.show)+(expanded?'':' ('+count+')')+'</button>':'')+'<p class="mav-finder-note">'+esc(t.noStock)+'</p></div>':'');
+}
+// The finder replaces its own markup on every selection. Do not rely on the
+// browser's restored focus or scroll anchor, which may keep the visitor on the
+// old illustration or move to the directory below a substantially taller panel.
+let revealFrame=0;
+function reveal(selector,focusSelector=selector){
+ cancelAnimationFrame(revealFrame);
+ revealFrame=requestAnimationFrame(()=>{
+  const target=root.querySelector(selector);
+  if(!target)return;
+  const focus=root.querySelector(focusSelector)||target;
+  if(!focus.matches('button,a[href],input,select,textarea,[tabindex]'))focus.setAttribute('tabindex','-1');
+  try{focus.focus({preventScroll:true});}catch(_){try{focus.focus();}catch(__){}}
+  // A deliberate, local reveal also overrides browser scroll anchoring, without
+  // changing the hash, following a link, or scrolling to the separate directory.
+  target.scrollIntoView({block:'start',inline:'nearest',behavior:'instant'});
+ });
 }
 root.addEventListener('click',e=>{
  const b=e.target.closest('button');
  if(!b||!root.contains(b))return;
  const d=b.dataset;
- let restore='';
- if(d.goal){goal=d.goal;group=null;leaf=null;expanded=false;showSpecific=false;restore='[data-goal="'+goal+'"]';}
+ let target='.mav-results-head',focus='.mav-result-count';
+ if(d.goal){goal=d.goal;group=null;leaf=null;expanded=false;showSpecific=false;}
  else if(d.step){
   const v=d.value||null;
   if(d.step==='1'){group=v;showSpecific=true;}else leaf=v;
-  expanded=false;restore='[data-step="'+d.step+'"][data-value="'+(v||'')+'"]';
+  expanded=false;
   // If a selection could possibly leave the directory empty due to a future data change,
   // clear the other selection and retain the one the visitor actually clicked.
   if(!chosenRows().length){if(d.step==='1')leaf=null;else group=null;}
- }else if(d.specific!==undefined){showSpecific=true;restore='[data-step="2"]';}
- else if(d.reset!==undefined){goal=group=leaf=null;expanded=false;showSpecific=false;restore='[data-goal]';}
- else if(d.expand!==undefined){expanded=!expanded;restore='[data-expand]';}
+ }else if(d.specific!==undefined){showSpecific=true;target='.mav-stage-two';focus='[data-step="2"]';}
+ else if(d.reset!==undefined){goal=group=leaf=null;expanded=false;showSpecific=false;target='.mav-purpose-heading';focus='[data-goal]';}
+ else if(d.refine!==undefined){reveal('.mav-facet-panel','.mav-choice[aria-pressed="true"],.mav-detail-toggle');return;}
+ else if(d.expand!==undefined){expanded=!expanded;if(expanded){target=focus='.mav-results > .mav-result:nth-child(7)';}}
  else return;
- render();if(restore){try{root.querySelector(restore)?.focus({preventScroll:true});}catch(_){}}
+ render();reveal(target,focus);
 });
 render();
 })();

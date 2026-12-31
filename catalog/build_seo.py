@@ -26,6 +26,7 @@ from profile_offerings import DATA as OFFERINGS, section as offering_section, sc
 from retail_profiles import schema as retail_schema, enrich as enrich_retail_profile
 from editorial_profile import enrich as enrich_editorial_profile
 from restaurant_dining_details import has as has_dining_details, render as render_dining_details, apply_schema as dining_schema
+from restaurant_illustrated_offerings import render as render_restaurant_illustrated
 from visitor_profiles import build as build_visitor_profiles
 build_visitor_profiles()
 data=json.loads((ROOT/'catalog/establishments.json').read_text())
@@ -295,6 +296,7 @@ for j in range(4):
   elif d.get('mavenueChildSlug') and not d.get('mavenueSupplement'):
    s=add_brand_mark(s,d,mavenue_brand_assets)
    s=mavenue_location_content.enrich(s,d,j)
+  s=render_restaurant_illustrated(s,d,j,mavenue_location_content)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
