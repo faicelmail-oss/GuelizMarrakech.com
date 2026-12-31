@@ -1,12 +1,12 @@
 {
   "en": {
-    "label": "Private Marrakech experiences",
-    "title": "Modern Marrakech Private Experiences & Tailor-Made Visits | Guéliz Marrakech",
-    "meta": "Plan a private experience of modern Marrakech with a local team: a personal itinerary, professional guide, art, design, dining, nightlife, transportation and reservations.",
-    "eyebrow": "Private arrangements • Marrakech, Morocco",
+    "label": "Guéliz Concierge",
+    "title": "Guéliz Concierge | Personal Arrangements in Marrakech",
+    "meta": "Your local concierge in Marrakech: inquire about restaurant reservations, celebrations, creative workshops, wellness and personalized plans. Independent recommendations and clear arrangements.",
+    "eyebrow": "Personal arrangements · Marrakech",
     "lead": "Your own guide. Your own plans. Our local expertise.",
-    "intro": "You know the souks, the Bahia Palace and the Koutoubia. Now discover contemporary Marrakech with a private guide and a local team. We tailor your itinerary, transport and reservations to your interests.",
-    "cta": "Let’s plan your visit",
+    "intro": "From dinner reservations and celebrations to creative workshops and spa appointments. Tell us what matters, and we’ll help put the details together.",
+    "cta": "What can we arrange for you?",
     "alt": "Evening dining in Marrakech with candlelit tables and a reflecting pool.",
     "interests": [
       [
@@ -57,19 +57,19 @@
       "No, I’ll make my own way"
     ],
     "details": "Anything we should know? (optional)",
-    "placeholder": "Tell us your interests, dietary preferences, the area you’re staying in or any accessibility needs.",
+    "placeholder": "Timing, atmosphere, dietary preferences, accessibility or anything important.",
     "selected": "Your interests",
     "send": "Send my private request",
     "sending": "Sending your request…",
-    "success": "Your message is with our team.",
-    "successbody": "We’ll get back to you by email to discuss your plans and availability.",
+    "success": "Your inquiry has been received.",
+    "successbody": "We’ll reply by email to discuss your plans. No reservation has been confirmed yet.",
     "error": "We couldn’t confirm delivery. Your message is still here; you can try again or email us directly.",
     "duplicate": "Please wait before submitting again, or contact us directly.",
     "privacy": "Privacy policy",
-    "notice": "This is an enquiry, not a confirmed booking. You will receive the proposed arrangements and price before making any commitment.",
+    "notice": "This is an inquiry, not a confirmed booking. Any service fee and third-party charges will be disclosed before you decide.",
     "secure": "Secure contact form",
-    "headingmail": "Private modern Marrakech experience",
-    "notes": "Additional information",
+    "headingmail": "Guéliz Concierge inquiry",
+    "notes": "Special requests",
     "faqhead": "A few practical questions",
     "faq": [
       [
@@ -93,26 +93,26 @@
         "Yes. Tell us what you enjoy and what you want to avoid. We will adapt the pace, places and activities to your preferences."
       ]
     ],
-    "closing": "You came for historic Marrakech. Leave having experienced the whole city.",
+    "closing": "Make more of your time in Marrakech.",
     "closingtext": "The souks and monuments are one chapter. The contemporary culture, dining and city life are another. We’ll help you experience both sides of Marrakech during your stay.",
-    "teaser": "Modern Marrakech. Made personal.",
-    "teasertext": "Plan a private experience with a local team, a guide, and arrangements personalized to you.",
-    "more": "Explore private experiences",
+    "teaser": "Your local concierge in Marrakech",
+    "teasertext": "Personal arrangements for dining, celebrations, creative experiences and wellbeing.",
+    "more": "Explore the concierge",
     "headline": [
-      "Modern Marrakech.",
-      "Made personal."
+      "Your local",
+      "concierge."
     ],
     "message": "Send us a message",
     "reply": "Send a private message and receive a reply by email.",
     "home": "Back to Guéliz Marrakech",
     "langlabel": "Choose language",
-    "brand": "GUÉLIZ / MARRAKECH",
-    "tagline": "Tailor-made visits, privately accompanied",
+    "brand": "guéliz",
+    "tagline": "Guéliz Concierge",
     "ticker": [
-      "A guide by your side",
-      "Personal itinerary",
-      "Transport coordination",
-      "Reservations"
+      "Local knowledge",
+      "Personal arrangements",
+      "Clear costs and confirmations",
+      "Independent recommendations"
     ],
     "featurehead": "The city you haven’t experienced yet.",
     "featurelead": "Go beyond sightseeing. Discover contemporary Marrakech through what you actually enjoy, with time to understand its culture and people.",
@@ -131,9 +131,9 @@
       ]
     ],
     "featurecta": "Build my experience",
-    "photolabel": "Dinner in Marrakech",
-    "formtitle": "Let’s make your Marrakech plans.",
-    "formlead": "Tell us a little about your visit. No fixed tour or displayed price: we’ll prepare a personal proposal before you commit.",
+    "photolabel": "Modern Marrakech.",
+    "formtitle": "What would you like to arrange?",
+    "formlead": "Choose what you need. We’ll start with your plans, not a pre-made tour.",
     "steps": [
       "Your interests",
       "Your visit",
@@ -147,30 +147,143 @@
     "back": "Back",
     "skipquestion": "Not sure yet? We can work it out together.",
     "numlabel": "Guests",
-    "howhead": "Arrive. Enjoy. Leave the arrangements to us.",
+    "howhead": "From your request to a real plan.",
     "how": [
       [
-        "Tell us what matters",
-        "Your schedule, interests, group and preferred pace are the starting point."
+        "Tell us what matters.",
+        "The date, group, preferences and budget you have in mind."
       ],
       [
-        "We plan your experience",
-        "We propose places, an itinerary and an accompanying qualified guide. Transfers, tickets and tables can be arranged with authorized providers."
+        "We explore the options.",
+        "Relevant establishments, availability, arrangements and any planning fee, clearly set out."
       ],
       [
-        "Make the most of Marrakech",
-        "Spend the day discovering the city with context, company and time to enjoy it."
+        "Get the details confirmed.",
+        "Only proceed once the arrangements and conditions are agreed."
       ]
-    ]
+    ],
+    "photodesc": "Dining · culture · occasions · wellbeing",
+    "nav": [
+      "What we arrange",
+      "How it works",
+      "Your arrangements"
+    ],
+    "start": "Start a request",
+    "categories": [
+      [
+        "Dining & evenings",
+        "Special tables, dinner shows, rooftops and groups.",
+        [
+          "Group dinner",
+          "Restaurant with live music",
+          "Quiet or romantic dinner",
+          "Rooftop or terrace",
+          "Other dining request"
+        ]
+      ],
+      [
+        "Celebrations & private events",
+        "Birthdays, proposals, reunions and business dinners.",
+        [
+          "Birthday",
+          "Proposal or anniversary",
+          "Private event",
+          "Corporate dinner",
+          "Other celebration"
+        ]
+      ],
+      [
+        "Creative & cultural experiences",
+        "Perfume, art, design, workshops and private visits.",
+        [
+          "Perfume or creative workshop",
+          "Art or design",
+          "Fashion and styling",
+          "Museum or cultural visit",
+          "Other experience"
+        ]
+      ],
+      [
+        "Wellness & family time",
+        "Private hammams, spa appointments and family activities.",
+        [
+          "Couples or private hammam",
+          "Spa or beauty",
+          "Fitness and wellbeing",
+          "Family activities",
+          "Other request"
+        ]
+      ],
+      [
+        "What’s happening",
+        "Music, exhibitions, workshops and social occasions.",
+        [
+          "Live music",
+          "Exhibition or performance",
+          "Workshop",
+          "Social event",
+          "Something else"
+        ]
+      ],
+      [
+        "A day around your plans",
+        "Personal coordination, optional guides and transport.",
+        [
+          "Half-day planning",
+          "Full-day planning",
+          "Evening planning",
+          "Multi-day coordination",
+          "Other request"
+        ]
+      ]
+    ],
+    "proofhead": "Know exactly what’s arranged.",
+    "proofkicker": "The difference is in the details",
+    "prooftext": "A confirmed table is different from a requested terrace seat. Your arrangements, special requirements, payment details and any alternatives belong in one clear summary, so you know what to expect.",
+    "sampletop": "Example confirmation",
+    "sampletag": "ILLUSTRATIVE",
+    "sampletitle": "Birthday dinner for six",
+    "sampledesc": "Saturday · 20:00 · Guéliz, Marrakech",
+    "samplerows": [
+      [
+        "Table for six",
+        "Confirmed"
+      ],
+      [
+        "Quiet terrace seating",
+        "Requested"
+      ],
+      [
+        "Birthday cake",
+        "Awaiting venue reply"
+      ],
+      [
+        "Dining charges",
+        "Paid directly at venue"
+      ]
+    ],
+    "samplenote": "Illustrative example. Actual arrangements and conditions depend on venue confirmation.",
+    "howlead": "Whether it’s one booking or a full day, we start from what you actually want.",
+    "question": "Tell us the details that matter.",
+    "close": "Close",
+    "plan": "What fits your plans?",
+    "budget": "Budget (optional)",
+    "review": "Review my request",
+    "summary": "Your request summary",
+    "contacthead": "Where can we reach you?",
+    "contactlead": "Leave your contact details so we can respond to your request.",
+    "unset": "To be discussed",
+    "subbrand": "MARRAKECH · CONCIERGE",
+    "independent": "Independent local guide and concierge"
   },
   "fr": {
-    "label": "Expériences privées à Marrakech",
-    "title": "Visites privées et expériences sur mesure dans le Marrakech moderne | Guéliz Marrakech",
-    "meta": "Organisez une expérience privée du Marrakech moderne : itinéraire personnalisé, guide professionnel, art, design, gastronomie, soirées, déplacements et réservations.",
-    "eyebrow": "Organisation de visites privées • Marrakech, Maroc",
+    "label": "Conciergerie Guéliz",
+    "title": "Conciergerie Guéliz | Organisation personnalisée à Marrakech",
+    "meta": "Votre conciergerie locale à Marrakech : restaurants, célébrations, activités créatives, bien-être et organisation personnalisée. Recommandations indépendantes et informations claires.",
+    "eyebrow": "Organisation personnalisée · Marrakech",
     "lead": "Votre guide. Vos envies. Notre connaissance de Marrakech.",
-    "intro": "Des souks au palais de la Bahia, vous connaissez le Marrakech historique. Découvrez maintenant la ville moderne avec un guide privé. Nous préparons votre itinéraire, vos déplacements et vos réservations selon vos envies.",
-    "cta": "Organisons votre visite",
+    "intro": "Réservations de restaurants, célébrations, ateliers créatifs ou rendez-vous au spa : dites-nous ce qui compte pour vous. Nous vous aidons à organiser chaque détail.",
+    "cta": "Que pouvons-nous organiser pour vous ?",
     "alt": "Tables éclairées à la bougie autour d’un bassin dans un restaurant de Marrakech.",
     "interests": [
       [
@@ -221,19 +334,19 @@
       "Non, je me déplace par mes propres moyens"
     ],
     "details": "Des précisions à nous communiquer ? (facultatif)",
-    "placeholder": "Vos centres d’intérêt, préférences alimentaires, quartier de séjour, besoins d’accessibilité…",
+    "placeholder": "Horaires, ambiance, préférences alimentaires, accessibilité ou autres attentes.",
     "selected": "Centres d’intérêt",
     "send": "Envoyer ma demande privée",
     "sending": "Envoi de votre demande…",
-    "success": "Votre message a bien été transmis.",
-    "successbody": "Nous vous répondrons par e-mail pour échanger sur vos envies et les disponibilités.",
+    "success": "Votre demande a bien été reçue.",
+    "successbody": "Nous vous répondrons par e-mail pour échanger sur vos souhaits. Aucune réservation n’est encore confirmée.",
     "error": "Nous n’avons pas pu confirmer la réception. Votre message est conservé ici ; vous pouvez réessayer ou nous écrire directement.",
     "duplicate": "Veuillez patienter avant de réessayer, ou nous écrire directement.",
     "privacy": "Politique de confidentialité",
-    "notice": "Cette demande ne vaut pas réservation. Vous recevrez les modalités et le tarif de la proposition avant tout engagement.",
+    "notice": "Il s’agit d’une demande, pas d’une réservation confirmée. Les éventuels frais de service et tarifs des prestataires sont communiqués avant tout engagement.",
     "secure": "Formulaire de contact sécurisé",
-    "headingmail": "Expérience privée dans le Marrakech moderne",
-    "notes": "Informations complémentaires",
+    "headingmail": "Demande à la conciergerie Guéliz",
+    "notes": "Demandes particulières",
     "faqhead": "Quelques questions pratiques",
     "faq": [
       [
@@ -257,26 +370,26 @@
         "Oui. Dites-nous ce que vous aimez et ce que vous souhaitez éviter. Les lieux, les activités et le rythme s’adaptent à vos préférences."
       ]
     ],
-    "closing": "Vous êtes venu pour le Marrakech historique. Repartez en ayant vécu la ville dans son ensemble.",
+    "closing": "Profitez pleinement de votre séjour à Marrakech.",
     "closingtext": "Les souks et les monuments sont une facette. La création, la gastronomie et l’énergie de la ville moderne en sont une autre. Découvrez les deux pendant votre séjour.",
-    "teaser": "Marrakech moderne. À votre façon.",
-    "teasertext": "Organisez une expérience privée avec une équipe locale, un guide et des prestations adaptées à vos envies.",
-    "more": "Découvrir les visites privées",
+    "teaser": "Votre conciergerie locale à Marrakech",
+    "teasertext": "Organisation personnalisée de restaurants, célébrations, activités créatives et moments de bien-être.",
+    "more": "Découvrir la conciergerie",
     "headline": [
-      "Marrakech moderne.",
-      "À votre façon."
+      "Votre conciergerie",
+      "locale."
     ],
     "message": "Écrivez-nous",
     "reply": "Envoyez un message privé. Nous vous répondrons par e-mail.",
     "home": "Retour à Guéliz Marrakech",
     "langlabel": "Choisir la langue",
-    "brand": "GUÉLIZ / MARRAKECH",
-    "tagline": "Des visites sur mesure, en privé",
+    "brand": "guéliz",
+    "tagline": "Conciergerie Guéliz",
     "ticker": [
-      "Un guide à vos côtés",
-      "Itinéraire personnalisé",
-      "Organisation des déplacements",
-      "Réservations"
+      "Connaissance locale",
+      "Organisation personnalisée",
+      "Tarifs et confirmations clairs",
+      "Recommandations indépendantes"
     ],
     "featurehead": "La ville que vous n’avez pas encore découverte.",
     "featurelead": "Au-delà des visites classiques, vivez le Marrakech contemporain à travers vos centres d’intérêt, avec le temps de comprendre sa culture et ses habitants.",
@@ -295,9 +408,9 @@
       ]
     ],
     "featurecta": "Composer mon expérience",
-    "photolabel": "Une soirée à Marrakech",
-    "formtitle": "Imaginons votre séjour à Marrakech.",
-    "formlead": "Parlez-nous de votre visite. Ni circuit ni tarif imposé : vous recevrez une proposition personnalisée avant tout engagement.",
+    "photolabel": "Marrakech moderne.",
+    "formtitle": "Que souhaitez-vous organiser ?",
+    "formlead": "Choisissez ce dont vous avez besoin. Nous partons de vos envies, sans circuit imposé.",
     "steps": [
       "Vos envies",
       "Votre visite",
@@ -311,30 +424,143 @@
     "back": "Retour",
     "skipquestion": "Vous hésitez ? Nous en discuterons ensemble.",
     "numlabel": "Personnes",
-    "howhead": "Arrivez. Profitez. Nous organisons le reste avec vous.",
+    "howhead": "De votre demande à un projet concret.",
     "how": [
       [
-        "Parlez-nous de vos envies",
-        "Votre planning, vos centres d’intérêt, votre groupe et votre rythme sont notre point de départ."
+        "Parlez-nous de vos envies.",
+        "Date, nombre de personnes, préférences et budget."
       ],
       [
-        "Nous préparons votre expérience",
-        "Nous proposons les lieux, l’itinéraire et un guide professionnel qui vous accompagne. Transferts, billets et tables peuvent être organisés auprès de prestataires habilités."
+        "Nous étudions les options.",
+        "Des adresses pertinentes, les disponibilités, les conditions et les éventuels frais d’organisation."
       ],
       [
-        "Profitez pleinement de Marrakech",
-        "Découvrez la ville avec un accompagnement, des explications et du temps pour en profiter."
+        "Faisons confirmer les détails.",
+        "Vous décidez une fois les arrangements et conditions convenus."
       ]
-    ]
+    ],
+    "photodesc": "Gastronomie · culture · occasions · bien-être",
+    "nav": [
+      "Nos services",
+      "Comment ça marche",
+      "Vos réservations"
+    ],
+    "start": "Faire une demande",
+    "categories": [
+      [
+        "Restaurants et sorties",
+        "Tables particulières, dîners-spectacles, rooftops et groupes.",
+        [
+          "Dîner de groupe",
+          "Restaurant avec musique live",
+          "Dîner calme ou romantique",
+          "Rooftop ou terrasse",
+          "Autre demande de restaurant"
+        ]
+      ],
+      [
+        "Célébrations et événements privés",
+        "Anniversaires, demandes en mariage, retrouvailles et dîners d’affaires.",
+        [
+          "Anniversaire",
+          "Demande en mariage ou anniversaire de couple",
+          "Événement privé",
+          "Dîner d’entreprise",
+          "Autre célébration"
+        ]
+      ],
+      [
+        "Expériences créatives et culturelles",
+        "Parfum, art, design, ateliers et visites privées.",
+        [
+          "Atelier de parfum ou atelier créatif",
+          "Art ou design",
+          "Mode et stylisme",
+          "Musée ou visite culturelle",
+          "Autre expérience"
+        ]
+      ],
+      [
+        "Bien-être et activités en famille",
+        "Hammams privés, spas et activités pour les familles.",
+        [
+          "Hammam en couple ou privé",
+          "Spa ou soins de beauté",
+          "Sport et bien-être",
+          "Activités en famille",
+          "Autre demande"
+        ]
+      ],
+      [
+        "Sorties et événements",
+        "Musique, expositions, ateliers et rencontres.",
+        [
+          "Musique live",
+          "Exposition ou spectacle",
+          "Atelier",
+          "Rencontre ou événement",
+          "Autre envie"
+        ]
+      ],
+      [
+        "Une journée sur mesure",
+        "Coordination personnalisée, guide et transport en option.",
+        [
+          "Une demi-journée",
+          "Une journée",
+          "Une soirée",
+          "Plusieurs jours",
+          "Autre demande"
+        ]
+      ]
+    ],
+    "proofhead": "Sachez exactement ce qui est organisé.",
+    "proofkicker": "La différence est dans les détails",
+    "prooftext": "Une table confirmée n’est pas une place en terrasse garantie. Retrouvez vos arrangements, demandes particulières, conditions de paiement et éventuelles alternatives dans un récapitulatif clair.",
+    "sampletop": "Exemple de confirmation",
+    "sampletag": "EXEMPLE",
+    "sampletitle": "Dîner d’anniversaire à six",
+    "sampledesc": "Samedi · 20 h · Guéliz, Marrakech",
+    "samplerows": [
+      [
+        "Table pour six",
+        "Confirmée"
+      ],
+      [
+        "Terrasse au calme",
+        "Demandée"
+      ],
+      [
+        "Gâteau d’anniversaire",
+        "En attente de réponse"
+      ],
+      [
+        "Frais de restauration",
+        "À régler sur place"
+      ]
+    ],
+    "samplenote": "Exemple illustratif. Les détails et conditions dépendent de la confirmation de l’établissement.",
+    "howlead": "Pour un seul rendez-vous ou une journée complète, tout part de ce que vous souhaitez.",
+    "question": "Précisez les détails importants pour vous.",
+    "close": "Fermer",
+    "plan": "Que souhaitez-vous ?",
+    "budget": "Budget (facultatif)",
+    "review": "Vérifier ma demande",
+    "summary": "Récapitulatif de votre demande",
+    "contacthead": "Comment vous joindre ?",
+    "contactlead": "Laissez vos coordonnées pour que nous puissions vous répondre.",
+    "unset": "À définir ensemble",
+    "subbrand": "MARRAKECH · CONCIERGERIE",
+    "independent": "Guide local indépendant et conciergerie"
   },
   "ar": {
-    "label": "تجارب خاصة في مراكش",
-    "title": "تجارب خاصة وزيارات حسب الطلب في مراكش العصرية | جليز مراكش",
-    "meta": "خطط لتجربة خاصة في مراكش العصرية مع فريق محلي: برنامج ومرشد مهني وفن وتصميم ومطاعم وسهر وتنقلات وحجوزات.",
-    "eyebrow": "تنظيم تجارب خاصة • مراكش، المغرب",
+    "label": "كونسيرج جليز",
+    "title": "كونسيرج جليز | تنظيم تجارب مخصصة في مراكش",
+    "meta": "خدمة كونسيرج محلية في مراكش لتنظيم المطاعم والاحتفالات والورش الإبداعية والعناية والاسترخاء وخطط مخصصة. توصيات مستقلة وتفاصيل واضحة.",
+    "eyebrow": "تنظيم حسب رغباتك · مراكش",
     "lead": "مرشد يرافقك، برنامج يناسبك، ومعرفة محلية بمراكش.",
-    "intro": "تعرف الأسواق وقصر الباهية والكتبية. اكتشف الآن مراكش المعاصرة مع مرشد خاص وفريق محلي. نعد لك برنامجاً ونرتب التنقلات والحجوزات حسب رغباتك.",
-    "cta": "لنخطط لزيارتك",
+    "intro": "من حجز المطاعم والاحتفالات إلى الورش الإبداعية ومواعيد السبا. أخبرنا بما يهمك، وسنساعدك على ترتيب التفاصيل.",
+    "cta": "ماذا ترغب أن ننظم لك؟",
     "alt": "طاولات مضاءة بالشموع حول حوض مائي في مطعم بمراكش.",
     "interests": [
       [
@@ -385,19 +611,19 @@
       "لا، سأتولى التنقل بنفسي"
     ],
     "details": "هل لديك تفاصيل إضافية؟ (اختياري)",
-    "placeholder": "اهتماماتك وتفضيلاتك الغذائية والحي الذي تقيم فيه واحتياجات الولوج إن وجدت…",
+    "placeholder": "التوقيت والأجواء والتفضيلات الغذائية وإمكانية الوصول وأي تفاصيل مهمة.",
     "selected": "الاهتمامات",
     "send": "أرسل طلبي الخاص",
     "sending": "جارٍ إرسال طلبك…",
-    "success": "لقد توصل فريقنا برسالتك.",
-    "successbody": "سنرد عليك عبر البريد الإلكتروني لمناقشة رغباتك وتوفر الخدمات.",
+    "success": "تم استلام طلبك.",
+    "successbody": "سنرد عليك عبر البريد الإلكتروني لمناقشة رغباتك. لم يتم تأكيد أي حجز بعد.",
     "error": "لم نتمكن من تأكيد توصلنا برسالتك. لا تزال محفوظة هنا؛ يمكنك المحاولة مجدداً أو مراسلتنا مباشرة.",
     "duplicate": "يرجى الانتظار قبل إعادة المحاولة أو مراسلتنا مباشرة.",
     "privacy": "سياسة الخصوصية",
-    "notice": "هذا استفسار وليس حجزاً مؤكداً. ستتلقى تفاصيل المقترح والسعر قبل أي التزام.",
+    "notice": "هذا طلب استفسار وليس حجزاً مؤكداً. سنوضح أي رسوم خدمة وتكاليف أخرى قبل اتخاذ قرارك.",
     "secure": "نموذج تواصل آمن",
-    "headingmail": "تجربة خاصة في مراكش العصرية",
-    "notes": "معلومات إضافية",
+    "headingmail": "طلب إلى كونسيرج جليز",
+    "notes": "طلبات خاصة",
     "faqhead": "أسئلة عملية",
     "faq": [
       [
@@ -421,26 +647,26 @@
         "نعم. أخبرنا بما تحبه وما ترغب في تجنبه وسنكيّف الأماكن والأنشطة والإيقاع مع تفضيلاتك."
       ]
     ],
-    "closing": "أتيت لاكتشاف مراكش التاريخية. غادرها بعد أن عشت المدينة بوجهيها.",
+    "closing": "استمتع بوقتك في مراكش.",
     "closingtext": "الأسواق والمعالم جزء من مراكش. والإبداع والمطاعم وحيوية المدينة العصرية جزء آخر. اكتشف الجانبين خلال إقامتك.",
-    "teaser": "مراكش العصرية. على طريقتك.",
-    "teasertext": "خطط لتجربة خاصة مع فريق محلي ومرشد وترتيبات حسب رغباتك.",
-    "more": "اكتشف التجارب الخاصة",
+    "teaser": "كونسيرجك المحلي في مراكش",
+    "teasertext": "تنظيم المطاعم والاحتفالات والورش الإبداعية وأنشطة العناية والاسترخاء حسب رغباتك.",
+    "more": "اكتشف خدمة الكونسيرج",
     "headline": [
-      "مراكش العصرية.",
-      "على طريقتك."
+      "كونسيرجك",
+      "في مراكش."
     ],
     "message": "راسلنا",
     "reply": "أرسل رسالة خاصة وسنجيبك عبر البريد الإلكتروني.",
     "home": "العودة إلى جليز مراكش",
     "langlabel": "اختر اللغة",
-    "brand": "جليز / مراكش",
-    "tagline": "زيارات خاصة حسب رغباتك",
+    "brand": "جليز",
+    "tagline": "كونسيرج جليز",
     "ticker": [
-      "مرشد يرافقك",
-      "برنامج شخصي",
-      "تنظيم التنقلات",
-      "الحجوزات"
+      "معرفة محلية",
+      "تنظيم مخصص",
+      "تكاليف وتأكيدات واضحة",
+      "توصيات مستقلة"
     ],
     "featurehead": "المدينة التي لم تكتشفها بعد.",
     "featurelead": "تجاوز الزيارات التقليدية واكتشف مراكش المعاصرة من خلال اهتماماتك، مع الوقت الكافي لفهم ثقافتها وأهلها.",
@@ -459,9 +685,9 @@
       ]
     ],
     "featurecta": "صمّم تجربتك",
-    "photolabel": "أمسية في مراكش",
-    "formtitle": "لنخطط لإقامتك في مراكش.",
-    "formlead": "حدثنا عن زيارتك. لا برنامج أو سعر مفروض مسبقاً، بل مقترح شخصي قبل أي التزام.",
+    "photolabel": "مراكش العصرية.",
+    "formtitle": "ماذا ترغب في تنظيمه؟",
+    "formlead": "اختر ما تحتاج إليه. ننطلق من رغباتك وليس من برنامج جاهز.",
     "steps": [
       "اهتماماتك",
       "زيارتك",
@@ -475,30 +701,143 @@
     "back": "رجوع",
     "skipquestion": "لم تقرر بعد؟ سنحدد التفاصيل معاً.",
     "numlabel": "الأشخاص",
-    "howhead": "صل إلى مراكش واستمتع بها، ولنرتب التفاصيل معك.",
+    "howhead": "من طلبك إلى خطة واضحة.",
     "how": [
       [
-        "حدثنا عن تفضيلاتك",
-        "مواعيدك واهتماماتك وعدد الأشخاص وإيقاع الزيارة هي نقطة البداية."
+        "أخبرنا بما يهمك.",
+        "التاريخ وعدد الأشخاص والتفضيلات والميزانية."
       ],
       [
-        "نخطط لتجربتك",
-        "نقترح الأماكن والمسار ومرشداً مهنياً يرافقك. ويمكن تنظيم التنقلات والتذاكر والطاولات مع جهات مرخصة."
+        "ندرس الخيارات المناسبة.",
+        "الأماكن والتوافر والشروط وأي رسوم تنظيم محتملة بكل وضوح."
       ],
       [
-        "استمتع بمراكش",
-        "اكتشف المدينة مع المرافقة والشروحات والوقت الكافي للاستمتاع بها."
+        "نتأكد من التفاصيل.",
+        "تقرر بعد الاتفاق على الترتيبات والشروط."
       ]
-    ]
+    ],
+    "photodesc": "مطاعم · ثقافة · مناسبات · استرخاء",
+    "nav": [
+      "خدماتنا",
+      "كيف نعمل",
+      "ترتيباتك"
+    ],
+    "start": "أرسل طلباً",
+    "categories": [
+      [
+        "مطاعم وسهرات",
+        "طاولات مميزة، عشاء مع عروض، تراسات ومجموعات.",
+        [
+          "عشاء جماعي",
+          "مطعم مع موسيقى حية",
+          "عشاء هادئ أو رومانسي",
+          "تراس أو سطح",
+          "طلب آخر للمطاعم"
+        ]
+      ],
+      [
+        "احتفالات ومناسبات خاصة",
+        "أعياد الميلاد، طلب الزواج، اللقاءات وعشاء العمل.",
+        [
+          "عيد ميلاد",
+          "طلب زواج أو ذكرى",
+          "مناسبة خاصة",
+          "عشاء عمل",
+          "احتفال آخر"
+        ]
+      ],
+      [
+        "تجارب إبداعية وثقافية",
+        "عطور وفنون وتصميم وورش وزيارات خاصة.",
+        [
+          "ورشة عطور أو إبداع",
+          "فن أو تصميم",
+          "أزياء وتنسيق",
+          "متحف أو زيارة ثقافية",
+          "تجربة أخرى"
+        ]
+      ],
+      [
+        "استرخاء وأنشطة عائلية",
+        "حمامات خاصة، سبا وأنشطة للأطفال والعائلات.",
+        [
+          "حمام خاص أو للزوجين",
+          "سبا أو تجميل",
+          "رياضة وعناية",
+          "أنشطة عائلية",
+          "طلب آخر"
+        ]
+      ],
+      [
+        "فعاليات وأنشطة",
+        "موسيقى ومعارض وورش ولقاءات.",
+        [
+          "موسيقى حية",
+          "معرض أو عرض",
+          "ورشة",
+          "لقاء اجتماعي",
+          "نشاط آخر"
+        ]
+      ],
+      [
+        "يوم حسب رغباتك",
+        "تنسيق شخصي مع إمكانية طلب مرشد أو نقل.",
+        [
+          "نصف يوم",
+          "يوم كامل",
+          "مساء",
+          "عدة أيام",
+          "طلب آخر"
+        ]
+      ]
+    ],
+    "proofhead": "اعرف بالضبط ما تم ترتيبه.",
+    "proofkicker": "الفرق في التفاصيل",
+    "prooftext": "تأكيد الطاولة يختلف عن ضمان مقعد في التراس. تجد تفاصيل الترتيبات والطلبات الخاصة وشروط الدفع والبدائل المتاحة في ملخص واضح.",
+    "sampletop": "مثال على التأكيد",
+    "sampletag": "مثال توضيحي",
+    "sampletitle": "عشاء عيد ميلاد لستة أشخاص",
+    "sampledesc": "السبت · 20:00 · جليز، مراكش",
+    "samplerows": [
+      [
+        "طاولة لستة أشخاص",
+        "تم التأكيد"
+      ],
+      [
+        "مقعد هادئ في التراس",
+        "تم الطلب"
+      ],
+      [
+        "كعكة عيد الميلاد",
+        "في انتظار رد المطعم"
+      ],
+      [
+        "تكاليف العشاء",
+        "الدفع مباشرة بالمطعم"
+      ]
+    ],
+    "samplenote": "مثال توضيحي. تعتمد الترتيبات والشروط الفعلية على تأكيد المكان.",
+    "howlead": "سواء تعلق الأمر بموعد واحد أو بيوم كامل، ننطلق مما ترغب فيه بالفعل.",
+    "question": "حدد التفاصيل المهمة بالنسبة لك.",
+    "close": "إغلاق",
+    "plan": "ماذا ترغب؟",
+    "budget": "الميزانية (اختياري)",
+    "review": "راجع طلبي",
+    "summary": "ملخص طلبك",
+    "contacthead": "كيف يمكننا التواصل معك؟",
+    "contactlead": "اترك بيانات التواصل حتى نتمكن من الرد على طلبك.",
+    "unset": "نحددها معاً",
+    "subbrand": "مراكش · كونسيرج",
+    "independent": "دليل محلي مستقل وخدمة كونسيرج"
   },
   "es": {
-    "label": "Experiencias privadas en Marrakech",
-    "title": "Experiencias privadas y visitas a medida en el Marrakech moderno | Guéliz Marrakech",
-    "meta": "Organiza una experiencia privada del Marrakech moderno: itinerario personal, guía profesional, arte, diseño, gastronomía, ocio nocturno, traslados y reservas.",
-    "eyebrow": "Organización de visitas privadas • Marrakech, Marruecos",
+    "label": "Concierge Guéliz",
+    "title": "Concierge Guéliz | Planes personalizados en Marrakech",
+    "meta": "Tu concierge local en Marrakech: solicita ayuda con restaurantes, celebraciones, talleres creativos, bienestar y planes personalizados. Recomendaciones independientes y condiciones claras.",
+    "eyebrow": "Organización personalizada · Marrakech",
     "lead": "Tu guía. Tus planes. Nuestro conocimiento local.",
-    "intro": "Conoces los zocos, el palacio de la Bahía y la Kutubía. Descubre ahora el Marrakech contemporáneo con un guía privado. Adaptamos el itinerario, los traslados y las reservas a tus intereses.",
-    "cta": "Planifiquemos tu visita",
+    "intro": "Desde reservas en restaurantes y celebraciones hasta talleres creativos y citas en el spa. Cuéntanos qué te importa y te ayudaremos a organizar los detalles.",
+    "cta": "¿Qué podemos organizar para ti?",
     "alt": "Mesas iluminadas con velas junto a una piscina en un restaurante de Marrakech.",
     "interests": [
       [
@@ -549,19 +888,19 @@
       "No, me desplazo por mi cuenta"
     ],
     "details": "¿Algo más que quieras contarnos? (opcional)",
-    "placeholder": "Tus intereses, preferencias alimentarias, barrio donde te alojas, necesidades de accesibilidad…",
+    "placeholder": "Horario, ambiente, preferencias alimentarias, accesibilidad u otros detalles.",
     "selected": "Tus intereses",
     "send": "Enviar mi solicitud privada",
     "sending": "Enviando tu solicitud…",
-    "success": "Tu mensaje ha llegado a nuestro equipo.",
-    "successbody": "Te responderemos por correo electrónico para hablar de tus planes y la disponibilidad.",
+    "success": "Hemos recibido tu consulta.",
+    "successbody": "Te responderemos por correo electrónico para comentar tus planes. Aún no se ha confirmado ninguna reserva.",
     "error": "No hemos podido confirmar la recepción. Tu mensaje sigue aquí; puedes intentarlo de nuevo o escribirnos directamente.",
     "duplicate": "Espera antes de volver a intentarlo o escríbenos directamente.",
     "privacy": "Política de privacidad",
-    "notice": "Es una consulta, no una reserva confirmada. Recibirás los detalles y el precio de la propuesta antes de comprometerte.",
+    "notice": "Esto es una consulta, no una reserva confirmada. Te indicaremos los posibles gastos de servicio y de terceros antes de que decidas.",
     "secure": "Formulario de contacto seguro",
-    "headingmail": "Experiencia privada en el Marrakech moderno",
-    "notes": "Información adicional",
+    "headingmail": "Consulta al concierge Guéliz",
+    "notes": "Peticiones especiales",
     "faqhead": "Algunas preguntas prácticas",
     "faq": [
       [
@@ -585,26 +924,26 @@
         "Sí. Cuéntanos lo que disfrutas y lo que prefieres evitar. Adaptaremos los lugares, actividades y ritmo a tus preferencias."
       ]
     ],
-    "closing": "Viniste por el Marrakech histórico. Vuelve habiendo vivido la ciudad en toda su dimensión.",
+    "closing": "Aprovecha tu tiempo en Marrakech.",
     "closingtext": "Los zocos y los monumentos son una faceta. La creatividad, la gastronomía y la energía de la ciudad moderna son otra. Descubre ambas durante tu estancia.",
-    "teaser": "Marrakech moderno. A tu manera.",
-    "teasertext": "Planifica una experiencia privada con un equipo local, un guía y preparativos adaptados a ti.",
-    "more": "Descubrir visitas privadas",
+    "teaser": "Tu concierge local en Marrakech",
+    "teasertext": "Organización personalizada de restaurantes, celebraciones, talleres y bienestar.",
+    "more": "Descubrir el concierge",
     "headline": [
-      "Marrakech moderno.",
-      "A tu manera."
+      "Tu concierge",
+      "local."
     ],
     "message": "Escríbenos",
     "reply": "Envía un mensaje privado y recibe nuestra respuesta por correo electrónico.",
     "home": "Volver a Guéliz Marrakech",
     "langlabel": "Elegir idioma",
-    "brand": "GUÉLIZ / MARRAKECH",
-    "tagline": "Visitas privadas a medida",
+    "brand": "guéliz",
+    "tagline": "Concierge Guéliz",
     "ticker": [
-      "Un guía a tu lado",
-      "Itinerario personalizado",
-      "Organización de traslados",
-      "Reservas"
+      "Conocimiento local",
+      "Planes personalizados",
+      "Precios y confirmaciones claros",
+      "Recomendaciones independientes"
     ],
     "featurehead": "La ciudad que aún no has descubierto.",
     "featurelead": "Más allá de las visitas clásicas, descubre el Marrakech contemporáneo a través de lo que te gusta, con tiempo para comprender su cultura y su gente.",
@@ -623,9 +962,9 @@
       ]
     ],
     "featurecta": "Diseñar mi experiencia",
-    "photolabel": "Una noche en Marrakech",
-    "formtitle": "Preparemos tu estancia en Marrakech.",
-    "formlead": "Cuéntanos un poco sobre tu visita. Sin ruta ni precio fijos: recibirás una propuesta personal antes de comprometerte.",
+    "photolabel": "Marrakech moderna.",
+    "formtitle": "¿Qué te gustaría organizar?",
+    "formlead": "Elige lo que necesitas. Partimos de tus planes, no de un recorrido predeterminado.",
     "steps": [
       "Tus intereses",
       "Tu visita",
@@ -639,20 +978,133 @@
     "back": "Atrás",
     "skipquestion": "¿Todavía no lo sabes? Lo decidimos juntos.",
     "numlabel": "Personas",
-    "howhead": "Llega. Disfruta. Nos ocupamos contigo de los preparativos.",
+    "howhead": "De tu consulta a un plan concreto.",
     "how": [
       [
-        "Cuéntanos lo que te interesa",
-        "Tu agenda, tus intereses, tu grupo y tu ritmo son el punto de partida."
+        "Cuéntanos qué te importa.",
+        "Fecha, grupo, preferencias y presupuesto."
       ],
       [
-        "Preparamos tu experiencia",
-        "Te proponemos lugares, un itinerario y un guía profesional que te acompaña. Traslados, entradas y mesas se pueden organizar con proveedores autorizados."
+        "Estudiamos las opciones.",
+        "Lugares adecuados, disponibilidad, condiciones y posibles gastos de planificación, con claridad."
       ],
       [
-        "Aprovecha Marrakech al máximo",
-        "Descubre la ciudad con compañía, explicaciones y tiempo para disfrutar."
+        "Confirmamos los detalles.",
+        "Decide una vez acordados los planes y las condiciones."
       ]
-    ]
+    ],
+    "photodesc": "Gastronomía · cultura · celebraciones · bienestar",
+    "nav": [
+      "Nuestros servicios",
+      "Cómo funciona",
+      "Tus reservas"
+    ],
+    "start": "Enviar una consulta",
+    "categories": [
+      [
+        "Restaurantes y salidas",
+        "Mesas especiales, cenas con espectáculo, terrazas y grupos.",
+        [
+          "Cena de grupo",
+          "Restaurante con música en directo",
+          "Cena tranquila o romántica",
+          "Azotea o terraza",
+          "Otra consulta de restauración"
+        ]
+      ],
+      [
+        "Celebraciones y eventos privados",
+        "Cumpleaños, pedidas de mano, reuniones y cenas de empresa.",
+        [
+          "Cumpleaños",
+          "Pedida de mano o aniversario",
+          "Evento privado",
+          "Cena de empresa",
+          "Otra celebración"
+        ]
+      ],
+      [
+        "Experiencias creativas y culturales",
+        "Perfumes, arte, diseño, talleres y visitas privadas.",
+        [
+          "Taller de perfumería o creativo",
+          "Arte o diseño",
+          "Moda y estilismo",
+          "Museo o visita cultural",
+          "Otra experiencia"
+        ]
+      ],
+      [
+        "Bienestar y tiempo en familia",
+        "Hammams privados, spas y actividades familiares.",
+        [
+          "Hammam privado o en pareja",
+          "Spa o belleza",
+          "Deporte y bienestar",
+          "Actividades en familia",
+          "Otra consulta"
+        ]
+      ],
+      [
+        "Qué está pasando",
+        "Música, exposiciones, talleres y encuentros.",
+        [
+          "Música en directo",
+          "Exposición o espectáculo",
+          "Taller",
+          "Encuentro social",
+          "Otra actividad"
+        ]
+      ],
+      [
+        "Un día a tu medida",
+        "Coordinación personal, guía y transporte opcionales.",
+        [
+          "Medio día",
+          "Día completo",
+          "Una noche",
+          "Varios días",
+          "Otra consulta"
+        ]
+      ]
+    ],
+    "proofhead": "Ten claro qué se ha organizado.",
+    "proofkicker": "La diferencia está en los detalles",
+    "prooftext": "Una mesa confirmada no equivale a una plaza garantizada en la terraza. Tus planes, peticiones especiales, condiciones de pago y posibles alternativas reunidos en un resumen claro.",
+    "sampletop": "Ejemplo de confirmación",
+    "sampletag": "EJEMPLO",
+    "sampletitle": "Cena de cumpleaños para seis",
+    "sampledesc": "Sábado · 20:00 · Guéliz, Marrakech",
+    "samplerows": [
+      [
+        "Mesa para seis",
+        "Confirmada"
+      ],
+      [
+        "Terraza tranquila",
+        "Solicitada"
+      ],
+      [
+        "Tarta de cumpleaños",
+        "Pendiente de respuesta"
+      ],
+      [
+        "Gastos de restauración",
+        "Pago directo en el local"
+      ]
+    ],
+    "samplenote": "Ejemplo ilustrativo. Los detalles y condiciones reales dependen de la confirmación del establecimiento.",
+    "howlead": "Para una sola cita o un día completo, partimos de lo que realmente quieres.",
+    "question": "Cuéntanos los detalles importantes para ti.",
+    "close": "Cerrar",
+    "plan": "¿Qué te gustaría?",
+    "budget": "Presupuesto (opcional)",
+    "review": "Revisar mi consulta",
+    "summary": "Resumen de tu consulta",
+    "contacthead": "¿Cómo podemos contactarte?",
+    "contactlead": "Déjanos tus datos para poder responder a tu consulta.",
+    "unset": "Por decidir",
+    "subbrand": "MARRAKECH · CONCIERGE",
+    "independent": "Guía local independiente y concierge"
   }
 }
