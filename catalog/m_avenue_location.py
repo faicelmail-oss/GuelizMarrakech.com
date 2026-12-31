@@ -13,6 +13,7 @@ def is_m_avenue(row):
 P=[
  ("M Avenue est une promenade commerçante à ciel ouvert de l’Hivernage.","M Avenue est une promenade commerçante à ciel ouvert sur l’avenue de la Ménara."),
  ("M Avenue es un paseo comercial al aire libre de Hivernage, en la avenida de la Ménara","M Avenue es un paseo comercial al aire libre en la avenida de la Ménara"),
+ ("Sur l’avenue de la Ménara, elle associe","Elle associe"),
  ("Hivernage branch at M Avenue","M Avenue branch"),
  ("Hivernage's shopping promenade","M Avenue's shopping promenade"),
  ("Hivernage shopping promenade","M Avenue shopping promenade"),
@@ -46,7 +47,12 @@ class Correction:
         self.replacements={}
         self.names=set()
     def remember(self,a,b):
-        if a!=b:self.replacements[a]=b
+        if a!=b:
+            self.replacements[a]=b
+            # The homepage search index often keeps only a profile's opening sentence.
+            for sentence in re.split(r'(?<=[.!?؟])\s+',a):
+                if OLD_RE.search(sentence) and len(sentence)>20:
+                    self.replacements[sentence]=clean(sentence)
         return b
     def recur(self,v):
         if isinstance(v,str):
