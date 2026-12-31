@@ -28,7 +28,9 @@ app.wsgi_app=ProxyFix(app.wsgi_app,x_for=1,x_proto=1)
 app.config.update(SECRET_KEY=SECRET,SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SECURE=True,SESSION_COOKIE_SAMESITE='Lax',MAX_CONTENT_LENGTH=7*1024*1024,PERMANENT_SESSION_LIFETIME=60*60*24*30)
 Image.MAX_IMAGE_PIXELS=24_000_000
 def slug(s):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
-PLACES={slug(x['name']):x['name'] for x in json.loads((ROOT/'catalog/establishments.json').read_text())}
+from catalog_records import load_records
+PUBLIC_RECORDS={slug(x['name']):x for x in load_records(ROOT)}
+PLACES={key:x['name'] for key,x in PUBLIC_RECORDS.items()}
 from private_business_demo import SLUG as DEMO_SLUG, NAME as DEMO_NAME, RECORD as DEMO_RECORD, active as demo_active, install as install_demo
 PLACES[DEMO_SLUG]=DEMO_NAME
 def db():return psycopg.connect(URL,row_factory=dict_row)
@@ -525,7 +527,7 @@ install_member_contributions(app, db, protected, fail, rate, PLACES)
 install_owner_claims(app, db, PLACES, csrf, rate, member, is_moderator, SITE, REGISTRATION, MODE, EMAIL_FROM)
 install_owner_notification_worker(app, db, PLACES, EMAIL_KEY, EMAIL_FROM)
 install_owner_workspace(app, db, PLACES,
-    {**{slug(x['name']):x for x in json.loads((ROOT/'catalog/establishments.json').read_text())},DEMO_SLUG:DEMO_RECORD},
+    {**PUBLIC_RECORDS,DEMO_SLUG:DEMO_RECORD},
     csrf, rate, member, SITE, REGISTRATION)
 
 install_business_qa(app, db, PLACES, csrf, rate, fail, protected, is_moderator, SITE, public_member=member, impact_secret=SECRET)

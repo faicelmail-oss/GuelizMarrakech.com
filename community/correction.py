@@ -2,6 +2,7 @@
 from flask import request,render_template_string,redirect,abort,session
 import re
 from urllib.parse import urlencode
+from catalog_records import canonical_mavenue_path
 PUBLIC_HOSTS={'https://gueliz-marrakech.onrender.com','https://guelizmarrakech.com','https://www.guelizmarrakech.com'}
 LANGS={
 'fr':('Signaler une erreur','Quelle information doit être corrigée ?','Précisez le détail à corriger. Ne communiquez pas de données personnelles.','Envoyer','Merci. Votre signalement a été transmis pour vérification.','Retour à la fiche','Veuillez décrire la correction en 10 à 2 000 caractères.','Trop de tentatives. Réessayez plus tard.'),
@@ -11,6 +12,10 @@ LANGS={
 }
 HTML='''<!doctype html><html lang="{{lang}}" {% if lang=='ar' %}dir="rtl"{% endif %}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{{t[0]}} · Guéliz Marrakech</title><style>body{margin:0;color:#172321;background:#fff;font:16px/1.6 system-ui,sans-serif}main{max-width:620px;margin:0 auto;padding:32px 22px 56px}header{font-weight:800;font-size:23px;margin-bottom:32px;letter-spacing:-.7px}h1{font-size:clamp(28px,6vw,42px);line-height:1.13;margin:0 0 12px}h2{font-size:20px;margin:16px 0}.name{font-weight:650;margin-bottom:30px}label{display:block;font-weight:650}textarea{box-sizing:border-box;width:100%;margin:12px 0 18px;font:inherit;padding:12px;border:1px solid #87938f;border-radius:4px;resize:vertical;min-height:155px}button{background:#192c28;color:white;border:0;border-radius:3px;padding:12px 25px;font:inherit;font-weight:700;cursor:pointer}a{color:inherit;text-decoration:underline;text-underline-offset:3px} .error{color:#9e2920} .help{color:#475653;font-size:.95rem} .back{display:inline-block;margin-top:24px} .honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden} :focus-visible{outline:2px solid #d94732;outline-offset:3px}</style></head><body><main><header>guéliz <small>Marrakech</small></header><h1>{{t[0]}}</h1><p class="name">{{name}}</p>{% if success %}<p role="status">{{t[4]}}</p>{% else %}<form method="post"><input type="hidden" name="csrf" value="{{csrf}}"><input type="hidden" name="return" value="{{path}}"><input type="hidden" name="lang" value="{{lang}}"><div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div><label for="correction">{{t[1]}}</label><p class="help">{{t[2]}}</p><textarea id="correction" name="body" minlength="10" maxlength="2000" rows="5" required>{{body}}</textarea>{% if error %}<p class="error" role="alert">{{error}}</p>{% endif %}<button type="submit">{{t[3]}}</button></form>{% endif %}<a class="back" href="{{back}}">{{t[5]}}</a></main></body></html>'''
 def route_path(slug,lang,raw):
+    # New nested child slugs differ from stable community identities. Use only
+    # the exact source-derived canonical path; ignore untrusted return input.
+    nested=canonical_mavenue_path(slug,lang)
+    if nested:return nested
     # Return only to the same establishment on the fixed public host.
     if len(raw)<220 and re.fullmatch(r'/(?:[a-z0-9-]+/){1,4}',raw) and raw.endswith('/'+slug+'/'):
         return raw

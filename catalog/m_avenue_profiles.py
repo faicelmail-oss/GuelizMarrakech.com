@@ -24,18 +24,51 @@ def child_slug(d,key):
  return 'mtech' if key=='11436' else v
 def route(d):
  return {l:MAV_PARENT[j]+d['mavenueChildSlug']+'/' for j,l in enumerate(LANG)}
+def load_records(root):
+ # Pure shared catalogue merge used by the static generator and community workers.
+ # The raw source is never edited here. The static build can pass its already
+ # merged ephemeral catalogue to a second reader without re-adding records.
+ c=root/'catalog'
+ est=json.loads((c/'establishments.json').read_text())
+ by={slug(x['name']):x for x in est}
+ if len(by)!=len(est):raise ValueError('Duplicate catalogue slug')
+ manifest=c/'m_avenue_profiles.json'
+ if not manifest.exists():return est
+ m=json.loads(manifest.read_text())
+ seen=set()
+ for x in m['existing']:
+  key=x['officialId'];d=by[slug(x['existingName'])]
+  if d['name']!=x['existingName'] or key in seen:raise ValueError('Invalid existing M Avenue identity')
+  seen.add(key)
+  if d.get('mavenueChildSlug'):
+   if d.get('officialId')!=key or d['mavenueChildSlug']!=child_slug(d,key):raise ValueError('Existing M Avenue identity mismatch')
+   continue
+  d.update(x['patch'])
+  if d['name']!=x['existingName']:raise ValueError('M Avenue existing identity renamed')
+  d['mavenueChildSlug']=child_slug(d,key);d['officialId']=key
+ for x in m['records']:
+  key=x['officialId'];d=dict(x['record']);ss=slug(d['name'])
+  if key in seen or key in ('14523','11404'):raise ValueError('Invalid M Avenue business identity')
+  seen.add(key)
+  if ss in by:
+   present=by[ss]
+   if present['name']!=d['name'] or present.get('officialId')!=key or present.get('mavenueChildSlug')!=child_slug(d,key):raise ValueError('Duplicate or mismatched M Avenue identity')
+   continue
+  d['officialId']=key;d['slug']=ss;d['mavenueChildSlug']=child_slug(d,key);d.setdefault('id','mavenue-'+key)
+  by[ss]=d;est.append(d)
+ assert len(seen)==99 and len({slug(d['name']) for d in est})==len(est)
+ return est
+
 def prepare(root):
  import worship
  c=root/'catalog';a=root/'public/assets/m-avenue'
  m=json.loads((c/'m_avenue_profiles.json').read_text())
- p=c/'establishments.json';est=json.loads(p.read_text());by={x['name']:x for x in est}
+ p=c/'establishments.json';est=load_records(root);by={x['name']:x for x in est}
  links={};previous={};published={}
  for x in m['existing']:
-  d=by[x['existingName']];d.update(x['patch']);d['mavenueChildSlug']=child_slug(d,x['officialId']);d['officialId']=x['officialId'];links[x['officialId']]=route(d); previous.update(zip(x['routes'].values(),links[x['officialId']].values()));published.update(zip(x['routes'].values(),links[x['officialId']].values()))
+  d=by[x['existingName']];links[x['officialId']]=route(d); previous.update(zip(x['routes'].values(),links[x['officialId']].values()));published.update(zip(x['routes'].values(),links[x['officialId']].values()))
  for x in m['records']:
-  d=dict(x['record']);d['officialId']=x['officialId'];d['slug']=slug(d['name'])
-  d['mavenueChildSlug']=child_slug(d,x['officialId']);d.setdefault('id','mavenue-'+x['officialId']);assert d['name'] not in by,d['name']
-  by[d['name']]=d;est.append(d);links[x['officialId']]=route(d);previous.update(zip(former_route(d).values(),links[x['officialId']].values()))
+  d=by[x['record']['name']];links[x['officialId']]=route(d);previous.update(zip(former_route(d).values(),links[x['officialId']].values()))
  assert len(links)==99 and len({u for v in links.values() for u in v.values()})==396 and len(published)==112 and len({slug(d['name']) for d in est})==len(est)
  dump(p,est)
  dump(c/'m_avenue_nested_redirects.json',previous)

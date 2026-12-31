@@ -6,7 +6,8 @@ ROOT=Path(__file__).resolve().parents[1]
 TAX=json.loads((ROOT/'catalog/review-taxonomy.json').read_text())
 TYPES={t:key for key,g in TAX['groups'].items() for t in g['types']}
 def slug(s):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
-RECORDS=json.loads((ROOT/'catalog/establishments.json').read_text())
+from catalog_records import load_records
+RECORDS=load_records(ROOT)
 PLACE_TYPES={slug(r['name']):r['type'] for r in RECORDS}
 PLACES={p:TYPES.get(t,'general') for p,t in PLACE_TYPES.items()}
 def context_sections(place):

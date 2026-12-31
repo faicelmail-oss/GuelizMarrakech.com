@@ -24,6 +24,7 @@ LEGACY_KIND={'contact':'contact','hours':'hours','description':'description','se
 PUBLIC='https://guelizmarrakech.com'
 PUBLIC_HOSTS={PUBLIC,'https://www.guelizmarrakech.com','https://gueliz-marrakech.onrender.com'}
 BACKEND='https://gueliz-community.onrender.com'
+from catalog_records import mavenue_path
 LEGACY={'fr':'/etablissement/','en':'/en/place/','ar':'/ar/makan/','es':'/es/establecimiento/'}
 HOME={'fr':'/','en':'/en/','ar':'/ar/','es':'/es/'}
 ACCOUNT={'fr':'/compte/','en':'/en/account/','ar':'/ar/hisabi/','es':'/es/cuenta/'}
@@ -163,10 +164,12 @@ def install(app, db, places, records, csrf, rate, member, site, enabled):
         lang=request.args.get('lang','fr')
         return lang if lang in LANGS else 'fr'
     public=PUBLIC
+    def profile_path(slug,lang):
+        return demo_preview(lang) if slug==DEMO_SLUG else (mavenue_path(records.get(slug,{}),lang) or LEGACY[lang]+slug+'/')
     def profile_url(slug,lang):
-        return public+demo_preview(lang) if slug==DEMO_SLUG else public+LEGACY[lang]+slug+'/'
+        return public+profile_path(slug,lang)
     def claim_url(slug,lang):
-        return '/owner/'+slug+'?'+urlencode({'lang':lang,'return':demo_preview(lang) if slug==DEMO_SLUG else LEGACY[lang]+slug+'/','site':public})
+        return '/owner/'+slug+'?'+urlencode({'lang':lang,'return':profile_path(slug,lang),'site':public})
     def workspace_url(slug,lang):
         return '/owner/workspace?'+urlencode({'lang':lang,'place':slug})
     def business(slug,lang):
