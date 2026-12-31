@@ -1,0 +1,799 @@
+{
+  "checkedDate": "2026-12-31",
+  "hero": {
+    "title": "M Avenue Marrakech",
+    "subtitle": {
+      "fr": "Shopping, gastronomie et culture à l’Hivernage",
+      "en": "Shopping, dining and culture in Hivernage",
+      "ar": "التسوق والمطاعم والثقافة في الحي الشتوي",
+      "es": "Compras, gastronomía y cultura en Hivernage"
+    },
+    "lead": {
+      "fr": "Une avenue piétonne à ciel ouvert pour découvrir des boutiques, déjeuner, visiter Meydene ou sortir le soir, entre Mohammed VI et la Ménara.",
+      "en": "An open-air pedestrian avenue for shopping, lunch, a visit to Meydene or an evening out, between Mohammed VI and Ménara.",
+      "ar": "ممشى مفتوح للمشاة للتسوق وتناول الطعام وزيارة مركز ميدين والخروج مساءً، بين محمد السادس والمنارة.",
+      "es": "Un paseo peatonal al aire libre para comprar, almorzar, visitar Meydene o salir por la noche, entre Mohammed VI y la Menara."
+    },
+    "sources": [
+      "https://m-avenue.ma/en/",
+      "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech"
+    ],
+    "mediaId": "m-square-2022"
+  },
+  "sections": [
+    {
+      "id": "architecture",
+      "title": {
+        "fr": "La promenade",
+        "en": "The promenade",
+        "ar": "الممشى",
+        "es": "El paseo"
+      },
+      "description": {
+        "fr": "M Avenue est une avenue piétonne paysagée de l’Hivernage, entre l’avenue Mohammed VI et le secteur de la Ménara. Les commerces s’ouvrent sur le chemin, ponctué de plantations et d’espaces de repos. M Square marque un repère central avec son bassin et ses façades contemporaines. Le projet architectural associe Didier Lefort et Khalid El Kasmi, avec le paysagiste Patrice Marchal.",
+        "en": "M Avenue is a landscaped pedestrian avenue in Hivernage, between Avenue Mohammed VI and the Ménara area. Shops face the walkway, which opens onto planted spaces and places to pause. The central M Square courtyard is recognizable by its reflecting pool and contemporary façades. Architects Didier Lefort and Khalid El Kasmi collaborated on the project with landscape architect Patrice Marchal.",
+        "ar": "إم أفنيو ممشى للمشاة وسط الحي الشتوي، بين شارع محمد السادس ومنطقة المنارة. تتوزع المتاجر على جانبي الممشى وبينها مساحات خضراء وأماكن للاستراحة. وتشكل ساحة إم سكوير مع حوضها المائي وواجهاتها العصرية نقطة بارزة في وسطه. ساهم المعماريان ديدييه لوفور وخالد القاسمي في المشروع مع مصمم الحدائق باتريس مارشال.",
+        "es": "M Avenue es un paseo peatonal ajardinado de Hivernage, entre la avenida Mohammed VI y la zona de la Menara. Los comercios se abren al paseo, con zonas verdes y espacios de descanso. En el centro, M Square destaca por su estanque y fachadas contemporáneas. Didier Lefort y Khalid El Kasmi colaboraron en el proyecto con el paisajista Patrice Marchal."
+      },
+      "features": [],
+      "sources": [
+        "https://m-avenue.ma/en/",
+        "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech",
+        "https://m-avenue.ma/wp-content/uploads/2026/01/Plan-de-Mass-M-Avenue-Marrakech-May-2025-44.5-x-130-cm-print-1-1-3-scaled.jpg"
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": {
+        "fr": "Mode, beauté et maison",
+        "en": "Fashion, beauty & home",
+        "ar": "الأزياء والجمال والمنزل",
+        "es": "Moda, belleza y hogar"
+      },
+      "description": {
+        "fr": "On y retrouve des enseignes internationales, de la mode enfant, de la bijouterie, des parfums, des boutiques de décoration et des marques marocaines. Les univers sont distincts : vêtements et chaussures, beauté, bijoux, maison et design, accessoires et loisirs.",
+        "en": "The avenue combines international labels with Moroccan design, childrenswear, jewellery, fragrances and home interiors. Explore clothing and footwear, beauty, jewellery, interiors, accessories and leisure separately.",
+        "ar": "تجمع إم أفنيو بين العلامات العالمية والتصميم المغربي وملابس الأطفال والمجوهرات والعطور والديكور المنزلي. ويمكن البحث بحسب الاهتمام: الأزياء والأحذية، الجمال، المجوهرات، المنزل والتصميم، الإكسسوارات والترفيه.",
+        "es": "El paseo reúne firmas internacionales y diseño marroquí, moda infantil, joyería, perfumes y decoración. Explora ropa y calzado, belleza, joyería, hogar, accesorios y ocio por separado."
+      },
+      "features": [
+        {
+          "name": "BOSS",
+          "description": {
+            "fr": "Mode",
+            "en": "Fashion",
+            "ar": "أزياء",
+            "es": "Moda"
+          },
+          "officialSource": "https://m-avenue.ma/en/shopping-lifestyle/boss/",
+          "profileLinks": {
+            "fr": "/shopping/boss-m-avenue/",
+            "en": "/en/shopping/boss-m-avenue/",
+            "ar": "/ar/tasawwoq/boss-m-avenue/",
+            "es": "/es/compras/boss-m-avenue/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/15612.png",
+          "mapZone": "square"
+        },
+        {
+          "name": "GERARD DAREL",
+          "description": {
+            "fr": "Mode féminine",
+            "en": "Womenswear",
+            "ar": "أزياء نسائية",
+            "es": "Moda femenina"
+          },
+          "officialSource": "https://m-avenue.ma/en/shopping-lifestyle/gerard-darel/",
+          "profileLinks": {
+            "fr": "/shopping/gerard-darel-m-avenue/",
+            "en": "/en/shopping/gerard-darel-m-avenue/",
+            "ar": "/ar/tasawwoq/gerard-darel-m-avenue/",
+            "es": "/es/compras/gerard-darel-m-avenue/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/15617.png",
+          "mapZone": "north"
+        },
+        {
+          "name": "PANDORA",
+          "description": {
+            "fr": "Bijoux",
+            "en": "Jewellery",
+            "ar": "مجوهرات",
+            "es": "Joyería"
+          },
+          "officialSource": "https://m-avenue.ma/en/shopping-lifestyle/pandora/",
+          "profileLinks": {
+            "fr": "/shopping/pandora-m-avenue/",
+            "en": "/en/shopping/pandora-m-avenue/",
+            "ar": "/ar/tasawwoq/pandora-m-avenue/",
+            "es": "/es/compras/pandora-m-avenue/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/15523.png",
+          "mapZone": "square"
+        },
+        {
+          "name": "CÔTÉ BOUGIE",
+          "description": {
+            "fr": "Bougies parfumées et décoration artisanale",
+            "en": "Scented candles and handmade decor",
+            "ar": "شموع معطرة وديكور حرفي",
+            "es": "Velas aromáticas y decoración artesanal"
+          },
+          "officialSource": "https://m-avenue.ma/en/shopping-lifestyle/cote-bougie/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/15530.png",
+          "mapZone": null
+        },
+        {
+          "name": "GALERIE DES TANNEURS MAISON",
+          "description": {
+            "fr": "Mobilier et décoration en cuir et bois",
+            "en": "Leather and wood furniture and decor",
+            "ar": "أثاث وديكور من الجلد والخشب",
+            "es": "Mobiliario y decoración de cuero y madera"
+          },
+          "officialSource": "https://m-avenue.ma/shopping-lifestyle/galerie-des-tanneurs-maison/",
+          "profileLinks": {
+            "fr": "/shopping/galerie-des-tanneurs-maison-m-avenue/",
+            "en": "/en/shopping/galerie-des-tanneurs-maison-m-avenue/",
+            "ar": "/ar/tasawwoq/galerie-des-tanneurs-maison-m-avenue/",
+            "es": "/es/compras/galerie-des-tanneurs-maison-m-avenue/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/15807.png",
+          "mapZone": null
+        }
+      ],
+      "sources": [
+        "https://m-avenue.ma/en/shopping-et-lifestyle/",
+        "https://m-avenue.ma/en/experience-m-avenue/"
+      ]
+    },
+    {
+      "id": "dining",
+      "title": {
+        "fr": "À table, en terrasse",
+        "en": "Restaurants & terraces",
+        "ar": "المطاعم والشرفات",
+        "es": "Restaurantes y terrazas"
+      },
+      "description": {
+        "fr": "Prenez un café de spécialité, déjeunez en terrasse ou choisissez une cuisine différente le soir. Parmi les adresses de l’annuaire : cuisine marocaine au Douar, latine au Toro, japonaise contemporaine et influences coréennes chez Akira Back, grecque au Café Grec, et méditerranéenne à Côté Sud.",
+        "en": "Stop for specialty coffee, choose a terrace for lunch or a different cuisine for dinner. The published directory includes Moroccan cooking at Le Douar, Latin American at Toro, modern Japanese with Korean influences at Akira Back, Greek at Café Grec and Mediterranean at Côté Sud.",
+        "ar": "تتوفر مقاهٍ للقهوة المختصة ومطاعم بشرفات ومطابخ متنوعة. من العناوين المدرجة: المطبخ المغربي في لو دوار، وأمريكا اللاتينية في تورو، والياباني العصري بلمسات كورية في أكيرا باك، واليوناني في كافيه غريك، والمتوسطي في كوتي سود.",
+        "es": "Toma un café de especialidad, almuerza en una terraza o descubre otra cocina por la noche. El directorio incluye cocina marroquí en Le Douar, latinoamericana en Toro, japonesa contemporánea con influencias coreanas en Akira Back, griega en Café Grec y mediterránea en Côté Sud."
+      },
+      "features": [
+        {
+          "name": "LE DOUAR M AVENUE",
+          "description": {
+            "fr": "Cuisine marocaine, rooftop de Meydene",
+            "en": "Moroccan food, Meydene rooftop",
+            "ar": "مطبخ مغربي على سطح ميدين",
+            "es": "Cocina marroquí, azotea de Meydene"
+          },
+          "officialSource": "https://m-avenue.ma/cafes-et-restaurants/le-douar/",
+          "profileLinks": {
+            "fr": "/restaurants/le-douar-m-avenue/",
+            "en": "/en/restaurants/le-douar-m-avenue/",
+            "ar": "/ar/mataem/le-douar-m-avenue/",
+            "es": "/es/restaurantes/le-douar-m-avenue/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/9648.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "TORO BY RICHARD SANDOVAL",
+          "description": {
+            "fr": "Cuisine latino-américaine",
+            "en": "Latin American cuisine",
+            "ar": "مطبخ أمريكا اللاتينية",
+            "es": "Cocina latinoamericana"
+          },
+          "officialSource": "https://m-avenue.ma/en/cafes-et-restaurants/toro/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/11040.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "AKIRA BACK THE ROOFTOP",
+          "description": {
+            "fr": "Japonais contemporain, influences coréennes",
+            "en": "Modern Japanese, Korean influences",
+            "ar": "مطبخ ياباني عصري بلمسات كورية",
+            "es": "Japonesa contemporánea con influencias coreanas"
+          },
+          "officialSource": "https://m-avenue.ma/en/cafes-et-restaurants/akira-back/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/9719.svg",
+          "mapZone": null
+        },
+        {
+          "name": "CAFE GREC MARRAKECH",
+          "description": {
+            "fr": "Cuisine d’inspiration grecque",
+            "en": "Greek-inspired dining",
+            "ar": "مطبخ مستوحى من اليونان",
+            "es": "Cocina de inspiración griega"
+          },
+          "officialSource": "https://m-avenue.ma/en/cafes-et-restaurants/cafe-grec-marrakech/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/9146.svg",
+          "mapZone": "square"
+        },
+        {
+          "name": "ARABICA%",
+          "description": {
+            "fr": "Café de spécialité",
+            "en": "Specialty coffee",
+            "ar": "قهوة مختصة",
+            "es": "Café de especialidad"
+          },
+          "officialSource": "https://m-avenue.ma/en/cafes-et-restaurants/arabica/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/15279.png",
+          "mapZone": "south"
+        },
+        {
+          "name": "Côté Sud Marrakech",
+          "description": {
+            "fr": "Cuisine méditerranéenne",
+            "en": "Mediterranean cuisine",
+            "ar": "مطبخ متوسطي",
+            "es": "Cocina mediterránea"
+          },
+          "officialSource": "https://m-avenue.ma/cote-sud-marrakech-la-nouvelle-escale-gastronomique-incontournable-sur-m-avenue/",
+          "profileLinks": {},
+          "logoLocal": null,
+          "mapZone": null
+        }
+      ],
+      "sources": [
+        "https://m-avenue.ma/en/cafes-restaurants/",
+        "https://m-avenue.ma/en/experience-m-avenue/"
+      ]
+    },
+    {
+      "id": "culture",
+      "title": {
+        "fr": "Culture et sorties",
+        "en": "Culture & entertainment",
+        "ar": "الثقافة والترفيه",
+        "es": "Cultura y ocio"
+      },
+      "description": {
+        "fr": "Meydene occupe un espace culturel de 3 000 m². Son exposition multimédia consacrée à Marrakech se trouve au premier étage ; le théâtre au rez-de-chaussée accueille une programmation artistique, et le rooftop abrite Le Douar. Pour les activités en famille, M Art Studio propose un univers artistique et Play One un espace de jeux pour enfants. Consultez la programmation avant de venir.",
+        "en": "Meydene is a 3,000 m² cultural venue. Its multimedia exhibition about Marrakech is on the first floor; the ground-floor theatre hosts performances, and Le Douar is on the rooftop. For families, M Art Studio offers an artistic venue and Play One a children’s play area. Check the programme before visiting.",
+        "ar": "يمتد مركز ميدين الثقافي على 3000 متر مربع. ويضم في الطابق الأول معرضاً متعدد الوسائط حول مراكش، ومسرحاً في الطابق الأرضي، ومطعم لو دوار على السطح. وللعائلات، توفر إم آرت ستوديو فضاءً فنياً، بينما توفر بلاي وان فضاءً لألعاب الأطفال. راجع البرنامج قبل الزيارة.",
+        "es": "Meydene ocupa un espacio cultural de 3.000 m². Su exposición multimedia sobre Marrakech está en la primera planta; el teatro de la planta baja acoge espectáculos y Le Douar se encuentra en la azotea. Para las familias, M Art Studio ofrece un espacio artístico y Play One una zona de juegos infantiles. Consulta la programación antes de la visita."
+      },
+      "features": [
+        {
+          "name": "Meydene",
+          "description": {
+            "fr": "Exposition immersive et théâtre",
+            "en": "Immersive exhibition and theatre",
+            "ar": "معرض تفاعلي ومسرح",
+            "es": "Exposición inmersiva y teatro"
+          },
+          "officialSource": "https://m-avenue.ma/experience-m-avenue-/meydene/",
+          "profileLinks": {
+            "fr": "/art-culture/meydene-marrakech/",
+            "en": "/en/art-and-culture/meydene-marrakech/",
+            "ar": "/ar/fann-wa-thaqafa/meydene-marrakech/",
+            "es": "/es/arte-y-cultura/meydene-marrakech/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/10310.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "M Art Studio",
+          "description": {
+            "fr": "Espace artistique pluridisciplinaire",
+            "en": "Multidisciplinary art space",
+            "ar": "فضاء فني متعدد التخصصات",
+            "es": "Espacio artístico multidisciplinar"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/m-art-studio/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/10858.svg",
+          "mapZone": null
+        },
+        {
+          "name": "Play One",
+          "description": {
+            "fr": "Jeux pour enfants",
+            "en": "Children’s play area",
+            "ar": "فضاء ألعاب للأطفال",
+            "es": "Zona de juegos infantiles"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/play-one/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/9893.png",
+          "mapZone": "menara"
+        }
+      ],
+      "sources": [
+        "https://m-avenue.ma/experience-m-avenue-/meydene/",
+        "https://m-avenue.ma/en/meydene-a-m-avenue-le-rendez-vous-culturel-immersif-de-marrakech/",
+        "https://m-avenue.ma/en/experience-m-avenue/"
+      ]
+    },
+    {
+      "id": "stay",
+      "title": {
+        "fr": "Séjourner et travailler",
+        "en": "Stay & work",
+        "ar": "الإقامة والعمل",
+        "es": "Alojamiento y trabajo"
+      },
+      "description": {
+        "fr": "Le Pestana CR7 Marrakech est l’hôtel installé sur l’avenue. M Business et M Tech complètent le volet professionnel avec des espaces de travail. Le complexe accueille aussi M Résidence Urban Living et Four Seasons Private Residences : il s’agit de résidences privées, à distinguer d’un hôtel ouvert aux voyageurs.",
+        "en": "Pestana CR7 Marrakech is the hotel on the avenue. M Business and M Tech provide professional workspaces. M Résidence Urban Living and Four Seasons Private Residences are also part of the development: these are private residences, distinct from a hotel open to travellers.",
+        "ar": "يضم الممشى فندق بيستانا سي آر 7 مراكش، إلى جانب فضاءات العمل إم بيزنس وإم تيك. كما يضم المشروع إم ريزيدونس أوربان ليفينغ وفور سيزونز برايفت ريزيدنسز، وهي إقامات خاصة وليست فنادق مفتوحة للمسافرين.",
+        "es": "Pestana CR7 Marrakech es el hotel del paseo. M Business y M Tech completan la oferta profesional con espacios de trabajo. El complejo también incluye M Résidence Urban Living y Four Seasons Private Residences, residencias privadas que deben distinguirse de un hotel abierto a viajeros."
+      },
+      "features": [
+        {
+          "name": "PESTANA CR7 HOTEL",
+          "description": {
+            "fr": "Hôtel",
+            "en": "Hotel",
+            "ar": "فندق",
+            "es": "Hotel"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/pestana-cr7-marrakech/",
+          "profileLinks": {
+            "fr": "/hotels/pestana-cr7-marrakech/",
+            "en": "/en/hotels/pestana-cr7-marrakech/",
+            "ar": "/ar/fanadiq/pestana-cr7-marrakech/",
+            "es": "/es/hoteles/pestana-cr7-marrakech/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/13386.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "M BUSINESS",
+          "description": {
+            "fr": "Espaces professionnels",
+            "en": "Professional spaces",
+            "ar": "فضاءات مهنية",
+            "es": "Espacios profesionales"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/m-business/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/13390.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "MTECH",
+          "description": {
+            "fr": "Espaces de travail",
+            "en": "Workspaces",
+            "ar": "فضاءات عمل",
+            "es": "Espacios de trabajo"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/m-tech/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/11436.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "FOUR SEASONS PRIVATE RESIDENCES",
+          "description": {
+            "fr": "Résidences privées",
+            "en": "Private residences",
+            "ar": "إقامات خاصة",
+            "es": "Residencias privadas"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/four-seasons-private-residences-marrakech/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/13399.svg",
+          "mapZone": null
+        }
+      ],
+      "sources": [
+        "https://m-avenue.ma/en/experience-m-avenue/hebergement-espaces-pro/",
+        "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech",
+        "https://m-avenue.ma/experience-m-avenue-/m-business/"
+      ]
+    },
+    {
+      "id": "services",
+      "title": {
+        "fr": "Services sur place",
+        "en": "On-site services",
+        "ar": "الخدمات في الموقع",
+        "es": "Servicios en el recinto"
+      },
+      "description": {
+        "fr": "Pour les besoins du quotidien, l’annuaire de M Avenue répertorie notamment une pharmacie, M Info, des services de blanchisserie, des espaces de soins et une mosquée. Les horaires propres à chaque établissement restent à vérifier. M+ est le programme de réductions du centre, avec des offres selon les enseignes participantes.",
+        "en": "The M Avenue directory includes a pharmacy, M Info, laundry services, care facilities and a mosque. Individual opening hours should be checked. M+ is the centre’s discount programme, with offers from participating establishments.",
+        "ar": "يضم دليل إم أفنيو صيدلية ومركز إم إنفو وخدمات غسل الملابس وفضاءات للعناية ومسجداً. يُستحسن التحقق من مواعيد كل مؤسسة. إم بلس برنامج للعروض لدى المؤسسات المشاركة في المركز.",
+        "es": "El directorio de M Avenue recoge una farmacia, M Info, servicios de lavandería, espacios de cuidado y una mezquita. Conviene comprobar el horario de cada establecimiento. M+ es el programa de descuentos del centro, con ofertas de los establecimientos participantes."
+      },
+      "features": [
+        {
+          "name": "M PHARMACIE",
+          "description": {
+            "fr": "Pharmacie",
+            "en": "Pharmacy",
+            "ar": "صيدلية",
+            "es": "Farmacia"
+          },
+          "officialSource": "https://m-avenue.ma/en/service-de-proximite/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/15307.png",
+          "mapZone": "menara"
+        },
+        {
+          "name": "M INFO",
+          "description": {
+            "fr": "Information visiteurs",
+            "en": "Visitor information",
+            "ar": "معلومات الزوار",
+            "es": "Información al visitante"
+          },
+          "officialSource": "https://m-avenue.ma/en/experience-m-avenue-/m-info/",
+          "profileLinks": {},
+          "logoLocal": "/assets/m-avenue/logos/13241.svg",
+          "mapZone": "south"
+        },
+        {
+          "name": "L’ATELIER DU CLEAN",
+          "description": {
+            "fr": "Blanchisserie",
+            "en": "Laundry",
+            "ar": "خدمات غسل الملابس",
+            "es": "Lavandería"
+          },
+          "officialSource": "https://m-avenue.ma/experience-m-avenue-/latelier-du-clean/",
+          "profileLinks": {
+            "fr": "/entreprises/latelier-du-clean-m-avenue/",
+            "en": "/en/business/latelier-du-clean-m-avenue/",
+            "ar": "/ar/aamal/latelier-du-clean-m-avenue/",
+            "es": "/es/negocios/latelier-du-clean-m-avenue/"
+          },
+          "logoLocal": "/assets/m-avenue/logos/13220.svg",
+          "mapZone": null
+        }
+      ],
+      "sources": [
+        "https://m-avenue.ma/en/service-de-proximite/",
+        "https://m-avenue.ma/en/acces-parking-horaires-m-avenue-marrakech/",
+        "https://mplus.m-avenue.ma/"
+      ]
+    }
+  ],
+  "practical": {
+    "address": {
+      "value": "2 avenue de la Ménara, Marrakech 40000",
+      "label": {
+        "fr": "Adresse",
+        "en": "Address",
+        "ar": "العنوان",
+        "es": "Dirección"
+      },
+      "sources": [
+        "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech",
+        "https://m-avenue.ma/infos-pratiques/"
+      ]
+    },
+    "entrances": {
+      "label": {
+        "fr": "Deux accès piétons",
+        "en": "Two pedestrian entrances",
+        "ar": "مدخلان للمشاة",
+        "es": "Dos accesos peatonales"
+      },
+      "value": {
+        "fr": "Accès Ménara et accès boulevard Mohammed VI.",
+        "en": "Ménara entrance and Boulevard Mohammed VI entrance.",
+        "ar": "مدخل المنارة ومدخل شارع محمد السادس.",
+        "es": "Acceso Ménara y acceso bulevar Mohammed VI."
+      },
+      "sources": [
+        "https://m-avenue.ma/wp-content/uploads/2026/01/Plan-de-Mass-M-Avenue-Marrakech-May-2025-44.5-x-130-cm-print-1-1-3-scaled.jpg"
+      ]
+    },
+    "hours": {
+      "label": {
+        "fr": "Horaires indicatifs des établissements",
+        "en": "Published venue opening hours",
+        "ar": "مواعيد المؤسسات المنشورة",
+        "es": "Horarios publicados de los establecimientos"
+      },
+      "rows": [
+        {
+          "name": {
+            "fr": "Boutiques",
+            "en": "Shops",
+            "ar": "المتاجر",
+            "es": "Tiendas"
+          },
+          "value": {
+            "fr": "Tous les jours, 10h–21h minimum",
+            "en": "Daily, 10:00–21:00 minimum",
+            "ar": "يومياً 10:00–21:00 كحد أدنى",
+            "es": "Todos los días, 10:00–21:00 como mínimo"
+          }
+        },
+        {
+          "name": {
+            "fr": "Restaurants et cafés",
+            "en": "Restaurants and cafés",
+            "ar": "المطاعم والمقاهي",
+            "es": "Restaurantes y cafés"
+          },
+          "value": {
+            "fr": "Dim.–jeu. 11h–23h ; ven.–sam. 11h–minuit minimum",
+            "en": "Sun–Thu 11:00–23:00; Fri–Sat 11:00–midnight minimum",
+            "ar": "الأحد–الخميس 11:00–23:00؛ الجمعة والسبت 11:00–منتصف الليل كحد أدنى",
+            "es": "Dom.–jue. 11:00–23:00; vie.–sáb. 11:00–medianoche como mínimo"
+          }
+        },
+        {
+          "name": {
+            "fr": "Services de proximité",
+            "en": "Local services",
+            "ar": "الخدمات المحلية",
+            "es": "Servicios de proximidad"
+          },
+          "value": {
+            "fr": "Tous les jours, 8h–23h minimum",
+            "en": "Daily, 08:00–23:00 minimum",
+            "ar": "يومياً 08:00–23:00 كحد أدنى",
+            "es": "Todos los días, 08:00–23:00 como mínimo"
+          }
+        }
+      ],
+      "caveat": {
+        "fr": "Horaires minimum indiqués par M Avenue ; les horaires des établissements et jours fériés peuvent varier.",
+        "en": "Minimum hours published by M Avenue; individual and holiday hours may differ.",
+        "ar": "أوقات دنيا منشورة من إم أفنيو؛ قد تختلف مواعيد المؤسسات وأيام العطل.",
+        "es": "Horarios mínimos publicados por M Avenue; pueden variar según el establecimiento y festivos."
+      },
+      "sources": [
+        "https://m-avenue.ma/en/acces-parking-horaires-m-avenue-marrakech/"
+      ]
+    },
+    "parking": {
+      "label": {
+        "fr": "Parking souterrain",
+        "en": "Underground parking",
+        "ar": "موقف سيارات تحت الأرض",
+        "es": "Aparcamiento subterráneo"
+      },
+      "value": {
+        "fr": "460 places réparties en cinq zones de couleur. Des places réservées aux personnes à mobilité réduite sont indiquées à proximité des entrées. Le tarif publié pour la première heure est de 5 DH ; consultez les tarifs à jour.",
+        "en": "460 spaces in five colour-coded zones. Reserved parking for people with reduced mobility is listed near the entrances. The published first-hour rate is 5 DH; check current rates.",
+        "ar": "460 مكاناً في خمس مناطق ملونة. توجد مواقف مخصصة للأشخاص ذوي الحركة المحدودة قرب المداخل بحسب الموقع الرسمي. التعرفة المنشورة للساعة الأولى 5 دراهم؛ تحقق من التعرفة الحالية.",
+        "es": "460 plazas repartidas en cinco zonas de colores. El recinto indica plazas reservadas para personas con movilidad reducida cerca de las entradas. La tarifa publicada de la primera hora es 5 DH; consulta las tarifas actuales."
+      },
+      "sources": [
+        "https://m-avenue.ma/en/acces-parking-horaires-m-avenue-marrakech/"
+      ]
+    },
+    "transport": {
+      "label": {
+        "fr": "Depuis la gare et l’aéroport",
+        "en": "From the station and airport",
+        "ar": "من محطة القطار والمطار",
+        "es": "Desde la estación y el aeropuerto"
+      },
+      "value": {
+        "fr": "Environ 1,5 km depuis la gare de Marrakech et 3,5 km depuis l’aéroport Marrakech-Ménara, selon le centre. La durée dépend de la circulation.",
+        "en": "About 1.5 km from Marrakech railway station and 3.5 km from Marrakech Menara Airport, according to the centre. Journey time depends on traffic.",
+        "ar": "حوالي 1.5 كم من محطة قطار مراكش و3.5 كم من مطار مراكش المنارة، بحسب المركز. تختلف مدة الرحلة وفق حركة السير.",
+        "es": "Aproximadamente 1,5 km desde la estación de Marrakech y 3,5 km desde el aeropuerto Marrakech-Menara, según el centro. El tiempo de viaje depende del tráfico."
+      },
+      "sources": [
+        "https://m-avenue.ma/en/acces-parking-horaires-m-avenue-marrakech/"
+      ]
+    },
+    "contact": {
+      "label": {
+        "fr": "Informations visiteurs",
+        "en": "Visitor information",
+        "ar": "معلومات الزوار",
+        "es": "Información al visitante"
+      },
+      "email": "contact@m-avenue.ma",
+      "phone": "+212666807626",
+      "url": "https://m-avenue.ma/infos-pratiques/",
+      "sources": [
+        "https://m-avenue.ma/infos-pratiques/"
+      ]
+    }
+  },
+  "brandNavigation": {
+    "label": {
+      "fr": "Explorer les enseignes",
+      "en": "Explore establishments",
+      "ar": "استكشف المؤسسات",
+      "es": "Explora establecimientos"
+    },
+    "search": {
+      "fr": "Rechercher une enseigne ou une activité",
+      "en": "Find a brand or activity",
+      "ar": "ابحث عن اسم أو نشاط",
+      "es": "Busca una marca o actividad"
+    },
+    "all": {
+      "fr": "Toutes les enseignes",
+      "en": "All establishments",
+      "ar": "جميع المؤسسات",
+      "es": "Todos los establecimientos"
+    },
+    "more": {
+      "fr": "Voir toutes les enseignes",
+      "en": "View all establishments",
+      "ar": "عرض جميع المؤسسات",
+      "es": "Ver todos los establecimientos"
+    },
+    "categories": [
+      {
+        "key": "shopping",
+        "label": {
+          "fr": "Shopping",
+          "en": "Shopping",
+          "ar": "التسوق",
+          "es": "Compras"
+        },
+        "count": 54
+      },
+      {
+        "key": "dining",
+        "label": {
+          "fr": "Restaurants & cafés",
+          "en": "Restaurants & cafés",
+          "ar": "المطاعم والمقاهي",
+          "es": "Restaurantes y cafés"
+        },
+        "count": 24
+      },
+      {
+        "key": "culture",
+        "label": {
+          "fr": "Culture & loisirs",
+          "en": "Culture & leisure",
+          "ar": "الثقافة والترفيه",
+          "es": "Cultura y ocio"
+        },
+        "count": 5
+      },
+      {
+        "key": "stay",
+        "label": {
+          "fr": "Hôtels & espaces",
+          "en": "Hotels & spaces",
+          "ar": "الفنادق والفضاءات",
+          "es": "Hoteles y espacios"
+        },
+        "count": 4
+      },
+      {
+        "key": "services",
+        "label": {
+          "fr": "Services",
+          "en": "Services",
+          "ar": "الخدمات",
+          "es": "Servicios"
+        },
+        "count": 14
+      }
+    ],
+    "defaultLimitPerSection": 5,
+    "fallbackLimit": 12,
+    "total": 101,
+    "suggestions": {
+      "fr": "Commencer par les univers, puis rechercher toutes les enseignes si besoin.",
+      "en": "Browse experiences first, then search all establishments if needed.",
+      "ar": "استكشف الأنشطة أولاً ثم ابحث في جميع المؤسسات عند الحاجة.",
+      "es": "Explora por actividad y luego busca todos los establecimientos si lo necesitas."
+    },
+    "map": {
+      "label": {
+        "fr": "Plan interactif",
+        "en": "Interactive map",
+        "ar": "الخريطة التفاعلية",
+        "es": "Mapa interactivo"
+      },
+      "official3d": {
+        "url": "https://m-avenue.ma/plan/",
+        "label": {
+          "fr": "Plan 3D officiel",
+          "en": "Official 3D plan",
+          "ar": "الخريطة الرسمية ثلاثية الأبعاد",
+          "es": "Plano 3D oficial"
+        }
+      },
+      "datedSchematic": {
+        "fr": "Schéma d’orientation d’après le plan de mai 2025 ; les enseignes peuvent évoluer.",
+        "en": "Orientation schematic based on the May 2025 map; establishments may change.",
+        "ar": "مخطط توجيهي وفق خريطة مايو 2025؛ قد تتغير المؤسسات.",
+        "es": "Esquema de orientación basado en el plano de mayo de 2025; los establecimientos pueden cambiar."
+      }
+    }
+  },
+  "media": [
+    {
+      "id": "m-square-2022",
+      "source": "https://commons.wikimedia.org/wiki/File:M_Avenue_Marrakech.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/M_Avenue_Marrakech.jpg",
+      "author": "YasmeenEly",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2022-06-26",
+      "usage": "primary editorial panorama; historic photograph, not current storefront/event evidence",
+      "alt": {
+        "fr": "Perspective sur le bassin de M Square et les façades de M Avenue",
+        "en": "M Square reflecting pool and façades at M Avenue",
+        "ar": "حوض مائي وواجهات ساحة إم سكوير في إم أفنيو",
+        "es": "Estanque de M Square y fachadas de M Avenue"
+      },
+      "originalDimensions": [
+        4032,
+        1816
+      ],
+      "sourceSha256": "0193031e6e46988646a09880629140c6dfffa4c302b1b289d5236f8aef520876",
+      "webAsset": "media/m-square-2022.webp",
+      "webDimensions": [
+        1800,
+        811
+      ],
+      "webAssetSha256": "58dc92a58ebaa0500ffa41aa80f1213f3aa5a5701fbd1f9f27f37946e78e6a1d",
+      "changes": "resized, JPEG converted to WebP; no crop or retouch"
+    },
+    {
+      "id": "m-avenue-2026",
+      "source": "https://commons.wikimedia.org/wiki/File:M_Avenue_Marrakech_(63932).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/M_Avenue_Marrakech_%2863932%29.jpg",
+      "author": "راشراش",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2026-05-06",
+      "usage": "secondary genuine promenade view, dated exhibition signage; not current event evidence",
+      "alt": {
+        "fr": "Promenade piétonne de M Avenue bordée de palmiers",
+        "en": "Palm-lined pedestrian promenade at M Avenue",
+        "ar": "الممشى المحاط بأشجار النخيل في إم أفنيو",
+        "es": "Paseo peatonal de M Avenue bordeado de palmeras"
+      },
+      "originalDimensions": [
+        4000,
+        3000
+      ],
+      "sourceSha256": "17c97736a86634813697c2fef30b76939cd15e8a9950f8ce0a5dffa222e3ba43",
+      "webAsset": "media/m-avenue-2026.webp",
+      "webDimensions": [
+        1600,
+        1200
+      ],
+      "webAssetSha256": "d10eee6d69dc80f4214c4dd825da19160970aae7c3ea87a222ba4391e0a3d976",
+      "changes": "resized, JPEG converted to WebP; no crop or retouch"
+    }
+  ],
+  "sourceIndex": {
+    "home": "https://m-avenue.ma/en/",
+    "tourism": "https://visitmarrakech.com/fr/shopping/m-avenue-marrakech",
+    "directory": "https://m-avenue.ma/en/experience-m-avenue/",
+    "practical": "https://m-avenue.ma/infos-pratiques/",
+    "practicalArticle": "https://m-avenue.ma/en/acces-parking-horaires-m-avenue-marrakech/",
+    "map3d": "https://m-avenue.ma/plan/",
+    "map2025": "https://m-avenue.ma/wp-content/uploads/2026/01/Plan-de-Mass-M-Avenue-Marrakech-May-2025-44.5-x-130-cm-print-1-1-3-scaled.jpg",
+    "meydene": "https://m-avenue.ma/experience-m-avenue-/meydene/",
+    "culture": "https://m-avenue.ma/en/meydene-a-m-avenue-le-rendez-vous-culturel-immersif-de-marrakech/",
+    "shopping": "https://m-avenue.ma/en/shopping-et-lifestyle/",
+    "restaurants": "https://m-avenue.ma/en/cafes-restaurants/",
+    "services": "https://m-avenue.ma/en/service-de-proximite/",
+    "stay": "https://m-avenue.ma/en/experience-m-avenue/hebergement-espaces-pro/",
+    "mplus": "https://mplus.m-avenue.ma/"
+  },
+  "sourceNotes": [
+    "Published operator directory was checked from its full public REST endpoints and 4 listing pages on 2026-12-30; 100 distinct entries plus Côté Sud operator article, 101 candidate records, not individually verified open now.",
+    "Meydene seat count varies between 400 and 402 in operator sources; omitted.",
+    "Operator 3D plan tenant names differ from public directory; use direct official plan as supplementary navigation only, not current exact shop location source.",
+    "Do not use the official operator/tourism photos without clear reuse rights. No claims of sponsorship, booking or affiliation.",
+    "GPS data/exif stripped in resized assets; maintain attribution/license links and note resize/format conversion."
+  ]
+}

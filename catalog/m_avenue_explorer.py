@@ -1,26 +1,47 @@
-"""M Avenue explorer. No changes to profile metadata. Operator directory and dated map; exact routes are localized."""
+"""M Avenue: source-plan-guided spatial illustration, authentic photographs, visitor and venue guide."""
 from pathlib import Path
 from html import escape
 import json
-DATA=json.loads((Path(__file__).parent/'m_avenue_data.json').read_text(encoding='utf-8'))
-COPY={
-'fr':('Explorer l’avenue','Boutiques, restaurants, culture et services à Hivernage.','Enseignes répertoriées','Plan officiel de M Avenue','Informations pratiques','Boutiques : 10h–21h minimum quotidiennement. Restaurants et cafés : 11h–23h du dimanche au jeudi ; vendredi et samedi jusqu’à minuit minimum. Services : 8h–23h minimum.','Parking souterrain : 460 places, cinq zones. Les horaires des établissements peuvent varier.','Le plan officiel date de mai 2025. Les positions sont approximatives et la sélection n’est pas exhaustive.'),
-'en':('Explore the avenue','Shopping, restaurants, culture and services in Hivernage.','Listed establishments','Official M Avenue map','Practical information','Shops: daily 10am–9pm minimum. Restaurants and cafés: Sunday–Thursday 11am–11pm; Friday and Saturday until midnight minimum. Services: 8am–11pm minimum.','Underground parking: 460 spaces, five zones. Individual establishment hours may vary.','The official map is dated May 2025. Locations are approximate and the selection is not exhaustive.'),
-'es':('Explora la avenida','Tiendas, restaurantes, cultura y servicios en Hivernage.','Establecimientos registrados','Plano oficial de M Avenue','Información práctica','Tiendas: 10:00–21:00 como mínimo todos los días. Restaurantes y cafés: de domingo a jueves 11:00–23:00; viernes y sábado hasta medianoche como mínimo. Servicios: 8:00–23:00 como mínimo.','Aparcamiento subterráneo: 460 plazas, cinco zonas. Los horarios de cada establecimiento pueden variar.','El plano oficial es de mayo de 2025. Las ubicaciones son aproximadas y la selección no es exhaustiva.'),
-'ar':('اكتشف إم أفنيو','التسوق والمطاعم والثقافة والخدمات في الحي الشتوي.','المؤسسات المدرجة','المخطط الرسمي لإم أفنيو','معلومات عملية','المتاجر: يومياً 10:00–21:00 كحد أدنى. المطاعم والمقاهي: الأحد–الخميس 11:00–23:00؛ الجمعة–السبت حتى منتصف الليل كحد أدنى. الخدمات: 8:00–23:00 كحد أدنى.','موقف سيارات تحت الأرض: 460 مكاناً في خمس مناطق. قد تختلف أوقات المؤسسات.','المخطط الرسمي مؤرخ في مايو 2025. المواقع تقريبية والقائمة غير شاملة.')}
-MAP='https://m-avenue.ma/wp-content/uploads/2026/01/Plan-de-Mass-M-Avenue-Marrakech-May-2025-44.5-x-130-cm-print-1-1-3-scaled.jpg'
-def render(locale: str) -> str:
-    if locale not in COPY: raise ValueError(f'Unsupported locale: {locale}')
-    a,b,c,d,e,f,g,h=COPY[locale]
-    links=''.join(f'<li><a href="{escape(x["local"].get(locale,x["source"]),quote=True)}">{escape(x["name"])}</a></li>' for x in DATA)
-    return (f'<link rel="stylesheet" href="/assets/m-avenue/experience.css">'
-      f'<section class="mav mav-static" data-m-avenue-experience aria-label="{escape(a,quote=True)}">'
-      f'<header class="mav-hero"><div class="mav-hero-text"><p class="mav-eyebrow">HIVERNAGE / MARRAKECH</p><h2 class="mav-title">{escape(a)}</h2><p class="mav-subtitle">{escape(b)}</p></div><div class="mav-hero-count"><strong>{len(DATA)}</strong><span>{escape(c)}</span></div></header>'
-      f'<div class="mav-practical"><p>{escape(h)}</p><a href="{MAP}" target="_blank" rel="noopener noreferrer">{escape(d)}</a><h3>{escape(c)}</h3><ul class="mav-static-list">{links}</ul><h3>{escape(e)}</h3><p>{escape(f)}</p><p>{escape(g)}</p><a href="https://m-avenue.ma/en/infos-pratiques/" target="_blank" rel="noopener noreferrer">{escape(e)}</a></div></section>'
-      '<script defer src="/assets/m-avenue/data.js"></script><script defer src="/assets/m-avenue/experience.js"></script>')
-
-def embed_m_avenue(page: str, locale: str) -> str:
-    """Place the explorer after existing hero/actions/community photo block, before profile columns."""
+BASE=Path(__file__).parent
+DATA=json.loads((BASE/'m_avenue_data.json').read_text(encoding='utf-8'))
+GUIDE=json.loads((BASE/'m_avenue_destination.json').read_text(encoding='utf-8'))
+TEXT={
+'fr':('Explorer M Avenue','Préparer votre visite','Toutes les enseignes','Informations officielles','Photographies : versions redimensionnées','Voir le plan 3D officiel','M Avenue'),
+'en':('Explore M Avenue','Plan your visit','All establishments','Official visitor information','Photographs: resized versions','View the official 3D plan','M Avenue'),
+'es':('Explorar M Avenue','Planifica tu visita','Todos los establecimientos','Información oficial','Fotografías: versiones redimensionadas','Consultar el plano 3D oficial','M Avenue'),
+'ar':('استكشف إم أفنيو','خطط لزيارتك','جميع المؤسسات','المعلومات الرسمية','الصور: نسخ مصغرة','عرض المخطط الرسمي ثلاثي الأبعاد','إم أفنيو')}
+def text(obj,locale):
+    return escape(str(obj[locale] if isinstance(obj,dict) else obj))
+def a(href,label):
+    return f'<a href="{escape(href,quote=True)}">{escape(label)}</a>'
+def render(locale):
+    title,practical,all_brands,official,photo,plan,ma=TEXT[locale]
+    intro, *chapters=GUIDE['sections']
+    media=GUIDE['media']
+    credit=' · '.join(a(m['source'],m['author'])+' ('+a(m['licenseUrl'],m['license'])+', '+escape(m['date'])+')' for m in media)
+    # Genuine photographed overview, source-based details, with full directory accessible without JS.
+    link_rows=''.join(f'<li>{a(x["local"].get(locale,x["source"]),x["name"])}</li>' for x in DATA)
+    sections=[]
+    for sec in chapters:
+        features=''.join(f'<li>{a(f["profileLinks"].get(locale,f["officialSource"]),f["name"])} <span>· {text(f["description"],locale)}</span></li>' for f in sec['features'])
+        sections.append(f'<article class="mav-content-section"><h3>{text(sec["title"],locale)}</h3><p>{text(sec["description"],locale)}</p><ul>{features}</ul></article>')
+    practical_items=[]
+    for k,item in GUIDE['practical'].items():
+        if k=='hours':
+            body='<ul>'+''.join(f'<li><strong>{text(r["name"],locale)}</strong><br>{text(r["value"],locale)}</li>' for r in item['rows'])+'</ul><p>'+text(item['caveat'],locale)+'</p>'
+        elif k=='contact':
+            body='<p>'+a('mailto:'+item['email'],item['email'])+'<br>'+a('tel:'+item['phone'],item['phone'])+'<br>'+a(item['url'],official)+'</p>'
+        else:body='<p>'+text(item['value'],locale)+'</p>'
+        practical_items.append(f'<article><h3>{text(item["label"],locale)}</h3>{body}</article>')
+    return (f'<link rel="stylesheet" href="/assets/m-avenue/experience.css?v=2">'
+      f'<section class="mav mav-static" data-m-avenue-experience aria-label="{escape(title,quote=True)}">'
+      f'<header class="mav-hero"><h2>{escape(title)}</h2><p>{text(GUIDE["hero"]["lead"],locale)}</p></header>'
+      f'<div class="mav-practical"><p>{a("https://m-avenue.ma/plan/",plan)}</p><details><summary>{escape(all_brands)} ({len(DATA)})</summary><ul class="mav-static-list">{link_rows}</ul></details></div>'
+      f'<section class="mav-content"><div class="mav-content-lead"><div><span class="mv2-kicker">M AVENUE</span><h2>{text(intro["title"],locale)}</h2><p>{text(intro["description"],locale)}</p><p>{a("https://m-avenue.ma/plan/",plan)}</p></div>'
+      f'<figure><img src="/assets/m-avenue/m-avenue-2026.webp" width="{media[1]["webDimensions"][0]}" height="{media[1]["webDimensions"][1]}" loading="lazy" decoding="async" alt="{text(media[1]["alt"],locale)}"><figcaption>{escape(photo)}: {credit}.</figcaption></figure></div>'
+      f'<div class="mav-content-band">{"".join(sections)}</div><section class="mav-practical-v2"><h2>{escape(practical)}</h2>{"".join(practical_items)}</section></section></section>'
+      '<script defer src="/assets/m-avenue/data.js"></script><script defer src="/assets/m-avenue/avenue-3d.js?v=2"></script><script defer src="/assets/m-avenue/experience.js?v=2"></script>')
+def embed_m_avenue(page, locale):
     if 'data-m-avenue-experience' in page:return page
     marker='<div class="info-columns">'
     if page.count(marker)!=1:raise ValueError('M Avenue full-width profile insertion marker missing or ambiguous')
