@@ -742,6 +742,8 @@ from arabic_spelling import normalize_public
 normalize_public(OUT)
 from analytics_consent import build as build_analytics_consent
 build_analytics_consent(indexed,read,write)
+from editorial_voice import build as build_editorial_voice
+build_editorial_voice(ROOT,indexed)
 # Private build artifacts (not published) for later HTTP redirect rule configuration.
 (ROOT/'catalog/architecture-redirects.json').write_text(json.dumps([{'source':old,'destination':new,'type':'redirect'} for old,new in sorted(all_redirects.items())],ensure_ascii=False,indent=2))
 print(f'Validated canonical routes for {len(data)} establishments in four languages, {len(hubset)} category pages, {len(indexed)} sitemap URLs, {len(all_redirects)} legacy redirect pages.')
