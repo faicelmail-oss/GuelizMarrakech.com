@@ -203,6 +203,8 @@ original={u:read(u) for u in existing}
 from similar_addresses import render as similar_addresses
 from m_avenue_explorer import embed_m_avenue
 mavenue_brand_assets=verified_brand_assets(ROOT)
+from m_avenue_location_content import LocationContent
+mavenue_location_content=LocationContent(ROOT)
 # Build new profile pages, update all URL references + breadcrumb.
 for j in range(4):
  for d in data:
@@ -280,7 +282,9 @@ for j in range(4):
    s=s.replace(esc(advice[j]),'')
   s=re.sub(r'<section class="information-section related">.*?</section>',lambda _:similar_addresses(d,j,data,new,hub),s,count=1,flags=re.S)
   if d['slug']=='m-avenue-marrakech':s=embed_m_avenue(s,LANG[j])
-  elif d.get('mavenueChildSlug'):s=add_brand_mark(s,d,mavenue_brand_assets)
+  elif d.get('mavenueChildSlug'):
+   s=add_brand_mark(s,d,mavenue_brand_assets)
+   s=mavenue_location_content.enrich(s,d,j)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.
@@ -631,6 +635,7 @@ for u in indexed:
  if not re.search(r'<script[^>]+src="/assets/community\.js(?:\?[^"]*)?"',s):
   s=s.replace('</body>','<script defer src="/assets/community.js?v=fast1"></script></body>',1)
  else:s=re.sub(r'/assets/community\.js(?:\?[^"]*)?"','/assets/community.js?v=fast1"',s)
+ if u in mapping.values() and u.startswith(MAV_PARENT[LANG.index(lang)]) and u!=MAV_PARENT[LANG.index(lang)]:s=s.replace('/assets/community.js?v=fast1','/assets/community.js?v=mav-location-1')
  if u in mapping.values() and 'data-action="save"' not in s:
   save_label={'fr':'Enregistrer','en':'Save','ar':'حفظ','es':'Guardar'}[lang]
   save_button='<button type="button" class="community-action account-save-place" data-action="save" aria-pressed="false" aria-label="'+save_label+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>'+save_label+'</span></button>'
