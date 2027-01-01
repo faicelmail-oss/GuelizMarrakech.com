@@ -41,7 +41,13 @@ def section(d,j,all_data,new):
    if r.get('guests'):parts.append(str(r['guests'])+' '+(['personne max.','guest max.','شخص كحد أقصى','persona máx.'] if r['guests']==1 else ['personnes max.','guests max.','أشخاص كحد أقصى','personas máx.'])[j])
    elif r.get('adults'):
     adults=str(r['adults'])+' '+(['adulte max.','adult max.','بالغ كحد أقصى','adulto máx.'] if r['adults']==1 else ['adultes max.','adults max.','بالغين كحد أقصى','adultos máx.'])[j]
-    if r.get('children'):adults+=' + '+str(r['children'])+' '+['enfants (0–12 ans)','children (0–12)','طفل (0–12 سنة)','niños (0–12 años)'][j]
+    if r.get('children'):
+     c=r['children'];age=r.get('childAgeUnder')
+     if age:
+      label=([f'enfant de moins de {age} ans',f'child under {age}',f'طفل دون {age} سنة',f'niño menor de {age} años'] if c==1 else [f'enfants de moins de {age} ans',f'children under {age}',f'أطفال دون {age} سنة',f'niños menores de {age} años'])[j]
+     else:
+      label=(['enfant (0–12 ans)','child (0–12)','طفل (0–12 سنة)','niño (0–12 años)'] if c==1 else ['enfants (0–12 ans)','children (0–12)','طفل (0–12 سنة)','niños (0–12 años)'])[j]
+     adults+=' + '+str(c)+' '+label
     parts.append(adults)
    if r.get('beds'):parts.append(r['beds'][j])
    if r.get('detail'):parts.append(r['detail'][j])

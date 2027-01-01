@@ -3229,5 +3229,136 @@
         "Caja fuerte"
       ]
     }
+  },
+  "grand-plaza-marrakech": {
+    "stars": null,
+    "official": false,
+    "sources": [
+      "https://grandplazamarrakech.com/all-items-2/",
+      "https://grandplazamarrakech.com/en/all-items-2/",
+      "https://grandplazamarrakech.com/",
+      "https://grandplazamarrakech.com/our-offers/"
+    ],
+    "facts": {
+      "room": [
+        "Chambres doubles, twin, triples et suites",
+        "Double, twin, triple rooms and suites",
+        "غرف مزدوجة وتوأم وثلاثية وأجنحة",
+        "Habitaciones dobles, twin, triples y suites"
+      ],
+      "pool": [
+        "Piscine",
+        "Swimming pool",
+        "مسبح",
+        "Piscina"
+      ],
+      "food": [
+        "Restaurants et bars",
+        "Restaurants and bars",
+        "مطاعم وحانات",
+        "Restaurantes y bares"
+      ],
+      "spa": [
+        "Hammam, massage et soins",
+        "Hammam, massage and treatments",
+        "حمام وتدليك وعناية",
+        "Hammam, masajes y tratamientos"
+      ],
+      "gym": [
+        "Salle de sport",
+        "Fitness room",
+        "قاعة رياضة",
+        "Gimnasio"
+      ],
+      "parking": [
+        "Parking souterrain pour les résidents",
+        "Underground parking for hotel guests",
+        "موقف تحت الأرض للنزلاء",
+        "Aparcamiento subterráneo para huéspedes"
+      ],
+      "meeting": [
+        "Deux salles de réunion, 300 m² au total",
+        "Two meeting rooms, 300 m² combined",
+        "قاعتا اجتماعات بمساحة إجمالية 300 م²",
+        "Dos salas de reunión, 300 m² en total"
+      ],
+      "family": [
+        "Chambres triples et suite familiale",
+        "Triple rooms and family suite",
+        "غرف ثلاثية وجناح عائلي",
+        "Habitaciones triples y suite familiar"
+      ],
+      "ac": [
+        "Climatisation en chambre",
+        "In-room air conditioning",
+        "تكييف بالغرف",
+        "Aire acondicionado en habitación"
+      ]
+    }
+  },
+  "amani-hotel-suites-spa": {
+    "stars": null,
+    "official": false,
+    "sources": [
+      "https://hotel-amani.com/",
+      "https://hotel-amani.com/fr/",
+      "https://hotel-amani.com/fr/qui-sommes-nous/"
+    ],
+    "facts": {
+      "room": [
+        "Chambres standard, triples et suites",
+        "Standard and triple rooms, suites",
+        "غرف ستاندرد وثلاثية وأجنحة",
+        "Habitaciones estándar, triples y suites"
+      ],
+      "pool": [
+        "Piscine",
+        "Swimming pool",
+        "مسبح",
+        "Piscina"
+      ],
+      "food": [
+        "Rooftop, café et restaurant asiatique",
+        "Rooftop, café and Asian restaurant",
+        "سطح بانورامي ومقهى ومطعم آسيوي",
+        "Azotea, cafetería y restaurante asiático"
+      ],
+      "spa": [
+        "Spa et hammam",
+        "Spa and hammam",
+        "سبا وحمام",
+        "Spa y hammam"
+      ],
+      "wifi": [
+        "Wi-Fi gratuit en chambre",
+        "Free in-room Wi-Fi",
+        "واي فاي مجاني بالغرف",
+        "Wifi gratuito en habitación"
+      ],
+      "family": [
+        "Chambres triples et suites pour 4 adultes",
+        "Triple rooms and suites for 4 adults",
+        "غرف ثلاثية وأجنحة لأربعة بالغين",
+        "Habitaciones triples y suites para 4 adultos"
+      ],
+      "tv": [
+        "Télévision écran plat",
+        "Flat-screen television",
+        "تلفاز بشاشة مسطحة",
+        "Televisión de pantalla plana"
+      ],
+      "safe": [
+        "Coffre-fort en chambre",
+        "In-room safe",
+        "خزنة بالغرفة",
+        "Caja fuerte en habitación"
+      ],
+      "tea": [
+        "Bouilloire, thé et café",
+        "Kettle, tea and coffee",
+        "غلاية وشاي وقهوة",
+        "Hervidor, té y café"
+      ]
+    }
   }
 }

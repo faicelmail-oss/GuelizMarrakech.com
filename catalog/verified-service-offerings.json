@@ -1,0 +1,906 @@
+{
+  "esprit-forme": {
+    "name": "Esprit Forme",
+    "link": "https://esprit-forme.com/nos-offres-et-services-esprit-forme-marrakech/",
+    "sources": [
+      "https://esprit-forme.com/nos-offres-et-services-esprit-forme-marrakech/",
+      "https://esprit-forme.com/hammam/",
+      "https://esprit-forme.com/massage-a-marrakech/",
+      "https://esprit-forme.com/spa-couple-marrakech/",
+      "https://esprit-forme.com/soins/",
+      "https://esprit-forme.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:hammam",
+        "title": [
+          "Hammams marocains",
+          "Moroccan hammams",
+          "حمامات مغربية",
+          "Hammams marroquíes"
+        ],
+        "detail": [
+          "Traditionnel, VIP, Royal Berbère (femmes)",
+          "Traditional, VIP, Royal Berber (women)",
+          "تقليدي، VIP، ملكي أمازيغي (للنساء)",
+          "Tradicional, VIP, Royal Bereber (mujeres)"
+        ]
+      },
+      {
+        "icon": "line:massage",
+        "title": [
+          "Massages",
+          "Massages",
+          "تدليك",
+          "Masajes"
+        ],
+        "detail": [
+          "Relaxant, sportif, profond, pierres chaudes",
+          "Relaxation, sports, deep tissue, hot stones",
+          "استرخاء، رياضي، أنسجة عميقة، حجارة ساخنة",
+          "Relajante, deportivo, tejido profundo, piedras calientes"
+        ]
+      },
+      {
+        "icon": "line:face",
+        "title": [
+          "Soins du visage",
+          "Facials",
+          "عناية بالوجه",
+          "Tratamientos faciales"
+        ],
+        "detail": [
+          "Argan, figue de barbarie, rose",
+          "Argan, prickly pear, rose",
+          "الأركان، التين الشوكي، الورد",
+          "Argán, higo chumbo, rosa"
+        ]
+      },
+      {
+        "icon": "line:family",
+        "title": [
+          "Rituels en duo",
+          "Duo rituals",
+          "جلسات لشخصين",
+          "Rituales para dos"
+        ],
+        "detail": [
+          "Hammam ou massage simultané en cabine duo",
+          "Hammam or simultaneous massage in a duo cabin",
+          "حمام أو تدليك متزامن في غرفة لشخصين",
+          "Hammam o masaje simultáneo en cabina doble"
+        ]
+      },
+      {
+        "icon": "line:nails",
+        "title": [
+          "Manucure et pédicure",
+          "Manicure and pedicure",
+          "مانيكير وباديكير",
+          "Manicura y pedicura"
+        ],
+        "detail": [
+          "Soins mains et pieds, vernis classique ou semi-permanent",
+          "Hand and foot care, regular or gel polish",
+          "العناية باليدين والقدمين وطلاء عادي أو شبه دائم",
+          "Cuidado de manos y pies, esmalte clásico o semipermanente"
+        ]
+      },
+      {
+        "icon": "line:hair",
+        "title": [
+          "Beauté et coiffure",
+          "Beauty and hair",
+          "تجميل وتصفيف الشعر",
+          "Belleza y peluquería"
+        ],
+        "detail": [
+          "Épilation, brushing, coupe, coloration",
+          "Waxing, blow-dry, haircut, color",
+          "إزالة الشعر وتجفيفه وقصه وصبغه",
+          "Depilación, secado, corte y color"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-01"
+  },
+  "hope-arts-studio": {
+    "name": "Hope Arts Studio",
+    "link": "https://hopeartsstudio.com/timetable/",
+    "sources": [
+      "https://hopeartsstudio.com/timetable/",
+      "https://hopeartsstudio.com/contact/",
+      "https://hopeartsstudio.com/cours-de-yoga-a-marrakech-avec-hope-arts-studio/"
+    ],
+    "rows": [
+      {
+        "icon": "line:yoga",
+        "title": [
+          "Yoga pour femmes",
+          "Yoga for women",
+          "يوغا للنساء",
+          "Yoga para mujeres"
+        ],
+        "detail": [
+          "Hatha, vinyasa, yin",
+          "Hatha, vinyasa, yin",
+          "هاثا، فينياسا، ين",
+          "Hatha, vinyasa, yin"
+        ]
+      },
+      {
+        "icon": "line:dance",
+        "title": [
+          "Danse orientale et fusion",
+          "Oriental and fusion dance",
+          "رقص شرقي ومدمج",
+          "Danza oriental y fusión"
+        ],
+        "detail": [
+          "Cours de danse orientale et fusion",
+          "Oriental and fusion dance classes",
+          "حصص للرقص الشرقي والمدمج",
+          "Clases de danza oriental y fusión"
+        ]
+      },
+      {
+        "icon": "line:family",
+        "title": [
+          "Séances privées de groupe",
+          "Private group sessions",
+          "حصص خاصة للمجموعات",
+          "Sesiones privadas de grupo"
+        ],
+        "detail": [
+          "Yoga et danse, événements entre femmes",
+          "Yoga and dance, women’s group events",
+          "يوغا ورقص ومناسبات للنساء",
+          "Yoga y danza, eventos para mujeres"
+        ]
+      },
+      {
+        "icon": "line:clock",
+        "title": [
+          "Planning de cours",
+          "Class timetable",
+          "برنامج الحصص",
+          "Horario de clases"
+        ],
+        "detail": [
+          "Consulter les créneaux avant inscription",
+          "Check class times before enrolling",
+          "اطّلعي على المواعيد قبل التسجيل",
+          "Consulta los horarios antes de inscribirte"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-01"
+  },
+  "hayani-mohammed-v": {
+    "name": "Hayani Mohammed V",
+    "link": "https://hayanishoes.com/boutique",
+    "sources": [
+      "https://hayanishoes.com/magasins/hayani-marrakech-1",
+      "https://hayanishoes.com/boutique",
+      "https://hayanishoes.com/a-propos",
+      "https://hayanishoes.com/utilisation-de-chaussures"
+    ],
+    "rows": [
+      {
+        "icon": "shoes",
+        "title": [
+          "Chaussures pour femmes",
+          "Women’s shoes",
+          "أحذية نسائية",
+          "Calzado femenino"
+        ],
+        "detail": [
+          "Modèles du quotidien et habillés",
+          "Everyday and occasion styles",
+          "موديلات يومية وللمناسبات",
+          "Modelos de diario y de vestir"
+        ]
+      },
+      {
+        "icon": "line:shoe-flat",
+        "title": [
+          "Chaussures hommes et enfants",
+          "Men’s and children’s footwear",
+          "أحذية الرجال والأطفال",
+          "Calzado de hombre y niño"
+        ],
+        "detail": [
+          "Collections de l’enseigne",
+          "Brand collections",
+          "تشكيلات العلامة",
+          "Colecciones de la marca"
+        ]
+      },
+      {
+        "icon": "bags",
+        "title": [
+          "Sacs et accessoires",
+          "Bags and accessories",
+          "حقائب وإكسسوارات",
+          "Bolsos y accesorios"
+        ],
+        "detail": [
+          "Sélection de la marque",
+          "Brand range",
+          "مختارات العلامة",
+          "Selección de la marca"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Conseil et essayage",
+          "Advice and fitting",
+          "النصيحة وتجربة المقاس",
+          "Asesoramiento y prueba"
+        ],
+        "detail": [
+          "Pointures, confort et entretien des chaussures",
+          "Sizing, comfort and footwear care",
+          "المقاسات والراحة والعناية بالأحذية",
+          "Tallas, comodidad y cuidado del calzado"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-01"
+  },
+  "hayani-el-beqal": {
+    "name": "Hayani El Beqal",
+    "link": "https://hayanishoes.com/boutique",
+    "sources": [
+      "https://hayanishoes.com/magasins/hayani-marrakech-2",
+      "https://hayanishoes.com/boutique",
+      "https://hayanishoes.com/a-propos",
+      "https://hayanishoes.com/utilisation-de-chaussures"
+    ],
+    "rows": [
+      {
+        "icon": "shoes",
+        "title": [
+          "Chaussures pour femmes",
+          "Women’s shoes",
+          "أحذية نسائية",
+          "Calzado femenino"
+        ],
+        "detail": [
+          "Modèles du quotidien et habillés",
+          "Everyday and occasion styles",
+          "موديلات يومية وللمناسبات",
+          "Modelos de diario y de vestir"
+        ]
+      },
+      {
+        "icon": "line:shoe-flat",
+        "title": [
+          "Chaussures hommes et enfants",
+          "Men’s and children’s footwear",
+          "أحذية الرجال والأطفال",
+          "Calzado de hombre y niño"
+        ],
+        "detail": [
+          "Collections de l’enseigne",
+          "Brand collections",
+          "تشكيلات العلامة",
+          "Colecciones de la marca"
+        ]
+      },
+      {
+        "icon": "bags",
+        "title": [
+          "Sacs et accessoires",
+          "Bags and accessories",
+          "حقائب وإكسسوارات",
+          "Bolsos y accesorios"
+        ],
+        "detail": [
+          "Sélection de la marque",
+          "Brand range",
+          "مختارات العلامة",
+          "Selección de la marca"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Conseil et essayage",
+          "Advice and fitting",
+          "النصيحة وتجربة المقاس",
+          "Asesoramiento y prueba"
+        ],
+        "detail": [
+          "Pointures, confort et entretien des chaussures",
+          "Sizing, comfort and footwear care",
+          "المقاسات والراحة والعناية بالأحذية",
+          "Tallas, comodidad y cuidado del calzado"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-01"
+  },
+  "green-village-marrakech": {
+    "name": "Green Village Marrakech",
+    "link": "https://www.greenvillage.ma/",
+    "sources": [
+      "https://www.greenvillage.ma/",
+      "https://www.greenvillage.ma/ou-nous-trouver/"
+    ],
+    "rows": [
+      {
+        "icon": "line:grain",
+        "title": [
+          "Épicerie salée",
+          "Pantry groceries",
+          "مواد البقالة المالحة",
+          "Despensa salada"
+        ],
+        "detail": [
+          "Céréales, pâtes, farines, riz, légumineuses",
+          "Grains, pasta, flour, rice, pulses",
+          "حبوب ومعكرونة ودقيق وأرز وقطاني",
+          "Cereales, pasta, harinas, arroz y legumbres"
+        ]
+      },
+      {
+        "icon": "line:food-bag",
+        "title": [
+          "Produits marocains",
+          "Moroccan products",
+          "منتجات مغربية",
+          "Productos marroquíes"
+        ],
+        "detail": [
+          "Amlou, miel, huiles, fruits secs, épices",
+          "Amlou, honey, oils, dried fruits, spices",
+          "أملو وعسل وزيوت وفواكه جافة وتوابل",
+          "Amlou, miel, aceites, frutos secos y especias"
+        ]
+      },
+      {
+        "icon": "line:bottle",
+        "title": [
+          "Boissons",
+          "Drinks",
+          "مشروبات",
+          "Bebidas"
+        ],
+        "detail": [
+          "Boissons végétales, jus, thés, kéfirs",
+          "Plant drinks, juices, teas, kefir",
+          "مشروبات نباتية وعصائر وشاي وكفير",
+          "Bebidas vegetales, zumos, tés y kéfir"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Régimes particuliers",
+          "Special dietary needs",
+          "أنظمة غذائية خاصة",
+          "Dietas especiales"
+        ],
+        "detail": [
+          "Vegan, sans gluten, sans lactose, sans sucres ajoutés",
+          "Vegan, gluten-free, lactose-free, no added sugar",
+          "نباتي، دون غلوتين، دون لاكتوز، دون سكر مضاف",
+          "Vegano, sin gluten, sin lactosa, sin azúcares añadidos"
+        ]
+      },
+      {
+        "icon": "line:cosmetics",
+        "title": [
+          "Hygiène et beauté",
+          "Personal care and beauty",
+          "نظافة وعناية",
+          "Higiene y belleza"
+        ],
+        "detail": [
+          "Soins du visage, du corps et des cheveux",
+          "Face, body and hair care",
+          "العناية بالوجه والجسم والشعر",
+          "Cuidado facial, corporal y capilar"
+        ]
+      },
+      {
+        "icon": "dessert",
+        "title": [
+          "Épicerie sucrée",
+          "Sweet groceries",
+          "مواد بقالة حلوة",
+          "Despensa dulce"
+        ],
+        "detail": [
+          "Biscuits, chocolats, miels, confitures",
+          "Biscuits, chocolates, honey, jams",
+          "بسكويت وشوكولاتة وعسل ومربى",
+          "Galletas, chocolates, miel, confituras"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-01"
+  },
+  "medloc-marrakech": {
+    "name": "Medloc Marrakech",
+    "link": "https://www.med-location.com/fr/our-fleet",
+    "sources": [
+      "https://www.med-location.com/fr/our-fleet",
+      "https://www.med-location.com/fr/contact",
+      "https://www.med-location.com/fr/conditions-de-location"
+    ],
+    "rows": [
+      {
+        "icon": "cars",
+        "title": [
+          "Voitures de tourisme",
+          "Passenger cars",
+          "سيارات سياحية",
+          "Turismos"
+        ],
+        "detail": [
+          "Déplacements urbains et routiers",
+          "City and road travel",
+          "التنقل في المدينة والطرق",
+          "Desplazamientos urbanos y por carretera"
+        ]
+      },
+      {
+        "icon": "line:suv",
+        "title": [
+          "Véhicules 4×4",
+          "4x4 vehicles",
+          "سيارات رباعية الدفع",
+          "Vehículos 4×4"
+        ],
+        "detail": [
+          "Choisir la catégorie selon le trajet",
+          "Choose a class to suit the route",
+          "اختيار الفئة حسب مسار الرحلة",
+          "Elegir categoría según el recorrido"
+        ]
+      },
+      {
+        "icon": "line:van",
+        "title": [
+          "Minibus",
+          "Minibuses",
+          "حافلات صغيرة",
+          "Minibuses"
+        ],
+        "detail": [
+          "Groupes et capacité de bagages",
+          "Groups and luggage capacity",
+          "المجموعات وسعة الأمتعة",
+          "Grupos y capacidad de equipaje"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Conditions de location",
+          "Rental terms",
+          "شروط الكراء",
+          "Condiciones de alquiler"
+        ],
+        "detail": [
+          "Permis, assurance, franchise, dépôt",
+          "Licence, insurance, excess, deposit",
+          "الرخصة والتأمين والتحمل والضمان",
+          "Permiso, seguro, franquicia, depósito"
+        ]
+      },
+      {
+        "icon": "money",
+        "title": [
+          "Modes de paiement",
+          "Payment methods",
+          "طرق الدفع",
+          "Métodos de pago"
+        ],
+        "detail": [
+          "Cartes de crédit et débit, American Express",
+          "Credit and debit cards, American Express",
+          "بطاقات الائتمان والخصم وأمريكان إكسبريس",
+          "Tarjetas de crédito y débito, American Express"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-01"
+  },
+  "zila-russi-marrakech-plaza": {
+    "name": "Zila Russi Marrakech Plaza",
+    "link": "https://zilarussi.com/collections/women-s-collection",
+    "sources": [
+      "https://zilarussi.com/collections/women-s-collection",
+      "https://zilarussi.com/pages/contact",
+      "https://zilarussi.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:shoe-heel",
+        "title": [
+          "Escarpins et sandales",
+          "Pumps and sandals",
+          "أحذية بكعب وصنادل",
+          "Salones y sandalias"
+        ],
+        "detail": [
+          "Talons, slingbacks, plateformes",
+          "Heels, slingbacks, platforms",
+          "كعوب وأحذية مفتوحة ومنصات",
+          "Tacones, destalonados, plataformas"
+        ]
+      },
+      {
+        "icon": "line:shoe-flat",
+        "title": [
+          "Chaussures plates",
+          "Flat shoes",
+          "أحذية مسطحة",
+          "Zapatos planos"
+        ],
+        "detail": [
+          "Mocassins, derbies, mules",
+          "Loafers, derbies, mules",
+          "موكاسان وديربي ومول",
+          "Mocasines, derbies, mules"
+        ]
+      },
+      {
+        "icon": "line:boot",
+        "title": [
+          "Bottes et bottines",
+          "Boots and ankle boots",
+          "أحذية طويلة وقصيرة",
+          "Botas y botines"
+        ],
+        "detail": [
+          "Collections de saison",
+          "Seasonal collections",
+          "تشكيلات موسمية",
+          "Colecciones de temporada"
+        ]
+      },
+      {
+        "icon": "bags",
+        "title": [
+          "Sacs",
+          "Bags",
+          "حقائب",
+          "Bolsos"
+        ],
+        "detail": [
+          "Accessoires et maroquinerie",
+          "Accessories and leather goods",
+          "إكسسوارات ومنتجات جلدية",
+          "Accesorios y marroquinería"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-01"
+  },
+  "alcott-carre-eden": {
+    "name": "ALCOTT Carré Eden",
+    "link": "https://www.alcott.eu/fr_MA/homme/vetements",
+    "sources": [
+      "https://carreedenshoppingcenter.ma/alcott/",
+      "https://www.alcott.eu/fr_MA/homme/vetements",
+      "https://www.alcott.eu/fr_MA/femme/vetements"
+    ],
+    "rows": [
+      {
+        "icon": "menswear",
+        "title": [
+          "Mode homme",
+          "Men’s clothing",
+          "أزياء رجالية",
+          "Moda masculina"
+        ],
+        "detail": [
+          "T-shirts, chemises, pulls, vestes",
+          "T-shirts, shirts, sweaters, jackets",
+          "تيشورتات وقمصان وسترات وكنزات",
+          "Camisetas, camisas, jerséis, chaquetas"
+        ]
+      },
+      {
+        "icon": "womenswear",
+        "title": [
+          "Mode femme",
+          "Women’s clothing",
+          "أزياء نسائية",
+          "Moda femenina"
+        ],
+        "detail": [
+          "Chemisiers, hauts, jupes et robes",
+          "Blouses, tops, skirts and dresses",
+          "قمصان وقطع علوية وتنانير وفساتين",
+          "Blusas, tops, faldas y vestidos"
+        ]
+      },
+      {
+        "icon": "line:denim",
+        "title": [
+          "Jeans et pantalons",
+          "Jeans and trousers",
+          "جينز وسراويل",
+          "Vaqueros y pantalones"
+        ],
+        "detail": [
+          "Denim, coupes décontractées",
+          "Denim and casual cuts",
+          "دينيم وقصات يومية",
+          "Denim y cortes informales"
+        ]
+      },
+      {
+        "icon": "accessories",
+        "title": [
+          "Accessoires",
+          "Accessories",
+          "إكسسوارات",
+          "Accesorios"
+        ],
+        "detail": [
+          "Sacs, ceintures, chapeaux, chaussettes",
+          "Bags, belts, hats, socks",
+          "حقائب وأحزمة وقبعات وجوارب",
+          "Bolsos, cinturones, sombreros, calcetines"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-01"
+  },
+  "time-road-carre-eden": {
+    "name": "Time Road Carré Eden",
+    "link": "https://carreedenshoppingcenter.ma/time-road/",
+    "sources": [
+      "https://carreedenshoppingcenter.ma/time-road/"
+    ],
+    "rows": [
+      {
+        "icon": "watches",
+        "title": [
+          "Montres multimarques",
+          "Multibrand watches",
+          "ساعات من علامات متنوعة",
+          "Relojes multimarca"
+        ],
+        "detail": [
+          "Festina, Lotus, Jaguar, Daniel Wellington",
+          "Festina, Lotus, Jaguar, Daniel Wellington",
+          "فيستينا ولوتوس وجاغوار ودانيال ويلينغتون",
+          "Festina, Lotus, Jaguar, Daniel Wellington"
+        ]
+      },
+      {
+        "icon": "jewellery",
+        "title": [
+          "Bijoux",
+          "Jewelry",
+          "مجوهرات",
+          "Joyería"
+        ],
+        "detail": [
+          "Accessoires et bijoux multimarques",
+          "Multibrand jewelry and accessories",
+          "مجوهرات وإكسسوارات متعددة العلامات",
+          "Joyería y accesorios multimarca"
+        ]
+      },
+      {
+        "icon": "line:gift",
+        "title": [
+          "Montres de mode et cadeaux",
+          "Fashion watches and gifts",
+          "ساعات الموضة والهدايا",
+          "Relojes de moda y regalos"
+        ],
+        "detail": [
+          "Guess, Fossil, Michael Kors, Skagen",
+          "Guess, Fossil, Michael Kors, Skagen",
+          "غيس وفوسيل ومايكل كورس وسكاغن",
+          "Guess, Fossil, Michael Kors, Skagen"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-01"
+  },
+  "bowling-marrakech-grand-plaza": {
+    "name": "Bowling Marrakech Grand Plaza",
+    "link": "https://grandplazamarrakech.com/our-offers/",
+    "sources": [
+      "https://grandplazamarrakech.com/our-offers/",
+      "https://grandplazamarrakech.com/en/our-offers/"
+    ],
+    "rows": [
+      {
+        "icon": "line:bowling",
+        "title": [
+          "Bowling",
+          "Bowling",
+          "بولينغ",
+          "Bolos"
+        ],
+        "detail": [
+          "Six pistes dans le complexe Grand Plaza",
+          "Six lanes at Grand Plaza",
+          "ستة مسارات بمجمع غراند بلازا",
+          "Seis pistas en Grand Plaza"
+        ]
+      },
+      {
+        "icon": "dining",
+        "title": [
+          "Restauration",
+          "Food service",
+          "خدمة الطعام",
+          "Restauración"
+        ],
+        "detail": [
+          "Restauration sur place",
+          "Food service on site",
+          "خدمة طعام في الموقع",
+          "Servicio de restauración en el local"
+        ]
+      },
+      {
+        "icon": "line:gift",
+        "title": [
+          "Anniversaires",
+          "Birthdays",
+          "أعياد الميلاد",
+          "Cumpleaños"
+        ],
+        "detail": [
+          "Événements privés sur organisation",
+          "Private parties by arrangement",
+          "تنظيم مناسبات خاصة حسب الاتفاق",
+          "Eventos privados previa organización"
+        ]
+      },
+      {
+        "icon": "meeting-room",
+        "title": [
+          "Team building",
+          "Team building",
+          "أنشطة بناء الفرق",
+          "Trabajo en equipo"
+        ],
+        "detail": [
+          "Groupes et événements d’entreprise",
+          "Group and corporate events",
+          "مجموعات ومناسبات الشركات",
+          "Grupos y eventos de empresa"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-01"
+  },
+  "bmci-victor-hugo": {
+    "name": "BMCI Victor Hugo",
+    "link": "https://www.bmci.ma/nos-agences/marrech-victor-hugo/",
+    "sources": [
+      "https://www.bmci.ma/nos-agences/marrech-victor-hugo/"
+    ],
+    "rows": [
+      {
+        "icon": "line:family",
+        "title": [
+          "Clientèle particuliers",
+          "Personal banking",
+          "خدمات الأفراد",
+          "Banca particular"
+        ],
+        "detail": [
+          "Accueil et rendez-vous avec l’agence",
+          "Branch reception and appointments",
+          "استقبال ومواعيد لدى الوكالة",
+          "Atención y citas en oficina"
+        ]
+      },
+      {
+        "icon": "office",
+        "title": [
+          "Clientèle professionnelle",
+          "Professional clients",
+          "خدمات المهنيين",
+          "Clientes profesionales"
+        ],
+        "detail": [
+          "Contacter l’agence pour un besoin professionnel",
+          "Contact the branch for professional needs",
+          "تواصل مع الوكالة للاستفسارات المهنية",
+          "Consulta la oficina para necesidades profesionales"
+        ]
+      },
+      {
+        "icon": "line:safe",
+        "title": [
+          "Coffres-forts",
+          "Safe-deposit boxes",
+          "صناديق أمانات",
+          "Cajas de seguridad"
+        ],
+        "detail": [
+          "Demander les modalités et disponibilités à l’agence",
+          "Ask the branch about terms and availability",
+          "استفسر عن الشروط والتوفر لدى الوكالة",
+          "Consulta condiciones y disponibilidad en la oficina"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-01"
+  },
+  "oliveri-carre-eden": {
+    "name": "Oliveri Carré Eden",
+    "link": "https://oliveri.ma/",
+    "sources": [
+      "https://oliveri.ma/",
+      "https://carreedenshoppingcenter.ma/oliveri/"
+    ],
+    "rows": [
+      {
+        "icon": "line:icecream",
+        "title": [
+          "Glaces et sorbets",
+          "Ice cream and sorbets",
+          "مثلجات وسوربيه",
+          "Helados y sorbetes"
+        ],
+        "detail": [
+          "Vanille, chocolat, pistache, fruits",
+          "Vanilla, chocolate, pistachio, fruit",
+          "فانيلا وشوكولاتة وفستق وفواكه",
+          "Vainilla, chocolate, pistacho, fruta"
+        ]
+      },
+      {
+        "icon": "dessert",
+        "title": [
+          "Desserts glacés",
+          "Frozen desserts",
+          "حلويات مجمدة",
+          "Postres helados"
+        ],
+        "detail": [
+          "Mafalda, tranches napolitaines, coupes",
+          "Mafalda, Neapolitan slices, sundaes",
+          "مافالدا وشرائح نابوليتان وكؤوس مثلجات",
+          "Mafalda, porciones napolitanas, copas"
+        ]
+      },
+      {
+        "icon": "line:gift",
+        "title": [
+          "Formats à partager",
+          "Sharing sizes",
+          "أحجام للتقاسم",
+          "Formatos para compartir"
+        ],
+        "detail": [
+          "Tartes et bûches glacées à emporter",
+          "Takeaway frozen cakes and logs",
+          "طرطات وحلويات مجمدة للأخذ",
+          "Tartas y troncos helados para llevar"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-01"
+  }
+}

@@ -5066,6 +5066,414 @@
           ]
         }
       ]
+    },
+    "grand-plaza-marrakech": {
+      "kind": "hotel",
+      "url": "https://grandplazamarrakech.com/all-items-2/",
+      "sources": [
+        "https://grandplazamarrakech.com/all-items-2/",
+        "https://grandplazamarrakech.com/en/all-items-2/",
+        "https://grandplazamarrakech.com/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Double Supérieure – vue rue",
+            "Double Superior – street view",
+            "مزدوجة سوبيريور – إطلالة على الشارع",
+            "Doble Superior – vista a la calle"
+          ],
+          "beds": [
+            "1 lit queen-size",
+            "1 queen-size bed",
+            "سرير كوين",
+            "1 cama queen size"
+          ],
+          "m2": 25,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ]
+        },
+        {
+          "name": [
+            "Twin Supérieure – vue rue",
+            "Twin Superior – street view",
+            "توأم سوبيريور – إطلالة على الشارع",
+            "Twin Superior – vista a la calle"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ],
+          "m2": 25,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ]
+        },
+        {
+          "name": [
+            "Triple Supérieure – vue rue",
+            "Triple Superior – street view",
+            "ثلاثية سوبيريور – إطلالة على الشارع",
+            "Triple Superior – vista a la calle"
+          ],
+          "beds": [
+            "3 lits simples",
+            "3 single beds",
+            "3 أسرّة منفردة",
+            "3 camas individuales"
+          ],
+          "m2": 30,
+          "adults": 3,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ]
+        },
+        {
+          "name": [
+            "Double Deluxe – vue gare",
+            "Double Deluxe – station view",
+            "مزدوجة ديلوكس – إطلالة على محطة القطار",
+            "Doble Deluxe – vista a la estación"
+          ],
+          "beds": [
+            "1 lit queen-size",
+            "1 queen-size bed",
+            "سرير كوين",
+            "1 cama queen size"
+          ],
+          "m2": 25,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ]
+        },
+        {
+          "name": [
+            "Twin Deluxe – vue gare",
+            "Twin Deluxe – station view",
+            "توأم ديلوكس – إطلالة على محطة القطار",
+            "Twin Deluxe – vista a la estación"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ],
+          "m2": 25,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ]
+        },
+        {
+          "name": [
+            "Triple Deluxe – vue gare",
+            "Triple Deluxe – station view",
+            "ثلاثية ديلوكس – إطلالة على محطة القطار",
+            "Triple Deluxe – vista a la estación"
+          ],
+          "beds": [
+            "3 lits simples",
+            "3 single beds",
+            "3 أسرّة منفردة",
+            "3 camas individuales"
+          ],
+          "m2": 30,
+          "adults": 3,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ]
+        },
+        {
+          "name": [
+            "Double Deluxe – vue théâtre",
+            "Double Deluxe – theater view",
+            "مزدوجة ديلوكس – إطلالة على المسرح",
+            "Doble Deluxe – vista al teatro"
+          ],
+          "beds": [
+            "1 lit queen-size",
+            "1 queen-size bed",
+            "سرير كوين",
+            "1 cama queen size"
+          ],
+          "m2": 35,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ],
+          "children": 1,
+          "childAgeUnder": 12
+        },
+        {
+          "name": [
+            "Twin Deluxe – vue théâtre",
+            "Twin Deluxe – theater view",
+            "توأم ديلوكس – إطلالة على المسرح",
+            "Twin Deluxe – vista al teatro"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ],
+          "m2": 35,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ],
+          "children": 1,
+          "childAgeUnder": 12
+        },
+        {
+          "name": [
+            "Triple Deluxe – vue théâtre",
+            "Triple Deluxe – theater view",
+            "ثلاثية ديلوكس – إطلالة على المسرح",
+            "Triple Deluxe – vista al teatro"
+          ],
+          "beds": [
+            "3 lits simples",
+            "3 single beds",
+            "3 أسرّة منفردة",
+            "3 camas individuales"
+          ],
+          "m2": 40,
+          "adults": 3,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ],
+          "children": 1,
+          "childAgeUnder": 12
+        },
+        {
+          "name": [
+            "Double – vue piscine",
+            "Double – pool view",
+            "مزدوجة – إطلالة على المسبح",
+            "Doble – vista a la piscina"
+          ],
+          "beds": [
+            "1 lit queen-size",
+            "1 queen-size bed",
+            "سرير كوين",
+            "1 cama queen size"
+          ],
+          "m2": 35,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ],
+          "children": 1,
+          "childAgeUnder": 12
+        },
+        {
+          "name": [
+            "Twin – vue piscine",
+            "Twin – pool view",
+            "توأم – إطلالة على المسبح",
+            "Twin – vista a la piscina"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ],
+          "m2": 35,
+          "adults": 2,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ],
+          "children": 1,
+          "childAgeUnder": 12
+        },
+        {
+          "name": [
+            "Triple – vue piscine",
+            "Triple – pool view",
+            "ثلاثية – إطلالة على المسبح",
+            "Triple – vista a la piscina"
+          ],
+          "beds": [
+            "3 lits simples",
+            "3 single beds",
+            "3 أسرّة منفردة",
+            "3 camas individuales"
+          ],
+          "m2": 40,
+          "adults": 3,
+          "detail": [
+            "Climatisation et salle de bains.",
+            "Air conditioning and bathroom.",
+            "تكييف وحمام.",
+            "Aire acondicionado y baño."
+          ],
+          "children": 1,
+          "childAgeUnder": 12
+        },
+        {
+          "name": [
+            "Suite Exécutive",
+            "Executive Suite",
+            "جناح إكزكيوتيف",
+            "Suite Ejecutiva"
+          ],
+          "beds": [
+            "1 lit king-size",
+            "1 king-size bed",
+            "سرير كينغ",
+            "1 cama king size"
+          ],
+          "m2": 60,
+          "detail": [
+            "Balcon privé ; confirmer la capacité lors de la réservation.",
+            "Private balcony; confirm occupancy when booking.",
+            "شرفة خاصة؛ تأكد من السعة عند الحجز.",
+            "Balcón privado; confirma la capacidad al reservar."
+          ]
+        },
+        {
+          "name": [
+            "Suite Familiale",
+            "Family Suite",
+            "جناح عائلي",
+            "Suite Familiar"
+          ],
+          "beds": [
+            "1 lit king-size et 2 lits simples",
+            "1 king-size and 2 single beds",
+            "سرير كينغ وسريران منفردان",
+            "1 cama king size y 2 individuales"
+          ],
+          "m2": 65,
+          "adults": 4,
+          "children": 1,
+          "detail": [
+            "Balcon privé.",
+            "Private balcony.",
+            "شرفة خاصة.",
+            "Balcón privado."
+          ],
+          "childAgeUnder": 12
+        }
+      ]
+    },
+    "amani-hotel-suites-spa": {
+      "kind": "hotel",
+      "url": "https://hotel-amani.com/",
+      "sources": [
+        "https://hotel-amani.com/",
+        "https://hotel-amani.com/fr/",
+        "https://hotel-amani.com/fr/nos-chambres/",
+        "https://hotel-amani.com/our-rooms/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre Standard",
+            "Standard room",
+            "غرفة ستاندرد",
+            "Habitación estándar"
+          ],
+          "m2": 23,
+          "adults": 2,
+          "detail": [
+            "Vue ville.",
+            "City view.",
+            "إطلالة على المدينة.",
+            "Vista a la ciudad."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "m2": 25,
+          "adults": 3,
+          "detail": [
+            "Vue ville ; adaptée à trois voyageurs.",
+            "City view; designed for three travelers.",
+            "إطلالة على المدينة؛ مناسبة لثلاثة مسافرين.",
+            "Vista a la ciudad; para tres viajeros."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "m2": 35,
+          "adults": 4,
+          "detail": [
+            "Vue ville, chambre et salon séparé.",
+            "City view, separate bedroom and living area.",
+            "إطلالة على المدينة، غرفة نوم وصالون منفصل.",
+            "Vista a la ciudad, dormitorio y salón separado."
+          ]
+        },
+        {
+          "name": [
+            "Suite Senior",
+            "Senior Suite",
+            "جناح سينيور",
+            "Suite Senior"
+          ],
+          "m2": 45,
+          "adults": 4,
+          "detail": [
+            "Vue jardin, chambre et salon.",
+            "Garden view, bedroom and living room.",
+            "إطلالة على الحديقة، غرفة نوم وصالون.",
+            "Vista al jardín, dormitorio y salón."
+          ]
+        }
+      ]
     }
   }
 }
