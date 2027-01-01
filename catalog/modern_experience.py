@@ -59,10 +59,12 @@ def build(root,origin,read,write,meta,lg,setgraph,crumbs,navcrumb,indexed,lastmo
   shell=setgraph(shell,{'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','url':origin+'/','name':'Guéliz Marrakech','inLanguage':LANG},org,service,page,bc]})
   write(u,shell);indexed.append(u);lastmod[u]='2026-12-31'
   teaser=f'<section class="mx-teaser"><div><h2>{t("teaser")}</h2><p>{t("teasertext")}</p></div><a href="{u}">{t("more")}</a></section>'
-  for p,marker in ((HOME[i],'<section class="gx-explorer"'),(EXPLORE[i],'<div class="discovery-layout">')):
-   h=read(p);assert marker in h,(p,marker)
-   h=h.replace(marker,teaser+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/concierge-teaser.css?v=1"></head>',1);write(p,h)
+  # Keep the homepage free of concierge promotion; the discovery and service pages stay live.
+  p=EXPLORE[i];marker='<div class="discovery-layout">'
+  h=read(p);assert marker in h,(p,marker)
+  h=h.replace(marker,teaser+marker,1).replace('</head>','<link rel="stylesheet" href="/assets/concierge-teaser.css?v=1"></head>',1);write(p,h)
  for p in indexed:
+  if p in HOME:continue
   i=next((k for k in (1,2,3) if p.startswith(HOME[k])),0)
   s=read(p);marker='<div class="institutional-about">'
   if marker in s:
