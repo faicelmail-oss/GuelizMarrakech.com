@@ -44,7 +44,7 @@ def build(root,origin,read,write,meta,lg,setgraph,data,new,row_facets,C,CUISINES
   place=places_by_slug.get(v['slug'])
   if not place:continue
   kind=ev.get('type') or 'ExhibitionEvent'
-  events.append({'id':ev['id'],'title':ev['title'] if isinstance(ev['title'],list) else [ev['title']]*4,'description':ev.get('description',['']*4) if isinstance(ev.get('description',['']*4),list) else [ev.get('description','')]*4,'venue':v['name'],'coord':place['coord'],'category':place['category'],'type':kind,'features':event_features(ev),'nightlife':ev.get('discoveryCategory')=='nightlife','start':ev['start'],'end':ev['end'],'startTime':ev.get('startTime'),'endTime':ev.get('endTime'),'urls':eventpaths(ev),'venueSlug':v['slug'],'price':event_price(ev)})
+  events.append({'id':ev['id'],'title':ev['title'] if isinstance(ev['title'],list) else [ev['title']]*4,'description':ev.get('description',['']*4) if isinstance(ev.get('description',['']*4),list) else [ev.get('description','')]*4,'venue':v['name'],'coord':place['coord'],'category':place['category'],'type':kind,'features':event_features(ev),'nightlife':ev.get('discoveryCategory')=='nightlife','start':ev['start'],'end':ev['end'],'startTime':ev.get('startTime'),'endTime':ev.get('endTime'),'discoveryEndTime':ev.get('discoveryEndTime'),'urls':eventpaths(ev),'venueSlug':v['slug'],'price':event_price(ev)})
  index={'events':events,'rows':rows,'categories':{k:v[2] for k,v in C.items()},'cuisines':CUISINES,'features':{**FEATURES,**LABELS,**INTENT_LABELS},'kindLabels':{r['type']:r['labels'] for r in rows},'lang':['fr','en','ar','es']}
  (root/'public/assets/gueliz-search-index.json').write_text(json.dumps(index,ensure_ascii=False,separators=(',',':')))
  for j,path in enumerate(PATHS):

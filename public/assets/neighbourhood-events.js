@@ -10,7 +10,8 @@
     const by={current:[],upcoming:[],archive:[]};
     const time=parts.hour+':'+parts.minute;
     for (const x of items) {
-      const after=x.dataset.end<today || (x.dataset.end===today && x.dataset.endTime && time>=x.dataset.endTime);
+      const cutoff=x.dataset.endTime||x.dataset.discoveryEndTime;
+      const after=x.dataset.end<today || (x.dataset.end===today && cutoff && time>=cutoff);
       const before=x.dataset.start>today || (x.dataset.start===today && x.dataset.startTime && time<x.dataset.startTime);
       by[after?'archive':before?'upcoming':'current'].push(x);
     }

@@ -74,6 +74,7 @@ function scheduledOpen(hours,clock){
  return hours.some(([d,a,b])=>(d===clock.day&&clock.minute>=a&&clock.minute<b)||(d===(clock.day+6)%7&&b>1440&&clock.minute<b-1440))?true:null;
 }
 function nextDate(d){const t=new Date(d+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+1);return t.toISOString().slice(0,10)}
+function eventPast(e,clock){const cutoff=e.endTime||e.discoveryEndTime;return e.end<clock.date||(e.end===clock.date&&cutoff&&Number(cutoff.slice(0,2))*60+Number(cutoff.slice(3,5))<=clock.minute)}
 function searchEvents(index,q,p,clock=localClock()){
  if(advancedIntent(p))return eventAdvanced(index,q,p,null,clock).exact;
  const source=index.events||[],clean=normalize(q),target=p.when==='tomorrow'?nextDate(clock.date):p.when?clock.date:null;
@@ -81,7 +82,7 @@ function searchEvents(index,q,p,clock=localClock()){
  const relevant=p.wantEvents||p.category.includes('night')||p.feature.some(x=>['nightclub_access','live_music','dinner_show','rooftop','dj'].includes(x));
  return source.filter(e=>{
   if(p.yearEnd&&!/nye|new-year|sultanoel/.test(e.id)&&!yearEndRe.test(normalize([e.id,...(Array.isArray(e.title)?e.title:[e.title])].join(' ')))&&e.id!=='four-seasons-zest-sundown-20261231')return false;
-  if(e.end<clock.date||(e.end===clock.date&&e.endTime&&Number(e.endTime.slice(0,2))*60+Number(e.endTime.slice(3,5))<=clock.minute))return false;
+  if(eventPast(e,clock))return false;
   const exact=(Array.isArray(e.title)?e.title:[e.title]).some(t=>normalize(t)===clean)||normalize(e.id)===clean;
   if(!relevant&&!exact)return false;
   if(target&&(e.start>target||e.end<target))return false;
@@ -105,7 +106,7 @@ function eventAdvanced(index,q,p,origin,clock=localClock()){
  const bySlug=new Map(index.rows.map(r=>[r.slug,r]));
  const results=[];
  for(const e of index.events||[]){
-  if(e.end<clock.date||(e.end===clock.date&&e.endTime&&e.endTime<=String(Math.floor(clock.minute/60)).padStart(2,'0')+':'+String(clock.minute%60).padStart(2,'0')))continue;
+  if(eventPast(e,clock))continue;
   if(target&&(e.start>target||e.end<target))continue;
   if(p.yearEnd&&!/nye|new-year|sultanoel/.test(e.id)&&!yearEndRe.test(normalize(e.title.join(' '))))continue;
   const evening=e.nightlife||((e.startTime||'')>='17:00')||(e.type==='FoodEvent'&&/nye|new-year-eve/i.test(e.id));
@@ -223,7 +224,7 @@ const init=async()=>{
  let typing;form.addEventListener('submit',e=>{e.preventDefault();clearTimeout(typing);run(query.value);});query.addEventListener('input',()=>{clearTimeout(typing);typing=setTimeout(()=>run(query.value),250)});
  start.addEventListener('change',()=>{const v=normalize(start.value),p=points.find(p=>normalize(p.n)===v||(p.a||[]).some(a=>normalize(a)===v));if(p)setPoint(p.c,p.n);else if(v)locStatus.textContent=u[12]});
  const initialQ=new URLSearchParams(location.search).get('q');if(initialQ){query.value=initialQ.slice(0,240);run(query.value)}
- try{const rr=await fetch('/assets/gueliz-search-index.json?v=13',{credentials:'omit'});index=await rr.json();const data=await fetch('/assets/journey-origins.json',{credentials:'omit'}).then(r=>r.json()).catch(()=>({points:[]}));points=[...data.points,...index.rows.filter(r=>r.coord).map(r=>({n:r.name,c:r.coord,a:[]}))];for(const p of points){const o=el('option');o.value=p.n;origins.append(o)}const params=new URLSearchParams(location.search),q=params.get('q'),code=params.get('experience');if(q)query.value=q.slice(0,240);initialPhrase=query.value;if(code&&/^f[0-3]-\d{1,2}$/.test(code)){try{const all=await fetch('/assets/gueliz-experience-index.json',{credentials:'omit'}).then(r=>r.json());experience=all[code]||null}catch(e){experience=null}}if(query.value)run(query.value)}catch(e){if(!window.GuelizHealthSearch?.classify(query.value)||window.GuelizHealthSearch.classify(query.value)==='pharmacy')status.textContent=u[9]}
+ try{const rr=await fetch('/assets/gueliz-search-index.json?v=14',{credentials:'omit'});index=await rr.json();const data=await fetch('/assets/journey-origins.json',{credentials:'omit'}).then(r=>r.json()).catch(()=>({points:[]}));points=[...data.points,...index.rows.filter(r=>r.coord).map(r=>({n:r.name,c:r.coord,a:[]}))];for(const p of points){const o=el('option');o.value=p.n;origins.append(o)}const params=new URLSearchParams(location.search),q=params.get('q'),code=params.get('experience');if(q)query.value=q.slice(0,240);initialPhrase=query.value;if(code&&/^f[0-3]-\d{1,2}$/.test(code)){try{const all=await fetch('/assets/gueliz-experience-index.json',{credentials:'omit'}).then(r=>r.json());experience=all[code]||null}catch(e){experience=null}}if(query.value)run(query.value)}catch(e){if(!window.GuelizHealthSearch?.classify(query.value)||window.GuelizHealthSearch.classify(query.value)==='pharmacy')status.textContent=u[9]}
 };
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

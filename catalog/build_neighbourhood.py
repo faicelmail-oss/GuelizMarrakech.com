@@ -57,7 +57,8 @@ def intro(j,kind,title,lead):
 def local_value(value,j):return value[j] if isinstance(value,list) else value
 def event_group(x,today):
  nowtime=local_now.strftime('%H:%M') if local_now.date().isoformat()==today else '00:00'
- if x.get('discoveryHold') or x['end']<today or (x['end']==today and x.get('endTime') and nowtime>=x['endTime']):return 'archive'
+ cutoff=x.get('endTime') or x.get('discoveryEndTime')
+ if x.get('discoveryHold') or x['end']<today or (x['end']==today and cutoff and nowtime>=cutoff):return 'archive'
  if x['start']>today or (x['start']==today and x.get('startTime') and nowtime<x['startTime']):return 'upcoming'
  return 'current'
 local_now=datetime.datetime.now(ZoneInfo('Africa/Casablanca'));today=local_now.date().isoformat()
@@ -70,7 +71,7 @@ def event_card(j,x):
   d=datetime.date.fromisoformat(s)
   return f'{d.day} {months[d.month-1]} {d.year}'
  dates=f'<time datetime="{x["start"]}">{fmt(x["start"])}</time>' + (f' – <time datetime="{x["end"]}">{fmt(x["end"])}</time>' if x['start']!=x['end'] else '')
- timed=''.join(' data-'+k.replace('Time','-time')+'="'+e(x[k])+'"' for k in ['startTime','endTime'] if x.get(k))
+ timed=''.join(f' data-{attr}="{e(x[key])}"' for key,attr in [('startTime','start-time'),('endTime','end-time'),('discoveryEndTime','discovery-end-time')] if x.get(key))
  return f'<article class="nh-event" id="{e(x["id"])}" data-start="{x["start"]}" data-end="{x["end"]}"{timed}><p class="nh-date">{dates}</p><div><h3>{e(local_value(x["title"],j))}</h3><p class="nh-artist">{e(local_value(x["artist"],j))} · {e(v["name"])}</p><p>{e(x["description"][j])}</p><p class="nh-address">{e(v["address"])}</p><p class="nh-visit">{e(v["practical"][j])}</p><div class="nh-links"><a href="{purl(j,v["slug"])}">{e(labels[j][8])}</a><a href="{e(x["url"])}" rel="noopener noreferrer" target="_blank">{e(x.get("sourceLabel",[labels[j][9]]*4)[j])}</a></div></div></article>'
 for j in range(4):
  t=file(explores[j],base).read_text();d=data['street'];l=labels[j]

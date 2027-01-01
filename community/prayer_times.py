@@ -2,6 +2,7 @@
 The ministry currently specifies GMT. Only a dated, validated row for Marrakech is returned.
 """
 import json,re,calendar
+from pathlib import Path
 from datetime import datetime,timezone
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from urllib.parse import urlsplit,urljoin
@@ -54,11 +55,29 @@ def parse(script,year,month):
  cities=[v for v in data.get('villes',[]) if v.get('c')==104 and v.get('n')=='مراكش']
  if len(cities)!=1:raise Invalid('Marrakech identity')
  rows=cities[0].get('h')
- if not isinstance(rows,list) or len(rows)!=calendar.monthrange(year,month)[1]:raise Invalid('calendar coverage')
- for row in rows:
-  if not isinstance(row,list) or len(row)!=6 or not all(isinstance(t,str) and re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d',t) for t in row):raise Invalid('time format')
-  if any(a>=b for a,b in zip(row,row[1:])):raise Invalid('time order')
+ validate_rows(rows,year,month)
  return {'year':year,'month':month,'timezone':'GMT','rows':rows}
+def validate_rows(rows,year,month):
+ # The Ministry can publish a contiguous beginning-of-month schedule.
+ # Reject gaps, malformed days and oversized arrays, never interpolate.
+ if not isinstance(rows,list) or not 1<=len(rows)<=calendar.monthrange(year,month)[1]:raise Invalid('calendar coverage')
+ for row in rows:validate_row(row)
+def validate_row(row):
+ if not isinstance(row,list) or len(row)!=6 or not all(isinstance(t,str) and re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d',t) for t in row):raise Invalid('time format')
+ if any(a>=b for a,b in zip(row,row[1:])):raise Invalid('time order')
+def verified_snapshot(dt):
+ # Pinned exact Ministry rows already verified for city 104, not an
+ # alternative calculation or a runtime dependency on another website.
+ try:
+  s=json.loads(Path(__file__).with_name('prayer-times-snapshot.json').read_text())
+  if (s['city'],s['cityCode'],s['timezone'],s['columns'],s['month'])!=('Marrakech',104,'GMT',FIELDS,dt.strftime('%Y-%m')):return None
+  if not re.fullmatch(r'[a-f0-9]{64}',s['sha256']):return None
+  u=urlsplit(s['source']);expected=f'/data/horaires-{dt.year}-{dt.month:02d}.js'
+  if (u.scheme,u.hostname,u.path,u.query)!=('https','www.habous.gov.ma',expected,'v='+s['sha256'][:10]):return None
+  validate_rows(s['times'],dt.year,dt.month)
+  if dt.day>len(s['times']):return None
+  return s['times'][dt.day-1],s['recordedAt']
+ except (OSError,ValueError,KeyError,TypeError):return None
 def collect(dt):
  rp=RobotFileParser()
  try:rp.parse(fetch(urljoin(BASE,'robots.txt'),80000).splitlines())
@@ -72,11 +91,18 @@ def collect(dt):
 def now():return datetime.now(timezone.utc)
 def public(payload,dt,checked):
  empty={'status':'unavailable','date':dt.date().isoformat(),'city':'Marrakech','timezone':'GMT','source':SOURCE,'times':None}
- if not isinstance(payload,dict) or payload.get('year')!=dt.year or payload.get('month')!=dt.month or payload.get('timezone')!='GMT':return empty
- try:row=payload['rows'][dt.day-1]
- except (IndexError,KeyError,TypeError):return empty
- if len(row)!=6:return empty
- return {**empty,'status':'published','times':dict(zip(KEYS,row)),'checkedAt':checked}
+ # A live dated row takes priority; use the independently verified
+ # snapshot only for a matching date absent from the valid live cache.
+ if isinstance(payload,dict) and payload.get('year')==dt.year and payload.get('month')==dt.month and payload.get('timezone')=='GMT':
+  try:
+   row=payload['rows'][dt.day-1];validate_row(row)
+   return {**empty,'status':'published','times':dict(zip(KEYS,row)),'checkedAt':checked}
+  except (IndexError,KeyError,TypeError,Invalid):pass
+ snapshot=verified_snapshot(dt)
+ if snapshot:
+  row,recorded=snapshot
+  return {**empty,'status':'published','times':dict(zip(KEYS,row)),'checkedAt':recorded}
+ return empty
 def install(app,db):
  from flask import jsonify
  @app.get('/api/prayer-times/marrakech')

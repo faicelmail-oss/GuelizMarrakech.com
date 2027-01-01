@@ -13,7 +13,8 @@ def esc(v):return html.escape(str(v),quote=True)
 def pick(v,j):return v[j] if isinstance(v,list) else v
 def end_at(x):
     d=date.fromisoformat(x['end'])
-    if x.get('endTime'):return datetime.combine(d,time.fromisoformat(x['endTime']),ZONE)
+    cutoff=x.get('endTime') or x.get('discoveryEndTime')
+    if cutoff:return datetime.combine(d,time.fromisoformat(cutoff),ZONE)
     return datetime.combine(d+timedelta(days=1),time.min,ZONE)
 def show_date(x):
     a=x['start'];b=x['end'];t=x.get('startTime')
