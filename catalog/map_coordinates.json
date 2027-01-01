@@ -2092,5 +2092,68 @@
       -8.0165
     ],
     "source": "Chez Lamine at 29 Rue Ibn Aïcha; exact Google/Waze directions coordinates from Marocindex 31.6384669,-8.0165 corroborated by LumenTables Google directions to 31.638467,-8.0165; business result, current directory, and separate Guéliz Tripadvisor confirm branch address."
+  },
+  "KUMA Marrakech": {
+    "coordinates": [
+      31.63825,
+      -8.005972
+    ],
+    "source": "Official restaurant contact schema and named map link, matching coordinates, reviewed 2027-01-01.",
+    "osm_name": "KUMA Marrakech",
+    "class": "restaurant"
+  },
+  "Esprit Forme": {
+    "coordinates": [
+      31.6365272,
+      -8.0185968
+    ],
+    "source": "Exact official contact structured geo for Esprit Forme; matches branch and named map CID.",
+    "osm_name": "Esprit Forme",
+    "class": "beauty"
+  },
+  "Hope Arts Studio": {
+    "coordinates": [
+      31.6410757,
+      -8.0177369
+    ],
+    "source": "Exact named Hope Arts Studio place coordinates in official contact Google Maps link.",
+    "osm_name": "Hope Arts Studio",
+    "class": "fitness"
+  },
+  "Hayani Mohammed V": {
+    "coordinates": [
+      31.6338134,
+      -8.0103712
+    ],
+    "source": "Official branch-specific Google Maps embed centre (not a surveyed entrance), distinct from other branch.",
+    "osm_name": "Hayani Mohammed V",
+    "class": "shoes"
+  },
+  "Hayani El Beqal": {
+    "coordinates": [
+      31.6346639,
+      -8.015449
+    ],
+    "source": "Official branch-specific Google Maps embed centre (not a surveyed entrance), distinct from other branch.",
+    "osm_name": "Hayani El Beqal",
+    "class": "shoes"
+  },
+  "Green Village Marrakech": {
+    "coordinates": [
+      31.6372212,
+      -8.0189071
+    ],
+    "source": "Official Marrakech store map embed centre, exact 13 rue Capitaine Arrigui address matched; not a surveyed entrance.",
+    "osm_name": "Green Village Marrakech",
+    "class": "shop"
+  },
+  "Medloc Marrakech": {
+    "coordinates": [
+      31.6375378,
+      -8.0118693
+    ],
+    "source": "Official named Medloc Car Rental location map embed centre; representative office address, not a surveyed entrance.",
+    "osm_name": "Medloc Marrakech",
+    "class": "car_rental"
   }
 }

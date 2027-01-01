@@ -547,5 +547,166 @@
     "families": {
       "lebanese": []
     }
+  },
+  "kuma-marrakech": {
+    "source": "https://kumamarrakech.com/menu",
+    "families": {
+      "breakfast": [
+        [
+          "Beldi, Marrakech",
+          "Beldi, Marrakech",
+          "بلدي ومراكش",
+          "Beldi, Marrakech"
+        ],
+        [
+          "Mexicain, classique",
+          "Mexican, classic",
+          "مكسيكي وكلاسيكي",
+          "Mexicano, clásico"
+        ]
+      ],
+      "sandwich": [
+        [
+          "Saumon, poulet",
+          "Salmon, chicken",
+          "سلمون ودجاج",
+          "Salmón, pollo"
+        ],
+        [
+          "Burrata, crevettes",
+          "Burrata, shrimp",
+          "بوراتا وقمرون",
+          "Burrata, gambas"
+        ]
+      ],
+      "tacos": [
+        [
+          "Tacos poulet, bœuf ou crevettes",
+          "Chicken, beef or shrimp tacos",
+          "تاكو بالدجاج أو اللحم أو القمرون",
+          "Tacos de pollo, ternera o gambas"
+        ],
+        [
+          "Fajitas à composer",
+          "Build-your-own fajitas",
+          "فاهيتا حسب الاختيار",
+          "Fajitas para montar"
+        ]
+      ],
+      "appetizers": [
+        [
+          "Burrata, guacamole",
+          "Burrata, guacamole",
+          "بوراتا وغواكامولي",
+          "Burrata, guacamole"
+        ],
+        [
+          "Crevettes à l’ail",
+          "Garlic shrimp",
+          "قمرون بالثوم",
+          "Gambas al ajillo"
+        ]
+      ],
+      "salads": [
+        [
+          "Salade mexicaine",
+          "Mexican salad",
+          "سلطة مكسيكية",
+          "Ensalada mexicana"
+        ]
+      ],
+      "seafood": [
+        [
+          "Bar façon Cancún",
+          "Cancún-style sea bass",
+          "قاروص على طريقة كانكون",
+          "Lubina estilo Cancún"
+        ]
+      ],
+      "steak": [
+        [
+          "Filet grillé aux herbes",
+          "Herb-grilled beef fillet",
+          "فيليه مشوي بالأعشاب",
+          "Filete a la parrilla con hierbas"
+        ]
+      ],
+      "burger": [
+        [
+          "Bœuf, cheddar, guacamole",
+          "Beef, cheddar, guacamole",
+          "لحم بقري وشيدر وغواكامولي",
+          "Ternera, cheddar, guacamole"
+        ]
+      ],
+      "pasta": [
+        [
+          "Penne au poulet et chipotle",
+          "Chicken and chipotle penne",
+          "بيني بالدجاج والشيبوتلي",
+          "Penne con pollo y chipotle"
+        ]
+      ],
+      "dessert": [
+        [
+          "Pain perdu, fondant, tiramisu",
+          "French toast, fondant, tiramisu",
+          "خبز محمر وفوندان وتيراميسو",
+          "Torrija, fondant, tiramisú"
+        ],
+        [
+          "Glaces et fruits",
+          "Ice cream and fruit",
+          "مثلجات وفواكه",
+          "Helados y fruta"
+        ]
+      ],
+      "crepes": [
+        [
+          "Chocolat, banane",
+          "Chocolate, banana",
+          "شوكولاتة وموز",
+          "Chocolate, plátano"
+        ]
+      ],
+      "waffles": [
+        [
+          "Chocolat ou caramel",
+          "Chocolate or caramel",
+          "شوكولاتة أو كراميل",
+          "Chocolate o caramelo"
+        ]
+      ],
+      "mocktail": [
+        [
+          "Virgin mojito, piña colada",
+          "Virgin mojito, piña colada",
+          "موخيتو وبينا كولادا دون كحول",
+          "Mojito y piña colada sin alcohol"
+        ],
+        [
+          "Spicy Mango, KUMA Sunset",
+          "Spicy Mango, KUMA Sunset",
+          "سبايسي مانجو وكوما سانسيت",
+          "Spicy Mango, KUMA Sunset"
+        ]
+      ],
+      "drinks": [
+        [
+          "Jus frais, milkshakes",
+          "Fresh juices, milkshakes",
+          "عصائر طازجة وميلك شيك",
+          "Zumos y batidos"
+        ]
+      ],
+      "coffee": [
+        [
+          "Cafés, thé, matcha",
+          "Coffee, tea, matcha",
+          "قهوة وشاي وماتشا",
+          "Café, té, matcha"
+        ]
+      ]
+    }
   }
 }

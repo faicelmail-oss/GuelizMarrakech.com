@@ -3285,6 +3285,126 @@
         "width": 1190,
         "height": 375
       }
+    },
+    "kuma-marrakech": {
+      "asset": "/assets/profile-logos/kuma-logo.jpg",
+      "source": "https://kumamarrakech.com/logo-kuma.jpg",
+      "page": "https://kumamarrakech.com/",
+      "sha256": "69e914c774d4f16bfa35bafd1803c0bb391a5fd911b9e011a65b4db1693ce7d0",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "KUMA Marrakech",
+      "branchSource": "https://kumamarrakech.com/contact",
+      "routes": {
+        "fr": "/restaurants/kuma-marrakech/",
+        "en": "/en/restaurants/kuma-marrakech/",
+        "ar": "/ar/mataem/kuma-marrakech/",
+        "es": "/es/restaurantes/kuma-marrakech/"
+      }
+    },
+    "esprit-forme": {
+      "asset": "/assets/profile-logos/esprit-logo.webp",
+      "source": "https://esprit-forme.com/wp-content/mu-plugins/ef-v5/media/ef-logo.webp",
+      "page": "https://esprit-forme.com/",
+      "sha256": "38f0cfa2780f8a7d22811011f3e64d902cc022f14c86500b4c264538754ff86f",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Esprit Forme",
+      "branchSource": "https://esprit-forme.com/contact/",
+      "routes": {
+        "fr": "/sport-bien-etre/esprit-forme/",
+        "en": "/en/fitness-wellness/esprit-forme/",
+        "ar": "/ar/riyada-wa-rafah/esprit-forme/",
+        "es": "/es/deporte-bienestar/esprit-forme/"
+      }
+    },
+    "hope-arts-studio": {
+      "asset": "/assets/profile-logos/hope-logo.png",
+      "source": "https://hopeartsstudio.com/wp-content/uploads/2026/07/Logo-Hope-Arts-Studio-Marrakech-1.png",
+      "page": "https://hopeartsstudio.com/",
+      "sha256": "d581555cefecc59534b73592db56c2bc4a6ba57c99e54b43c0c12589478ecdfa",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Hope Arts Studio",
+      "branchSource": "https://hopeartsstudio.com/contact/",
+      "routes": {
+        "fr": "/sport-bien-etre/hope-arts-studio/",
+        "en": "/en/fitness-wellness/hope-arts-studio/",
+        "ar": "/ar/riyada-wa-rafah/hope-arts-studio/",
+        "es": "/es/deporte-bienestar/hope-arts-studio/"
+      }
+    },
+    "hayani-mohammed-v": {
+      "asset": "/assets/profile-logos/hayani-logo.png",
+      "source": "https://hayanishoes.com/logo-black.png",
+      "page": "https://hayanishoes.com/magasins/hayani-marrakech-1",
+      "sha256": "59c5b9b72ebf46f4cacc2c11c7ad3624f1643243dcaf8a41caaab9ddad10ee8e",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Hayani Mohammed V",
+      "branchSource": "https://hayanishoes.com/magasins/hayani-marrakech-1",
+      "routes": {
+        "fr": "/shopping/hayani-mohammed-v/",
+        "en": "/en/shopping/hayani-mohammed-v/",
+        "ar": "/ar/tasawwoq/hayani-mohammed-v/",
+        "es": "/es/compras/hayani-mohammed-v/"
+      }
+    },
+    "hayani-el-beqal": {
+      "asset": "/assets/profile-logos/hayani-logo.png",
+      "source": "https://hayanishoes.com/logo-black.png",
+      "page": "https://hayanishoes.com/magasins/hayani-marrakech-2",
+      "sha256": "59c5b9b72ebf46f4cacc2c11c7ad3624f1643243dcaf8a41caaab9ddad10ee8e",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Hayani El Beqal",
+      "branchSource": "https://hayanishoes.com/magasins/hayani-marrakech-2",
+      "routes": {
+        "fr": "/shopping/hayani-el-beqal/",
+        "en": "/en/shopping/hayani-el-beqal/",
+        "ar": "/ar/tasawwoq/hayani-el-beqal/",
+        "es": "/es/compras/hayani-el-beqal/"
+      }
+    },
+    "green-village-marrakech": {
+      "asset": "/assets/profile-logos/green-logo.png",
+      "source": "https://www.greenvillage.ma/wp-content/uploads/2022/10/logo-greenvillage-600x131.png",
+      "page": "https://www.greenvillage.ma/",
+      "sha256": "fabde940a23e4495cf0d9ceb978494d35e97f56cbd9617842eff919026d59e04",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Green Village Marrakech",
+      "branchSource": "https://www.greenvillage.ma/ou-nous-trouver/",
+      "routes": {
+        "fr": "/shopping/green-village-marrakech/",
+        "en": "/en/shopping/green-village-marrakech/",
+        "ar": "/ar/tasawwoq/green-village-marrakech/",
+        "es": "/es/compras/green-village-marrakech/"
+      }
+    },
+    "medloc-marrakech": {
+      "asset": "/assets/profile-logos/medloc-logo.svg",
+      "source": "https://www.med-location.com/theme/assets/images/logo.svg",
+      "page": "https://www.med-location.com/",
+      "sha256": "3bc15505843f4354abaeffbda242dce602e4ad92230393bf0f9fef266c286fb2",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Medloc Marrakech",
+      "branchSource": "https://www.med-location.com/fr/contact",
+      "routes": {
+        "fr": "/entreprises/medloc-marrakech/",
+        "en": "/en/business/medloc-marrakech/",
+        "ar": "/ar/aamal/medloc-marrakech/",
+        "es": "/es/negocios/medloc-marrakech/"
+      }
+    },
+    "zila-russi-marrakech-plaza": {
+      "asset": "/assets/profile-logos/zila-logo.png",
+      "source": "https://zilarussi.com/cdn/shop/files/zila-russi-black.png?v=1770396276",
+      "page": "https://zilarussi.com/",
+      "sha256": "9f49484ec746c9225c85325fc0d68f6a7ba50b9b7e9bc7952314a0bfe9cd879d",
+      "provenance": "Current original brand identity supplied by official website, bytes unchanged.",
+      "name": "Zila Russi Marrakech Plaza",
+      "branchSource": "https://zilarussi.com/pages/contact",
+      "routes": {
+        "fr": "/shopping/zila-russi-marrakech-plaza/",
+        "en": "/en/shopping/zila-russi-marrakech-plaza/",
+        "ar": "/ar/tasawwoq/zila-russi-marrakech-plaza/",
+        "es": "/es/compras/zila-russi-marrakech-plaza/"
+      }
     }
   }
 }

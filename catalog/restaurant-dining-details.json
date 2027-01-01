@@ -59615,5 +59615,713 @@
         ]
       }
     ]
+  },
+  "kuma-marrakech": {
+    "checked": "2027-01-01",
+    "menuUrl": "https://kumamarrakech.com/menu",
+    "reservationUrl": "https://kumamarrakech.com/contact",
+    "replacePractical": true,
+    "replaceMealService": true,
+    "fullProfileReviewed": true,
+    "cuisine": [
+      "Fusion mexicaine et occidentale",
+      "Mexican and Western fusion",
+      "مزيج مكسيكي وغربي",
+      "Fusión mexicana y occidental"
+    ],
+    "links": [
+      {
+        "label": [
+          "Carte officielle",
+          "Official menu",
+          "القائمة الرسمية",
+          "Carta oficial"
+        ],
+        "url": "https://kumamarrakech.com/menu",
+        "role": "menu"
+      },
+      {
+        "label": [
+          "Réserver auprès du restaurant",
+          "Reserve with the restaurant",
+          "الحجز لدى المطعم",
+          "Reservar con el restaurante"
+        ],
+        "url": "https://kumamarrakech.com/contact",
+        "role": "reservation"
+      }
+    ],
+    "sources": [
+      "https://kumamarrakech.com/menu",
+      "https://kumamarrakech.com/contact",
+      "https://kumamarrakech.com/",
+      "https://kumamarrakech.com/cafe-pour-travailler-etudier-marrakech"
+    ],
+    "reviewNotes": "Direct current restaurant menu and contact pages retrieved HTTP 200 on 2027-01-01. Exact branch geo and telephone in contact schema; hours 10–04 Tue–Sun confirmed on main current menu and contact, not older French SEO article 10–06. Alcohol-free, halal and vegetarian options explicit in current menu; free Wi-Fi and daytime study policy explicit on dedicated venue page. No prices or unsupported accessibility claims.",
+    "visit": [
+      {
+        "label": [
+          "Horaires",
+          "Opening hours",
+          "أوقات العمل",
+          "Horario"
+        ],
+        "text": [
+          "Du mardi au dimanche de 10 h à 4 h du matin ; fermé le lundi.",
+          "Tuesday–Sunday, 10 AM–4 AM; closed Monday.",
+          "من الثلاثاء إلى الأحد من العاشرة صباحاً إلى الرابعة فجراً؛ مغلق الاثنين.",
+          "De martes a domingo, de 10:00 a 4:00 de la madrugada; lunes cerrado."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Service",
+          "Meal service",
+          "خدمة الوجبات",
+          "Servicio"
+        ],
+        "text": [
+          "Brunchs et toasts le jour ; entrées et plats le soir ; carte sucrée de nuit.",
+          "Daytime brunch and toast; starters and mains in the evening; sweet late-night menu.",
+          "برانش وتوست نهاراً؛ مقبلات وأطباق رئيسية مساءً؛ قائمة حلويات ليلية.",
+          "Brunch y tostadas de día; entrantes y principales por la noche; carta dulce a última hora."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Alcool",
+          "Alcohol",
+          "الكحول",
+          "Alcohol"
+        ],
+        "text": [
+          "Boissons exclusivement sans alcool : mocktails, jus, cafés et boissons fraîches.",
+          "Alcohol-free drinks only: mocktails, juices, coffee and soft drinks.",
+          "مشروبات دون كحول فقط: كوكتيلات وعصائر وقهوة ومشروبات باردة.",
+          "Solo bebidas sin alcohol: cócteles sin alcohol, zumos, cafés y refrescos."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Alcool servi",
+          "Alcohol served",
+          "تقديم الكحول",
+          "Se sirve alcohol"
+        ],
+        "value": false
+      },
+      {
+        "label": [
+          "Wi-Fi",
+          "Wi-Fi",
+          "الواي فاي",
+          "Wi-Fi"
+        ],
+        "text": [
+          "Wi-Fi gratuit et prises électriques ; travail et révisions possibles en journée.",
+          "Free Wi-Fi and power outlets; daytime work and study welcomed.",
+          "واي فاي مجاني ومقابس كهرباء؛ العمل والمراجعة ممكنان نهاراً.",
+          "Wifi gratuito y enchufes; se puede trabajar y estudiar durante el día."
+        ],
+        "basis": "operator",
+        "feature": [
+          "Wi-Fi gratuit",
+          "Free Wi-Fi",
+          "واي فاي مجاني",
+          "Wifi gratuito"
+        ],
+        "value": true
+      },
+      {
+        "label": [
+          "Régimes alimentaires",
+          "Dietary options",
+          "خيارات غذائية",
+          "Opciones alimentarias"
+        ],
+        "text": [
+          "Cuisine halal et choix végétariens. Demander les ingrédients en cas d’allergie.",
+          "Halal cooking and vegetarian choices. Ask about ingredients in case of allergy.",
+          "مطبخ حلال وخيارات نباتية. استفسر عن المكونات عند وجود حساسية.",
+          "Cocina halal y opciones vegetarianas. Consulta los ingredientes si tienes alergias."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Terrasse et animaux",
+          "Terrace and pets",
+          "التراس والحيوانات",
+          "Terraza y mascotas"
+        ],
+        "text": [
+          "Les chiens sont acceptés en terrasse.",
+          "Dogs are welcome on the terrace.",
+          "يُسمح بالكلاب في التراس.",
+          "Se admiten perros en la terraza."
+        ],
+        "basis": "operator"
+      },
+      {
+        "label": [
+          "Réservation",
+          "Reservations",
+          "الحجز",
+          "Reservas"
+        ],
+        "text": [
+          "Réservation auprès du restaurant par téléphone ou WhatsApp, notamment pour le dîner.",
+          "Reserve directly with the restaurant by phone or WhatsApp, especially for dinner.",
+          "يتم الحجز مباشرة لدى المطعم بالهاتف أو واتساب، خاصة للعشاء.",
+          "Reserva directamente con el restaurante por teléfono o WhatsApp, especialmente para cenar."
+        ],
+        "basis": "operator"
+      }
+    ],
+    "groups": [
+      {
+        "name": [
+          "Brunchs",
+          "Brunches",
+          "برانش",
+          "Brunches"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Brunch beldi",
+              "Beldi brunch",
+              "برانش بلدي",
+              "Brunch beldi"
+            ],
+            "description": [
+              "Msemen, baghrir, œufs, jben, olives et amlou.",
+              "Msemen, baghrir, eggs, jben cheese, olives and amlou.",
+              "مسمن وبغرير وبيض وجبن بلدي وزيتون وأملو.",
+              "Msemen, baghrir, huevos, queso jben, aceitunas y amlou."
+            ]
+          },
+          {
+            "name": [
+              "Brunch Marrakech",
+              "Marrakech brunch",
+              "برانش مراكش",
+              "Brunch Marrakech"
+            ],
+            "description": [
+              "Œufs tomate-cumin, pommes de terre, pains marocains et fruits.",
+              "Tomato-cumin eggs, potatoes, Moroccan breads and fruit.",
+              "بيض بالطماطم والكمون وبطاطس وخبز مغربي وفواكه.",
+              "Huevos con tomate y comino, patatas, panes marroquíes y fruta."
+            ]
+          },
+          {
+            "name": [
+              "Brunch mexicain",
+              "Mexican brunch",
+              "برانش مكسيكي",
+              "Brunch mexicano"
+            ],
+            "description": [
+              "Œufs sur tortillas, poulet au paprika, guacamole et salsa.",
+              "Eggs on tortillas, paprika chicken, guacamole and salsa.",
+              "بيض على التورتيلا ودجاج بالبابريكا وغواكامولي وصلصة.",
+              "Huevos sobre tortillas, pollo al pimentón, guacamole y salsa."
+            ]
+          },
+          {
+            "name": [
+              "Brunch classique",
+              "Classic brunch",
+              "برانش كلاسيكي",
+              "Brunch clásico"
+            ],
+            "description": [
+              "Œufs brouillés, toast saumon-avocat et croissant.",
+              "Scrambled eggs, salmon-avocado toast and croissant.",
+              "بيض مخفوق وتوست بالسلمون والأفوكادو وكرواسون.",
+              "Huevos revueltos, tostada de salmón y aguacate y cruasán."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Toasts et tartines",
+          "Toasts",
+          "توست وخبز محمص",
+          "Tostadas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Toast nordique",
+              "Nordic toast",
+              "توست نورديك",
+              "Tostada nórdica"
+            ],
+            "description": [
+              "Saumon fumé, avocat et œuf.",
+              "Smoked salmon, avocado and egg.",
+              "سلمون مدخن وأفوكادو وبيض.",
+              "Salmón ahumado, aguacate y huevo."
+            ]
+          },
+          {
+            "name": [
+              "Toast KUMA",
+              "KUMA toast",
+              "توست كوما",
+              "Tostada KUMA"
+            ],
+            "description": [
+              "Poulet grillé, guacamole, cheddar et mayonnaise relevée.",
+              "Grilled chicken, guacamole, cheddar and spicy mayonnaise.",
+              "دجاج مشوي وغواكامولي وشيدر ومايونيز حار.",
+              "Pollo a la parrilla, guacamole, cheddar y mayonesa picante."
+            ]
+          },
+          {
+            "name": [
+              "Tartine burrata",
+              "Burrata toast",
+              "توست بوراتا",
+              "Tostada de burrata"
+            ],
+            "description": [
+              "Burrata, tomates et pesto au basilic.",
+              "Burrata, tomatoes and basil pesto.",
+              "بوراتا وطماطم وبيستو بالريحان.",
+              "Burrata, tomates y pesto de albahaca."
+            ]
+          },
+          {
+            "name": [
+              "Toast crevettes",
+              "Shrimp toast",
+              "توست بالقمرون",
+              "Tostada de gambas"
+            ],
+            "description": [
+              "Crevettes à l’ail, paprika fumé et guacamole.",
+              "Garlic shrimp with smoked paprika and guacamole.",
+              "قمرون بالثوم والبابريكا المدخنة والغواكامولي.",
+              "Gambas al ajillo con pimentón ahumado y guacamole."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Entrées",
+          "Starters",
+          "مقبلات",
+          "Entrantes"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Tacos KUMA",
+              "KUMA tacos",
+              "تاكو كوما",
+              "Tacos KUMA"
+            ],
+            "description": [
+              "Trois tortillas garnies de poulet, crevettes ou bœuf grillé au choix.",
+              "Three tortillas with a choice of grilled chicken, shrimp or beef.",
+              "ثلاث تورتيلا بحشوة من الدجاج أو القمرون أو اللحم البقري المشوي.",
+              "Tres tortillas con pollo, gambas o ternera a la parrilla a elegir."
+            ]
+          },
+          {
+            "name": [
+              "Burrata",
+              "Burrata",
+              "بوراتا",
+              "Burrata"
+            ],
+            "description": [
+              "Fromage frais, tomates fraîches et confites, pesto.",
+              "Fresh cheese with fresh and confit tomatoes and pesto.",
+              "جبن طري وطماطم طازجة ومطهية ببطء وبيستو.",
+              "Queso fresco, tomates frescos y confitados y pesto."
+            ]
+          },
+          {
+            "name": [
+              "Salade mexicaine",
+              "Mexican salad",
+              "سلطة مكسيكية",
+              "Ensalada mexicana"
+            ],
+            "description": [
+              "Poulet, mangue, avocat, feta et vinaigrette citronnée.",
+              "Chicken, mango, avocado, feta and lemon dressing.",
+              "دجاج ومانجو وأفوكادو وفيتا وصلصة بالليمون.",
+              "Pollo, mango, aguacate, feta y aliño de limón."
+            ]
+          },
+          {
+            "name": [
+              "Guacamole et totopos",
+              "Guacamole and totopos",
+              "غواكامولي ورقائق الذرة",
+              "Guacamole y totopos"
+            ],
+            "description": [
+              "Purée d’avocat, tomate, oignon et chips de maïs.",
+              "Mashed avocado with tomato, onion and corn chips.",
+              "أفوكادو مهروس وطماطم وبصل ورقائق الذرة.",
+              "Aguacate machacado con tomate, cebolla y chips de maíz."
+            ]
+          },
+          {
+            "name": [
+              "Crevettes à l’ail",
+              "Garlic shrimp",
+              "قمرون بالثوم",
+              "Gambas al ajillo"
+            ],
+            "description": [
+              "Crevettes sautées, piment, coriandre et tortilla.",
+              "Sautéed shrimp, chili, cilantro and tortilla.",
+              "قمرون مشوح وفلفل حار وقزبر وتورتيلا.",
+              "Gambas salteadas, chile, cilantro y tortilla."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Plats principaux",
+          "Main courses",
+          "أطباق رئيسية",
+          "Platos principales"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Bar façon Cancún",
+              "Cancún-style sea bass",
+              "قاروص على طريقة كانكون",
+              "Lubina estilo Cancún"
+            ],
+            "description": [
+              "Filet de bar, salsa et sauce beurre blanc au piment.",
+              "Sea bass fillet, salsa and chili beurre blanc.",
+              "فيليه القاروص وصلصة مكسيكية وصلصة الزبدة بالفلفل الحار.",
+              "Filete de lubina, salsa y beurre blanc con chile."
+            ]
+          },
+          {
+            "name": [
+              "Braise de Tulum",
+              "Tulum grilled beef",
+              "لحم بقري مشوي تولوم",
+              "Ternera a la parrilla de Tulum"
+            ],
+            "description": [
+              "Filet de bœuf grillé aux herbes, choix de sauces.",
+              "Herb-grilled beef fillet with a choice of sauces.",
+              "فيليه اللحم البقري المشوي بالأعشاب مع اختيار الصلصة.",
+              "Filete de ternera a la parrilla con hierbas y salsa a elegir."
+            ]
+          },
+          {
+            "name": [
+              "KUMA burger",
+              "KUMA burger",
+              "برغر كوما",
+              "Hamburguesa KUMA"
+            ],
+            "description": [
+              "Bœuf, cheddar, guacamole, oignons et frites au paprika.",
+              "Beef, cheddar, guacamole, onions and paprika fries.",
+              "لحم بقري وشيدر وغواكامولي وبصل وبطاطس بالبابريكا.",
+              "Ternera, cheddar, guacamole, cebolla y patatas al pimentón."
+            ]
+          },
+          {
+            "name": [
+              "Fajitas à composer",
+              "Build-your-own fajitas",
+              "فاهيتا حسب الاختيار",
+              "Fajitas para montar"
+            ],
+            "description": [
+              "Poulet ou bœuf, poivrons, oignons, tortillas et garnitures.",
+              "Chicken or beef, peppers, onions, tortillas and toppings.",
+              "دجاج أو لحم بقري وفلفل وبصل وتورتيلا وإضافات.",
+              "Pollo o ternera, pimientos, cebolla, tortillas y guarniciones."
+            ]
+          },
+          {
+            "name": [
+              "Pasta mexicano",
+              "Mexican-style pasta",
+              "معكرونة مكسيكية",
+              "Pasta mexicana"
+            ],
+            "description": [
+              "Penne au poulet, sauce tomate-chipotle, maïs et coriandre.",
+              "Penne with chicken, tomato-chipotle sauce, corn and cilantro.",
+              "بيني بالدجاج وصلصة الطماطم والشيبوتلي والذرة والقزبر.",
+              "Penne con pollo, salsa de tomate y chipotle, maíz y cilantro."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Desserts",
+          "Desserts",
+          "حلويات",
+          "Postres"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Pain perdu KUMA",
+              "KUMA French toast",
+              "خبز محمر كوما",
+              "Torrija KUMA"
+            ],
+            "description": [
+              "Brioche dorée, crème anglaise, caramel et glace vanille.",
+              "Golden brioche, custard, caramel and vanilla ice cream.",
+              "بريوش محمر وكريمة إنجليزية وكراميل ومثلجات بالفانيلا.",
+              "Brioche dorado, crema inglesa, caramelo y helado de vainilla."
+            ]
+          },
+          {
+            "name": [
+              "Fondant chocolat",
+              "Chocolate fondant",
+              "فوندان الشوكولاتة",
+              "Fondant de chocolate"
+            ],
+            "description": [
+              "Cœur à la pistache et glace vanille.",
+              "Pistachio center and vanilla ice cream.",
+              "حشوة بالفستق ومثلجات بالفانيلا.",
+              "Corazón de pistacho y helado de vainilla."
+            ]
+          },
+          {
+            "name": [
+              "Tiramisu KUMA",
+              "KUMA tiramisu",
+              "تيراميسو كوما",
+              "Tiramisú KUMA"
+            ],
+            "description": [
+              "Tiramisu de la maison.",
+              "House tiramisu.",
+              "تيراميسو من إعداد المطعم.",
+              "Tiramisú de la casa."
+            ]
+          },
+          {
+            "name": [
+              "Fruits frais",
+              "Fresh fruit",
+              "فواكه طازجة",
+              "Fruta fresca"
+            ],
+            "description": [
+              "Sélection de fruits de saison.",
+              "Selection of seasonal fruit.",
+              "تشكيلة من فواكه الموسم.",
+              "Selección de frutas de temporada."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Carte sucrée de nuit",
+          "Sweet late-night menu",
+          "قائمة حلويات ليلية",
+          "Carta dulce nocturna"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Crêpes chocolat-banane",
+              "Chocolate or banana crêpes",
+              "كريب بالشوكولاتة أو الموز",
+              "Crepes de chocolate o plátano"
+            ],
+            "description": [
+              "Crêpes fines au chocolat, avec option banane.",
+              "Thin chocolate crêpes with a banana option.",
+              "كريب رقيق بالشوكولاتة مع خيار الموز.",
+              "Crepes finas de chocolate con opción de plátano."
+            ]
+          },
+          {
+            "name": [
+              "Gaufre gourmande",
+              "Waffle",
+              "وافل",
+              "Gofre"
+            ],
+            "description": [
+              "Gaufre, chocolat ou caramel et chantilly.",
+              "Waffle with chocolate or caramel and whipped cream.",
+              "وافل بالشوكولاتة أو الكراميل والكريمة.",
+              "Gofre con chocolate o caramelo y nata."
+            ]
+          },
+          {
+            "name": [
+              "Milkshake maison",
+              "House milkshake",
+              "ميلك شيك",
+              "Batido de la casa"
+            ],
+            "description": [
+              "Vanille, chocolat ou fruits.",
+              "Vanilla, chocolate or fruit.",
+              "فانيلا أو شوكولاتة أو فواكه.",
+              "Vainilla, chocolate o fruta."
+            ]
+          },
+          {
+            "name": [
+              "Coupe glacée",
+              "Ice cream sundae",
+              "كأس مثلجات",
+              "Copa de helado"
+            ],
+            "description": [
+              "Trois boules, coulis et chantilly.",
+              "Three scoops, sauce and whipped cream.",
+              "ثلاث كرات مثلجات وصلصة وكريمة.",
+              "Tres bolas de helado, salsa y nata."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Mocktails",
+          "Mocktails",
+          "كوكتيلات دون كحول",
+          "Cócteles sin alcohol"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Spicy Mango",
+              "Spicy Mango",
+              "سبايسي مانجو",
+              "Spicy Mango"
+            ],
+            "description": [
+              "Mangue, ananas, gingembre, citron vert et pointe de piment.",
+              "Mango, pineapple, ginger, lime and a little chili.",
+              "مانجو وأناناس وزنجبيل وليمون أخضر ولمسة فلفل حار.",
+              "Mango, piña, jengibre, lima y un toque de chile."
+            ]
+          },
+          {
+            "name": [
+              "Virgin Mojito",
+              "Virgin Mojito",
+              "موخيتو دون كحول",
+              "Mojito sin alcohol"
+            ],
+            "description": [
+              "Menthe, citron vert et variantes fruitées.",
+              "Mint, lime and fruit variations.",
+              "نعناع وليمون أخضر وخيارات بالفواكه.",
+              "Menta, lima y variantes de fruta."
+            ]
+          },
+          {
+            "name": [
+              "Piña colada sans alcool",
+              "Alcohol-free piña colada",
+              "بينا كولادا دون كحول",
+              "Piña colada sin alcohol"
+            ],
+            "description": [
+              "Ananas et crème de coco.",
+              "Pineapple and coconut cream.",
+              "أناناس وكريمة جوز الهند.",
+              "Piña y crema de coco."
+            ]
+          },
+          {
+            "name": [
+              "KUMA Sunset",
+              "KUMA Sunset",
+              "كوما سانسيت",
+              "KUMA Sunset"
+            ],
+            "description": [
+              "Ananas, orange, passion et grenadine.",
+              "Pineapple, orange, passion fruit and grenadine.",
+              "أناناس وبرتقال وباشن فروت وغرينادين.",
+              "Piña, naranja, maracuyá y granadina."
+            ]
+          }
+        ]
+      },
+      {
+        "name": [
+          "Boissons",
+          "Drinks",
+          "مشروبات",
+          "Bebidas"
+        ],
+        "dishes": [
+          {
+            "name": [
+              "Jus frais",
+              "Fresh juices",
+              "عصائر طازجة",
+              "Zumos naturales"
+            ],
+            "description": [
+              "Orange, mangue, ananas, fruits rouges ou avocat.",
+              "Orange, mango, pineapple, berries or avocado.",
+              "برتقال أو مانجو أو أناناس أو فواكه حمراء أو أفوكادو.",
+              "Naranja, mango, piña, frutos rojos o aguacate."
+            ]
+          },
+          {
+            "name": [
+              "Café et matcha",
+              "Coffee and matcha",
+              "قهوة وماتشا",
+              "Café y matcha"
+            ],
+            "description": [
+              "Espresso, cappuccino, latte et matcha glacé.",
+              "Espresso, cappuccino, latte and iced matcha.",
+              "إسبريسو وكابتشينو ولاتيه وماتشا مثلجة.",
+              "Espresso, capuchino, latte y matcha helado."
+            ]
+          },
+          {
+            "name": [
+              "Thés",
+              "Tea",
+              "شاي",
+              "Té"
+            ],
+            "description": [
+              "Thé marocain à la menthe et thé glacé pêche.",
+              "Moroccan mint tea and peach iced tea.",
+              "شاي مغربي بالنعناع وشاي مثلج بالخوخ.",
+              "Té marroquí de menta y té helado de melocotón."
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

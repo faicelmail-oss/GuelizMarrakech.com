@@ -160,3 +160,7 @@ T['billiards']=('culture','SportsActivityLocation','Salle de billard|Billiards h
 T['perfumerystudio']=('shop','Store','Atelier de parfumerie|Perfume studio|ورشة صناعة العطور|Taller de perfumería','Création de parfums • ateliers|Perfume creation • workshops|صناعة العطور • ورشات|Creación de perfumes • talleres')
 
 T['audiovisualstudio']=('services','LocalBusiness','Studio audiovisuel|Audiovisual production studio|استوديو إنتاج سمعي بصري|Estudio de producción audiovisual','Podcasts • photo • vidéo|Podcasts • photography • video|بودكاست • تصوير • فيديو|Pódcast • fotografía • vídeo')
+
+# Distinct source-backed categories for movement studios and organic grocery shops.
+T['yogastudio']=('wellness','SportsActivityLocation','Studio de yoga et danse|Yoga and dance studio|استوديو يوغا ورقص|Estudio de yoga y danza','Yoga • danse|Yoga • dance|يوغا • رقص|Yoga • danza')
+T['organicgrocery']=('shop','GroceryStore','Épicerie biologique|Organic grocery|متجر أغذية عضوية|Tienda de alimentación ecológica','Produits biologiques • alimentation|Organic groceries • food|أغذية عضوية • بقالة|Productos ecológicos • alimentación')

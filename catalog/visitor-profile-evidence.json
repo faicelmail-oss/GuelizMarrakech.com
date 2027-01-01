@@ -140,7 +140,15 @@
     "showroom-bosch-home-marrakech",
     "samsung-brandshop-marrakech-plaza",
     "chez-bejgueni",
-    "chez-lamine"
+    "chez-lamine",
+    "kuma-marrakech",
+    "esprit-forme",
+    "hope-arts-studio",
+    "hayani-mohammed-v",
+    "hayani-el-beqal",
+    "green-village-marrakech",
+    "medloc-marrakech",
+    "zila-russi-marrakech-plaza"
   ],
   "existing_slugs": [
     "palacio-pharmacy-marrakech",
@@ -5131,6 +5139,95 @@
         -8.0165
       ],
       "geo": "Chez Lamine at 29 Rue Ibn Aïcha; exact Google/Waze directions coordinates from Marocindex 31.6384669,-8.0165 corroborated by LumenTables Google directions to 31.638467,-8.0165; business result, current directory, and separate Guéliz Tripadvisor confirm branch address."
+    },
+    "kuma-marrakech": {
+      "sources": [
+        "https://kumamarrakech.com/contact",
+        "https://kumamarrakech.com/menu",
+        "https://kumamarrakech.com/cafe-pour-travailler-etudier-marrakech",
+        "https://kumamarrakech.com/a-propos"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Official restaurant contact schema and named map link, matching coordinates, reviewed 2027-01-01."
+    },
+    "esprit-forme": {
+      "sources": [
+        "https://esprit-forme.com/contact/",
+        "https://esprit-forme.com/hammam/",
+        "https://esprit-forme.com/massage-a-marrakech/",
+        "https://esprit-forme.com/spa-gueliz-marrakech/"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Exact official contact structured geo for Esprit Forme; matches branch and named map CID."
+    },
+    "hope-arts-studio": {
+      "sources": [
+        "https://hopeartsstudio.com/contact/",
+        "https://hopeartsstudio.com/cours-de-yoga-a-marrakech-avec-hope-arts-studio/",
+        "https://hopeartsstudio.com/timetable/"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Exact named Hope Arts Studio place coordinates in official contact Google Maps link."
+    },
+    "hayani-mohammed-v": {
+      "sources": [
+        "https://hayanishoes.com/magasins/hayani-marrakech-1",
+        "https://hayanishoes.com/magasins",
+        "https://hayanishoes.com/"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Official branch-specific Google Maps embed centre (not a surveyed entrance), distinct from other branch."
+    },
+    "hayani-el-beqal": {
+      "sources": [
+        "https://hayanishoes.com/magasins/hayani-marrakech-2",
+        "https://hayanishoes.com/magasins",
+        "https://hayanishoes.com/"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Official branch-specific Google Maps embed centre (not a surveyed entrance), distinct from other branch."
+    },
+    "green-village-marrakech": {
+      "sources": [
+        "https://www.greenvillage.ma/ou-nous-trouver/",
+        "https://www.greenvillage.ma/"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Official Marrakech store map embed centre, exact 13 rue Capitaine Arrigui address matched; not a surveyed entrance."
+    },
+    "medloc-marrakech": {
+      "sources": [
+        "https://www.med-location.com/fr/contact",
+        "https://www.med-location.com/fr/our-fleet",
+        "https://www.med-location.com/fr/conditions-de-location"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: Official named Medloc Car Rental location map embed centre; representative office address, not a surveyed entrance."
+    },
+    "zila-russi-marrakech-plaza": {
+      "sources": [
+        "https://zilarussi.com/pages/contact",
+        "https://zilarussi.com/",
+        "https://zilarussi.com/collections/women-s-collection"
+      ],
+      "reviewed": "2027-01-01",
+      "qualityReviewed": "2027-01-01",
+      "updated": true,
+      "qualityGaps": "No additional unsupported claims; only current primary venue details. Map: address-only; precise branch coordinate not independently established."
     }
   }
 }
