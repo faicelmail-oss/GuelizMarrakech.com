@@ -1127,7 +1127,8 @@
       "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/",
       "https://www.oudayahotel-spa.com/",
       "https://www.oudayahotel-spa.com/seminaires-marrakech-oudaya/",
-      "https://www.booking.com/hotel/ma/oudaya-marrakech.html"
+      "https://www.oudayahotel-spa.com/spa-et-hammam-marrakech-oudaya/",
+      "https://www.oudayahotel-spa.com/restauration-marrakech-oudaya/"
     ],
     "facts": {
       "room": [
@@ -1173,22 +1174,16 @@
         "Restaurante junto a la piscina, café-bar y servicio de habitaciones"
       ],
       "spa": [
-        "Hammam, massages et soins",
-        "Hammam, massages and treatments",
-        "حمام وتدليك وعلاجات",
-        "Hammam, masajes y tratamientos"
+        "Hammam, sauna, massages, soins du visage et du corps, manucure/pédicure",
+        "Hammam, sauna, massage, face/body care, manicure and pedicure",
+        "حمام وساونا وتدليك وعناية بالوجه والجسم والأظافر",
+        "Hammam, sauna, masajes, tratamiento facial y corporal, manicura y pedicura"
       ],
       "meeting": [
-        "Salle modulable jusqu’à 40 personnes, matériel audiovisuel",
-        "Flexible room up to 40 guests, audiovisual equipment",
-        "قاعة مرنة حتى 40 شخصاً مع معدات سمعية بصرية",
-        "Sala adaptable hasta 40 personas, equipo audiovisual"
-      ],
-      "desk": [
-        "24h/24 selon la fiche de réservation",
-        "24 hours according to booking listing",
-        "24 ساعة وفق منصة الحجز",
-        "24 horas según ficha de reservas"
+        "Salle de séminaire, projecteur, écran, sonorisation et Wi-Fi",
+        "Seminar room with projector, screen, sound and Wi-Fi",
+        "قاعة ندوات وجهاز عرض وشاشة ونظام صوت وواي فاي",
+        "Sala de seminarios con proyector, pantalla, sonido y wifi"
       ]
     }
   },
@@ -2524,7 +2519,10 @@
     "sources": [
       "https://arihmarrakechsafi.com/hotel/le-meridien-nfis/",
       "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/",
-      "https://www.marriott.com/fr/hotels/rakmd-le-meridien-nfis/rooms/"
+      "https://www.marriott.com/fr/hotels/rakmd-le-meridien-nfis/rooms/",
+      "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/rooms/",
+      "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/photos/",
+      "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/experiences/"
     ],
     "facts": {
       "clock": [
@@ -2534,40 +2532,28 @@
         "15:00 / 12:00"
       ],
       "family": [
-        "Suites communicantes annoncées",
-        "Connecting suites listed",
-        "أجنحة متصلة معلنة",
-        "Suites comunicadas anunciadas"
+        "Suites communicantes selon configuration",
+        "Connecting suites depending on configuration",
+        "أجنحة متصلة حسب التوزيع",
+        "Suites comunicadas según configuración"
       ],
       "pool": [
-        "Piscines extérieures",
-        "Outdoor swimming pools",
-        "مسابح خارجية",
-        "Piscinas exteriores"
+        "Piscine extérieure",
+        "Outdoor swimming pool",
+        "مسبح خارجي",
+        "Piscina exterior"
       ],
       "food": [
-        "Le Palmier, Le Panoramique, Le Riad",
-        "Le Palmier, Le Panoramique, Le Riad",
-        "لو بالمييه، لو بانوراميك، لو رياض",
-        "Le Palmier, Le Panoramique, Le Riad"
+        "Le Palmier, Le Jasmin, Le Panoramique, Le Riad et LM Bar ; service d’étage 24h/24",
+        "Le Palmier, Le Jasmin, Le Panoramique, Le Riad and LM Bar; 24-hour room service",
+        "لو بالمييه ولو جاسمين ولو بانوراميك ولو رياض وLM Bar؛ خدمة الغرف 24 ساعة",
+        "Le Palmier, Le Jasmin, Le Panoramique, Le Riad y LM Bar; servicio de habitaciones 24 h"
       ],
       "breakfast": [
         "Buffet international",
         "International buffet",
         "بوفيه عالمي",
         "Bufé internacional"
-      ],
-      "spa": [
-        "Spa",
-        "Spa",
-        "سبا",
-        "Spa"
-      ],
-      "gym": [
-        "Fitness et courts de tennis extérieurs",
-        "Fitness center and outdoor tennis courts",
-        "قاعة اللياقة وملاعب تنس خارجية",
-        "Gimnasio y pistas de tenis exteriores"
       ],
       "wifi": [
         "Wi-Fi en chambre ; gratuité pour membres selon réservation",
@@ -2588,10 +2574,22 @@
         "Sin traslado propio al aeropuerto"
       ],
       "access": [
-        "Vérifier les besoins ; aucune chambre adaptée annoncée sur la page française",
-        "Confirm needs directly; no accessible rooms listed on French rooms page",
-        "تُؤكد الاحتياجات؛ لا غرف مهيأة معلنة على الصفحة الفرنسية",
-        "Consultar necesidades; la página francesa no anuncia habitaciones adaptadas"
+        "Stationnement et accès adaptés ; confirmer la chambre selon les besoins",
+        "Accessible parking and entry; confirm room arrangements for individual needs",
+        "موقف وولوج ميسران؛ أكد ملاءمة الغرفة حسب الاحتياج",
+        "Aparcamiento y acceso adaptados; confirma la habitación según necesidades"
+      ],
+      "room": [
+        "Standard, Supérieure, suites et villas",
+        "Standard, Superior, suites and villas",
+        "غرف ستاندرد وسوبيريور وأجنحة وفيلات",
+        "Habitaciones estándar, superiores, suites y villas"
+      ],
+      "parking": [
+        "Parking gratuit sur place",
+        "Free on-site parking",
+        "موقف مجاني في الموقع",
+        "Aparcamiento gratuito en el hotel"
       ]
     }
   },
@@ -2964,7 +2962,12 @@
     "sources": [
       "https://arihmarrakechsafi.com/hotel/el-andalous/",
       "https://www.elandalous-marrakech.com/en/hotel-services/",
-      "https://secure2.e-gdscloud.com/elandalousloungespahotel/shoppingcart/hoteldetails.aspx?hotelid=15"
+      "https://secure2.e-gdscloud.com/elandalousloungespahotel/shoppingcart/hoteldetails.aspx?hotelid=15",
+      "https://www.elandalous-marrakech.com/chambres/",
+      "https://www.elandalous-marrakech.com/suites/",
+      "https://www.elandalous-marrakech.com/hotel-services/",
+      "https://www.elandalous-marrakech.com/andaloucia-spa/",
+      "https://www.elandalous-marrakech.com/restaurants-lounges/"
     ],
     "facts": {
       "pool": [
@@ -2986,16 +2989,16 @@
         "Córdoba, Al Amiria, La Casa, Jardín Andalous y otros espacios"
       ],
       "breakfast": [
-        "Buffet 06:30–10:00 selon programme",
-        "Buffet 6:30–10 AM, published schedule",
-        "بوفيه 06:30–10:00 حسب البرنامج",
-        "Bufé 06:30–10:00 según programa"
+        "Petit-déjeuner buffet",
+        "Buffet breakfast",
+        "فطور بوفيه",
+        "Desayuno bufé"
       ],
       "spa": [
-        "Andalouçia Spa avec hammam",
-        "Andalouçia Spa with hammam",
-        "سبا أندالوسيا مع حمام",
-        "Spa Andalouçia con hammam"
+        "Hammam, sauna, massages, soins du visage et beauté",
+        "Hammam, sauna, massage, facials and beauty care",
+        "حمام وساونا وتدليك وعناية بالوجه وتجميل",
+        "Hammam, sauna, masajes, tratamientos faciales y belleza"
       ],
       "gym": [
         "Centre de fitness",
@@ -3010,22 +3013,28 @@
         "Al Majliss: 7 salas y salón de hasta 600 personas"
       ],
       "parking": [
-        "Parking privé gratuit annoncé",
-        "Complimentary private parking listed",
-        "موقف خاص مجاني معلن",
-        "Aparcamiento privado gratuito anunciado"
+        "Parking privé gratuit",
+        "Free private parking",
+        "موقف خاص مجاني",
+        "Aparcamiento privado gratuito"
       ],
       "wifi": [
-        "Gratuit annoncé dans tout l’hôtel",
-        "Free Wi-Fi listed throughout",
-        "واي فاي مجاني معلن في الفندق",
-        "Wifi gratuito anunciado en el hotel"
+        "Wi-Fi gratuit dans tout l’hôtel",
+        "Free Wi-Fi throughout",
+        "واي فاي مجاني في الفندق",
+        "Wifi gratuito en todo el hotel"
       ],
       "ac": [
         "Climatisation individuelle",
         "Individual air conditioning",
         "تكييف مستقل",
         "Aire acondicionado individual"
+      ],
+      "room": [
+        "Chambres, appartements et suites",
+        "Rooms, apartments and suites",
+        "غرف وشقق وأجنحة",
+        "Habitaciones, apartamentos y suites"
       ]
     },
     "classificationSource": "association"

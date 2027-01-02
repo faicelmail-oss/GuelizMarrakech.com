@@ -6368,6 +6368,427 @@
           ]
         }
       ]
+    },
+    "hotel-el-andalous-lounge-spa": {
+      "kind": "hotel",
+      "url": "https://www.elandalous-marrakech.com/chambres/",
+      "sources": [
+        "https://www.elandalous-marrakech.com/chambres/",
+        "https://www.elandalous-marrakech.com/suites/",
+        "https://www.elandalous-marrakech.com/hotel-services/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Appartement Amis",
+            "Friends Apartment",
+            "شقة الأصدقاء",
+            "Apartamento Amigos"
+          ],
+          "m2": 34,
+          "beds": [
+            "4 lits",
+            "4 beds",
+            "4 أسرّة",
+            "4 camas"
+          ],
+          "detail": [
+            "4 adultes et 2 enfants",
+            "4 adults and 2 children",
+            "4 بالغين و2 أطفال",
+            "4 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Appartement familial",
+            "Family Apartment",
+            "شقة عائلية",
+            "Apartamento familiar"
+          ],
+          "m2": 34,
+          "beds": [
+            "4 lits",
+            "4 beds",
+            "4 أسرّة",
+            "4 camas"
+          ],
+          "detail": [
+            "4 adultes et 2 enfants",
+            "4 adults and 2 children",
+            "4 بالغين و2 أطفال",
+            "4 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Chambre Single",
+            "Single Room",
+            "غرفة فردية",
+            "Habitación individual"
+          ],
+          "m2": 24,
+          "beds": [
+            "Lit 180 cm",
+            "180 cm bed",
+            "سرير 180 سم",
+            "Cama de 180 cm"
+          ],
+          "detail": [
+            "1 adulte et 1 enfant",
+            "1 adult and 1 child",
+            "بالغ واحد وطفل واحد",
+            "1 adulto y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre double vue piscine",
+            "Double Pool View",
+            "غرفة مزدوجة مطلة على المسبح",
+            "Habitación doble vista piscina"
+          ],
+          "m2": 28,
+          "beds": [
+            "2 lits de 140 cm",
+            "2 beds, 140 cm each",
+            "سريران 140 سم",
+            "2 camas de 140 cm"
+          ],
+          "detail": [
+            "2 adultes ; confirmer la capacité pour enfants.",
+            "2 adults; confirm child arrangements.",
+            "بالغان؛ أكد سعة الأطفال.",
+            "2 adultos; confirmar capacidad para niños."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double économique",
+            "Economy Double Room",
+            "غرفة مزدوجة اقتصادية",
+            "Habitación doble económica"
+          ],
+          "m2": 28,
+          "beds": [
+            "2 lits de 140 cm",
+            "2 beds, 140 cm each",
+            "سريران 140 سم",
+            "2 camas de 140 cm"
+          ],
+          "detail": [
+            "2 adultes et 1 enfant",
+            "2 adults and 1 child",
+            "2 بالغين و1 طفل",
+            "2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple Room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "m2": 28,
+          "guests": 3,
+          "beds": [
+            "3 lits de 120 cm",
+            "3 beds, 120 cm each",
+            "3 أسرّة 120 سم",
+            "3 camas de 120 cm"
+          ]
+        },
+        {
+          "name": [
+            "Suite Nuptiale",
+            "Bridal Suite",
+            "جناح العرسان",
+            "Suite nupcial"
+          ],
+          "guests": 2,
+          "beds": [
+            "Lit 160 cm",
+            "160 cm bed",
+            "سرير 160 سم",
+            "Cama de 160 cm"
+          ],
+          "detail": [
+            "Salon et bureau.",
+            "Living area and desk.",
+            "صالون ومكتب.",
+            "Salón y escritorio."
+          ]
+        },
+        {
+          "name": [
+            "Suite familiale",
+            "Family Suite",
+            "جناح عائلي",
+            "Suite familiar"
+          ],
+          "beds": [
+            "4 lits",
+            "4 beds",
+            "4 أسرّة",
+            "4 camas"
+          ],
+          "detail": [
+            "4 adultes ou 2 adultes et 2 enfants ; salon et bureau.",
+            "4 adults or 2 adults and 2 children; living area and desk.",
+            "4 بالغين أو بالغان وطفلان؛ صالون ومكتب.",
+            "4 adultos o 2 adultos y 2 niños; salón y escritorio."
+          ]
+        },
+        {
+          "name": [
+            "Suite Amis",
+            "Friends Suite",
+            "جناح الأصدقاء",
+            "Suite Amigos"
+          ],
+          "guests": 2,
+          "beds": [
+            "2 lits de 130 cm",
+            "2 beds, 130 cm each",
+            "سريران 130 سم",
+            "2 camas de 130 cm"
+          ]
+        },
+        {
+          "name": [
+            "Suite El Andalous",
+            "El Andalous Suite",
+            "جناح الأندلس",
+            "Suite El Andalous"
+          ],
+          "guests": 2,
+          "beds": [
+            "Lit 160 cm",
+            "160 cm bed",
+            "سرير 160 سم",
+            "Cama de 160 cm"
+          ],
+          "detail": [
+            "Salon et bureau.",
+            "Living area and desk.",
+            "صالون ومكتب.",
+            "Salón y escritorio."
+          ]
+        }
+      ]
+    },
+    "hotel-oudaya-spa": {
+      "kind": "hotel",
+      "url": "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/",
+      "sources": [
+        "https://www.oudayahotel-spa.com/hebergements-marrakech-oudaya/",
+        "https://www.oudayahotel-spa.com/hotel-marrakech-oudaya/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre double",
+            "Double Room",
+            "غرفة مزدوجة",
+            "Habitación doble"
+          ],
+          "detail": [
+            "Pour un couple ou une personne seule.",
+            "For couples or solo guests.",
+            "للأزواج أو المسافر الفردي.",
+            "Para parejas o viajeros solos."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior Double Room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ]
+        },
+        {
+          "name": [
+            "Chambre jumeaux",
+            "Twin Room",
+            "غرفة توأم",
+            "Habitación twin"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ]
+        },
+        {
+          "name": [
+            "Chambre jumeaux supérieure",
+            "Superior Twin Room",
+            "غرفة توأم سوبيريور",
+            "Habitación twin superior"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple Room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ]
+        },
+        {
+          "name": [
+            "Chambre familiale",
+            "Family Room",
+            "غرفة عائلية",
+            "Habitación familiar"
+          ],
+          "detail": [
+            "Pour les familles et groupes.",
+            "For families and groups.",
+            "للعائلات والمجموعات.",
+            "Para familias y grupos."
+          ]
+        }
+      ]
+    },
+    "le-meridien-nfis-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/",
+      "sources": [
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/overview/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/rooms/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/photos/",
+        "https://www.marriott.com/en-us/hotels/rakmd-le-meridien-nfis/experiences/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre Standard King",
+            "Standard King",
+            "غرفة ستاندرد كينغ",
+            "Habitación Standard King"
+          ],
+          "beds": [
+            "Lit king-size",
+            "King bed",
+            "سرير كينغ",
+            "Cama king size"
+          ]
+        },
+        {
+          "name": [
+            "Chambre Standard Twin",
+            "Standard Twin",
+            "غرفة ستاندرد توأم",
+            "Habitación Standard Twin"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ]
+        },
+        {
+          "name": [
+            "Chambre Supérieure King",
+            "Superior King",
+            "غرفة سوبيريور كينغ",
+            "Habitación Superior King"
+          ],
+          "beds": [
+            "Lit king-size",
+            "King bed",
+            "سرير كينغ",
+            "Cama king size"
+          ]
+        },
+        {
+          "name": [
+            "Chambre Supérieure Twin",
+            "Superior Twin",
+            "غرفة سوبيريور توأم",
+            "Habitación Superior Twin"
+          ],
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ]
+        },
+        {
+          "name": [
+            "Suite Ambassador",
+            "Ambassador Suite",
+            "جناح أمباسادور",
+            "Suite Ambassador"
+          ],
+          "beds": [
+            "Lit king-size",
+            "King bed",
+            "سرير كينغ",
+            "Cama king size"
+          ],
+          "detail": [
+            "Coin séjour.",
+            "Living area.",
+            "ركن جلوس.",
+            "Zona de estar."
+          ]
+        },
+        {
+          "name": [
+            "Suite présidentielle 2 chambres",
+            "2 Bedroom Presidential Suite",
+            "جناح رئاسي بغرفتي نوم",
+            "Suite presidencial de dos dormitorios"
+          ],
+          "detail": [
+            "Salon, salle à manger et bureau.",
+            "Living room, dining area and office.",
+            "صالون وغرفة طعام ومكتب.",
+            "Salón, comedor y despacho."
+          ]
+        },
+        {
+          "name": [
+            "Villa 2 chambres",
+            "2 Bedroom Villa",
+            "فيلا بغرفتي نوم",
+            "Villa de dos dormitorios"
+          ],
+          "detail": [
+            "Cuisine et séjour.",
+            "Kitchen and living area.",
+            "مطبخ وصالون.",
+            "Cocina y zona de estar."
+          ]
+        }
+      ]
     }
   }
 }

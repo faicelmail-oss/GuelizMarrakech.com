@@ -1312,5 +1312,587 @@
         ]
       }
     ]
+  },
+  "bmci-gueliz": {
+    "name": "BMCI Guéliz",
+    "link": "https://www.bmci.ma/nos-agences/marrakech-gueliz/",
+    "sources": [
+      "https://www.bmci.ma/nos-agences/marrakech-gueliz/"
+    ],
+    "rows": [
+      {
+        "icon": "line:family",
+        "title": [
+          "Clientèle particuliers",
+          "Personal banking",
+          "خدمات الأفراد",
+          "Banca particular"
+        ],
+        "detail": [
+          "Accueil des particuliers et rendez-vous",
+          "Personal banking reception and appointments",
+          "استقبال الأفراد والمواعيد",
+          "Atención y citas para particulares"
+        ]
+      },
+      {
+        "icon": "money",
+        "title": [
+          "Guichet de change",
+          "Currency exchange counter",
+          "شباك صرف العملات",
+          "Ventanilla de cambio"
+        ],
+        "detail": [
+          "Demander les devises disponibles et les conditions",
+          "Ask about available currencies and terms",
+          "استفسر عن العملات المتاحة والشروط",
+          "Consulta divisas disponibles y condiciones"
+        ]
+      },
+      {
+        "icon": "line:access",
+        "title": [
+          "Accès adapté",
+          "Accessible entry",
+          "ولوج ميسر",
+          "Acceso adaptado"
+        ],
+        "detail": [
+          "Accès pour personnes en situation de handicap",
+          "Disability-accessible entry",
+          "ولوج للأشخاص في وضعية إعاقة",
+          "Acceso para personas con discapacidad"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "bmci-mohammed-v": {
+    "name": "BMCI Mohammed V",
+    "link": "https://www.bmci.ma/nos-agences/marrakech-mohamed-v/",
+    "sources": [
+      "https://www.bmci.ma/nos-agences/marrakech-mohamed-v/"
+    ],
+    "rows": [
+      {
+        "icon": "line:family",
+        "title": [
+          "Clientèle particuliers",
+          "Personal banking",
+          "خدمات الأفراد",
+          "Banca particular"
+        ],
+        "detail": [
+          "Accueil des particuliers et rendez-vous",
+          "Personal banking reception and appointments",
+          "استقبال الأفراد والمواعيد",
+          "Atención y citas para particulares"
+        ]
+      },
+      {
+        "icon": "office",
+        "title": [
+          "Clientèle professionnelle",
+          "Professional clients",
+          "خدمات المهنيين",
+          "Clientes profesionales"
+        ],
+        "detail": [
+          "Contacter un conseiller pour les besoins professionnels",
+          "Ask a branch adviser about business needs",
+          "تواصل مع مستشار الوكالة للاحتياجات المهنية",
+          "Consulta a un asesor para necesidades profesionales"
+        ]
+      },
+      {
+        "icon": "line:safe",
+        "title": [
+          "Coffres-forts",
+          "Safe-deposit boxes",
+          "صناديق أمانات",
+          "Cajas de seguridad"
+        ],
+        "detail": [
+          "Disponibilités et conditions à vérifier auprès de l’agence",
+          "Ask the branch about availability and terms",
+          "استفسر عن التوفر والشروط لدى الوكالة",
+          "Consulta disponibilidad y condiciones en la oficina"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "credit-du-maroc-hassan-ii": {
+    "name": "Crédit du Maroc Hassan II",
+    "link": "https://www.creditdumaroc.ma/node/3050",
+    "sources": [
+      "https://www.creditdumaroc.ma/node/3050",
+      "https://www.creditdumaroc.ma/particulier/choisir-mon-package",
+      "https://www.creditdumaroc.ma/particulier/application-mobile",
+      "https://www.creditdumaroc.ma/particulier/gerer-mes-comptes"
+    ],
+    "rows": [
+      {
+        "icon": "line:family",
+        "title": [
+          "Accueil en agence",
+          "Branch appointments",
+          "استقبال في الوكالة",
+          "Atención en oficina"
+        ],
+        "detail": [
+          "Rendez-vous avec un conseiller",
+          "Meet with a bank adviser",
+          "موعد مع مستشار بنكي",
+          "Cita con un asesor"
+        ]
+      },
+      {
+        "icon": "line:bankcard",
+        "title": [
+          "Comptes et formules",
+          "Accounts and packages",
+          "الحسابات والباقات",
+          "Cuentas y paquetes"
+        ],
+        "detail": [
+          "Offres du réseau : comptes et épargne",
+          "Network products: accounts and savings",
+          "عروض الشبكة: حسابات وادخار",
+          "Ofertas de la red: cuentas y ahorro"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Opérations bancaires",
+          "Banking operations",
+          "العمليات البنكية",
+          "Operaciones bancarias"
+        ],
+        "detail": [
+          "Réseau : virements, chéquiers, suivi des crédits",
+          "Network: transfers, cheque books and loan tracking",
+          "الشبكة: تحويلات ودفاتر شيكات وتتبع القروض",
+          "Red: transferencias, talonarios y seguimiento de créditos"
+        ]
+      },
+      {
+        "icon": "line:mobile",
+        "title": [
+          "Banque à distance",
+          "Online and mobile banking",
+          "الخدمات البنكية عن بعد",
+          "Banca a distancia"
+        ],
+        "detail": [
+          "Application MyCDM et banque en ligne",
+          "MyCDM app and online banking",
+          "تطبيق MyCDM والبنك الإلكتروني",
+          "Aplicación MyCDM y banca en línea"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "credit-agricole-mansour-dahbi": {
+    "name": "Crédit Agricole Mansour Dahbi",
+    "link": "https://www.creditagricole.ma/fr/trouvez-une-agence",
+    "sources": [
+      "https://www.creditagricole.ma/fr/trouvez-une-agence",
+      "https://www.creditagricole.ma/sites/default/files/2025-11/Livret%20Re%CC%81seau%20CAM%202025%20VF.pdf#page=8",
+      "https://www.creditagricole.ma/fr/particulier/gestion-de-vos-comptes",
+      "https://www.creditagricole.ma/fr/particulier/choix-de-votre-carte-monetique",
+      "https://www.creditagricole.ma/fr/particulier/financement-de-vos-projets",
+      "https://www.creditagricole.ma/fr/particulier"
+    ],
+    "rows": [
+      {
+        "icon": "line:bankcard",
+        "title": [
+          "Comptes courants et épargne",
+          "Current and savings accounts",
+          "الحسابات الجارية والادخار",
+          "Cuentas corrientes y ahorro"
+        ],
+        "detail": [
+          "Offres du réseau CAM",
+          "CAM network products",
+          "عروض شبكة القرض الفلاحي",
+          "Ofertas de la red CAM"
+        ]
+      },
+      {
+        "icon": "line:bankcard",
+        "title": [
+          "Cartes bancaires",
+          "Bank cards",
+          "البطاقات البنكية",
+          "Tarjetas bancarias"
+        ],
+        "detail": [
+          "Gammes de cartes du réseau",
+          "Network card ranges",
+          "أنواع البطاقات لدى الشبكة",
+          "Gamas de tarjetas de la red"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Financement",
+          "Financing",
+          "التمويل",
+          "Financiación"
+        ],
+        "detail": [
+          "Produits du réseau ; conditions selon dossier",
+          "Network products; terms depend on application",
+          "منتجات الشبكة؛ الشروط حسب الملف",
+          "Productos de la red; condiciones según solicitud"
+        ]
+      },
+      {
+        "icon": "line:mobile",
+        "title": [
+          "Banque digitale",
+          "Digital banking",
+          "الخدمات البنكية الرقمية",
+          "Banca digital"
+        ],
+        "detail": [
+          "Bank-E, consultation et opérations à distance",
+          "Bank-E for remote account access and transactions",
+          "Bank-E للاطلاع على الحساب والعمليات عن بعد",
+          "Bank-E para consultar cuentas y operar a distancia"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "gainz-express": {
+    "name": "Gainz Express",
+    "link": "https://www.gainzexpress.ma/",
+    "sources": [
+      "https://www.gainzexpress.ma/"
+    ],
+    "rows": [
+      {
+        "icon": "line:gym",
+        "title": [
+          "Coaching individuel",
+          "Personal coaching",
+          "تدريب فردي",
+          "Entrenamiento personal"
+        ],
+        "detail": [
+          "Séances privées avec coach",
+          "Private coached sessions",
+          "حصص خاصة مع مدرب",
+          "Sesiones privadas con entrenador"
+        ]
+      },
+      {
+        "icon": "line:family",
+        "title": [
+          "Petits groupes",
+          "Small groups",
+          "مجموعات صغيرة",
+          "Grupos reducidos"
+        ],
+        "detail": [
+          "5 à 6 personnes maximum selon formule",
+          "Up to 5–6 participants depending on session",
+          "5 إلى 6 مشاركين كحد أقصى حسب الصيغة",
+          "Hasta 5–6 participantes según sesión"
+        ]
+      },
+      {
+        "icon": "line:ems",
+        "title": [
+          "EMS VisionBody",
+          "VisionBody EMS",
+          "التحفيز العضلي VisionBody",
+          "EMS VisionBody"
+        ],
+        "detail": [
+          "Électrostimulation musculaire encadrée",
+          "Supervised electrical muscle stimulation",
+          "تحفيز عضلي كهربائي تحت إشراف",
+          "Electroestimulación muscular supervisada"
+        ]
+      },
+      {
+        "icon": "line:gym",
+        "title": [
+          "HYROX",
+          "HYROX",
+          "هايروكس",
+          "HYROX"
+        ],
+        "detail": [
+          "Entraînement fitness et endurance",
+          "Fitness and endurance training",
+          "تدريب اللياقة والتحمل",
+          "Entrenamiento físico y resistencia"
+        ]
+      },
+      {
+        "icon": "line:kettlebell",
+        "title": [
+          "Cross-training",
+          "Cross-training",
+          "تدريب متنوع",
+          "Cross-training"
+        ],
+        "detail": [
+          "Renforcement et entraînement fonctionnel",
+          "Strength and functional training",
+          "تقوية وتدريب وظيفي",
+          "Fuerza y entrenamiento funcional"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "birkenstock-carre-eden": {
+    "name": "Birkenstock Carré Eden",
+    "link": "https://carreedenshoppingcenter.ma/birkenstock/",
+    "sources": [
+      "https://carreedenshoppingcenter.ma/birkenstock/",
+      "https://www.birkenstock.com/us/styles/arizona/",
+      "https://www.birkenstock.com/us/styles/boston/"
+    ],
+    "rows": [
+      {
+        "icon": "line:sandal",
+        "title": [
+          "Sandales",
+          "Sandals",
+          "صنادل",
+          "Sandalias"
+        ],
+        "detail": [
+          "Arizona à deux brides, modèle de la marque",
+          "Arizona two-strap, brand collection example",
+          "أريزونا بحزامين، مثال من تشكيلة العلامة",
+          "Arizona de dos correas, modelo de la marca"
+        ]
+      },
+      {
+        "icon": "line:shoe-flat",
+        "title": [
+          "Chaussures fermées",
+          "Closed shoes",
+          "أحذية مغلقة",
+          "Calzado cerrado"
+        ],
+        "detail": [
+          "Sabots Boston, modèle de la marque",
+          "Boston clogs, brand collection example",
+          "قباقيب بوسطن، مثال من تشكيلة العلامة",
+          "Zuecos Boston, modelo de la marca"
+        ]
+      },
+      {
+        "icon": "line:family",
+        "title": [
+          "Femmes, hommes et enfants",
+          "Women, men and children",
+          "نساء ورجال وأطفال",
+          "Mujeres, hombres y niños"
+        ],
+        "detail": [
+          "Choisir la pointure et vérifier le modèle en boutique",
+          "Choose size and check the model in store",
+          "اختر المقاس وتحقق من الموديل في المتجر",
+          "Elige la talla y consulta el modelo en tienda"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "gant-carre-eden": {
+    "name": "GANT Carré Eden",
+    "link": "https://safari.ma/",
+    "sources": [
+      "https://safari.ma/",
+      "https://carreedenshoppingcenter.ma/gant/",
+      "https://safari.ma/stores",
+      "https://gant.com/c/clothing"
+    ],
+    "rows": [
+      {
+        "icon": "line:clothes",
+        "title": [
+          "Chemises et polos",
+          "Shirts and polos",
+          "قمصان وبولو",
+          "Camisas y polos"
+        ],
+        "detail": [
+          "Oxford, polos et t-shirts",
+          "Oxford shirts, polos and T-shirts",
+          "قمصان أكسفورد وبولو وتيشرتات",
+          "Camisas Oxford, polos y camisetas"
+        ]
+      },
+      {
+        "icon": "line:knit",
+        "title": [
+          "Mailles et sweats",
+          "Knitwear and sweatshirts",
+          "ملابس محاكة وسويت شيرت",
+          "Punto y sudaderas"
+        ],
+        "detail": [
+          "Pulls, gilets et sweats",
+          "Sweaters, cardigans and sweatshirts",
+          "كنزات وسترات وسويت شيرتات",
+          "Jerséis, cárdigans y sudaderas"
+        ]
+      },
+      {
+        "icon": "line:denim",
+        "title": [
+          "Pantalons et jeans",
+          "Trousers and jeans",
+          "سراويل وجينز",
+          "Pantalones y vaqueros"
+        ],
+        "detail": [
+          "Denim et pantalons décontractés",
+          "Denim and casual trousers",
+          "جينز وسراويل كاجوال",
+          "Denim y pantalones informales"
+        ]
+      },
+      {
+        "icon": "line:coat",
+        "title": [
+          "Vestes et manteaux",
+          "Jackets and coats",
+          "سترات ومعاطف",
+          "Chaquetas y abrigos"
+        ],
+        "detail": [
+          "Collections de saison",
+          "Seasonal collections",
+          "تشكيلات موسمية",
+          "Colecciones de temporada"
+        ]
+      },
+      {
+        "icon": "line:shoe-flat",
+        "title": [
+          "Chaussures et accessoires",
+          "Shoes and accessories",
+          "أحذية وإكسسوارات",
+          "Calzado y accesorios"
+        ],
+        "detail": [
+          "Collection de la marque, selon disponibilité",
+          "Brand collection, subject to availability",
+          "تشكيلة العلامة حسب التوفر",
+          "Colección de la marca, según disponibilidad"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-02"
+  },
+  "la-dragee-dor-marrakech": {
+    "name": "La Dragée d’Or Marrakech",
+    "link": "https://ladrageedor.com/acheter/",
+    "sources": [
+      "https://ladrageedor.com/acheter/",
+      "https://ladrageedor.com/nos-boutiques/"
+    ],
+    "rows": [
+      {
+        "icon": "line:praline",
+        "title": [
+          "Pralinés",
+          "Pralines",
+          "براليني",
+          "Pralinés"
+        ],
+        "detail": [
+          "Praliné traditionnel, feuilletine",
+          "Traditional praline, feuilletine",
+          "براليني تقليدي وفويتين",
+          "Praliné tradicional y feuilletine"
+        ]
+      },
+      {
+        "icon": "line:chocolate",
+        "title": [
+          "Ganaches et tablettes",
+          "Ganaches and chocolate bars",
+          "غاناش وألواح شوكولاتة",
+          "Ganaches y tabletas"
+        ],
+        "detail": [
+          "Ganaches d’origine, tablettes de chocolat",
+          "Origin ganaches and chocolate bars",
+          "غاناش من مناشئ مختلفة وألواح شوكولاتة",
+          "Ganaches de origen y tabletas de chocolate"
+        ]
+      },
+      {
+        "icon": "line:candy",
+        "title": [
+          "Caramels",
+          "Caramels",
+          "كراميل",
+          "Caramelos"
+        ],
+        "detail": [
+          "Caramel au beurre salé",
+          "Salted-butter caramel",
+          "كراميل بالزبدة المملحة",
+          "Caramelo de mantequilla salada"
+        ]
+      },
+      {
+        "icon": "line:wafer",
+        "title": [
+          "Spécialités gourmandes",
+          "Chocolate specialties",
+          "حلويات شوكولاتة",
+          "Especialidades de chocolate"
+        ],
+        "detail": [
+          "Cigares en crêpe dentelle, florentins, mendiants",
+          "Lace-crepe rolls, florentines, mendiants",
+          "لفائف كريب رقيقة وفلورنتين ومنديان",
+          "Cigarros de crêpe dentelle, florentinos y mendiants"
+        ]
+      },
+      {
+        "icon": "line:gift",
+        "title": [
+          "Coffrets chocolat",
+          "Chocolate gift boxes",
+          "علب شوكولاتة للهدايا",
+          "Cajas de regalo de chocolate"
+        ],
+        "detail": [
+          "Assortiments pour offrir",
+          "Assorted chocolate gifts",
+          "تشكيلات للهدايا",
+          "Surtidos para regalo"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-02"
   }
 }

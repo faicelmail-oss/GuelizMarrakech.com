@@ -300,8 +300,8 @@ for j in range(4):
    s=mavenue_location_content.enrich(s,d,j)
   s=render_restaurant_illustrated(s,d,j,mavenue_location_content)
   s=render_verified_service_offerings(s,d,j,mavenue_location_content)
-  # This legacy profile is not in the raw-profile rebuild set; refresh only its verified hotel facts.
-  if d['slug']=='hotel-meriem':s=refresh_hotel_amenities(s,d['slug'],j)
+  # Refresh the independently reviewed hotel facts on these exact canonical profiles.
+  if d['slug'] in {'hotel-meriem','hotel-el-andalous-lounge-spa','hotel-oudaya-spa','le-meridien-nfis-marrakech'}:s=refresh_hotel_amenities(s,d['slug'],j)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.

@@ -16,6 +16,17 @@ CATALOG=('Catalogue de la marque','Brand catalogue','كتالوج العلامة
 # Use the same stroke/fill hierarchy as the existing hotel facts where no direct
 # matching filled M Avenue symbol exists.
 LINE={
+ 'ems':'<path d="M12 2 6 13h5l-1 9 8-12h-5l1-8z"/>',
+ 'kettlebell':'<path d="M8 10V7a4 4 0 0 1 8 0v3M5 10c-2 2-2 5-1 8 1 3 4 4 8 4s7-1 8-4c1-3 1-6-1-8z"/>',
+ 'sandal':'<path d="M3 16c5-1 7-5 10-9l7 7 1 5H3zM8 12l6 4m-3-7 6 5M3 19h18"/>',
+ 'knit':'<path d="m8 3 4 3 4-3 6 6-4 4-2-2v10H8V11l-2 2-4-4zM10 15l4 4m0-4-4 4"/>',
+ 'coat':'<path d="m8 3 4 3 4-3 6 6-4 4-2-2v10H8V11l-2 2-4-4zM12 6v15m-4-18 4 7 4-7"/>',
+ 'praline':'<rect x="3" y="6" width="8" height="8" rx="3"/><rect x="13" y="10" width="8" height="8" rx="3"/><path d="m6 9 2 2m8 3 2 2"/>',
+ 'chocolate':'<rect x="4" y="2" width="16" height="20" rx="1"/><path d="M12 2v20M4 8h16M4 15h16"/>',
+ 'candy':'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="m7 9-5-3v12l5-3m10-6 5-3v12l-5-3"/>',
+ 'wafer':'<path d="m5 17 10-12 5 4-10 12zM7 15l5 4m-2-7 5 4m-2-7 5 4"/>',
+ 'bankcard':'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 9h20M6 15h5"/>',
+ 'mobile':'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 5h4m-3 14h2"/>',
  'razor':'<path d="M5 3h14v5H5zM10 8v3l-2 2v8h8v-8l-2-2V8M7 5h10"/>',
  'hairdryer':'<path d="M3 7h12l5 3v5H8L3 12zM9 15l2 6h4l-1-6M20 10h2v5h-2"/>',
  'washer':'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 7h16M7 4h3m5 0h2"/><circle cx="12" cy="14" r="5"/><path d="M7.5 14q2-2 4.5 0t4.5 0"/>',
