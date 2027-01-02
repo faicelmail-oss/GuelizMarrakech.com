@@ -16,6 +16,15 @@ CATALOG=('Catalogue de la marque','Brand catalogue','كتالوج العلامة
 # Use the same stroke/fill hierarchy as the existing hotel facts where no direct
 # matching filled M Avenue symbol exists.
 LINE={
+ 'razor':'<path d="M5 3h14v5H5zM10 8v3l-2 2v8h8v-8l-2-2V8M7 5h10"/>',
+ 'hairdryer':'<path d="M3 7h12l5 3v5H8L3 12zM9 15l2 6h4l-1-6M20 10h2v5h-2"/>',
+ 'washer':'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 7h16M7 4h3m5 0h2"/><circle cx="12" cy="14" r="5"/><path d="M7.5 14q2-2 4.5 0t4.5 0"/>',
+ 'dryer':'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 7h16M7 4h3m5 0h2"/><circle cx="12" cy="14" r="5"/><path d="M10 18c-2-3 3-4 0-7m4 7c-2-3 3-4 0-7"/>',
+ 'blood':'<path d="M12 2C8 8 4 11 4 16a8 8 0 0 0 16 0c0-5-4-8-8-14zM8 16a4 4 0 0 0 4 4"/>',
+ 'testtube':'<path d="M9 3h6m-5 0v11l-4 5a2 2 0 0 0 2 3h8a2 2 0 0 0 2-3l-4-5V3M8 17h8"/>',
+ 'specimen':'<rect x="5" y="5" width="14" height="16" rx="2"/><path d="M4 3h16v3H4zM8 11h8m-8 4h6"/>',
+ 'breath':'<path d="M11 4v8h2V4M11 10C7 8 3 12 3 18c0 3 5 4 8 1v-5m2-4c4-2 8 2 8 8 0 3-5 4-8 1v-5"/>',
+ 'home':'<path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-7h4v7"/>',
  'hammam':'<path d="M3 15h18v2a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4zM7 12c-3-3 3-4 0-7m5 7c-3-3 3-4 0-7m5 7c-3-3 3-4 0-7"/>',
  'massage':'<path d="M3 14h18v4H3zM5 18v3m14-3v3M5 14V9h5m5 5v-2a3 3 0 0 0-3-3h-2"/><circle cx="7" cy="7" r="2"/>',
  'face':'<path d="M6 9c0-6 12-6 12 0v5c0 4-3 7-6 7s-6-3-6-7zM8 11h2m4 0h2m-5 5h2M4 5l1-2m15 2-1-2"/>',

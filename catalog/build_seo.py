@@ -23,6 +23,7 @@ prepare_current_rooftop(ROOT)
 from locales import T,ADVICE
 from decision_data import D as DECISIONS, EXTRA_FEATURES, meal_codes, meal_filter, meal_section, service_section, related_section, structured
 from profile_offerings import DATA as OFFERINGS, section as offering_section, schema as offering_schema
+from profile_hotel_info import decorate as refresh_hotel_amenities
 from retail_profiles import schema as retail_schema, enrich as enrich_retail_profile
 from editorial_profile import enrich as enrich_editorial_profile
 from restaurant_dining_details import has as has_dining_details, render as render_dining_details, apply_schema as dining_schema
@@ -299,6 +300,8 @@ for j in range(4):
    s=mavenue_location_content.enrich(s,d,j)
   s=render_restaurant_illustrated(s,d,j,mavenue_location_content)
   s=render_verified_service_offerings(s,d,j,mavenue_location_content)
+  # This legacy profile is not in the raw-profile rebuild set; refresh only its verified hotel facts.
+  if d['slug']=='hotel-meriem':s=refresh_hotel_amenities(s,d['slug'],j)
   write(u,s)
   # Google treats a zero-second HTML refresh as a permanent redirect signal;
   # keep one destination link and self-explanatory canonical, never a duplicate page.

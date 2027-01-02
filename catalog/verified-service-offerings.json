@@ -902,5 +902,415 @@
     ],
     "catalogue": true,
     "reviewed": "2027-01-01"
+  },
+  "nouamane-barbershop-gueliz": {
+    "name": "Nouamane Barbershop Guéliz",
+    "link": "https://barbershopgueliz.com/",
+    "sources": [
+      "https://barbershopgueliz.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:hair",
+        "title": [
+          "Coupes hommes",
+          "Men’s haircuts",
+          "قصات رجالية",
+          "Cortes masculinos"
+        ],
+        "detail": [
+          "Classique, ciseaux, dégradé",
+          "Classic, scissor cuts, fades",
+          "كلاسيكي، بالمقص، تدرج",
+          "Clásico, tijera, degradado"
+        ]
+      },
+      {
+        "icon": "line:razor",
+        "title": [
+          "Barbe et rasage",
+          "Beard and shaving",
+          "اللحية والحلاقة",
+          "Barba y afeitado"
+        ],
+        "detail": [
+          "Taille de barbe et rasage traditionnel",
+          "Beard trim and traditional shaving",
+          "تهذيب اللحية وحلاقة تقليدية",
+          "Recorte de barba y afeitado tradicional"
+        ]
+      },
+      {
+        "icon": "line:face",
+        "title": [
+          "Soins du visage",
+          "Facials",
+          "العناية بالوجه",
+          "Tratamientos faciales"
+        ],
+        "detail": [
+          "Vapeur, masque, exfoliation",
+          "Steam, mask, exfoliation",
+          "بخار، ماسك، تقشير",
+          "Vapor, mascarilla, exfoliación"
+        ]
+      },
+      {
+        "icon": "line:hairdryer",
+        "title": [
+          "Coiffage",
+          "Hair styling",
+          "تصفيف الشعر",
+          "Peinado"
+        ],
+        "detail": [
+          "Brushing et lissage",
+          "Blow-drying and straightening",
+          "تجفيف وتنعيم الشعر",
+          "Secado y alisado"
+        ]
+      },
+      {
+        "icon": "line:bottle",
+        "title": [
+          "Soins capillaires",
+          "Hair treatments",
+          "علاجات الشعر",
+          "Tratamientos capilares"
+        ],
+        "detail": [
+          "Kératine et protéines",
+          "Keratin and protein treatments",
+          "كيراتين وبروتين",
+          "Queratina y proteínas"
+        ]
+      },
+      {
+        "icon": "line:cosmetics",
+        "title": [
+          "Coloration",
+          "Coloring",
+          "صباغة",
+          "Coloración"
+        ],
+        "detail": [
+          "Cheveux et barbe",
+          "Hair and beard",
+          "الشعر واللحية",
+          "Cabello y barba"
+        ]
+      }
+    ]
+  },
+  "the-white-factory-moulay-rachid": {
+    "name": "The White Factory Moulay Rachid",
+    "link": "https://the-white-factory.com/",
+    "sources": [
+      "https://the-white-factory.com/",
+      "https://the-white-factory.com/about/"
+    ],
+    "rows": [
+      {
+        "icon": "line:washer",
+        "title": [
+          "Lavage libre-service",
+          "Self-service washing",
+          "غسيل ذاتي",
+          "Lavado autoservicio"
+        ],
+        "detail": [
+          "Machines industrielles, 24h/24",
+          "Industrial machines, 24 hours",
+          "غسالات صناعية على مدار الساعة",
+          "Máquinas industriales, 24 horas"
+        ]
+      },
+      {
+        "icon": "line:dryer",
+        "title": [
+          "Séchage libre-service",
+          "Self-service drying",
+          "تجفيف ذاتي",
+          "Secado autoservicio"
+        ],
+        "detail": [
+          "Sèche-linge industriels, 24h/24",
+          "Industrial dryers, 24 hours",
+          "مجففات صناعية على مدار الساعة",
+          "Secadoras industriales, 24 horas"
+        ]
+      },
+      {
+        "icon": "line:clothes",
+        "title": [
+          "Blanchisserie",
+          "Laundry service",
+          "خدمة غسل الملابس",
+          "Servicio de lavandería"
+        ],
+        "detail": [
+          "Lavage, séchage, pliage et repassage via le réseau",
+          "Wash, dry, fold and iron through the network",
+          "غسل وتجفيف وطي وكي عبر الشبكة",
+          "Lavado, secado, doblado y planchado por la red"
+        ]
+      },
+      {
+        "icon": "line:van",
+        "title": [
+          "Collecte et livraison",
+          "Pickup and delivery",
+          "استلام وتوصيل",
+          "Recogida y entrega"
+        ],
+        "detail": [
+          "À domicile, service du réseau sur demande",
+          "Home collection through the network by arrangement",
+          "استلام منزلي عبر الشبكة عند الطلب",
+          "Recogida a domicilio por la red bajo pedido"
+        ]
+      }
+    ]
+  },
+  "the-white-factory-abdelkrim-el-khattabi": {
+    "name": "The White Factory Abdelkrim El Khattabi",
+    "link": "https://the-white-factory.com/",
+    "sources": [
+      "https://the-white-factory.com/",
+      "https://the-white-factory.com/about/"
+    ],
+    "rows": [
+      {
+        "icon": "line:washer",
+        "title": [
+          "Lavage libre-service",
+          "Self-service washing",
+          "غسيل ذاتي",
+          "Lavado autoservicio"
+        ],
+        "detail": [
+          "Machines industrielles, 24h/24",
+          "Industrial machines, 24 hours",
+          "غسالات صناعية على مدار الساعة",
+          "Máquinas industriales, 24 horas"
+        ]
+      },
+      {
+        "icon": "line:dryer",
+        "title": [
+          "Séchage libre-service",
+          "Self-service drying",
+          "تجفيف ذاتي",
+          "Secado autoservicio"
+        ],
+        "detail": [
+          "Sèche-linge industriels, 24h/24",
+          "Industrial dryers, 24 hours",
+          "مجففات صناعية على مدار الساعة",
+          "Secadoras industriales, 24 horas"
+        ]
+      },
+      {
+        "icon": "line:clothes",
+        "title": [
+          "Blanchisserie",
+          "Laundry service",
+          "خدمة غسل الملابس",
+          "Servicio de lavandería"
+        ],
+        "detail": [
+          "Lavage, séchage, pliage et repassage via le réseau",
+          "Wash, dry, fold and iron through the network",
+          "غسل وتجفيف وطي وكي عبر الشبكة",
+          "Lavado, secado, doblado y planchado por la red"
+        ]
+      },
+      {
+        "icon": "line:van",
+        "title": [
+          "Collecte et livraison",
+          "Pickup and delivery",
+          "استلام وتوصيل",
+          "Recogida y entrega"
+        ],
+        "detail": [
+          "À domicile, service du réseau sur demande",
+          "Home collection through the network by arrangement",
+          "استلام منزلي عبر الشبكة عند الطلب",
+          "Recogida a domicilio por la red bajo pedido"
+        ]
+      }
+    ]
+  },
+  "laboratoire-yacoub-el-mansour": {
+    "name": "Laboratoire Yacoub El Mansour",
+    "link": "https://www.laboyacoubmansour.com/services/",
+    "sources": [
+      "https://www.laboyacoubmansour.com/services/",
+      "https://www.laboyacoubmansour.com/",
+      "https://resultatyacoubmansour.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:blood",
+        "title": [
+          "Analyses sanguines",
+          "Blood tests",
+          "تحاليل الدم",
+          "Análisis de sangre"
+        ],
+        "detail": [
+          "NFS, bilans rénaux, hépatiques et thyroïdiens",
+          "CBC, kidney, liver and thyroid panels",
+          "تعداد الدم ووظائف الكلى والكبد والغدة الدرقية",
+          "Hemograma, perfiles renales, hepáticos y tiroideos"
+        ]
+      },
+      {
+        "icon": "line:testtube",
+        "title": [
+          "Analyses spécifiques",
+          "Specialized testing",
+          "تحاليل خاصة",
+          "Pruebas específicas"
+        ],
+        "detail": [
+          "Glycémie, bilan lipidique, dosages hormonaux",
+          "Blood glucose, lipid and hormone tests",
+          "سكر الدم والدهون والهرمونات",
+          "Glucemia, perfil lipídico y hormonas"
+        ]
+      },
+      {
+        "icon": "line:specimen",
+        "title": [
+          "Prélèvements urinaires",
+          "Urine samples",
+          "عينات البول",
+          "Muestras de orina"
+        ],
+        "detail": [
+          "ECBU (culture urinaire)",
+          "Urine culture",
+          "زرع البول",
+          "Urocultivo"
+        ]
+      },
+      {
+        "icon": "line:breath",
+        "title": [
+          "Autres examens",
+          "Other tests",
+          "فحوصات أخرى",
+          "Otras pruebas"
+        ],
+        "detail": [
+          "Test respiratoire H. pylori, spermogramme",
+          "H. pylori breath test, semen analysis",
+          "اختبار تنفس لجرثومة المعدة وتحليل السائل المنوي",
+          "Prueba de aliento H. pylori y seminograma"
+        ]
+      },
+      {
+        "icon": "line:home",
+        "title": [
+          "Prélèvement à domicile",
+          "Home sample collection",
+          "أخذ عينات في المنزل",
+          "Extracción a domicilio"
+        ],
+        "detail": [
+          "Sur demande, selon l’analyse et l’adresse",
+          "By arrangement, depending on test and address",
+          "عند الطلب حسب نوع التحليل والعنوان",
+          "Bajo petición según prueba y dirección"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Résultats",
+          "Results",
+          "النتائج",
+          "Resultados"
+        ],
+        "detail": [
+          "Retrait, e-mail ou portail sécurisé",
+          "Pickup, email or secure portal",
+          "استلام أو بريد إلكتروني أو بوابة آمنة",
+          "Recogida, correo electrónico o portal seguro"
+        ]
+      }
+    ]
+  },
+  "europcar-marrakech-gueliz": {
+    "name": "Europcar Marrakech Guéliz",
+    "link": "https://europcar.ma/agence/RAKC01",
+    "sources": [
+      "https://europcar.ma/agence/RAKC01",
+      "https://www.europcar.com/en-us/places/car-rental-morocco/marrakech/marrakech"
+    ],
+    "rows": [
+      {
+        "icon": "cars",
+        "title": [
+          "Voitures citadines",
+          "City cars",
+          "سيارات المدينة",
+          "Coches urbanos"
+        ],
+        "detail": [
+          "Catégories selon disponibilité",
+          "Groups subject to availability",
+          "الفئات حسب التوفر",
+          "Categorías según disponibilidad"
+        ]
+      },
+      {
+        "icon": "line:van",
+        "title": [
+          "Véhicules utilitaires",
+          "Vans",
+          "سيارات نفعية",
+          "Furgonetas"
+        ],
+        "detail": [
+          "Vérifier gabarit et disponibilité à Marrakech",
+          "Check size and availability in Marrakech",
+          "تحقق من الحجم والتوفر بمراكش",
+          "Consulta tamaño y disponibilidad en Marrakech"
+        ]
+      },
+      {
+        "icon": "line:clock",
+        "title": [
+          "Durées de location",
+          "Rental periods",
+          "مدد الكراء",
+          "Periodos de alquiler"
+        ],
+        "detail": [
+          "Choisir les dates et heures de retrait et de retour",
+          "Choose pickup and return dates and times",
+          "اختر تواريخ وساعات الاستلام والإرجاع",
+          "Elige fechas y horas de recogida y devolución"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Documents de location",
+          "Rental documents",
+          "وثائق الكراء",
+          "Documentación de alquiler"
+        ],
+        "detail": [
+          "Permis valide, pièce d’identité, carte bancaire ; conditions de réservation",
+          "Valid driver’s license, ID and payment card; booking terms apply",
+          "رخصة سارية وبطاقة هوية وبطاقة مصرفية؛ شروط الحجز",
+          "Permiso válido, identificación y tarjeta bancaria; condiciones de reserva"
+        ]
+      }
+    ]
   }
 }

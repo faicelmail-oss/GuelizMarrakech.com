@@ -5474,6 +5474,900 @@
           ]
         }
       ]
+    },
+    "four-seasons-resort-marrakech": {
+      "kind": "hotel",
+      "url": "https://www.fourseasons.com/marrakech/accommodations/",
+      "sources": [
+        "https://www.fourseasons.com/marrakech/accommodations/",
+        "https://www.fourseasons.com/fr/marrakech/accommodations/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre supérieure avec patio jardin",
+            "Superior Garden Patio Room",
+            "غرفة سوبيريور بفناء حديقة",
+            "Habitación superior con patio ajardinado"
+          ],
+          "m2": 42,
+          "beds": [
+            "Lit king-size ou 2 lits simples",
+            "King bed or 2 twin beds",
+            "سرير كينغ أو سريران منفردان",
+            "Cama king size o 2 camas individuales"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 1 enfant",
+            "3 adults or 2 adults and 1 child",
+            "3 بالغين أو 2 بالغين و1 طفل",
+            "3 adultos o 2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre Deluxe vue jardin",
+            "Deluxe Garden-View Room",
+            "غرفة ديلوكس بإطلالة على الحديقة",
+            "Habitación Deluxe vista al jardín"
+          ],
+          "m2": 42,
+          "beds": [
+            "Lit king-size ou 2 lits simples",
+            "King bed or 2 twin beds",
+            "سرير كينغ أو سريران منفردان",
+            "Cama king size o 2 camas individuales"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 1 enfant",
+            "3 adults or 2 adults and 1 child",
+            "3 بالغين أو 2 بالغين و1 طفل",
+            "3 adultos o 2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre Premier étage supérieur vue jardin",
+            "Premier Upper Garden-View Room",
+            "غرفة بريميير علوية بإطلالة على الحديقة",
+            "Habitación Premier superior vista al jardín"
+          ],
+          "m2": 42,
+          "beds": [
+            "Lit king-size ou 2 lits simples",
+            "King bed or 2 twin beds",
+            "سرير كينغ أو سريران منفردان",
+            "Cama king size o 2 camas individuales"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 1 enfant",
+            "3 adults or 2 adults and 1 child",
+            "3 بالغين أو 2 بالغين و1 طفل",
+            "3 adultos o 2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre terrasse vue piscine",
+            "Pool-View Terrace Room",
+            "غرفة بشرفة مطلة على المسبح",
+            "Habitación con terraza vista piscina"
+          ],
+          "m2": 42,
+          "beds": [
+            "Lit king-size",
+            "King bed",
+            "سرير كينغ",
+            "Cama king size"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 1 enfant",
+            "3 adults or 2 adults and 1 child",
+            "3 بالغين أو 2 بالغين و1 طفل",
+            "3 adultos o 2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre pavillon à l’étage",
+            "Upper Pavilion Room",
+            "غرفة بجناح علوي",
+            "Habitación de pabellón en planta alta"
+          ],
+          "m2": 50,
+          "beds": [
+            "Lit king-size ou 2 lits simples",
+            "King bed or 2 twin beds",
+            "سرير كينغ أو سريران منفردان",
+            "Cama king size o 2 camas individuales"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 1 enfant",
+            "3 adults or 2 adults and 1 child",
+            "3 بالغين أو 2 بالغين و1 طفل",
+            "3 adultos o 2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Chambre pavillon avec patio",
+            "Pavilion Patio Room",
+            "غرفة بجناح مع فناء",
+            "Habitación de pabellón con patio"
+          ],
+          "m2": 50,
+          "beds": [
+            "Lit king-size ou 2 lits simples",
+            "King bed or 2 twin beds",
+            "سرير كينغ أو سريران منفردان",
+            "Cama king size o 2 camas individuales"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 1 enfant",
+            "3 adults or 2 adults and 1 child",
+            "3 بالغين أو 2 بالغين و1 طفل",
+            "3 adultos o 2 adultos y 1 niño"
+          ]
+        },
+        {
+          "name": [
+            "Suite terrasse vue jardin",
+            "Garden-View Terrace Suite",
+            "جناح بشرفة مطلة على الحديقة",
+            "Suite con terraza vista jardín"
+          ],
+          "m2": 56,
+          "beds": [
+            "Lit king-size et canapé-lit",
+            "King bed and sofa bed",
+            "سرير كينغ وأريكة تخت",
+            "Cama king size y sofá cama"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 2 enfants",
+            "3 adults or 2 adults and 2 children",
+            "3 بالغين أو 2 بالغين و2 أطفال",
+            "3 adultos o 2 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Suite terrasse vue piscine",
+            "Pool-View Terrace Suite",
+            "جناح بشرفة مطلة على المسبح",
+            "Suite terraza vista piscina"
+          ],
+          "m2": 72,
+          "beds": [
+            "Lit king-size, canapé-lit et lit d’appoint",
+            "King bed, sofa bed and rollaway",
+            "سرير كينغ وأريكة تخت وسرير إضافي",
+            "Cama king size, sofá cama y supletoria"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 2 enfants",
+            "3 adults or 2 adults and 2 children",
+            "3 بالغين أو 2 بالغين و2 أطفال",
+            "3 adultos o 2 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Suite panoramique Menara, 1 chambre",
+            "Panoramic One-Bedroom Menara Suite",
+            "جناح المنارة بانورامي بغرفة نوم",
+            "Suite panorámica Menara de un dormitorio"
+          ],
+          "m2": 77,
+          "beds": [
+            "Lit king-size, canapé-lit et lit d’appoint",
+            "King bed, sofa bed and rollaway",
+            "سرير كينغ وأريكة تخت وسرير إضافي",
+            "Cama king size, sofá cama y supletoria"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 2 enfants",
+            "3 adults or 2 adults and 2 children",
+            "3 بالغين أو 2 بالغين و2 أطفال",
+            "3 adultos o 2 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Suite panoramique Atlas, 1 chambre",
+            "Panoramic One-Bedroom Atlas Suite",
+            "جناح الأطلس بانورامي بغرفة نوم",
+            "Suite panorámica Atlas de un dormitorio"
+          ],
+          "m2": 116,
+          "beds": [
+            "Lit king-size, canapé-lit et lit d’appoint",
+            "King bed, sofa bed and rollaway",
+            "سرير كينغ وأريكة تخت وسرير إضافي",
+            "Cama king size, sofá cama y supletoria"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 2 enfants",
+            "3 adults or 2 adults and 2 children",
+            "3 بالغين أو 2 بالغين و2 أطفال",
+            "3 adultos o 2 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Suite patio avec piscine privée",
+            "Patio Suite with Private Pool",
+            "جناح بفناء ومسبح خاص",
+            "Suite patio con piscina privada"
+          ],
+          "m2": 70,
+          "beds": [
+            "Lit king-size, canapé-lit et lit d’appoint",
+            "King bed, sofa bed and rollaway",
+            "سرير كينغ وأريكة تخت وسرير إضافي",
+            "Cama king size, sofá cama y supletoria"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 2 enfants",
+            "3 adults or 2 adults and 2 children",
+            "3 بالغين أو 2 بالغين و2 أطفال",
+            "3 adultos o 2 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Suite Premier patio avec piscine privée",
+            "Premier Patio Suite with Private Pool",
+            "جناح بريميير بفناء ومسبح خاص",
+            "Suite Premier patio con piscina privada"
+          ],
+          "m2": 80,
+          "beds": [
+            "Lit king-size, canapé-lit ou lit d’appoint",
+            "King bed, sofa bed or rollaway",
+            "سرير كينغ وأريكة تخت أو سرير إضافي",
+            "Cama king size y sofá cama o supletoria"
+          ],
+          "detail": [
+            "3 adultes ou 2 adultes et 2 enfants",
+            "3 adults or 2 adults and 2 children",
+            "3 بالغين أو 2 بالغين و2 أطفال",
+            "3 adultos o 2 adultos y 2 niños"
+          ]
+        },
+        {
+          "name": [
+            "Suite présidentielle panoramique, 2 chambres",
+            "Panoramic Two-Bedroom Presidential Suite",
+            "جناح رئاسي بانورامي بغرفتي نوم",
+            "Suite presidencial panorámica de dos dormitorios"
+          ],
+          "m2": 248,
+          "beds": [
+            "Lit king-size et 2 lits doubles",
+            "King bed and 2 double beds",
+            "سرير كينغ وسريران مزدوجان",
+            "Cama king size y 2 camas dobles"
+          ],
+          "detail": [
+            "4 adultes ou 2 adultes et 3 enfants",
+            "4 adults or 2 adults and 3 children",
+            "4 بالغين أو 2 بالغين و3 أطفال",
+            "4 adultos o 2 adultos y 3 niños"
+          ]
+        },
+        {
+          "name": [
+            "Villa royale 4 chambres avec piscine privée",
+            "Four-Bedroom Royal Villa with Private Pool",
+            "فيلا ملكية بأربع غرف ومسبح خاص",
+            "Villa real de cuatro dormitorios con piscina privada"
+          ],
+          "m2": 452,
+          "beds": [
+            "3 lits king-size et 2 lits doubles",
+            "3 king beds and 2 double beds",
+            "3 أسرّة كينغ وسريران مزدوجان",
+            "3 camas king size y 2 camas dobles"
+          ],
+          "detail": [
+            "8 adultes ou 4 adultes et 4 enfants",
+            "8 adults or 4 adults and 4 children",
+            "8 بالغين أو 4 بالغين و4 أطفال",
+            "8 adultos o 4 adultos y 4 niños"
+          ]
+        },
+        {
+          "name": [
+            "Villa 2 chambres avec piscine privée",
+            "Two-Bedroom Villa with Private Pool",
+            "فيلا بغرفتي نوم ومسبح خاص",
+            "Villa de dos dormitorios con piscina privada"
+          ],
+          "m2": 212,
+          "beds": [
+            "Lit king-size et 2 lits doubles",
+            "King bed and 2 double beds",
+            "سرير كينغ وسريران مزدوجان",
+            "Cama king size y 2 camas dobles"
+          ],
+          "detail": [
+            "4 adultes ou 2 adultes et 3 enfants",
+            "4 adults or 2 adults and 3 children",
+            "4 بالغين أو 2 بالغين و3 أطفال",
+            "4 adultos o 2 adultos y 3 niños"
+          ]
+        }
+      ]
+    },
+    "dar-rhizlane": {
+      "kind": "hotel",
+      "url": "https://www.dar-rhizlane.com/hebergement",
+      "sources": [
+        "https://www.dar-rhizlane.com/hebergement",
+        "https://www.dar-rhizlane.com/en/hebergement"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre Sérail",
+            "Serail Room",
+            "غرفة سراي",
+            "Habitación Serail"
+          ],
+          "beds": [
+            "Grand lit double",
+            "Large double bed",
+            "سرير مزدوج كبير",
+            "Cama doble grande"
+          ],
+          "detail": [
+            "Baignoire et douche à l’italienne.",
+            "Bath and walk-in shower.",
+            "حوض استحمام ودش منفصل.",
+            "Bañera y ducha a ras de suelo."
+          ]
+        },
+        {
+          "name": [
+            "Suite Favorite",
+            "Favorite Suite",
+            "جناح فافوريت",
+            "Suite Favorite"
+          ],
+          "beds": [
+            "Lit king-size",
+            "King bed",
+            "سرير كينغ",
+            "Cama king size"
+          ],
+          "detail": [
+            "Salon et chambre séparés.",
+            "Separate bedroom and sitting room.",
+            "غرفة نوم وصالون منفصلان.",
+            "Dormitorio y salón separados."
+          ]
+        },
+        {
+          "name": [
+            "Suite Orient",
+            "Orient Suite",
+            "جناح أورينت",
+            "Suite Orient"
+          ],
+          "detail": [
+            "Vue jardin, coin salon, salle de bains privative.",
+            "Garden view, sitting area and private bathroom.",
+            "إطلالة على الحديقة وركن جلوس وحمام خاص.",
+            "Vista al jardín, sala de estar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Suite Blanche",
+            "Blanche Suite",
+            "الجناح الأبيض",
+            "Suite Blanche"
+          ],
+          "m2": 143,
+          "m2From": true,
+          "beds": [
+            "Lit king-size",
+            "King bed",
+            "سرير كينغ",
+            "Cama king size"
+          ],
+          "detail": [
+            "Jacuzzi privatif, vue jardin et piscine.",
+            "Private hot tub, garden and pool views.",
+            "جاكوزي خاص وإطلالة على الحديقة والمسبح.",
+            "Jacuzzi privado, vistas al jardín y la piscina."
+          ]
+        }
+      ]
+    },
+    "bluesea-le-printemps": {
+      "kind": "hotel",
+      "url": "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/habitaciones/",
+      "sources": [
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/habitaciones/",
+        "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre twin",
+            "Twin room",
+            "غرفة توأم",
+            "Habitación twin"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ],
+          "detail": [
+            "Balcon.",
+            "Balcony.",
+            "شرفة.",
+            "Balcón."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double",
+            "Double room",
+            "غرفة مزدوجة",
+            "Habitación doble"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "beds": [
+            "Lit double ou 2 lits simples",
+            "Double or 2 single beds",
+            "سرير مزدوج أو سريران منفردان",
+            "Cama doble o 2 individuales"
+          ],
+          "detail": [
+            "Balcon.",
+            "Balcony.",
+            "شرفة.",
+            "Balcón."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double vue piscine",
+            "Double Pool View",
+            "غرفة مزدوجة مطلة على المسبح",
+            "Habitación doble vista piscina"
+          ],
+          "m2": 17,
+          "guests": 2,
+          "detail": [
+            "Balcon vue piscine.",
+            "Pool-view balcony.",
+            "شرفة بإطلالة على المسبح.",
+            "Balcón vista piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "m2": 17,
+          "guests": 3,
+          "detail": [
+            "Balcon.",
+            "Balcony.",
+            "شرفة.",
+            "Balcón."
+          ]
+        },
+        {
+          "name": [
+            "Suite Junior",
+            "Junior Suite",
+            "جناح جونيور",
+            "Suite Junior"
+          ],
+          "m2": 25,
+          "guests": 3,
+          "detail": [
+            "Balcon et coin salon séparé.",
+            "Balcony and separate seating area.",
+            "شرفة وركن جلوس منفصل.",
+            "Balcón y zona de estar separada."
+          ]
+        },
+        {
+          "name": [
+            "Suite familiale",
+            "Family Suite",
+            "جناح عائلي",
+            "Suite familiar"
+          ],
+          "m2": 35,
+          "guests": 4,
+          "detail": [
+            "Balcon et espace familial.",
+            "Balcony and family area.",
+            "شرفة ومساحة للعائلة.",
+            "Balcón y zona familiar."
+          ]
+        },
+        {
+          "name": [
+            "Chambre individuelle vue piscine",
+            "Single Pool View",
+            "غرفة فردية مطلة على المسبح",
+            "Habitación individual vista piscina"
+          ],
+          "m2": 17,
+          "guests": 1,
+          "detail": [
+            "Balcon vue piscine.",
+            "Pool-view balcony.",
+            "شرفة بإطلالة على المسبح.",
+            "Balcón vista piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre individuelle",
+            "Single room",
+            "غرفة فردية",
+            "Habitación individual"
+          ],
+          "m2": 17,
+          "guests": 1,
+          "detail": [
+            "Balcon.",
+            "Balcony.",
+            "شرفة.",
+            "Balcón."
+          ]
+        }
+      ]
+    },
+    "hotel-alkabir": {
+      "kind": "hotel",
+      "url": "https://www.alkabirhotel.com/chambres/",
+      "sources": [
+        "https://www.alkabirhotel.com/chambres/",
+        "https://www.alkabirhotel.com/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre individuelle",
+            "Single room",
+            "غرفة فردية",
+            "Habitación individual"
+          ],
+          "m2": 13,
+          "guests": 1
+        },
+        {
+          "name": [
+            "Chambre double",
+            "Double room",
+            "غرفة مزدوجة",
+            "Habitación doble"
+          ],
+          "m2": 20,
+          "guests": 2,
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ]
+        },
+        {
+          "name": [
+            "Chambre twin",
+            "Twin room",
+            "غرفة توأم",
+            "Habitación twin"
+          ],
+          "m2": 20,
+          "guests": 2,
+          "beds": [
+            "2 lits simples",
+            "2 single beds",
+            "سريران منفردان",
+            "2 camas individuales"
+          ],
+          "detail": [
+            "Vue piscine.",
+            "Pool view.",
+            "إطلالة على المسبح.",
+            "Vista a la piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "m2": 35,
+          "guests": 3,
+          "beds": [
+            "3 lits simples",
+            "3 single beds",
+            "3 أسرّة منفردة",
+            "3 camas individuales"
+          ]
+        }
+      ]
+    },
+    "hotel-meriem": {
+      "kind": "hotel",
+      "url": "https://www.hotelmeriem-marrakech.com/chambres.html",
+      "sources": [
+        "https://www.hotelmeriem-marrakech.com/chambres.html",
+        "https://www.hotelmeriem-marrakech.com/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre double standard",
+            "Standard double room",
+            "غرفة مزدوجة ستاندرد",
+            "Habitación doble estándar"
+          ],
+          "m2": 20,
+          "guests": 2,
+          "beds": [
+            "Grand lit double",
+            "Large double bed",
+            "سرير مزدوج كبير",
+            "Cama doble grande"
+          ],
+          "detail": [
+            "Balcon vue jardin.",
+            "Garden-view balcony.",
+            "شرفة تطل على الحديقة.",
+            "Balcón vista jardín."
+          ]
+        },
+        {
+          "name": [
+            "Chambre double supérieure",
+            "Superior double room",
+            "غرفة مزدوجة سوبيريور",
+            "Habitación doble superior"
+          ],
+          "m2": 25,
+          "guests": 2,
+          "beds": [
+            "1 lit double",
+            "1 double bed",
+            "سرير مزدوج",
+            "1 cama doble"
+          ],
+          "detail": [
+            "Balcon vue piscine.",
+            "Pool-view balcony.",
+            "شرفة بإطلالة على المسبح.",
+            "Balcón vista piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre triple",
+            "Triple room",
+            "غرفة ثلاثية",
+            "Habitación triple"
+          ],
+          "guests": 3,
+          "detail": [
+            "Balcon vue piscine.",
+            "Pool-view balcony.",
+            "شرفة بإطلالة على المسبح.",
+            "Balcón vista piscina."
+          ]
+        },
+        {
+          "name": [
+            "Chambre quadruple",
+            "Quad room",
+            "غرفة رباعية",
+            "Habitación cuádruple"
+          ],
+          "m2": 20,
+          "guests": 4,
+          "beds": [
+            "2 lits simples et 1 grand lit double",
+            "2 single beds and 1 large double bed",
+            "سريران منفردان وسرير مزدوج كبير",
+            "2 camas individuales y 1 cama doble grande"
+          ]
+        }
+      ]
+    },
+    "ayasuites": {
+      "kind": "hotel",
+      "url": "https://ayasuites.com/appartements-et-suites/",
+      "sources": [
+        "https://ayasuites.com/appartements-et-suites/",
+        "https://ayasuites.com/",
+        "https://ayasuites.com/offres-speciales/sejours-en-famille/"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Appartement Supérieur",
+            "Superior Apartment",
+            "شقة سوبيريور",
+            "Apartamento superior"
+          ],
+          "detail": [
+            "Deux chambres, salon, douche à l’italienne.",
+            "Two bedrooms, living room and walk-in shower.",
+            "غرفتا نوم وصالون ودش منفصل.",
+            "Dos dormitorios, salón y ducha a ras de suelo."
+          ]
+        },
+        {
+          "name": [
+            "Suite",
+            "Suite",
+            "جناح",
+            "Suite"
+          ],
+          "detail": [
+            "Deux chambres et salon.",
+            "Two bedrooms and living room.",
+            "غرفتا نوم وصالون.",
+            "Dos dormitorios y salón."
+          ]
+        },
+        {
+          "name": [
+            "Appartement familial",
+            "Family Apartment",
+            "شقة عائلية",
+            "Apartamento familiar"
+          ],
+          "detail": [
+            "Plusieurs chambres et salon ; configuration selon logement.",
+            "Multiple bedrooms and living room; layout varies by unit.",
+            "غرف نوم متعددة وصالون؛ التوزيع حسب الشقة.",
+            "Varios dormitorios y salón; distribución según alojamiento."
+          ]
+        },
+        {
+          "name": [
+            "Appartement Deluxe",
+            "Deluxe Apartment",
+            "شقة ديلوكس",
+            "Apartamento Deluxe"
+          ],
+          "detail": [
+            "Deux chambres et salon.",
+            "Two bedrooms and living room.",
+            "غرفتا نوم وصالون.",
+            "Dos dormitorios y salón."
+          ]
+        }
+      ]
+    },
+    "diwane-hotel-spa": {
+      "kind": "hotel",
+      "url": "https://diwane-hotel.com/rooms",
+      "sources": [
+        "https://diwane-hotel.com/rooms",
+        "https://diwane-hotel.com/",
+        "https://diwane-hotel.com/spa"
+      ],
+      "rooms": [
+        {
+          "name": [
+            "Chambre Standard",
+            "Standard room",
+            "غرفة ستاندرد",
+            "Habitación estándar"
+          ],
+          "m2": 25,
+          "detail": [
+            "Climatisation, Wi-Fi, minibar et salle de bains privative.",
+            "Air conditioning, Wi-Fi, minibar and private bathroom.",
+            "تكييف وواي فاي وميني بار وحمام خاص.",
+            "Aire acondicionado, wifi, minibar y baño privado."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Supérieure",
+            "Superior room",
+            "غرفة سوبيريور",
+            "Habitación superior"
+          ],
+          "m2": 30,
+          "detail": [
+            "Vue ville, balcon, coffre-fort.",
+            "City view, balcony and safe.",
+            "إطلالة على المدينة وشرفة وخزنة.",
+            "Vista a la ciudad, balcón y caja fuerte."
+          ]
+        },
+        {
+          "name": [
+            "Deluxe Premium vue villa",
+            "Deluxe Premium Villa View",
+            "ديلوكس بريميوم بإطلالة على الفيلا",
+            "Deluxe Premium vista villa"
+          ],
+          "m2": 35,
+          "detail": [
+            "Machine à café, peignoir et chaussons.",
+            "Coffee machine, robe and slippers.",
+            "آلة قهوة ورداء حمام ونعال.",
+            "Cafetera, albornoz y zapatillas."
+          ]
+        },
+        {
+          "name": [
+            "Deluxe Premium vue piscine",
+            "Deluxe Premium Pool View",
+            "ديلوكس بريميوم بإطلالة على المسبح",
+            "Deluxe Premium vista piscina"
+          ],
+          "m2": 38,
+          "detail": [
+            "Terrasse privative et jacuzzi.",
+            "Private terrace and hot tub.",
+            "تراس خاص وجاكوزي.",
+            "Terraza privada y jacuzzi."
+          ]
+        },
+        {
+          "name": [
+            "Chambre familiale",
+            "Family room",
+            "غرفة عائلية",
+            "Habitación familiar"
+          ],
+          "m2": 40,
+          "beds": [
+            "2 lits doubles",
+            "2 double beds",
+            "سريران مزدوجان",
+            "2 camas dobles"
+          ],
+          "detail": [
+            "Coin séjour et salle de bains familiale.",
+            "Living area and family bathroom.",
+            "ركن جلوس وحمام عائلي.",
+            "Zona de estar y baño familiar."
+          ]
+        },
+        {
+          "name": [
+            "Chambre Executive",
+            "Executive room",
+            "غرفة إكزكيوتيف",
+            "Habitación Executive"
+          ],
+          "m2": 45,
+          "detail": [
+            "Bureau, vue panoramique, minibar.",
+            "Desk, panoramic view and minibar.",
+            "مكتب وإطلالة بانورامية وميني بار.",
+            "Escritorio, vista panorámica y minibar."
+          ]
+        }
+      ]
     }
   }
 }

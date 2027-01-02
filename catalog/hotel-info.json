@@ -484,7 +484,8 @@
     "sources": [
       "https://ayasuites.com/",
       "https://ayasuites.com/en/concierge-services/",
-      "https://www.booking.com/hotel/ma/suite-aya.en-gb.html"
+      "https://ayasuites.com/appartements-et-suites/",
+      "https://ayasuites.com/offres-speciales/sejours-en-famille/"
     ],
     "facts": {
       "room": [
@@ -494,10 +495,10 @@
         "Apartamentos y suites equipados"
       ],
       "kitchen": [
-        "Cuisine équipée",
-        "Equipped kitchen",
-        "مطبخ مجهز",
-        "Cocina equipada"
+        "Réfrigérateur, four, plaques et lave-vaisselle",
+        "Refrigerator, oven, hob and dishwasher",
+        "ثلاجة وفرن وموقد وغسالة أطباق",
+        "Frigorífico, horno, placa y lavavajillas"
       ],
       "family": [
         "Appartements avec plusieurs chambres",
@@ -2336,7 +2337,8 @@
     "sources": [
       "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/",
       "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/habitaciones/",
-      "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/location/"
+      "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/location/",
+      "https://www.blueseahotels.com/en/hotels/marrakech/gueliz/bluesea-le-printemps/services/"
     ],
     "facts": {
       "room": [
@@ -2386,6 +2388,18 @@
         "Private bathroom",
         "حمام خاص",
         "Baño privado"
+      ],
+      "desk": [
+        "Réception 24h/24",
+        "24-hour reception",
+        "استقبال على مدار الساعة",
+        "Recepción 24 horas"
+      ],
+      "safe": [
+        "Coffre-fort avec supplément",
+        "Safe at extra charge",
+        "خزنة برسوم إضافية",
+        "Caja fuerte con suplemento"
       ]
     }
   },
@@ -2652,7 +2666,8 @@
       "https://arihmarrakechsafi.com/hotel/dar-rhizlane/",
       "https://www.dar-rhizlane.com/en",
       "https://www.dar-rhizlane.com/en/hebergement",
-      "https://www.dar-rhizlane.com/spa"
+      "https://www.dar-rhizlane.com/spa",
+      "https://www.dar-rhizlane.com/hebergement"
     ],
     "facts": {
       "room": [
@@ -2696,6 +2711,18 @@
         "One-way airport transfer listed for direct bookings; confirm",
         "نقل مطار في اتجاه واحد معلن للحجوزات المباشرة؛ يُؤكد",
         "Traslado de un trayecto al aeropuerto anunciado para reservas directas; confirmar"
+      ],
+      "wifi": [
+        "Wi-Fi gratuit dans les suites",
+        "Free Wi-Fi in suites",
+        "واي فاي مجاني في الأجنحة",
+        "Wifi gratuito en las suites"
+      ],
+      "ac": [
+        "Climatisation dans les suites",
+        "Air conditioning in suites",
+        "تكييف في الأجنحة",
+        "Aire acondicionado en las suites"
       ]
     }
   },
@@ -2823,10 +2850,10 @@
         "Gimnasio, yoga y actividades deportivas"
       ],
       "wifi": [
-        "Wi-Fi premium gratuit annoncé",
-        "Complimentary premium Wi-Fi listed",
-        "واي فاي مجاني عالي الجودة معلن",
-        "Wifi premium gratuito anunciado"
+        "Wi-Fi premium gratuit",
+        "Complimentary premium Wi-Fi",
+        "واي فاي مجاني عالي الجودة",
+        "Wifi premium gratuito"
       ],
       "meeting": [
         "Réunions et réceptions, espaces intérieurs/extérieurs",
@@ -3009,7 +3036,9 @@
     "sources": [
       "https://arihmarrakechsafi.com/categories/hotel-4-etoiles/?city=marrakech",
       "https://www.hotelmeriem-marrakech.com/EN/hotel.html",
-      "https://www.hotelmeriem-marrakech.com/EN/services.html"
+      "https://www.hotelmeriem-marrakech.com/EN/services.html",
+      "https://www.hotelmeriem-marrakech.com/chambres.html",
+      "https://www.hotelmeriem-marrakech.com/services.html"
     ],
     "facts": {
       "clock": [
@@ -3043,10 +3072,10 @@
         "Bufé anunciado"
       ],
       "wifi": [
-        "Gratuit annoncé dans les espaces communs",
-        "Free Wi-Fi listed in common areas",
-        "واي فاي مجاني معلن في المساحات المشتركة",
-        "Wifi gratuito anunciado en zonas comunes"
+        "Wi-Fi gratuit dans les espaces communs",
+        "Free Wi-Fi in common areas",
+        "واي فاي مجاني في المساحات المشتركة",
+        "Wifi gratuito en zonas comunes"
       ],
       "meeting": [
         "Salles de réunion et centre d’affaires",
@@ -3061,10 +3090,22 @@
         "Aire acondicionado"
       ],
       "safe": [
-        "Coffre-fort annoncé",
-        "Safe listed",
-        "خزنة معلنة",
-        "Caja fuerte anunciada"
+        "Coffre-fort",
+        "Safe",
+        "خزنة",
+        "Caja fuerte"
+      ],
+      "gym": [
+        "Espace fitness",
+        "Fitness area",
+        "فضاء اللياقة البدنية",
+        "Zona de fitness"
+      ],
+      "parking": [
+        "Parking municipal payant",
+        "Paid municipal parking",
+        "موقف بلدي مؤدى عنه",
+        "Aparcamiento municipal de pago"
       ]
     },
     "classificationSource": "association"
