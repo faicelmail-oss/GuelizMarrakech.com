@@ -1894,5 +1894,918 @@
     ],
     "catalogue": true,
     "reviewed": "2027-01-02"
+  },
+  "multioptical-carre-eden": {
+    "name": "MultiOptical Carré Eden",
+    "link": "https://carreedenshoppingcenter.ma/multioptical/",
+    "sources": [
+      "https://carreedenshoppingcenter.ma/multioptical/",
+      "https://www.multioptical.com/?page_id=226"
+    ],
+    "rows": [
+      {
+        "icon": "line:glasses",
+        "title": [
+          "Lunettes de vue",
+          "Prescription glasses",
+          "نظارات طبية",
+          "Gafas graduadas"
+        ],
+        "detail": [
+          "Montures et verres correcteurs",
+          "Frames and corrective lenses",
+          "إطارات وعدسات تصحيحية",
+          "Monturas y lentes correctoras"
+        ]
+      },
+      {
+        "icon": "line:sunglasses",
+        "title": [
+          "Lunettes de soleil",
+          "Sunglasses",
+          "نظارات شمسية",
+          "Gafas de sol"
+        ],
+        "detail": [
+          "Choisir la monture et demander les options",
+          "Choose a frame and ask about options",
+          "اختر الإطار واستفسر عن الخيارات",
+          "Elige la montura y consulta opciones"
+        ]
+      },
+      {
+        "icon": "line:glasses-tool",
+        "title": [
+          "Montage optique",
+          "Lens fitting",
+          "تركيب العدسات",
+          "Montaje óptico"
+        ],
+        "detail": [
+          "Montage des verres et choix de monture",
+          "Lens fitting and frame selection",
+          "تركيب العدسات واختيار الإطار",
+          "Montaje de lentes y elección de montura"
+        ]
+      },
+      {
+        "icon": "line:eye",
+        "title": [
+          "Optométrie",
+          "Optometry",
+          "قياس البصر",
+          "Optometría"
+        ],
+        "detail": [
+          "Contactez la boutique pour les prestations et modalités",
+          "Ask the shop about services and appointments",
+          "استفسر من المتجر عن الخدمات والمواعيد",
+          "Consulta prestaciones y citas en la óptica"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "beroptic-menara-mall": {
+    "name": "Beroptic Menara Mall",
+    "link": "https://menaramall.com/shops/beroptic",
+    "sources": [
+      "https://menaramall.com/shops/beroptic",
+      "https://www.menaramall.com/en/shops/beroptic"
+    ],
+    "rows": [
+      {
+        "icon": "line:glasses",
+        "title": [
+          "Lunettes de vue",
+          "Prescription glasses",
+          "نظارات طبية",
+          "Gafas graduadas"
+        ],
+        "detail": [
+          "Montures et verres correcteurs",
+          "Frames and corrective lenses",
+          "إطارات وعدسات تصحيحية",
+          "Monturas y lentes correctoras"
+        ]
+      },
+      {
+        "icon": "line:sunglasses",
+        "title": [
+          "Lunettes de soleil",
+          "Sunglasses",
+          "نظارات شمسية",
+          "Gafas de sol"
+        ],
+        "detail": [
+          "Choisir la monture et demander les options",
+          "Choose a frame and ask about options",
+          "اختر الإطار واستفسر عن الخيارات",
+          "Elige la montura y consulta opciones"
+        ]
+      },
+      {
+        "icon": "line:glasses-tool",
+        "title": [
+          "Conseil sur les montures",
+          "Frame guidance",
+          "إرشاد لاختيار الإطار",
+          "Asesoramiento sobre monturas"
+        ],
+        "detail": [
+          "Choix de la forme et du modèle",
+          "Choose frame style and model",
+          "اختيار شكل وموديل الإطار",
+          "Selección de forma y modelo"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "lynx-optique-marrakech-plaza": {
+    "name": "Lynx Optique Marrakech Plaza",
+    "link": "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech/nadine-malca",
+    "sources": [
+      "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech/nadine-malca",
+      "https://www.lynx-optique.com/lynx-optique",
+      "https://www.lynx-optique.com/opticien/maroc/opticien-marrakech"
+    ],
+    "rows": [
+      {
+        "icon": "line:glasses",
+        "title": [
+          "Lunettes de vue",
+          "Prescription glasses",
+          "نظارات طبية",
+          "Gafas graduadas"
+        ],
+        "detail": [
+          "Montures et verres correcteurs",
+          "Frames and corrective lenses",
+          "إطارات وعدسات تصحيحية",
+          "Monturas y lentes correctoras"
+        ]
+      },
+      {
+        "icon": "line:sunglasses",
+        "title": [
+          "Lunettes de soleil",
+          "Sunglasses",
+          "نظارات شمسية",
+          "Gafas de sol"
+        ],
+        "detail": [
+          "Choisir la monture et demander les options",
+          "Choose a frame and ask about options",
+          "اختر الإطار واستفسر عن الخيارات",
+          "Elige la montura y consulta opciones"
+        ]
+      },
+      {
+        "icon": "line:contactlens",
+        "title": [
+          "Lentilles de contact",
+          "Contact lenses",
+          "عدسات لاصقة",
+          "Lentes de contacto"
+        ],
+        "detail": [
+          "Gamme du réseau et produits d’entretien ; vérifier la disponibilité",
+          "Network range and care products; check availability",
+          "تشكيلة الشبكة ومنتجات العناية؛ تحقق من التوفر",
+          "Gama de la red y mantenimiento; consulta disponibilidad"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "maison-lissac-marrakech": {
+    "name": "Maison Lissac Marrakech",
+    "link": "https://opticien.lissac.fr/marrakech-safi/marrakech/marrakech/c03232-lissac-l-opticien-marrakech-lunettes-de-vue-de-soleil-lentilles-195",
+    "sources": [
+      "https://opticien.lissac.fr/marrakech-safi/marrakech/marrakech/c03232-lissac-l-opticien-marrakech-lunettes-de-vue-de-soleil-lentilles-195"
+    ],
+    "rows": [
+      {
+        "icon": "line:glasses",
+        "title": [
+          "Lunettes de vue",
+          "Prescription glasses",
+          "نظارات طبية",
+          "Gafas graduadas"
+        ],
+        "detail": [
+          "Montures et verres correcteurs",
+          "Frames and corrective lenses",
+          "إطارات وعدسات تصحيحية",
+          "Monturas y lentes correctoras"
+        ]
+      },
+      {
+        "icon": "line:sunglasses",
+        "title": [
+          "Lunettes de soleil",
+          "Sunglasses",
+          "نظارات شمسية",
+          "Gafas de sol"
+        ],
+        "detail": [
+          "Choisir la monture et demander les options",
+          "Choose a frame and ask about options",
+          "اختر الإطار واستفسر عن الخيارات",
+          "Elige la montura y consulta opciones"
+        ]
+      },
+      {
+        "icon": "line:contactlens",
+        "title": [
+          "Lentilles",
+          "Contact lenses",
+          "عدسات لاصقة",
+          "Lentes de contacto"
+        ],
+        "detail": [
+          "Conseil et adaptation",
+          "Guidance and fitting",
+          "إرشاد وملاءمة العدسات",
+          "Asesoramiento y adaptación"
+        ]
+      },
+      {
+        "icon": "line:glasses-tool",
+        "title": [
+          "Ajustement et entretien",
+          "Adjustment and maintenance",
+          "ضبط وصيانة النظارات",
+          "Ajuste y mantenimiento"
+        ],
+        "detail": [
+          "Montures et entretien des lunettes",
+          "Frame and eyewear maintenance",
+          "الإطارات وصيانة النظارات",
+          "Monturas y mantenimiento de gafas"
+        ]
+      },
+      {
+        "icon": "line:eye",
+        "title": [
+          "Contrôle de la vue",
+          "Optician vision check",
+          "فحص البصر لدى أخصائي البصريات",
+          "Control visual en óptica"
+        ],
+        "detail": [
+          "Rendez-vous et conseils en boutique",
+          "Appointments and guidance in store",
+          "مواعيد وإرشاد في المتجر",
+          "Citas y asesoramiento en óptica"
+        ]
+      },
+      {
+        "icon": "line:family",
+        "title": [
+          "Lunettes enfants",
+          "Children’s eyewear",
+          "نظارات الأطفال",
+          "Gafas infantiles"
+        ],
+        "detail": [
+          "Aide au choix des montures enfant",
+          "Help choosing children’s frames",
+          "مساعدة في اختيار إطارات الأطفال",
+          "Ayuda para elegir monturas infantiles"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "cabinet-dentaire-dr-meriem-aboud": {
+    "name": "Cabinet dentaire Dr Meriem Aboud",
+    "link": "https://drmeriemaboud.com/contactez-nous/",
+    "sources": [
+      "https://drmeriemaboud.com/contactez-nous/",
+      "https://drmeriemaboud.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:tooth",
+        "title": [
+          "Soins conservateurs",
+          "Conservative dentistry",
+          "علاجات الأسنان المحافظة",
+          "Odontología conservadora"
+        ],
+        "detail": [
+          "Soins dentaires et conservation des dents",
+          "Dental care and tooth preservation",
+          "علاجات الأسنان والمحافظة عليها",
+          "Cuidados y conservación dental"
+        ]
+      },
+      {
+        "icon": "line:tooth-shine",
+        "title": [
+          "Blanchiment",
+          "Teeth whitening",
+          "تبييض الأسنان",
+          "Blanqueamiento dental"
+        ],
+        "detail": [
+          "Consultation au cabinet",
+          "Consultation at the dental practice",
+          "استشارة في العيادة",
+          "Consulta en clínica"
+        ]
+      },
+      {
+        "icon": "line:tooth-implant",
+        "title": [
+          "Implants et prothèses",
+          "Implants and prosthetics",
+          "زراعة وتعويض الأسنان",
+          "Implantes y prótesis"
+        ],
+        "detail": [
+          "Évaluation et plan de soins au cabinet",
+          "Assessment and care planning at the practice",
+          "تقييم وتخطيط العلاج في العيادة",
+          "Evaluación y plan de atención en clínica"
+        ]
+      },
+      {
+        "icon": "line:tooth-gum",
+        "title": [
+          "Parodontologie",
+          "Periodontics",
+          "علاج اللثة",
+          "Periodoncia"
+        ],
+        "detail": [
+          "Consultation pour les tissus de soutien des dents",
+          "Consultation for tooth-supporting tissues",
+          "استشارة بشأن أنسجة دعم الأسنان",
+          "Consulta sobre tejidos de soporte dental"
+        ]
+      },
+      {
+        "icon": "line:xray",
+        "title": [
+          "Radiologie dentaire",
+          "Dental radiology",
+          "الأشعة السنية",
+          "Radiología dental"
+        ],
+        "detail": [
+          "Examens radiologiques au cabinet selon besoin",
+          "Radiological examinations as needed",
+          "فحوصات بالأشعة حسب الحاجة",
+          "Exploraciones radiológicas según necesidad"
+        ]
+      },
+      {
+        "icon": "line:family",
+        "title": [
+          "Soins enfants",
+          "Children’s dental care",
+          "علاج أسنان الأطفال",
+          "Odontología infantil"
+        ],
+        "detail": [
+          "Rendez-vous pour enfants",
+          "Appointments for children",
+          "مواعيد للأطفال",
+          "Citas para niños"
+        ]
+      },
+      {
+        "icon": "line:tooth",
+        "title": [
+          "Chirurgie orale",
+          "Oral surgery",
+          "جراحة الفم",
+          "Cirugía oral"
+        ],
+        "detail": [
+          "Consultation et orientation au cabinet",
+          "Consultation and assessment at the practice",
+          "استشارة وتقييم في العيادة",
+          "Consulta y evaluación en clínica"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "marwa-plaza": {
+    "name": "Marwa Plaza",
+    "link": "https://www.marwa.com/",
+    "sources": [
+      "https://www.marwa.com/",
+      "https://www.marwa.com/nos-magasins"
+    ],
+    "rows": [
+      {
+        "icon": "line:clothes",
+        "title": [
+          "Hauts et chemisiers",
+          "Tops and blouses",
+          "ملابس علوية وقمصان",
+          "Tops y blusas"
+        ],
+        "detail": [
+          "Chemises, blouses et tops",
+          "Shirts, blouses and tops",
+          "قمصان وبلوزات وملابس علوية",
+          "Camisas, blusas y tops"
+        ]
+      },
+      {
+        "icon": "line:dress",
+        "title": [
+          "Robes et combinaisons",
+          "Dresses and jumpsuits",
+          "فساتين وبدلات قطعة واحدة",
+          "Vestidos y monos"
+        ],
+        "detail": [
+          "Collections de saison",
+          "Seasonal collections",
+          "تشكيلات موسمية",
+          "Colecciones de temporada"
+        ]
+      },
+      {
+        "icon": "line:denim",
+        "title": [
+          "Pantalons et jeans",
+          "Trousers and jeans",
+          "سراويل وجينز",
+          "Pantalones y vaqueros"
+        ],
+        "detail": [
+          "Denim et coupes habillées ou casual",
+          "Denim, dressy and casual cuts",
+          "جينز وقصات أنيقة أو كاجوال",
+          "Denim y cortes formales o informales"
+        ]
+      },
+      {
+        "icon": "line:knit",
+        "title": [
+          "Mailles",
+          "Knitwear",
+          "ملابس محاكة",
+          "Prendas de punto"
+        ],
+        "detail": [
+          "Pulls et mailles de saison",
+          "Sweaters and seasonal knitwear",
+          "كنزات وملابس موسمية محاكة",
+          "Jerséis y punto de temporada"
+        ]
+      },
+      {
+        "icon": "line:coat",
+        "title": [
+          "Vestes et manteaux",
+          "Jackets and coats",
+          "سترات ومعاطف",
+          "Chaquetas y abrigos"
+        ],
+        "detail": [
+          "Vêtements d’extérieur",
+          "Outerwear",
+          "ملابس خارجية",
+          "Prendas de abrigo"
+        ]
+      },
+      {
+        "icon": "line:shoe-flat",
+        "title": [
+          "Chaussures et accessoires",
+          "Shoes and accessories",
+          "أحذية وإكسسوارات",
+          "Calzado y accesorios"
+        ],
+        "detail": [
+          "Chaussures et foulards selon collection",
+          "Footwear and scarves by collection",
+          "أحذية وأوشحة حسب التشكيلة",
+          "Calzado y pañuelos según colección"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-02"
+  },
+  "monjouet-menara-mall": {
+    "name": "MonJouet Menara Mall",
+    "link": "https://monjouet.ma/collections/jeux-et-jouets",
+    "sources": [
+      "https://www.menaramall.com/shops/monjouet",
+      "https://monjouet.ma/collections/jeux-et-jouets",
+      "https://monjouet.ma/collections/jeux-et-jouets-educatifs"
+    ],
+    "rows": [
+      {
+        "icon": "line:book",
+        "title": [
+          "Jeux éducatifs",
+          "Educational toys",
+          "ألعاب تعليمية",
+          "Juguetes educativos"
+        ],
+        "detail": [
+          "Livres, sciences et jeux d’éveil",
+          "Books, science and activity toys",
+          "كتب وعلوم وألعاب تنمية المهارات",
+          "Libros, ciencia y juegos de estimulación"
+        ]
+      },
+      {
+        "icon": "line:puzzle",
+        "title": [
+          "Jeux de société et puzzles",
+          "Board games and puzzles",
+          "ألعاب جماعية وألغاز",
+          "Juegos de mesa y puzles"
+        ],
+        "detail": [
+          "Jeux en famille ou entre amis",
+          "Games for family and friends",
+          "ألعاب للعائلة والأصدقاء",
+          "Juegos en familia o con amigos"
+        ]
+      },
+      {
+        "icon": "line:arts",
+        "title": [
+          "Loisirs créatifs",
+          "Creative activities",
+          "أنشطة إبداعية",
+          "Actividades creativas"
+        ],
+        "detail": [
+          "Kits et activités manuelles",
+          "Craft kits and hands-on activities",
+          "أطقم وأنشطة يدوية",
+          "Kits y manualidades"
+        ]
+      },
+      {
+        "icon": "line:teddy",
+        "title": [
+          "Poupées et peluches",
+          "Dolls and soft toys",
+          "دمى وألعاب قماشية",
+          "Muñecas y peluches"
+        ],
+        "detail": [
+          "Figurines et jouets d’imagination",
+          "Figures and imaginative play",
+          "مجسمات وألعاب تخيلية",
+          "Figuras y juego imaginativo"
+        ]
+      },
+      {
+        "icon": "cars",
+        "title": [
+          "Véhicules jouets",
+          "Toy vehicles",
+          "مركبات لعب",
+          "Vehículos de juguete"
+        ],
+        "detail": [
+          "Voitures et véhicules miniatures",
+          "Toy cars and miniature vehicles",
+          "سيارات ومركبات مصغرة",
+          "Coches y vehículos en miniatura"
+        ]
+      }
+    ],
+    "catalogue": true,
+    "reviewed": "2027-01-02"
+  },
+  "maroc-telecom-menara-mall": {
+    "name": "Maroc Telecom Menara Mall",
+    "link": "https://menaramall.com/shops/maroc-telecom",
+    "sources": [
+      "https://menaramall.com/shops/maroc-telecom",
+      "https://www.iam.ma/fr/accueil",
+      "https://www.iam.ma/forfaits-mobile",
+      "https://www.iam.ma/fr/fibre-optique"
+    ],
+    "rows": [
+      {
+        "icon": "line:mobile",
+        "title": [
+          "Mobile",
+          "Mobile services",
+          "الهاتف المحمول",
+          "Móvil"
+        ],
+        "detail": [
+          "Jawal et forfaits, appels et internet — offres du réseau",
+          "Jawal and plans, calls and data — network offers",
+          "جوال والباقات والمكالمات والإنترنت من عروض الشبكة",
+          "Jawal y tarifas, llamadas y datos — ofertas de la red"
+        ]
+      },
+      {
+        "icon": "line:wifi",
+        "title": [
+          "Internet à domicile",
+          "Home internet",
+          "الإنترنت المنزلي",
+          "Internet en casa"
+        ],
+        "detail": [
+          "Fibre et ADSL du réseau ; éligibilité à vérifier",
+          "Network fiber and ADSL; check address eligibility",
+          "ألياف وADSL من الشبكة؛ تحقق من التغطية",
+          "Fibra y ADSL de la red; consulta cobertura"
+        ]
+      },
+      {
+        "icon": "line:phone-fixed",
+        "title": [
+          "Téléphonie fixe",
+          "Fixed-line telephone",
+          "الهاتف الثابت",
+          "Telefonía fija"
+        ],
+        "detail": [
+          "Offres du réseau et renseignements",
+          "Network plans and inquiries",
+          "عروض الشبكة والاستفسارات",
+          "Ofertas de la red y consultas"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Gestion de ligne",
+          "Line account services",
+          "إدارة الخط",
+          "Gestión de línea"
+        ],
+        "detail": [
+          "Demander au point de service les démarches possibles",
+          "Ask the service point which transactions are available",
+          "استفسر عن الإجراءات المتاحة بنقطة الخدمة",
+          "Consulta qué trámites están disponibles en el punto de servicio"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "bks-immobilier": {
+    "name": "BKS Immobilier",
+    "link": "https://bks-immobilier.com/",
+    "sources": [
+      "https://bks-immobilier.com/",
+      "https://bks-immobilier.com/contactez-nous/"
+    ],
+    "rows": [
+      {
+        "icon": "line:home",
+        "title": [
+          "Biens résidentiels",
+          "Residential property",
+          "عقارات سكنية",
+          "Vivienda"
+        ],
+        "detail": [
+          "Villas, appartements, riads et terrains",
+          "Villas, apartments, riads and land",
+          "فيلات وشقق ورياض وأراضٍ",
+          "Villas, pisos, riads y terrenos"
+        ]
+      },
+      {
+        "icon": "office",
+        "title": [
+          "Bureaux et commerces",
+          "Office and retail property",
+          "مكاتب ومحلات تجارية",
+          "Oficinas y comercios"
+        ],
+        "detail": [
+          "Plateaux, locaux commerciaux, restaurants",
+          "Office space, commercial premises, restaurants",
+          "مساحات مكتبية ومحلات ومطاعم",
+          "Oficinas, locales comerciales y restaurantes"
+        ]
+      },
+      {
+        "icon": "line:warehouse",
+        "title": [
+          "Immobilier industriel",
+          "Industrial property",
+          "عقارات صناعية",
+          "Inmuebles industriales"
+        ],
+        "detail": [
+          "Entrepôts et terrains industriels",
+          "Warehouses and industrial land",
+          "مستودعات وأراضٍ صناعية",
+          "Naves y suelo industrial"
+        ]
+      },
+      {
+        "icon": "line:hotel",
+        "title": [
+          "Hôtellerie",
+          "Hospitality property",
+          "عقارات فندقية",
+          "Inmuebles hoteleros"
+        ],
+        "detail": [
+          "Hôtels et maisons d’hôtes",
+          "Hotels and guesthouses",
+          "فنادق ودور ضيافة",
+          "Hoteles y casas de huéspedes"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Vente et location",
+          "Sales and rentals",
+          "البيع والكراء",
+          "Venta y alquiler"
+        ],
+        "detail": [
+          "Transactions et gestion locative, portefeuille sur demande",
+          "Transactions and rental management; portfolio on request",
+          "معاملات وتدبير الكراء؛ العقارات المتاحة حسب الطلب",
+          "Operaciones y gestión del alquiler; cartera bajo petición"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "atelierkel": {
+    "name": "AtelierKEL",
+    "link": "https://atelierkel.com/",
+    "sources": [
+      "https://atelierkel.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:building",
+        "title": [
+          "Architecture",
+          "Architecture",
+          "الهندسة المعمارية",
+          "Arquitectura"
+        ],
+        "detail": [
+          "Projets contemporains et classiques",
+          "Contemporary and classical projects",
+          "مشاريع عصرية وكلاسيكية",
+          "Proyectos contemporáneos y clásicos"
+        ]
+      },
+      {
+        "icon": "line:interior",
+        "title": [
+          "Architecture intérieure",
+          "Interior design",
+          "التصميم الداخلي",
+          "Interiorismo"
+        ],
+        "detail": [
+          "Conception et aménagement d’espaces",
+          "Space design and layout",
+          "تصميم وتهيئة الفضاءات",
+          "Diseño y distribución de espacios"
+        ]
+      },
+      {
+        "icon": "line:planning",
+        "title": [
+          "Urbanisme",
+          "Urban planning",
+          "التعمير",
+          "Urbanismo"
+        ],
+        "detail": [
+          "Études et projets à l’échelle urbaine",
+          "Urban-scale studies and projects",
+          "دراسات ومشاريع على الصعيد الحضري",
+          "Estudios y proyectos a escala urbana"
+        ]
+      },
+      {
+        "icon": "line:garden",
+        "title": [
+          "Jardins et paysages",
+          "Gardens and landscaping",
+          "حدائق ومناظر طبيعية",
+          "Jardines y paisajismo"
+        ],
+        "detail": [
+          "Conception de jardins",
+          "Garden design",
+          "تصميم الحدائق",
+          "Diseño de jardines"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
+  },
+  "celestia-invest": {
+    "name": "Celestia Invest",
+    "link": "https://www.celestiainvest.com/",
+    "sources": [
+      "https://www.celestiainvest.com/"
+    ],
+    "rows": [
+      {
+        "icon": "line:home",
+        "title": [
+          "Résidentiel",
+          "Residential property",
+          "العقارات السكنية",
+          "Vivienda"
+        ],
+        "detail": [
+          "Villas, riads et appartements",
+          "Villas, riads and apartments",
+          "فيلات ورياض وشقق",
+          "Villas, riads y apartamentos"
+        ]
+      },
+      {
+        "icon": "line:hotel",
+        "title": [
+          "Actifs hôteliers",
+          "Hospitality assets",
+          "الأصول الفندقية",
+          "Activos hoteleros"
+        ],
+        "detail": [
+          "Hôtels, boutique-hôtels et maisons d’hôtes",
+          "Hotels, boutique hotels and guesthouses",
+          "فنادق وفنادق بوتيك ودور ضيافة",
+          "Hoteles, boutique-hoteles y casas de huéspedes"
+        ]
+      },
+      {
+        "icon": "line:search",
+        "title": [
+          "Recherche ciblée",
+          "Targeted sourcing",
+          "البحث العقاري الموجه",
+          "Búsqueda selectiva"
+        ],
+        "detail": [
+          "Recherche privée et opportunités hors marché selon disponibilité",
+          "Private sourcing and off-market opportunities when available",
+          "بحث خاص وفرص خارج السوق حسب التوفر",
+          "Búsqueda privada y oportunidades fuera de mercado según disponibilidad"
+        ]
+      },
+      {
+        "icon": "line:planning",
+        "title": [
+          "Analyse de projet",
+          "Project analysis",
+          "تحليل المشروع",
+          "Análisis de proyecto"
+        ],
+        "detail": [
+          "Usage, emplacement, rénovation et exploitation",
+          "Use, location, renovation and operations",
+          "الاستعمال والموقع والتجديد والتشغيل",
+          "Uso, ubicación, rehabilitación y explotación"
+        ]
+      },
+      {
+        "icon": "line:policy",
+        "title": [
+          "Négociation et suivi",
+          "Negotiation and coordination",
+          "التفاوض والمتابعة",
+          "Negociación y coordinación"
+        ],
+        "detail": [
+          "Coordination des spécialistes qualifiés jusqu’à signature",
+          "Coordination with qualified specialists through signing",
+          "تنسيق المختصين المؤهلين حتى التوقيع",
+          "Coordinación de especialistas cualificados hasta la firma"
+        ]
+      }
+    ],
+    "catalogue": false,
+    "reviewed": "2027-01-02"
   }
 }

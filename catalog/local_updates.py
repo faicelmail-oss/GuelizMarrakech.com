@@ -139,7 +139,7 @@ def build(root,origin,read,write,meta,lg,setgraph,graph,new,places,indexed,lastm
    if place and place in place_map:
     pu=new(j,place_map[place]);about.append({'@id':origin+new(0,place_map[place])+'#place'});actions.append((pu,VISIT[j]))
    if about:entity['about']=about
-   if a.get('officialUrl'):actions.append((a['officialUrl'],['Informations pratiques','Official information','معلومات عملية','Información oficial'][j]))
+   if a.get('officialUrl'):actions.append((a['officialUrl'],pick(a.get('officialLabel',['Informations pratiques','Official information','معلومات عملية','Información oficial']),j)))
    cross=''.join(f'<a href="{esc(href)}">{esc(label)}</a>' for href,label in actions)
    source_links=a.get('sourceLinks',[])
    if source_links:
